@@ -130,7 +130,7 @@ SHOTS = [
       fx=[("nod", "w:three", "bear")],
       words=[("w:three", "1", .3, .2, 1.1, "sun", (.3, .3), 1.0), ("w:ice.", "2", .5, .2, 1.1, "sun", (.5, .3), 1.0), ("w:one:1", "3", .7, .2, 1.1, "sun", (.7, .3), 1.0)]),
     # ---------------------------------------------------------------- PART 1: the ringed seal
-    S("arctic", HC, "Neighbour number one! Who comes up through this hole in the ice?", part=1, q=True, tag="neighbour 1", hide=["milo", "bear"], pcam=HCP, pcam2=W(HCP, .94), cam2=W(HC, .95),
+    S("arctic", HC, "Neighbour number one! Who comes up through this hole in the ice?", part=1, q=True, tag="neighbour 1", hide=["milo", "bear"], pcam=W(HCP, 1.3), pcam2=W(HCP, 1.12), cam2=W(HC, .95),
       props=[HOLE()], fx=[SUNK()] + RIPPLE("w:hole", 2), words=[("w:one!", "1", .2, .2, 1.4, "sun", (.3, .3), 1.2), ("e:ice?", "?", .8, .2, 2.0, "sun", (.7, .32), 1.3)]),
     S("arctic", W(HC, 1.1), "Is it a fish? Or a seal?", part=1, q=True, tag="question 1a", pause=3.2, hide=["milo", "bear"], pcam=W(HCP, 1.05), pcam2=W(HCP, .9), cam2=W(HC, 1.0),
       props=[HOLE()], fx=[SUNK()] + RIPPLE("w:fish?", 2) + [("signs", "w:fish?", ["FISH", "SEAL"], 1, "wait:2.0")]),
@@ -248,9 +248,9 @@ SHOTS = [
       fx=[PULSE("w:tail", "#{p}fc-tail", 1.04, 2, "50% 100%")], words=[("w:blanket.", "BLANKET!", .5, .12, 1.0, "sun", (.5, .26), .85)]),
     S("zoo_eve", say="Can you curl up small, like a sleepy fox? Sleep tight!", part=3, q=True, tag="curl up small", pause=2.6, fx=[("hop", "w:small,", "milo"), ("hop", "w:tight!", "milo")],
       words=[("w:tight!", "SLEEP!", .82, .3, 1.0, "sun", (.5, .33), .9)], **MILO("zoo_eve", 940)),
-    S("arctic_eve", FB, "Say it with me. The Arctic fox lives on the ice!", part=3, q=True, tag="say it: fox on the ice", hide=["milo"], pcam=FBP, cam2=W(FB, 1.06),
+    S("arctic_eve", FB, "Say it with me. The Arctic fox lives on the ice!", part=3, q=True, tag="say it: fox on the ice", hide=["milo"], pcam=W(FBP, .88), pcam2=W(FBP, .85), cam2=W(FB, 1.06),
       fx=[("nod", "w:ice!", "fox")], words=[("w:Say", "SAY IT!", .5, .16, 1.1, "sun", (.5, .3), .9)]),
-    S("arctic_eve", W(FB, .92), "Quick check! Is the Arctic fox white in winter? Yes, or no?", part=3, q=True, tag="question 3b", pause=3.2, hide=["milo"], pcam=W(FBP, 1.0), pcam2=W(FBP, .9), cam2=W(FB, .86),
+    S("arctic_eve", W(FB, .92), "Quick check! Is the Arctic fox white in winter? Yes, or no?", part=3, q=True, tag="question 3b", pause=3.2, hide=["milo"], pcam=W(FBP, 1.08), pcam2=W(FBP, .96), cam2=W(FB, .86),
       fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("arctic_eve", FH, "Yes! You remembered!", part=3, tag="you remembered", hide=["milo"], pcam=FHP, cam2=W(FH), fx=[("nod", "w:remembered!", "fox")],
       words=[("w:Yes!", "YES!", .78, .2, 1.3, "sun", (.5, .3), 1.0)]),
@@ -289,7 +289,7 @@ for _s in SHOTS:        # a picture board never drifts closer: it only pulls out
 
 SHORTS = [
     {"id": "zc_ep18_short1", "title": "Who Pops Up Through the Ice?", "band": ("WHO POPS", "UP HERE?"), "thumb_text": "PEEKABOO!", "part": 1,
-     "extra_first": [S("arctic", HC, "Who pops up through the ice?", part=1, q=True, tag="hook: who pops up?", hide=["milo", "bear"], pcam=(HCP[0], HCP[1], round(HCP[2] * .9)), pcam2=HCP, cam2=W(HC, 1.05),
+     "extra_first": [S("arctic", HC, "Who pops up through the ice?", part=1, q=True, tag="hook: who pops up?", hide=["milo", "bear"], pcam=(HCP[0], HCP[1], round(HCP[2] * .8)), pcam2=(HCP[0], HCP[1], round(HCP[2] * .95)), cam2=W(HC, 1.05),
                        props=[HOLE()], fx=[SUNK()] + RIPPLE("w:pops", 2), words=[("e:ice?", "?", .78, .2, 2.0, "sun", (.75, .36), 1.1)])]},
     {"id": "zc_ep18_short2", "title": "Why Does a Walrus Have Tusks?", "band": ("WHY THE", "TUSKS?"), "thumb_text": "CLIMB!", "part": 2,
      "extra_first": [S("snowbottom", WH, "Why does a walrus have tusks?", part=2, q=True, tag="hook: why tusks?", hide=["milo"], pcam=(WHP[0], WHP[1], round(WHP[2] * .9)), pcam2=WHP, cam2=W(WH, 1.05),

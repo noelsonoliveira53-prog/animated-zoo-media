@@ -3852,12 +3852,30 @@
   "date": "2026-12-05",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
-  "note": "Claimed Nov 28 2026 1:20 PM ET by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfXQSbJ8NUw9Vi5FLDU). In production.",
-  "theme_title": "Who Lives on the Ice?"
+  "note": "Claimed and built Nov 28 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfXQSbJ8NUw9Vi5FLDU): facts read at the source today (NOAA Fisheries, Alaska Fish and Game, PBS Nature, SeaWorld, WWF-Canada, Columbus Zoo, National Geographic Kids, National Geographic, Discover Wildlife, Aurora Expeditions; quotes in the episode docstring); plan check passing; listen.py --episode clean inside the tunes (measures, does not hear); stills of every shot in 16:9 and 9:16 plus fixes; frames of the finished files looked at (every answer reveal); 4K, pace, watermark and corner sheet, bookends (lesson), listen.py on the files; thumbnails looked at; review.py PASS. New art the owner has not seen: the ringed seal, the walrus and the Arctic fox (white and summer coats), the ice hole, the claws board, the tusk climb, the walrus face, the round world with Poppy and a penguin, the paw and boot board. Run note docs/cartoon/runs/zc_ep18.md. NOT uploaded: the daily run schedules it.",
+  "theme_title": "Who Lives on the Ice?",
+  "description": "Who lives on the ice with Poppy the polar bear cub? Milo the bluebird meets Poppy's three Arctic neighbours, and finds out if a penguin is one of them! A gentle animal lesson for ages 2-6 with questions to answer, things to count, moves to copy and a quiz at the end.\nKids learn that a ringed seal lives where there is sea ice, comes up at a breathing hole in the ice and keeps the hole open with its claws; that a walrus uses its long tusks to pull itself out of the water onto the ice and its whiskers to find food on the sea floor; and that penguins do not live in the Arctic, they live far away in the south, while the Arctic fox does: white in winter, grey and brown in summer, with furry feet like snow boots and a tail like a blanket.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNOAA Fisheries (ringed seal); Alaska Department of Fish and Game (ringed seal); PBS Nature (walrus fact sheet); SeaWorld (walrus); WWF-Canada (walrus facts); Columbus Zoo (Arctic fox); National Geographic Kids (Arctic fox); National Geographic (Arctic and Antarctic wildlife myths); Discover Wildlife and Aurora Expeditions (why there are no penguins in the Arctic).",
+  "tags": [
+   "who lives on the ice",
+   "arctic animals for kids",
+   "polar bear",
+   "ringed seal",
+   "walrus",
+   "arctic fox",
+   "do penguins live in the arctic",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep18.jpg",
+  "thumb_text": "NO PENGUINS?!",
+  "seconds": 373.3
  },
  {
   "file": "cartoon/za_ep18.mp4",

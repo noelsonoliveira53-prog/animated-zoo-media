@@ -3879,15 +3879,35 @@
  },
  {
   "file": "cartoon/za_ep18.mp4",
-  "title": "Clover and the Woolly Haircut",
+  "title": "Why Do Sheep Get a Haircut?",
   "date": "2026-11-30",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
-  "note": "Claimed Nov 28 2026 3:15 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfYpXxzThrSHCTxnQHR). In production.",
-  "theme_title": "Clover and the Woolly Haircut"
+  "note": "Claimed and built Nov 28 2026 by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfYpXxzThrSHCTxnQHR): Farm week story 2 (Clover the lamb). Facts read at the source Nov 28 (American Wool Council PDF, Britannica Kids sheep and wool; quotes in the episode docstring), plan check passing (run again on the newest main before to_upload), listen.py --episode clean inside the tunes, stills of every shot in three rounds plus middle stills, rendered in 4K once, AV1 4K 352.2 s (321.8 s own content + the main intro at both ends) with the like-and-subscribe goodbye; pace 0 stretches over 8 s, watermark and corner sheet, bookends, frames of the finished render looked at (middle and end of every shot, every answer reveal 1.1 s and 0.3 s before the cut, the rhyme and both tune shots), listen.py on the file (measures, does not hear), thumbnail looked at full size and at 168x94, review.py PASS. New: the after-the-haircut kinds of Clover and Mama and four farm places. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep18.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it.",
+  "theme_title": "Clover and the Woolly Haircut",
+  "description": "Why do sheep get a haircut? It is a hot, sunny day on the farm, and it is haircut day for the big sheep. But little Clover the lamb loves her soft, fluffy coat! She tries the hay bales, the shade of a big tree and the cool water trough... and she is still so warm. Then Mama comes out of the barn, and Clover has her very own idea. A gentle farm adventure for ages 2-6 about trying something new, with questions to answer, a count-along, moves to copy and a little tune.\nKids see that sheep with lots of wool get a haircut about once a year, in the spring, that the haircut does not hurt and the wool grows back, and that wool is twisted into yarn for warm sweaters.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nAmerican Wool Council (American Sheep Industry Association), questions about wool; Britannica Kids (sheep; wool).",
+  "tags": [
+   "sheep for kids",
+   "lamb for kids",
+   "farm animals for kids",
+   "farm story for kids",
+   "sheep haircut",
+   "where does wool come from",
+   "wool for kids",
+   "animal stories for kids",
+   "trying something new",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep18.jpg",
+  "thumb_text": "SO FLUFFY!",
+  "seconds": 352.2
  }
 ]

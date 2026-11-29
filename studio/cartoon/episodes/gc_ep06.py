@@ -166,10 +166,10 @@ SHOTS = [
       words=[("w:Sip,", "SIP SIP!", .24, .3, 1.0, "sun", (.3, .62), .85)]),
     S("gpark", PARKG, "But where does she keep it all? Let's think!", part=1, q=True, tag="think", pause=.6, pcam=GPL("gpark"),
       fx=[("face", "w:where", "gizmo", "wow")] + IDEA("w:think!"), words=[("w:all?", "WHERE?", .8, .3, .9, "sun", (.5, .67), .85)]),
-    S("paper_gz", BOARD, "Honey bees have two stomachs! One is a honey stomach, just for carrying nectar.", part=1, tag="honey stomach", pcam=PBOARD, props=[b_bee(A.bee)],
+    S("paper_gz", BOARD, "Honey bees have two stomachs! One is a honey stomach, just for carrying nectar.", part=1, tag="honey stomach", pcam=PBOARD, cam2=W(BOARD, .86), pcam2=W(PBOARD, .88), props=[prop("bb", A.bee, 1130, 600, 1.4, p=(960, 600, 1.15))],
       fx=BUZZ("#{p}bb") + [ON("w:honey", "#{p}bb-tummy", "the honey stomach shows inside the bee"), PULSE("w:carrying", "#{p}bb-tummy", 3, 1.12)],
-      words=[("w:two", "TWO STOMACHS!", .5, .14, .85, "sun", (.5, .34), .7)]),
-    S("paper_gz", BOARD, "Where does the bee carry the nectar? In her honey stomach, or in a hat?", part=1, q=True, tag="question 2", pause=3.2, pcam=PBOARD, cam2=(960, 555, 1390), props=[b_bee(A.bee)],
+      words=[("w:two", "TWO STOMACHS!", .3, .32, .7, "sun", (.5, .34), .7)]),
+    S("paper_gz", (960, 560, 1300), "Where does the bee carry the nectar? In her honey stomach, or in a hat?", part=1, q=True, tag="question 2", pause=3.2, pcam=(960, 520, 1400), cam2=(960, 570, 1250), pcam2=(960, 540, 1300), props=[b_bee(A.bee)],      # its own framing: "honey stomach" before it is the same board (render 1: 11.5 s without change)
       fx=BUZZ("#{p}bb") + [("signs", "w:honey", ["STOMACH", "A HAT"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "In her honey stomach! She fills it up, and flies on to the next flower.", part=1, tag="fill up", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_bee()],
       fx=BUZZ("#{p}bb") + [PULSE("w:fills", "#{p}bb-tummy", 3, 1.15), ("to", "w:flies", "#{p}bb", {"x": 160, "duration": 1.6, "ease": "sine.inOut"}, "the bee flies on")], words=[("w:fills", "FILL UP!", .24, .3, 1.0, "sun", (.3, .36), .85)]),
@@ -318,15 +318,15 @@ def _lit(fn, *parts):      # a prop drawn with some of its parts shown (for a th
 # thumbnails (thumb.py): the example in the picture, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "gc_ep06": {"place": "ghive", "cam": (960, 560, 1300), "actors": [],
-                "props": [(_lit(A.comb_big, "honey"), 960, 640, 1.25), (A.bee, 1180, 300, 1.0)],
-                "words": [("SO", 330, 300, 220, ""), ("SWEET", 330, 520, 200, "sun")]},
+                "props": [(_lit(A.comb_big, "honey"), 960, 640, 1.25), (A.bee, 1200, 400, .9)],
+                "words": [("SO", 400, 330, 200, ""), ("SWEET", 400, 540, 190, "sun")]},
     "gc_ep06_short1": {"place": "gmeadow", "cam": (1150, 560, 950), "actors": [],
-                       "props": [(_lit(A.flower, "nectar"), FX_, FY_, 1.0), (A.bee, 1080, 555, .9)],
+                       "props": [(_lit(A.flower, "nectar"), FX_, FY_, 1.0), (A.bee, 1010, 560, .9)],
                        "words": [("SIP SIP!", 540, 1600, 165, "sun")]},
     "gc_ep06_short2": {"place": "paper_gz", "cam": (960, 600, 1300), "actors": [],
                        "props": [(_lit(A.cell, "six"), 960, 620, 1.1)],
                        "words": [("SIX", 540, 1500, 220, ""), ("SIDES", 540, 1730, 220, "sun")]},
     "gc_ep06_short3": {"place": "ghive", "cam": (960, 520, 1300), "actors": [],
-                       "props": [(_lit(A.comb, "honey", "air"), 960, 620, 1.2), (A.bee, 960, 300, 1.0)],
+                       "props": [(_lit(A.comb, "honey", "air"), 960, 640, 1.0), (A.bee, 960, 330, .9)],
                        "words": [("FAN", 540, 1500, 220, ""), ("FAN!", 540, 1730, 220, "sun")]},
 }

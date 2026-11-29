@@ -1,0 +1,22 @@
+  judged: level, silences, tempo, balance, and long loud pure tones only; NOT judged because a voice is speaking: short tones, clashes, clicks (use --episode, or --music-only for a file without speech)
+89.39 s   key heard: {'key': 'C major', 'fit': 0.95}   expected: None   held tones judged: 104   voice-like tones left out: 375
+  beat: {'heard_bpm': np.float64(92.3)}
+  clicks at: []  silences: []
+  level: {'lufs': -16.1, 'range_lu': 2.2, 'true_peak_db': -1.4, 'clipped_samples': 0, 'quietest_second_db': np.float64(-21.7), 'loudest_second_db': np.float64(-13.6)}
+  balance: {'share_a_phone_speaker_plays_above_300hz': 0.55, 'share_below_120hz': 0.16, 'share_above_4khz': 0.05}
+  picture: /home/claude/animated-zoo-media/studio/cartoon/out/gc_ep06/gc_ep06_short1_listen.png
+  judged: level, silences, tempo, balance, and long loud pure tones only; NOT judged because a voice is speaking: short tones, clashes, clicks (use --episode, or --music-only for a file without speech)
+89.34 s   key heard: {'key': 'C major', 'fit': 0.92}   expected: None   held tones judged: 104   voice-like tones left out: 395
+  beat: {'heard_bpm': np.float64(93.8)}
+  clicks at: []  silences: []
+  level: {'lufs': -16.1, 'range_lu': 1.8, 'true_peak_db': -1.4, 'clipped_samples': 0, 'quietest_second_db': np.float64(-21.5), 'loudest_second_db': np.float64(-13.6)}
+  balance: {'share_a_phone_speaker_plays_above_300hz': 0.55, 'share_below_120hz': 0.16, 'share_above_4khz': 0.06}
+  picture: /home/claude/animated-zoo-media/studio/cartoon/out/gc_ep06/gc_ep06_short2_listen.png
+  judged: level, silences, tempo, balance, and long loud pure tones only; NOT judged because a voice is speaking: short tones, clashes, clicks (use --episode, or --music-only for a file without speech)
+89.54 s   key heard: {'key': 'C major', 'fit': 0.88}   expected: None   held tones judged: 95   voice-like tones left out: 337
+  beat: {'heard_bpm': np.float64(63.5)}
+  clicks at: []  silences: []
+  level: {'lufs': -16.0, 'range_lu': 1.9, 'true_peak_db': -1.0, 'clipped_samples': 0, 'quietest_second_db': np.float64(-20.5), 'loudest_second_db': np.float64(-13.5)}
+  balance: {'share_a_phone_speaker_plays_above_300hz': 0.55, 'share_below_120hz': 0.17, 'share_above_4khz': 0.06}
+  picture: /home/claude/animated-zoo-media/studio/cartoon/out/gc_ep06/gc_ep06_short3_listen.png
+DONE

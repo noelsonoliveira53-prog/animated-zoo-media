@@ -1,0 +1,1806 @@
+{
+ "id": "gc_ep06_short3",
+ "total": 89.61512500000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.6,
+  "shots": 17,
+  "visual_changes": 67,
+  "mean_gap": 1.34,
+  "longest_gap": 4.74,
+  "longest_gap_at": 29.9,
+  "over_6s": [],
+  "places": [
+   "ghive",
+   "glab",
+   "ggarden",
+   "gbench",
+   "gpark"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 21.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.27,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "201/201",
+  "sync": {
+   "pauses_checked": 13,
+   "onset_err_mean_ms": 22.3,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "inside the beehive hook: nectar into honey"
+  ],
+  [
+   2.95,
+   "action",
+   "the cells turn golden"
+  ],
+  [
+   3.41,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new place",
+   "Gizmo's lab thin to thick"
+  ],
+  [
+   6.76,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   7.56,
+   "word",
+   "THICK?"
+  ],
+  [
+   8.75,
+   "action",
+   "the bees fan their wings fast"
+  ],
+  [
+   8.75,
+   "new place",
+   "inside the beehive fanning"
+  ],
+  [
+   9.42,
+   "action",
+   "air blows over the cells"
+  ],
+  [
+   9.42,
+   "action",
+   "the air moves"
+  ],
+  [
+   11.58,
+   "word",
+   "FOR HOURS!"
+  ],
+  [
+   12.5,
+   "new place",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   15.38,
+   "sign",
+   "TO DRY IT"
+  ],
+  [
+   15.73,
+   "sign",
+   "TO DANCE"
+  ],
+  [
+   17.85,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.52,
+   "thinking dot",
+   "2"
+  ],
+  [
+   19.19,
+   "thinking dot",
+   "3"
+  ],
+  [
+   19.68,
+   "answer",
+   "TO DRY IT"
+  ],
+  [
+   20.94,
+   "new shot",
+   "the picture board (blueprint) it gets thick"
+  ],
+  [
+   25.63,
+   "action",
+   "the cell fills with thick honey"
+  ],
+  [
+   25.63,
+   "word",
+   "THICK!"
+  ],
+  [
+   26.56,
+   "new place",
+   "inside the beehive honey"
+  ],
+  [
+   27.2,
+   "action",
+   "the cells turn to golden honey"
+  ],
+  [
+   27.2,
+   "word",
+   "HONEY!"
+  ],
+  [
+   28.51,
+   "action",
+   "a part lights up"
+  ],
+  [
+   29.69,
+   "new place",
+   "Gizmo's lab fan hands"
+  ],
+  [
+   29.95,
+   "action",
+   "Gizmo fans his hands"
+  ],
+  [
+   29.95,
+   "word",
+   "FAN FAN!"
+  ],
+  [
+   34.69,
+   "new place",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   38.33,
+   "sign",
+   "WAX LID"
+  ],
+  [
+   38.68,
+   "sign",
+   "A LEAF"
+  ],
+  [
+   40.3,
+   "thinking dot",
+   "1"
+  ],
+  [
+   40.98,
+   "thinking dot",
+   "2"
+  ],
+  [
+   41.65,
+   "thinking dot",
+   "3"
+  ],
+  [
+   42.14,
+   "answer",
+   "WAX LID"
+  ],
+  [
+   43.44,
+   "new shot",
+   "the picture board (blueprint) wax cap"
+  ],
+  [
+   45.47,
+   "action",
+   "a wax cap closes the cell"
+  ],
+  [
+   47.19,
+   "word",
+   "WAX CAP!"
+  ],
+  [
+   48.12,
+   "new place",
+   "inside the beehive for later"
+  ],
+  [
+   49.01,
+   "action",
+   "every cell gets a wax cap"
+  ],
+  [
+   50.26,
+   "word",
+   "FOR LATER!"
+  ],
+  [
+   50.94,
+   "new place",
+   "Gizmo's garden winter"
+  ],
+  [
+   55.2,
+   "action",
+   "snow on the hive's roof"
+  ],
+  [
+   55.2,
+   "word",
+   "WINTER!"
+  ],
+  [
+   56.25,
+   "new place",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   58.71,
+   "sign",
+   "THE BEES"
+  ],
+  [
+   59.06,
+   "sign",
+   "FLOWERS"
+  ],
+  [
+   61.0,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.67,
+   "thinking dot",
+   "2"
+  ],
+  [
+   62.34,
+   "thinking dot",
+   "3"
+  ],
+  [
+   62.83,
+   "answer",
+   "THE BEES"
+  ],
+  [
+   64.06,
+   "new place",
+   "inside the beehive winter food"
+  ],
+  [
+   68.35,
+   "action",
+   "a part lights up"
+  ],
+  [
+   68.35,
+   "word",
+   "YUM!"
+  ],
+  [
+   69.69,
+   "new place",
+   "Gizmo's lab rub tummy"
+  ],
+  [
+   69.77,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   69.77,
+   "word",
+   "RUB RUB!"
+  ],
+  [
+   71.89,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   75.0,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   77.19,
+   "word",
+   "HONEY!"
+  ],
+  [
+   77.76,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.75,
+   "new place",
+   "the sunny park after the rain watch from far"
+  ],
+  [
+   81.06,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   81.64,
+   "word",
+   "FROM FAR AWAY!"
+  ],
+  [
+   83.75,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   86.01,
+   "word",
+   "SO SWEET!"
+  ],
+  [
+   88.4,
+   "action",
+   "a part lights up"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "ghive",
+   "say": "How does runny nectar turn into thick, golden honey?",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.388333333333333,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.25
+    ],
+    [
+     "does",
+     0.25,
+     0.49
+    ],
+    [
+     "runny",
+     0.49,
+     0.79
+    ],
+    [
+     "nectar",
+     0.79,
+     1.17
+    ],
+    [
+     "turn",
+     1.17,
+     1.56
+    ],
+    [
+     "into",
+     1.56,
+     1.75
+    ],
+    [
+     "thick,",
+     1.75,
+     2.29
+    ],
+    [
+     "golden",
+     2.53,
+     2.99
+    ],
+    [
+     "honey?",
+     2.99,
+     3.388
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: nectar into honey",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Nectar is thin and runny. How does it turn into thick honey?",
+   "t0": 4.0625,
+   "t1": 8.75,
+   "v0": 4.348333333333334,
+   "dur": 4.001541666666666,
+   "words": [
+    [
+     "Nectar",
+     0.01,
+     0.53
+    ],
+    [
+     "is",
+     0.53,
+     0.71
+    ],
+    [
+     "thin",
+     0.71,
+     1.24
+    ],
+    [
+     "and",
+     1.24,
+     1.45
+    ],
+    [
+     "runny.",
+     1.45,
+     2.0
+    ],
+    [
+     "How",
+     2.41,
+     2.56
+    ],
+    [
+     "does",
+     2.56,
+     2.71
+    ],
+    [
+     "it",
+     2.71,
+     2.79
+    ],
+    [
+     "turn",
+     2.79,
+     3.04
+    ],
+    [
+     "into",
+     3.04,
+     3.21
+    ],
+    [
+     "thick",
+     3.21,
+     3.55
+    ],
+    [
+     "honey?",
+     3.55,
+     4.0
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "thin to thick",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "The bees fan their wings over the cells, for hours!",
+   "t0": 8.75,
+   "t1": 12.5,
+   "v0": 8.889875,
+   "dur": 3.37625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "bees",
+     0.09,
+     0.53
+    ],
+    [
+     "fan",
+     0.53,
+     0.89
+    ],
+    [
+     "their",
+     0.89,
+     1.02
+    ],
+    [
+     "wings",
+     1.02,
+     1.43
+    ],
+    [
+     "over",
+     1.43,
+     1.59
+    ],
+    [
+     "the",
+     1.59,
+     1.69
+    ],
+    [
+     "cells,",
+     1.69,
+     2.3
+    ],
+    [
+     "for",
+     2.44,
+     2.69
+    ],
+    [
+     "hours!",
+     2.69,
+     3.376
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fanning",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Why do the bees fan their wings? To dry the nectar, or to dance?",
+   "t0": 12.5,
+   "t1": 20.9375,
+   "v0": 12.806125,
+   "dur": 4.552875,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.23
+    ],
+    [
+     "do",
+     0.23,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.43
+    ],
+    [
+     "bees",
+     0.43,
+     0.89
+    ],
+    [
+     "fan",
+     0.89,
+     1.24
+    ],
+    [
+     "their",
+     1.24,
+     1.37
+    ],
+    [
+     "wings?",
+     1.37,
+     2.03
+    ],
+    [
+     "To",
+     2.44,
+     2.57
+    ],
+    [
+     "dry",
+     2.57,
+     2.9
+    ],
+    [
+     "the",
+     2.9,
+     3.01
+    ],
+    [
+     "nectar,",
+     3.01,
+     3.63
+    ],
+    [
+     "or",
+     3.63,
+     3.78
+    ],
+    [
+     "to",
+     3.78,
+     3.88
+    ],
+    [
+     "dance?",
+     3.88,
+     4.55
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "To dry it! The air takes away some of the water, and the nectar gets thick.",
+   "t0": 20.9375,
+   "t1": 26.5625,
+   "v0": 21.099000000000004,
+   "dur": 4.978041666666667,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.1
+    ],
+    [
+     "dry",
+     0.1,
+     0.57
+    ],
+    [
+     "it!",
+     0.57,
+     0.82
+    ],
+    [
+     "The",
+     1.29,
+     1.51
+    ],
+    [
+     "air",
+     1.51,
+     1.8
+    ],
+    [
+     "takes",
+     1.8,
+     2.12
+    ],
+    [
+     "away",
+     2.12,
+     2.47
+    ],
+    [
+     "some",
+     2.47,
+     2.68
+    ],
+    [
+     "of",
+     2.68,
+     2.77
+    ],
+    [
+     "the",
+     2.77,
+     2.83
+    ],
+    [
+     "water,",
+     2.83,
+     3.47
+    ],
+    [
+     "and",
+     3.47,
+     3.68
+    ],
+    [
+     "the",
+     3.68,
+     3.75
+    ],
+    [
+     "nectar",
+     3.75,
+     4.17
+    ],
+    [
+     "gets",
+     4.17,
+     4.53
+    ],
+    [
+     "thick.",
+     4.53,
+     4.978
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "it gets thick",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "Now it is honey! Sticky, golden honey.",
+   "t0": 26.5625,
+   "t1": 29.6875,
+   "v0": 26.617041666666672,
+   "dur": 2.787333333333333,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.37
+    ],
+    [
+     "it",
+     0.37,
+     0.43
+    ],
+    [
+     "is",
+     0.43,
+     0.58
+    ],
+    [
+     "honey!",
+     0.58,
+     1.07
+    ],
+    [
+     "Sticky,",
+     1.36,
+     1.89
+    ],
+    [
+     "golden",
+     1.89,
+     2.39
+    ],
+    [
+     "honey.",
+     2.39,
+     2.787
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "honey",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Fan your hands fast, like busy bee wings!",
+   "t0": 29.6875,
+   "t1": 34.6875,
+   "v0": 29.944375000000008,
+   "dur": 2.9963333333333333,
+   "words": [
+    [
+     "Fan",
+     0.01,
+     0.33
+    ],
+    [
+     "your",
+     0.33,
+     0.45
+    ],
+    [
+     "hands",
+     0.45,
+     0.85
+    ],
+    [
+     "fast,",
+     0.85,
+     1.58
+    ],
+    [
+     "like",
+     1.58,
+     1.78
+    ],
+    [
+     "busy",
+     1.78,
+     2.14
+    ],
+    [
+     "bee",
+     2.14,
+     2.36
+    ],
+    [
+     "wings!",
+     2.36,
+     2.996
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "fan hands",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What do the bees put on top of a full cell? A wax lid, or a leaf?",
+   "t0": 34.6875,
+   "t1": 43.4375,
+   "v0": 34.88070833333334,
+   "dur": 4.934875,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.33
+    ],
+    [
+     "bees",
+     0.33,
+     0.74
+    ],
+    [
+     "put",
+     0.74,
+     0.92
+    ],
+    [
+     "on",
+     0.92,
+     1.08
+    ],
+    [
+     "top",
+     1.08,
+     1.41
+    ],
+    [
+     "of",
+     1.41,
+     1.51
+    ],
+    [
+     "a",
+     1.51,
+     1.54
+    ],
+    [
+     "full",
+     1.54,
+     1.91
+    ],
+    [
+     "cell?",
+     1.91,
+     2.44
+    ],
+    [
+     "A",
+     2.89,
+     2.95
+    ],
+    [
+     "wax",
+     2.95,
+     3.45
+    ],
+    [
+     "lid,",
+     3.45,
+     3.92
+    ],
+    [
+     "or",
+     3.92,
+     4.26
+    ],
+    [
+     "a",
+     4.26,
+     4.31
+    ],
+    [
+     "leaf?",
+     4.31,
+     4.93
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A wax lid! The bees seal each cell with a wax cap.",
+   "t0": 43.4375,
+   "t1": 48.125,
+   "v0": 43.55558333333334,
+   "dur": 4.110166666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "wax",
+     0.06,
+     0.53
+    ],
+    [
+     "lid!",
+     0.53,
+     1.0
+    ],
+    [
+     "The",
+     1.42,
+     1.5
+    ],
+    [
+     "bees",
+     1.5,
+     1.91
+    ],
+    [
+     "seal",
+     1.91,
+     2.4
+    ],
+    [
+     "each",
+     2.4,
+     2.6
+    ],
+    [
+     "cell",
+     2.6,
+     2.99
+    ],
+    [
+     "with",
+     2.99,
+     3.14
+    ],
+    [
+     "a",
+     3.14,
+     3.17
+    ],
+    [
+     "wax",
+     3.17,
+     3.63
+    ],
+    [
+     "cap.",
+     3.63,
+     4.11
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "wax cap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "The honey stays safe inside, for later.",
+   "t0": 48.125,
+   "t1": 50.9375,
+   "v0": 48.20575,
+   "dur": 2.53575,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "honey",
+     0.11,
+     0.46
+    ],
+    [
+     "stays",
+     0.46,
+     0.8
+    ],
+    [
+     "safe",
+     0.8,
+     1.15
+    ],
+    [
+     "inside,",
+     1.15,
+     1.92
+    ],
+    [
+     "for",
+     1.92,
+     2.05
+    ],
+    [
+     "later.",
+     2.05,
+     2.536
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "for later",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ggarden",
+   "say": "Why do bees save their honey? It is their food, for the cold winter!",
+   "t0": 50.9375,
+   "t1": 56.25,
+   "v0": 51.2815,
+   "dur": 4.558375,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.23
+    ],
+    [
+     "do",
+     0.23,
+     0.43
+    ],
+    [
+     "bees",
+     0.43,
+     0.76
+    ],
+    [
+     "save",
+     0.76,
+     1.13
+    ],
+    [
+     "their",
+     1.13,
+     1.29
+    ],
+    [
+     "honey?",
+     1.29,
+     1.72
+    ],
+    [
+     "It",
+     2.19,
+     2.3
+    ],
+    [
+     "is",
+     2.3,
+     2.46
+    ],
+    [
+     "their",
+     2.46,
+     2.62
+    ],
+    [
+     "food,",
+     2.62,
+     3.21
+    ],
+    [
+     "for",
+     3.21,
+     3.37
+    ],
+    [
+     "the",
+     3.37,
+     3.46
+    ],
+    [
+     "cold",
+     3.46,
+     3.92
+    ],
+    [
+     "winter!",
+     3.92,
+     4.558
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "winter",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Who eats the honey in the winter? The bees, or the flowers?",
+   "t0": 56.25,
+   "t1": 64.0625,
+   "v0": 56.379875,
+   "dur": 4.131208333333333,
+   "words": [
+    [
+     "Who",
+     0.0,
+     0.14
+    ],
+    [
+     "eats",
+     0.14,
+     0.44
+    ],
+    [
+     "the",
+     0.44,
+     0.54
+    ],
+    [
+     "honey",
+     0.54,
+     0.93
+    ],
+    [
+     "in",
+     0.93,
+     1.09
+    ],
+    [
+     "the",
+     1.09,
+     1.15
+    ],
+    [
+     "winter?",
+     1.15,
+     1.8
+    ],
+    [
+     "The",
+     2.22,
+     2.33
+    ],
+    [
+     "bees,",
+     2.33,
+     3.01
+    ],
+    [
+     "or",
+     3.01,
+     3.15
+    ],
+    [
+     "the",
+     3.15,
+     3.23
+    ],
+    [
+     "flowers?",
+     3.23,
+     4.13
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "The bees! In winter there are not many flowers, so the bees eat their honey.",
+   "t0": 64.0625,
+   "t1": 69.6875,
+   "v0": 64.25108333333334,
+   "dur": 4.956708333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "bees!",
+     0.11,
+     0.9
+    ],
+    [
+     "In",
+     1.34,
+     1.44
+    ],
+    [
+     "winter",
+     1.44,
+     1.85
+    ],
+    [
+     "there",
+     1.85,
+     1.98
+    ],
+    [
+     "are",
+     1.98,
+     2.07
+    ],
+    [
+     "not",
+     2.07,
+     2.3
+    ],
+    [
+     "many",
+     2.3,
+     2.49
+    ],
+    [
+     "flowers,",
+     2.49,
+     3.3
+    ],
+    [
+     "so",
+     3.3,
+     3.48
+    ],
+    [
+     "the",
+     3.48,
+     3.56
+    ],
+    [
+     "bees",
+     3.56,
+     4.1
+    ],
+    [
+     "eat",
+     4.1,
+     4.35
+    ],
+    [
+     "their",
+     4.35,
+     4.56
+    ],
+    [
+     "honey.",
+     4.56,
+     4.957
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "winter food",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Rub your tummy, like a bee with a full honey stomach!",
+   "t0": 69.6875,
+   "t1": 75.0,
+   "v0": 69.74779166666669,
+   "dur": 3.5615833333333335,
+   "words": [
+    [
+     "Rub",
+     0.02,
+     0.32
+    ],
+    [
+     "your",
+     0.32,
+     0.46
+    ],
+    [
+     "tummy,",
+     0.46,
+     1.0
+    ],
+    [
+     "like",
+     1.3,
+     1.51
+    ],
+    [
+     "a",
+     1.51,
+     1.56
+    ],
+    [
+     "bee",
+     1.56,
+     1.93
+    ],
+    [
+     "with",
+     1.93,
+     2.11
+    ],
+    [
+     "a",
+     2.11,
+     2.14
+    ],
+    [
+     "full",
+     2.14,
+     2.54
+    ],
+    [
+     "honey",
+     2.54,
+     2.91
+    ],
+    [
+     "stomach!",
+     2.91,
+     3.56
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "rub tummy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Bees make honey from nectar!",
+   "t0": 75.0,
+   "t1": 78.75,
+   "v0": 75.24937500000003,
+   "dur": 3.08325,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.64
+    ],
+    [
+     "me.",
+     0.64,
+     0.94
+    ],
+    [
+     "Bees",
+     1.27,
+     1.71
+    ],
+    [
+     "make",
+     1.71,
+     1.94
+    ],
+    [
+     "honey",
+     1.94,
+     2.26
+    ],
+    [
+     "from",
+     2.26,
+     2.51
+    ],
+    [
+     "nectar!",
+     2.51,
+     3.08
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "When you see a bee on a flower, watch from far away, and let her work!",
+   "t0": 78.75,
+   "t1": 83.75,
+   "v0": 78.87262500000004,
+   "dur": 4.610333333333333,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.13
+    ],
+    [
+     "you",
+     0.13,
+     0.23
+    ],
+    [
+     "see",
+     0.23,
+     0.49
+    ],
+    [
+     "a",
+     0.49,
+     0.54
+    ],
+    [
+     "bee",
+     0.54,
+     0.89
+    ],
+    [
+     "on",
+     0.89,
+     1.0
+    ],
+    [
+     "a",
+     1.0,
+     1.03
+    ],
+    [
+     "flower,",
+     1.03,
+     1.76
+    ],
+    [
+     "watch",
+     2.19,
+     2.59
+    ],
+    [
+     "from",
+     2.59,
+     2.77
+    ],
+    [
+     "far",
+     2.77,
+     3.21
+    ],
+    [
+     "away,",
+     3.21,
+     3.75
+    ],
+    [
+     "and",
+     3.75,
+     3.87
+    ],
+    [
+     "let",
+     3.87,
+     4.02
+    ],
+    [
+     "her",
+     4.02,
+     4.1
+    ],
+    [
+     "work!",
+     4.1,
+     4.61
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "watch from far",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Flowers, nectar, and lots of fanning. That is how bees make honey!",
+   "t0": 83.75,
+   "t1": 89.21512500000004,
+   "v0": 84.02295833333338,
+   "dur": 4.772166666666666,
+   "words": [
+    [
+     "Flowers,",
+     0.01,
+     0.81
+    ],
+    [
+     "nectar,",
+     0.81,
+     1.43
+    ],
+    [
+     "and",
+     1.43,
+     1.54
+    ],
+    [
+     "lots",
+     1.54,
+     1.92
+    ],
+    [
+     "of",
+     1.92,
+     1.99
+    ],
+    [
+     "fanning.",
+     1.99,
+     2.65
+    ],
+    [
+     "That",
+     3.13,
+     3.3
+    ],
+    [
+     "is",
+     3.3,
+     3.43
+    ],
+    [
+     "how",
+     3.43,
+     3.62
+    ],
+    [
+     "bees",
+     3.62,
+     4.12
+    ],
+    [
+     "make",
+     4.12,
+     4.38
+    ],
+    [
+     "honey!",
+     4.38,
+     4.77
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

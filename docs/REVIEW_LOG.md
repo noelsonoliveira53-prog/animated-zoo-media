@@ -283,3 +283,6 @@
 | 2026-11-29 | cartoon/zc_ep18_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-11-29 | cartoon/zc_ep18_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-11-29 | cartoon/zc_ep18_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-11-29 | cartoon/zc_ep19_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-11-29 | cartoon/zc_ep19_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-11-29 | cartoon/zc_ep19_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

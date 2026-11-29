@@ -3912,15 +3912,34 @@
  },
  {
   "file": "cartoon/za_ep19.mp4",
-  "title": "Hazel and the Crunchy Leaf Bed",
+  "title": "Where Does Hazel Sleep in the Day?",
   "date": "2026-11-30",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
-  "note": "Claimed Nov 28 2026 7:27 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfYcad78M98mynD5yqm): Night forest week story 2 (Hazel the hedgehog).",
-  "theme_title": "Hazel and the Crunchy Leaf Bed"
+  "note": "Claimed and built Nov 28 2026 by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfYcad78M98mynD5yqm): Night forest week story 2 (Hazel the hedgehog). Facts read at the source Nov 28 (Live Science, National Geographic, Wildlife Online, San Diego Zoo Wildlife Alliance, Woodland Trust; quotes in the episode docstring), plan check passing, listen.py --episode clean inside the tunes, stills of every shot in two full rounds plus middle stills and the changed shots again (rounds 3-7), rendered twice in 4K (render 1 failed the pace check at 3:59.8-4:08.0 in the tune shot: a real camera push added), AV1 4K 346.6 s (316.2 s own content + the main intro at both ends) with the like-and-subscribe goodbye; pace 0 stretches over 8 s, watermark and corner sheet, bookends, frames of the finished render looked at (middle and end of every shot, every answer reveal 1.1 s and 0.3 s before the cut, the rhyme and both tune shots), listen.py on the file (measures, does not hear), thumbnail looked at full size and at 168x94, review.py PASS. New: six morning places, Hazel curled up into a ball (prop) and her new nest. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep19.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it.",
+  "theme_title": "Hazel and the Crunchy Leaf Bed",
+  "description": "Where does Hazel sleep in the day? The sky is turning pink, and sleepy Hazel the hedgehog needs a new bed, right now! Milo helps her look. The top of the hill is too windy, the spot by the brook is too wet, and the meadow is too bright... Then Hazel has her very own idea. A gentle morning adventure for ages 2-6 about making something yourself, with questions to answer, a count-along, moves to copy and a little tune.\nKids see that hedgehogs sleep in the day and wake up at night, that hedgehogs make nests of dry leaves and grass, often under a bush or in a hedge, and that a hedgehog can curl up into a round ball.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nLive Science (Hedgehog Facts); National Geographic (Hedgehog); Wildlife Online (European Hedgehog Nests); San Diego Zoo Wildlife Alliance (Hedgehog); Woodland Trust (Hedgehog).",
+  "tags": [
+   "hedgehog for kids",
+   "hedgehog cartoon",
+   "hedgehog nest",
+   "where do hedgehogs sleep",
+   "nocturnal animals for kids",
+   "forest animals for kids",
+   "animal stories for kids",
+   "bedtime story for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep19.jpg",
+  "thumb_text": "COSY!",
+  "seconds": 346.6
  }
 ]

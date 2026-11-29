@@ -1,0 +1,149 @@
+{
+ "length": 346.6,
+ "shots": 57,
+ "visual_changes": 524,
+ "mean_gap": 0.66,
+ "longest_gap": 5.16,
+ "longest_gap_at": 320.3,
+ "over_6s": [],
+ "places": [
+  "dawnfield",
+  "intro_gate",
+  "intro_logo",
+  "windyhill",
+  "brookside",
+  "sunnymeadow",
+  "oakpatch",
+  "bramble"
+ ],
+ "picture_boards": [
+  "paper",
+  "paper_blue",
+  "paper_pink"
+ ],
+ "questions": 17,
+ "longest_without_question": 50.0,
+ "first_words_at": 0.42,
+ "shot_mean": 6.08,
+ "main_intro": {
+  "at": [
+   7.2,
+   330.6
+  ],
+  "seconds": 30.4
+ },
+ "beats": {
+  "hook": 1,
+  "song": 8,
+  "goal": 5,
+  "fact": 7,
+  "obstacle1": 4,
+  "obstacle2": 5,
+  "obstacle3": 4,
+  "low": 3,
+  "solution": 10,
+  "ending": 8
+ },
+ "fails": [],
+ "words_placed": "649/649",
+ "sync": {
+  "pauses_checked": 58,
+  "onset_err_mean_ms": 24.8,
+  "onset_err_max_ms": 60.0,
+  "suspect_words": [],
+  "cuts": 56,
+  "cuts_on_the_half_beat": 56,
+  "songs_entering_on_a_beat": "8/8",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.36, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (1ms)
+[initSession:screenshot] page.goto complete (317ms)
+[Browser:WARN] GSAP target #s3c1,#s3c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s4c1,#s4c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s10c1,#s10c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s11c1,#s11c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_milo-fl not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_milo-fl not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_milo-bl not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_milo-bl not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_milo-fl2 not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_milo-fl2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_milo-bl2 not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_milo-bl2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s21c1,#s21c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s22c1,#s22c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s22_hazel-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s22_hazel-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s22_hazel-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s22_hazel-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s23c1,#s23c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s24c1,#s24c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s25c1,#s25c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_milo-fl not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_milo-fl not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_milo-bl not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_milo-bl not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_milo-fl2 not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_milo-fl2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_milo-bl2 not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_milo-bl2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s26c1,#s26c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s27c1,#s27c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s28c1,#s28c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s29c1,#s29c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s30c1,#s30c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s34c1,#s34c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s35c1,#s35c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s36c1,#s36c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s37c1,#s37c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s38c1,#s38c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s39c1,#s39c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s40c1,#s40c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s41c1,#s41c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s42c1,#s42c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s43c1,#s43c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s44c1,#s44c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s45c1,#s45c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s46c1,#s46c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s47c1,#s47c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s48c1,#s48c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s49c1,#s49c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s50c1,#s50c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s51c1,#s51c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s52c1,#s52c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s55c1,#s55c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s56c1,#s56c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] GSAP proxy flush complete (2186ms)
+[initSession:screenshot] pollHfReady complete (2235ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (2253ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2253ms)
+[initSession:screenshot] media + fonts + tailwind ready (2260ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (2320ms)
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[Browser:WARN] GSAP target  not found. https://gsap.com
+
+  This project pins hyperframes@0.8.231 (latest 0.9.104).
+  Bump it: npx hyperframes@latest upgrade --project
+
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/za_ep19/za_ep19.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/za_ep19/za_ep19.mp4 346.6 s
+EXIT 0

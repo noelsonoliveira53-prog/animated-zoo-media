@@ -277,3 +277,4 @@
 | 2026-11-29 | cartoon/zc_ep19_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-11-29 | cartoon/za_ep17.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | Hold every board prop's top below 0.35 of the view so it never reaches the answer-sign row |
 | 2026-11-29 | cartoon/za_ep18.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-11-29 | cartoon/za_ep19.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |

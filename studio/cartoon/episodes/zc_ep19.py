@@ -91,7 +91,7 @@ def SCRAPE(at, k, name="ar"): return ("to", at, f"#{{p}}{name}-a{k}", {"opacity"
 
 
 # ------------------------------------------------------------------ props and cameras
-GRASS = lambda: prop("sg", A12.seagrass_front, 1500, 880, 1.0, p=(1420, 880, 1.0))
+GRASS = lambda: prop("sg", A12.seagrass_front, 1500, 880, 1.0, p=(1580, 880, 1.0))
 MB = C("meadow", "tur", "all", 1400, 160, -40); MBP = WV("meadow", ["tur"], floor=.72, top=.46, pad=.3)
 MH = C("meadow", "tur", "head", 820, 20, 30); MHP = V("meadow", "tur", "head", 1300, -60, 60)
 KB = C("kelp", "tur", "all", 1300, 80, -60); KBP = WV("kelp", ["tur"], floor=.7, top=.46, pad=.3)
@@ -165,7 +165,7 @@ SHOTS = [
     S("paper", (960, 580, 1700), "No teeth at all! Sea turtles have no teeth. Tula has a hard beak.", part=2, tag="board: no teeth, a beak", pcam=(960, 660, 1900), cam2=(960, 600, 1600),
       props=[BEAK()], fx=[PULSE("w:beak.", "#{p}bk", 1.04, 2)], words=[("w:beak.", "BEAK!", .78, .2, 1.1, "sun", (.72, .28), .9)]),
     S("paper_blue", (1080, 600, 1250), "Look at the edge of her beak. It is zigzag, like a saw!", part=2, tag="board: zigzag edge", pcam=(1040, 660, 1500), cam2=(1100, 600, 1150),
-      props=[BEAK()], fx=[PULSE("w:edge", "#{p}bk-zig", 1.08, 2), PULSE("w:zigzag,", "#{p}bk-zig", 1.08, 2)], words=[("w:zigzag,", "ZIGZAG!", .3, .2, 1.0, "sun", (.5, .28), .85)]),
+      props=[BEAK()], fx=[PULSE("w:edge", "#{p}bk-zig", 1.08, 2), PULSE("w:zigzag,", "#{p}bk-zig", 1.08, 2)], words=[("w:zigzag,", "ZIGZAG!", .84, .62, .85, "sun", (.5, .28), .85)]),
     S("zoo", say="Draw a zigzag in the air with your finger. Zig, zag, zig, zag!", part=2, q=True, tag="draw a zigzag", pause=2.4, fx=[("hop", "w:Zig,", "milo"), ("hop", "w:zag!", "milo")],
       words=[("w:Zig,", "ZIG ZAG!", .82, .3, .95, "sun", (.5, .33), .8)], **MILO("zoo", 940)),
     S("paper", (1100, 620, 1150), "Let's count the bumps on her beak. One, two, three!", part=2, q=True, tag="board: count bumps", pcam=(1060, 680, 1400), cam2=(1100, 620, 1100),
@@ -281,9 +281,9 @@ SHORTS = [
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "zc_ep19": {"place": "meadow", "cam": (1120, 620, 1300), "actors": [("turtle", 960, 760, 1.3, False, 'gsap.set("#P-jaw",{opacity:1});')],
-                "props": [(A12.seagrass_front, 1560, 900, 1.1)], "words": [("GREEN LUNCH!", 960, 150, 150, "sun")]},
-    "zc_ep19_short1": {"place": "meadow", "cam": (1080, 620, 1500), "actors": [("turtle", 960, 760, 1.3, False, 'gsap.set("#P-jaw",{opacity:1});')],
-                       "props": [(A12.seagrass_front, 1400, 900, 1.0)], "words": [("YUM!", 540, 1560, 230, "sun")]},
+                "props": [(A12.seagrass_front, 1700, 900, 1.0)], "words": [("GREEN LUNCH!", 960, 150, 150, "sun")]},
+    "zc_ep19_short1": {"place": "meadow", "cam": (1080, 620, 1500), "actors": [("turtle", 860, 760, 1.3, False, 'gsap.set("#P-jaw",{opacity:1});')],
+                       "props": [(A12.seagrass_front, 1520, 900, .8)], "words": [("YUM!", 540, 1560, 230, "sun")]},
     "zc_ep19_short2": {"place": "paper_blue", "cam": (1060, 580, 1500), "props": [(A.beak_close, 960, 560, 1.1)], "words": [("ZIGZAG!", 540, 1600, 210, "sun")]},
     "zc_ep19_short3": {"place": "ocean", "cam": (1240, 560, 1500), "actors": [("leatherback", 1000, 800, 1.2, False, "")],
                        "props": [(A.jelly, 1500, 420, 1.0)], "words": [("JELLY!", 540, 1600, 230, "sun")]},

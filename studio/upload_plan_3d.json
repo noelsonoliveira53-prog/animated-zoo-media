@@ -3948,11 +3948,30 @@
   "date": "2026-12-01",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
-  "note": "Claimed Nov 29 2026 by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfVynjtjCHaL2n9bq19): Ocean week, Tula the sea turtle. In production.",
-  "theme_title": "What Do Sea Turtles Eat?"
+  "note": "Claimed and built Nov 29 2026 by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfVynjtjCHaL2n9bq19): Ocean week, Tula the green sea turtle. Facts read at the source today (Sea Turtle Conservancy, NOAA Fisheries, Olive Ridley Project, SEE Turtles, PBS Nature; quotes in the episode docstring); plan check passing; listen.py --episode clean inside the tunes (measures, does not hear); stills of every shot in 16:9 and 9:16 plus fixes (3 rounds); frames of the finished files looked at (every answer reveal); 4K, pace, watermark and corner sheet, bookends (lesson), listen.py on the files; thumbnails looked at; review.py PASS. New art the owner has not seen: a leatherback and a hawksbill drawn on Tula's rig, the algae rock, the beak close-up with its zigzag edge, a jellyfish, tube sponges, three lunch plates. fix_pron now says Tula as TOO-luh (the voice had read it chuh-LA) and algae with a soft g. Run note docs/cartoon/runs/zc_ep19.md. NOT uploaded: the daily run schedules it.",
+  "theme_title": "What Do Sea Turtles Eat?",
+  "description": "What do sea turtles eat? Find Tula the green sea turtle's three lunch secrets with Milo the bluebird! A gentle animal lesson for ages 2-6 with questions to answer, things to count, moves to copy and a quiz at the end.\nKids learn that green sea turtles eat seagrass and algae and are plant eaters when they grow up; that sea turtles have no teeth, but a hard beak with a zigzag edge, like a saw, that tears seagrass and scrapes algae off rocks; and that different sea turtles eat different food: leatherbacks eat mostly jellyfish, and hawksbills eat mostly sponges with their narrow, pointy beaks.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSea Turtle Conservancy (green turtle); NOAA Fisheries (green turtle); Olive Ridley Project (what do sea turtles eat); SEE Turtles (sea turtle diet); PBS Nature (sea turtle fact sheet).",
+  "tags": [
+   "what do sea turtles eat",
+   "sea turtle facts for kids",
+   "green sea turtle",
+   "sea turtle",
+   "seagrass",
+   "leatherback turtle",
+   "hawksbill turtle",
+   "ocean animals for kids",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep19.jpg",
+  "thumb_text": "GREEN LUNCH!",
+  "seconds": 361.5
  }
 ]

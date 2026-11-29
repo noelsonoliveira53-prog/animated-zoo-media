@@ -298,8 +298,8 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep20": {"place": "leafwood", "cam": (960, 760, 1100), "props": [(A19.hogball, 960, 960, 1.6)], "words": [("SO POINTY!", 960, 150, 150, "sun")]},
-    "zc_ep20_short1": {"place": "paper_pink", "cam": (960, 640, 1300), "props": [(A.spine_big, 960, 600, .85), (A.straw, 960, 820, .7)], "words": [("HOLLOW!", 540, 1600, 210, "sun")]},
-    "zc_ep20_short2": {"place": "logglade", "cam": (900, 760, 1000), "props": [(A19.hogball, 900, 960, 1.5)], "words": [("TUCK!", 540, 1600, 230, "sun")]},
-    "zc_ep20_short3": {"place": "dusk_wood", "cam": (1280, 820, 900), "actors": [("hoglet", 1280, 950, 1.0, False, "")], "words": [("HOGLETS!", 540, 1600, 200, "sun")]},
+    "zc_ep20": {"place": "leafwood", "cam": (1000, 720, 1300), "props": [(A19.hogball, 960, 960, 1.4)], "words": [("SO POINTY!", 960, 150, 150, "sun")]},
+    "zc_ep20_short1": {"place": "paper_pink", "cam": (960, 640, 1300), "props": [(A.spine_big, 960, 560, .55), (A.straw, 960, 760, .5)], "words": [("HOLLOW!", 540, 1600, 210, "sun")]},
+    "zc_ep20_short2": {"place": "logglade", "cam": (900, 740, 1400), "props": [(A19.hogball, 900, 960, 1.5)], "words": [("TUCK!", 540, 1600, 230, "sun")]},
+    "zc_ep20_short3": {"place": "dusk_wood", "cam": (1280, 760, 1500), "actors": [("hoglet", 1280, 950, 1.0, False, "")], "words": [("HOGLETS!", 540, 1600, 200, "sun")]},
 }

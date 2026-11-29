@@ -1,0 +1,1611 @@
+{
+ "id": "zc_ep20_short3",
+ "total": 86.64708333333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25
+ ],
+ "plan": {
+  "length": 86.6,
+  "shots": 16,
+  "visual_changes": 78,
+  "mean_gap": 1.11,
+  "longest_gap": 5.83,
+  "longest_gap_at": 45.4,
+  "over_6s": [],
+  "places": [
+   "dusk_wood",
+   "zoo_eve",
+   "zoo",
+   "logglade"
+  ],
+  "picture_boards": [
+   "paper_pink",
+   "paper_blue",
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 16.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.42,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "155/155",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 25.0,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the edge of the wood at dusk hook: babies?"
+  ],
+  [
+   0.56,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   1.75,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   2.15,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   2.85,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new shot",
+   "the edge of the wood at dusk secret 3"
+  ],
+  [
+   3.52,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   4.79,
+   "word",
+   "3"
+  ],
+  [
+   5.85,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   7.01,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   8.2,
+   "word",
+   "?"
+  ],
+  [
+   8.44,
+   "new shot",
+   "the edge of the wood at dusk hoglets"
+  ],
+  [
+   10.18,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   10.18,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   10.18,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   10.18,
+   "word",
+   "HOGLETS!"
+  ],
+  [
+   12.5,
+   "new place",
+   "the picture board (pink) question 3a"
+  ],
+  [
+   15.43,
+   "sign",
+   "ON TOP"
+  ],
+  [
+   15.78,
+   "sign",
+   "UNDER"
+  ],
+  [
+   17.64,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.31,
+   "thinking dot",
+   "2"
+  ],
+  [
+   18.98,
+   "thinking dot",
+   "3"
+  ],
+  [
+   19.47,
+   "answer",
+   "UNDER"
+  ],
+  [
+   20.62,
+   "new shot",
+   "the picture board (pink) board: hidden under the skin"
+  ],
+  [
+   24.87,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.87,
+   "word",
+   "HIDDEN!"
+  ],
+  [
+   26.56,
+   "new place",
+   "the zoo at sunset hide and pop your hands"
+  ],
+  [
+   26.84,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.23,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.23,
+   "word",
+   "POP!"
+  ],
+  [
+   35.0,
+   "new place",
+   "the picture board (blue) board: white spines"
+  ],
+  [
+   38.43,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.43,
+   "word",
+   "WHITE!"
+  ],
+  [
+   39.38,
+   "new place",
+   "the edge of the wood at dusk count hoglets"
+  ],
+  [
+   39.96,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   39.96,
+   "word",
+   "3"
+  ],
+  [
+   43.74,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   43.74,
+   "word",
+   "1"
+  ],
+  [
+   44.05,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   44.05,
+   "word",
+   "2"
+  ],
+  [
+   45.31,
+   "new place",
+   "the zoo gate wiggle like a hoglet"
+  ],
+  [
+   45.42,
+   "action",
+   "milo hops"
+  ],
+  [
+   45.42,
+   "action",
+   "milo hops"
+  ],
+  [
+   45.42,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   51.25,
+   "new place",
+   "the picture board question 3c"
+  ],
+  [
+   53.71,
+   "sign",
+   "YES"
+  ],
+  [
+   54.06,
+   "sign",
+   "NO"
+  ],
+  [
+   55.18,
+   "thinking dot",
+   "1"
+  ],
+  [
+   55.85,
+   "thinking dot",
+   "2"
+  ],
+  [
+   56.52,
+   "thinking dot",
+   "3"
+  ],
+  [
+   57.01,
+   "answer",
+   "YES"
+  ],
+  [
+   58.12,
+   "new shot",
+   "the picture board board: old out, new in"
+  ],
+  [
+   59.93,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.59,
+   "word",
+   "NEW ONES!"
+  ],
+  [
+   60.94,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.94,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   63.12,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   63.12,
+   "new place",
+   "the clearing with the big log no shooting"
+  ],
+  [
+   65.79,
+   "action",
+   "hazel nods"
+  ],
+  [
+   65.79,
+   "word",
+   "NO!"
+  ],
+  [
+   68.12,
+   "new place",
+   "the zoo at sunset shake your head"
+  ],
+  [
+   68.47,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.02,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.02,
+   "word",
+   "NO, NO!"
+  ],
+  [
+   73.44,
+   "new place",
+   "the edge of the wood at dusk say it: hoglets"
+  ],
+  [
+   73.69,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.81,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   76.88,
+   "new place",
+   "the picture board (blue) question 3b"
+  ],
+  [
+   79.46,
+   "sign",
+   "WHITE"
+  ],
+  [
+   79.81,
+   "sign",
+   "BLUE"
+  ],
+  [
+   81.15,
+   "thinking dot",
+   "1"
+  ],
+  [
+   81.82,
+   "thinking dot",
+   "2"
+  ],
+  [
+   82.5,
+   "thinking dot",
+   "3"
+  ],
+  [
+   82.98,
+   "answer",
+   "WHITE"
+  ],
+  [
+   84.06,
+   "new place",
+   "the edge of the wood at dusk you remembered"
+  ],
+  [
+   84.41,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   84.41,
+   "action",
+   "a hoglet wiggles"
+  ],
+  [
+   84.41,
+   "word",
+   "WHITE!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "dusk_wood",
+   "say": "Are baby hedgehogs born with spikes?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.4323333333333332,
+   "words": [
+    [
+     "Are",
+     0.0,
+     0.14
+    ],
+    [
+     "baby",
+     0.14,
+     0.57
+    ],
+    [
+     "hedgehogs",
+     0.57,
+     1.33
+    ],
+    [
+     "born",
+     1.33,
+     1.59
+    ],
+    [
+     "with",
+     1.59,
+     1.73
+    ],
+    [
+     "spikes?",
+     1.73,
+     2.43
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: babies?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Spiky secret number three! Are baby hedgehogs born with spines?",
+   "t0": 3.125,
+   "t1": 8.4375,
+   "v0": 3.392333333333333,
+   "dur": 4.811125,
+   "words": [
+    [
+     "Spiky",
+     0.01,
+     0.59
+    ],
+    [
+     "secret",
+     0.59,
+     1.13
+    ],
+    [
+     "number",
+     1.13,
+     1.4
+    ],
+    [
+     "three!",
+     1.4,
+     1.94
+    ],
+    [
+     "Are",
+     2.35,
+     2.46
+    ],
+    [
+     "baby",
+     2.46,
+     2.89
+    ],
+    [
+     "hedgehogs",
+     2.89,
+     3.62
+    ],
+    [
+     "born",
+     3.62,
+     3.88
+    ],
+    [
+     "with",
+     3.88,
+     4.02
+    ],
+    [
+     "spines?",
+     4.02,
+     4.81
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Baby hedgehogs are called hoglets. Hoglets!",
+   "t0": 8.4375,
+   "t1": 12.5,
+   "v0": 8.743458333333333,
+   "dur": 3.4105,
+   "words": [
+    [
+     "Baby",
+     0.05,
+     0.41
+    ],
+    [
+     "hedgehogs",
+     0.41,
+     1.1
+    ],
+    [
+     "are",
+     1.1,
+     1.18
+    ],
+    [
+     "called",
+     1.18,
+     1.44
+    ],
+    [
+     "hoglets.",
+     1.44,
+     2.25
+    ],
+    [
+     "Hoglets!",
+     2.64,
+     3.41
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hoglets",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Where are a newborn hoglet's spines? On top, or under the skin?",
+   "t0": 12.5,
+   "t1": 20.625,
+   "v0": 12.693958333333331,
+   "dur": 4.454583333333333,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.21
+    ],
+    [
+     "are",
+     0.21,
+     0.32
+    ],
+    [
+     "a",
+     0.32,
+     0.35
+    ],
+    [
+     "newborn",
+     0.35,
+     0.78
+    ],
+    [
+     "hoglet's",
+     0.78,
+     1.41
+    ],
+    [
+     "spines?",
+     1.41,
+     2.11
+    ],
+    [
+     "On",
+     2.54,
+     2.74
+    ],
+    [
+     "top,",
+     2.74,
+     3.34
+    ],
+    [
+     "or",
+     3.34,
+     3.56
+    ],
+    [
+     "under",
+     3.56,
+     3.78
+    ],
+    [
+     "the",
+     3.78,
+     3.88
+    ],
+    [
+     "skin?",
+     3.88,
+     4.45
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Under the skin! When hoglets are born, their spines are hidden under their skin.",
+   "t0": 20.625,
+   "t1": 26.5625,
+   "v0": 20.888541666666665,
+   "dur": 5.403333333333333,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.29
+    ],
+    [
+     "the",
+     0.29,
+     0.39
+    ],
+    [
+     "skin!",
+     0.39,
+     1.02
+    ],
+    [
+     "When",
+     1.51,
+     1.63
+    ],
+    [
+     "hoglets",
+     1.63,
+     2.28
+    ],
+    [
+     "are",
+     2.28,
+     2.36
+    ],
+    [
+     "born,",
+     2.36,
+     2.94
+    ],
+    [
+     "their",
+     3.08,
+     3.22
+    ],
+    [
+     "spines",
+     3.22,
+     3.89
+    ],
+    [
+     "are",
+     3.89,
+     3.98
+    ],
+    [
+     "hidden",
+     3.98,
+     4.37
+    ],
+    [
+     "under",
+     4.37,
+     4.61
+    ],
+    [
+     "their",
+     4.61,
+     4.81
+    ],
+    [
+     "skin.",
+     4.81,
+     5.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: hidden under the skin",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Hide your hands behind your back. Now pop them out, like the first spines! Pop!",
+   "t0": 26.5625,
+   "t1": 35.0,
+   "v0": 26.831875,
+   "dur": 5.4355416666666665,
+   "words": [
+    [
+     "Hide",
+     0.01,
+     0.37
+    ],
+    [
+     "your",
+     0.37,
+     0.46
+    ],
+    [
+     "hands",
+     0.46,
+     0.85
+    ],
+    [
+     "behind",
+     0.85,
+     1.19
+    ],
+    [
+     "your",
+     1.19,
+     1.3
+    ],
+    [
+     "back.",
+     1.3,
+     1.77
+    ],
+    [
+     "Now",
+     2.13,
+     2.4
+    ],
+    [
+     "pop",
+     2.4,
+     2.74
+    ],
+    [
+     "them",
+     2.74,
+     2.88
+    ],
+    [
+     "out,",
+     2.88,
+     3.16
+    ],
+    [
+     "like",
+     3.16,
+     3.32
+    ],
+    [
+     "the",
+     3.32,
+     3.38
+    ],
+    [
+     "first",
+     3.38,
+     3.78
+    ],
+    [
+     "spines!",
+     3.78,
+     4.56
+    ],
+    [
+     "Pop!",
+     4.9,
+     5.43
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hide and pop your hands",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Soon after, the first spines come out. And they are white!",
+   "t0": 35.0,
+   "t1": 39.375,
+   "v0": 35.20741666666667,
+   "dur": 3.8385833333333332,
+   "words": [
+    [
+     "Soon",
+     0.01,
+     0.34
+    ],
+    [
+     "after,",
+     0.34,
+     0.83
+    ],
+    [
+     "the",
+     0.83,
+     0.94
+    ],
+    [
+     "first",
+     0.94,
+     1.3
+    ],
+    [
+     "spines",
+     1.3,
+     1.82
+    ],
+    [
+     "come",
+     1.82,
+     2.05
+    ],
+    [
+     "out.",
+     2.05,
+     2.43
+    ],
+    [
+     "And",
+     2.81,
+     2.95
+    ],
+    [
+     "they",
+     2.95,
+     3.12
+    ],
+    [
+     "are",
+     3.12,
+     3.22
+    ],
+    [
+     "white!",
+     3.22,
+     3.839
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: white spines",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Look! Three hoglets with white spines. Let's count them. One, two, three!",
+   "t0": 39.375,
+   "t1": 45.3125,
+   "v0": 39.586,
+   "dur": 5.289875,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.37
+    ],
+    [
+     "Three",
+     0.37,
+     0.74
+    ],
+    [
+     "hoglets",
+     0.74,
+     1.36
+    ],
+    [
+     "with",
+     1.36,
+     1.51
+    ],
+    [
+     "white",
+     1.51,
+     1.78
+    ],
+    [
+     "spines.",
+     1.78,
+     2.54
+    ],
+    [
+     "Let's",
+     2.76,
+     3.03
+    ],
+    [
+     "count",
+     3.03,
+     3.41
+    ],
+    [
+     "them.",
+     3.41,
+     3.71
+    ],
+    [
+     "One,",
+     4.15,
+     4.46
+    ],
+    [
+     "two,",
+     4.46,
+     4.73
+    ],
+    [
+     "three!",
+     4.73,
+     5.29
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count hoglets",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Wiggle like a little hoglet! Wiggle, wiggle!",
+   "t0": 45.3125,
+   "t1": 51.25,
+   "v0": 45.415875,
+   "dur": 2.922416666666667,
+   "words": [
+    [
+     "Wiggle",
+     0.0,
+     0.47
+    ],
+    [
+     "like",
+     0.47,
+     0.67
+    ],
+    [
+     "a",
+     0.67,
+     0.71
+    ],
+    [
+     "little",
+     0.71,
+     0.88
+    ],
+    [
+     "hoglet!",
+     0.88,
+     1.61
+    ],
+    [
+     "Wiggle,",
+     1.87,
+     2.39
+    ],
+    [
+     "wiggle!",
+     2.39,
+     2.92
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "wiggle like a hoglet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Do old spines fall out? Yes, or no?",
+   "t0": 51.25,
+   "t1": 58.125,
+   "v0": 51.478291666666664,
+   "dur": 3.2110833333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Do",
+     0.43,
+     0.63
+    ],
+    [
+     "old",
+     0.63,
+     0.78
+    ],
+    [
+     "spines",
+     0.78,
+     1.36
+    ],
+    [
+     "fall",
+     1.36,
+     1.62
+    ],
+    [
+     "out?",
+     1.62,
+     1.94
+    ],
+    [
+     "Yes,",
+     2.23,
+     2.68
+    ],
+    [
+     "or",
+     2.68,
+     2.8
+    ],
+    [
+     "no?",
+     2.8,
+     3.21
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Yes! Old spines fall out, and new ones grow. Just like your hair!",
+   "t0": 58.125,
+   "t1": 63.125,
+   "v0": 58.429375,
+   "dur": 4.446166666666667,
+   "words": [
+    [
+     "Yes!",
+     0.02,
+     0.7
+    ],
+    [
+     "Old",
+     0.7,
+     0.93
+    ],
+    [
+     "spines",
+     0.93,
+     1.5
+    ],
+    [
+     "fall",
+     1.5,
+     1.79
+    ],
+    [
+     "out,",
+     1.79,
+     2.04
+    ],
+    [
+     "and",
+     2.04,
+     2.16
+    ],
+    [
+     "new",
+     2.16,
+     2.3
+    ],
+    [
+     "ones",
+     2.3,
+     2.51
+    ],
+    [
+     "grow.",
+     2.51,
+     3.01
+    ],
+    [
+     "Just",
+     3.49,
+     3.76
+    ],
+    [
+     "like",
+     3.76,
+     3.92
+    ],
+    [
+     "your",
+     3.92,
+     4.01
+    ],
+    [
+     "hair!",
+     4.01,
+     4.446
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: old out, new in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Can a hedgehog shoot its spines? No! That is just a story.",
+   "t0": 63.125,
+   "t1": 68.125,
+   "v0": 63.41554166666666,
+   "dur": 4.5019583333333335,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.16
+    ],
+    [
+     "a",
+     0.16,
+     0.19
+    ],
+    [
+     "hedgehog",
+     0.19,
+     0.82
+    ],
+    [
+     "shoot",
+     0.82,
+     1.11
+    ],
+    [
+     "its",
+     1.11,
+     1.27
+    ],
+    [
+     "spines?",
+     1.27,
+     1.99
+    ],
+    [
+     "No!",
+     2.37,
+     2.85
+    ],
+    [
+     "That",
+     3.1,
+     3.34
+    ],
+    [
+     "is",
+     3.34,
+     3.5
+    ],
+    [
+     "just",
+     3.5,
+     3.75
+    ],
+    [
+     "a",
+     3.75,
+     3.78
+    ],
+    [
+     "story.",
+     3.78,
+     4.5
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "no shooting",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Shake your head, and say: no, no!",
+   "t0": 68.125,
+   "t1": 73.4375,
+   "v0": 68.4575,
+   "dur": 2.294375,
+   "words": [
+    [
+     "Shake",
+     0.01,
+     0.37
+    ],
+    [
+     "your",
+     0.37,
+     0.47
+    ],
+    [
+     "head,",
+     0.47,
+     0.7
+    ],
+    [
+     "and",
+     0.7,
+     0.83
+    ],
+    [
+     "say:",
+     0.83,
+     1.21
+    ],
+    [
+     "no,",
+     1.56,
+     1.84
+    ],
+    [
+     "no!",
+     1.84,
+     2.29
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "shake your head",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Say it with me. Babies are called hoglets!",
+   "t0": 73.4375,
+   "t1": 76.875,
+   "v0": 73.69187500000001,
+   "dur": 2.9426666666666668,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.9
+    ],
+    [
+     "Babies",
+     1.23,
+     1.73
+    ],
+    [
+     "are",
+     1.73,
+     1.81
+    ],
+    [
+     "called",
+     1.81,
+     2.12
+    ],
+    [
+     "hoglets!",
+     2.12,
+     2.94
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: hoglets",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Quick check! Are a hoglet's first spines white, or blue?",
+   "t0": 76.875,
+   "t1": 84.0625,
+   "v0": 77.17454166666668,
+   "dur": 3.489875,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.78
+    ],
+    [
+     "Are",
+     0.78,
+     0.92
+    ],
+    [
+     "a",
+     0.92,
+     0.95
+    ],
+    [
+     "hoglet's",
+     0.95,
+     1.48
+    ],
+    [
+     "first",
+     1.48,
+     1.75
+    ],
+    [
+     "spines",
+     1.75,
+     2.29
+    ],
+    [
+     "white,",
+     2.29,
+     2.84
+    ],
+    [
+     "or",
+     2.84,
+     2.99
+    ],
+    [
+     "blue?",
+     2.99,
+     3.49
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "White! You remembered!",
+   "t0": 84.0625,
+   "t1": 86.24708333333336,
+   "v0": 84.40441666666669,
+   "dur": 1.4226666666666667,
+   "words": [
+    [
+     "White!",
+     0.01,
+     0.54
+    ],
+    [
+     "You",
+     0.54,
+     0.7
+    ],
+    [
+     "remembered!",
+     0.7,
+     1.42
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

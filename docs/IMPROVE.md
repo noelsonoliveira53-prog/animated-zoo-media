@@ -246,3 +246,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-11-29: gc_ep06 9:16 stills r1: words at pfy .38 beside a bee in the upper half sat on the bee ("?", WHAT?, SIP SIP!, WAX!, YUM!): moved to pfy .6-.62; the honeycomb at 9:16 scale 1.1 was cut at both edges (now .85). FIXED, 9:16 stills r2 show both.
 - 2026-11-29: gc_ep06 stills r1: two board shots ended on an empty board because the bee flew off it (FILL UP!, TO THE HIVE!): the bee now moves 160-200 px and stays in the picture. FIXED.
 - 2026-11-29: tools: `pace_check.py` takes the file first (`pace_check.py <file> --max 8`; with `--max 8` first it crashes on ffprobe); `watermark.py corner` without `--channel gizmo` lays the Zoo's mark on a Gizmo video and says "has NOT the mark": always pass `--channel gizmo`.
+- 2026-11-29: Hold every board prop's top below 0.35 of the view so it never reaches the answer-sign row (why: review of cartoon/za_ep17.mp4)

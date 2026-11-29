@@ -2548,7 +2548,7 @@
   "date": "2026-12-10",
   "time": "7:30 AM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "hold_fix",
   "format": "cartoon_short_90",
   "from": "zc_ep19",
   "res": "2160x3840",
@@ -2568,7 +2568,8 @@
    "The Animated Zoo"
   ],
   "thumb": "brand/zoo/shorts/thumb_zc_ep19_short2.jpg",
-  "seconds": 90.0
+  "seconds": 90.0,
+  "hold_note": "Nov 29 daily run: in the quick check 'question 2b' (about 80-86 s) the YES/NO signs and the thinking dots sit on Tula's head and over her eye in the beak close-up (rule: no sign covers a face). Fix: frame shot 'question 2b' wider and higher in 9:16 (pcam/pcam2) so the head sits below the sign row, stills in 9:16, re-render Short 2, then to_upload for its slot Dec 10 7:30 AM (or the next free 7:30 AM Short slot)."
  },
  {
   "file": "cartoon/zc_ep19_short3.mp4",

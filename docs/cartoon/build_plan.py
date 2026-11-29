@@ -106,13 +106,20 @@ THEMES = [
         "V: sheep are shorn about once a year and the wool grows back. V: wool is spun into yarn for warm clothes.", "Clover peeking from behind a big pile of wool. Words: SO FLUFFY!", ""),
        ("Clover's Big Jump Over the Puddle", "After the rain there is a big puddle between Clover and the sweetest patch of clover.|She tries to step round it, to tiptoe through it, and to wait for it to dry.|She practises little hops with her friends until she can jump it, and they all share the sweet clover.",
         "V: lambs play by running and jumping together. V: sheep eat grass and clover.", "Clover in mid-jump over a shiny puddle. Words: HOP, HOP!", "")],
-  les=[], songs=[], shorts=[]),
+  les=[   # written Nov 29 2026 by the 1:17 PM lesson build: every lesson title had a plan entry (upload_guard --next note)
+       ("How Does a Lamb Find Its Mama?", "Cold open on a field full of sheep that all look alike and one little 'Baa!': which one is Clover's Mama? Milo and Clover find out how a lamb and its mother know each other (her voice, her smell), with a listen-and-answer game.", "V: a ewe and her lamb know each other by their calls (bleats). V: a ewe knows her own lamb by its smell. Read on the build day at a university extension, zoo or farm-animal welfare page; a line comes out if the source does not say it.", "Clover calling across a field of look-alike sheep, one big sheep turning her head. Words: BAA?"),
+       ("Why Do Sheep Chew and Chew?", "Clover is chewing, but she ate an hour ago! Milo finds out what chewing the cud is and where the grass goes.", "V: sheep are ruminants and chew their cud. V: a sheep's stomach has four parts (compartments). V: sheep have no top front teeth, only a hard pad. Read on the build day; a line comes out if the source does not say it.", "Clover with full cheeks, a little grass sticking out. Words: MUNCH AGAIN?!"),
+       ("Can Sheep See Behind Them?", "Milo tiptoes up behind Clover, and she turns to say hello. How did she see him? Big eyes on the sides of the head and a wide, flat pupil.", "V: sheep have eyes on the sides of the head and can see almost all the way around without turning. V: a sheep's pupil is a wide, flat rectangle. Read on the build day; a line comes out if the source does not say it.", "Clover's eye very close with its flat, wide pupil, a tiny Milo behind her. Words: LOOK BACK!")],
+  songs=[], shorts=[]),
  dict(key="nightforest", name="Night forest week (written Nov 27 2026: Hazel had no theme)", friend="Hazel the hedgehog", place="the night forest",
   adv=[("Hazel's Night-Time Snack Hunt", "When the moon comes up, Hazel wakes up hungry. Milo is sleepy, but he wants to see what a hedgehog does at night.|It is too dark for Milo to see the snacks, the leaves are too crunchy to be quiet, and the best snack is under a log.|Hazel follows her nose, snuffles under the log and shares the find. Milo learns that some friends are awake at night.",
         "V: hedgehogs are active at night. V: a hedgehog finds its food mostly by smell. V: hedgehogs eat beetles, worms and other small animals.", "Hazel's nose close to the ground under a big moon. Words: SNIFF, SNIFF!", ""),
        ("Hazel and the Crunchy Leaf Bed", "Morning is coming and Hazel needs a bed for the day.|One spot is too windy, one is too wet, one is too bright.|Hazel gathers dry leaves under a bush and makes her own cosy nest. She curls up small, and Milo says goodnight in the morning.",
         "V: hedgehogs sleep in the day in nests of leaves and grass. V: a hedgehog can curl up into a ball.", "Hazel curled up in a round nest of orange leaves. Words: COSY!", "")],
-  les=[], songs=[], shorts=[]),
+  les=[   # written Nov 29 2026 by the 1:17 PM lesson build
+       ("Why Does a Hedgehog Have Spikes?", "Cold open on a round prickly ball in the leaves: what is it? Hazel uncurls. Milo finds out what the spines are, how many there are and why she curls up.", "V: a hedgehog's spines are stiff, hollow hairs. V: about how many spines an adult has. V: it rolls into a ball so the spines point out. Read on the build day; a line comes out if the source does not say it.", "One round prickly ball in orange leaves, a tiny nose peeking out. Words: SO POINTY!"),
+       ("Why Do Hedgehogs Sleep All Winter?", "The leaves fall and Hazel builds a thick nest. Milo finds out what hibernating means and when she wakes up.", "V: hedgehogs hibernate in winter when food is hard to find. V: they build a nest of leaves to hibernate in. V: their body cools and the heart slows down. Read on the build day; a line comes out if the source does not say it.", "Hazel asleep in a thick leaf nest with snowflakes above. Words: SNOOZE TIME!")],
+  songs=[], shorts=[]),
 ]
 
 
@@ -138,7 +145,7 @@ def theme_html(t, n):
 
 
 n_adv = sum(len(t["adv"]) for t in THEMES); n_les = sum(len(t["les"]) for t in THEMES); n_song = sum(len(t["songs"]) for t in THEMES); n_sh = sum(len(t["shorts"]) for t in THEMES)
-assert (n_adv, n_les, n_song, n_sh) == (20, 18, 10, 20), (n_adv, n_les, n_song, n_sh)
+assert (n_adv, n_les, n_song, n_sh) == (20, 23, 10, 20), (n_adv, n_les, n_song, n_sh)
 import re
 titles = []
 for t in THEMES:

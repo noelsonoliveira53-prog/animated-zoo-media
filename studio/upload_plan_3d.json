@@ -4016,11 +4016,31 @@
   "date": "2026-12-01",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Clover's Big Jump Over the Puddle",
-  "note": "Claimed Nov 29 2026 8:50 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfXXtKtavqj3Bqf7jki): Farm week story 3 (Clover the lamb). In production, not uploaded."
+  "note": "Claimed and built Nov 29 2026 by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfXXtKtavqj3Bqf7jki): Farm week story 3 (Clover the lamb; her lamb friends Pip and Dot are new, non-speaking). Facts read at the source Nov 29 about 9:05 AM ET (Animals Australia, Sheep 101, Britannica Kids, American Chemical Society Inquiry in Action; quotes in the episode docstring), plan check passing (run again on the newest main before to_upload), listen.py --episode clean inside the tunes, stills of every shot in two full rounds plus middle stills and the changed shots again (rounds 3-7), rendered in 4K once, AV1 4K 348.5 s (318.1 s own content + the main intro at both ends) with the like-and-subscribe goodbye; pace 0 stretches over 8 s (longest 7.5 s), watermark and corner sheet, bookends, frames of the finished render looked at (middle and end of every shot, every answer reveal 1.1 s and 0.3 s before the cut, the jumps, the rhyme and both tune shots), listen.py on the file (measures, does not hear), thumbnail looked at full size and at 168x94, review.py PASS. New: places puddlefield and puddletrack, the big/long/middle/tiny puddles, lambs Pip and Dot. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep20.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it.",
+  "description": "Can Clover jump over the big puddle? The rain has stopped, and little Clover the lamb is hungry for the sweet clover on the other side of the field. But a big puddle is right in the way! She tries to walk round it, to tiptoe through it, and to wait for it to dry... Then she sees her friends leaping in the meadow, and has her very own idea. A gentle farm adventure for ages 2-6 about practising and trying again, with questions to answer, a count-along, moves to copy and a little tune.\nKids see that sheep eat grass and other plants like clover, that the sun dries a puddle little by little as tiny bits of water go up into the air, and that lambs love to leap and run around with their friends.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nAnimals Australia (The secret lives of sheep); Sheep 101 (Clover and grass); Britannica Kids (sheep); American Chemical Society, Inquiry in Action (Why Do Puddles Dry Up?).",
+  "tags": [
+   "lamb for kids",
+   "sheep for kids",
+   "farm animals for kids",
+   "farm story for kids",
+   "puddle jumping",
+   "why do puddles dry up",
+   "rainy day story for kids",
+   "animal stories for kids",
+   "never give up",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep20.jpg",
+  "thumb_text": "HOP, HOP!",
+  "seconds": 348.5
  }
 ]

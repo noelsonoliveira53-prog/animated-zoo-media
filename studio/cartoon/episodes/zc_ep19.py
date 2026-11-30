@@ -189,7 +189,7 @@ SHOTS = [
       words=[("w:rip,", "RIP!", .82, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo_eve", 940)),
     S("paper_blue", (1000, 600, 1500), "Say it with me. A sea turtle has a beak, not teeth!", part=2, q=True, tag="say it: a beak", pcam=(980, 660, 1700), cam2=(1000, 600, 1400),
       props=[BEAK()], fx=[PULSE("w:beak,", "#{p}bk", 1.04, 1)], words=[("w:Say", "SAY IT!", .78, .2, 1.0, "sun", (.72, .28), .9)]),
-    S("paper", (1080, 600, 1300), "Quick check! Does Tula's beak have a zigzag edge? Yes, or no?", part=2, q=True, tag="question 2b", pause=3.2, pcam=(1040, 660, 1600), pcam2=(1040, 660, 1450), cam2=(1080, 600, 1200),
+    S("paper", (960, 520, 1750), "Quick check! Does Tula's beak have a zigzag edge? Yes, or no?", part=2, q=True, tag="question 2b", pause=3.2, pcam=(960, 420, 1900), pcam2=(960, 430, 1800), cam2=(960, 510, 1700),
       props=[BEAK()], fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("meadow", MH, "Yes! Super!", part=2, tag="super", hide=["milo"], pcam=MHP, cam2=W(MH), props=[GRASS()], fx=[("nod", "w:Super!", "tur")],
       words=[("w:Super!", "SUPER!", .22, .22, 1.3, "sun", (.5, .3), 1.0)]),

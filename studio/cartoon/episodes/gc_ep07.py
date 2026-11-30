@@ -122,7 +122,7 @@ def kglass(): return prop("gl", A.glass, 700, 752, 1.0, p=(860, 752, .8))
 def kbowl(): return prop("bw", A.bowl, 1240, 752, 1.0, p=(1240, 752, .75))
 def kjug(x=990, y=470): return prop("jg", A.cup_pour, x, y, 1.0, p=(x + 40, y + 20, .9))
 def ktray(): return prop("tr", A.tray, 960, 640, 1.0, p=(960, 660, .8))
-TRAYC = (960, 560, 1300); TRAYCP = (960, 560, 1300)
+TRAYC = (960, 520, 1300); TRAYCP = (960, 560, 1300)
 def kgice(): return prop("gi", A.glass_ice, 960, 752, 1.0, p=(960, 752, .9))
 GIC = (960, 580, 900); GICP = (960, 590, 1000)
 
@@ -131,14 +131,14 @@ WIN = (960, 480, 1600); WINP = (1050, 520, 1500)
 WINC = (1120, 600, 900); WINCP = (1120, 600, 1000)
 def wplate(): return prop("pl", A.plate, 1120, 742, .9, p=(1120, 742, .85))
 def wice(): return prop("ic", A.ice, 1120, 738, .9, p=(1120, 738, .85))
-def wheat(): return prop("ht", A3.heat, 1120, 500, .7, p=(1120, 500, .7))
+def wheat(): return prop("ht", A3.heat, 1120, 500, .7, p=(1120, 560, .7))
 
 # the snowy yard: the shed's roof edge at y 440 (x 1330-1870)
 SNOWW = (960, 540, 1920); SNOWP = (900, 560, 1700)
-PILEC = (900, 640, 1200); PILECP = (900, 640, 1200)
+PILEC = (900, 700, 1200); PILECP = (900, 680, 1200)
 def spile(): return prop("sp", A.snowpile, 900, 900, 1.0, p=(900, 900, .9))
-def ssun(): return prop("su", G.warm_sun, 420, 220, .6, p=(620, 260, .5))
-SHEDC = (1600, 520, 1000); SHEDCP = (1600, 540, 1000)
+def ssun(): return prop("su", G.warm_sun, 1250, 520, .5, p=(1120, 640, .35))
+SHEDC = (1600, 520, 1000); SHEDCP = (1600, 560, 1250)
 def sicicles(): return prop("ic", A.icicles, 1600, 448, 1.0, p=(1600, 448, 1.0))
 
 # the park: a puddle on the path
@@ -180,10 +180,10 @@ SHOTS = [
     S("glab", WIDE, "Welcome to my lab, science fans!", trans="iris", tag="lab wide", cam2=W(WIDE, 1.0), pcam=(GX + 60, 640, 1500), fx=[WAVE("w:Welcome", 4)],
       words=[("w:lab,", "HELLO!", .74, .5, 1.2, "pill", (.5, .36), 1.0)]),
     S("gbench", BEN, "Today, we see how ice turns into water, and how water turns back into ice!", tag="bench wide", pcam=BENP, props=[prop("gq", A.glass_ice, 1250, 752, .8, p=(1180, 752, .7))],
-      fx=[BOB("#{p}gq-cube"), PULSE("w:ice!", "#{p}gq", 2, 1.05)], words=[("w:ice", "ICE!", .5, .14, 1.0, "sun", (.5, .36), .85)]),
+      fx=[BOB("#{p}gq-cube"), PULSE("w:ice!", "#{p}gq", 2, 1.05)], words=[("w:ice", "ICE!", .5, .45, 1.0, "sun", (.5, .36), .85)]),
     # ---------------------------------------------------------------- PART 1: ice is solid water; solids and liquids
     S("gkitchen", ICEC, "This ice cube is cold and hard. But what is ice made of?", part=1, tag="cold and hard", pcam=ICECP, hide=["gizmo"], props=[kplate(), kice()], cam2=W(ICEC, .92),
-      fx=[PULSE("w:hard.", "#{p}ic-body", 2, 1.04)], words=[("w:made", "WHAT?", .2, .3, 1.1, "sun", (.3, .62), .9)]),
+      fx=[PULSE("w:hard.", "#{p}ic-body", 2, 1.04)], words=[("w:made", "WHAT?", .2, .3, 1.1, "sun", (.5, .38), .9)]),
     S("paper_gz", BOARD, "What is ice made of? Water, or glass?", part=1, q=True, tag="question 1", pause=3.2, pcam=PBOARD, cam2=QCAM, props=[b_ice()],
       fx=[PULSE(0.3, "#{p}bi-body", 2, 1.04), ("signs", "w:Water,", ["WATER", "GLASS"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "Water! Ice is water, in its solid form.", part=1, tag="solid water", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_ice()],
@@ -192,13 +192,13 @@ SHOTS = [
       fx=[("to", "w:stays", "#{p}bc", {"rotation": 8, "transformOrigin": "50% 100%", "duration": .3, "yoyo": True, "repeat": 3}, "the cube rocks and keeps its shape")],
       words=[("w:cube!", "A CUBE!", .78, .3, 1.0, "sun", (.72, .38), .85)]),
     S("paper_gz", BOARD, "If we put the ice cube in a cup, does it change its shape? Yes, or no?", part=1, q=True, tag="question 1b", pause=3.2, pcam=PBOARD, cam2=QCAM,
-      props=[prop("cq", A.glass, 960, 790, 1.15, p=(960, 790, 1.0)), prop("cc", A.ice, 960, 720, .55, p=(960, 730, .5))],
+      props=[prop("cq", A.glass, 960, 790, 1.15, p=(960, 790, 1.0)), prop("cc", A.ice, 960, 776, .55, p=(960, 778, .5))],
       fx=[OFF("#{p}cq-w"), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0")]),
     S("paper_gz", (960, 600, 1250), "No! It is a solid, so it stays a cube, even in the cup.", part=1, tag="still a cube", pcam=(960, 560, 1400), cam2=(960, 620, 1100), pcam2=(960, 590, 1250),
-      props=[prop("cq", A.glass, 960, 790, 1.15, p=(960, 790, 1.0)), prop("cc", A.ice, 960, 720, .55, p=(960, 730, .5))],
-      fx=[OFF("#{p}cq-w"), PULSE("w:solid,", "#{p}cc", 3, 1.12)], words=[("w:cube,", "STILL A CUBE!", .5, .14, .9, "sun", (.5, .36), .75)]),
+      props=[prop("cq", A.glass, 960, 790, 1.15, p=(960, 790, 1.0)), prop("cc", A.ice, 960, 776, .55, p=(960, 778, .5))],
+      fx=[OFF("#{p}cq-w"), PULSE("w:solid,", "#{p}cc", 3, 1.12)], words=[("w:cube,", "STILL A CUBE!", .27, .42, .55, "sun", (.5, .36), .75)]),
     S("gkitchen", JUGC, "Now look at liquid water. Let's pour some into a bowl!", part=1, tag="pour", pcam=JUGCP, hide=["gizmo"], props=[kglass(), kbowl(), kjug()], cam2=W(JUGC, .94),
-      fx=POUR("w:pour", "#{p}jg", 2.6), words=[("w:liquid", "LIQUID!", .24, .14, 1.0, "sun", (.3, .38), .85)]),
+      fx=POUR("w:pour", "#{p}jg", 2.6), words=[("w:liquid", "LIQUID!", .78, .22, 1.0, "sun", (.5, .69), .7)]),
     S("gkitchen", (1240, 600, 900), "Splash! The water spreads out, all the way to the sides of the bowl.", part=1, tag="it spreads", pcam=(1240, 620, 1000), hide=["gizmo"], props=[kglass(), kbowl()], cam2=W((1240, 600, 900), .9), pcam2=W((1240, 620, 1000), .9),
       fx=[("fromto", "w:spreads", "#{p}bw-w", {"scaleX": .3, "transformOrigin": "50% 100%"}, {"scaleX": 1, "transformOrigin": "50% 100%", "duration": 1.8, "ease": "power1.out"}, "the water spreads to the sides of the bowl")],
       words=[("w:Splash!", "SPLASH!", .5, .14, 1.0, "sun", (.5, .36), .85)]),
@@ -211,12 +211,12 @@ SHOTS = [
       words=[("w:Tall", "TALL!", .24, .2, 1.0, "sun", (.3, .36), .85), ("w:wide", "WIDE!", .78, .2, 1.0, "sun", (.72, .36), .85)]),
     S("gpark", PARKC, "What about a puddle? Is a puddle a solid, or a liquid?", part=1, q=True, tag="question 3", pause=3.2, pcam=PARKCP, hide=["gizmo"], props=[ppud()], cam2=W(PARKC, .92),
       fx=[PULSE(0.3, "#{p}pd", 2, 1.03), ("signs", "w:solid,", ["SOLID", "LIQUID"], 1, "wait:2.0")]),
-    S("gpark", PARKG, "A liquid! A puddle is liquid water, flat on the ground.", part=1, tag="a liquid", pcam=GPL("gpark"), props=[prop("pd", A3.puddle, 1200, 990, .8, p=(700, 1040, .6))],
-      fx=[("face", "w:liquid!", "gizmo", "wow"), PULSE("w:puddle", "#{p}pd", 2, 1.05)], words=[("w:liquid!", "LIQUID!", .8, .3, .9, "sun", (.5, .67), .85)]),
+    S("gpark", PARKG, "A liquid! A puddle is liquid water, flat on the ground.", part=1, tag="a liquid", pcam=GPL("gpark"), props=[prop("pd", A3.puddle, 820, 1000, .6, p=(650, 1060, .4))],
+      fx=[("face", "w:liquid!", "gizmo", "wow"), PULSE("w:puddle", "#{p}pd", 2, 1.05)], words=[("w:liquid!", "LIQUID!", .8, .3, .9, "sun", (.5, .36), .85)]),
     S("glab", GCAM("glab"), "Stand up tall and stiff, like a solid ice cube!", part=1, q=True, tag="stiff", pause=1.4, pcam=GPL("glab"), fx=STIFF("w:Stand"),
       words=[("w:stiff,", "STIFF!", .8, .3, .7, "sun", (.5, .67), .8)]),
     S("glab", (GX, 640, 1400), "Now wiggle, and flow, like runny water!", part=1, q=True, tag="flow", pause=1.4, pcam=GP("glab"), fx=FLOW("w:wiggle,", 5),
-      words=[("w:flow,", "FLOW!", .22, .3, 1.0, "sun", (.5, .36), .8)]),
+      words=[("w:flow,", "FLOW!", .22, .62, 1.0, "sun", (.5, .36), .8)]),
     S("gbench", (900, 560, 1500), "Say it with me. Ice is solid water!", part=1, q=True, tag="say it", pcam=GPL("gbench"), fx=[HOP("w:water!")],
       words=[("w:solid", "SOLID!", .55, .2, .9, "sun", (.5, .36), .75)]),
     S("paper_gz", BOARD, "Ice is a solid. It keeps its shape. So, why does it melt?", part=1, tag="part 1 recap", pcam=PBOARD, props=[b_ice()],
@@ -225,7 +225,7 @@ SHOTS = [
     S("gwindow", WIN, "Let's put an ice cube on a plate, by the sunny window.", part=2, trans="iris", tag="the sunny window", pcam=WINP, hide=["gizmo"], props=[wplate(), wice()], cam2=W(WIN, .95),
       fx=[PULSE("w:sunny", "#{p}ic-body", 2, 1.04)], words=[("w:sunny", "SUNNY!", .26, .2, 1.0, "sun", (.3, .36), .85)]),
     S("gwindow", WINC, "The sun warms the ice. Look, it is melting!", part=2, tag="melting", pcam=WINCP, hide=["gizmo"], props=[wheat(), wplate(), wice()], cam2=W(WINC, .92),
-      fx=WARM("w:warms", "#{p}ht") + MELT("w:melting!", "#{p}ic", 3.0), words=[("w:melting!", "MELTING!", .24, .2, 1.0, "sun", (.3, .36), .85)]),
+      fx=WARM("w:warms", "#{p}ht") + MELT("w:melting!", "#{p}ic", 3.0), words=[("w:melting!", "MELTING!", .24, .2, 1.0, "sun", (.5, .66), .85)]),
     S("paper_gz", BOARD, "What makes the ice melt? Heat, or cold?", part=2, q=True, tag="question 4", pause=3.2, pcam=PBOARD, cam2=QCAM, props=[b_sun(), b_ice2()],
       fx=[PULSE(0.3, "#{p}bs", 2, 1.04), ("signs", "w:Heat,", ["HEAT", "COLD"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "Heat! When heat is added, ice melts into liquid water.", part=2, tag="heat", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_sun(), b_ice2()],
@@ -236,12 +236,12 @@ SHOTS = [
       fx=RISE("w:melts", "#{p}bt", 2.0) + [PULSE("w:thirty-two", "#{p}bt-mark", 2, 1.04)]),
     S("paper_gz", BOARD, "Ice is made of tiny bits, much too small to see. Here they are, very, very big!", part=2, tag="tiny bits", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_bits()],
       fx=[SLOW("#{p}bx"), PULSE("w:big!", "#{p}bx", 2, 1.04)], words=[("w:tiny", "TINY BITS!", .5, .14, 1.0, "sun", (.5, .36), .85)]),
-    S("paper_gz", (960, 600, 1250), "When the ice gets warmer, do the tiny bits move faster, or stop?", part=2, q=True, tag="question 5", pause=3.2, pcam=(960, 560, 1400), cam2=(960, 610, 1150), pcam2=(960, 580, 1300), props=[b_bits()],
+    S("paper_gz", W(QCAM, 1.04), "When the ice gets warmer, do the tiny bits move faster, or stop?", part=2, q=True, tag="question 5", pause=3.2, pcam=(960, 560, 1400), cam2=QCAM, pcam2=(960, 580, 1300), props=[b_bits()],
       fx=[SLOW("#{p}bx"), ("signs", "w:faster,", ["FASTER", "STOP"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "Faster! When it gets warmer, the tiny bits move faster, and the ice melts.", part=2, tag="faster", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_bits()],
       fx=[WIGGLE("w:Faster!", "#{p}bx")], words=[("w:Faster!", "FASTER!", .5, .14, 1.1, "sun", (.5, .36), .9)]),
     S("glab", (GX, 640, 1400), "Wiggle your fingers fast, like tiny bits of warm ice!", part=2, q=True, tag="wiggle", pause=1.4, pcam=GP("glab"), fx=FLOW("w:Wiggle", 6, "Gizmo wiggles his hands fast"),
-      words=[("w:fast,", "WIGGLE!", .22, .3, 1.0, "sun", (.5, .36), .8)]),
+      words=[("w:fast,", "WIGGLE!", .22, .62, 1.0, "sun", (.5, .36), .8)]),
     S("gsnow", SNOWW, "Snow is frozen water, too. Look at all this snow!", part=2, trans="iris", tag="the snowy yard", pcam=SNOWP, props=[spile()], cam2=W(SNOWW, .95),
       fx=[("face", "w:snow!", "gizmo", "wow"), WAVE("w:Look", 2)], words=[("w:snow!", "SNOW!", .5, .14, 1.1, "sun", (.5, .36), .9)]),
     S("paper_gz", BOARD, "One snowflake is made of as many as two hundred ice crystals!", part=2, tag="snowflake", pcam=PBOARD, cam2=W(BOARD, .88), props=[b_flake()],
@@ -250,7 +250,7 @@ SHOTS = [
     S("gsnow", PILEC, "Now the warm sun comes out. What happens to the snow? Does it melt, or grow?", part=2, q=True, tag="question 6", pause=3.2, pcam=PILECP, hide=["gizmo"], props=[ssun(), spile()], cam2=W(PILEC, .92),
       fx=[("fromto", 0.2, "#{p}su", {"y": 260}, {"y": 0, "duration": 1.6, "ease": "power1.out"}, "the sun comes up"), ("signs", "w:melt,", ["MELT", "GROW"], 0, "wait:2.0")]),
     S("gsnow", PILEC, "It melts! The heat turns the snow into water.", part=2, tag="snow melts", pcam=PILECP, hide=["gizmo"], props=[ssun(), spile()], cam2=W(PILEC, .9), pcam2=W(PILECP, .9),
-      fx=MELT("w:melts!", "#{p}sp", 3.0, .5, "the snow melts into water"), words=[("w:melts!", "IT MELTS!", .76, .2, 1.0, "sun", (.5, .36), .8)]),
+      fx=MELT("w:melts!", "#{p}sp", 3.0, .5, "the snow melts into water"), words=[("w:melts!", "IT MELTS!", .42, .33, 1.0, "sun", (.5, .36), .8)]),
     S("gbench", (900, 560, 1500), "Say it with me. Heat makes ice melt!", part=2, q=True, tag="say it 2", pcam=GPL("gbench"), fx=[HOP("w:melt!")],
       words=[("w:Heat", "HEAT!", .55, .2, .9, "sun", (.5, .36), .75)]),
     S("paper_gz", BOARD, "Heat makes ice melt into water. But can water turn back into ice?", part=2, tag="part 2 recap", pcam=PBOARD, props=[b_sun(), b_ice2()],
@@ -258,9 +258,9 @@ SHOTS = [
     # ---------------------------------------------------------------- PART 3: cold freezes water; 0 degrees; again and again; ice floats
     S("glab", WIDE, "Can water turn back into ice? Let's find out in the kitchen!", part=3, trans="iris", tag="back into ice", cam2=W(WIDE, 1.0), pcam=(GX + 60, 560, 1500), fx=IDEA("w:find"),
       words=[("w:ice?", "ICE?", .74, .5, 1.1, "sun", (.5, .35), .9)]),
-    S("gkitchen", TRAYC, "We pour water into an ice cube tray.", part=3, tag="the tray", pcam=TRAYCP, hide=["gizmo"], props=[ktray(), kjug(700, 380)], cam2=W(TRAYC, .94),
+    S("gkitchen", TRAYC, "We pour water into an ice cube tray.", part=3, tag="the tray", pcam=TRAYCP, hide=["gizmo"], props=[ktray(), kjug(740, 470)], cam2=W(TRAYC, .94),
       fx=POUR("w:pour", "#{p}jg", 2.2) + [("fromto", "w:pour", "#{p}tr-w", {"opacity": 0}, {"opacity": 1, "duration": 2.0}, "the tray fills with water")],
-      words=[("w:tray.", "WATER!", .76, .2, 1.0, "sun", (.5, .36), .85)]),
+      words=[("w:tray.", "WATER!", .76, .2, 1.0, "sun", (.72, .42), .7)]),
     S("paper_gz", BOARD, "Where do we put the tray, to make ice? In the freezer, or in the sun?", part=3, q=True, tag="question 7", pause=3.2, pcam=PBOARD, cam2=QCAM, props=[b_tray()],
       fx=[("signs", "w:freezer,", ["FREEZER", "THE SUN"], 0, "wait:2.0")]),
     S("paper_gz", (960, 600, 1250), "In the freezer! It is very cold in there.", part=3, tag="the freezer", pcam=(960, 560, 1400), cam2=(960, 610, 1150), pcam2=(960, 580, 1300), props=[b_freezer()],
@@ -279,10 +279,10 @@ SHOTS = [
     S("paper_gz", BOARD, "Can ice melt, and then freeze again? Yes, or no?", part=3, q=True, tag="question 8", pause=3.2, pcam=PBOARD, cam2=QCAM, props=[b_cube()],
       fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("paper_gz", (960, 600, 1250), "Yes! Water can melt and freeze, again and again.", part=3, tag="again and again", pcam=(960, 560, 1400), cam2=(960, 610, 1150), pcam2=(960, 580, 1300), props=[b_cube()],
-      fx=MELT("w:melt", "#{p}bc", 1.4, .5) + [("to", "w:freeze,", "#{p}bc-body", {"scale": 1, "duration": 1.2}, "it freezes back into a cube"), FADE("w:freeze,", "#{p}bc-pud")],
+      fx=MELT("w:melt", "#{p}bc", 1.0, .5) + [("to", "w:again", "#{p}bc-body", {"scale": 1, "duration": 1.0}, "it freezes back into a cube"), FADE("w:again", "#{p}bc-pud"), FADE("w:again", "#{p}bc-drip")],
       words=[("w:again", "AGAIN!", .5, .14, 1.1, "sun", (.5, .36), .9)]),
     S("gsnow", SHEDC, "Look at the icicles on the shed. On a warm day, they drip, drip, drip!", part=3, tag="icicles", pcam=SHEDCP, hide=["gizmo"], props=[sicicles()], cam2=W(SHEDC, .92),
-      fx=DRIPS("w:drip,", "#{p}ic", 3) + [ICEMELT("w:warm", "#{p}ic", 3.4)], words=[("w:icicles", "ICICLES!", .5, .82, .9, "sun", (.5, .68), .8)]),
+      fx=DRIPS("w:drip,", "#{p}ic", 3) + [ICEMELT("w:warm", "#{p}ic", 3.4)], words=[("w:icicles", "ICICLES!", .15, .7, .55, "sun", (.5, .68), .8)]),
     S("paper_gz", BOARD, "Does an ice cube float on water, or sink to the bottom?", part=3, q=True, tag="question 9", pause=3.2, pcam=PBOARD, cam2=QCAM, props=[b_gice()],
       fx=[BOB("#{p}gi-cube"), ("signs", "w:float", ["FLOAT", "SINK"], 0, "wait:2.0")]),
     S("gkitchen", GIC, "It floats! Ice is lighter than liquid water.", part=3, tag="it floats", pcam=GICP, hide=["gizmo"], props=[kgice()], cam2=W(GIC, .92),
@@ -290,9 +290,9 @@ SHOTS = [
     S("gbench", (900, 560, 1500), "Say it with me. Cold makes water freeze!", part=3, q=True, tag="say it 3", pcam=GPL("gbench"), fx=[HOP("w:freeze!")],
       words=[("w:Cold", "COLD!", .55, .2, .9, "sun", (.5, .36), .75)]),
     S("gkitchen", KIT, "With a grown-up, put an ice cube on a plate, and watch it melt!", part=3, tag="watch it melt", pcam=KITP, hide=["gizmo"], props=[prop("pl", A.plate, 960, 752, 1.0, p=(960, 752, .9)), prop("ic", A.ice, 960, 748, 1.0, p=(960, 748, .9))], cam2=W(KIT, .9),
-      fx=MELT("w:watch", "#{p}ic", 3.0), words=[("w:watch", "WATCH IT!", .5, .14, 1.0, "sun", (.5, .36), .85)]),
+      fx=MELT("w:grown-up,", "#{p}ic", 3.4), words=[("w:watch", "WATCH IT!", .5, .14, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "Heat makes ice melt. Cold makes water freeze. That is why ice melts!", part=3, tag="part 3 recap", pcam=PBOARD, props=[b_sun(), b_ice2()],
-      fx=[PULSE("w:Heat", "#{p}bs", 2, 1.06)] + MELT("w:Cold", "#{p}bi", 1.0, .99, "") + [("to", "w:Cold", "#{p}bi-body", {"scale": 1, "duration": .01}, "")],
+      fx=[PULSE("w:Heat", "#{p}bs", 2, 1.06), PULSE("w:Cold", "#{p}bi-body", 2, 1.05)],
       words=[("w:Cold", "WARM AND COLD!", .5, .14, .8, "sun", (.5, .36), .7)]),
     # ---------------------------------------------------------------- QUIZ + GOODBYE
     S("glab", WIDE, "Quiz time! Let's remember what we learned.", part=4, trans="iris", tag="quiz time", cam2=W(WIDE, 1.0), pcam=(GX + 60, 640, 1500), fx=IDEA("w:Quiz"),
@@ -305,7 +305,7 @@ SHOTS = [
       fx=[("signs", "w:Heat,", ["HEAT", "A HAT"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "Heat! The warm ice melts into water.", part=4, tag="quiz 2 answer", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_sun(), b_ice2()],
       fx=MELT("w:melts", "#{p}bi", 2.0), words=[("w:Heat!", "HEAT!", .5, .14, 1.1, "sun", (.5, .36), .9)]),
-    S("paper_gz", (960, 600, 1250), "Where does water freeze into ice? In the freezer, or in the bath?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=(960, 560, 1400), cam2=(960, 610, 1150), pcam2=(960, 580, 1300), trans="iris", props=[b_freezer()],
+    S("paper_gz", W(QCAM, 1.04), "Where does water freeze into ice? In the freezer, or in the bath?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=(960, 560, 1400), cam2=QCAM, pcam2=(960, 580, 1300), trans="iris", props=[b_freezer()],
       fx=[("signs", "w:freezer,", ["FREEZER", "THE BATH"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "In the cold freezer! The water freezes into ice.", part=4, tag="quiz 3 answer", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_tray()],
       fx=[SHOWN("#{p}bt2-w"), ON("w:freezes", "#{p}bt2-ice", "the water turns to ice"), FADE("w:ice.", "#{p}bt2-w")], words=[("w:cold", "BRRR!", .5, .14, 1.1, "sun", (.5, .36), .9)]),

@@ -91,7 +91,7 @@ ZEBRAS = ["zip", "zara", "zed"]
 FLAP = lambda at, who="tumble", n=7: ("to", at, "#{p}" + who + "-ear", {"rotation": 14, "svgOrigin": EAR, "duration": .18, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} flaps its ears")
 WING = lambda at, who, n=9: ("to", at, "#{p}" + who + "-wing", {"rotation": -50, "svgOrigin": "20 -150", "duration": .12, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} flaps its wings")
 MUNCH = lambda at, who, n=6: ("to", at, "#{p}%s-jaw" % who, {"opacity": 1, "y": 9, "duration": .19, "yoyo": True, "repeat": 2 * n - 1, "ease": "sine.inOut"}, "%s munches" % who)
-GRAZE = lambda at, who, deg=40: ("lookat", at, who, deg)
+GRAZE = lambda at, who, deg=55: ("lookat", at, who, deg)
 TRUNK0 = lambda deg: ("to", 0, "#{p}tumble-trunk", {"rotation": deg, "svgOrigin": TP, "duration": .01}, "")       # the trunk already in a pose when the shot starts
 SUN_S = lambda x=1500, y=220, s=.8: prop("hs", art3.hot_sun, x, y, s)
 SPIN = ("to", 0.05, "#{p}hs-rays", {"rotation": 60, "transformOrigin": "50% 50%", "duration": 6, "ease": "none"}, "")
@@ -120,14 +120,14 @@ SHOTS = [
       hide=["milo"], fx=[("face", 0.02, "tumble", "happy"), ("nod", "w:play", "tumble"), ("trunk", "w:who", "tumble", -40), ("trunk", "w:me?", "tumble", 0)],
       words=[("w:play", "LET'S PLAY!", .74, .2, .8, "sun"), ("w:who", "WHO?", .74, .38, 1.0, "pill")]),
     S("savanna", (900, 640, 1600), "Let's find a friend! Come on, Tumble. Off we go, across the savanna!", beat="goal", tag="off they go",
-      cam2=(920, 650, 1520), actors=[TU(420, 930), MI(260, 640)], fx=[("walk", 0.3, "tumble", 640, 4.4), ("fly", "w:Come", "milo", 1450, 560, 3.0), ("face", 0.02, "tumble", "happy")],
+      cam2=(900, 640, 1600), actors=[TU(420, 930), MI(260, 640)], fx=[("walk", 0.3, "tumble", 640, 4.4), ("fly", "w:Come", "milo", 1450, 560, 3.0), ("face", 0.02, "tumble", "happy")],
       words=[("w:friend!", "FIND A FRIEND!", .45, .12, .7, "sun")]),
     S("savanna", (960, 600, 1600), "What does Tumble want to do today? Play, or sleep?", q=True, beat="goal", tag="question: play or sleep", pause=3.2,
       cam2=(970, 610, 1540), actors=[TU(800, 930), MI(1320, 800)], fx=[("face", 0.02, "tumble", "happy"), ("signs", "w:Play,", ["PLAY", "SLEEP"], 0, "wait:1.8")]),
     # ------------------------------------------------------------ OBSTACLE 1: Gigi the giraffe is busy eating leaves high in the tree
     S("acacia", WIDE, "Look! There is Gigi the giraffe, by the tall tree. She is eating leaves, way up high!", trans="iris", beat="obstacle1", tag="Gigi eats leaves up high",
       cam2=(980, 560, 1800), actors=[TU(-100, 930), GI(1270, 930), MI(260, 460)], fx=[("walk", 0.2, "tumble", 560, 2.8), MUNCH(0.4, "gigi", 14), ("hop", "w:Gigi", "milo")],
-      words=[("w:Gigi", "GIGI", .62, .5, .62, "pill"), ("w:high!", "WAY UP HIGH!", .46, .12, .7, "sun")]),
+      words=[("w:Gigi", "GIGI", .62, .5, .62, "pill"), ("w:high!", "WAY UP HIGH!", .46, .18, .7, "sun")]),
     S("acacia", TH("acacia", stage=[TU(460, 930)]), "Hello, Gigi! Will you play with me?", who="tumble", beat="obstacle1", tag="Tumble asks Gigi",
       actors=[TU(460, 930)], fx=[("face", 0.02, "tumble", "happy"), ("trunk", "w:Gigi!", "tumble", -50), ("nod", "w:me?", "tumble")],
       words=[("w:play", "PLAY WITH ME?", .74, .24, .7, "sun")]),
@@ -158,7 +158,7 @@ SHOTS = [
     S("sandtrail", WIDE, "Next, Tumble finds the zebras. They are eating grass, all together.", trans="iris", beat="obstacle2", tag="the zebras graze together",
       cam2=(980, 560, 1800), actors=[TU(-120, 930), Z1(1000, 930), Z2(1330, 935), Z3(1640, 930), MI(560, 450)],
       fx=[("walk", 0.2, "tumble", 450, 2.6), GRAZE(0.3, "zip"), GRAZE(0.6, "zara"), GRAZE(0.9, "zed"), ("hop", "w:zebras.", "milo")],
-      words=[("w:zebras.", "ZEBRAS!", .5, .12, .8, "sun"), ("w:together.", "ALL TOGETHER", .66, .3, .62, "pill")]),
+      words=[("w:zebras.", "ZEBRAS!", .5, .18, .8, "sun"), ("w:together.", "ALL TOGETHER", .7, .34, .62, "pill")]),
     S("paper_blue", (960, 520, 1560), "Zebras live together, in big groups, called herds. They eat, and sleep, together!", beat="fact", tag="fact: zebras live in herds",
       cam2=(960, 530, 1480), actors=[Z1(560, 860, .42), Z2(960, 880, .46), Z3(1360, 860, .42)],
       fx=[GRAZE("w:eat,", "zip"), GRAZE("w:eat,", "zara"), GRAZE("w:eat,", "zed"), ("lookat", "w:sleep,", "zip", 0), ("lookat", "w:sleep,", "zara", 0), ("lookat", "w:sleep,", "zed", 0)],
@@ -190,13 +190,13 @@ SHOTS = [
     S("rocks", TH("rocks", stage=[TU(520, 960)]), "Pip! Kiki! Bo! Let's play together!", who="tumble", beat="obstacle3", tag="Tumble asks the birds",
       actors=[TU(520, 960)], fx=[("face", 0.02, "tumble", "happy"), ("trunk", "w:play", "tumble", -60), ("nod", "w:together!", "tumble")],
       words=[("w:play", "LET'S PLAY!", .74, .24, .8, "sun")]),
-    S("rocks", (1100, 520, 1800), "Whoosh! The birds fly up, up, high into the sky. Tumble flaps his big ears... but elephants can't fly!", beat="obstacle3", tag="the birds fly up, Tumble flaps",
-      cam2=(1100, 500, 1800), actors=[TU(520, 960), PIP(1180, 930), KIKI(1380, 940), BO(1600, 934), MI(300, 430)],
+    S("rocks", (1000, 520, 1800), "Whoosh! The birds fly up, up, high into the sky. Tumble flaps his big ears... but elephants can't fly!", beat="obstacle3", tag="the birds fly up, Tumble flaps",
+      cam2=(1000, 500, 1800), actors=[TU(520, 960), PIP(1180, 930), KIKI(1380, 940), BO(1600, 934), MI(300, 430)],
       fx=[WING("w:Whoosh!", "pip", 29), WING("w:Whoosh!", "kiki", 29), WING("w:Whoosh!", "bo", 29), ("fly", "w:Whoosh!", "pip", 1300, 360, 2.4), ("fly", "w:Whoosh!", "kiki", 1560, 280, 2.6), ("fly", "w:Whoosh!", "bo", 1800, 380, 2.8),
           FLAP("w:flaps", "tumble", 11), ("face", "w:can't", "tumble", "wow")],
       words=[("w:up,", "UP, UP!", .7, .12, .8, "sun"), ("w:flaps", "FLAP, FLAP!", .42, .34, .7, "pill")]),
     S("rocks", (700, 660, 1400), "Can you flap your arms, like wings? Flap, flap, flap!", q=True, beat="obstacle3", tag="copy me: flap like wings", pause=3.0,
-      cam2=(700, 670, 1320), actors=[TU(520, 960), MI(1180, 840)], fx=[("face", 0.02, "tumble", "happy"), FLAP("w:Flap,", "tumble", 23), ("hop", "wait:0.6", "milo", 2)],
+      cam2=(700, 670, 1320), actors=[TU(420, 960), MI(1150, 860)], fx=[("face", 0.02, "tumble", "happy"), ("walk", "w:Flap,", "tumble", 200, 1.8), FLAP("w:Flap,", "tumble", 23), ("hop", "wait:0.6", "milo", 2)],
       words=[("w:Flap,", "FLAP, FLAP!", .74, .14, .8, "sun"), ("wait:0.4", "YOUR TURN!", .74, .3, .7, "pill")]),
     S("rocks", (800, 660, 1500), "Can an elephant fly, like a bird? Yes, or no?", q=True, beat="obstacle3", tag="question: can an elephant fly", pause=3.2,
       cam2=(810, 670, 1440), actors=[TU(520, 960)], fx=[("face", 0.02, "tumble", "wow"), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:1.8")]),
@@ -216,7 +216,7 @@ SHOTS = [
     S("savanna", WIDE, "The sun gets hotter, and hotter. Phew! Everybody on the savanna is hot.", beat="solution", tag="the sun gets hot",
       cam2=(960, 560, 1800), actors=[TU(560, 944), MI(1040, 560)], props=[SUN_S()], fx=[SPIN, ("face", 0.02, "tumble", "sad"), FLAP("w:Phew!", "tumble", 9),
           ("to", "w:hotter,", "#{p}hs", {"scale": 1.15, "transformOrigin": "50% 50%", "duration": .5, "yoyo": True, "repeat": 3}, "the sun glows")],
-      words=[("w:hotter,", "SO HOT!", .5, .12, .8, "sun")]),
+      words=[("w:hotter,", "SO HOT!", .5, .18, .8, "sun")]),
     S("savanna", TH("savanna", w=960, stage=[TU(560, 944)]), "I know! I can do something special, with my trunk! Come to the water hole, everybody!", who="tumble", beat="solution", tag="Tumble's idea: the water hole",
       actors=[TU(560, 944)], props=[prop("bulb", A13.think_bulb, 820, 560, .55, True)],
       fx=[("face", 0.02, "tumble", "wow"), ("show", "w:know!", "bulb"), ("face", "w:special,", "tumble", "happy"), ("trunk", "w:trunk!", "tumble", -80), ("hop", "w:everybody!", "tumble")],
@@ -245,9 +245,9 @@ SHOTS = [
           ("fly", 0.3, "pip", 900, 360, 3.2), ("fly", 0.5, "kiki", 1100, 280, 3.2), ("fly", 0.7, "bo", 1300, 380, 3.2)],
       words=[("w:go!", "WHEEE!", .3, .2, .9, "sun")]),
     S("waterhole", (700, 640, 1400), "Can you squirt, like Tumble? Lift your arm like a trunk, and... squirt!", q=True, beat="solution", tag="copy me: squirt", pause=3.0,
-      cam2=(700, 650, 1320), actors=[TU(420, 925), MI(150, 650)], props=[SQ("sq", 855, 734, 340, -40, 180)],
-      fx=[("face", 0.02, "tumble", "happy"), ("trunk", "w:Lift", "tumble", -40, .5), ("show", "w:squirt!", "sq"), ("hop", "wait:0.6", "milo")],
-      words=[("w:squirt!", "SQUIRT!", .74, .14, .8, "sun"), ("wait:0.4", "YOUR TURN!", .74, .3, .7, "pill")]),
+      cam2=(700, 650, 1320), actors=[TU(420, 925)], props=[SQ("sq", 855, 734, 340, -40, 180)],
+      fx=[("face", 0.02, "tumble", "happy"), ("trunk", "w:Lift", "tumble", -40, .5), ("show", "w:squirt!", "sq"), FLAP("wait:0.6", "tumble", 7)],
+      words=[("w:squirt!", "SQUIRT!", .74, .2, .8, "sun"), ("wait:0.4", "YOUR TURN!", .74, .36, .7, "pill")]),
     S("waterhole", TH("waterhole", stage=[TU(420, 925)]), "Look! Everyone can play my splash game! Tall, fast, or flying, we all play together!", who="tumble", beat="solution", tag="Tumble: we all play together",
       actors=[TU(420, 925)], fx=[("face", 0.02, "tumble", "happy"), ("hop", "w:Everyone", "tumble"), ("nod", "w:together!", "tumble")],
       words=[("w:splash", "SPLASH GAME!", .74, .2, .7, "sun"), ("w:together!", "ALL TOGETHER!", .74, .38, .66, "pill")]),
@@ -268,9 +268,9 @@ SHOTS = [
       words=[(TB(8), "PLAY TOGETHER!", .64, .2, .6, "pill")]),
     # ------------------------------------------------------------ WARM ENDING: everyone cool and happy, together
     S("waterhole", (1060, 600, 1900), "Now everybody is cool, and happy, playing together at the water hole.", trans="iris", beat="ending", tag="everybody cool and happy",
-      cam2=(1080, 610, 1820), actors=[TU(420, 925), Z1(1080, 925), Z2(1340, 930), GI(1660, 920, .6, True), PIP(300, 330, .42), KIKI(440, 290, .42), BO(580, 330, .42)],
+      cam2=(1080, 610, 1820), actors=[TU(420, 925), Z1(1080, 925), Z2(1340, 930), GI(1660, 920, .6, True), PIP(300, 400, .42), KIKI(440, 370, .42), BO(580, 400, .42)],
       fx=[("face", 0.02, "tumble", "happy"), ("face", 0.02, "gigi", "happy"), WING(0.1, "pip", 29), WING(0.1, "kiki", 29), WING(0.1, "bo", 29), ("hop", "w:happy,", "tumble"), ("nod", "w:together", "gigi")],
-      words=[("w:happy,", "COOL AND HAPPY!", .5, .14, .66, "sun")]),
+      words=[("w:happy,", "COOL AND HAPPY!", .44, .2, .66, "sun")]),
     S("waterhole", MB("waterhole", 820, 0, -40, stage=[MI(1200, 430)]), "Tumble, you did not need to be like your friends. You shared what you can do!", beat="ending", tag="Milo: you shared what you can do",
       actors=[MI(1200, 430)], fx=[("hop", "w:shared", "milo"), ("hop", "w:do!", "milo")],
       words=[("w:shared", "YOU SHARED!", .5, .12, .7, "sun")]),
@@ -281,7 +281,7 @@ SHOTS = [
     S("waterhole", (1060, 580, 1900), "Squirt and splash, run and fly! We play together, you and I!", beat="ending", tag="the closing rhyme", cam2=(1080, 590, 1820),
       actors=[TU(420, 925), Z1(1080, 925), Z2(1340, 930), GI(1660, 920, .6, True), MI(330, 430)],
       fx=[("face", 0.02, "tumble", "happy"), ("face", 0.02, "gigi", "happy"), ("hop", "w:Squirt", "milo"), ("hop", "w:run", "zip"), ("hop", "w:together,", "tumble"), ("nod", "w:I!", "gigi")],
-      words=[("w:Squirt", "SQUIRT AND SPLASH!", .5, .12, .6, "sun"), ("w:together,", "PLAY TOGETHER!", .5, .24, .58, "pill")]),
+      words=[("w:Squirt", "SQUIRT AND SPLASH!", .44, .18, .6, "sun"), ("w:together,", "PLAY TOGETHER!", .44, .3, .58, "pill")]),
     S("waterhole", (1100, 600, 1700), who="", sing=SING_END, beat="song", tag="song: hooray", cam2=(1080, 600, 1820),
       actors=[TU(420, 925), Z1(1080, 925), Z2(1340, 930), GI(1660, 920, .6, True), MI(330, 450)],
       fx=[("face", 0.02, "tumble", "happy"), ("face", 0.02, "gigi", "happy"), ("hop", 1.0, "milo"), ("hop", 1.6, "tumble"), ("hop", 2.0, "zip"), ("hop", 2.2, "zara"), ("nod", 1.4, "gigi")],
@@ -299,8 +299,8 @@ SHOTS = [
 # thumbnail (thumb.py): the promise: Tumble waving his trunk up at tall Gigi, who is busy eating; 2 words, none of the title's words, no watermark
 THUMBS = {
     "za_ep21": {"place": "acacia", "cam": (960, 560, 1500),
-                "actors": [("tumble", 560, 960, .78, False, "gsap.set('#P-trunk',{rotation:-70,svgOrigin:'392 -430'});"),
-                           ("giraffe", 1230, 930, .62, False, "")],
+                "actors": [("tumble", 560, 960, .78, False, "gsap.set('#P-trunk',{rotation:-115,svgOrigin:'392 -430'});"),
+                           ("giraffe", 1330, 930, .62, False, "")],
                 "props": [],
                 "words": [("HELLO, GIRAFFE!", 640, 250, 120, "sun", -5)]},
 }

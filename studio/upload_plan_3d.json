@@ -4001,14 +4001,17 @@
   "thumb": "brand/zoo/thumb_zc_ep19.jpg",
   "thumb_text": "GREEN LUNCH!",
   "seconds": 361.5,
-  "video_id": "4LJeteAbyQI",
+  "video_id": "MUNgKO94LOU",
   "thumb_set": true,
   "uploaded_by": "daily run Nov 29 2026 (session_014CFVfW4bE3Pi4XhFy7zDwo)",
-  "fix_needed": "Nov 29 daily run, after upload: at about 3:16-3:20 (shot 'question 2b') the YES sign's corner and the thinking dots touch Tula's head above her eye in the beak close-up. Fix by docs: frame the shot wider and higher (cam/cam2), stills, re-render, upload with upload_guard.py --replace 4LJeteAbyQI on the same slot (Dec 1 9:30 AM) BEFORE it goes public; old one Private + 'OLD (replaced): '.",
   "playlists": [
    "every",
    "facts"
-  ]
+  ],
+  "replaced_video_ids": [
+   "4LJeteAbyQI"
+  ],
+  "fix_done": "Nov 30 daily run (session_014CFVfY3L8LzdWnUBoG2WAa): 'question 2b' reframed (cam (960,520,1750), cam2 (960,510,1700)), lesson re-rendered in 4K, 190-200 s spliced into the AV1 on its keyframes; stills, frames, pace, watermark, bookends, 4K, review.py PASS; uploaded with --replace 4LJeteAbyQI on the same slot (Dec 1 9:30 AM) as MUNgKO94LOU."
  },
  {
   "file": "cartoon/za_ep20.mp4",

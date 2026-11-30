@@ -1,0 +1,124 @@
+{
+ "length": 346.6,
+ "shots": 56,
+ "visual_changes": 475,
+ "mean_gap": 0.73,
+ "longest_gap": 5.16,
+ "longest_gap_at": 320.4,
+ "over_6s": [],
+ "places": [
+  "jungle_eve",
+  "intro_gate",
+  "intro_logo",
+  "twig_eve",
+  "bumpy_eve",
+  "windy_eve",
+  "jungle_dusk",
+  "sleeptree",
+  "zoo_night"
+ ],
+ "picture_boards": [
+  "paper",
+  "paper_blue",
+  "paper_pink"
+ ],
+ "questions": 13,
+ "longest_without_question": 55.0,
+ "first_words_at": 0.42,
+ "shot_mean": 6.19,
+ "main_intro": {
+  "at": [
+   5.3,
+   330.6
+  ],
+  "seconds": 30.4
+ },
+ "beats": {
+  "hook": 1,
+  "song": 8,
+  "goal": 4,
+  "fact": 6,
+  "obstacle1": 5,
+  "obstacle2": 5,
+  "obstacle3": 4,
+  "low": 4,
+  "solution": 9,
+  "ending": 8
+ },
+ "fails": [],
+ "words_placed": "666/666",
+ "sync": {
+  "pauses_checked": 61,
+  "onset_err_mean_ms": 20.3,
+  "onset_err_max_ms": 50.0,
+  "suspect_words": [],
+  "cuts": 55,
+  "cuts_on_the_half_beat": 55,
+  "songs_entering_on_a_beat": "8/8",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.36, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (1ms)
+[initSession:screenshot] page.goto complete (241ms)
+[initSession:screenshot] GSAP proxy flush complete (248ms)
+[Browser:WARN] GSAP target #s0c1,#s0c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s3c1,#s3c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s4c1,#s4c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s6c1,#s6c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s7c1,#s7c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s8c1,#s8c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s9c1,#s9c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s10c1,#s10c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s23c1,#s23c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s24c1,#s24c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s27c1,#s27c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s28c1,#s28c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s29c1,#s29c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s30c1,#s30c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s31c1,#s31c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s32c1,#s32c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s33c1,#s33c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s34c1,#s34c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s35c1,#s35c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s36c1,#s36c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s37c1,#s37c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s38c1,#s38c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s39c1,#s39c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s40c1,#s40c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s40_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s40_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s40_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s40_mango-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s41c1,#s41c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s42c1,#s42c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s43c1,#s43c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s43_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s43_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s43_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s43_mango-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s44c1,#s44c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s45c1,#s45c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s47c1,#s47c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s48c1,#s48c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s49c1,#s49c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s49_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s49_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s49_mango-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s49_mango-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s50c1,#s50c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s51c1,#s51c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s54c1,#s54c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s55c1,#s55c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (1338ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1345ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1345ms)
+[initSession:screenshot] media + fonts + tailwind ready (1349ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1385ms)
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/za_ep22/za_ep22.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/za_ep22/za_ep22.mp4 346.6 s
+EXIT 0

@@ -4082,11 +4082,30 @@
   "date": "2026-11-30",
   "time": "3:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Tumble Find a Friend to Play With?",
-  "note": "Claimed Nov 29 2026 ~7:45 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVnNf379ftrTRXedDt): Savanna week story 4 (Tumble). Five new adventure themes written into docs/cartoon/build_plan.py by this build (upload_guard --next had no title)."
+  "note": "Claimed and built Nov 29 2026 by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVnNf379ftrTRXedDt): Savanna week story 4 (Tumble; Gigi the giraffe, the zebras and the birds Pip, Kiki and Bo do not speak). Five new adventure themes written into docs/cartoon/build_plan.py (--next had no title). Facts read at the source Nov 29 about 7:40 PM ET (SDZWA Library giraffe and plains zebra, Lincoln Park Zoo giraffe, WWF UK, Nat Geo Kids; quotes in the episode docstring); plan check passing (run again on the newest main before to_upload), listen.py --episode clean inside the tunes, stills of every shot (two full rounds, middle stills, changed shots in rounds 3-9), rendered in 4K three times (render 1 failed pace_check 8.5 s and showed words cut by pushes; render 2 showed the copy-me squirt early, detached from the trunk; both fixed), AV1 4K 351.0 s (320.6 s own content + the main intro at both ends) with the like-and-subscribe goodbye; pace 0 stretches over 8 s (longest 6.8 s), watermark and corner sheet, bookends, frames of render 3 looked at (middle and end of every shot, every answer reveal 1.1 s and 0.3 s before the cut, the rhyme and both tune shots), listen.py on the file (measures, does not hear), thumbnail looked at full size and at 168x94, review.py PASS. New: places acacia and waterhole. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep21.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it.",
+  "description": "Can Tumble find a friend to play with? It is a sunny morning on the savanna, and Tumble the baby elephant wants to play. But Gigi the giraffe is busy eating leaves high in the tree, the zebras run too fast, and his bird friends fly up into the sky... Then the sun gets hot, and Tumble has his very own idea at the water hole. A gentle savanna adventure for ages 2-6 about being different and playing together, with questions to answer, moves to copy and a little tune.\nKids see that giraffes eat leaves high up in the trees and grab them with a long tongue, that zebras live together in big groups called herds, and that elephants keep cool by squirting cool water over their bodies with their trunks.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance Library (Giraffe; Plains Zebra); Lincoln Park Zoo (Giraffe); WWF UK (Unforgettable elephant facts); National Geographic Kids (African elephant).",
+  "tags": [
+   "elephant for kids",
+   "baby elephant",
+   "giraffe for kids",
+   "zebra for kids",
+   "savanna animals for kids",
+   "making friends",
+   "playing together",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep21.jpg",
+  "thumb_text": "HELLO, GIRAFFE!",
+  "seconds": 351.0
  }
 ]

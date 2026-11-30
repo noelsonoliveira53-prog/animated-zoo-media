@@ -261,3 +261,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-11-29: gc_ep07: the small blue dot at the frame centre in the last frames of a board shot before an iris cut ("part 2 recap", "part 3 recap") is the known iris-wipe dot (za_ep12/13/17). OPEN in toon.py.
 - 2026-11-29: gc_ep07_short1: "LIQUID!" at pfy .69 in the pour shot touches the top of the two-line caption mid-shot. OPEN in the file (word readable, nothing hidden); 9:16 words stay at or above .66 when the line is long.
 - 2026-11-30: next build: keep answer signs and thinking dots clear of every face in close-ups (zc_ep19 defect) (why: review of cartoon/za_ep21.mp4)
+- 2026-11-30: next build: keep answer signs and thinking dots clear of every face in close-ups (zc_ep19 defect) (why: review of cartoon/za_ep20.mp4)

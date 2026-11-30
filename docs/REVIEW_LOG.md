@@ -309,3 +309,4 @@
 | 2026-11-30 | cartoon/zc_ep21_short2.mp4 | cartoon_short_90 | PASS | - | - | next build: keep answer signs and thinking dots clear of every face in close-ups (zc_ep19 defect) |
 | 2026-11-30 | cartoon/zc_ep21_short3.mp4 | cartoon_short_90 | PASS | - | - | next build: keep answer signs and thinking dots clear of every face in close-ups (zc_ep19 defect) |
 | 2026-11-30 | cartoon/zc_ep19.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | quick-check close-ups: subject top below 0.30 of the view for the whole shot (zc_ep19 question 2b fix) |
+| 2026-11-30 | cartoon/zc_ep19_short2.mp4 | cartoon_short_90 | PASS | - | - | - |

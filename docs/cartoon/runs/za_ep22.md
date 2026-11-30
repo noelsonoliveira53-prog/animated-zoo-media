@@ -78,7 +78,7 @@ Slot: Dec 1 2026, 1:30 PM ET (tomorrow's afternoon slot: the 6:31 AM daily run u
   every shot, the intro shots too, every question and copy-me 1.1 s before its cut as well (the check mark is on the right answer each time: NIGHT, NO,
   SMOOTH, TAIL, SAD, Y BRANCH, THREE, TAIL, Y SHAPE), the rhyme, both tune shots at a quarter and three quarters, the like-and-subscribe goodbye and
   the closing intro.
-- AV1 `cartoon/za_ep22.mp4` (about 22 min): AV1 + AAC, 3840x2160, 346.6 s, 71 MB; `--check4k`, MARK yes, BOOKENDS yes. `listen.py` on the file: -15.4 LUFS,
+- AV1 `cartoon/za_ep22.mp4` (about 22 min): AV1 + AAC, 3840x2160, 346.6 s, 79 MB; `--check4k`, MARK yes, BOOKENDS yes. `listen.py` on the file: -15.4 LUFS,
   true peak -1.4 dB, no clipped samples, no clicks, no silences, picture looked at (`cartoon/za_ep22_listen.png`, even level). With the speaking voice in
   the file it judges level and silences only. listen.py measures, it does not hear.
 - `review.py cartoon/za_ep22.mp4`: PASS (after the plan entry got its description and thumbnail; the first run failed on exactly those two), contact

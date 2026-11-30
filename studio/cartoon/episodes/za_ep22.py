@@ -240,8 +240,8 @@ SHOTS = [
       words=[("w:bendy,", "NOT BENDY!", .76, .16, .56, "pill"), ("w:bumpy,", "NOT BUMPY!", .76, .3, .56, "pill"), ("w:right.", "JUST RIGHT!", .24, .24, .6, "sun")]),
     S("sleeptree", (1000, 380, 1700), who="", sing=SING_PLAY, beat="song", tag="song: just right", cam2=(980, 420, 1300),
       actors=[MA(960, 578, .6), MI(1500, 300)], props=[BED(False)],
-      fx=[("face", 0.02, "mango", "happy"), ("fly", TB(1), "milo", 1300, 360, 2.0), ("fly", TB(6), "milo", 1500, 300, 2.0), TAIL(TB(2), 5), ("hop", TB(4), "mango"), ("hop", TB(12), "mango"),
-          ("word", TB(0), "NOT BENDY, NOT BUMPY!", {"x": 980, "y": 170, "size": 64, "cls": "sun", "hold": 4.4})],
+      fx=[("face", 0.02, "mango", "happy"), ("fly", TB(1), "milo", 1440, 430, 2.0), ("fly", TB(6), "milo", 1520, 310, 2.0), TAIL(TB(2), 5), ("hop", TB(4), "mango"), ("hop", TB(12), "mango"),
+          ("word", TB(0), "NOT BENDY, NOT BUMPY!", {"x": 860, "y": 200, "size": 60, "cls": "sun", "hold": 4.4})],
       words=[(TB(8), "JUST RIGHT!", .5, .3, .6, "pill")]),
     # ------------------------------------------------------------ WARM ENDING: Mango snuggles in under the moon
     S("sleeptree", (1000, 420, 1500), "Mango snuggles into her soft bed, and wraps her tail around the branch. Good night, little monkey.", trans="iris", beat="ending", tag="Mango snuggles in",

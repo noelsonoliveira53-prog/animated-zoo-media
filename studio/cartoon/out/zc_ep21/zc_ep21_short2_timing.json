@@ -1,0 +1,1723 @@
+{
+ "id": "zc_ep21_short2",
+ "total": 87.74929166666672,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.7,
+  "shots": 17,
+  "visual_changes": 84,
+  "mean_gap": 1.04,
+  "longest_gap": 3.98,
+  "longest_gap_at": 46.6,
+  "over_6s": [],
+  "places": [
+   "farm",
+   "barn",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 15.3,
+  "first_words_at": 0.42,
+  "shot_mean": 5.16,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "168/168",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 20.6,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the farm hook: how does Mama know?"
+  ],
+  [
+   0.79,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   1.96,
+   "action",
+   "clover nods"
+  ],
+  [
+   2.43,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "new shot",
+   "the farm way 2"
+  ],
+  [
+   4.04,
+   "word",
+   "2"
+  ],
+  [
+   7.05,
+   "action",
+   "clover walks"
+  ],
+  [
+   7.6,
+   "word",
+   "?"
+  ],
+  [
+   7.81,
+   "new shot",
+   "the farm question 2a"
+  ],
+  [
+   8.48,
+   "sign",
+   "SNIFF"
+  ],
+  [
+   8.83,
+   "sign",
+   "SING"
+  ],
+  [
+   10.83,
+   "thinking dot",
+   "1"
+  ],
+  [
+   11.5,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.17,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.66,
+   "answer",
+   "SNIFF"
+  ],
+  [
+   13.75,
+   "new shot",
+   "the farm Mama sniffs Clover"
+  ],
+  [
+   14.32,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   15.29,
+   "action",
+   "smell lines"
+  ],
+  [
+   15.29,
+   "word",
+   "SNIFF, SNIFF!"
+  ],
+  [
+   17.76,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the farm count the sniffs"
+  ],
+  [
+   20.69,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   20.69,
+   "word",
+   "1"
+  ],
+  [
+   20.99,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   20.99,
+   "word",
+   "2"
+  ],
+  [
+   21.21,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   21.21,
+   "word",
+   "3"
+  ],
+  [
+   22.19,
+   "new place",
+   "inside the cosy barn barn: licks and sniffs"
+  ],
+  [
+   24.27,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   24.65,
+   "word",
+   "CLEAN!"
+  ],
+  [
+   25.3,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   25.3,
+   "action",
+   "smell lines"
+  ],
+  [
+   26.25,
+   "new place",
+   "the picture board (pink) board: a few hours"
+  ],
+  [
+   27.15,
+   "action",
+   "the clock's hands go round"
+  ],
+  [
+   27.15,
+   "word",
+   "A FEW HOURS!"
+  ],
+  [
+   29.48,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.31,
+   "new shot",
+   "the picture board (pink) question 2d"
+  ],
+  [
+   33.87,
+   "sign",
+   "NEW"
+  ],
+  [
+   34.22,
+   "sign",
+   "GROWN UP"
+  ],
+  [
+   36.68,
+   "thinking dot",
+   "1"
+  ],
+  [
+   37.35,
+   "thinking dot",
+   "2"
+  ],
+  [
+   38.02,
+   "thinking dot",
+   "3"
+  ],
+  [
+   38.51,
+   "answer",
+   "NEW"
+  ],
+  [
+   39.69,
+   "new place",
+   "inside the cosy barn barn: from the start"
+  ],
+  [
+   40.29,
+   "word",
+   "BRAND NEW!"
+  ],
+  [
+   41.37,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   44.19,
+   "action",
+   "clover nods"
+  ],
+  [
+   45.31,
+   "new place",
+   "the zoo gate sniff like Mama"
+  ],
+  [
+   45.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   46.56,
+   "action",
+   "milo hops"
+  ],
+  [
+   46.56,
+   "word",
+   "SNIFF!"
+  ],
+  [
+   50.54,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.5,
+   "new place",
+   "the picture board question 2b"
+  ],
+  [
+   55.07,
+   "sign",
+   "NOSE"
+  ],
+  [
+   55.42,
+   "sign",
+   "EARS"
+  ],
+  [
+   57.06,
+   "thinking dot",
+   "1"
+  ],
+  [
+   57.73,
+   "thinking dot",
+   "2"
+  ],
+  [
+   58.4,
+   "thinking dot",
+   "3"
+  ],
+  [
+   58.89,
+   "answer",
+   "NOSE"
+  ],
+  [
+   60.0,
+   "new shot",
+   "the picture board board: her nose"
+  ],
+  [
+   60.45,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.45,
+   "word",
+   "NOSE!"
+  ],
+  [
+   62.42,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.69,
+   "new place",
+   "the farm it is Clover"
+  ],
+  [
+   64.92,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   66.03,
+   "action",
+   "mama nods"
+  ],
+  [
+   66.03,
+   "word",
+   "IT IS CLOVER!"
+  ],
+  [
+   67.81,
+   "new place",
+   "the zoo at sunset hug yourself"
+  ],
+  [
+   69.81,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.81,
+   "word",
+   "HUG!"
+  ],
+  [
+   71.22,
+   "action",
+   "milo hops"
+  ],
+  [
+   74.69,
+   "new place",
+   "the farm say it: sniffs"
+  ],
+  [
+   74.86,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   76.48,
+   "action",
+   "mama sniffs"
+  ],
+  [
+   77.81,
+   "new place",
+   "inside the cosy barn question 2c"
+  ],
+  [
+   80.91,
+   "sign",
+   "YES"
+  ],
+  [
+   81.26,
+   "sign",
+   "NO"
+  ],
+  [
+   82.47,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.14,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.82,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.3,
+   "answer",
+   "YES"
+  ],
+  [
+   85.62,
+   "new place",
+   "the farm super"
+  ],
+  [
+   86.32,
+   "action",
+   "mama nods"
+  ],
+  [
+   86.32,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "farm",
+   "say": "How does a mama sheep know her lamb?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 2.0135833333333335,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.19
+    ],
+    [
+     "does",
+     0.19,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.37
+    ],
+    [
+     "mama",
+     0.37,
+     0.8
+    ],
+    [
+     "sheep",
+     0.8,
+     1.23
+    ],
+    [
+     "know",
+     1.23,
+     1.41
+    ],
+    [
+     "her",
+     1.41,
+     1.54
+    ],
+    [
+     "lamb?",
+     1.54,
+     2.01
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how does Mama know?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Clever way number two! What does Mama do when Clover comes close?",
+   "t0": 2.8125,
+   "t1": 7.8125,
+   "v0": 2.9735833333333335,
+   "dur": 4.629708333333333,
+   "words": [
+    [
+     "Clever",
+     0.0,
+     0.5
+    ],
+    [
+     "way",
+     0.5,
+     0.76
+    ],
+    [
+     "number",
+     0.76,
+     1.07
+    ],
+    [
+     "two!",
+     1.07,
+     1.57
+    ],
+    [
+     "What",
+     2.03,
+     2.17
+    ],
+    [
+     "does",
+     2.17,
+     2.35
+    ],
+    [
+     "Mama",
+     2.35,
+     2.75
+    ],
+    [
+     "do",
+     2.75,
+     3.09
+    ],
+    [
+     "when",
+     3.09,
+     3.27
+    ],
+    [
+     "Clover",
+     3.27,
+     3.73
+    ],
+    [
+     "comes",
+     3.73,
+     4.08
+    ],
+    [
+     "close?",
+     4.08,
+     4.63
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "way 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Does she sniff her? Or sing to her?",
+   "t0": 7.8125,
+   "t1": 13.75,
+   "v0": 8.143291666666666,
+   "dur": 2.1965,
+   "words": [
+    [
+     "Does",
+     0.01,
+     0.17
+    ],
+    [
+     "she",
+     0.17,
+     0.34
+    ],
+    [
+     "sniff",
+     0.34,
+     0.7
+    ],
+    [
+     "her?",
+     0.7,
+     0.97
+    ],
+    [
+     "Or",
+     1.22,
+     1.36
+    ],
+    [
+     "sing",
+     1.36,
+     1.72
+    ],
+    [
+     "to",
+     1.72,
+     1.88
+    ],
+    [
+     "her?",
+     1.88,
+     2.196
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "She sniffs her! Sniff, sniff. Mama knows Clover's smell.",
+   "t0": 13.75,
+   "t1": 18.4375,
+   "v0": 14.079791666666667,
+   "dur": 4.133875,
+   "words": [
+    [
+     "She",
+     0.04,
+     0.24
+    ],
+    [
+     "sniffs",
+     0.24,
+     0.69
+    ],
+    [
+     "her!",
+     0.69,
+     0.97
+    ],
+    [
+     "Sniff,",
+     1.21,
+     1.57
+    ],
+    [
+     "sniff.",
+     1.57,
+     2.05
+    ],
+    [
+     "Mama",
+     2.35,
+     2.71
+    ],
+    [
+     "knows",
+     2.71,
+     3.12
+    ],
+    [
+     "Clover's",
+     3.12,
+     3.68
+    ],
+    [
+     "smell.",
+     3.68,
+     4.13
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama sniffs Clover",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Let's count Mama's sniffs! One, two, three!",
+   "t0": 18.4375,
+   "t1": 22.1875,
+   "v0": 18.75366666666667,
+   "dur": 3.0205416666666665,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.35
+    ],
+    [
+     "count",
+     0.35,
+     0.64
+    ],
+    [
+     "Mama's",
+     0.64,
+     1.01
+    ],
+    [
+     "sniffs!",
+     1.01,
+     1.64
+    ],
+    [
+     "One,",
+     1.94,
+     2.24
+    ],
+    [
+     "two,",
+     2.24,
+     2.46
+    ],
+    [
+     "three!",
+     2.46,
+     3.02
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the sniffs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "When a lamb is born, Mama licks it clean, and sniffs it.",
+   "t0": 22.1875,
+   "t1": 26.25,
+   "v0": 22.31420833333334,
+   "dur": 3.703375,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.14
+    ],
+    [
+     "a",
+     0.14,
+     0.18
+    ],
+    [
+     "lamb",
+     0.18,
+     0.59
+    ],
+    [
+     "is",
+     0.59,
+     0.78
+    ],
+    [
+     "born,",
+     0.78,
+     1.33
+    ],
+    [
+     "Mama",
+     1.65,
+     1.96
+    ],
+    [
+     "licks",
+     1.96,
+     2.24
+    ],
+    [
+     "it",
+     2.24,
+     2.34
+    ],
+    [
+     "clean,",
+     2.34,
+     2.84
+    ],
+    [
+     "and",
+     2.84,
+     2.99
+    ],
+    [
+     "sniffs",
+     2.99,
+     3.43
+    ],
+    [
+     "it.",
+     3.43,
+     3.7
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "barn: licks and sniffs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "In just a few hours, Mama learns her own lamb's smell!",
+   "t0": 26.25,
+   "t1": 30.3125,
+   "v0": 26.557583333333344,
+   "dur": 3.4364583333333334,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.12
+    ],
+    [
+     "just",
+     0.12,
+     0.35
+    ],
+    [
+     "a",
+     0.35,
+     0.38
+    ],
+    [
+     "few",
+     0.38,
+     0.59
+    ],
+    [
+     "hours,",
+     0.59,
+     1.18
+    ],
+    [
+     "Mama",
+     1.45,
+     1.8
+    ],
+    [
+     "learns",
+     1.8,
+     2.16
+    ],
+    [
+     "her",
+     2.16,
+     2.29
+    ],
+    [
+     "own",
+     2.29,
+     2.57
+    ],
+    [
+     "lamb's",
+     2.57,
+     2.92
+    ],
+    [
+     "smell!",
+     2.92,
+     3.436
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: a few hours",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Hmm. Does Mama learn her lamb's smell when it is brand new, or when it is all grown up?",
+   "t0": 30.3125,
+   "t1": 39.6875,
+   "v0": 30.53404166666668,
+   "dur": 5.654958333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Does",
+     0.69,
+     0.9
+    ],
+    [
+     "Mama",
+     0.9,
+     1.23
+    ],
+    [
+     "learn",
+     1.23,
+     1.47
+    ],
+    [
+     "her",
+     1.47,
+     1.6
+    ],
+    [
+     "lamb's",
+     1.6,
+     2.08
+    ],
+    [
+     "smell",
+     2.08,
+     2.62
+    ],
+    [
+     "when",
+     2.62,
+     2.74
+    ],
+    [
+     "it",
+     2.74,
+     2.82
+    ],
+    [
+     "is",
+     2.82,
+     2.97
+    ],
+    [
+     "brand",
+     2.97,
+     3.34
+    ],
+    [
+     "new,",
+     3.34,
+     3.71
+    ],
+    [
+     "or",
+     4.15,
+     4.41
+    ],
+    [
+     "when",
+     4.41,
+     4.54
+    ],
+    [
+     "it",
+     4.54,
+     4.62
+    ],
+    [
+     "is",
+     4.62,
+     4.78
+    ],
+    [
+     "all",
+     4.78,
+     5.02
+    ],
+    [
+     "grown",
+     5.02,
+     5.32
+    ],
+    [
+     "up?",
+     5.32,
+     5.65
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "Brand new! Mama remembers her own lamb's smell, right from the start.",
+   "t0": 39.6875,
+   "t1": 45.3125,
+   "v0": 39.929000000000016,
+   "dur": 4.921916666666666,
+   "words": [
+    [
+     "Brand",
+     0.0,
+     0.36
+    ],
+    [
+     "new!",
+     0.36,
+     0.77
+    ],
+    [
+     "Mama",
+     1.06,
+     1.44
+    ],
+    [
+     "remembers",
+     1.44,
+     1.92
+    ],
+    [
+     "her",
+     1.92,
+     2.05
+    ],
+    [
+     "own",
+     2.05,
+     2.32
+    ],
+    [
+     "lamb's",
+     2.32,
+     2.7
+    ],
+    [
+     "smell,",
+     2.7,
+     3.28
+    ],
+    [
+     "right",
+     3.66,
+     3.97
+    ],
+    [
+     "from",
+     3.97,
+     4.18
+    ],
+    [
+     "the",
+     4.18,
+     4.26
+    ],
+    [
+     "start.",
+     4.26,
+     4.92
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "barn: from the start",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Wiggle your nose, and sniff, like Mama! Sniff, sniff!",
+   "t0": 45.3125,
+   "t1": 52.5,
+   "v0": 45.39091666666668,
+   "dur": 3.633375,
+   "words": [
+    [
+     "Wiggle",
+     0.0,
+     0.36
+    ],
+    [
+     "your",
+     0.36,
+     0.52
+    ],
+    [
+     "nose,",
+     0.52,
+     1.03
+    ],
+    [
+     "and",
+     1.03,
+     1.17
+    ],
+    [
+     "sniff,",
+     1.17,
+     1.54
+    ],
+    [
+     "like",
+     1.54,
+     1.73
+    ],
+    [
+     "Mama!",
+     1.73,
+     2.22
+    ],
+    [
+     "Sniff,",
+     2.6,
+     3.02
+    ],
+    [
+     "sniff!",
+     3.02,
+     3.63
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "sniff like Mama",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Up close, does Mama check with her nose, or her ears?",
+   "t0": 52.5,
+   "t1": 60.0,
+   "v0": 52.56429166666668,
+   "dur": 4.006125,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Up",
+     0.67,
+     0.82
+    ],
+    [
+     "close,",
+     0.82,
+     1.41
+    ],
+    [
+     "does",
+     1.41,
+     1.65
+    ],
+    [
+     "Mama",
+     1.65,
+     1.95
+    ],
+    [
+     "check",
+     1.95,
+     2.3
+    ],
+    [
+     "with",
+     2.3,
+     2.42
+    ],
+    [
+     "her",
+     2.42,
+     2.51
+    ],
+    [
+     "nose,",
+     2.51,
+     3.1
+    ],
+    [
+     "or",
+     3.1,
+     3.26
+    ],
+    [
+     "her",
+     3.26,
+     3.41
+    ],
+    [
+     "ears?",
+     3.41,
+     4.006
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Her nose! Up close, Mama sniffs to be sure it is her lamb.",
+   "t0": 60.0,
+   "t1": 64.6875,
+   "v0": 60.31041666666668,
+   "dur": 4.056,
+   "words": [
+    [
+     "Her",
+     0.01,
+     0.14
+    ],
+    [
+     "nose!",
+     0.14,
+     0.74
+    ],
+    [
+     "Up",
+     1.06,
+     1.22
+    ],
+    [
+     "close,",
+     1.22,
+     1.8
+    ],
+    [
+     "Mama",
+     1.8,
+     2.11
+    ],
+    [
+     "sniffs",
+     2.11,
+     2.59
+    ],
+    [
+     "to",
+     2.59,
+     2.69
+    ],
+    [
+     "be",
+     2.69,
+     2.84
+    ],
+    [
+     "sure",
+     2.84,
+     3.17
+    ],
+    [
+     "it",
+     3.17,
+     3.25
+    ],
+    [
+     "is",
+     3.25,
+     3.38
+    ],
+    [
+     "her",
+     3.38,
+     3.5
+    ],
+    [
+     "lamb.",
+     3.5,
+     4.056
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: her nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Sniff, sniff. Yes! It is Clover!",
+   "t0": 64.6875,
+   "t1": 67.8125,
+   "v0": 64.90641666666669,
+   "dur": 2.551833333333333,
+   "words": [
+    [
+     "Sniff,",
+     0.01,
+     0.37
+    ],
+    [
+     "sniff.",
+     0.37,
+     0.77
+    ],
+    [
+     "Yes!",
+     1.12,
+     1.55
+    ],
+    [
+     "It",
+     1.55,
+     1.62
+    ],
+    [
+     "is",
+     1.62,
+     1.89
+    ],
+    [
+     "Clover!",
+     1.89,
+     2.55
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it is Clover",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Give yourself a big, cosy hug, like a happy lamb!",
+   "t0": 67.8125,
+   "t1": 74.6875,
+   "v0": 67.99825000000003,
+   "dur": 3.712083333333333,
+   "words": [
+    [
+     "Give",
+     0.01,
+     0.25
+    ],
+    [
+     "yourself",
+     0.25,
+     0.69
+    ],
+    [
+     "a",
+     0.69,
+     0.75
+    ],
+    [
+     "big,",
+     0.75,
+     1.25
+    ],
+    [
+     "cosy",
+     1.25,
+     1.81
+    ],
+    [
+     "hug,",
+     1.81,
+     2.28
+    ],
+    [
+     "like",
+     2.56,
+     2.72
+    ],
+    [
+     "a",
+     2.72,
+     2.75
+    ],
+    [
+     "happy",
+     2.75,
+     3.22
+    ],
+    [
+     "lamb!",
+     3.22,
+     3.71
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hug yourself",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Say it with me. Mama sniffs her lamb!",
+   "t0": 74.6875,
+   "t1": 77.8125,
+   "v0": 74.85033333333337,
+   "dur": 2.757041666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.59
+    ],
+    [
+     "me.",
+     0.59,
+     0.92
+    ],
+    [
+     "Mama",
+     1.25,
+     1.63
+    ],
+    [
+     "sniffs",
+     1.63,
+     2.09
+    ],
+    [
+     "her",
+     2.09,
+     2.2
+    ],
+    [
+     "lamb!",
+     2.2,
+     2.757
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: sniffs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "Quick check! Does Mama know Clover's smell? Yes, or no?",
+   "t0": 77.8125,
+   "t1": 85.625,
+   "v0": 78.14737500000004,
+   "dur": 3.8375416666666666,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.64
+    ],
+    [
+     "Does",
+     0.64,
+     0.83
+    ],
+    [
+     "Mama",
+     0.83,
+     1.13
+    ],
+    [
+     "know",
+     1.13,
+     1.31
+    ],
+    [
+     "Clover's",
+     1.31,
+     1.88
+    ],
+    [
+     "smell?",
+     1.88,
+     2.34
+    ],
+    [
+     "Yes,",
+     2.76,
+     3.25
+    ],
+    [
+     "or",
+     3.25,
+     3.42
+    ],
+    [
+     "no?",
+     3.42,
+     3.838
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Yes! Super!",
+   "t0": 85.625,
+   "t1": 87.34929166666672,
+   "v0": 85.72491666666672,
+   "dur": 1.204375,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.6
+    ],
+    [
+     "Super!",
+     0.6,
+     1.2
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -314,11 +314,11 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep21": {"place": "meadow", "cam": (560, 700, 1150), "actors": [("lamb", 420, 950, .75, False, ""), ("sheep_mama", 1160, 930, .62, True, "")],
-                "props": [(A.calls_pink, 660, 700, .8)], "words": [("BAA?", 900, 190, 190, "sun")]},
+    "zc_ep21": {"place": "meadow", "cam": (640, 700, 1150), "actors": [("lamb", 420, 950, .75, False, ""), ("sheep_mama", 1060, 930, .5, True, "")],
+                "props": [(A.calls_pink, 650, 700, .62)], "words": [("BAA?", 900, 190, 190, "sun")]},
     "zc_ep21_short1": {"place": "meadow", "cam": (960, 640, 1300), "props": [(A.ear, 960, 640, 1.0), (A.calls_pink, 600, 640, 1.0)], "words": [("LISTEN!", 540, 1600, 210, "sun")]},
-    "zc_ep21_short2": {"place": "farm", "cam": (760, 680, 1040), "actors": [("lamb", 520, 935, .52, False, ""), ("sheep_mama", 1010, 935, .74, True, "")],
+    "zc_ep21_short2": {"place": "farm", "cam": (790, 690, 1500), "actors": [("lamb", 520, 935, .52, False, ""), ("sheep_mama", 1010, 935, .74, True, "")],
                        "props": [(A.smell, 736, 700, .45)], "words": [("SNIFF!", 540, 1600, 230, "sun")]},
-    "zc_ep21_short3": {"place": "meadow", "cam": (900, 700, 1500), "actors": [("sheep_woolly", 660, 925, .6, False, ""), ("sheep_daisy", 1060, 940, .6, True, ""), ("lamb", 900, 990, .5, False, "")],
+    "zc_ep21_short3": {"place": "meadow", "cam": (900, 700, 1700), "actors": [("lamb", 520, 950, .42, False, ""), ("sheep_woolly", 800, 935, .5, False, ""), ("sheep_daisy", 1150, 940, .5, True, "")],
                        "words": [("FLOCK!", 540, 1600, 230, "sun")]},
 }

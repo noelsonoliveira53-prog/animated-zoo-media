@@ -1,8 +1,8 @@
 # gc_ep07 "Why Does Ice Melt? Gizmo Explains": built (Gizmo daily run, Nov 29 9:41 PM to Nov 30 ET, session_014CFVfVQAgNcv615ecFaKQm)
 
 ## Result in one line
-A new 2D explainer on ice, melting and freezing (Gizmo's main intro at both ends) and its three Shorts were built and checked and left "to_upload"
-(explainer Dec 2 2:10 PM, Shorts Dec 3 7:10 PM, Dec 4 12:10 PM, Dec 5 8:10 AM). UPLOAD: see the section "Upload" at the end.
+A new 2D explainer on ice, melting and freezing (Gizmo's main intro at both ends) and its three Shorts were built, checked and SCHEDULED on Gizmo Explains:
+gc_ep07 hj4b2eAJFN4 (Dec 2 2:10 PM), gc_ep07_short1 7VfDqpFm6vg (Dec 3 7:10 PM), gc_ep07_short2 oQPB0zK-e5U (Dec 4 12:10 PM), gc_ep07_short3 1WzEOAfQklg (Dec 5 8:10 AM).
 `upload_guard.py --audit --channel gizmo` at the start: 24 live videos, 0 failures. `--next` printed nothing unfinished and no Shorts missing, so this run took the next title.
 
 ## Files
@@ -35,3 +35,11 @@ Safety: no stove, oven or hot water; the only things to do are pretend moves, ru
 - How Gizmo's voice and the music sound to a person (listen.py measures; it does not hear). Pronunciation is Noelson's call.
 - review.py: no lesson spec for the word check, no --job for the scene plan (as for gc_ep01-06).
 - No dub tracks (the 3-language rule waits for Noelson's yes on a voice).
+
+## Upload (Nov 30, about 12:35-1:05 AM ET)
+- No Zoo upload commit in the 30 minutes before; Studio was already on Gizmo Explains (drawer "Gizmo Explains", URL channel id UCJaMYOrKCEA54kaOMyYNiKQ), read again on every dialog's Schedule step.
+- window.__SHA = 6a230f8 (the pushed "to_upload" commit), window.__PLAN = upload_plan_gizmo_v3.json (zmeta patched in-page to read it); upload_guard OK TO UPLOAD x4; zlive live = [] on the Videos list (rows_read 15) and the Shorts list (22-24); each armed file's size matched the local file (short2 = render 2).
+- Made for kids, custom thumbnail set (data: / i9.ytimg image read in the dialog), title and description from the plan; each confirmation read ("will be set to public on ..."); Shorts list afterwards shows the three rows "Scheduled" Dec 3/4/5. Each id committed and pushed right after its confirmation.
+- Studio's checks: the explainer showed "We're still checking your content" (acknowledged with "Got it", as for gc_ep06); Short 2 and Short 3 read "Checks complete. No issues found."; Short 1 was still checking when scheduled. Results not read later.
+- Upload count: 15 "scheduled" commit messages in the 24 hours before (the clone has no older history, so this is from commit messages only), 19 with these four; Studio showed no "Daily upload limit reached".
+- Studio switched back to The Animated Zoo (drawer "The Animated Zoo", URL UC1YuY8nqnViTtm85qxE_M1w).

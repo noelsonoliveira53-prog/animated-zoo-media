@@ -260,3 +260,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-11-29: gc_ep07_short2 render 1: the snowy-yard shot's 9:16 camera (x 900) cut Gizmo's arm at the left edge (Gizmo at x 560). FIXED (pcam x 800), Short 2 rendered again. Same rule as gc_ep05: a pcam is checked against Gizmo's x.
 - 2026-11-29: gc_ep07: the small blue dot at the frame centre in the last frames of a board shot before an iris cut ("part 2 recap", "part 3 recap") is the known iris-wipe dot (za_ep12/13/17). OPEN in toon.py.
 - 2026-11-29: gc_ep07_short1: "LIQUID!" at pfy .69 in the pour shot touches the top of the two-line caption mid-shot. OPEN in the file (word readable, nothing hidden); 9:16 words stay at or above .66 when the line is long.
+- 2026-11-30: next build: keep answer signs and thinking dots clear of every face in close-ups (zc_ep19 defect) (why: review of cartoon/za_ep21.mp4)

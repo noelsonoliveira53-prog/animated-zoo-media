@@ -1,0 +1,1700 @@
+{
+ "id": "zc_ep22_short2",
+ "total": 87.0429166666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.0,
+  "shots": 17,
+  "visual_changes": 80,
+  "mean_gap": 1.09,
+  "longest_gap": 4.98,
+  "longest_gap_at": 34.1,
+  "over_6s": [],
+  "places": [
+   "snowwood",
+   "logglade",
+   "leafwood",
+   "zoo",
+   "dusk_wood",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper",
+   "paper_pink"
+  ],
+  "questions": 10,
+  "longest_without_question": 17.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.12,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "167/167",
+  "sync": {
+   "pauses_checked": 13,
+   "onset_err_mean_ms": 28.5,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the edge of the wood on a snowy winter night hook: where?"
+  ],
+  [
+   0.2,
+   "action",
+   "the z's float"
+  ],
+  [
+   2.34,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "new place",
+   "the clearing with the big log secret 2"
+  ],
+  [
+   4.26,
+   "word",
+   "2"
+  ],
+  [
+   6.45,
+   "action",
+   "hazel looks"
+  ],
+  [
+   7.01,
+   "word",
+   "?"
+  ],
+  [
+   7.5,
+   "new shot",
+   "the clearing with the big log question 2a"
+  ],
+  [
+   7.72,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   7.72,
+   "sign",
+   "NEST"
+  ],
+  [
+   8.07,
+   "sign",
+   "TREE"
+  ],
+  [
+   10.7,
+   "thinking dot",
+   "1"
+  ],
+  [
+   11.37,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.04,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.53,
+   "answer",
+   "NEST"
+  ],
+  [
+   13.75,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   13.75,
+   "new place",
+   "the leafy path she gathers leaves"
+  ],
+  [
+   14.54,
+   "word",
+   "LEAVES!"
+  ],
+  [
+   16.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.06,
+   "new place",
+   "the picture board (blue) board: count the leaves"
+  ],
+  [
+   20.79,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.79,
+   "word",
+   "1"
+  ],
+  [
+   21.1,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.1,
+   "word",
+   "2"
+  ],
+  [
+   21.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.33,
+   "word",
+   "3"
+  ],
+  [
+   22.19,
+   "new place",
+   "the picture board board: grass and twigs"
+  ],
+  [
+   23.35,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.35,
+   "word",
+   "GRASS!"
+  ],
+  [
+   24.48,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.48,
+   "word",
+   "TWIGS!"
+  ],
+  [
+   25.62,
+   "new place",
+   "the zoo gate scoop the leaves"
+  ],
+  [
+   26.0,
+   "action",
+   "milo hops"
+  ],
+  [
+   28.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   28.34,
+   "word",
+   "SCOOP!"
+  ],
+  [
+   30.86,
+   "action",
+   "milo hops"
+  ],
+  [
+   32.81,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   32.81,
+   "new place",
+   "the edge of the wood at dusk a cozy spot"
+  ],
+  [
+   33.08,
+   "action",
+   "hazel walks"
+  ],
+  [
+   34.08,
+   "word",
+   "COZY SPOT!"
+  ],
+  [
+   39.06,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   39.06,
+   "new shot",
+   "the edge of the wood at dusk point to the nest"
+  ],
+  [
+   40.48,
+   "action",
+   "hazel looks"
+  ],
+  [
+   41.98,
+   "word",
+   "POINT!"
+  ],
+  [
+   45.94,
+   "new place",
+   "the picture board (pink) board: the nest keeps out rain"
+  ],
+  [
+   46.34,
+   "action",
+   "the nest breathes slowly"
+  ],
+  [
+   47.71,
+   "word",
+   "NO RAIN!"
+  ],
+  [
+   49.69,
+   "new shot",
+   "the picture board (pink) question 2c"
+  ],
+  [
+   52.37,
+   "sign",
+   "YES"
+  ],
+  [
+   52.72,
+   "sign",
+   "NO"
+  ],
+  [
+   53.93,
+   "thinking dot",
+   "1"
+  ],
+  [
+   54.6,
+   "thinking dot",
+   "2"
+  ],
+  [
+   55.27,
+   "thinking dot",
+   "3"
+  ],
+  [
+   55.76,
+   "answer",
+   "YES"
+  ],
+  [
+   56.88,
+   "new place",
+   "the edge of the wood on a snowy winter night snug inside"
+  ],
+  [
+   57.08,
+   "action",
+   "the z's float"
+  ],
+  [
+   60.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.33,
+   "word",
+   "SNUG!"
+  ],
+  [
+   61.56,
+   "new shot",
+   "the edge of the wood on a snowy winter night let her sleep"
+  ],
+  [
+   61.76,
+   "action",
+   "the z's float"
+  ],
+  [
+   62.06,
+   "action",
+   "the nest breathes slowly"
+  ],
+  [
+   65.91,
+   "word",
+   "HUSH..."
+  ],
+  [
+   66.88,
+   "new place",
+   "the zoo at sunset finger on your lips"
+  ],
+  [
+   67.19,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.31,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.31,
+   "word",
+   "HUSH!"
+  ],
+  [
+   72.81,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   72.81,
+   "new place",
+   "the edge of the wood at dusk say it: leaf nest"
+  ],
+  [
+   72.99,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.54,
+   "action",
+   "hazel nods"
+  ],
+  [
+   76.56,
+   "new place",
+   "the picture board question 2b"
+  ],
+  [
+   78.85,
+   "sign",
+   "LEAVES"
+  ],
+  [
+   79.2,
+   "sign",
+   "ROCKS"
+  ],
+  [
+   80.81,
+   "thinking dot",
+   "1"
+  ],
+  [
+   81.48,
+   "thinking dot",
+   "2"
+  ],
+  [
+   82.16,
+   "thinking dot",
+   "3"
+  ],
+  [
+   82.64,
+   "answer",
+   "LEAVES"
+  ],
+  [
+   83.75,
+   "new place",
+   "the leafy path super"
+  ],
+  [
+   84.84,
+   "action",
+   "hazel nods"
+  ],
+  [
+   84.84,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "snowwood",
+   "say": "Where do hedgehogs sleep in winter?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 1.9250416666666668,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.13
+    ],
+    [
+     "do",
+     0.13,
+     0.27
+    ],
+    [
+     "hedgehogs",
+     0.27,
+     0.87
+    ],
+    [
+     "sleep",
+     0.87,
+     1.22
+    ],
+    [
+     "in",
+     1.22,
+     1.36
+    ],
+    [
+     "winter?",
+     1.36,
+     1.92
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: where?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Sleepy secret number two! Where does Hazel sleep all winter?",
+   "t0": 2.8125,
+   "t1": 7.5,
+   "v0": 2.885041666666667,
+   "dur": 4.127666666666666,
+   "words": [
+    [
+     "Sleepy",
+     0.01,
+     0.51
+    ],
+    [
+     "secret",
+     0.51,
+     1.06
+    ],
+    [
+     "number",
+     1.06,
+     1.37
+    ],
+    [
+     "two!",
+     1.37,
+     1.87
+    ],
+    [
+     "Where",
+     2.25,
+     2.37
+    ],
+    [
+     "does",
+     2.37,
+     2.53
+    ],
+    [
+     "Hazel",
+     2.53,
+     2.93
+    ],
+    [
+     "sleep",
+     2.93,
+     3.32
+    ],
+    [
+     "all",
+     3.32,
+     3.56
+    ],
+    [
+     "winter?",
+     3.56,
+     4.128
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "In a nest of leaves? Or up in a tree?",
+   "t0": 7.5,
+   "t1": 13.75,
+   "v0": 7.552708333333333,
+   "dur": 2.657958333333333,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.14
+    ],
+    [
+     "a",
+     0.14,
+     0.17
+    ],
+    [
+     "nest",
+     0.17,
+     0.57
+    ],
+    [
+     "of",
+     0.57,
+     0.69
+    ],
+    [
+     "leaves?",
+     0.69,
+     1.33
+    ],
+    [
+     "Or",
+     1.54,
+     1.78
+    ],
+    [
+     "up",
+     1.78,
+     1.98
+    ],
+    [
+     "in",
+     1.98,
+     2.07
+    ],
+    [
+     "a",
+     2.07,
+     2.12
+    ],
+    [
+     "tree?",
+     2.12,
+     2.658
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "In a nest of leaves! Hazel gathers dry leaves, grass and twigs.",
+   "t0": 13.75,
+   "t1": 19.0625,
+   "v0": 13.950666666666665,
+   "dur": 4.753708333333333,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "a",
+     0.11,
+     0.14
+    ],
+    [
+     "nest",
+     0.14,
+     0.47
+    ],
+    [
+     "of",
+     0.47,
+     0.59
+    ],
+    [
+     "leaves!",
+     0.59,
+     1.2
+    ],
+    [
+     "Hazel",
+     1.59,
+     1.96
+    ],
+    [
+     "gathers",
+     1.96,
+     2.46
+    ],
+    [
+     "dry",
+     2.46,
+     2.84
+    ],
+    [
+     "leaves,",
+     2.84,
+     3.42
+    ],
+    [
+     "grass",
+     3.42,
+     4.01
+    ],
+    [
+     "and",
+     4.01,
+     4.17
+    ],
+    [
+     "twigs.",
+     4.17,
+     4.75
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "she gathers leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Let's count the leaves. One, two, three!",
+   "t0": 19.0625,
+   "t1": 22.1875,
+   "v0": 19.244375,
+   "dur": 2.65025,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.69
+    ],
+    [
+     "leaves.",
+     0.69,
+     1.29
+    ],
+    [
+     "One,",
+     1.55,
+     1.86
+    ],
+    [
+     "two,",
+     1.86,
+     2.09
+    ],
+    [
+     "three!",
+     2.09,
+     2.65
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "board: count the leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "She uses dry grass, and little twigs, too!",
+   "t0": 22.1875,
+   "t1": 25.625,
+   "v0": 22.434625000000004,
+   "dur": 2.9832083333333332,
+   "words": [
+    [
+     "She",
+     0.02,
+     0.17
+    ],
+    [
+     "uses",
+     0.17,
+     0.58
+    ],
+    [
+     "dry",
+     0.58,
+     0.92
+    ],
+    [
+     "grass,",
+     0.92,
+     1.52
+    ],
+    [
+     "and",
+     1.52,
+     1.87
+    ],
+    [
+     "little",
+     1.87,
+     2.05
+    ],
+    [
+     "twigs,",
+     2.05,
+     2.51
+    ],
+    [
+     "too!",
+     2.51,
+     2.98
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: grass and twigs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Scoop up some leaves with your hands. Scoop, scoop!",
+   "t0": 25.625,
+   "t1": 32.8125,
+   "v0": 25.95783333333334,
+   "dur": 3.3834583333333335,
+   "words": [
+    [
+     "Scoop",
+     0.04,
+     0.38
+    ],
+    [
+     "up",
+     0.38,
+     0.55
+    ],
+    [
+     "some",
+     0.55,
+     0.79
+    ],
+    [
+     "leaves",
+     0.79,
+     1.22
+    ],
+    [
+     "with",
+     1.22,
+     1.34
+    ],
+    [
+     "your",
+     1.34,
+     1.43
+    ],
+    [
+     "hands.",
+     1.43,
+     2.03
+    ],
+    [
+     "Scoop,",
+     2.38,
+     2.83
+    ],
+    [
+     "scoop!",
+     2.83,
+     3.38
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "scoop the leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "She builds her nest in a cozy spot, under a bush, a hedge, or a pile of logs.",
+   "t0": 32.8125,
+   "t1": 39.0625,
+   "v0": 32.88129166666668,
+   "dur": 5.940916666666666,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.2
+    ],
+    [
+     "builds",
+     0.2,
+     0.52
+    ],
+    [
+     "her",
+     0.52,
+     0.62
+    ],
+    [
+     "nest",
+     0.62,
+     1.05
+    ],
+    [
+     "in",
+     1.05,
+     1.14
+    ],
+    [
+     "a",
+     1.14,
+     1.2
+    ],
+    [
+     "cozy",
+     1.2,
+     1.78
+    ],
+    [
+     "spot,",
+     1.78,
+     2.42
+    ],
+    [
+     "under",
+     2.77,
+     3.02
+    ],
+    [
+     "a",
+     3.02,
+     3.07
+    ],
+    [
+     "bush,",
+     3.07,
+     3.6
+    ],
+    [
+     "a",
+     3.91,
+     3.94
+    ],
+    [
+     "hedge,",
+     3.94,
+     4.57
+    ],
+    [
+     "or",
+     4.57,
+     4.75
+    ],
+    [
+     "a",
+     4.75,
+     4.79
+    ],
+    [
+     "pile",
+     4.79,
+     5.21
+    ],
+    [
+     "of",
+     5.21,
+     5.32
+    ],
+    [
+     "logs.",
+     5.32,
+     5.94
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a cozy spot",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Can you see Hazel's nest, under the bush? Point to it!",
+   "t0": 39.0625,
+   "t1": 45.9375,
+   "v0": 39.36220833333334,
+   "dur": 3.50375,
+   "words": [
+    [
+     "Can",
+     0.02,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.34
+    ],
+    [
+     "see",
+     0.34,
+     0.57
+    ],
+    [
+     "Hazel's",
+     0.57,
+     1.12
+    ],
+    [
+     "nest,",
+     1.12,
+     1.52
+    ],
+    [
+     "under",
+     1.52,
+     1.72
+    ],
+    [
+     "the",
+     1.72,
+     1.82
+    ],
+    [
+     "bush?",
+     1.82,
+     2.3
+    ],
+    [
+     "Point",
+     2.62,
+     3.01
+    ],
+    [
+     "to",
+     3.01,
+     3.23
+    ],
+    [
+     "it!",
+     3.23,
+     3.5
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "point to the nest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Inside, the nest keeps out the rain, and the cold.",
+   "t0": 45.9375,
+   "t1": 49.6875,
+   "v0": 46.00595833333334,
+   "dur": 3.3945416666666666,
+   "words": [
+    [
+     "Inside,",
+     0.01,
+     0.69
+    ],
+    [
+     "the",
+     0.69,
+     0.81
+    ],
+    [
+     "nest",
+     0.81,
+     1.17
+    ],
+    [
+     "keeps",
+     1.17,
+     1.47
+    ],
+    [
+     "out",
+     1.47,
+     1.61
+    ],
+    [
+     "the",
+     1.61,
+     1.7
+    ],
+    [
+     "rain,",
+     1.7,
+     2.22
+    ],
+    [
+     "and",
+     2.52,
+     2.64
+    ],
+    [
+     "the",
+     2.64,
+     2.71
+    ],
+    [
+     "cold.",
+     2.71,
+     3.39
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the nest keeps out rain",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Hmm. Does the nest keep the rain out? Yes, or no?",
+   "t0": 49.6875,
+   "t1": 56.875,
+   "v0": 49.94050000000001,
+   "dur": 3.500875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Does",
+     0.43,
+     0.66
+    ],
+    [
+     "the",
+     0.66,
+     0.74
+    ],
+    [
+     "nest",
+     0.74,
+     1.07
+    ],
+    [
+     "keep",
+     1.07,
+     1.27
+    ],
+    [
+     "the",
+     1.27,
+     1.37
+    ],
+    [
+     "rain",
+     1.37,
+     1.68
+    ],
+    [
+     "out?",
+     1.68,
+     2.08
+    ],
+    [
+     "Yes,",
+     2.43,
+     2.93
+    ],
+    [
+     "or",
+     2.93,
+     3.08
+    ],
+    [
+     "no?",
+     3.08,
+     3.5
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowwood",
+   "say": "Yes! Snow falls on top, but Hazel stays snug inside.",
+   "t0": 56.875,
+   "t1": 61.5625,
+   "v0": 57.18137500000001,
+   "dur": 4.181958333333333,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.6
+    ],
+    [
+     "Snow",
+     0.74,
+     1.09
+    ],
+    [
+     "falls",
+     1.09,
+     1.42
+    ],
+    [
+     "on",
+     1.42,
+     1.59
+    ],
+    [
+     "top,",
+     1.59,
+     2.1
+    ],
+    [
+     "but",
+     2.3,
+     2.44
+    ],
+    [
+     "Hazel",
+     2.44,
+     2.85
+    ],
+    [
+     "stays",
+     2.85,
+     3.15
+    ],
+    [
+     "snug",
+     3.15,
+     3.52
+    ],
+    [
+     "inside.",
+     3.52,
+     4.18
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "snug inside",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowwood",
+   "say": "A sleeping hedgehog should not be woken up. Let's let Hazel sleep.",
+   "t0": 61.5625,
+   "t1": 66.875,
+   "v0": 61.90333333333334,
+   "dur": 4.577416666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "sleeping",
+     0.07,
+     0.64
+    ],
+    [
+     "hedgehog",
+     0.64,
+     1.4
+    ],
+    [
+     "should",
+     1.4,
+     1.59
+    ],
+    [
+     "not",
+     1.59,
+     1.79
+    ],
+    [
+     "be",
+     1.79,
+     1.89
+    ],
+    [
+     "woken",
+     1.89,
+     2.29
+    ],
+    [
+     "up.",
+     2.29,
+     2.61
+    ],
+    [
+     "Let's",
+     3.07,
+     3.37
+    ],
+    [
+     "let",
+     3.37,
+     3.54
+    ],
+    [
+     "Hazel",
+     3.54,
+     4.01
+    ],
+    [
+     "sleep.",
+     4.01,
+     4.577
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "let her sleep",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Put a finger on your lips, and whisper. Hush!",
+   "t0": 66.875,
+   "t1": 72.8125,
+   "v0": 67.02075000000002,
+   "dur": 2.823,
+   "words": [
+    [
+     "Put",
+     0.0,
+     0.13
+    ],
+    [
+     "a",
+     0.13,
+     0.17
+    ],
+    [
+     "finger",
+     0.17,
+     0.6
+    ],
+    [
+     "on",
+     0.6,
+     0.7
+    ],
+    [
+     "your",
+     0.7,
+     0.8
+    ],
+    [
+     "lips,",
+     0.8,
+     1.2
+    ],
+    [
+     "and",
+     1.2,
+     1.35
+    ],
+    [
+     "whisper.",
+     1.35,
+     1.93
+    ],
+    [
+     "Hush!",
+     2.29,
+     2.82
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "finger on your lips",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Say it with me. Hazel sleeps in a leaf nest!",
+   "t0": 72.8125,
+   "t1": 76.5625,
+   "v0": 72.98375000000001,
+   "dur": 3.1314166666666665,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.93
+    ],
+    [
+     "Hazel",
+     1.27,
+     1.7
+    ],
+    [
+     "sleeps",
+     1.7,
+     2.16
+    ],
+    [
+     "in",
+     2.16,
+     2.24
+    ],
+    [
+     "a",
+     2.24,
+     2.27
+    ],
+    [
+     "leaf",
+     2.27,
+     2.56
+    ],
+    [
+     "nest!",
+     2.56,
+     3.13
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: leaf nest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Quick check! Is Hazel's nest made of leaves, or rocks?",
+   "t0": 76.5625,
+   "t1": 83.75,
+   "v0": 76.65516666666669,
+   "dur": 3.6665,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.7
+    ],
+    [
+     "Is",
+     0.84,
+     0.99
+    ],
+    [
+     "Hazel's",
+     0.99,
+     1.51
+    ],
+    [
+     "nest",
+     1.51,
+     1.92
+    ],
+    [
+     "made",
+     1.92,
+     2.07
+    ],
+    [
+     "of",
+     2.07,
+     2.19
+    ],
+    [
+     "leaves,",
+     2.19,
+     2.81
+    ],
+    [
+     "or",
+     2.81,
+     2.99
+    ],
+    [
+     "rocks?",
+     2.99,
+     3.667
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Leaves! Super job, friends!",
+   "t0": 83.75,
+   "t1": 86.6429166666667,
+   "v0": 84.0616666666667,
+   "dur": 2.16125,
+   "words": [
+    [
+     "Leaves!",
+     0.01,
+     0.68
+    ],
+    [
+     "Super",
+     0.78,
+     1.14
+    ],
+    [
+     "job,",
+     1.14,
+     1.53
+    ],
+    [
+     "friends!",
+     1.53,
+     2.16
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

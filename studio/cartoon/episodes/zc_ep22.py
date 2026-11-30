@@ -300,7 +300,7 @@ SHORTS = [
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "zc_ep22": {"place": "snowwood", "cam": (900, 740, 1200), "props": [((lambda p: A.hibnest(p, True)), 900, 960, 1.15)], "words": [("SNOOZE TIME!", 960, 150, 150, "sun")]},
-    "zc_ep22_short1": {"place": "snowwood", "cam": (900, 700, 1500), "props": [((lambda p: A.hibnest(p, True)), 900, 980, 1.0)], "words": [("BRR!", 540, 1600, 240, "sun")]},
-    "zc_ep22_short2": {"place": "dusk_wood", "cam": (520, 700, 1400), "props": [(A.hibnest, 520, 980, 1.0)], "words": [("LEAF NEST!", 540, 1600, 190, "sun")]},
+    "zc_ep22_short1": {"place": "snowwood", "cam": (900, 640, 1800), "props": [((lambda p: A.hibnest(p, True)), 900, 980, 1.0)], "words": [("BRR!", 540, 1600, 240, "sun")]},
+    "zc_ep22_short2": {"place": "leafwood", "cam": (960, 660, 1650), "props": [(A.hibnest, 960, 980, 1.0)], "words": [("LEAF NEST!", 540, 1600, 190, "sun")]},
     "zc_ep22_short3": {"place": "dawn_wood", "cam": (800, 720, 1300), "actors": [("hedgehog", 800, 950, 1.1, False, "")], "words": [("SPRING!", 540, 1600, 220, "sun")]},
 }

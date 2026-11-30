@@ -134,7 +134,7 @@ def wice(): return prop("ic", A.ice, 1120, 738, .9, p=(1120, 738, .85))
 def wheat(): return prop("ht", A3.heat, 1120, 500, .7, p=(1120, 560, .7))
 
 # the snowy yard: the shed's roof edge at y 440 (x 1330-1870)
-SNOWW = (960, 540, 1920); SNOWP = (900, 560, 1700)
+SNOWW = (960, 540, 1920); SNOWP = (800, 560, 1700)
 PILEC = (900, 700, 1200); PILECP = (900, 680, 1200)
 def spile(): return prop("sp", A.snowpile, 900, 900, 1.0, p=(900, 900, .9))
 def ssun(): return prop("su", G.warm_sun, 1250, 520, .5, p=(1120, 640, .35))

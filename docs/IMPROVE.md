@@ -276,3 +276,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-11-30: gc_ep08 Short 2: "TAP TAP!" in the bench shot sits on the bench's wall screen in 9:16 (readable, nothing hidden). OPEN in that file.
 - 2026-12-01: - (why: review of cartoon/za_ep22.mp4)
 - 2026-12-01: - (why: review of cartoon/zc_ep22.mp4)
+- 2026-12-01: - (why: review of cartoon/za_ep23.mp4)

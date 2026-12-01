@@ -1,7 +1,8 @@
 # gc_ep08 "How Does Sound Travel? Gizmo Explains": built (Gizmo daily run, Nov 30 9:40 PM to Dec 1 ET, session_014CFVfVQAgNcv615ecFaKQm)
 
 ## Result in one line
-A new 2D explainer on sound (Gizmo's main intro at both ends) and its three Shorts were built, checked and set "to_upload" (upload: see the section at the end).
+A new 2D explainer on sound (Gizmo's main intro at both ends) and its three Shorts were built, checked and SCHEDULED on Gizmo Explains:
+gc_ep08 l7eXfoG_QDM (Dec 3 2:10 PM), gc_ep08_short1 FjVOh0Jp0kg (Dec 4 7:10 PM), gc_ep08_short2 4RD07O5-ImQ (Dec 5 12:10 PM), gc_ep08_short3 nqsDMHDxWvA (Dec 6 8:10 AM).
 
 `upload_guard.py --audit --channel gizmo` at the start: 28 live videos, 0 failures. `--next` printed nothing unfinished and no Shorts missing, so this run took the next title (gc_ep08, Dec 3 2:10 PM; Shorts Dec 4 7:10 PM, Dec 5 12:10 PM, Dec 6 8:10 AM), claimed in commit 393721d.
 The session's container had been recycled (pyworld and the other voice packages missing): `npm i -g hyperframes@0.8.231` and `studio/zoo3d/setup.sh` again before the build. The repo clone in /home/claude was already there from the gc_ep07 run (not sparse); it was pulled, not cloned again.
@@ -43,4 +44,11 @@ Safety: nothing loud, nothing in or near an ear; the things to do are pretend dr
 - No dub tracks (the 3-language rule waits for Noelson's yes on a voice).
 
 ## Upload
-UPLOAD
+Dec 1, about 3:00-3:35 AM ET.
+- No Zoo upload commit in the 30 minutes before (the newest other commits: the zc_ep23 claim at 1:51 AM and the hashtag commits at 12:22-12:23 AM); Studio was already on Gizmo Explains (drawer "Gizmo Explains", URL channel id UCJaMYOrKCEA54kaOMyYNiKQ), read again on every dialog's Schedule step.
+- window.__SHA = 7df15f6 (the explainer, the pushed "to_upload" commit), then e7b96a4 for the Shorts; window.__PLAN = upload_plan_gizmo_v3.json (helpers pasted into the page, zmeta reading __PLAN); upload_guard OK TO UPLOAD x4 (after the hashtag merge); zlive live = [] on the Videos list (rows_read 16) and the Shorts list (25-27); each armed file's size matched the local file (explainer 82546192 = render 3 AV1, Shorts 47916451 / 46956980 / 53585942 = the last renders).
+- Made for kids, custom thumbnail set (data: or i9.ytimg image read in the dialog; each thumbnail's byte size matched brand/gizmo), title and description (hashtag line last) from the plan; each confirmation read ("will be set to public on ..."); the Shorts list afterwards shows the three rows "Scheduled" Dec 4/5/6. Each id committed and pushed right after its confirmation.
+- Studio's checks: the explainer showed "We're still checking your content" (acknowledged with "Got it", as for gc_ep06/07); Short 1 read "Checks complete. No issues found."; Shorts 2 and 3 were still checking when scheduled. Results not read later.
+- On Short 1's schedule step one "7:10 PM" was typed while the time box had moved (the checks banner closed); it landed in no field: the time box read 12:00 AM, the title and the description read back unchanged, and the time was typed again in the box.
+- Upload count: 12 "scheduled" commit messages in the 24 hours before (commit messages only), 16 with these four; Studio showed no "Daily upload limit reached".
+- Studio switched back to The Animated Zoo (drawer "The Animated Zoo", URL UC1YuY8nqnViTtm85qxE_M1w).

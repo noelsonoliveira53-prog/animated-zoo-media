@@ -274,13 +274,8 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-11-30: gc_ep08 render 2: "BUMP!" at fx .15 under a 1150-wide push sat on the left frame edge (seen in review.py's contact sheet; the end still showed the word inside the frame, the push-in's last frames did not). FIXED: word centred at fy .16; render 3.
 - 2026-11-30: gc_ep08 Short 2 render 1 and 2: the park camera (pcam x 760, h 1600) cut Gizmo's hand at the left edge (Gizmo at x 470). FIXED: pcam (720, 600, 1700), Short 2 rendered a third time. Same rule as gc_ep05/07: check every pcam against Gizmo's x and arm reach (about 150 px each side at scale .6).
 - 2026-11-30: gc_ep08 Short 2: "TAP TAP!" in the bench shot sits on the bench's wall screen in 9:16 (readable, nothing hidden). OPEN in that file.
-- 2026-12-01: - (why: review of cartoon/za_ep22.mp4)
-- 2026-12-01: - (why: review of cartoon/zc_ep22.mp4)
-- 2026-12-01: - (why: review of cartoon/za_ep23.mp4)
-- 2026-12-01: - (why: review of cartoon/zc_ep23.mp4)
-- 2026-12-01: - (why: review of cartoon/zc_ep22_short1.mp4)
-- 2026-12-01: - (why: review of cartoon/zc_ep22_short2.mp4)
-- 2026-12-01: - (why: review of cartoon/zc_ep22_short3.mp4)
-- 2026-12-01: - (why: review of cartoon/zc_ep23_short1.mp4)
-- 2026-12-01: - (why: review of cartoon/zc_ep23_short2.mp4)
-- 2026-12-01: - (why: review of cartoon/zc_ep23_short3.mp4)
+- 2026-11-30 (zc_ep22 run note, folded Dec 1): the voice reads "Shh!" as S-H-H and "Brr!" as B-R-R and the aligner cannot place "Brr": write "Hush!" / "So chilly!" (or fix_pron with a phonemize check); a prop drawn inside a nest disappears behind the nest's front leaves: keep the face clear of front leaves; 9:16 cameras on a prop at the foot line (y 945) need the foot at about .70 of the view height or the caption sits on it. All three FIXED in zc_ep22.
+- 2026-12-01 (zc_ep23 run note, folded Dec 1): in 9:16 the two answer signs stack above a board prop: keep a board prop's top below about 0.38 of the 9:16 view in question shots (Shorts 2 and 3 left as seen: the lower sign touches the tummy, mouth and back-teeth boards); Milo's `MILO("zoo_eve", 940)` camera: a 10-letter word fits at fx .78, k .72 (FIXED); meadow 9:16 close camera `V(..., 1400, 0, 60)` keeps Clover whole (FIXED); frame sheets: put labels in a bottom corner, not across the top.
+- 2026-11-30/12-01 (za_ep22 and za_ep23 run notes, folded Dec 1): the stills again found words on Milo or cut by the top edge after push-ins, Milo cut at the top in up-high copy-me shots (seven in za_ep23), two camels inside each other where walks cross, and a lid shut by hand reopened by the idle blink (use `("sleep", ...)`); pace_check's same-shot detector found only 23 of 53 cuts between sand-coloured desert places: give neighbouring desert shots a different ground or sky colour. All fixed in their files.
+- 2026-12-01 (daily run review, contact sheets of zc_ep23_short2/3): the lower answer sign touching the board picture is visible at Shorts size in three question shots; next lesson: board props in 9:16 question shots sit below 0.38 of the view and a still is taken while BOTH signs are up, not only at the end of the shot.
+- 2026-12-01 (views, daily run, monthly review): in the 28-day top 50, 2D adventures hold 37.0 s per view (13 videos, 4,661 views) and 2D lessons 36.0 s (7 videos, 2,752 views), more than the 2:51 3D songs (28.3 s), but each long 2D video gets only 140-1,150 views in 28 days while one 3D Short (Lion) took 27% of all watch time. Qualified hours grow 7 h/day against 63 needed: the next lever is views on long 2D videos (compilations of public episodes, still not built) rather than more Shorts.

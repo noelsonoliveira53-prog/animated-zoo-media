@@ -274,3 +274,5 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-11-30: gc_ep08 render 2: "BUMP!" at fx .15 under a 1150-wide push sat on the left frame edge (seen in review.py's contact sheet; the end still showed the word inside the frame, the push-in's last frames did not). FIXED: word centred at fy .16; render 3.
 - 2026-11-30: gc_ep08 Short 2 render 1 and 2: the park camera (pcam x 760, h 1600) cut Gizmo's hand at the left edge (Gizmo at x 470). FIXED: pcam (720, 600, 1700), Short 2 rendered a third time. Same rule as gc_ep05/07: check every pcam against Gizmo's x and arm reach (about 150 px each side at scale .6).
 - 2026-11-30: gc_ep08 Short 2: "TAP TAP!" in the bench shot sits on the bench's wall screen in 9:16 (readable, nothing hidden). OPEN in that file.
+- 2026-12-01: - (why: review of cartoon/za_ep22.mp4)
+- 2026-12-01: - (why: review of cartoon/zc_ep22.mp4)

@@ -84,6 +84,9 @@ def review(fname):
     if "checked against trusted sources" not in desc or "reviewed for kid safety" not in desc: fails.append("description is missing the boilerplate line 'Every fact is checked against trusted sources and every script is reviewed for kid safety' (META-03)")
     if re.search(r"\bAI\b", title + desc): fails.append("title or description mentions AI: the channels carry no AI line (owner, Nov 19 10:32 AM)")
     if gz and "Gizmo Explains makes gentle" not in desc: fails.append("description is missing the Gizmo Explains boilerplate (docs/GIZMO_RUN.md)")
+    if not entry.get("video_id"):      # HASHTAGS (owner, Dec 1 2026 12:16 AM): every new video of both channels carries its hashtag line
+        sys.path.insert(0, os.path.join(REPO, "studio")); import hashtags as _ht
+        fails += ["hashtags: " + x for x in _ht.check(entry, gz)]
     if fmt.startswith("cartoon"):      # owner, Nov 17 8:25 PM: no voice synthesized onto notes in a cartoon (Milo's sung line in za_ep02 "sounds robotic")
         _ep = os.path.join(HERE, "..", "cartoon", "episodes", re.sub(r"_short\d+$", "", os.path.splitext(os.path.basename(entry.get("file", "")))[0]) + ".py")
         if os.path.exists(_ep):

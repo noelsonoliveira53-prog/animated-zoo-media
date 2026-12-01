@@ -79,7 +79,7 @@ with these differences:
    below 0.35 of the view (higher they sit on the title band).
 4. Packaging as docs/CARTOON_RUN.md "VIRAL PACKAGING" with Gizmo in Milo's place: opens on its promise, Gizmo's name after the hook, a question
    title under 60 characters with no '<' or '>' (the series name "Gizmo Explains" last when it fits), a one-object thumbnail with 1-2 words and none
-   of the title's words (`brand/gizmo/thumb_<id>.jpg`). Description: where the facts come from, then the Gizmo boilerplate below; never "AI".
+   of the title's words (`brand/gizmo/thumb_<id>.jpg`). Description: where the facts come from, then the Gizmo boilerplate below; never "AI"; the LAST line is the hashtag line: `python3 studio/hashtags.py <file> --topic "#Sound #Science"` (#GizmoExplains first, 1-3 topic tags about this explainer, #ScienceForKids #KidsLearning, #Shorts on Shorts; CLAUDE.md "Hashtags", owner Dec 1 2026).
 5. Checks, none skipped: plan check, `listen.py --episode <id>` before the render, a still of EVERY shot in 16:9 and again in 9:16 looked at (and
    again after each fix), 4K render as a tracked background command, then on every finished file `--check4k`, `pace_check.py --max 8`,
    `watermark.py check <file> --channel gizmo` and its corner sheet looked at, `bookends.py check <file> --channel gizmo` on the explainer, frames of the finished file (every answer reveal), listen.py on the

@@ -101,6 +101,9 @@ def check(name, replace=None, same_topic_ok=None):
     if len(mine) > 1: fails.append(f"{name}: {len(mine)} plan entries for one file")
     e = mine[0]; st = e.get("status"); vid = e.get("video_id"); title = e.get("title") or ""
     if not title: fails.append("the entry has no title")
+    if not vid or replace:      # HASHTAGS (owner, Dec 1 2026 12:16 AM): no new video goes up without its hashtag line
+        sys.path.insert(0, os.path.join(REPO, "studio")); import hashtags as _ht
+        fails += ["hashtags: " + x for x in _ht.check(e, GIZMO)]
     if st in NEVER: fails.append(f'status "{st}" is never uploaded')
     if not GIZMO and (e.get("format") or "") in ZOO_3D: fails.append(f'2D ONLY (owner, Nov 20 2026 11:13 PM): "{e.get("format")}" is a 3D format; no 3D video is uploaded to The Animated Zoo, not as a fix either')
     if GIZMO and (e.get("format") or "") in GIZMO_3D: fails.append(f'2D ONLY (owner, Nov 21 2026 11:27 AM): "{e.get("format")}" is a 3D format; no 3D video is uploaded to Gizmo Explains, not as a fix either')

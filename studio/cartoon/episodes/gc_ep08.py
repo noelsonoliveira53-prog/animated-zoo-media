@@ -157,7 +157,7 @@ SPACEW = (960, 540, 1920); SPACEP = (960, 560, 1700)
 def ssat(): return prop("st", A2.satellite, 960, 420, 1.0, p=(960, 380, .8))
 
 # the valley: Gizmo at x 420, the rock wall from x 1350
-CLIFFW = (960, 540, 1920); CLIFFP = (760, 560, 1900)
+CLIFFW = (960, 540, 1920); CLIFFP = (700, 560, 2000)
 def vcalls(): return prop("cl", A.calls, 600, 640, 1.0, p=(600, 640, .9))
 
 # the bench: Gizmo at x 520 taps; the sound lines run to the right along the top (y 740)
@@ -217,7 +217,7 @@ SHOTS = [
       fx=ARMS("w:Put", -70, 0, 2.6, "Gizmo shows where to put a hand") + [HOP("w:buzz?")], words=[("w:buzz?", "BUZZ!", .2, .62, 1.0, "sun", (.5, .67), .8)]),
     S("paper_gz", BOARD, "When we talk, our vocal cords wiggle, right here in our throat.", part=1, tag="vocal cords", pcam=PBOARD, cam2=W(BOARD, .88), props=[b_kid()],
       fx=BUZZ("w:wiggle,", "#{p}bk"), words=[("w:vocal", "VOCAL CORDS!", .5, .2, .9, "sun", (.5, .36), .75)]),
-    S("paper_gz", (960, 600, 1200), "When you talk, what wiggles? Your vocal cords, or your toes?", part=1, q=True, tag="question 2", pause=3.2, pcam=(960, 560, 1400), cam2=(960, 610, 1150), pcam2=(960, 580, 1300), props=[b_kid()],
+    S("paper_gz", (960, 600, 1200), "When you talk, what wiggles? Your vocal cords, or your toes?", part=1, q=True, tag="question 2", pause=3.2, pcam=(960, 470, 1650), cam2=(960, 610, 1150), pcam2=(960, 470, 1700), props=[b_kid()],
       fx=[("signs", "w:vocal", ["VOCAL CORDS", "TOES"], 0, "wait:2.0")]),
     S("paper_gz", W(BOARD, 1.0), "Your vocal cords! They wiggle, and you talk.", part=1, tag="voice", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_kid()],
       fx=BUZZ("w:wiggle,", "#{p}bk"), words=[("w:talk.", "TALK!", .5, .2, 1.1, "sun", (.5, .36), .9)]),
@@ -242,12 +242,12 @@ SHOTS = [
       words=[("w:Pass", "PASS IT ON!", .82, .28, .9, "sun", (.5, .36), .75)]),
     S("paper_gz", BOARD, "Sound can travel through air, water, and solid things!", part=2, tag="three ways", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_race()],
       fx=[HIDDEN("#{p}br-a", "#{p}br-w", "#{p}br-s"), PULSE("w:air,", "#{p}br-a", 1, 1.0)], words=[("w:solid", "AIR, WATER, SOLID!", .5, .2, .7, "sun", (.5, .36), .6)]),
-    S("paper_gz", QCAM, "Where does sound travel faster? In air, or in water?", part=2, q=True, tag="question 4", pause=3.2, pcam=(960, 560, 1400), cam2=W(QCAM, 1.04), pcam2=(960, 560, 1460), props=[b_race()],
+    S("paper_gz", (960, 540, 1900), "Where does sound travel faster? In air, or in water?", part=2, q=True, tag="question 4", pause=3.2, pcam=(960, 560, 1400), cam2=(960, 560, 1750), pcam2=(960, 560, 1460), props=[b_race()],
       fx=[HIDDEN("#{p}br-a", "#{p}br-w", "#{p}br-s"), ("signs", "w:air,", ["AIR", "WATER"], 1, "wait:2.0")]),
-    S("paper_gz", W(BOARD, .94), "In water! There, sound travels over four times faster than in air.", part=2, tag="water faster", pcam=PBOARD, cam2=W(BOARD, .86), props=[b_race()],
-      fx=[HIDDEN("#{p}br-s"), GROWX("w:travels", "#{p}br-a", .5), GROWX("w:four", "#{p}br-w", 1.6)], words=[("w:four", "4 TIMES!", .5, .2, 1.0, "sun", (.5, .36), .85)]),
-    S("paper_gz", (960, 600, 1050), "And in a solid thing, sound travels even faster!", part=2, tag="solid fastest", pcam=(960, 620, 1350), cam2=(960, 600, 1000), pcam2=(960, 630, 1450), props=[b_race()],
-      fx=[SHOWN("#{p}br-a"), GROWX("w:solid", "#{p}br-s", 1.6)], words=[("w:faster!", "EVEN FASTER!", .5, .1, .9, "sun", (.5, .36), .75)]),
+    S("paper_gz", (960, 560, 1350), "In water! There, sound travels over four times faster than in air.", part=2, tag="water faster", pcam=PBOARD, cam2=(960, 560, 1400), props=[b_race()],
+      fx=[HIDDEN("#{p}br-s"), GROWX("w:travels", "#{p}br-a", .5), GROWX("w:four", "#{p}br-w", 1.6)], words=[("w:four", "4 TIMES!", .5, .14, 1.0, "sun", (.5, .36), .85)]),
+    S("paper_gz", (960, 580, 1150), "And in a solid thing, sound travels even faster!", part=2, tag="solid fastest", pcam=(960, 620, 1350), cam2=(960, 580, 1100), pcam2=(960, 630, 1450), props=[b_race()],
+      fx=[SHOWN("#{p}br-a"), GROWX("w:solid", "#{p}br-s", 1.6)], words=[("w:faster!", "EVEN FASTER!", .5, .14, .9, "sun", (.5, .36), .75)]),
     S("gbench", BEN, "Tap, tap! The sound goes right through my bench.", part=2, tag="the bench", pcam=BENP, props=[bwaves()], cam2=W(BEN, .94),
       fx=[TAPHAND("w:Tap,", 5), RINGS("w:Tap,", "#{p}bw", 3, 3, "sound lines run along the bench")], words=[("w:Tap,", "TAP TAP!", .78, .62, 1.0, "sun", (.6, .36), .85)]),
     S("glab", GCAM("glab", 1150), "With a grown-up, put your ear on a table, and tap it softly. Listen!", part=2, q=True, tag="table", pause=1.4, pcam=GPL("glab"),
@@ -286,7 +286,7 @@ SHOTS = [
     S("paper_gz", BOARD, "A strong, wide wiggle makes a loud sound. A small wiggle, a soft sound.", part=3, tag="loud and soft", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_big(), b_small()],
       fx=[VIB("w:strong,", "#{p}bg", .16, 20), VIB("w:small", "#{p}bm", .16, 10)],
       words=[("w:loud", "LOUD!", .14, .45, .8, "sun", (.22, .41), .7), ("w:soft", "SOFT!", .14, .72, .8, "sun", (.22, .755), .7)]),
-    S("paper_gz", (960, 600, 1750), "Which wiggle makes a loud sound? The big one, or the small one?", part=3, q=True, tag="question 8", pause=3.2, pcam=(960, 600, 1700), cam2=(960, 600, 1820), pcam2=(960, 600, 1770), props=[b_big(), b_small()],
+    S("paper_gz", (960, 600, 1750), "Which wiggle makes a loud sound? The big one, or the small one?", part=3, q=True, tag="question 8", pause=3.2, pcam=(960, 480, 1900), cam2=(960, 600, 1820), pcam2=(960, 480, 1960), props=[b_big(), b_small()],
       fx=[VIB(0.3, "#{p}bg", .16, 30), ("signs", "w:big", ["BIG", "SMALL"], 0, "wait:2.0")]),
     S("gcliff", CLIFFW, "Look at this big rock wall. Let's call out, Hello!", part=3, trans="iris", tag="the rock wall", pcam=CLIFFP, props=[vcalls()], cam2=W(CLIFFW, .94),
       fx=[WAVE("w:Look", 2), HOP("w:Hello!")] + CALL("w:Hello!", "#{p}cl"), words=[("w:call", "HELLO!", .3, .2, 1.0, "sun", (.5, .36), .85)]),
@@ -333,7 +333,7 @@ SHORTS = [
     {"id": "gc_ep08_short2", "title": "Can Sound Travel Through Water? Gizmo Explains", "band": ("CAN SOUND GO", "IN WATER?"), "thumb_text": "SO FAST", "part": 2,
      "extra_first": [S("paper_gz", QCAM, "Can sound travel through water? Let's race it!", part=2, q=True, tag="hook: through water", pcam=(960, 560, 1400), who="gizmo", pcam2=(960, 560, 1460),
                        cam2=W(QCAM, .92), props=[b_race()], fx=[HIDDEN("#{p}br-s"), GROWX(0.3, "#{p}br-a", .5), GROWX("w:race", "#{p}br-w", 1.4)], words=[("w:water?", "?", .86, .3, 1.6, "sun", (.8, .36), 1.2)])]},
-    {"id": "gc_ep08_short3", "title": "How Do Your Ears Hear? Gizmo Explains", "band": ("HOW DO", "EARS HEAR?"), "thumb_text": "ECHO!", "part": 3,
+    {"id": "gc_ep08_short3", "title": "How Do Your Ears Hear? Gizmo Explains", "band": ("HOW DO", "EARS HEAR?"), "thumb_text": "CATCH!", "part": 3,
      "extra_first": [S("gcliff", CLIFFW, "How do your ears hear? Listen to this!", part=3, q=True, tag="hook: how ears hear", pcam=CLIFFP, who="gizmo", pcam2=W(CLIFFP, 1.04),
                        cam2=W(CLIFFW, .92), props=[vcalls()], fx=CALL(0.3, "#{p}cl"), words=[("w:hear?", "?", .3, .2, 2.0, "sun", (.75, .36), 1.3)])]},
 ]
@@ -353,16 +353,16 @@ def _lit(fn, *parts):      # a prop drawn with some of its parts shown (for a th
 
 # thumbnails (thumb.py): the example in the picture, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "gc_ep08": {"place": "gmusic", "cam": (DRX + 60, 760, 1000), "actors": [],
+    "gc_ep08": {"place": "gmusic", "cam": (DRX + 60, 720, 1100), "actors": [],
                 "props": [(_lit(A.drum, "lines"), DRX, DRY, 1.15)],
-                "words": [("BOOM!", 1460, 300, 230, "sun")]},
+                "words": [("BOOM!", 430, 260, 230, "sun")]},
     "gc_ep08_short1": {"place": "gmusic", "cam": (BEX, 700, 1000), "actors": [],
                        "props": [(_lit(A.bell, "rings"), BEX, BEY, 1.05)],
                        "words": [("DING!", 540, 1600, 240, "sun")]},
-    "gc_ep08_short2": {"place": "paper_gz", "cam": (960, 640, 1150), "actors": [],
-                       "props": [(A.race, 960, 640, .95)],
+    "gc_ep08_short2": {"place": "paper_gz", "cam": (960, 700, 1900), "actors": [],
+                       "props": [(A.race, 960, 640, 1.02)],
                        "words": [("SO", 540, 1450, 220, ""), ("FAST", 540, 1690, 220, "sun")]},
-    "gc_ep08_short3": {"place": "paper_gz", "cam": (960, 640, 1150), "actors": [],
-                       "props": [(_lit(A.ear, "in"), 920, 660, 1.0)],
-                       "words": [("ECHO!", 540, 1600, 240, "sun")]},
+    "gc_ep08_short3": {"place": "paper_gz", "cam": (960, 760, 1600), "actors": [],
+                       "props": [(_lit(A.ear, "in"), 960, 660, .88)],
+                       "words": [("CATCH!", 540, 1600, 230, "sun")]},
 }

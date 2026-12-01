@@ -4387,12 +4387,45 @@
   "date": "2026-12-03",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Tula and the Rainbow Reef",
-  "note": "Claimed Dec 1 2026 8:46 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfZD5nkZNd3euTEkvvL): Ocean week, Tula the sea turtle. Title made a question for the viral packaging.",
-  "series": "Milo's Zoo Adventures"
+  "note": "Claimed and built Dec 1 2026 by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfZD5nkZNd3euTEkvvL): Ocean week, Tula the sea turtle (Milo, story reef fish). Title made a question for the viral packaging (theme 'Tula and the Rainbow Reef'). Facts read at the source Dec 1 about 9:00 AM ET (NOAA Ocean Service, NOAA Ocean Exploration, NOAA Fisheries, National Geographic Kids, Georgia Aquarium; quotes in the episode docstring). Plan check passing (run again right before to_upload), listen.py --episode: no click, CLASH lines only the bed's known E over F, none in the tune shots; stills of every shot (end of shot, two full rounds, plus a mid-shot round with signs up, plus rounds on changed shots); rendered in 4K twice (render 1 failed pace_check with 8.5 s at the recap anemone question, fixed); AV1 4K 348.5 s (318.5 s own content + the main intro at both ends) with the like-and-subscribe goodbye; pace 0 stretches over 8 s, watermark and corner sheet, bookends, frames of the finished render looked at (middle and end of every shot, every answer reveal, the rhyme and both tune shots), listen.py on the file (measures, does not hear), thumbnail looked at full size and at 168x94, review.py PASS. New places: sandy_sea, sandbar, rainbowreef, rainbowreef_eve. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep24.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it.",
+  "series": "Milo's Zoo Adventures",
+  "description": "Can Tula show Milo the rainbow reef? Milo the bluebird has never seen a coral reef, and his friend Tula the sea turtle wants to show him the most colourful place in the sea. But the water goes cloudy, a long sandbar is in the way, and when they get there, all the little fish hide... Then Tula has her very own idea. A gentle ocean adventure for ages 2-6 about going slowly and gently, with questions to answer, moves to copy, fish to count and a little tune.\nKids see that coral is made of tiny animals called polyps, that a clownfish lives in a sea anemone, among its wavy tentacles, and stays safe there, and that a coral reef is a home for thousands of sea animals.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNOAA Ocean Service (is coral a plant or an animal?); NOAA Ocean Exploration (are corals animals or plants?); NOAA Fisheries (shallow coral reef habitat); National Geographic Kids (clown anemonefish); Georgia Aquarium (clown anemonefish).\n\n#TheAnimatedZoo #SeaTurtle #CoralReef #Clownfish #KidsCartoon #KidsLearning",
+  "tags": [
+   "coral reef for kids",
+   "sea turtle for kids",
+   "clownfish for kids",
+   "sea anemone",
+   "coral for kids",
+   "ocean animals for kids",
+   "under the sea",
+   "ocean story for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep24.jpg",
+  "thumb_text": "SO COLOURFUL!",
+  "seconds": 348.5,
+  "hashtags_topic": [
+   "#SeaTurtle",
+   "#CoralReef",
+   "#Clownfish"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#SeaTurtle",
+   "#CoralReef",
+   "#Clownfish",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

@@ -1,0 +1,46 @@
+{
+ "length": 371.4,
+ "shots": 73,
+ "visual_changes": 490,
+ "mean_gap": 0.76,
+ "longest_gap": 5.73,
+ "longest_gap_at": 12.1,
+ "over_6s": [],
+ "places": [
+  "meadow",
+  "farm",
+  "intro_gate",
+  "intro_logo",
+  "zoo",
+  "barn",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper",
+  "paper_pink",
+  "paper_blue"
+ ],
+ "questions": 35,
+ "longest_without_question": 35.8,
+ "first_words_at": 0.42,
+ "shot_mean": 5.09,
+ "main_intro": {
+  "at": [
+   17.8,
+   355.9
+  ],
+  "seconds": 29.9
+ },
+ "fails": [],
+ "words_placed": "655/655",
+ "sync": {
+  "pauses_checked": 61,
+  "onset_err_mean_ms": 24.1,
+  "onset_err_max_ms": 70.0,
+  "suspect_words": [],
+  "cuts": 72,
+  "cuts_on_the_half_beat": 72,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

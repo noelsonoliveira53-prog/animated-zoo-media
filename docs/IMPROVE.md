@@ -283,3 +283,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-12-01: - (why: review of cartoon/zc_ep22_short3.mp4)
 - 2026-12-01: - (why: review of cartoon/zc_ep23_short1.mp4)
 - 2026-12-01: - (why: review of cartoon/zc_ep23_short2.mp4)
+- 2026-12-01: - (why: review of cartoon/zc_ep23_short3.mp4)

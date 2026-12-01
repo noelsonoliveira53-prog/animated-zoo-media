@@ -1,0 +1,1765 @@
+{
+ "id": "gc_ep08_short3",
+ "total": 90.42062500000006,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.4,
+  "shots": 17,
+  "visual_changes": 79,
+  "mean_gap": 1.14,
+  "longest_gap": 4.04,
+  "longest_gap_at": 19.4,
+  "over_6s": [],
+  "places": [
+   "gcliff",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 8,
+  "longest_without_question": 16.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.32,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "181/181",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 25.3,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the valley with the rock wall hook: how ears hear"
+  ],
+  [
+   0.3,
+   "action",
+   "Gizmo's call goes out and bounces back"
+  ],
+  [
+   1.37,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new place",
+   "Gizmo's lab how we hear"
+  ],
+  [
+   4.0,
+   "word",
+   "HEAR!"
+  ],
+  [
+   5.52,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   6.56,
+   "new place",
+   "the picture board (blueprint) the ear"
+  ],
+  [
+   8.07,
+   "action",
+   "sound rings come into the ear"
+  ],
+  [
+   8.07,
+   "word",
+   "CATCH!"
+  ],
+  [
+   10.94,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   13.61,
+   "sign",
+   "EARDRUM"
+  ],
+  [
+   13.96,
+   "sign",
+   "NOSE"
+  ],
+  [
+   15.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.46,
+   "thinking dot",
+   "2"
+  ],
+  [
+   17.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.62,
+   "answer",
+   "EARDRUM"
+  ],
+  [
+   18.75,
+   "new shot",
+   "the picture board (blueprint) eardrum"
+  ],
+  [
+   19.4,
+   "action",
+   "the sound waves reach the eardrum and the tiny bones wiggle"
+  ],
+  [
+   19.4,
+   "word",
+   "EARDRUM!"
+  ],
+  [
+   23.44,
+   "new place",
+   "Gizmo's lab listen quietly"
+  ],
+  [
+   23.79,
+   "action",
+   "Gizmo leans in to listen"
+  ],
+  [
+   26.23,
+   "word",
+   "SHHH!"
+  ],
+  [
+   28.75,
+   "new place",
+   "the picture board (blueprint) high and low"
+  ],
+  [
+   28.83,
+   "action",
+   "the wavy line wiggles"
+  ],
+  [
+   29.84,
+   "word",
+   "HIGH!"
+  ],
+  [
+   31.39,
+   "action",
+   "the wavy line wiggles"
+  ],
+  [
+   32.49,
+   "word",
+   "LOW!"
+  ],
+  [
+   34.06,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   34.36,
+   "action",
+   "the wavy line wiggles"
+  ],
+  [
+   36.1,
+   "sign",
+   "HIGH"
+  ],
+  [
+   36.45,
+   "sign",
+   "LOW"
+  ],
+  [
+   39.07,
+   "thinking dot",
+   "1"
+  ],
+  [
+   39.74,
+   "thinking dot",
+   "2"
+  ],
+  [
+   40.41,
+   "thinking dot",
+   "3"
+  ],
+  [
+   40.9,
+   "answer",
+   "LOW"
+  ],
+  [
+   42.19,
+   "new place",
+   "Gizmo's lab squeak and rumble"
+  ],
+  [
+   42.32,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   42.32,
+   "word",
+   "SQUEAK!"
+  ],
+  [
+   44.7,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   44.7,
+   "word",
+   "RUMBLE!"
+  ],
+  [
+   48.12,
+   "new place",
+   "the picture board (blueprint) loud and soft"
+  ],
+  [
+   48.35,
+   "action",
+   "the wavy line wiggles"
+  ],
+  [
+   50.03,
+   "word",
+   "LOUD!"
+  ],
+  [
+   51.61,
+   "action",
+   "the wavy line wiggles"
+  ],
+  [
+   52.75,
+   "word",
+   "SOFT!"
+  ],
+  [
+   54.38,
+   "new shot",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   54.67,
+   "action",
+   "the wavy line wiggles"
+  ],
+  [
+   57.07,
+   "sign",
+   "BIG"
+  ],
+  [
+   57.42,
+   "sign",
+   "SMALL"
+  ],
+  [
+   59.43,
+   "thinking dot",
+   "1"
+  ],
+  [
+   60.1,
+   "thinking dot",
+   "2"
+  ],
+  [
+   60.77,
+   "thinking dot",
+   "3"
+  ],
+  [
+   61.26,
+   "answer",
+   "BIG"
+  ],
+  [
+   62.5,
+   "new place",
+   "the valley with the rock wall the rock wall"
+  ],
+  [
+   62.69,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   64.9,
+   "word",
+   "HELLO!"
+  ],
+  [
+   65.44,
+   "action",
+   "Gizmo's call goes out and bounces back"
+  ],
+  [
+   65.44,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   66.25,
+   "new shot",
+   "the valley with the rock wall echo"
+  ],
+  [
+   66.45,
+   "action",
+   "Gizmo's call goes out and bounces back"
+  ],
+  [
+   69.72,
+   "action",
+   "gizmo looks wow"
+  ],
+  [
+   69.72,
+   "word",
+   "ECHO!"
+  ],
+  [
+   70.62,
+   "new place",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   70.92,
+   "action",
+   "the sound goes out to the wall"
+  ],
+  [
+   72.45,
+   "sign",
+   "BOUNCES BACK"
+  ],
+  [
+   72.8,
+   "sign",
+   "HIDES"
+  ],
+  [
+   74.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   75.53,
+   "thinking dot",
+   "2"
+  ],
+  [
+   76.2,
+   "thinking dot",
+   "3"
+  ],
+  [
+   76.69,
+   "answer",
+   "BOUNCES BACK"
+  ],
+  [
+   77.81,
+   "new shot",
+   "the picture board (blueprint) it bounces"
+  ],
+  [
+   78.22,
+   "action",
+   "the sound comes back"
+  ],
+  [
+   79.76,
+   "word",
+   "BACK AGAIN!"
+  ],
+  [
+   82.5,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   83.92,
+   "word",
+   "EARS!"
+  ],
+  [
+   85.01,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   85.94,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   88.92,
+   "action",
+   "the sound waves reach the eardrum and the tiny bones wiggle"
+  ],
+  [
+   88.92,
+   "word",
+   "WIGGLE AND HEAR!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "gcliff",
+   "say": "How do your ears hear? Listen to this!",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.573625,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.24
+    ],
+    [
+     "do",
+     0.24,
+     0.33
+    ],
+    [
+     "your",
+     0.33,
+     0.5
+    ],
+    [
+     "ears",
+     0.5,
+     0.95
+    ],
+    [
+     "hear?",
+     0.95,
+     1.3
+    ],
+    [
+     "Listen",
+     1.56,
+     2.01
+    ],
+    [
+     "to",
+     2.01,
+     2.11
+    ],
+    [
+     "this!",
+     2.11,
+     2.57
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: how ears hear",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "How do we hear a sound? Let's find out!",
+   "t0": 3.4375,
+   "t1": 6.5625,
+   "v0": 3.533625,
+   "dur": 2.757125,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.27
+    ],
+    [
+     "do",
+     0.27,
+     0.35
+    ],
+    [
+     "we",
+     0.35,
+     0.47
+    ],
+    [
+     "hear",
+     0.47,
+     0.72
+    ],
+    [
+     "a",
+     0.72,
+     0.75
+    ],
+    [
+     "sound?",
+     0.75,
+     1.44
+    ],
+    [
+     "Let's",
+     1.74,
+     1.99
+    ],
+    [
+     "find",
+     1.99,
+     2.36
+    ],
+    [
+     "out!",
+     2.36,
+     2.757
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "how we hear",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The outside of your ear catches sounds, and sends them in.",
+   "t0": 6.5625,
+   "t1": 10.9375,
+   "v0": 6.830749999999999,
+   "dur": 3.7255,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.17
+    ],
+    [
+     "outside",
+     0.17,
+     0.73
+    ],
+    [
+     "of",
+     0.73,
+     0.8
+    ],
+    [
+     "your",
+     0.8,
+     0.94
+    ],
+    [
+     "ear",
+     0.94,
+     1.24
+    ],
+    [
+     "catches",
+     1.24,
+     1.7
+    ],
+    [
+     "sounds,",
+     1.7,
+     2.39
+    ],
+    [
+     "and",
+     2.69,
+     2.84
+    ],
+    [
+     "sends",
+     2.84,
+     3.21
+    ],
+    [
+     "them",
+     3.21,
+     3.41
+    ],
+    [
+     "in.",
+     3.41,
+     3.72
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the ear",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where do the sound waves go? To the eardrum, or to the nose?",
+   "t0": 10.9375,
+   "t1": 18.75,
+   "v0": 11.096249999999998,
+   "dur": 4.207416666666667,
+   "words": [
+    [
+     "Where",
+     0.02,
+     0.19
+    ],
+    [
+     "do",
+     0.19,
+     0.33
+    ],
+    [
+     "the",
+     0.33,
+     0.42
+    ],
+    [
+     "sound",
+     0.42,
+     0.87
+    ],
+    [
+     "waves",
+     0.87,
+     1.3
+    ],
+    [
+     "go?",
+     1.3,
+     1.79
+    ],
+    [
+     "To",
+     2.14,
+     2.26
+    ],
+    [
+     "the",
+     2.26,
+     2.51
+    ],
+    [
+     "eardrum,",
+     2.51,
+     3.06
+    ],
+    [
+     "or",
+     3.06,
+     3.22
+    ],
+    [
+     "to",
+     3.22,
+     3.35
+    ],
+    [
+     "the",
+     3.35,
+     3.46
+    ],
+    [
+     "nose?",
+     3.46,
+     4.207
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "To the eardrum! It makes three tiny bones wiggle, and we hear!",
+   "t0": 18.75,
+   "t1": 23.4375,
+   "v0": 19.043666666666667,
+   "dur": 4.195541666666666,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.36
+    ],
+    [
+     "eardrum!",
+     0.36,
+     0.93
+    ],
+    [
+     "It",
+     1.33,
+     1.42
+    ],
+    [
+     "makes",
+     1.42,
+     1.68
+    ],
+    [
+     "three",
+     1.68,
+     2.01
+    ],
+    [
+     "tiny",
+     2.01,
+     2.47
+    ],
+    [
+     "bones",
+     2.47,
+     2.97
+    ],
+    [
+     "wiggle,",
+     2.97,
+     3.44
+    ],
+    [
+     "and",
+     3.44,
+     3.56
+    ],
+    [
+     "we",
+     3.56,
+     3.69
+    ],
+    [
+     "hear!",
+     3.69,
+     4.19
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "eardrum",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Listen very quietly. What can you hear?",
+   "t0": 23.4375,
+   "t1": 28.75,
+   "v0": 23.779208333333337,
+   "dur": 2.9038333333333335,
+   "words": [
+    [
+     "Listen",
+     0.01,
+     0.49
+    ],
+    [
+     "very",
+     0.49,
+     0.81
+    ],
+    [
+     "quietly.",
+     0.81,
+     1.59
+    ],
+    [
+     "What",
+     1.87,
+     2.07
+    ],
+    [
+     "can",
+     2.07,
+     2.27
+    ],
+    [
+     "you",
+     2.27,
+     2.45
+    ],
+    [
+     "hear?",
+     2.45,
+     2.9
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "listen quietly",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Fast wiggles make a high sound. Slow wiggles make a low sound.",
+   "t0": 28.75,
+   "t1": 34.0625,
+   "v0": 28.823041666666676,
+   "dur": 4.825583333333333,
+   "words": [
+    [
+     "Fast",
+     0.01,
+     0.42
+    ],
+    [
+     "wiggles",
+     0.42,
+     0.77
+    ],
+    [
+     "make",
+     0.77,
+     0.97
+    ],
+    [
+     "a",
+     0.97,
+     1.02
+    ],
+    [
+     "high",
+     1.02,
+     1.41
+    ],
+    [
+     "sound.",
+     1.41,
+     2.12
+    ],
+    [
+     "Slow",
+     2.57,
+     2.93
+    ],
+    [
+     "wiggles",
+     2.93,
+     3.42
+    ],
+    [
+     "make",
+     3.42,
+     3.63
+    ],
+    [
+     "a",
+     3.63,
+     3.67
+    ],
+    [
+     "low",
+     3.67,
+     4.1
+    ],
+    [
+     "sound.",
+     4.1,
+     4.82
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "high and low",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "This slow wiggle, does it make a high sound, or a low sound?",
+   "t0": 34.0625,
+   "t1": 42.1875,
+   "v0": 34.18862500000001,
+   "dur": 4.392125,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.18
+    ],
+    [
+     "slow",
+     0.18,
+     0.59
+    ],
+    [
+     "wiggle,",
+     0.59,
+     1.12
+    ],
+    [
+     "does",
+     1.45,
+     1.62
+    ],
+    [
+     "it",
+     1.62,
+     1.68
+    ],
+    [
+     "make",
+     1.68,
+     1.86
+    ],
+    [
+     "a",
+     1.86,
+     1.91
+    ],
+    [
+     "high",
+     1.91,
+     2.32
+    ],
+    [
+     "sound,",
+     2.32,
+     3.0
+    ],
+    [
+     "or",
+     3.0,
+     3.27
+    ],
+    [
+     "a",
+     3.27,
+     3.3
+    ],
+    [
+     "low",
+     3.3,
+     3.69
+    ],
+    [
+     "sound?",
+     3.69,
+     4.39
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Squeak high, like a mouse! Now rumble low, like a bear!",
+   "t0": 42.1875,
+   "t1": 48.125,
+   "v0": 42.32075000000001,
+   "dur": 4.03875,
+   "words": [
+    [
+     "Squeak",
+     0.0,
+     0.45
+    ],
+    [
+     "high,",
+     0.45,
+     0.79
+    ],
+    [
+     "like",
+     0.79,
+     1.0
+    ],
+    [
+     "a",
+     1.0,
+     1.04
+    ],
+    [
+     "mouse!",
+     1.04,
+     1.7
+    ],
+    [
+     "Now",
+     2.13,
+     2.38
+    ],
+    [
+     "rumble",
+     2.38,
+     2.84
+    ],
+    [
+     "low,",
+     2.84,
+     3.19
+    ],
+    [
+     "like",
+     3.19,
+     3.47
+    ],
+    [
+     "a",
+     3.47,
+     3.52
+    ],
+    [
+     "bear!",
+     3.52,
+     4.039
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "squeak and rumble",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A strong, wide wiggle makes a loud sound. A small wiggle, a soft sound.",
+   "t0": 48.125,
+   "t1": 54.375,
+   "v0": 48.29950000000001,
+   "dur": 5.582791666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "strong,",
+     0.05,
+     0.7
+    ],
+    [
+     "wide",
+     0.7,
+     1.08
+    ],
+    [
+     "wiggle",
+     1.08,
+     1.41
+    ],
+    [
+     "makes",
+     1.41,
+     1.68
+    ],
+    [
+     "a",
+     1.68,
+     1.73
+    ],
+    [
+     "loud",
+     1.73,
+     2.15
+    ],
+    [
+     "sound.",
+     2.15,
+     2.75
+    ],
+    [
+     "A",
+     3.26,
+     3.31
+    ],
+    [
+     "small",
+     3.31,
+     3.76
+    ],
+    [
+     "wiggle,",
+     3.76,
+     4.24
+    ],
+    [
+     "a",
+     4.39,
+     4.45
+    ],
+    [
+     "soft",
+     4.45,
+     4.94
+    ],
+    [
+     "sound.",
+     4.94,
+     5.58
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "loud and soft",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Which wiggle makes a loud sound? The big one, or the small one?",
+   "t0": 54.375,
+   "t1": 62.5,
+   "v0": 54.42229166666667,
+   "dur": 4.518875,
+   "words": [
+    [
+     "Which",
+     0.01,
+     0.22
+    ],
+    [
+     "wiggle",
+     0.22,
+     0.6
+    ],
+    [
+     "makes",
+     0.6,
+     0.89
+    ],
+    [
+     "a",
+     0.89,
+     0.94
+    ],
+    [
+     "loud",
+     0.94,
+     1.43
+    ],
+    [
+     "sound?",
+     1.43,
+     2.09
+    ],
+    [
+     "The",
+     2.56,
+     2.65
+    ],
+    [
+     "big",
+     2.65,
+     3.01
+    ],
+    [
+     "one,",
+     3.01,
+     3.3
+    ],
+    [
+     "or",
+     3.3,
+     3.53
+    ],
+    [
+     "the",
+     3.53,
+     3.63
+    ],
+    [
+     "small",
+     3.63,
+     4.19
+    ],
+    [
+     "one?",
+     4.19,
+     4.519
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gcliff",
+   "say": "Look at this big rock wall. Let's call out, Hello!",
+   "t0": 62.5,
+   "t1": 66.25,
+   "v0": 62.68116666666668,
+   "dur": 3.3600416666666666,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.29
+    ],
+    [
+     "at",
+     0.29,
+     0.37
+    ],
+    [
+     "this",
+     0.37,
+     0.57
+    ],
+    [
+     "big",
+     0.57,
+     0.9
+    ],
+    [
+     "rock",
+     0.9,
+     1.25
+    ],
+    [
+     "wall.",
+     1.25,
+     1.64
+    ],
+    [
+     "Let's",
+     1.98,
+     2.22
+    ],
+    [
+     "call",
+     2.22,
+     2.55
+    ],
+    [
+     "out,",
+     2.55,
+     2.76
+    ],
+    [
+     "Hello!",
+     2.76,
+     3.36
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the rock wall",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gcliff",
+   "say": "Hello! The sound bounces back to us. That is an echo!",
+   "t0": 66.25,
+   "t1": 70.625,
+   "v0": 66.58120833333335,
+   "dur": 3.8078333333333334,
+   "words": [
+    [
+     "Hello!",
+     0.01,
+     0.55
+    ],
+    [
+     "The",
+     0.55,
+     0.67
+    ],
+    [
+     "sound",
+     0.67,
+     1.11
+    ],
+    [
+     "bounces",
+     1.11,
+     1.55
+    ],
+    [
+     "back",
+     1.55,
+     1.83
+    ],
+    [
+     "to",
+     1.83,
+     2.06
+    ],
+    [
+     "us.",
+     2.06,
+     2.32
+    ],
+    [
+     "That",
+     2.65,
+     2.89
+    ],
+    [
+     "is",
+     2.89,
+     3.04
+    ],
+    [
+     "an",
+     3.04,
+     3.14
+    ],
+    [
+     "echo!",
+     3.14,
+     3.808
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "echo",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Is an echo a sound that bounces back, or hides?",
+   "t0": 70.625,
+   "t1": 77.8125,
+   "v0": 70.92904166666669,
+   "dur": 3.440625,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.12
+    ],
+    [
+     "an",
+     0.12,
+     0.2
+    ],
+    [
+     "echo",
+     0.2,
+     0.86
+    ],
+    [
+     "a",
+     0.86,
+     0.93
+    ],
+    [
+     "sound",
+     0.93,
+     1.39
+    ],
+    [
+     "that",
+     1.39,
+     1.52
+    ],
+    [
+     "bounces",
+     1.52,
+     2.03
+    ],
+    [
+     "back,",
+     2.03,
+     2.49
+    ],
+    [
+     "or",
+     2.49,
+     2.69
+    ],
+    [
+     "hides?",
+     2.69,
+     3.44
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "It bounces back! An echo is a sound that bounces back.",
+   "t0": 77.8125,
+   "t1": 82.5,
+   "v0": 78.1096666666667,
+   "dur": 4.083291666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.11
+    ],
+    [
+     "bounces",
+     0.11,
+     0.62
+    ],
+    [
+     "back!",
+     0.62,
+     1.12
+    ],
+    [
+     "An",
+     1.53,
+     1.65
+    ],
+    [
+     "echo",
+     1.65,
+     2.22
+    ],
+    [
+     "is",
+     2.22,
+     2.32
+    ],
+    [
+     "a",
+     2.32,
+     2.35
+    ],
+    [
+     "sound",
+     2.35,
+     2.9
+    ],
+    [
+     "that",
+     2.9,
+     3.04
+    ],
+    [
+     "bounces",
+     3.04,
+     3.6
+    ],
+    [
+     "back.",
+     3.6,
+     4.08
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "it bounces",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Ears catch sound waves!",
+   "t0": 82.5,
+   "t1": 85.9375,
+   "v0": 82.73295833333337,
+   "dur": 3.0129166666666665,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.55
+    ],
+    [
+     "me.",
+     0.55,
+     0.87
+    ],
+    [
+     "Ears",
+     1.19,
+     1.5
+    ],
+    [
+     "catch",
+     1.5,
+     1.85
+    ],
+    [
+     "sound",
+     1.85,
+     2.28
+    ],
+    [
+     "waves!",
+     2.28,
+     3.01
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Things wiggle, waves travel, and ears catch them!",
+   "t0": 85.9375,
+   "t1": 90.02062500000005,
+   "v0": 86.28587500000005,
+   "dur": 3.31475,
+   "words": [
+    [
+     "Things",
+     0.01,
+     0.38
+    ],
+    [
+     "wiggle,",
+     0.38,
+     1.2
+    ],
+    [
+     "waves",
+     1.2,
+     1.61
+    ],
+    [
+     "travel,",
+     1.61,
+     2.1
+    ],
+    [
+     "and",
+     2.1,
+     2.21
+    ],
+    [
+     "ears",
+     2.21,
+     2.63
+    ],
+    [
+     "catch",
+     2.63,
+     3.05
+    ],
+    [
+     "them!",
+     3.05,
+     3.31
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

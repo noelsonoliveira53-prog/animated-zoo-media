@@ -1,0 +1,1829 @@
+{
+ "id": "gc_ep08_short2",
+ "total": 91.7162083333334,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.7,
+  "shots": 18,
+  "visual_changes": 73,
+  "mean_gap": 1.26,
+  "longest_gap": 4.25,
+  "longest_gap_at": 30.8,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "glab",
+   "gbench",
+   "gspace"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 20.3,
+  "first_words_at": 0.42,
+  "shot_mean": 5.1,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "196/196",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 21.3,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: through water"
+  ],
+  [
+   0.3,
+   "action",
+   "the arrow races along"
+  ],
+  [
+   1.75,
+   "word",
+   "?"
+  ],
+  [
+   2.89,
+   "action",
+   "the arrow races along"
+  ],
+  [
+   3.75,
+   "new place",
+   "the sunny park after the rain the bird"
+  ],
+  [
+   4.0,
+   "action",
+   "Gizmo leans in to listen"
+  ],
+  [
+   5.33,
+   "action",
+   "the bird sings"
+  ],
+  [
+   5.33,
+   "word",
+   "TWEET!"
+  ],
+  [
+   6.88,
+   "new place",
+   "the picture board (blueprint) air bits"
+  ],
+  [
+   7.84,
+   "word",
+   "AIR!"
+  ],
+  [
+   11.54,
+   "action",
+   "a part lights up"
+  ],
+  [
+   12.5,
+   "new shot",
+   "the picture board (blueprint) bump"
+  ],
+  [
+   13.19,
+   "action",
+   "each tiny bit bumps the next one"
+  ],
+  [
+   13.19,
+   "word",
+   "BUMP!"
+  ],
+  [
+   16.88,
+   "new shot",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   17.27,
+   "action",
+   "each tiny bit bumps the next one"
+  ],
+  [
+   19.84,
+   "sign",
+   "YES"
+  ],
+  [
+   20.19,
+   "sign",
+   "NO"
+  ],
+  [
+   21.54,
+   "thinking dot",
+   "1"
+  ],
+  [
+   22.22,
+   "thinking dot",
+   "2"
+  ],
+  [
+   22.89,
+   "thinking dot",
+   "3"
+  ],
+  [
+   23.38,
+   "answer",
+   "YES"
+  ],
+  [
+   24.69,
+   "new shot",
+   "the picture board (blueprint) sound wave"
+  ],
+  [
+   25.94,
+   "action",
+   "sound-wave rings go out"
+  ],
+  [
+   28.41,
+   "word",
+   "SOUND WAVE!"
+  ],
+  [
+   29.38,
+   "new place",
+   "Gizmo's lab wave arms"
+  ],
+  [
+   29.57,
+   "word",
+   "PASS IT ON!"
+  ],
+  [
+   30.75,
+   "action",
+   "Gizmo wiggles his arms like a wave"
+  ],
+  [
+   35.0,
+   "new place",
+   "the picture board (blueprint) three ways"
+  ],
+  [
+   36.35,
+   "action",
+   "a part lights up"
+  ],
+  [
+   37.79,
+   "word",
+   "AIR, WATER, SOLID!"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   41.72,
+   "sign",
+   "AIR"
+  ],
+  [
+   42.07,
+   "sign",
+   "WATER"
+  ],
+  [
+   43.65,
+   "thinking dot",
+   "1"
+  ],
+  [
+   44.32,
+   "thinking dot",
+   "2"
+  ],
+  [
+   44.99,
+   "thinking dot",
+   "3"
+  ],
+  [
+   45.48,
+   "answer",
+   "WATER"
+  ],
+  [
+   46.56,
+   "new shot",
+   "the picture board (blueprint) water faster"
+  ],
+  [
+   48.79,
+   "action",
+   "the arrow races along"
+  ],
+  [
+   49.47,
+   "action",
+   "the arrow races along"
+  ],
+  [
+   49.47,
+   "word",
+   "4 TIMES!"
+  ],
+  [
+   52.19,
+   "new shot",
+   "the picture board (blueprint) solid fastest"
+  ],
+  [
+   52.5,
+   "action",
+   "the arrow races along"
+  ],
+  [
+   55.05,
+   "word",
+   "EVEN FASTER!"
+  ],
+  [
+   56.25,
+   "new place",
+   "Gizmo's work bench the bench"
+  ],
+  [
+   56.3,
+   "action",
+   "Gizmo taps the bench"
+  ],
+  [
+   56.3,
+   "action",
+   "sound lines run along the bench"
+  ],
+  [
+   56.3,
+   "word",
+   "TAP TAP!"
+  ],
+  [
+   59.69,
+   "new place",
+   "Gizmo's lab table"
+  ],
+  [
+   61.27,
+   "action",
+   "Gizmo leans in to listen"
+  ],
+  [
+   62.41,
+   "action",
+   "Gizmo taps softly"
+  ],
+  [
+   64.04,
+   "word",
+   "LISTEN!"
+  ],
+  [
+   66.25,
+   "action",
+   "the satellite drifts"
+  ],
+  [
+   66.25,
+   "new place",
+   "space above the Earth space"
+  ],
+  [
+   69.54,
+   "word",
+   "NO AIR!"
+  ],
+  [
+   70.62,
+   "action",
+   "the satellite drifts"
+  ],
+  [
+   70.62,
+   "new shot",
+   "space above the Earth question 5"
+  ],
+  [
+   73.79,
+   "sign",
+   "YES"
+  ],
+  [
+   74.14,
+   "sign",
+   "NO"
+  ],
+  [
+   75.4,
+   "thinking dot",
+   "1"
+  ],
+  [
+   76.07,
+   "thinking dot",
+   "2"
+  ],
+  [
+   76.74,
+   "thinking dot",
+   "3"
+  ],
+  [
+   77.23,
+   "answer",
+   "NO"
+  ],
+  [
+   78.44,
+   "action",
+   "the satellite drifts quietly"
+  ],
+  [
+   78.44,
+   "new shot",
+   "space above the Earth space is quiet"
+  ],
+  [
+   82.43,
+   "word",
+   "QUIET!"
+  ],
+  [
+   83.44,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   85.69,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   85.69,
+   "word",
+   "WAVES!"
+  ],
+  [
+   86.88,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   87.17,
+   "action",
+   "sound-wave rings go out"
+  ],
+  [
+   90.15,
+   "word",
+   "CATCH?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Can sound travel through water? Let's race it!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.031875,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.14
+    ],
+    [
+     "sound",
+     0.14,
+     0.61
+    ],
+    [
+     "travel",
+     0.61,
+     1.07
+    ],
+    [
+     "through",
+     1.07,
+     1.33
+    ],
+    [
+     "water?",
+     1.33,
+     1.89
+    ],
+    [
+     "Let's",
+     2.2,
+     2.47
+    ],
+    [
+     "race",
+     2.47,
+     2.88
+    ],
+    [
+     "it!",
+     2.88,
+     3.01
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: through water",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Listen! A bird is singing in the park.",
+   "t0": 3.75,
+   "t1": 6.875,
+   "v0": 3.991875,
+   "dur": 2.5102083333333334,
+   "words": [
+    [
+     "Listen!",
+     0.01,
+     0.74
+    ],
+    [
+     "A",
+     0.74,
+     0.81
+    ],
+    [
+     "bird",
+     0.81,
+     1.27
+    ],
+    [
+     "is",
+     1.27,
+     1.34
+    ],
+    [
+     "singing",
+     1.34,
+     1.76
+    ],
+    [
+     "in",
+     1.76,
+     1.84
+    ],
+    [
+     "the",
+     1.84,
+     1.92
+    ],
+    [
+     "park.",
+     1.92,
+     2.51
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the bird",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Air is made of tiny bits, too small to see. Here they are, very big!",
+   "t0": 6.875,
+   "t1": 12.5,
+   "v0": 7.042083333333333,
+   "dur": 4.978416666666667,
+   "words": [
+    [
+     "Air",
+     0.0,
+     0.3
+    ],
+    [
+     "is",
+     0.3,
+     0.45
+    ],
+    [
+     "made",
+     0.45,
+     0.68
+    ],
+    [
+     "of",
+     0.68,
+     0.8
+    ],
+    [
+     "tiny",
+     0.8,
+     1.3
+    ],
+    [
+     "bits,",
+     1.3,
+     1.8
+    ],
+    [
+     "too",
+     1.8,
+     2.09
+    ],
+    [
+     "small",
+     2.09,
+     2.52
+    ],
+    [
+     "to",
+     2.52,
+     2.64
+    ],
+    [
+     "see.",
+     2.64,
+     3.16
+    ],
+    [
+     "Here",
+     3.56,
+     3.75
+    ],
+    [
+     "they",
+     3.75,
+     3.96
+    ],
+    [
+     "are,",
+     3.96,
+     4.16
+    ],
+    [
+     "very",
+     4.16,
+     4.5
+    ],
+    [
+     "big!",
+     4.5,
+     4.978
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "air bits",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A sound bumps one bit. It bumps the next, and the next!",
+   "t0": 12.5,
+   "t1": 16.875,
+   "v0": 12.5605,
+   "dur": 3.89775,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "sound",
+     0.07,
+     0.63
+    ],
+    [
+     "bumps",
+     0.63,
+     0.97
+    ],
+    [
+     "one",
+     0.97,
+     1.29
+    ],
+    [
+     "bit.",
+     1.29,
+     1.59
+    ],
+    [
+     "It",
+     2.0,
+     2.16
+    ],
+    [
+     "bumps",
+     2.16,
+     2.55
+    ],
+    [
+     "the",
+     2.55,
+     2.65
+    ],
+    [
+     "next,",
+     2.65,
+     3.11
+    ],
+    [
+     "and",
+     3.11,
+     3.22
+    ],
+    [
+     "the",
+     3.22,
+     3.28
+    ],
+    [
+     "next!",
+     3.28,
+     3.898
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "bump",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Do the tiny bits pass the sound along? Yes, or no?",
+   "t0": 16.875,
+   "t1": 24.6875,
+   "v0": 16.998250000000002,
+   "dur": 4.059541666666667,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.22
+    ],
+    [
+     "tiny",
+     0.22,
+     0.7
+    ],
+    [
+     "bits",
+     0.7,
+     1.0
+    ],
+    [
+     "pass",
+     1.0,
+     1.42
+    ],
+    [
+     "the",
+     1.42,
+     1.52
+    ],
+    [
+     "sound",
+     1.52,
+     1.91
+    ],
+    [
+     "along?",
+     1.91,
+     2.45
+    ],
+    [
+     "Yes,",
+     2.84,
+     3.29
+    ],
+    [
+     "or",
+     3.29,
+     3.59
+    ],
+    [
+     "no?",
+     3.59,
+     4.06
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Yes! Tiny bits bump into each other. That is a sound wave!",
+   "t0": 24.6875,
+   "t1": 29.375,
+   "v0": 24.797791666666672,
+   "dur": 4.235291666666667,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.42
+    ],
+    [
+     "Tiny",
+     0.42,
+     0.85
+    ],
+    [
+     "bits",
+     0.85,
+     1.14
+    ],
+    [
+     "bump",
+     1.14,
+     1.47
+    ],
+    [
+     "into",
+     1.47,
+     1.71
+    ],
+    [
+     "each",
+     1.71,
+     1.91
+    ],
+    [
+     "other.",
+     1.91,
+     2.27
+    ],
+    [
+     "That",
+     2.66,
+     2.84
+    ],
+    [
+     "is",
+     2.84,
+     2.99
+    ],
+    [
+     "a",
+     2.99,
+     3.05
+    ],
+    [
+     "sound",
+     3.05,
+     3.61
+    ],
+    [
+     "wave!",
+     3.61,
+     4.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "sound wave",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Pass it on! Wiggle your arms, like a sound wave!",
+   "t0": 29.375,
+   "t1": 35.0,
+   "v0": 29.57308333333334,
+   "dur": 3.60075,
+   "words": [
+    [
+     "Pass",
+     0.0,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.39
+    ],
+    [
+     "on!",
+     0.39,
+     0.84
+    ],
+    [
+     "Wiggle",
+     1.18,
+     1.45
+    ],
+    [
+     "your",
+     1.45,
+     1.67
+    ],
+    [
+     "arms,",
+     1.67,
+     2.25
+    ],
+    [
+     "like",
+     2.25,
+     2.42
+    ],
+    [
+     "a",
+     2.42,
+     2.46
+    ],
+    [
+     "sound",
+     2.46,
+     2.96
+    ],
+    [
+     "wave!",
+     2.96,
+     3.6
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "wave arms",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Sound can travel through air, water, and solid things!",
+   "t0": 35.0,
+   "t1": 39.375,
+   "v0": 35.11383333333334,
+   "dur": 3.773041666666667,
+   "words": [
+    [
+     "Sound",
+     0.01,
+     0.38
+    ],
+    [
+     "can",
+     0.38,
+     0.5
+    ],
+    [
+     "travel",
+     0.5,
+     0.93
+    ],
+    [
+     "through",
+     0.93,
+     1.24
+    ],
+    [
+     "air,",
+     1.24,
+     1.73
+    ],
+    [
+     "water,",
+     2.07,
+     2.55
+    ],
+    [
+     "and",
+     2.55,
+     2.68
+    ],
+    [
+     "solid",
+     2.68,
+     3.19
+    ],
+    [
+     "things!",
+     3.19,
+     3.77
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "three ways",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does sound travel faster? In air, or in water?",
+   "t0": 39.375,
+   "t1": 46.5625,
+   "v0": 39.426875,
+   "dur": 3.7323333333333335,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.13
+    ],
+    [
+     "does",
+     0.13,
+     0.32
+    ],
+    [
+     "sound",
+     0.32,
+     0.72
+    ],
+    [
+     "travel",
+     0.72,
+     1.09
+    ],
+    [
+     "faster?",
+     1.09,
+     1.77
+    ],
+    [
+     "In",
+     2.17,
+     2.29
+    ],
+    [
+     "air,",
+     2.29,
+     2.81
+    ],
+    [
+     "or",
+     2.81,
+     3.09
+    ],
+    [
+     "in",
+     3.09,
+     3.19
+    ],
+    [
+     "water?",
+     3.19,
+     3.73
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In water! There, sound travels over four times faster than in air.",
+   "t0": 46.5625,
+   "t1": 52.1875,
+   "v0": 46.89920833333334,
+   "dur": 4.810375,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "water!",
+     0.11,
+     0.69
+    ],
+    [
+     "There,",
+     1.13,
+     1.42
+    ],
+    [
+     "sound",
+     1.42,
+     1.89
+    ],
+    [
+     "travels",
+     1.89,
+     2.38
+    ],
+    [
+     "over",
+     2.38,
+     2.57
+    ],
+    [
+     "four",
+     2.57,
+     2.97
+    ],
+    [
+     "times",
+     2.97,
+     3.44
+    ],
+    [
+     "faster",
+     3.44,
+     3.98
+    ],
+    [
+     "than",
+     3.98,
+     4.31
+    ],
+    [
+     "in",
+     4.31,
+     4.62
+    ],
+    [
+     "air.",
+     4.62,
+     4.76
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "water faster",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And in a solid thing, sound travels even faster!",
+   "t0": 52.1875,
+   "t1": 56.25,
+   "v0": 52.24958333333334,
+   "dur": 3.51125,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "in",
+     0.13,
+     0.22
+    ],
+    [
+     "a",
+     0.22,
+     0.25
+    ],
+    [
+     "solid",
+     0.25,
+     0.78
+    ],
+    [
+     "thing,",
+     0.78,
+     1.24
+    ],
+    [
+     "sound",
+     1.55,
+     1.96
+    ],
+    [
+     "travels",
+     1.96,
+     2.48
+    ],
+    [
+     "even",
+     2.48,
+     2.8
+    ],
+    [
+     "faster!",
+     2.8,
+     3.51
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "solid fastest",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Tap, tap! The sound goes right through my bench.",
+   "t0": 56.25,
+   "t1": 59.6875,
+   "v0": 56.30083333333334,
+   "dur": 3.0750416666666665,
+   "words": [
+    [
+     "Tap,",
+     0.0,
+     0.28
+    ],
+    [
+     "tap!",
+     0.28,
+     0.86
+    ],
+    [
+     "The",
+     0.86,
+     1.11
+    ],
+    [
+     "sound",
+     1.11,
+     1.56
+    ],
+    [
+     "goes",
+     1.56,
+     1.78
+    ],
+    [
+     "right",
+     1.78,
+     2.11
+    ],
+    [
+     "through",
+     2.11,
+     2.32
+    ],
+    [
+     "my",
+     2.32,
+     2.51
+    ],
+    [
+     "bench.",
+     2.51,
+     3.07
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the bench",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "With a grown-up, put your ear on a table, and tap it softly. Listen!",
+   "t0": 59.6875,
+   "t1": 66.25,
+   "v0": 59.915875,
+   "dur": 4.699583333333333,
+   "words": [
+    [
+     "With",
+     0.01,
+     0.16
+    ],
+    [
+     "a",
+     0.16,
+     0.2
+    ],
+    [
+     "grown-up,",
+     0.2,
+     0.92
+    ],
+    [
+     "put",
+     0.92,
+     1.2
+    ],
+    [
+     "your",
+     1.2,
+     1.35
+    ],
+    [
+     "ear",
+     1.35,
+     1.71
+    ],
+    [
+     "on",
+     1.71,
+     1.82
+    ],
+    [
+     "a",
+     1.82,
+     1.88
+    ],
+    [
+     "table,",
+     1.88,
+     2.35
+    ],
+    [
+     "and",
+     2.35,
+     2.49
+    ],
+    [
+     "tap",
+     2.49,
+     2.79
+    ],
+    [
+     "it",
+     2.79,
+     2.9
+    ],
+    [
+     "softly.",
+     2.9,
+     3.64
+    ],
+    [
+     "Listen!",
+     4.12,
+     4.7
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "table",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gspace",
+   "say": "Now, a puzzle. Out in space, there is no air at all.",
+   "t0": 66.25,
+   "t1": 70.625,
+   "v0": 66.55545833333335,
+   "dur": 3.7794583333333334,
+   "words": [
+    [
+     "Now,",
+     0.0,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.43
+    ],
+    [
+     "puzzle.",
+     0.43,
+     1.03
+    ],
+    [
+     "Out",
+     1.46,
+     1.68
+    ],
+    [
+     "in",
+     1.68,
+     1.78
+    ],
+    [
+     "space,",
+     1.78,
+     2.32
+    ],
+    [
+     "there",
+     2.32,
+     2.54
+    ],
+    [
+     "is",
+     2.54,
+     2.67
+    ],
+    [
+     "no",
+     2.67,
+     2.98
+    ],
+    [
+     "air",
+     2.98,
+     3.28
+    ],
+    [
+     "at",
+     3.28,
+     3.37
+    ],
+    [
+     "all.",
+     3.37,
+     3.779
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "space",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gspace",
+   "say": "Can sound travel in space, with no air? Yes, or no?",
+   "t0": 70.625,
+   "t1": 78.4375,
+   "v0": 70.87491666666669,
+   "dur": 4.035,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.13
+    ],
+    [
+     "sound",
+     0.13,
+     0.53
+    ],
+    [
+     "travel",
+     0.53,
+     1.01
+    ],
+    [
+     "in",
+     1.01,
+     1.11
+    ],
+    [
+     "space,",
+     1.11,
+     1.61
+    ],
+    [
+     "with",
+     1.61,
+     1.83
+    ],
+    [
+     "no",
+     1.83,
+     2.08
+    ],
+    [
+     "air?",
+     2.08,
+     2.51
+    ],
+    [
+     "Yes,",
+     2.92,
+     3.34
+    ],
+    [
+     "or",
+     3.34,
+     3.56
+    ],
+    [
+     "no?",
+     3.56,
+     4.03
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gspace",
+   "say": "No! With no air, there are no bits to bump. So space is quiet.",
+   "t0": 78.4375,
+   "t1": 83.4375,
+   "v0": 78.6499166666667,
+   "dur": 4.352833333333334,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.35
+    ],
+    [
+     "With",
+     0.35,
+     0.62
+    ],
+    [
+     "no",
+     0.62,
+     0.9
+    ],
+    [
+     "air,",
+     0.9,
+     1.21
+    ],
+    [
+     "there",
+     1.21,
+     1.36
+    ],
+    [
+     "are",
+     1.36,
+     1.44
+    ],
+    [
+     "no",
+     1.44,
+     1.67
+    ],
+    [
+     "bits",
+     1.67,
+     1.98
+    ],
+    [
+     "to",
+     1.98,
+     2.08
+    ],
+    [
+     "bump.",
+     2.08,
+     2.56
+    ],
+    [
+     "So",
+     2.95,
+     3.14
+    ],
+    [
+     "space",
+     3.14,
+     3.64
+    ],
+    [
+     "is",
+     3.64,
+     3.78
+    ],
+    [
+     "quiet.",
+     3.78,
+     4.35
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "space is quiet",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Sound travels in waves!",
+   "t0": 83.4375,
+   "t1": 86.875,
+   "v0": 83.54275000000004,
+   "dur": 2.9387083333333335,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.84
+    ],
+    [
+     "Sound",
+     1.15,
+     1.54
+    ],
+    [
+     "travels",
+     1.54,
+     2.06
+    ],
+    [
+     "in",
+     2.06,
+     2.15
+    ],
+    [
+     "waves!",
+     2.15,
+     2.939
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Sound waves travel to you. But how does your ear catch them?",
+   "t0": 86.875,
+   "t1": 91.31620833333339,
+   "v0": 87.02145833333338,
+   "dur": 3.87475,
+   "words": [
+    [
+     "Sound",
+     0.01,
+     0.44
+    ],
+    [
+     "waves",
+     0.44,
+     0.92
+    ],
+    [
+     "travel",
+     0.92,
+     1.37
+    ],
+    [
+     "to",
+     1.37,
+     1.56
+    ],
+    [
+     "you.",
+     1.56,
+     1.88
+    ],
+    [
+     "But",
+     2.21,
+     2.34
+    ],
+    [
+     "how",
+     2.34,
+     2.56
+    ],
+    [
+     "does",
+     2.56,
+     2.71
+    ],
+    [
+     "your",
+     2.71,
+     2.87
+    ],
+    [
+     "ear",
+     2.87,
+     3.13
+    ],
+    [
+     "catch",
+     3.13,
+     3.61
+    ],
+    [
+     "them?",
+     3.61,
+     3.87
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

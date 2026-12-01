@@ -149,12 +149,12 @@ BELLC = (BEX, 700, 1000); BELLCP = (BEX, 720, 1000)
 def mbell(): return prop("be", A.bell, BEX, BEY, 1.0, p=(BEX, BEY, .9))
 
 # the park: the bird on a low branch at the right
-PARKW = (900, 640, 1700); PARKWP = (760, 600, 1600)
+PARKW = (900, 640, 1700); PARKWP = (720, 600, 1700)
 def pbird(): return prop("bd", A.bird, 1350, 560, 1.0, p=(1020, 520, .8))
 
 # space (Gizmo never in the picture)
 SPACEW = (960, 540, 1920); SPACEP = (960, 560, 1700)
-def ssat(): return prop("st", A2.satellite, 960, 420, 1.0, p=(960, 380, .8))
+def ssat(): return prop("st", A2.satellite, 960, 420, 1.0, p=(960, 540, .8))
 
 # the valley: Gizmo at x 420, the rock wall from x 1350
 CLIFFW = (960, 540, 1920); CLIFFP = (700, 560, 2000)
@@ -233,7 +233,7 @@ SHOTS = [
     S("paper_gz", BOARD, "Air is made of tiny bits, too small to see. Here they are, very big!", part=2, tag="air bits", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_air()],
       fx=[PULSE("w:big!", "#{p}ba", 2, 1.04)], words=[("w:tiny", "AIR!", .5, .2, 1.1, "sun", (.5, .36), .9)]),
     S("paper_gz", (960, 620, 1250), "A sound bumps one bit. It bumps the next, and the next!", part=2, tag="bump", pcam=PCLOSE, cam2=(960, 630, 1150), pcam2=(960, 580, 1300), props=[b_air()],
-      fx=[BUMP("w:bumps", "#{p}ba", 3)], words=[("w:bumps", "BUMP!", .15, .26, 1.0, "sun", (.5, .36), .85)]),
+      fx=[BUMP("w:bumps", "#{p}ba", 3)], words=[("w:bumps", "BUMP!", .5, .16, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "Do the tiny bits pass the sound along? Yes, or no?", part=2, q=True, tag="question 3", pause=3.2, pcam=PBOARD, cam2=QCAM, props=[b_air()],
       fx=[BUMP(0.4, "#{p}ba", 1), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("paper_gz", W(BOARD, .94), "Yes! Tiny bits bump into each other. That is a sound wave!", part=2, tag="sound wave", pcam=PBOARD, cam2=W(BOARD, .86), props=[b_waves()],
@@ -286,7 +286,7 @@ SHOTS = [
     S("paper_gz", BOARD, "A strong, wide wiggle makes a loud sound. A small wiggle, a soft sound.", part=3, tag="loud and soft", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_big(), b_small()],
       fx=[VIB("w:strong,", "#{p}bg", .16, 20), VIB("w:small", "#{p}bm", .16, 10)],
       words=[("w:loud", "LOUD!", .14, .45, .8, "sun", (.22, .41), .7), ("w:soft", "SOFT!", .14, .72, .8, "sun", (.22, .755), .7)]),
-    S("paper_gz", (960, 600, 1750), "Which wiggle makes a loud sound? The big one, or the small one?", part=3, q=True, tag="question 8", pause=3.2, pcam=(960, 480, 1900), cam2=(960, 600, 1820), pcam2=(960, 480, 1960), props=[b_big(), b_small()],
+    S("paper_gz", (960, 600, 1750), "Which wiggle makes a loud sound? The big one, or the small one?", part=3, q=True, tag="question 8", pause=3.2, pcam=(960, 430, 2300), cam2=(960, 600, 1820), pcam2=(960, 430, 2380), props=[b_big(), b_small()],
       fx=[VIB(0.3, "#{p}bg", .16, 30), ("signs", "w:big", ["BIG", "SMALL"], 0, "wait:2.0")]),
     S("gcliff", CLIFFW, "Look at this big rock wall. Let's call out, Hello!", part=3, trans="iris", tag="the rock wall", pcam=CLIFFP, props=[vcalls()], cam2=W(CLIFFW, .94),
       fx=[WAVE("w:Look", 2), HOP("w:Hello!")] + CALL("w:Hello!", "#{p}cl"), words=[("w:call", "HELLO!", .3, .2, 1.0, "sun", (.5, .36), .85)]),

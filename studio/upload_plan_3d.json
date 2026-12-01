@@ -4434,12 +4434,41 @@
   "date": "2026-12-04",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Sheep See Behind Them?",
   "series": "Animal Facts with Milo",
-  "note": "Claimed Dec 1 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfWMh8PaqE9XL4FnLLE): Farm week, Clover the lamb. in_production."
+  "note": "Claimed and built Dec 1 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfWMh8PaqE9XL4FnLLE): Farm week, Clover the lamb. Facts read at the source today (sheep101.info Sheep Senses, BC SPCA 10 fun facts about sheep, UC Berkeley release on EurekAlert; quotes in the episode docstring); plan check passing; listen.py --episode: no click, CLASH lines only the bed's known E over F and one answer ding (B4+C6), no tune shot outside the intro (measures, does not hear); stills of every shot in 16:9 and 9:16 plus fixes; frames of the finished files looked at (every answer reveal); 4K, pace, watermark and corner sheet, bookends (lesson), listen.py on the files; thumbnails looked at; review.py PASS. New art the owner has not seen: a top-down see-map board (Clover from above in a fan that goes almost all the way round, a grey spot behind), a big sheep eye with a wide rectangle pupil, a lamb-head board whose head goes down while the pupil stays flat. Run note docs/cartoon/runs/zc_ep24.md. NOT uploaded: the daily run schedules it.",
+  "description": "Can sheep see behind them? Find Clover the lamb's three seeing secrets with Milo the bluebird! A gentle farm animal lesson for ages 2-6 with questions to answer, corners to count, moves to copy and a quiz at the end.\nKids learn that sheep have eyes on the sides of their heads, so they can see almost all the way around without turning, except a tiny spot right behind them; that a sheep's pupil is a wide, flat rectangle that helps it see wide; and that when a sheep puts its head down to eat, its eyes turn so the pupils stay flat with the ground.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nsheep101.info (Sheep Senses); BC SPCA (10 fun facts about sheep); University of California, Berkeley (Pupil shape linked to animals' ecological niche, 2015).\n\n#TheAnimatedZoo #Sheep #FarmAnimals #AnimalFacts #KidsLearning",
+  "tags": [
+   "can sheep see behind them",
+   "sheep eyes",
+   "sheep pupils",
+   "rectangle pupils",
+   "sheep facts for kids",
+   "how animals see",
+   "farm animals for kids",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep24.jpg",
+  "thumb_text": "LOOK BACK!",
+  "seconds": 379.6,
+  "hashtags_topic": [
+   "#Sheep",
+   "#FarmAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Sheep",
+   "#FarmAnimals",
+   "#AnimalFacts",
+   "#KidsLearning"
+  ]
  }
 ]

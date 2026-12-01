@@ -1,0 +1,1731 @@
+{
+ "id": "zc_ep24_short2",
+ "total": 88.64483333333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.6,
+  "shots": 18,
+  "visual_changes": 91,
+  "mean_gap": 0.97,
+  "longest_gap": 3.92,
+  "longest_gap_at": 35.8,
+  "over_6s": [],
+  "places": [
+   "farm",
+   "zoo",
+   "meadow",
+   "barn",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 19.1,
+  "first_words_at": 0.42,
+  "shot_mean": 4.92,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "159/159",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 21.3,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blue) hook: what shape?"
+  ],
+  [
+   1.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   2.27,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "new place",
+   "the farm secret 2"
+  ],
+  [
+   3.95,
+   "word",
+   "2"
+  ],
+  [
+   5.65,
+   "action",
+   "clover nods"
+  ],
+  [
+   6.96,
+   "word",
+   "?"
+  ],
+  [
+   7.81,
+   "new place",
+   "the picture board (blue) board: the pupil"
+  ],
+  [
+   8.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   10.28,
+   "word",
+   "PUPIL!"
+  ],
+  [
+   11.3,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   12.19,
+   "new shot",
+   "the picture board (blue) question 2a"
+  ],
+  [
+   14.23,
+   "sign",
+   "ROUND"
+  ],
+  [
+   14.58,
+   "sign",
+   "FLAT"
+  ],
+  [
+   17.43,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.11,
+   "thinking dot",
+   "2"
+  ],
+  [
+   18.78,
+   "thinking dot",
+   "3"
+  ],
+  [
+   19.27,
+   "answer",
+   "FLAT"
+  ],
+  [
+   20.62,
+   "new shot",
+   "the picture board (blue) board: a rectangle"
+  ],
+  [
+   20.78,
+   "action",
+   "the pupil stretches wide"
+  ],
+  [
+   21.79,
+   "word",
+   "RECTANGLE!"
+  ],
+  [
+   23.46,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   25.31,
+   "new shot",
+   "the picture board (blue) board: side to side"
+  ],
+  [
+   26.51,
+   "action",
+   "the pupil stretches wide"
+  ],
+  [
+   26.51,
+   "word",
+   "WIDE!"
+  ],
+  [
+   27.32,
+   "action",
+   "the pupil stretches wide"
+  ],
+  [
+   29.69,
+   "new shot",
+   "the picture board (blue) count the corners"
+  ],
+  [
+   31.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   31.62,
+   "action",
+   "corner 1"
+  ],
+  [
+   31.62,
+   "word",
+   "1"
+  ],
+  [
+   31.96,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   31.96,
+   "action",
+   "corner 2"
+  ],
+  [
+   31.96,
+   "word",
+   "2"
+  ],
+  [
+   32.22,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   32.22,
+   "action",
+   "corner 3"
+  ],
+  [
+   32.22,
+   "word",
+   "3"
+  ],
+  [
+   32.49,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   32.49,
+   "action",
+   "corner 4"
+  ],
+  [
+   32.49,
+   "word",
+   "4"
+  ],
+  [
+   33.44,
+   "new place",
+   "the zoo gate draw a rectangle"
+  ],
+  [
+   33.59,
+   "action",
+   "milo hops"
+  ],
+  [
+   33.91,
+   "word",
+   "DRAW IT!"
+  ],
+  [
+   35.77,
+   "action",
+   "milo hops"
+  ],
+  [
+   39.69,
+   "new place",
+   "the picture board board: see wide"
+  ],
+  [
+   42.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   42.05,
+   "word",
+   "WIDE!"
+  ],
+  [
+   44.06,
+   "new place",
+   "the green meadow the flock watches"
+  ],
+  [
+   44.55,
+   "action",
+   "woolly nods"
+  ],
+  [
+   45.11,
+   "action",
+   "daisy nods"
+  ],
+  [
+   46.02,
+   "action",
+   "mama nods"
+  ],
+  [
+   47.09,
+   "action",
+   "clover nods"
+  ],
+  [
+   47.09,
+   "word",
+   "LOOK!"
+  ],
+  [
+   48.12,
+   "new shot",
+   "the green meadow the flock's pupils"
+  ],
+  [
+   48.36,
+   "action",
+   "woolly nods"
+  ],
+  [
+   48.8,
+   "action",
+   "daisy nods"
+  ],
+  [
+   51.67,
+   "action",
+   "woolly nods"
+  ],
+  [
+   51.67,
+   "word",
+   "LOOK!"
+  ],
+  [
+   52.5,
+   "new place",
+   "inside the cosy barn question 2b"
+  ],
+  [
+   56.13,
+   "sign",
+   "YES"
+  ],
+  [
+   56.48,
+   "sign",
+   "NO"
+  ],
+  [
+   57.75,
+   "thinking dot",
+   "1"
+  ],
+  [
+   58.42,
+   "thinking dot",
+   "2"
+  ],
+  [
+   59.1,
+   "thinking dot",
+   "3"
+  ],
+  [
+   59.58,
+   "answer",
+   "YES"
+  ],
+  [
+   60.94,
+   "new shot",
+   "inside the cosy barn it helps"
+  ],
+  [
+   60.96,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   61.01,
+   "action",
+   "clover hops"
+  ],
+  [
+   61.01,
+   "word",
+   "YES!"
+  ],
+  [
+   64.38,
+   "new place",
+   "the zoo at sunset arms out wide"
+  ],
+  [
+   64.44,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.64,
+   "word",
+   "WIDE!"
+  ],
+  [
+   67.29,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.94,
+   "new place",
+   "the farm Mama's pupils"
+  ],
+  [
+   71.19,
+   "action",
+   "mama nods"
+  ],
+  [
+   73.39,
+   "action",
+   "mama nods"
+  ],
+  [
+   73.39,
+   "word",
+   "TOO!"
+  ],
+  [
+   74.06,
+   "new shot",
+   "the farm say it: rectangle"
+  ],
+  [
+   74.39,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   76.17,
+   "action",
+   "mama nods"
+  ],
+  [
+   76.87,
+   "action",
+   "clover nods"
+  ],
+  [
+   77.81,
+   "new place",
+   "the picture board (blue) question 2c"
+  ],
+  [
+   81.02,
+   "sign",
+   "YES"
+  ],
+  [
+   81.37,
+   "sign",
+   "NO"
+  ],
+  [
+   82.58,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.25,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.92,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.41,
+   "answer",
+   "YES"
+  ],
+  [
+   85.62,
+   "new place",
+   "the farm super"
+  ],
+  [
+   85.64,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   87.21,
+   "action",
+   "clover hops"
+  ],
+  [
+   87.21,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_blue",
+   "say": "What shape is a sheep's pupil?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.8528333333333333,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.28
+    ],
+    [
+     "shape",
+     0.28,
+     0.67
+    ],
+    [
+     "is",
+     0.67,
+     0.82
+    ],
+    [
+     "a",
+     0.82,
+     0.86
+    ],
+    [
+     "sheep's",
+     0.86,
+     1.28
+    ],
+    [
+     "pupil?",
+     1.28,
+     1.85
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: what shape?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Seeing secret number two! Let's look very close, at Clover's eye.",
+   "t0": 2.5,
+   "t1": 7.8125,
+   "v0": 2.8128333333333333,
+   "dur": 4.621625,
+   "words": [
+    [
+     "Seeing",
+     0.0,
+     0.36
+    ],
+    [
+     "secret",
+     0.36,
+     0.84
+    ],
+    [
+     "number",
+     0.84,
+     1.14
+    ],
+    [
+     "two!",
+     1.14,
+     1.63
+    ],
+    [
+     "Let's",
+     2.02,
+     2.3
+    ],
+    [
+     "look",
+     2.3,
+     2.45
+    ],
+    [
+     "very",
+     2.45,
+     2.84
+    ],
+    [
+     "close,",
+     2.84,
+     3.42
+    ],
+    [
+     "at",
+     3.42,
+     3.59
+    ],
+    [
+     "Clover's",
+     3.59,
+     4.15
+    ],
+    [
+     "eye.",
+     4.15,
+     4.62
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "This dark part in the middle is called the pupil. Pupil!",
+   "t0": 7.8125,
+   "t1": 12.1875,
+   "v0": 7.974458333333334,
+   "dur": 3.9378333333333333,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.34
+    ],
+    [
+     "dark",
+     0.34,
+     0.74
+    ],
+    [
+     "part",
+     0.74,
+     1.1
+    ],
+    [
+     "in",
+     1.1,
+     1.21
+    ],
+    [
+     "the",
+     1.21,
+     1.27
+    ],
+    [
+     "middle",
+     1.27,
+     1.64
+    ],
+    [
+     "is",
+     1.64,
+     1.91
+    ],
+    [
+     "called",
+     1.91,
+     2.24
+    ],
+    [
+     "the",
+     2.24,
+     2.31
+    ],
+    [
+     "pupil.",
+     2.31,
+     2.88
+    ],
+    [
+     "Pupil!",
+     3.33,
+     3.938
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "board: the pupil",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. Is Clover's pupil round, or a wide, flat rectangle?",
+   "t0": 12.1875,
+   "t1": 20.625,
+   "v0": 12.452291666666666,
+   "dur": 4.494541666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Is",
+     0.65,
+     0.8
+    ],
+    [
+     "Clover's",
+     0.8,
+     1.35
+    ],
+    [
+     "pupil",
+     1.35,
+     1.78
+    ],
+    [
+     "round,",
+     1.78,
+     2.31
+    ],
+    [
+     "or",
+     2.52,
+     2.68
+    ],
+    [
+     "a",
+     2.68,
+     2.72
+    ],
+    [
+     "wide,",
+     2.72,
+     3.36
+    ],
+    [
+     "flat",
+     3.36,
+     3.76
+    ],
+    [
+     "rectangle?",
+     3.76,
+     4.49
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A wide, flat rectangle! Sheep have rectangle pupils.",
+   "t0": 20.625,
+   "t1": 25.3125,
+   "v0": 20.686833333333333,
+   "dur": 4.135458333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "wide,",
+     0.09,
+     0.68
+    ],
+    [
+     "flat",
+     0.68,
+     1.1
+    ],
+    [
+     "rectangle!",
+     1.1,
+     1.81
+    ],
+    [
+     "Sheep",
+     2.21,
+     2.53
+    ],
+    [
+     "have",
+     2.53,
+     2.77
+    ],
+    [
+     "rectangle",
+     2.77,
+     3.43
+    ],
+    [
+     "pupils.",
+     3.43,
+     4.13
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: a rectangle",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Clover's pupil is wide, from side to side. Wide!",
+   "t0": 25.3125,
+   "t1": 29.6875,
+   "v0": 25.362291666666668,
+   "dur": 4.030166666666666,
+   "words": [
+    [
+     "Clover's",
+     0.0,
+     0.54
+    ],
+    [
+     "pupil",
+     0.54,
+     0.97
+    ],
+    [
+     "is",
+     0.97,
+     1.15
+    ],
+    [
+     "wide,",
+     1.15,
+     1.78
+    ],
+    [
+     "from",
+     1.78,
+     1.96
+    ],
+    [
+     "side",
+     1.96,
+     2.32
+    ],
+    [
+     "to",
+     2.32,
+     2.41
+    ],
+    [
+     "side.",
+     2.41,
+     2.97
+    ],
+    [
+     "Wide!",
+     3.43,
+     4.03
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: side to side",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Let's count its corners! One, two, three, four!",
+   "t0": 29.6875,
+   "t1": 33.4375,
+   "v0": 29.932458333333336,
+   "dur": 3.1090416666666667,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.61
+    ],
+    [
+     "its",
+     0.61,
+     0.75
+    ],
+    [
+     "corners!",
+     0.75,
+     1.4
+    ],
+    [
+     "One,",
+     1.69,
+     2.03
+    ],
+    [
+     "two,",
+     2.03,
+     2.29
+    ],
+    [
+     "three,",
+     2.29,
+     2.56
+    ],
+    [
+     "four!",
+     2.56,
+     3.109
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the corners",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Draw a rectangle in the air, with your finger!",
+   "t0": 33.4375,
+   "t1": 39.6875,
+   "v0": 33.581500000000005,
+   "dur": 2.77875,
+   "words": [
+    [
+     "Draw",
+     0.01,
+     0.29
+    ],
+    [
+     "a",
+     0.29,
+     0.33
+    ],
+    [
+     "rectangle",
+     0.33,
+     1.05
+    ],
+    [
+     "in",
+     1.05,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.31
+    ],
+    [
+     "air,",
+     1.31,
+     1.71
+    ],
+    [
+     "with",
+     1.94,
+     2.09
+    ],
+    [
+     "your",
+     2.09,
+     2.19
+    ],
+    [
+     "finger!",
+     2.19,
+     2.779
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "draw a rectangle",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "The wide pupil helps Clover see wide, all around her.",
+   "t0": 39.6875,
+   "t1": 44.0625,
+   "v0": 39.90025000000001,
+   "dur": 3.8605833333333335,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "wide",
+     0.11,
+     0.53
+    ],
+    [
+     "pupil",
+     0.53,
+     1.02
+    ],
+    [
+     "helps",
+     1.02,
+     1.39
+    ],
+    [
+     "Clover",
+     1.39,
+     1.87
+    ],
+    [
+     "see",
+     1.87,
+     2.15
+    ],
+    [
+     "wide,",
+     2.15,
+     2.69
+    ],
+    [
+     "all",
+     3.02,
+     3.26
+    ],
+    [
+     "around",
+     3.26,
+     3.62
+    ],
+    [
+     "her.",
+     3.62,
+     3.86
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: see wide",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "So sheep can watch what is all around them. Look, look!",
+   "t0": 44.0625,
+   "t1": 48.125,
+   "v0": 44.30083333333334,
+   "dur": 3.4895,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.25
+    ],
+    [
+     "sheep",
+     0.25,
+     0.63
+    ],
+    [
+     "can",
+     0.63,
+     0.81
+    ],
+    [
+     "watch",
+     0.81,
+     1.25
+    ],
+    [
+     "what",
+     1.25,
+     1.36
+    ],
+    [
+     "is",
+     1.36,
+     1.52
+    ],
+    [
+     "all",
+     1.52,
+     1.72
+    ],
+    [
+     "around",
+     1.72,
+     2.07
+    ],
+    [
+     "them.",
+     2.07,
+     2.32
+    ],
+    [
+     "Look,",
+     2.79,
+     3.03
+    ],
+    [
+     "look!",
+     3.03,
+     3.49
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the flock watches",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Woolly and Daisy have rectangle pupils, too. Look!",
+   "t0": 48.125,
+   "t1": 52.5,
+   "v0": 48.330333333333336,
+   "dur": 3.785625,
+   "words": [
+    [
+     "Woolly",
+     0.03,
+     0.34
+    ],
+    [
+     "and",
+     0.34,
+     0.47
+    ],
+    [
+     "Daisy",
+     0.47,
+     0.96
+    ],
+    [
+     "have",
+     0.96,
+     1.24
+    ],
+    [
+     "rectangle",
+     1.24,
+     1.85
+    ],
+    [
+     "pupils,",
+     1.85,
+     2.47
+    ],
+    [
+     "too.",
+     2.47,
+     2.86
+    ],
+    [
+     "Look!",
+     3.34,
+     3.786
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the flock's pupils",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "Hmm. Does a wide pupil help Clover see wide? Yes, or no?",
+   "t0": 52.5,
+   "t1": 60.9375,
+   "v0": 52.65595833333334,
+   "dur": 4.606916666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Does",
+     0.45,
+     0.67
+    ],
+    [
+     "a",
+     0.67,
+     0.71
+    ],
+    [
+     "wide",
+     0.71,
+     1.14
+    ],
+    [
+     "pupil",
+     1.14,
+     1.51
+    ],
+    [
+     "help",
+     1.51,
+     1.81
+    ],
+    [
+     "Clover",
+     1.81,
+     2.26
+    ],
+    [
+     "see",
+     2.26,
+     2.53
+    ],
+    [
+     "wide?",
+     2.53,
+     3.04
+    ],
+    [
+     "Yes,",
+     3.47,
+     4.03
+    ],
+    [
+     "or",
+     4.03,
+     4.2
+    ],
+    [
+     "no?",
+     4.2,
+     4.607
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "Yes! A wide pupil helps her see wide.",
+   "t0": 60.9375,
+   "t1": 64.375,
+   "v0": 61.00287500000001,
+   "dur": 2.8841666666666668,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.57
+    ],
+    [
+     "A",
+     0.72,
+     0.78
+    ],
+    [
+     "wide",
+     0.78,
+     1.27
+    ],
+    [
+     "pupil",
+     1.27,
+     1.69
+    ],
+    [
+     "helps",
+     1.69,
+     1.96
+    ],
+    [
+     "her",
+     1.96,
+     2.06
+    ],
+    [
+     "see",
+     2.06,
+     2.29
+    ],
+    [
+     "wide.",
+     2.29,
+     2.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it helps",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Stretch your arms out wide, like a wide pupil!",
+   "t0": 64.375,
+   "t1": 70.9375,
+   "v0": 64.42704166666668,
+   "dur": 3.4265416666666666,
+   "words": [
+    [
+     "Stretch",
+     0.01,
+     0.43
+    ],
+    [
+     "your",
+     0.43,
+     0.58
+    ],
+    [
+     "arms",
+     0.58,
+     0.98
+    ],
+    [
+     "out",
+     0.98,
+     1.21
+    ],
+    [
+     "wide,",
+     1.21,
+     1.84
+    ],
+    [
+     "like",
+     2.14,
+     2.3
+    ],
+    [
+     "a",
+     2.3,
+     2.35
+    ],
+    [
+     "wide",
+     2.35,
+     2.86
+    ],
+    [
+     "pupil!",
+     2.86,
+     3.427
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "arms out wide",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Mama has wide, flat pupils, too.",
+   "t0": 70.9375,
+   "t1": 74.0625,
+   "v0": 71.19358333333335,
+   "dur": 2.64425,
+   "words": [
+    [
+     "Mama",
+     0.0,
+     0.37
+    ],
+    [
+     "has",
+     0.37,
+     0.63
+    ],
+    [
+     "wide,",
+     0.63,
+     1.32
+    ],
+    [
+     "flat",
+     1.32,
+     1.67
+    ],
+    [
+     "pupils,",
+     1.67,
+     2.2
+    ],
+    [
+     "too.",
+     2.2,
+     2.64
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama's pupils",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Say it with me. Sheep have rectangle pupils!",
+   "t0": 74.0625,
+   "t1": 77.8125,
+   "v0": 74.37783333333336,
+   "dur": 3.2259583333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.93
+    ],
+    [
+     "Sheep",
+     1.26,
+     1.55
+    ],
+    [
+     "have",
+     1.55,
+     1.79
+    ],
+    [
+     "rectangle",
+     1.79,
+     2.49
+    ],
+    [
+     "pupils!",
+     2.49,
+     3.226
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: rectangle",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Quick check! Is a sheep's pupil a rectangle? Yes, or no?",
+   "t0": 77.8125,
+   "t1": 85.625,
+   "v0": 78.1437916666667,
+   "dur": 3.9469583333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.63
+    ],
+    [
+     "Is",
+     0.63,
+     0.83
+    ],
+    [
+     "a",
+     0.83,
+     0.87
+    ],
+    [
+     "sheep's",
+     0.87,
+     1.27
+    ],
+    [
+     "pupil",
+     1.27,
+     1.65
+    ],
+    [
+     "a",
+     1.65,
+     1.68
+    ],
+    [
+     "rectangle?",
+     1.68,
+     2.49
+    ],
+    [
+     "Yes,",
+     2.88,
+     3.35
+    ],
+    [
+     "or",
+     3.35,
+     3.52
+    ],
+    [
+     "no?",
+     3.52,
+     3.947
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Yes! A rectangle. Super!",
+   "t0": 85.625,
+   "t1": 88.24483333333337,
+   "v0": 85.83075000000004,
+   "dur": 1.9940833333333334,
+   "words": [
+    [
+     "Yes!",
+     0.03,
+     0.46
+    ],
+    [
+     "A",
+     0.46,
+     0.56
+    ],
+    [
+     "rectangle.",
+     0.56,
+     1.38
+    ],
+    [
+     "Super!",
+     1.38,
+     1.99
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

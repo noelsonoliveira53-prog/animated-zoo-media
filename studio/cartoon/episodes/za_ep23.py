@@ -254,8 +254,8 @@ SHOTS = [
 
 # thumbnail (thumb.py): the promise: Sandy and a big pink desert flower on the wet sand; 1 word, none of the title's words, no watermark
 THUMBS = {
-    "za_ep23": {"place": "dunes_rain", "cam": (900, 720, 1100),
-                "actors": [("calf", 700, 935, .72, False, "")],
-                "props": [(lambda p: A.flower(p, "#ff7ab8"), 1180, 960, 2.4)],
-                "words": [("SURPRISE!", 900, 260, 130, "sun", -5)]},
+    "za_ep23": {"place": "dunes_rain", "cam": (960, 620, 1400),
+                "actors": [("calf", 600, 960, .62, False, "")],
+                "props": [(lambda p: A.flower(p, "#ff7ab8"), 1170, 1010, 3.0)],
+                "words": [("SURPRISE!", 1150, 190, 140, "sun", -5)]},
 }

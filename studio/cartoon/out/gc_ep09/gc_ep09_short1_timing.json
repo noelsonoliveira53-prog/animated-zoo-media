@@ -1,0 +1,1799 @@
+{
+ "id": "gc_ep09_short1",
+ "total": 87.30804166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.3,
+  "shots": 16,
+  "visual_changes": 71,
+  "mean_gap": 1.23,
+  "longest_gap": 4.04,
+  "longest_gap_at": 28.4,
+  "over_6s": [],
+  "places": [
+   "gshow",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 22.5,
+  "first_words_at": 0.42,
+  "shot_mean": 5.46,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "200/200",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 18.2,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: how a shadow is made"
+  ],
+  [
+   0.2,
+   "action",
+   "straight light rays go out"
+  ],
+  [
+   1.4,
+   "word",
+   "?"
+  ],
+  [
+   2.73,
+   "action",
+   "the shadow appears"
+  ],
+  [
+   3.75,
+   "new place",
+   "Gizmo's shadow-show corner the lamp"
+  ],
+  [
+   6.07,
+   "action",
+   "Gizmo points to the lamp"
+  ],
+  [
+   6.72,
+   "action",
+   "the light comes on"
+  ],
+  [
+   7.99,
+   "word",
+   "LIGHT!"
+  ],
+  [
+   9.69,
+   "new place",
+   "the picture board (blueprint) straight lines"
+  ],
+  [
+   10.02,
+   "action",
+   "straight light rays go out"
+  ],
+  [
+   11.01,
+   "word",
+   "STRAIGHT!"
+  ],
+  [
+   15.0,
+   "new place",
+   "Gizmo's lab arm ray"
+  ],
+  [
+   15.15,
+   "action",
+   "Gizmo points his arm out straight"
+  ],
+  [
+   18.08,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   18.08,
+   "word",
+   "ZOOM!"
+  ],
+  [
+   20.31,
+   "new place",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   20.71,
+   "action",
+   "a part lights up"
+  ],
+  [
+   23.29,
+   "sign",
+   "BLOCKED"
+  ],
+  [
+   23.64,
+   "sign",
+   "GOES THROUGH"
+  ],
+  [
+   25.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   26.2,
+   "thinking dot",
+   "2"
+  ],
+  [
+   26.87,
+   "thinking dot",
+   "3"
+  ],
+  [
+   27.36,
+   "answer",
+   "BLOCKED"
+  ],
+  [
+   28.44,
+   "new shot",
+   "the picture board (blueprint) the shadow forms"
+  ],
+  [
+   32.48,
+   "action",
+   "the shadow appears on the wall"
+  ],
+  [
+   32.48,
+   "word",
+   "SHADOW!"
+  ],
+  [
+   34.06,
+   "new place",
+   "Gizmo's shadow-show corner Gizmo's shadow"
+  ],
+  [
+   35.55,
+   "action",
+   "Gizmo's shadow appears on the screen"
+  ],
+  [
+   37.34,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   37.34,
+   "word",
+   "MY SHADOW!"
+  ],
+  [
+   39.06,
+   "new shot",
+   "Gizmo's shadow-show corner step out"
+  ],
+  [
+   39.41,
+   "action",
+   "gizmo walks"
+  ],
+  [
+   39.41,
+   "action",
+   "the shadow goes away"
+  ],
+  [
+   41.81,
+   "word",
+   "GONE!"
+  ],
+  [
+   42.81,
+   "new place",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   44.57,
+   "sign",
+   "AWAY"
+  ],
+  [
+   44.92,
+   "sign",
+   "BY THE LAMP"
+  ],
+  [
+   47.25,
+   "thinking dot",
+   "1"
+  ],
+  [
+   47.92,
+   "thinking dot",
+   "2"
+  ],
+  [
+   48.59,
+   "thinking dot",
+   "3"
+  ],
+  [
+   49.08,
+   "answer",
+   "AWAY"
+  ],
+  [
+   50.31,
+   "new shot",
+   "the picture board (blueprint) between"
+  ],
+  [
+   53.23,
+   "action",
+   "a part lights up"
+  ],
+  [
+   53.23,
+   "word",
+   "IN BETWEEN!"
+  ],
+  [
+   55.31,
+   "new shot",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   55.71,
+   "action",
+   "a part lights up"
+  ],
+  [
+   57.3,
+   "sign",
+   "BUNNY"
+  ],
+  [
+   57.65,
+   "sign",
+   "FISH"
+  ],
+  [
+   59.21,
+   "thinking dot",
+   "1"
+  ],
+  [
+   59.88,
+   "thinking dot",
+   "2"
+  ],
+  [
+   60.56,
+   "thinking dot",
+   "3"
+  ],
+  [
+   61.04,
+   "answer",
+   "BUNNY"
+  ],
+  [
+   62.19,
+   "new shot",
+   "the picture board (blueprint) same shape"
+  ],
+  [
+   62.54,
+   "action",
+   "the card lifts: a toy bunny"
+  ],
+  [
+   64.32,
+   "action",
+   "a part lights up"
+  ],
+  [
+   64.32,
+   "word",
+   "SAME SHAPE!"
+  ],
+  [
+   66.25,
+   "new shot",
+   "the picture board (blueprint) star shadow"
+  ],
+  [
+   67.32,
+   "action",
+   "a star-shaped shadow"
+  ],
+  [
+   67.32,
+   "word",
+   "STAR!"
+  ],
+  [
+   70.62,
+   "new place",
+   "Gizmo's shadow-show corner wave"
+  ],
+  [
+   70.95,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   70.95,
+   "action",
+   "his shadow waves too"
+  ],
+  [
+   72.82,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   72.82,
+   "action",
+   "his shadow waves too"
+  ],
+  [
+   73.67,
+   "word",
+   "WAVE!"
+  ],
+  [
+   76.25,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   78.34,
+   "word",
+   "BLOCKED!"
+  ],
+  [
+   79.4,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.31,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   80.61,
+   "action",
+   "straight light rays go out"
+  ],
+  [
+   83.73,
+   "word",
+   "ALL?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How is a shadow made? Watch this ball!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.8301666666666665,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.32
+    ],
+    [
+     "is",
+     0.32,
+     0.44
+    ],
+    [
+     "a",
+     0.44,
+     0.48
+    ],
+    [
+     "shadow",
+     0.48,
+     0.98
+    ],
+    [
+     "made?",
+     0.98,
+     1.44
+    ],
+    [
+     "Watch",
+     1.71,
+     2.13
+    ],
+    [
+     "this",
+     2.13,
+     2.31
+    ],
+    [
+     "ball!",
+     2.31,
+     2.83
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: how a shadow is made",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gshow",
+   "say": "This is my shadow corner. I turn on my lamp, and its light shines on the screen.",
+   "t0": 3.75,
+   "t1": 9.6875,
+   "v0": 3.7901666666666665,
+   "dur": 5.686875,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.26
+    ],
+    [
+     "is",
+     0.26,
+     0.41
+    ],
+    [
+     "my",
+     0.41,
+     0.6
+    ],
+    [
+     "shadow",
+     0.6,
+     1.06
+    ],
+    [
+     "corner.",
+     1.06,
+     1.66
+    ],
+    [
+     "I",
+     2.17,
+     2.28
+    ],
+    [
+     "turn",
+     2.28,
+     2.62
+    ],
+    [
+     "on",
+     2.62,
+     2.73
+    ],
+    [
+     "my",
+     2.73,
+     2.93
+    ],
+    [
+     "lamp,",
+     2.93,
+     3.58
+    ],
+    [
+     "and",
+     3.58,
+     3.71
+    ],
+    [
+     "its",
+     3.71,
+     3.88
+    ],
+    [
+     "light",
+     3.88,
+     4.2
+    ],
+    [
+     "shines",
+     4.2,
+     4.85
+    ],
+    [
+     "on",
+     4.85,
+     4.96
+    ],
+    [
+     "the",
+     4.96,
+     5.02
+    ],
+    [
+     "screen.",
+     5.02,
+     5.687
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the lamp",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Light travels in straight lines, like arrows, until it hits something.",
+   "t0": 9.6875,
+   "t1": 15.0,
+   "v0": 10.017041666666666,
+   "dur": 4.58925,
+   "words": [
+    [
+     "Light",
+     0.0,
+     0.33
+    ],
+    [
+     "travels",
+     0.33,
+     0.88
+    ],
+    [
+     "in",
+     0.88,
+     0.99
+    ],
+    [
+     "straight",
+     0.99,
+     1.41
+    ],
+    [
+     "lines,",
+     1.41,
+     2.05
+    ],
+    [
+     "like",
+     2.05,
+     2.25
+    ],
+    [
+     "arrows,",
+     2.25,
+     2.99
+    ],
+    [
+     "until",
+     3.4,
+     3.73
+    ],
+    [
+     "it",
+     3.73,
+     3.81
+    ],
+    [
+     "hits",
+     3.81,
+     4.1
+    ],
+    [
+     "something.",
+     4.1,
+     4.589
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "straight lines",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Point your arm out straight, like a ray of light! Zoom!",
+   "t0": 15.0,
+   "t1": 20.3125,
+   "v0": 15.146291666666665,
+   "dur": 3.551083333333333,
+   "words": [
+    [
+     "Point",
+     0.0,
+     0.27
+    ],
+    [
+     "your",
+     0.27,
+     0.42
+    ],
+    [
+     "arm",
+     0.42,
+     0.74
+    ],
+    [
+     "out",
+     0.74,
+     0.95
+    ],
+    [
+     "straight,",
+     0.95,
+     1.54
+    ],
+    [
+     "like",
+     1.54,
+     1.73
+    ],
+    [
+     "a",
+     1.73,
+     1.77
+    ],
+    [
+     "ray",
+     1.77,
+     2.07
+    ],
+    [
+     "of",
+     2.07,
+     2.2
+    ],
+    [
+     "light!",
+     2.2,
+     2.64
+    ],
+    [
+     "Zoom!",
+     2.93,
+     3.55
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "arm ray",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The ball is in the way. Is the light blocked, or does it go through?",
+   "t0": 20.3125,
+   "t1": 28.4375,
+   "v0": 20.637375,
+   "dur": 4.39825,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "ball",
+     0.1,
+     0.67
+    ],
+    [
+     "is",
+     0.67,
+     0.85
+    ],
+    [
+     "in",
+     0.85,
+     0.97
+    ],
+    [
+     "the",
+     0.97,
+     1.04
+    ],
+    [
+     "way.",
+     1.04,
+     1.58
+    ],
+    [
+     "Is",
+     2.06,
+     2.21
+    ],
+    [
+     "the",
+     2.21,
+     2.3
+    ],
+    [
+     "light",
+     2.3,
+     2.65
+    ],
+    [
+     "blocked,",
+     2.65,
+     3.29
+    ],
+    [
+     "or",
+     3.29,
+     3.4
+    ],
+    [
+     "does",
+     3.4,
+     3.59
+    ],
+    [
+     "it",
+     3.59,
+     3.67
+    ],
+    [
+     "go",
+     3.67,
+     3.86
+    ],
+    [
+     "through?",
+     3.86,
+     4.398
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Blocked! The light cannot get past the ball, so a dark shadow forms.",
+   "t0": 28.4375,
+   "t1": 34.0625,
+   "v0": 28.775625,
+   "dur": 4.87925,
+   "words": [
+    [
+     "Blocked!",
+     0.0,
+     0.82
+    ],
+    [
+     "The",
+     0.82,
+     0.9
+    ],
+    [
+     "light",
+     0.9,
+     1.22
+    ],
+    [
+     "cannot",
+     1.22,
+     1.61
+    ],
+    [
+     "get",
+     1.61,
+     1.82
+    ],
+    [
+     "past",
+     1.82,
+     2.26
+    ],
+    [
+     "the",
+     2.26,
+     2.35
+    ],
+    [
+     "ball,",
+     2.35,
+     2.87
+    ],
+    [
+     "so",
+     3.08,
+     3.26
+    ],
+    [
+     "a",
+     3.26,
+     3.3
+    ],
+    [
+     "dark",
+     3.3,
+     3.7
+    ],
+    [
+     "shadow",
+     3.7,
+     4.15
+    ],
+    [
+     "forms.",
+     4.15,
+     4.879
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the shadow forms",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gshow",
+   "say": "When I stand in the light, I block it too. Look, there is my shadow!",
+   "t0": 34.0625,
+   "t1": 39.0625,
+   "v0": 34.194875,
+   "dur": 4.439416666666666,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.14
+    ],
+    [
+     "I",
+     0.14,
+     0.24
+    ],
+    [
+     "stand",
+     0.24,
+     0.72
+    ],
+    [
+     "in",
+     0.72,
+     0.82
+    ],
+    [
+     "the",
+     0.82,
+     0.89
+    ],
+    [
+     "light,",
+     0.89,
+     1.26
+    ],
+    [
+     "I",
+     1.26,
+     1.36
+    ],
+    [
+     "block",
+     1.36,
+     1.76
+    ],
+    [
+     "it",
+     1.76,
+     1.89
+    ],
+    [
+     "too.",
+     1.89,
+     2.37
+    ],
+    [
+     "Look,",
+     2.82,
+     3.15
+    ],
+    [
+     "there",
+     3.15,
+     3.42
+    ],
+    [
+     "is",
+     3.42,
+     3.54
+    ],
+    [
+     "my",
+     3.54,
+     3.76
+    ],
+    [
+     "shadow!",
+     3.76,
+     4.439
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo's shadow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gshow",
+   "say": "When I step out of the light, my shadow goes away!",
+   "t0": 39.0625,
+   "t1": 42.8125,
+   "v0": 39.17429166666667,
+   "dur": 3.195333333333333,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.15
+    ],
+    [
+     "I",
+     0.15,
+     0.24
+    ],
+    [
+     "step",
+     0.24,
+     0.61
+    ],
+    [
+     "out",
+     0.61,
+     0.74
+    ],
+    [
+     "of",
+     0.74,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.91
+    ],
+    [
+     "light,",
+     0.91,
+     1.4
+    ],
+    [
+     "my",
+     1.67,
+     1.82
+    ],
+    [
+     "shadow",
+     1.82,
+     2.32
+    ],
+    [
+     "goes",
+     2.32,
+     2.64
+    ],
+    [
+     "away!",
+     2.64,
+     3.19
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "step out",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where is the shadow? Away from the light, or next to the lamp?",
+   "t0": 42.8125,
+   "t1": 50.3125,
+   "v0": 42.909625,
+   "dur": 3.8510416666666667,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.28
+    ],
+    [
+     "is",
+     0.28,
+     0.43
+    ],
+    [
+     "the",
+     0.43,
+     0.51
+    ],
+    [
+     "shadow?",
+     0.51,
+     1.21
+    ],
+    [
+     "Away",
+     1.66,
+     1.96
+    ],
+    [
+     "from",
+     1.96,
+     2.19
+    ],
+    [
+     "the",
+     2.19,
+     2.25
+    ],
+    [
+     "light,",
+     2.25,
+     2.69
+    ],
+    [
+     "or",
+     2.69,
+     2.84
+    ],
+    [
+     "next",
+     2.84,
+     3.15
+    ],
+    [
+     "to",
+     3.15,
+     3.25
+    ],
+    [
+     "the",
+     3.25,
+     3.35
+    ],
+    [
+     "lamp?",
+     3.35,
+     3.85
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Away from the light! The thing is always between the light and its shadow.",
+   "t0": 50.3125,
+   "t1": 55.3125,
+   "v0": 50.50066666666667,
+   "dur": 4.532041666666666,
+   "words": [
+    [
+     "Away",
+     0.01,
+     0.32
+    ],
+    [
+     "from",
+     0.32,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.61
+    ],
+    [
+     "light!",
+     0.61,
+     1.12
+    ],
+    [
+     "The",
+     1.56,
+     1.67
+    ],
+    [
+     "thing",
+     1.67,
+     2.02
+    ],
+    [
+     "is",
+     2.02,
+     2.16
+    ],
+    [
+     "always",
+     2.16,
+     2.73
+    ],
+    [
+     "between",
+     2.73,
+     3.12
+    ],
+    [
+     "the",
+     3.12,
+     3.19
+    ],
+    [
+     "light",
+     3.19,
+     3.63
+    ],
+    [
+     "and",
+     3.63,
+     3.77
+    ],
+    [
+     "its",
+     3.77,
+     3.91
+    ],
+    [
+     "shadow.",
+     3.91,
+     4.53
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "between",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Look at this shadow. Is it a bunny, or a fish?",
+   "t0": 55.3125,
+   "t1": 62.1875,
+   "v0": 55.57270833333333,
+   "dur": 3.150916666666667,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.21
+    ],
+    [
+     "at",
+     0.21,
+     0.3
+    ],
+    [
+     "this",
+     0.3,
+     0.47
+    ],
+    [
+     "shadow.",
+     0.47,
+     1.16
+    ],
+    [
+     "Is",
+     1.5,
+     1.62
+    ],
+    [
+     "it",
+     1.62,
+     1.68
+    ],
+    [
+     "a",
+     1.68,
+     1.73
+    ],
+    [
+     "bunny,",
+     1.73,
+     2.23
+    ],
+    [
+     "or",
+     2.23,
+     2.48
+    ],
+    [
+     "a",
+     2.48,
+     2.51
+    ],
+    [
+     "fish?",
+     2.51,
+     3.15
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A bunny! A shadow has the shape of the thing that makes it.",
+   "t0": 62.1875,
+   "t1": 66.25,
+   "v0": 62.463625,
+   "dur": 3.515458333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "bunny!",
+     0.08,
+     0.62
+    ],
+    [
+     "A",
+     0.93,
+     0.99
+    ],
+    [
+     "shadow",
+     0.99,
+     1.55
+    ],
+    [
+     "has",
+     1.55,
+     1.77
+    ],
+    [
+     "the",
+     1.77,
+     1.86
+    ],
+    [
+     "shape",
+     1.86,
+     2.27
+    ],
+    [
+     "of",
+     2.27,
+     2.38
+    ],
+    [
+     "the",
+     2.38,
+     2.45
+    ],
+    [
+     "thing",
+     2.45,
+     2.85
+    ],
+    [
+     "that",
+     2.85,
+     3.0
+    ],
+    [
+     "makes",
+     3.0,
+     3.38
+    ],
+    [
+     "it.",
+     3.38,
+     3.48
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "same shape",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A star makes a star shadow. A ball makes a round one!",
+   "t0": 66.25,
+   "t1": 70.625,
+   "v0": 66.51908333333334,
+   "dur": 3.889125,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "star",
+     0.05,
+     0.48
+    ],
+    [
+     "makes",
+     0.48,
+     0.76
+    ],
+    [
+     "a",
+     0.76,
+     0.8
+    ],
+    [
+     "star",
+     0.8,
+     1.24
+    ],
+    [
+     "shadow.",
+     1.24,
+     1.83
+    ],
+    [
+     "A",
+     2.23,
+     2.28
+    ],
+    [
+     "ball",
+     2.28,
+     2.69
+    ],
+    [
+     "makes",
+     2.69,
+     2.98
+    ],
+    [
+     "a",
+     2.98,
+     3.03
+    ],
+    [
+     "round",
+     3.03,
+     3.49
+    ],
+    [
+     "one!",
+     3.49,
+     3.889
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "star shadow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gshow",
+   "say": "Wave at the screen with me! Look, my shadow waves too!",
+   "t0": 70.625,
+   "t1": 76.25,
+   "v0": 70.94820833333334,
+   "dur": 3.7062083333333335,
+   "words": [
+    [
+     "Wave",
+     0.0,
+     0.38
+    ],
+    [
+     "at",
+     0.38,
+     0.47
+    ],
+    [
+     "the",
+     0.47,
+     0.56
+    ],
+    [
+     "screen",
+     0.56,
+     1.05
+    ],
+    [
+     "with",
+     1.05,
+     1.23
+    ],
+    [
+     "me!",
+     1.23,
+     1.51
+    ],
+    [
+     "Look,",
+     1.87,
+     2.08
+    ],
+    [
+     "my",
+     2.08,
+     2.28
+    ],
+    [
+     "shadow",
+     2.28,
+     2.72
+    ],
+    [
+     "waves",
+     2.72,
+     3.2
+    ],
+    [
+     "too!",
+     3.2,
+     3.706
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "wave",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. Blocked light makes a shadow!",
+   "t0": 76.25,
+   "t1": 80.3125,
+   "v0": 76.59441666666669,
+   "dur": 3.5245,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.54
+    ],
+    [
+     "me,",
+     0.54,
+     0.75
+    ],
+    [
+     "friends.",
+     0.75,
+     1.4
+    ],
+    [
+     "Blocked",
+     1.75,
+     2.21
+    ],
+    [
+     "light",
+     2.21,
+     2.5
+    ],
+    [
+     "makes",
+     2.5,
+     2.77
+    ],
+    [
+     "a",
+     2.77,
+     2.81
+    ],
+    [
+     "shadow!",
+     2.81,
+     3.52
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Things block light, and make shadows. But do all things make dark shadows? Let's see!",
+   "t0": 80.3125,
+   "t1": 86.9080416666667,
+   "v0": 80.6589166666667,
+   "dur": 5.829125,
+   "words": [
+    [
+     "Things",
+     0.01,
+     0.33
+    ],
+    [
+     "block",
+     0.33,
+     0.76
+    ],
+    [
+     "light,",
+     0.76,
+     1.14
+    ],
+    [
+     "and",
+     1.14,
+     1.29
+    ],
+    [
+     "make",
+     1.29,
+     1.49
+    ],
+    [
+     "shadows.",
+     1.49,
+     2.31
+    ],
+    [
+     "But",
+     2.73,
+     2.88
+    ],
+    [
+     "do",
+     2.88,
+     3.07
+    ],
+    [
+     "all",
+     3.07,
+     3.25
+    ],
+    [
+     "things",
+     3.25,
+     3.62
+    ],
+    [
+     "make",
+     3.62,
+     3.82
+    ],
+    [
+     "dark",
+     3.82,
+     4.17
+    ],
+    [
+     "shadows?",
+     4.17,
+     4.89
+    ],
+    [
+     "Let's",
+     5.15,
+     5.48
+    ],
+    [
+     "see!",
+     5.48,
+     5.829
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

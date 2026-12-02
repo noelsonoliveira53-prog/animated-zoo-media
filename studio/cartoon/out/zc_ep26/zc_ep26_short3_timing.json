@@ -1,0 +1,1726 @@
+{
+ "id": "zc_ep26_short3",
+ "total": 87.57733333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.6,
+  "shots": 16,
+  "visual_changes": 94,
+  "mean_gap": 0.93,
+  "longest_gap": 4.31,
+  "longest_gap_at": 34.1,
+  "over_6s": [],
+  "places": [
+   "canopy_eve",
+   "zoo",
+   "zoo_eve",
+   "blossom"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 16.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.47,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "162/162",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 20.6,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the treetops at sunset hook: close to Mama?"
+  ],
+  [
+   0.3,
+   "action",
+   "baby walks"
+  ],
+  [
+   1.64,
+   "word",
+   "?"
+  ],
+  [
+   1.93,
+   "action",
+   "baby walks"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the treetops at sunset place 3"
+  ],
+  [
+   3.46,
+   "action",
+   "coco looks happy"
+  ],
+  [
+   5.26,
+   "action",
+   "the baby wiggles"
+  ],
+  [
+   5.84,
+   "word",
+   "?"
+  ],
+  [
+   6.19,
+   "word",
+   "3"
+  ],
+  [
+   7.19,
+   "new shot",
+   "the treetops at sunset question 3a"
+  ],
+  [
+   10.48,
+   "sign",
+   "MILK"
+  ],
+  [
+   10.83,
+   "sign",
+   "JUICE"
+  ],
+  [
+   12.2,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.87,
+   "thinking dot",
+   "2"
+  ],
+  [
+   13.55,
+   "thinking dot",
+   "3"
+  ],
+  [
+   14.03,
+   "answer",
+   "MILK"
+  ],
+  [
+   15.31,
+   "new place",
+   "the picture board board: milk"
+  ],
+  [
+   16.01,
+   "action",
+   "a drop of milk"
+  ],
+  [
+   16.01,
+   "word",
+   "MILK!"
+  ],
+  [
+   18.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.95,
+   "action",
+   "the baby hugs tight"
+  ],
+  [
+   20.31,
+   "new place",
+   "the treetops at sunset question 3x"
+  ],
+  [
+   23.11,
+   "sign",
+   "YES"
+  ],
+  [
+   23.46,
+   "sign",
+   "NO"
+  ],
+  [
+   24.61,
+   "thinking dot",
+   "1"
+  ],
+  [
+   25.28,
+   "thinking dot",
+   "2"
+  ],
+  [
+   25.96,
+   "thinking dot",
+   "3"
+  ],
+  [
+   26.44,
+   "answer",
+   "YES"
+  ],
+  [
+   27.81,
+   "new shot",
+   "the treetops at sunset cleaning fur"
+  ],
+  [
+   28.23,
+   "action",
+   "coco moves an arm"
+  ],
+  [
+   29.24,
+   "action",
+   "brush lines"
+  ],
+  [
+   30.37,
+   "action",
+   "baby looks happy"
+  ],
+  [
+   30.37,
+   "action",
+   "brush, brush"
+  ],
+  [
+   30.37,
+   "word",
+   "BRUSH!"
+  ],
+  [
+   31.88,
+   "new place",
+   "the zoo gate brush your hair"
+  ],
+  [
+   31.98,
+   "action",
+   "milo hops"
+  ],
+  [
+   32.46,
+   "action",
+   "milo hops"
+  ],
+  [
+   32.46,
+   "word",
+   "BRUSH!"
+  ],
+  [
+   34.13,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.44,
+   "new place",
+   "the treetops at sunset explores"
+  ],
+  [
+   40.66,
+   "action",
+   "baby walks"
+  ],
+  [
+   41.81,
+   "action",
+   "baby looks wow"
+  ],
+  [
+   41.81,
+   "word",
+   "EXPLORE!"
+  ],
+  [
+   43.44,
+   "new shot",
+   "the treetops at sunset question 3b"
+  ],
+  [
+   43.69,
+   "action",
+   "baby hops"
+  ],
+  [
+   45.67,
+   "sign",
+   "FAR"
+  ],
+  [
+   46.02,
+   "sign",
+   "CLOSE"
+  ],
+  [
+   48.6,
+   "thinking dot",
+   "1"
+  ],
+  [
+   49.27,
+   "thinking dot",
+   "2"
+  ],
+  [
+   49.43,
+   "action",
+   "coco hops"
+  ],
+  [
+   49.95,
+   "thinking dot",
+   "3"
+  ],
+  [
+   50.43,
+   "answer",
+   "CLOSE"
+  ],
+  [
+   51.56,
+   "new shot",
+   "the treetops at sunset stays close"
+  ],
+  [
+   51.58,
+   "action",
+   "baby looks happy"
+  ],
+  [
+   52.01,
+   "action",
+   "baby walks"
+  ],
+  [
+   52.42,
+   "action",
+   "a heart"
+  ],
+  [
+   52.42,
+   "word",
+   "CLOSE!"
+  ],
+  [
+   52.95,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   55.02,
+   "action",
+   "coco hops"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the treetops at sunset back for a hug"
+  ],
+  [
+   56.6,
+   "action",
+   "baby walks"
+  ],
+  [
+   58.77,
+   "action",
+   "a heart"
+  ],
+  [
+   58.77,
+   "action",
+   "coco hops"
+  ],
+  [
+   58.77,
+   "word",
+   "HUG!"
+  ],
+  [
+   59.69,
+   "new shot",
+   "the treetops at sunset count the steps"
+  ],
+  [
+   62.2,
+   "action",
+   "baby walks"
+  ],
+  [
+   62.2,
+   "word",
+   "1"
+  ],
+  [
+   62.57,
+   "action",
+   "baby walks"
+  ],
+  [
+   62.57,
+   "word",
+   "2"
+  ],
+  [
+   62.86,
+   "action",
+   "baby walks"
+  ],
+  [
+   62.86,
+   "word",
+   "3"
+  ],
+  [
+   63.75,
+   "new place",
+   "the zoo at sunset three steps"
+  ],
+  [
+   63.97,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.67,
+   "word",
+   "COME BACK!"
+  ],
+  [
+   66.51,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.15,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.94,
+   "new place",
+   "the treetops at sunset say it: close"
+  ],
+  [
+   71.08,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   73.04,
+   "action",
+   "baby hops"
+  ],
+  [
+   73.54,
+   "action",
+   "coco hops"
+  ],
+  [
+   74.38,
+   "new place",
+   "the flower tree question 3c"
+  ],
+  [
+   74.66,
+   "action",
+   "baby hops"
+  ],
+  [
+   78.74,
+   "sign",
+   "YES"
+  ],
+  [
+   79.09,
+   "sign",
+   "NO"
+  ],
+  [
+   80.54,
+   "thinking dot",
+   "1"
+  ],
+  [
+   81.21,
+   "thinking dot",
+   "2"
+  ],
+  [
+   81.37,
+   "action",
+   "coco hops"
+  ],
+  [
+   81.88,
+   "thinking dot",
+   "3"
+  ],
+  [
+   82.37,
+   "answer",
+   "YES"
+  ],
+  [
+   83.75,
+   "new shot",
+   "the flower tree you remembered"
+  ],
+  [
+   83.77,
+   "action",
+   "baby looks happy"
+  ],
+  [
+   83.8,
+   "action",
+   "baby hops"
+  ],
+  [
+   83.8,
+   "word",
+   "YES!"
+  ],
+  [
+   86.07,
+   "action",
+   "coco hops"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "canopy_eve",
+   "say": "Does a baby monkey stay close to Mama?",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.529541666666667,
+   "words": [
+    [
+     "Does",
+     0.01,
+     0.19
+    ],
+    [
+     "a",
+     0.19,
+     0.25
+    ],
+    [
+     "baby",
+     0.25,
+     0.72
+    ],
+    [
+     "monkey",
+     0.72,
+     1.22
+    ],
+    [
+     "stay",
+     1.22,
+     1.51
+    ],
+    [
+     "close",
+     1.51,
+     1.89
+    ],
+    [
+     "to",
+     1.89,
+     2.01
+    ],
+    [
+     "Mama?",
+     2.01,
+     2.53
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: close to Mama?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "And what else does Coco do for her baby? Let's see!",
+   "t0": 3.4375,
+   "t1": 7.1875,
+   "v0": 3.4895416666666668,
+   "dur": 3.3851666666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.22
+    ],
+    [
+     "what",
+     0.22,
+     0.34
+    ],
+    [
+     "else",
+     0.34,
+     0.62
+    ],
+    [
+     "does",
+     0.62,
+     0.82
+    ],
+    [
+     "Coco",
+     0.82,
+     1.32
+    ],
+    [
+     "do",
+     1.32,
+     1.51
+    ],
+    [
+     "for",
+     1.51,
+     1.65
+    ],
+    [
+     "her",
+     1.65,
+     1.77
+    ],
+    [
+     "baby?",
+     1.77,
+     2.35
+    ],
+    [
+     "Let's",
+     2.7,
+     2.95
+    ],
+    [
+     "see!",
+     2.95,
+     3.38
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "place 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Hmm. What does a baby monkey drink? Mama's milk, or juice?",
+   "t0": 7.1875,
+   "t1": 15.3125,
+   "v0": 7.4147083333333335,
+   "dur": 4.297875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "What",
+     0.37,
+     0.53
+    ],
+    [
+     "does",
+     0.53,
+     0.67
+    ],
+    [
+     "a",
+     0.67,
+     0.72
+    ],
+    [
+     "baby",
+     0.72,
+     1.12
+    ],
+    [
+     "monkey",
+     1.12,
+     1.54
+    ],
+    [
+     "drink?",
+     1.54,
+     2.09
+    ],
+    [
+     "Mama's",
+     2.51,
+     3.07
+    ],
+    [
+     "milk,",
+     3.07,
+     3.5
+    ],
+    [
+     "or",
+     3.5,
+     3.67
+    ],
+    [
+     "juice?",
+     3.67,
+     4.298
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Mama's milk! A baby spider monkey drinks its mama's milk.",
+   "t0": 15.3125,
+   "t1": 20.3125,
+   "v0": 15.452583333333335,
+   "dur": 4.489958333333333,
+   "words": [
+    [
+     "Mama's",
+     0.0,
+     0.56
+    ],
+    [
+     "milk!",
+     0.56,
+     1.07
+    ],
+    [
+     "A",
+     1.44,
+     1.51
+    ],
+    [
+     "baby",
+     1.51,
+     1.96
+    ],
+    [
+     "spider",
+     1.96,
+     2.47
+    ],
+    [
+     "monkey",
+     2.47,
+     2.96
+    ],
+    [
+     "drinks",
+     2.96,
+     3.3
+    ],
+    [
+     "its",
+     3.3,
+     3.5
+    ],
+    [
+     "mama's",
+     3.5,
+     4.06
+    ],
+    [
+     "milk.",
+     4.06,
+     4.49
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: milk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Hmm. Does Mama clean her baby's fur? Yes, or no?",
+   "t0": 20.3125,
+   "t1": 27.8125,
+   "v0": 20.48254166666667,
+   "dur": 3.63975,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.38
+    ],
+    [
+     "Does",
+     0.38,
+     0.62
+    ],
+    [
+     "Mama",
+     0.62,
+     0.95
+    ],
+    [
+     "clean",
+     0.95,
+     1.26
+    ],
+    [
+     "her",
+     1.26,
+     1.37
+    ],
+    [
+     "baby's",
+     1.37,
+     1.92
+    ],
+    [
+     "fur?",
+     1.92,
+     2.27
+    ],
+    [
+     "Yes,",
+     2.63,
+     3.09
+    ],
+    [
+     "or",
+     3.09,
+     3.23
+    ],
+    [
+     "no?",
+     3.23,
+     3.64
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3x",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Mama cleans her baby's fur, too. Brush, brush!",
+   "t0": 27.8125,
+   "t1": 31.875,
+   "v0": 27.86229166666667,
+   "dur": 3.577875,
+   "words": [
+    [
+     "Mama",
+     0.0,
+     0.37
+    ],
+    [
+     "cleans",
+     0.37,
+     0.78
+    ],
+    [
+     "her",
+     0.78,
+     0.87
+    ],
+    [
+     "baby's",
+     0.87,
+     1.38
+    ],
+    [
+     "fur,",
+     1.38,
+     1.68
+    ],
+    [
+     "too.",
+     1.68,
+     2.15
+    ],
+    [
+     "Brush,",
+     2.51,
+     2.96
+    ],
+    [
+     "brush!",
+     2.96,
+     3.578
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "cleaning fur",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Pretend to brush your hair. Brush, brush, brush!",
+   "t0": 31.875,
+   "t1": 38.4375,
+   "v0": 31.980166666666673,
+   "dur": 3.2387083333333333,
+   "words": [
+    [
+     "Pretend",
+     0.0,
+     0.41
+    ],
+    [
+     "to",
+     0.41,
+     0.48
+    ],
+    [
+     "brush",
+     0.48,
+     0.82
+    ],
+    [
+     "your",
+     0.82,
+     0.92
+    ],
+    [
+     "hair.",
+     0.92,
+     1.34
+    ],
+    [
+     "Brush,",
+     1.72,
+     2.15
+    ],
+    [
+     "brush,",
+     2.15,
+     2.67
+    ],
+    [
+     "brush!",
+     2.67,
+     3.239
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "brush your hair",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "When the baby is bigger, it climbs off, and explores on its own.",
+   "t0": 38.4375,
+   "t1": 43.4375,
+   "v0": 38.758875,
+   "dur": 4.380958333333333,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.22
+    ],
+    [
+     "baby",
+     0.22,
+     0.73
+    ],
+    [
+     "is",
+     0.73,
+     0.89
+    ],
+    [
+     "bigger,",
+     0.89,
+     1.44
+    ],
+    [
+     "it",
+     1.77,
+     1.9
+    ],
+    [
+     "climbs",
+     1.9,
+     2.4
+    ],
+    [
+     "off,",
+     2.4,
+     2.82
+    ],
+    [
+     "and",
+     2.82,
+     3.05
+    ],
+    [
+     "explores",
+     3.05,
+     3.7
+    ],
+    [
+     "on",
+     3.7,
+     3.82
+    ],
+    [
+     "its",
+     3.82,
+     3.98
+    ],
+    [
+     "own.",
+     3.98,
+     4.38
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "explores",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Hmm. Does the little explorer go far away, or stay close to Mama?",
+   "t0": 43.4375,
+   "t1": 51.5625,
+   "v0": 43.679833333333335,
+   "dur": 4.432,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Does",
+     0.67,
+     0.9
+    ],
+    [
+     "the",
+     0.9,
+     0.96
+    ],
+    [
+     "little",
+     0.96,
+     1.18
+    ],
+    [
+     "explorer",
+     1.18,
+     1.81
+    ],
+    [
+     "go",
+     1.81,
+     1.99
+    ],
+    [
+     "far",
+     1.99,
+     2.37
+    ],
+    [
+     "away,",
+     2.37,
+     2.85
+    ],
+    [
+     "or",
+     3.08,
+     3.18
+    ],
+    [
+     "stay",
+     3.18,
+     3.45
+    ],
+    [
+     "close",
+     3.45,
+     3.83
+    ],
+    [
+     "to",
+     3.83,
+     3.95
+    ],
+    [
+     "Mama?",
+     3.95,
+     4.43
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "It stays close to Mama! Mama is always right there.",
+   "t0": 51.5625,
+   "t1": 55.9375,
+   "v0": 51.85183333333334,
+   "dur": 3.8836666666666666,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.16
+    ],
+    [
+     "stays",
+     0.16,
+     0.57
+    ],
+    [
+     "close",
+     0.57,
+     0.98
+    ],
+    [
+     "to",
+     0.98,
+     1.1
+    ],
+    [
+     "Mama!",
+     1.1,
+     1.6
+    ],
+    [
+     "Mama",
+     2.06,
+     2.47
+    ],
+    [
+     "is",
+     2.47,
+     2.72
+    ],
+    [
+     "always",
+     2.72,
+     3.17
+    ],
+    [
+     "right",
+     3.17,
+     3.47
+    ],
+    [
+     "there.",
+     3.47,
+     3.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "stays close",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Then it hurries back to Mama, for a big hug!",
+   "t0": 55.9375,
+   "t1": 59.6875,
+   "v0": 56.2755,
+   "dur": 2.9629583333333334,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.22
+    ],
+    [
+     "it",
+     0.22,
+     0.32
+    ],
+    [
+     "hurries",
+     0.32,
+     0.79
+    ],
+    [
+     "back",
+     0.79,
+     1.03
+    ],
+    [
+     "to",
+     1.03,
+     1.21
+    ],
+    [
+     "Mama,",
+     1.21,
+     1.68
+    ],
+    [
+     "for",
+     1.93,
+     2.14
+    ],
+    [
+     "a",
+     2.14,
+     2.18
+    ],
+    [
+     "big",
+     2.18,
+     2.49
+    ],
+    [
+     "hug!",
+     2.49,
+     2.96
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "back for a hug",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Let's count the baby's little steps! One, two, three!",
+   "t0": 59.6875,
+   "t1": 63.75,
+   "v0": 59.77845833333333,
+   "dur": 3.649375,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.32
+    ],
+    [
+     "count",
+     0.32,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.69
+    ],
+    [
+     "baby's",
+     0.69,
+     1.22
+    ],
+    [
+     "little",
+     1.22,
+     1.42
+    ],
+    [
+     "steps!",
+     1.42,
+     2.05
+    ],
+    [
+     "One,",
+     2.42,
+     2.79
+    ],
+    [
+     "two,",
+     2.79,
+     3.08
+    ],
+    [
+     "three!",
+     3.08,
+     3.649
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the steps",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Take three little steps, and come back. One, two, three!",
+   "t0": 63.75,
+   "t1": 70.9375,
+   "v0": 63.96783333333333,
+   "dur": 3.758166666666667,
+   "words": [
+    [
+     "Take",
+     0.0,
+     0.28
+    ],
+    [
+     "three",
+     0.28,
+     0.58
+    ],
+    [
+     "little",
+     0.58,
+     0.79
+    ],
+    [
+     "steps,",
+     0.79,
+     1.32
+    ],
+    [
+     "and",
+     1.32,
+     1.44
+    ],
+    [
+     "come",
+     1.44,
+     1.7
+    ],
+    [
+     "back.",
+     1.7,
+     2.16
+    ],
+    [
+     "One,",
+     2.54,
+     2.89
+    ],
+    [
+     "two,",
+     2.89,
+     3.18
+    ],
+    [
+     "three!",
+     3.18,
+     3.758
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "three steps",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Say it with me. Babies stay close to Mama!",
+   "t0": 70.9375,
+   "t1": 74.375,
+   "v0": 71.066,
+   "dur": 3.045166666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "Babies",
+     1.25,
+     1.7
+    ],
+    [
+     "stay",
+     1.7,
+     1.97
+    ],
+    [
+     "close",
+     1.97,
+     2.35
+    ],
+    [
+     "to",
+     2.35,
+     2.47
+    ],
+    [
+     "Mama!",
+     2.47,
+     3.04
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: close",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "blossom",
+   "say": "Quick check! Does a young spider monkey stay close to its mama? Yes, or no?",
+   "t0": 74.375,
+   "t1": 83.75,
+   "v0": 74.65116666666667,
+   "dur": 5.399625,
+   "words": [
+    [
+     "Quick",
+     0.01,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.73
+    ],
+    [
+     "Does",
+     0.73,
+     0.92
+    ],
+    [
+     "a",
+     0.92,
+     0.96
+    ],
+    [
+     "young",
+     0.96,
+     1.28
+    ],
+    [
+     "spider",
+     1.28,
+     1.78
+    ],
+    [
+     "monkey",
+     1.78,
+     2.21
+    ],
+    [
+     "stay",
+     2.21,
+     2.48
+    ],
+    [
+     "close",
+     2.48,
+     2.78
+    ],
+    [
+     "to",
+     2.78,
+     2.9
+    ],
+    [
+     "its",
+     2.9,
+     3.05
+    ],
+    [
+     "mama?",
+     3.05,
+     3.53
+    ],
+    [
+     "Yes,",
+     4.09,
+     4.77
+    ],
+    [
+     "or",
+     4.77,
+     4.98
+    ],
+    [
+     "no?",
+     4.98,
+     5.4
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "blossom",
+   "say": "Yes! Close to Mama, always. You remembered!",
+   "t0": 83.75,
+   "t1": 87.17733333333335,
+   "v0": 83.79079166666668,
+   "dur": 2.9665416666666666,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.47
+    ],
+    [
+     "Close",
+     0.47,
+     0.76
+    ],
+    [
+     "to",
+     0.76,
+     0.86
+    ],
+    [
+     "Mama,",
+     0.86,
+     1.23
+    ],
+    [
+     "always.",
+     1.23,
+     1.89
+    ],
+    [
+     "You",
+     2.13,
+     2.28
+    ],
+    [
+     "remembered!",
+     2.28,
+     2.967
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

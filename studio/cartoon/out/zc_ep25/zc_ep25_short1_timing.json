@@ -1,0 +1,1575 @@
+{
+ "id": "zc_ep25_short1",
+ "total": 87.08175000000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.1,
+  "shots": 15,
+  "visual_changes": 77,
+  "mean_gap": 1.13,
+  "longest_gap": 4.22,
+  "longest_gap_at": 66.1,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "zoo",
+   "zoo_eve",
+   "bigtree"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 16.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.81,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "152/152",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 21.3,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: what is a rumble?"
+  ],
+  [
+   0.2,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   0.9,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "new place",
+   "the sunny savanna way 1"
+  ],
+  [
+   3.63,
+   "word",
+   "1"
+  ],
+  [
+   6.47,
+   "action",
+   "a rumble"
+  ],
+  [
+   8.02,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   8.02,
+   "word",
+   "RUMBLE!"
+  ],
+  [
+   9.06,
+   "new shot",
+   "the sunny savanna question 1a"
+  ],
+  [
+   10.54,
+   "sign",
+   "HIGH"
+  ],
+  [
+   10.89,
+   "sign",
+   "LOW"
+  ],
+  [
+   14.64,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.32,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.99,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.48,
+   "answer",
+   "LOW"
+  ],
+  [
+   17.81,
+   "new place",
+   "the picture board board: low and deep"
+  ],
+  [
+   18.0,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   18.39,
+   "word",
+   "LOW!"
+  ],
+  [
+   21.44,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.12,
+   "new place",
+   "the zoo gate make a low sound"
+  ],
+  [
+   23.75,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.35,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.35,
+   "word",
+   "TRY IT!"
+  ],
+  [
+   28.57,
+   "action",
+   "milo hops"
+  ],
+  [
+   30.31,
+   "new place",
+   "the sunny savanna far across the savanna"
+  ],
+  [
+   30.41,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   31.37,
+   "action",
+   "the rumble travels"
+  ],
+  [
+   33.15,
+   "word",
+   "SO FAR!"
+  ],
+  [
+   34.22,
+   "action",
+   "the rumble reaches Tumble"
+  ],
+  [
+   34.22,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   35.31,
+   "new shot",
+   "the sunny savanna question 1b"
+  ],
+  [
+   39.04,
+   "sign",
+   "YES"
+  ],
+  [
+   39.39,
+   "sign",
+   "NO"
+  ],
+  [
+   40.61,
+   "thinking dot",
+   "1"
+  ],
+  [
+   41.28,
+   "thinking dot",
+   "2"
+  ],
+  [
+   41.95,
+   "thinking dot",
+   "3"
+  ],
+  [
+   42.44,
+   "answer",
+   "YES"
+  ],
+  [
+   43.75,
+   "new shot",
+   "the sunny savanna he hears her"
+  ],
+  [
+   43.77,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   43.87,
+   "word",
+   "YES!"
+  ],
+  [
+   44.77,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   46.75,
+   "action",
+   "tumble walks"
+  ],
+  [
+   48.12,
+   "new shot",
+   "the sunny savanna Tumble rumbles back"
+  ],
+  [
+   48.8,
+   "action",
+   "tumble hops"
+  ],
+  [
+   49.24,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   49.24,
+   "word",
+   "BACK!"
+  ],
+  [
+   49.7,
+   "action",
+   "mama nods"
+  ],
+  [
+   50.57,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   52.19,
+   "new place",
+   "the picture board (blue) question 1x"
+  ],
+  [
+   54.85,
+   "sign",
+   "YES"
+  ],
+  [
+   55.2,
+   "sign",
+   "NO"
+  ],
+  [
+   56.37,
+   "thinking dot",
+   "1"
+  ],
+  [
+   57.05,
+   "thinking dot",
+   "2"
+  ],
+  [
+   57.72,
+   "thinking dot",
+   "3"
+  ],
+  [
+   58.21,
+   "answer",
+   "NO"
+  ],
+  [
+   59.38,
+   "new shot",
+   "the picture board (blue) board: too low for people"
+  ],
+  [
+   60.51,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   61.34,
+   "word",
+   "SO LOW!"
+  ],
+  [
+   62.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.06,
+   "new place",
+   "the zoo at sunset cup your ear"
+  ],
+  [
+   64.21,
+   "action",
+   "milo hops"
+  ],
+  [
+   66.09,
+   "action",
+   "milo hops"
+  ],
+  [
+   66.09,
+   "word",
+   "LISTEN!"
+  ],
+  [
+   70.31,
+   "new place",
+   "the sunny savanna say it: rumble"
+  ],
+  [
+   70.52,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   72.35,
+   "action",
+   "tumble nods"
+  ],
+  [
+   73.44,
+   "new place",
+   "the tallest tree question 1c"
+  ],
+  [
+   76.88,
+   "sign",
+   "YES"
+  ],
+  [
+   77.23,
+   "sign",
+   "NO"
+  ],
+  [
+   78.41,
+   "thinking dot",
+   "1"
+  ],
+  [
+   79.08,
+   "thinking dot",
+   "2"
+  ],
+  [
+   79.75,
+   "thinking dot",
+   "3"
+  ],
+  [
+   80.24,
+   "answer",
+   "YES"
+  ],
+  [
+   81.56,
+   "new shot",
+   "the tallest tree great job 1"
+  ],
+  [
+   81.58,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   84.84,
+   "action",
+   "tumble hops"
+  ],
+  [
+   84.84,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper",
+   "say": "What is an elephant rumble?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.6806666666666668,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.4
+    ],
+    [
+     "an",
+     0.4,
+     0.48
+    ],
+    [
+     "elephant",
+     0.48,
+     1.17
+    ],
+    [
+     "rumble?",
+     1.17,
+     1.68
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: what is a rumble?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Talking way number one! Listen to Mama. She makes a sound. It is called a rumble.",
+   "t0": 2.5,
+   "t1": 9.0625,
+   "v0": 2.6406666666666667,
+   "dur": 5.993833333333333,
+   "words": [
+    [
+     "Talking",
+     0.0,
+     0.51
+    ],
+    [
+     "way",
+     0.51,
+     0.7
+    ],
+    [
+     "number",
+     0.7,
+     0.99
+    ],
+    [
+     "one!",
+     0.99,
+     1.45
+    ],
+    [
+     "Listen",
+     1.84,
+     2.3
+    ],
+    [
+     "to",
+     2.3,
+     2.42
+    ],
+    [
+     "Mama.",
+     2.42,
+     2.89
+    ],
+    [
+     "She",
+     3.39,
+     3.54
+    ],
+    [
+     "makes",
+     3.54,
+     3.8
+    ],
+    [
+     "a",
+     3.8,
+     3.83
+    ],
+    [
+     "sound.",
+     3.83,
+     4.48
+    ],
+    [
+     "It",
+     4.76,
+     4.86
+    ],
+    [
+     "is",
+     4.86,
+     4.98
+    ],
+    [
+     "called",
+     4.98,
+     5.32
+    ],
+    [
+     "a",
+     5.32,
+     5.38
+    ],
+    [
+     "rumble.",
+     5.38,
+     5.99
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "way 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Is a rumble a high, squeaky sound, or a low, deep sound?",
+   "t0": 9.0625,
+   "t1": 17.8125,
+   "v0": 9.174499999999998,
+   "dur": 4.983666666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.41
+    ],
+    [
+     "Is",
+     0.65,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.82
+    ],
+    [
+     "rumble",
+     0.82,
+     1.28
+    ],
+    [
+     "a",
+     1.28,
+     1.37
+    ],
+    [
+     "high,",
+     1.37,
+     1.95
+    ],
+    [
+     "squeaky",
+     1.95,
+     2.51
+    ],
+    [
+     "sound,",
+     2.51,
+     3.08
+    ],
+    [
+     "or",
+     3.38,
+     3.58
+    ],
+    [
+     "a",
+     3.58,
+     3.63
+    ],
+    [
+     "low,",
+     3.63,
+     4.12
+    ],
+    [
+     "deep",
+     4.12,
+     4.39
+    ],
+    [
+     "sound?",
+     4.39,
+     4.98
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "A low, deep sound, like a big, soft drum. Rumble, rumble.",
+   "t0": 17.8125,
+   "t1": 23.125,
+   "v0": 17.898166666666665,
+   "dur": 4.744791666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "low,",
+     0.1,
+     0.49
+    ],
+    [
+     "deep",
+     0.49,
+     0.85
+    ],
+    [
+     "sound,",
+     0.85,
+     1.52
+    ],
+    [
+     "like",
+     1.52,
+     1.69
+    ],
+    [
+     "a",
+     1.69,
+     1.73
+    ],
+    [
+     "big,",
+     1.73,
+     2.1
+    ],
+    [
+     "soft",
+     2.1,
+     2.57
+    ],
+    [
+     "drum.",
+     2.57,
+     3.0
+    ],
+    [
+     "Rumble,",
+     3.54,
+     4.18
+    ],
+    [
+     "rumble.",
+     4.18,
+     4.74
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: low and deep",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you make a low, deep sound, like a rumble? Try it!",
+   "t0": 23.125,
+   "t1": 30.3125,
+   "v0": 23.182958333333335,
+   "dur": 3.8677916666666667,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.33
+    ],
+    [
+     "make",
+     0.33,
+     0.53
+    ],
+    [
+     "a",
+     0.53,
+     0.57
+    ],
+    [
+     "low,",
+     0.57,
+     1.09
+    ],
+    [
+     "deep",
+     1.09,
+     1.43
+    ],
+    [
+     "sound,",
+     1.43,
+     1.99
+    ],
+    [
+     "like",
+     1.99,
+     2.15
+    ],
+    [
+     "a",
+     2.15,
+     2.19
+    ],
+    [
+     "rumble?",
+     2.19,
+     2.79
+    ],
+    [
+     "Try",
+     3.17,
+     3.53
+    ],
+    [
+     "it!",
+     3.53,
+     3.868
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "make a low sound",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "A rumble can travel very, very far, across the savanna!",
+   "t0": 30.3125,
+   "t1": 35.3125,
+   "v0": 30.590750000000003,
+   "dur": 4.350958333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.11
+    ],
+    [
+     "rumble",
+     0.11,
+     0.6
+    ],
+    [
+     "can",
+     0.6,
+     0.78
+    ],
+    [
+     "travel",
+     0.78,
+     1.27
+    ],
+    [
+     "very,",
+     1.27,
+     1.83
+    ],
+    [
+     "very",
+     2.22,
+     2.56
+    ],
+    [
+     "far,",
+     2.56,
+     3.11
+    ],
+    [
+     "across",
+     3.11,
+     3.55
+    ],
+    [
+     "the",
+     3.55,
+     3.63
+    ],
+    [
+     "savanna!",
+     3.63,
+     4.35
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "far across the savanna",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Can Mama's rumble reach Tumble, far away? Yes, or no?",
+   "t0": 35.3125,
+   "t1": 43.75,
+   "v0": 35.48170833333334,
+   "dur": 4.63875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.39
+    ],
+    [
+     "Can",
+     0.39,
+     0.65
+    ],
+    [
+     "Mama's",
+     0.65,
+     1.14
+    ],
+    [
+     "rumble",
+     1.14,
+     1.55
+    ],
+    [
+     "reach",
+     1.55,
+     1.82
+    ],
+    [
+     "Tumble,",
+     1.82,
+     2.26
+    ],
+    [
+     "far",
+     2.26,
+     2.65
+    ],
+    [
+     "away?",
+     2.65,
+     3.08
+    ],
+    [
+     "Yes,",
+     3.56,
+     4.06
+    ],
+    [
+     "or",
+     4.06,
+     4.24
+    ],
+    [
+     "no?",
+     4.24,
+     4.639
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Tumble hears Mama, far away. He walks back to her.",
+   "t0": 43.75,
+   "t1": 48.125,
+   "v0": 43.86045833333334,
+   "dur": 3.9752083333333332,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.53
+    ],
+    [
+     "Tumble",
+     0.53,
+     0.91
+    ],
+    [
+     "hears",
+     0.91,
+     1.23
+    ],
+    [
+     "Mama,",
+     1.23,
+     1.66
+    ],
+    [
+     "far",
+     1.66,
+     2.04
+    ],
+    [
+     "away.",
+     2.04,
+     2.49
+    ],
+    [
+     "He",
+     2.77,
+     2.89
+    ],
+    [
+     "walks",
+     2.89,
+     3.22
+    ],
+    [
+     "back",
+     3.22,
+     3.52
+    ],
+    [
+     "to",
+     3.52,
+     3.69
+    ],
+    [
+     "her.",
+     3.69,
+     3.97
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "he hears her",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Tumble rumbles back to Mama. Rumble, rumble!",
+   "t0": 48.125,
+   "t1": 52.1875,
+   "v0": 48.375666666666675,
+   "dur": 3.38575,
+   "words": [
+    [
+     "Tumble",
+     0.01,
+     0.42
+    ],
+    [
+     "rumbles",
+     0.42,
+     0.86
+    ],
+    [
+     "back",
+     0.86,
+     1.16
+    ],
+    [
+     "to",
+     1.16,
+     1.32
+    ],
+    [
+     "Mama.",
+     1.32,
+     1.64
+    ],
+    [
+     "Rumble,",
+     2.19,
+     2.83
+    ],
+    [
+     "rumble!",
+     2.83,
+     3.386
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble rumbles back",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. Can people hear every rumble? Yes, or no?",
+   "t0": 52.1875,
+   "t1": 59.375,
+   "v0": 52.301416666666675,
+   "dur": 3.584416666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "Can",
+     0.46,
+     0.69
+    ],
+    [
+     "people",
+     0.69,
+     1.03
+    ],
+    [
+     "hear",
+     1.03,
+     1.3
+    ],
+    [
+     "every",
+     1.3,
+     1.62
+    ],
+    [
+     "rumble?",
+     1.62,
+     2.17
+    ],
+    [
+     "Yes,",
+     2.55,
+     3.01
+    ],
+    [
+     "or",
+     3.01,
+     3.18
+    ],
+    [
+     "no?",
+     3.18,
+     3.58
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1x",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "No! Some rumbles are so low, that people cannot hear them!",
+   "t0": 59.375,
+   "t1": 64.0625,
+   "v0": 59.62583333333335,
+   "dur": 4.041875,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.57
+    ],
+    [
+     "Some",
+     0.57,
+     0.88
+    ],
+    [
+     "rumbles",
+     0.88,
+     1.36
+    ],
+    [
+     "are",
+     1.36,
+     1.43
+    ],
+    [
+     "so",
+     1.43,
+     1.71
+    ],
+    [
+     "low,",
+     1.71,
+     2.21
+    ],
+    [
+     "that",
+     2.56,
+     2.7
+    ],
+    [
+     "people",
+     2.7,
+     3.04
+    ],
+    [
+     "cannot",
+     3.04,
+     3.44
+    ],
+    [
+     "hear",
+     3.44,
+     3.72
+    ],
+    [
+     "them!",
+     3.72,
+     4.04
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: too low for people",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Cup your hand by your ear, and listen, like this!",
+   "t0": 64.0625,
+   "t1": 70.3125,
+   "v0": 64.20770833333334,
+   "dur": 2.960541666666667,
+   "words": [
+    [
+     "Cup",
+     0.0,
+     0.23
+    ],
+    [
+     "your",
+     0.23,
+     0.33
+    ],
+    [
+     "hand",
+     0.33,
+     0.69
+    ],
+    [
+     "by",
+     0.69,
+     0.85
+    ],
+    [
+     "your",
+     0.85,
+     1.01
+    ],
+    [
+     "ear,",
+     1.01,
+     1.46
+    ],
+    [
+     "and",
+     1.73,
+     1.88
+    ],
+    [
+     "listen,",
+     1.88,
+     2.31
+    ],
+    [
+     "like",
+     2.31,
+     2.55
+    ],
+    [
+     "this!",
+     2.55,
+     2.96
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "cup your ear",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Say it with me. Elephants rumble!",
+   "t0": 70.3125,
+   "t1": 73.4375,
+   "v0": 70.50825000000002,
+   "dur": 2.4482083333333335,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.4
+    ],
+    [
+     "with",
+     0.4,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.91
+    ],
+    [
+     "Elephants",
+     1.22,
+     1.84
+    ],
+    [
+     "rumble!",
+     1.84,
+     2.448
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: rumble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bigtree",
+   "say": "Quick check! Do elephants talk with low rumbles? Yes, or no?",
+   "t0": 73.4375,
+   "t1": 81.5625,
+   "v0": 73.49645833333336,
+   "dur": 4.4245833333333335,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.23
+    ],
+    [
+     "check!",
+     0.23,
+     0.74
+    ],
+    [
+     "Do",
+     0.74,
+     0.87
+    ],
+    [
+     "elephants",
+     0.87,
+     1.46
+    ],
+    [
+     "talk",
+     1.46,
+     1.83
+    ],
+    [
+     "with",
+     1.83,
+     1.97
+    ],
+    [
+     "low",
+     1.97,
+     2.3
+    ],
+    [
+     "rumbles?",
+     2.3,
+     3.01
+    ],
+    [
+     "Yes,",
+     3.38,
+     3.86
+    ],
+    [
+     "or",
+     3.86,
+     4.02
+    ],
+    [
+     "no?",
+     4.02,
+     4.42
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bigtree",
+   "say": "Yes! Elephants talk with low rumbles. Great job, friends!",
+   "t0": 81.5625,
+   "t1": 86.68175000000004,
+   "v0": 81.6610416666667,
+   "dur": 4.600708333333333,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.52
+    ],
+    [
+     "Elephants",
+     0.62,
+     1.17
+    ],
+    [
+     "talk",
+     1.17,
+     1.57
+    ],
+    [
+     "with",
+     1.57,
+     1.7
+    ],
+    [
+     "low",
+     1.7,
+     2.06
+    ],
+    [
+     "rumbles.",
+     2.06,
+     2.76
+    ],
+    [
+     "Great",
+     3.18,
+     3.5
+    ],
+    [
+     "job,",
+     3.5,
+     3.97
+    ],
+    [
+     "friends!",
+     3.97,
+     4.6
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

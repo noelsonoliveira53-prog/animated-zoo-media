@@ -305,9 +305,9 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep25": {"place": "savanna", "cam": (900, 640, 1000), "actors": [("tumble", 640, 936, .6, False, "")], "props": [(A.rumble, 1080, 600, 1.0)],
-                "words": [("RUMBLE!", 1500, 260, 170, "sun")]},
-    "zc_ep25_short1": {"place": "paper", "cam": (980, 640, 1350), "props": [(A.boardele, 760, 900, .75)], "words": [("SO LOW!", 540, 1600, 180, "sun")]},
+    "zc_ep25": {"place": "savanna", "cam": (960, 690, 1100), "actors": [("tumble", 640, 936, .6, False, "")], "props": [(A.rumble, 960, 720, .85)],
+                "words": [("RUMBLE!", 1480, 190, 170, "sun")]},
+    "zc_ep25_short1": {"place": "paper", "cam": (920, 700, 1400), "props": [(A.boardele, 760, 900, .7)], "words": [("SO LOW!", 540, 1600, 180, "sun")]},
     "zc_ep25_short2": {"place": "paper", "cam": (960, 640, 1300), "props": [(A.feel, 960, 650, 1.0)], "words": [("FEEL IT!", 540, 1600, 180, "sun")]},
-    "zc_ep25_short3": {"place": "savanna", "cam": (900, 640, 900), "actors": [("tumble", 640, 936, .6, False, "")], "words": [("FLAP, FLAP!", 540, 1600, 160, "sun")]},
+    "zc_ep25_short3": {"place": "savanna", "cam": (722, 760, 1020), "actors": [("tumble", 640, 936, .6, False, 'gsap.set("#P-ear",{rotation:-24,svgOrigin:"250 -590"});')], "words": [("FLAP, FLAP!", 540, 1650, 150, "sun")]},
 }

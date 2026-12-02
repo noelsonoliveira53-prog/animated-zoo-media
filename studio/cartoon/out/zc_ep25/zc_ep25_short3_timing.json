@@ -1,0 +1,1732 @@
+{
+ "id": "zc_ep25_short3",
+ "total": 88.1505833333334,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.2,
+  "shots": 17,
+  "visual_changes": 95,
+  "mean_gap": 0.93,
+  "longest_gap": 4.22,
+  "longest_gap_at": 75.9,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "bigtree",
+   "zoo",
+   "river",
+   "zoo_eve"
+  ],
+  "picture_boards": [],
+  "questions": 10,
+  "longest_without_question": 18.4,
+  "first_words_at": 0.42,
+  "shot_mean": 5.19,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "159/159",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 26.4,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny savanna hook: say hello?"
+  ],
+  [
+   0.3,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   1.43,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "new place",
+   "the tallest tree way 3"
+  ],
+  [
+   2.52,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   3.8,
+   "word",
+   "3"
+  ],
+  [
+   5.81,
+   "action",
+   "mama nods"
+  ],
+  [
+   6.39,
+   "word",
+   "?"
+  ],
+  [
+   6.88,
+   "new place",
+   "the sunny savanna hello rumble"
+  ],
+  [
+   8.64,
+   "action",
+   "a hello rumble"
+  ],
+  [
+   8.64,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   9.08,
+   "word",
+   "HELLO!"
+  ],
+  [
+   9.85,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   9.85,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the sunny savanna question 3a"
+  ],
+  [
+   15.09,
+   "sign",
+   "YES"
+  ],
+  [
+   15.44,
+   "sign",
+   "NO"
+  ],
+  [
+   16.66,
+   "thinking dot",
+   "1"
+  ],
+  [
+   17.34,
+   "thinking dot",
+   "2"
+  ],
+  [
+   18.01,
+   "thinking dot",
+   "3"
+  ],
+  [
+   18.5,
+   "answer",
+   "YES"
+  ],
+  [
+   19.69,
+   "new shot",
+   "the sunny savanna flap flap"
+  ],
+  [
+   19.71,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   20.41,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   21.15,
+   "word",
+   "FLAP!"
+  ],
+  [
+   23.75,
+   "new place",
+   "the zoo gate flap your ears"
+  ],
+  [
+   23.89,
+   "action",
+   "milo hops"
+  ],
+  [
+   25.96,
+   "action",
+   "milo hops"
+  ],
+  [
+   25.96,
+   "word",
+   "FLAP!"
+  ],
+  [
+   27.01,
+   "action",
+   "milo hops"
+  ],
+  [
+   30.94,
+   "new place",
+   "the wide river question 3x"
+  ],
+  [
+   34.58,
+   "sign",
+   "TRUMPET"
+  ],
+  [
+   34.93,
+   "sign",
+   "QUACK"
+  ],
+  [
+   36.59,
+   "thinking dot",
+   "1"
+  ],
+  [
+   37.26,
+   "thinking dot",
+   "2"
+  ],
+  [
+   37.93,
+   "thinking dot",
+   "3"
+  ],
+  [
+   38.42,
+   "answer",
+   "TRUMPET"
+  ],
+  [
+   39.69,
+   "new shot",
+   "the wide river play trumpet"
+  ],
+  [
+   41.4,
+   "action",
+   "tumble hops"
+  ],
+  [
+   42.24,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   43.28,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   43.28,
+   "action",
+   "a trumpet burst"
+  ],
+  [
+   43.28,
+   "word",
+   "TOOT!"
+  ],
+  [
+   44.38,
+   "new shot",
+   "the wide river question 3b"
+  ],
+  [
+   46.63,
+   "sign",
+   "TRUNK"
+  ],
+  [
+   46.98,
+   "sign",
+   "TAIL"
+  ],
+  [
+   48.63,
+   "thinking dot",
+   "1"
+  ],
+  [
+   49.31,
+   "thinking dot",
+   "2"
+  ],
+  [
+   49.98,
+   "thinking dot",
+   "3"
+  ],
+  [
+   50.47,
+   "answer",
+   "TRUNK"
+  ],
+  [
+   51.56,
+   "new shot",
+   "the wide river with his trunk"
+  ],
+  [
+   51.58,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   52.28,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   52.28,
+   "word",
+   "TRUNK!"
+  ],
+  [
+   53.01,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   53.01,
+   "action",
+   "a trumpet burst"
+  ],
+  [
+   54.06,
+   "new place",
+   "the sunny savanna let's go rumble"
+  ],
+  [
+   54.81,
+   "action",
+   "a let's-go rumble"
+  ],
+  [
+   54.81,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   55.76,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   55.76,
+   "word",
+   "LET'S GO!"
+  ],
+  [
+   56.53,
+   "action",
+   "the rumble fades"
+  ],
+  [
+   56.77,
+   "action",
+   "tumble walks"
+  ],
+  [
+   58.12,
+   "new shot",
+   "the sunny savanna Mama flaps, let's go"
+  ],
+  [
+   58.67,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   60.09,
+   "action",
+   "a rumble"
+  ],
+  [
+   60.09,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   61.47,
+   "word",
+   "LET'S GO!"
+  ],
+  [
+   62.81,
+   "new place",
+   "the wide river count the trumpets"
+  ],
+  [
+   65.07,
+   "action",
+   "tumble trumpets"
+  ],
+  [
+   65.07,
+   "word",
+   "1"
+  ],
+  [
+   65.42,
+   "action",
+   "tumble trumpets"
+  ],
+  [
+   65.42,
+   "word",
+   "2"
+  ],
+  [
+   65.7,
+   "action",
+   "tumble trumpets"
+  ],
+  [
+   65.7,
+   "word",
+   "3"
+  ],
+  [
+   66.56,
+   "new place",
+   "the zoo at sunset arm like a trunk"
+  ],
+  [
+   66.8,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.9,
+   "word",
+   "UP HIGH!"
+  ],
+  [
+   69.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   73.12,
+   "new place",
+   "the tallest tree say it: trumpet"
+  ],
+  [
+   73.2,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.98,
+   "action",
+   "a trumpet burst"
+  ],
+  [
+   74.98,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   75.94,
+   "new shot",
+   "the tallest tree question 3c"
+  ],
+  [
+   80.16,
+   "sign",
+   "YES"
+  ],
+  [
+   80.51,
+   "sign",
+   "NO"
+  ],
+  [
+   81.8,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.15,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.63,
+   "answer",
+   "YES"
+  ],
+  [
+   85.0,
+   "new place",
+   "the sunny savanna you remembered"
+  ],
+  [
+   85.02,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   85.05,
+   "action",
+   "tumble hops"
+  ],
+  [
+   85.05,
+   "word",
+   "YES!"
+  ],
+  [
+   86.66,
+   "action",
+   "tumble flaps an ear"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "savanna",
+   "say": "How do elephants say hello?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.7981666666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.24
+    ],
+    [
+     "do",
+     0.24,
+     0.43
+    ],
+    [
+     "elephants",
+     0.43,
+     1.01
+    ],
+    [
+     "say",
+     1.01,
+     1.21
+    ],
+    [
+     "hello?",
+     1.21,
+     1.798
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: say hello?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bigtree",
+   "say": "Talking way number three! How do elephants say hello?",
+   "t0": 2.5,
+   "t1": 6.875,
+   "v0": 2.758166666666667,
+   "dur": 3.627375,
+   "words": [
+    [
+     "Talking",
+     0.0,
+     0.53
+    ],
+    [
+     "way",
+     0.53,
+     0.74
+    ],
+    [
+     "number",
+     0.74,
+     1.04
+    ],
+    [
+     "three!",
+     1.04,
+     1.6
+    ],
+    [
+     "How",
+     1.91,
+     2.11
+    ],
+    [
+     "do",
+     2.11,
+     2.3
+    ],
+    [
+     "elephants",
+     2.3,
+     2.86
+    ],
+    [
+     "say",
+     2.86,
+     3.05
+    ],
+    [
+     "hello?",
+     3.05,
+     3.627
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "way 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "When elephants meet, they rumble hello, and flap their ears!",
+   "t0": 6.875,
+   "t1": 11.5625,
+   "v0": 6.925541666666667,
+   "dur": 4.162125,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.14
+    ],
+    [
+     "elephants",
+     0.14,
+     0.79
+    ],
+    [
+     "meet,",
+     0.79,
+     1.27
+    ],
+    [
+     "they",
+     1.56,
+     1.71
+    ],
+    [
+     "rumble",
+     1.71,
+     2.15
+    ],
+    [
+     "hello,",
+     2.15,
+     2.76
+    ],
+    [
+     "and",
+     2.76,
+     2.92
+    ],
+    [
+     "flap",
+     2.92,
+     3.38
+    ],
+    [
+     "their",
+     3.38,
+     3.55
+    ],
+    [
+     "ears!",
+     3.55,
+     4.16
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hello rumble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Do elephants flap their ears, to say hello? Yes, or no?",
+   "t0": 11.5625,
+   "t1": 19.6875,
+   "v0": 11.627666666666666,
+   "dur": 4.54775,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Do",
+     0.42,
+     0.66
+    ],
+    [
+     "elephants",
+     0.66,
+     1.21
+    ],
+    [
+     "flap",
+     1.21,
+     1.53
+    ],
+    [
+     "their",
+     1.53,
+     1.67
+    ],
+    [
+     "ears,",
+     1.67,
+     2.14
+    ],
+    [
+     "to",
+     2.14,
+     2.25
+    ],
+    [
+     "say",
+     2.25,
+     2.49
+    ],
+    [
+     "hello?",
+     2.49,
+     3.0
+    ],
+    [
+     "Yes,",
+     3.46,
+     3.94
+    ],
+    [
+     "or",
+     3.94,
+     4.13
+    ],
+    [
+     "no?",
+     4.13,
+     4.548
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Flap, flap, hello! Big ears say hello.",
+   "t0": 19.6875,
+   "t1": 23.75,
+   "v0": 19.91541666666667,
+   "dur": 3.434875,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.49
+    ],
+    [
+     "Flap,",
+     0.49,
+     0.87
+    ],
+    [
+     "flap,",
+     0.87,
+     1.23
+    ],
+    [
+     "hello!",
+     1.23,
+     1.72
+    ],
+    [
+     "Big",
+     2.05,
+     2.28
+    ],
+    [
+     "ears",
+     2.28,
+     2.62
+    ],
+    [
+     "say",
+     2.62,
+     2.87
+    ],
+    [
+     "hello.",
+     2.87,
+     3.43
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "flap flap",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Put your hands by your ears, and flap them, like an elephant!",
+   "t0": 23.75,
+   "t1": 30.9375,
+   "v0": 23.890291666666673,
+   "dur": 3.8024583333333335,
+   "words": [
+    [
+     "Put",
+     0.0,
+     0.14
+    ],
+    [
+     "your",
+     0.14,
+     0.23
+    ],
+    [
+     "hands",
+     0.23,
+     0.7
+    ],
+    [
+     "by",
+     0.7,
+     0.9
+    ],
+    [
+     "your",
+     0.9,
+     1.05
+    ],
+    [
+     "ears,",
+     1.05,
+     1.65
+    ],
+    [
+     "and",
+     1.92,
+     2.07
+    ],
+    [
+     "flap",
+     2.07,
+     2.56
+    ],
+    [
+     "them,",
+     2.56,
+     2.85
+    ],
+    [
+     "like",
+     2.85,
+     3.04
+    ],
+    [
+     "an",
+     3.04,
+     3.12
+    ],
+    [
+     "elephant!",
+     3.12,
+     3.8
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "flap your ears",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river",
+   "say": "Hmm. What sound does Tumble make, when he plays? A trumpet, or a quack?",
+   "t0": 30.9375,
+   "t1": 39.6875,
+   "v0": 31.23275000000001,
+   "dur": 4.867625,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.5
+    ],
+    [
+     "What",
+     0.5,
+     0.78
+    ],
+    [
+     "sound",
+     0.78,
+     1.14
+    ],
+    [
+     "does",
+     1.14,
+     1.32
+    ],
+    [
+     "Tumble",
+     1.32,
+     1.74
+    ],
+    [
+     "make,",
+     1.74,
+     2.05
+    ],
+    [
+     "when",
+     2.05,
+     2.16
+    ],
+    [
+     "he",
+     2.16,
+     2.26
+    ],
+    [
+     "plays?",
+     2.26,
+     2.85
+    ],
+    [
+     "A",
+     3.29,
+     3.35
+    ],
+    [
+     "trumpet,",
+     3.35,
+     4.06
+    ],
+    [
+     "or",
+     4.06,
+     4.22
+    ],
+    [
+     "a",
+     4.22,
+     4.26
+    ],
+    [
+     "quack?",
+     4.26,
+     4.868
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3x",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river",
+   "say": "A trumpet! When Tumble plays, he lifts his trunk, and trumpets!",
+   "t0": 39.6875,
+   "t1": 44.375,
+   "v0": 39.840375000000016,
+   "dur": 4.148875,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.12
+    ],
+    [
+     "trumpet!",
+     0.12,
+     0.78
+    ],
+    [
+     "When",
+     1.01,
+     1.18
+    ],
+    [
+     "Tumble",
+     1.18,
+     1.56
+    ],
+    [
+     "plays,",
+     1.56,
+     2.15
+    ],
+    [
+     "he",
+     2.15,
+     2.4
+    ],
+    [
+     "lifts",
+     2.4,
+     2.68
+    ],
+    [
+     "his",
+     2.68,
+     2.86
+    ],
+    [
+     "trunk,",
+     2.86,
+     3.29
+    ],
+    [
+     "and",
+     3.29,
+     3.44
+    ],
+    [
+     "trumpets!",
+     3.44,
+     4.149
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "play trumpet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river",
+   "say": "Hmm. Does Tumble trumpet with his trunk, or with his tail?",
+   "t0": 44.375,
+   "t1": 51.5625,
+   "v0": 44.52925000000001,
+   "dur": 3.6181666666666668,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Does",
+     0.65,
+     0.9
+    ],
+    [
+     "Tumble",
+     0.9,
+     1.31
+    ],
+    [
+     "trumpet",
+     1.31,
+     1.8
+    ],
+    [
+     "with",
+     1.8,
+     1.92
+    ],
+    [
+     "his",
+     1.92,
+     2.1
+    ],
+    [
+     "trunk,",
+     2.1,
+     2.69
+    ],
+    [
+     "or",
+     2.69,
+     2.81
+    ],
+    [
+     "with",
+     2.81,
+     2.94
+    ],
+    [
+     "his",
+     2.94,
+     3.11
+    ],
+    [
+     "tail?",
+     3.11,
+     3.618
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river",
+   "say": "With his trunk! Up, up, up!",
+   "t0": 51.5625,
+   "t1": 54.0625,
+   "v0": 51.88741666666668,
+   "dur": 1.9579583333333332,
+   "words": [
+    [
+     "With",
+     0.01,
+     0.2
+    ],
+    [
+     "his",
+     0.2,
+     0.39
+    ],
+    [
+     "trunk!",
+     0.39,
+     0.95
+    ],
+    [
+     "Up,",
+     1.12,
+     1.31
+    ],
+    [
+     "up,",
+     1.31,
+     1.61
+    ],
+    [
+     "up!",
+     1.61,
+     1.958
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "with his trunk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Mama rumbles, let's go! And they walk together.",
+   "t0": 54.0625,
+   "t1": 58.125,
+   "v0": 54.38537500000001,
+   "dur": 3.3390416666666667,
+   "words": [
+    [
+     "Mama",
+     0.0,
+     0.42
+    ],
+    [
+     "rumbles,",
+     0.42,
+     1.1
+    ],
+    [
+     "let's",
+     1.1,
+     1.37
+    ],
+    [
+     "go!",
+     1.37,
+     1.78
+    ],
+    [
+     "And",
+     2.14,
+     2.27
+    ],
+    [
+     "they",
+     2.27,
+     2.38
+    ],
+    [
+     "walk",
+     2.38,
+     2.7
+    ],
+    [
+     "together.",
+     2.7,
+     3.339
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "let's go rumble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Mama flaps her ears, as she rumbles. Let's go, Tumble!",
+   "t0": 58.125,
+   "t1": 62.8125,
+   "v0": 58.264416666666676,
+   "dur": 4.087208333333334,
+   "words": [
+    [
+     "Mama",
+     0.0,
+     0.41
+    ],
+    [
+     "flaps",
+     0.41,
+     0.85
+    ],
+    [
+     "her",
+     0.85,
+     0.95
+    ],
+    [
+     "ears,",
+     0.95,
+     1.5
+    ],
+    [
+     "as",
+     1.5,
+     1.61
+    ],
+    [
+     "she",
+     1.61,
+     1.83
+    ],
+    [
+     "rumbles.",
+     1.83,
+     2.52
+    ],
+    [
+     "Let's",
+     2.92,
+     3.21
+    ],
+    [
+     "go,",
+     3.21,
+     3.49
+    ],
+    [
+     "Tumble!",
+     3.49,
+     4.087
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama flaps, let's go",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river",
+   "say": "Let's count Tumble's trumpets! One, two, three!",
+   "t0": 62.8125,
+   "t1": 66.5625,
+   "v0": 62.89162500000001,
+   "dur": 3.345625,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.36
+    ],
+    [
+     "count",
+     0.36,
+     0.69
+    ],
+    [
+     "Tumble's",
+     0.69,
+     1.15
+    ],
+    [
+     "trumpets!",
+     1.15,
+     1.89
+    ],
+    [
+     "One,",
+     2.18,
+     2.53
+    ],
+    [
+     "two,",
+     2.53,
+     2.81
+    ],
+    [
+     "three!",
+     2.81,
+     3.346
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the trumpets",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Lift your arm like a trunk, and wave it up high!",
+   "t0": 66.5625,
+   "t1": 73.125,
+   "v0": 66.77725000000002,
+   "dur": 3.083666666666667,
+   "words": [
+    [
+     "Lift",
+     0.02,
+     0.4
+    ],
+    [
+     "your",
+     0.4,
+     0.54
+    ],
+    [
+     "arm",
+     0.54,
+     0.89
+    ],
+    [
+     "like",
+     0.89,
+     1.07
+    ],
+    [
+     "a",
+     1.07,
+     1.12
+    ],
+    [
+     "trunk,",
+     1.12,
+     1.7
+    ],
+    [
+     "and",
+     1.91,
+     2.04
+    ],
+    [
+     "wave",
+     2.04,
+     2.34
+    ],
+    [
+     "it",
+     2.34,
+     2.43
+    ],
+    [
+     "up",
+     2.43,
+     2.61
+    ],
+    [
+     "high!",
+     2.61,
+     3.08
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "arm like a trunk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bigtree",
+   "say": "Say it with me. Elephants trumpet!",
+   "t0": 73.125,
+   "t1": 75.9375,
+   "v0": 73.2009166666667,
+   "dur": 2.4676666666666667,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.92
+    ],
+    [
+     "Elephants",
+     1.22,
+     1.78
+    ],
+    [
+     "trumpet!",
+     1.78,
+     2.468
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: trumpet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bigtree",
+   "say": "Quick check! When elephants say hello, do they flap their ears? Yes, or no?",
+   "t0": 75.9375,
+   "t1": 85.0,
+   "v0": 76.20858333333338,
+   "dur": 5.106333333333334,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.69
+    ],
+    [
+     "When",
+     0.69,
+     0.92
+    ],
+    [
+     "elephants",
+     0.92,
+     1.48
+    ],
+    [
+     "say",
+     1.48,
+     1.66
+    ],
+    [
+     "hello,",
+     1.66,
+     2.1
+    ],
+    [
+     "do",
+     2.1,
+     2.24
+    ],
+    [
+     "they",
+     2.24,
+     2.37
+    ],
+    [
+     "flap",
+     2.37,
+     2.76
+    ],
+    [
+     "their",
+     2.76,
+     2.92
+    ],
+    [
+     "ears?",
+     2.92,
+     3.49
+    ],
+    [
+     "Yes,",
+     3.95,
+     4.51
+    ],
+    [
+     "or",
+     4.51,
+     4.69
+    ],
+    [
+     "no?",
+     4.69,
+     5.106
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Flap, flap! You remembered!",
+   "t0": 85.0,
+   "t1": 87.7505833333334,
+   "v0": 85.05491666666673,
+   "dur": 2.2756666666666665,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.52
+    ],
+    [
+     "Flap,",
+     0.52,
+     0.92
+    ],
+    [
+     "flap!",
+     0.92,
+     1.5
+    ],
+    [
+     "You",
+     1.5,
+     1.61
+    ],
+    [
+     "remembered!",
+     1.61,
+     2.276
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

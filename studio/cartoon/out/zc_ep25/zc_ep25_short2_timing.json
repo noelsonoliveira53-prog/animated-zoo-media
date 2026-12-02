@@ -1,0 +1,1824 @@
+{
+ "id": "zc_ep25_short2",
+ "total": 87.55891666666673,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.6,
+  "shots": 18,
+  "visual_changes": 109,
+  "mean_gap": 0.8,
+  "longest_gap": 4.35,
+  "longest_gap_at": 26.9,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "zoo",
+   "zoo_eve",
+   "bigtree",
+   "river"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 17.8,
+  "first_words_at": 0.42,
+  "shot_mean": 4.86,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "160/160",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 30.0,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: with their feet?"
+  ],
+  [
+   0.3,
+   "action",
+   "ground wave 1"
+  ],
+  [
+   0.3,
+   "action",
+   "ground wave 2"
+  ],
+  [
+   0.3,
+   "action",
+   "ground wave 3"
+  ],
+  [
+   1.8,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "new place",
+   "the sunny savanna way 2"
+  ],
+  [
+   2.83,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   3.96,
+   "word",
+   "2"
+  ],
+  [
+   5.89,
+   "word",
+   "FEET!"
+  ],
+  [
+   6.88,
+   "new place",
+   "the picture board question 2a"
+  ],
+  [
+   10.28,
+   "sign",
+   "YES"
+  ],
+  [
+   10.63,
+   "sign",
+   "NO"
+  ],
+  [
+   12.04,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.71,
+   "thinking dot",
+   "2"
+  ],
+  [
+   13.38,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.87,
+   "answer",
+   "YES"
+  ],
+  [
+   15.0,
+   "new shot",
+   "the picture board board: into the ground"
+  ],
+  [
+   16.93,
+   "action",
+   "ground wave 1"
+  ],
+  [
+   16.93,
+   "action",
+   "ground wave 2"
+  ],
+  [
+   16.93,
+   "action",
+   "ground wave 3"
+  ],
+  [
+   17.55,
+   "word",
+   "GROUND!"
+  ],
+  [
+   18.44,
+   "action",
+   "it shows"
+  ],
+  [
+   18.44,
+   "action",
+   "it shows"
+  ],
+  [
+   18.44,
+   "action",
+   "it shows"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the picture board board: feel with feet"
+  ],
+  [
+   19.62,
+   "action",
+   "sparks round the foot"
+  ],
+  [
+   19.62,
+   "word",
+   "FEEL IT!"
+  ],
+  [
+   20.59,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.56,
+   "action",
+   "it shows"
+  ],
+  [
+   21.56,
+   "action",
+   "it shows"
+  ],
+  [
+   21.56,
+   "action",
+   "it shows"
+  ],
+  [
+   21.56,
+   "new shot",
+   "the picture board board: and the trunk"
+  ],
+  [
+   22.1,
+   "action",
+   "sparks at the trunk"
+  ],
+  [
+   22.1,
+   "word",
+   "TRUNK!"
+  ],
+  [
+   23.27,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.69,
+   "new place",
+   "the zoo gate hands on the floor"
+  ],
+  [
+   24.87,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.9,
+   "word",
+   "PAT, PAT!"
+  ],
+  [
+   31.25,
+   "new place",
+   "the sunny savanna Tumble stands still"
+  ],
+  [
+   32.76,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   32.76,
+   "word",
+   "STILL!"
+  ],
+  [
+   33.46,
+   "action",
+   "a rumble in the ground"
+  ],
+  [
+   33.46,
+   "action",
+   "the rumble rolls"
+  ],
+  [
+   36.56,
+   "action",
+   "it shows"
+  ],
+  [
+   36.56,
+   "action",
+   "it shows"
+  ],
+  [
+   36.56,
+   "action",
+   "it shows"
+  ],
+  [
+   36.56,
+   "new place",
+   "the picture board question 2b"
+  ],
+  [
+   39.38,
+   "sign",
+   "FEET"
+  ],
+  [
+   39.73,
+   "sign",
+   "TAIL"
+  ],
+  [
+   41.44,
+   "thinking dot",
+   "1"
+  ],
+  [
+   42.11,
+   "thinking dot",
+   "2"
+  ],
+  [
+   42.78,
+   "thinking dot",
+   "3"
+  ],
+  [
+   43.27,
+   "answer",
+   "FEET"
+  ],
+  [
+   44.38,
+   "new place",
+   "the sunny savanna with his feet"
+  ],
+  [
+   44.4,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   45.11,
+   "word",
+   "FEET!"
+  ],
+  [
+   45.66,
+   "action",
+   "tumble hops"
+  ],
+  [
+   47.19,
+   "new place",
+   "the picture board count the waves"
+  ],
+  [
+   48.79,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   48.79,
+   "action",
+   "wave 1"
+  ],
+  [
+   48.79,
+   "word",
+   "1"
+  ],
+  [
+   49.1,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   49.1,
+   "action",
+   "wave 2"
+  ],
+  [
+   49.1,
+   "word",
+   "2"
+  ],
+  [
+   49.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   49.33,
+   "action",
+   "wave 3"
+  ],
+  [
+   49.33,
+   "word",
+   "3"
+  ],
+  [
+   50.31,
+   "new place",
+   "the sunny savanna question 2x"
+  ],
+  [
+   52.89,
+   "sign",
+   "YES"
+  ],
+  [
+   53.24,
+   "sign",
+   "NO"
+  ],
+  [
+   54.43,
+   "thinking dot",
+   "1"
+  ],
+  [
+   55.1,
+   "thinking dot",
+   "2"
+  ],
+  [
+   55.77,
+   "thinking dot",
+   "3"
+  ],
+  [
+   56.26,
+   "answer",
+   "YES"
+  ],
+  [
+   57.5,
+   "new shot",
+   "the sunny savanna Mama feels it"
+  ],
+  [
+   58.43,
+   "action",
+   "mama nods"
+  ],
+  [
+   59.92,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   60.25,
+   "word",
+   "TOO!"
+  ],
+  [
+   60.94,
+   "action",
+   "it shows"
+  ],
+  [
+   60.94,
+   "action",
+   "it shows"
+  ],
+  [
+   60.94,
+   "action",
+   "it shows"
+  ],
+  [
+   60.94,
+   "action",
+   "it shows"
+  ],
+  [
+   60.94,
+   "new place",
+   "the picture board board: feel feel feel"
+  ],
+  [
+   62.6,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   62.6,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   62.6,
+   "action",
+   "sparks"
+  ],
+  [
+   62.6,
+   "word",
+   "FEEL!"
+  ],
+  [
+   63.02,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.38,
+   "new place",
+   "the zoo at sunset stand very still"
+  ],
+  [
+   64.61,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.38,
+   "word",
+   "STILL!"
+  ],
+  [
+   67.49,
+   "action",
+   "milo hops"
+  ],
+  [
+   71.25,
+   "new place",
+   "the tallest tree say it: feel"
+  ],
+  [
+   71.41,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   73.31,
+   "action",
+   "mama nods"
+  ],
+  [
+   73.85,
+   "action",
+   "tumble nods"
+  ],
+  [
+   74.69,
+   "new place",
+   "the wide river question 2c"
+  ],
+  [
+   78.47,
+   "sign",
+   "YES"
+  ],
+  [
+   78.82,
+   "sign",
+   "NO"
+  ],
+  [
+   80.25,
+   "thinking dot",
+   "1"
+  ],
+  [
+   80.92,
+   "thinking dot",
+   "2"
+  ],
+  [
+   81.6,
+   "thinking dot",
+   "3"
+  ],
+  [
+   82.08,
+   "answer",
+   "YES"
+  ],
+  [
+   83.44,
+   "new shot",
+   "the wide river super"
+  ],
+  [
+   83.46,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   86.08,
+   "action",
+   "tumble hops"
+  ],
+  [
+   86.08,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper",
+   "say": "Can elephants hear with their feet?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 2.0459583333333335,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.22
+    ],
+    [
+     "elephants",
+     0.22,
+     0.94
+    ],
+    [
+     "hear",
+     0.94,
+     1.23
+    ],
+    [
+     "with",
+     1.23,
+     1.38
+    ],
+    [
+     "their",
+     1.38,
+     1.53
+    ],
+    [
+     "feet?",
+     1.53,
+     2.046
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: with their feet?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Talking way number two! Look at Tumble's big feet.",
+   "t0": 2.8125,
+   "t1": 6.875,
+   "v0": 3.0059583333333335,
+   "dur": 3.406875,
+   "words": [
+    [
+     "Talking",
+     0.0,
+     0.51
+    ],
+    [
+     "way",
+     0.51,
+     0.65
+    ],
+    [
+     "number",
+     0.65,
+     0.95
+    ],
+    [
+     "two!",
+     0.95,
+     1.46
+    ],
+    [
+     "Look",
+     1.75,
+     1.95
+    ],
+    [
+     "at",
+     1.95,
+     2.06
+    ],
+    [
+     "Tumble's",
+     2.06,
+     2.6
+    ],
+    [
+     "big",
+     2.6,
+     2.88
+    ],
+    [
+     "feet.",
+     2.88,
+     3.407
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "way 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Can an elephant feel a rumble, with its feet? Yes, or no?",
+   "t0": 6.875,
+   "t1": 15.0,
+   "v0": 6.952833333333333,
+   "dur": 4.596541666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Can",
+     0.43,
+     0.65
+    ],
+    [
+     "an",
+     0.65,
+     0.73
+    ],
+    [
+     "elephant",
+     0.73,
+     1.28
+    ],
+    [
+     "feel",
+     1.28,
+     1.57
+    ],
+    [
+     "a",
+     1.57,
+     1.6
+    ],
+    [
+     "rumble,",
+     1.6,
+     2.13
+    ],
+    [
+     "with",
+     2.13,
+     2.28
+    ],
+    [
+     "its",
+     2.28,
+     2.47
+    ],
+    [
+     "feet?",
+     2.47,
+     2.89
+    ],
+    [
+     "Yes,",
+     3.33,
+     3.9
+    ],
+    [
+     "or",
+     3.9,
+     4.15
+    ],
+    [
+     "no?",
+     4.15,
+     4.597
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Yes! Part of the rumble goes into the ground.",
+   "t0": 15.0,
+   "t1": 18.4375,
+   "v0": 15.289375000000001,
+   "dur": 2.93275,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.6
+    ],
+    [
+     "Part",
+     0.74,
+     0.98
+    ],
+    [
+     "of",
+     0.98,
+     1.06
+    ],
+    [
+     "the",
+     1.06,
+     1.16
+    ],
+    [
+     "rumble",
+     1.16,
+     1.64
+    ],
+    [
+     "goes",
+     1.64,
+     2.03
+    ],
+    [
+     "into",
+     2.03,
+     2.18
+    ],
+    [
+     "the",
+     2.18,
+     2.26
+    ],
+    [
+     "ground.",
+     2.26,
+     2.93
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: into the ground",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Elephants can feel it, with their feet!",
+   "t0": 18.4375,
+   "t1": 21.5625,
+   "v0": 18.762125000000005,
+   "dur": 2.3605,
+   "words": [
+    [
+     "Elephants",
+     0.07,
+     0.65
+    ],
+    [
+     "can",
+     0.65,
+     0.86
+    ],
+    [
+     "feel",
+     0.86,
+     1.23
+    ],
+    [
+     "it,",
+     1.23,
+     1.4
+    ],
+    [
+     "with",
+     1.4,
+     1.67
+    ],
+    [
+     "their",
+     1.67,
+     1.83
+    ],
+    [
+     "feet!",
+     1.83,
+     2.36
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: feel with feet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "And with their trunks, too! Clever trunks!",
+   "t0": 21.5625,
+   "t1": 24.6875,
+   "v0": 21.66262500000001,
+   "dur": 2.66875,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.17
+    ],
+    [
+     "with",
+     0.17,
+     0.29
+    ],
+    [
+     "their",
+     0.29,
+     0.44
+    ],
+    [
+     "trunks,",
+     0.44,
+     0.91
+    ],
+    [
+     "too!",
+     0.91,
+     1.37
+    ],
+    [
+     "Clever",
+     1.61,
+     2.01
+    ],
+    [
+     "trunks!",
+     2.01,
+     2.669
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: and the trunk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Put your hands flat on the floor. Pat, pat, pat!",
+   "t0": 24.6875,
+   "t1": 31.25,
+   "v0": 24.87137500000001,
+   "dur": 3.1551666666666667,
+   "words": [
+    [
+     "Put",
+     0.0,
+     0.14
+    ],
+    [
+     "your",
+     0.14,
+     0.23
+    ],
+    [
+     "hands",
+     0.23,
+     0.64
+    ],
+    [
+     "flat",
+     0.64,
+     0.99
+    ],
+    [
+     "on",
+     0.99,
+     1.1
+    ],
+    [
+     "the",
+     1.1,
+     1.16
+    ],
+    [
+     "floor.",
+     1.16,
+     1.68
+    ],
+    [
+     "Pat,",
+     2.03,
+     2.34
+    ],
+    [
+     "pat,",
+     2.34,
+     2.64
+    ],
+    [
+     "pat!",
+     2.64,
+     3.15
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hands on the floor",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Tumble stands very still, and feels the ground. Mama is calling!",
+   "t0": 31.25,
+   "t1": 36.5625,
+   "v0": 31.56654166666668,
+   "dur": 4.688958333333333,
+   "words": [
+    [
+     "Tumble",
+     0.0,
+     0.36
+    ],
+    [
+     "stands",
+     0.36,
+     0.82
+    ],
+    [
+     "very",
+     0.82,
+     1.19
+    ],
+    [
+     "still,",
+     1.19,
+     1.7
+    ],
+    [
+     "and",
+     1.7,
+     1.89
+    ],
+    [
+     "feels",
+     1.89,
+     2.24
+    ],
+    [
+     "the",
+     2.24,
+     2.32
+    ],
+    [
+     "ground.",
+     2.32,
+     2.96
+    ],
+    [
+     "Mama",
+     3.42,
+     3.8
+    ],
+    [
+     "is",
+     3.8,
+     4.05
+    ],
+    [
+     "calling!",
+     4.05,
+     4.689
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble stands still",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Does Tumble feel the rumble with his feet, or with his tail?",
+   "t0": 36.5625,
+   "t1": 44.375,
+   "v0": 36.79550000000001,
+   "dur": 4.1539166666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Does",
+     0.72,
+     0.97
+    ],
+    [
+     "Tumble",
+     0.97,
+     1.36
+    ],
+    [
+     "feel",
+     1.36,
+     1.67
+    ],
+    [
+     "the",
+     1.67,
+     1.77
+    ],
+    [
+     "rumble",
+     1.77,
+     2.22
+    ],
+    [
+     "with",
+     2.22,
+     2.36
+    ],
+    [
+     "his",
+     2.36,
+     2.58
+    ],
+    [
+     "feet,",
+     2.58,
+     3.01
+    ],
+    [
+     "or",
+     3.15,
+     3.33
+    ],
+    [
+     "with",
+     3.33,
+     3.46
+    ],
+    [
+     "his",
+     3.46,
+     3.62
+    ],
+    [
+     "tail?",
+     3.62,
+     4.15
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "With his feet! Clever Tumble.",
+   "t0": 44.375,
+   "t1": 47.1875,
+   "v0": 44.68941666666668,
+   "dur": 2.01075,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.18
+    ],
+    [
+     "his",
+     0.18,
+     0.42
+    ],
+    [
+     "feet!",
+     0.42,
+     0.97
+    ],
+    [
+     "Clever",
+     0.97,
+     1.38
+    ],
+    [
+     "Tumble.",
+     1.38,
+     2.01
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "with his feet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Let's count the waves! One, two, three!",
+   "t0": 47.1875,
+   "t1": 50.3125,
+   "v0": 47.24016666666668,
+   "dur": 2.650125,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.69
+    ],
+    [
+     "waves!",
+     0.69,
+     1.31
+    ],
+    [
+     "One,",
+     1.55,
+     1.86
+    ],
+    [
+     "two,",
+     1.86,
+     2.09
+    ],
+    [
+     "three!",
+     2.09,
+     2.65
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the waves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Can Mama feel the rumble, too? Yes, or no?",
+   "t0": 50.3125,
+   "t1": 57.5,
+   "v0": 50.43029166666668,
+   "dur": 3.5095,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.35
+    ],
+    [
+     "Can",
+     0.35,
+     0.56
+    ],
+    [
+     "Mama",
+     0.56,
+     0.88
+    ],
+    [
+     "feel",
+     0.88,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.27
+    ],
+    [
+     "rumble,",
+     1.27,
+     1.68
+    ],
+    [
+     "too?",
+     1.68,
+     2.06
+    ],
+    [
+     "Yes,",
+     2.46,
+     2.94
+    ],
+    [
+     "or",
+     2.94,
+     3.1
+    ],
+    [
+     "no?",
+     3.1,
+     3.51
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2x",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Mama feels the rumble with her feet, too.",
+   "t0": 57.5,
+   "t1": 60.9375,
+   "v0": 57.67979166666669,
+   "dur": 3.02425,
+   "words": [
+    [
+     "Yes!",
+     0.02,
+     0.59
+    ],
+    [
+     "Mama",
+     0.75,
+     1.11
+    ],
+    [
+     "feels",
+     1.11,
+     1.45
+    ],
+    [
+     "the",
+     1.45,
+     1.55
+    ],
+    [
+     "rumble",
+     1.55,
+     2.01
+    ],
+    [
+     "with",
+     2.01,
+     2.14
+    ],
+    [
+     "her",
+     2.14,
+     2.24
+    ],
+    [
+     "feet,",
+     2.24,
+     2.57
+    ],
+    [
+     "too.",
+     2.57,
+     3.02
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama feels it",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Feet and trunks. Feel, feel, feel!",
+   "t0": 60.9375,
+   "t1": 64.375,
+   "v0": 61.24404166666669,
+   "dur": 2.8158333333333334,
+   "words": [
+    [
+     "Feet",
+     0.03,
+     0.33
+    ],
+    [
+     "and",
+     0.33,
+     0.48
+    ],
+    [
+     "trunks.",
+     0.48,
+     1.07
+    ],
+    [
+     "Feel,",
+     1.36,
+     1.78
+    ],
+    [
+     "feel,",
+     1.78,
+     2.25
+    ],
+    [
+     "feel!",
+     2.25,
+     2.816
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: feel feel feel",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Stand very still, like Tumble, and feel the floor!",
+   "t0": 64.375,
+   "t1": 71.25,
+   "v0": 64.59987500000003,
+   "dur": 3.459,
+   "words": [
+    [
+     "Stand",
+     0.01,
+     0.41
+    ],
+    [
+     "very",
+     0.41,
+     0.78
+    ],
+    [
+     "still,",
+     0.78,
+     1.28
+    ],
+    [
+     "like",
+     1.53,
+     1.73
+    ],
+    [
+     "Tumble,",
+     1.73,
+     2.34
+    ],
+    [
+     "and",
+     2.34,
+     2.51
+    ],
+    [
+     "feel",
+     2.51,
+     2.82
+    ],
+    [
+     "the",
+     2.82,
+     2.89
+    ],
+    [
+     "floor!",
+     2.89,
+     3.459
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "stand very still",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bigtree",
+   "say": "Say it with me. Elephants feel with their feet!",
+   "t0": 71.25,
+   "t1": 74.6875,
+   "v0": 71.39887500000003,
+   "dur": 3.025,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.35
+    ],
+    [
+     "it",
+     0.35,
+     0.43
+    ],
+    [
+     "with",
+     0.43,
+     0.6
+    ],
+    [
+     "me.",
+     0.6,
+     0.95
+    ],
+    [
+     "Elephants",
+     1.31,
+     1.91
+    ],
+    [
+     "feel",
+     1.91,
+     2.15
+    ],
+    [
+     "with",
+     2.15,
+     2.29
+    ],
+    [
+     "their",
+     2.29,
+     2.45
+    ],
+    [
+     "feet!",
+     2.45,
+     3.02
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: feel",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river",
+   "say": "Quick check! Can elephants feel rumbles in the ground? Yes, or no?",
+   "t0": 74.6875,
+   "t1": 83.4375,
+   "v0": 74.96387500000004,
+   "dur": 4.800041666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.7
+    ],
+    [
+     "Can",
+     0.7,
+     0.9
+    ],
+    [
+     "elephants",
+     0.9,
+     1.54
+    ],
+    [
+     "feel",
+     1.54,
+     1.8
+    ],
+    [
+     "rumbles",
+     1.8,
+     2.31
+    ],
+    [
+     "in",
+     2.31,
+     2.39
+    ],
+    [
+     "the",
+     2.39,
+     2.47
+    ],
+    [
+     "ground?",
+     2.47,
+     3.07
+    ],
+    [
+     "Yes,",
+     3.51,
+     4.11
+    ],
+    [
+     "or",
+     4.11,
+     4.35
+    ],
+    [
+     "no?",
+     4.35,
+     4.8
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river",
+   "say": "Yes! They feel rumbles in the ground. Super!",
+   "t0": 83.4375,
+   "t1": 87.15891666666673,
+   "v0": 83.50391666666673,
+   "dur": 3.235,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.55
+    ],
+    [
+     "They",
+     0.55,
+     0.67
+    ],
+    [
+     "feel",
+     0.67,
+     0.98
+    ],
+    [
+     "rumbles",
+     0.98,
+     1.49
+    ],
+    [
+     "in",
+     1.49,
+     1.58
+    ],
+    [
+     "the",
+     1.58,
+     1.65
+    ],
+    [
+     "ground.",
+     1.65,
+     2.24
+    ],
+    [
+     "Super!",
+     2.58,
+     3.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

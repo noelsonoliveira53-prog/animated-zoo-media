@@ -4596,12 +4596,45 @@
   "date": "2026-12-03",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Mango Find the Sweetest Fruit?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 2 2026 about 8:50 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfVPPYWHQLmAQT8NVTq): Jungle week, Mango the spider monkey. Run note docs/cartoon/runs/za_ep26.md."
+  "note": "Claimed and built Dec 2 2026 by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfVPPYWHQLmAQT8NVTq): Jungle week, Mango the spider monkey (Tumble, Milo). Facts read at the source Dec 2 about 9:20 AM ET (National Geographic Kids, National Geographic, Los Angeles Zoo, IFAW; quotes in the episode docstring); golden = ripe is the story's fruit, not taught as a fact. Plan check passing (run again right before to_upload), listen.py --episode: no click, CLASH lines only the bed's known E over F and the reveal bell, none in the tune shots; stills of every shot (end, middle, questions with signs up, changed shots again); rendered in 4K twice (render 1 frames showed a word on Milo's crest in the closing rhyme, fixed); AV1 4K 352.2 s (about 322 s own content + the main intro at both ends) with the like-and-subscribe goodbye; pace 0 stretches over 8 s, watermark and corner sheet, bookends, frames of the finished render looked at (middle and end of every shot, every answer reveal, the rhyme and both tune shots), listen.py on the file (measures, does not hear), thumbnail looked at full size and at 168x94, review.py PASS. New places: canopy_green, jungle_picnic, canopy_hang. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep26.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it.",
+  "description": "Can Mango find the sweetest fruit? It is picnic day in the jungle, and Mango the spider monkey wants to bring the best fruit to share with her friends. But one tree's fruit is still green, one tree has only flowers, and the golden fruit hangs far below the branch... Then Mango has her very own idea. A gentle jungle adventure for ages 2-6 about thinking it through and sharing, with questions to answer, moves to copy, pieces to count and a little tune.\nKids see that fruit is a spider monkey's main food, that spider monkeys see colors very well and that helps them pick the best fruit, and that a spider monkey's tail can hold its whole body, so both hands are free to pick and eat.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (spider monkey); National Geographic (spider monkeys); Los Angeles Zoo (Geoffroy's spider monkey); IFAW (spider monkeys).\n\n#TheAnimatedZoo #SpiderMonkey #Monkey #Fruit #KidsCartoon #KidsLearning",
+  "tags": [
+   "spider monkey",
+   "monkey for kids",
+   "monkey tail",
+   "jungle animals for kids",
+   "rainforest for kids",
+   "fruit for kids",
+   "sharing story for kids",
+   "baby elephant",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep26.jpg",
+  "thumb_text": "YUM!",
+  "seconds": 352.2,
+  "hashtags_topic": [
+   "#SpiderMonkey",
+   "#Monkey",
+   "#Fruit"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#SpiderMonkey",
+   "#Monkey",
+   "#Fruit",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

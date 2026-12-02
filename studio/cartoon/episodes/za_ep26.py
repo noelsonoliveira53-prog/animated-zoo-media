@@ -264,8 +264,8 @@ SHOTS = [
     S("canopy_hang", (1300, 520, 1500), "And what did Mango hang by? Her tail, or her nose?", q=True, beat="ending", tag="question: tail or nose", pause=3.2,
       cam2=(1300, 530, 1440), actors=[MH(1400, 446)], fx=[SWING(0.2, 9), ("signs", "w:tail,", ["TAIL", "NOSE"], 0, "wait:1.8")]),
     S("jungle_picnic", (900, 620, 1700), RHYME, beat="ending", tag="the closing rhyme", cam2=(900, 640, 1600),
-      actors=[TU(380, 930), MA(1060, 934, .56), MI(1400, 560)], props=[HALVES(False, 780, 990, 1.0)],
-      fx=[("face", 0.02, "mango", "happy"), ("hop", "w:green,", "milo"), TAIL("w:tight,", 5), ("fly", "w:you,", "milo", 1300, 620, 1.6), ("hop", "w:yummy!", "mango"), ("trunk", "w:me.", "tumble", -60)],
+      actors=[TU(380, 930), MA(1060, 934, .56), MI(1500, 680)], props=[HALVES(False, 780, 990, 1.0)],
+      fx=[("face", 0.02, "mango", "happy"), ("hop", "w:green,", "milo"), TAIL("w:tight,", 5), ("fly", "w:you,", "milo", 1380, 740, 1.6), ("hop", "w:yummy!", "mango"), ("trunk", "w:me.", "tumble", -60)],
       words=[("w:green,", "NOT TOO GREEN!", .64, .16, .52, "pill"), ("w:tight,", "HOLD ON TIGHT!", .64, .28, .52, "pill"), ("w:yummy!", "YUMMY!", .4, .16, .62, "sun")]),
     S("jungle_picnic", (900, 640, 1500), who="", sing=SING_END, beat="song", tag="song: the end", cam2=(900, 660, 1850),
       actors=[TU(380, 930), MA(1060, 934, .56), MI(1300, 560)], props=[HALVES(False, 780, 990, 1.0)],
@@ -283,8 +283,8 @@ SHOTS = [
 
 # thumbnail (thumb.py): the promise: Mango hanging by her tail holding one big golden fruit; 1 word, none of the title's words, no watermark
 THUMBS = {
-    "za_ep26": {"place": "canopy", "cam": (1060, 560, 1100),
-                "actors": [("monkey_hang", 1000, 446, .8, False, "")],
-                "props": [(A.goldfruit, 1180, 880, .7)],
-                "words": [("YUM!", 1340, 330, 150, "sun", -5)]},
+    "za_ep26": {"place": "canopy", "cam": (1000, 610, 1100),
+                "actors": [("monkey_hang", 1000, 446, .8, False, "gsap.set('#P-ar',{rotation:-60,svgOrigin:'58 -206'});")],
+                "props": [(A.goldfruit, 835, 770, .7)],
+                "words": [("YUM!", 1330, 440, 150, "sun", -5)]},
 }

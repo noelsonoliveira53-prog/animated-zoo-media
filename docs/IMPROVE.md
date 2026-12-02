@@ -287,13 +287,10 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-12-01 (gc_ep09) thumb.py: actors are (kind, x, y, scale), not a STAGES tuple ("gizmo", "gizmo", x, y, s): with the stage tuple Gizmo was silently left out of both yard thumbnails. FIXED in THUMBS; looked at again.
 - 2026-12-01 (gc_ep09) upload_guard.py: "Where Do Shadows Come From?" counted as the SAME TOPIC as the live "Where Does Rain Come From?" (shared title words only). Handled with "same_topic_ok" on the lesson entry and --same-topic-ok at upload; OPEN in same_topic() (titles of the form "Where Do X Come From?" collide).
 - 2026-12-01 (gc_ep09) OPEN in the files: Short 3 "away" and "part 3 recap" captions sit over the lower edge of the ground strip in 9:16 (shadow still visible); 16:9 words on background props (TALL! on the lab pots, BLOCKED!/CLEAR!/LONG! on the bench's wall screen); the 9:16 lamp shot shows only the lit screen (lamp out of frame).
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/za_ep24.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep25.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep24.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/za_ep25.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep24_short1.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep24_short2.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep24_short3.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep25_short1.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep25_short2.mp4)
-- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep25_short3.mp4)
+- 2026-12-01 (zc_ep24 run note, folded Dec 2): `("fly", at, "milo", x, y)` moves Milo TO world point (x, y), not BY (x, y): the first stills had Milo flown off the top-left. FIXED in zc_ep24 (absolute target).
+- 2026-12-01 (zc_ep24, folded Dec 2): 9:16 word places at pfy .26-.30 stack the word right under the two-line title band on boards and close-ups; pfy .31-.35 sits clear. FIXED in zc_ep24.
+- 2026-12-01 (zc_ep24, folded Dec 2): a board animation cued on the shot's last word ends after the shot: cue it 1 s before the end. FIXED in zc_ep24. OPEN (left as seen): in the Shorts' 9:16 board questions the lower answer sign touches the top of the board picture (same as zc_ep23's).
+- 2026-12-02 (zc_ep25 run note, folded Dec 2): a word cued "e:" on the last word of a 2.3 s Short hook shows 0.2 s only: cue hook words earlier. A prop travelling toward a character ends on its face unless it fades at the target. Two characters 1000 px apart do not fit one 9:16 view: frame one of them and bring the moving thing in from the side. art2.elephant's trunk cannot reach the ground (pivot y -430, about 300 long): do not write a line that needs it. All FIXED or worked around in zc_ep25. OPEN (left as seen): Mama's travelling rumble passes over Tumble's head for about half a second in the "far across the savanna" shot.
+- 2026-12-02 (za_ep24, za_ep25 run notes, folded Dec 2): the first 4K render of BOTH adventures failed `pace_check.py --max 8` (za_ep24 8.5 s at the recap question, za_ep25 9.0 s at 254-263 s, the tune shot) and each cost a second 40-minute render; za_ep24's sea_front water sheet greyed the coral (taken off reef shots).
+- 2026-12-02 (daily run review, 10 files, all PASS): the next adventure plans a picture change at least every 6 s INSIDE the tune and recap shots (a second word, a character move or a camera push on the half-beat) and checks it in the plan before the first render: two adventures in a row lost a render to the same 8 s stretch.
+- 2026-12-02 (views, daily run): Earn tab (data as of Nov 27) 152 qualified hours, +9 h in one day and +33 h in the 4 days since Nov 23 (8.3 h/day) against 64.1 h/day needed; Analytics 28 d 544.5 h, 188.9K views, +183 subs, still led by the public 3D Lion song (91.6K of 188.9K views). The 2D videos are not yet carrying the hours: the first-30-seconds fix (IMPROVE 2026-11-30 views) stays the top lever for the next builds.

@@ -289,3 +289,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-12-01 (gc_ep09) OPEN in the files: Short 3 "away" and "part 3 recap" captions sit over the lower edge of the ground strip in 9:16 (shadow still visible); 16:9 words on background props (TALL! on the lab pots, BLOCKED!/CLEAR!/LONG! on the bench's wall screen); the 9:16 lamp shot shows only the lit screen (lamp out of frame).
 - 2026-12-02: Dec 2 daily run gate (why: review of cartoon/za_ep24.mp4)
 - 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep25.mp4)
+- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep24.mp4)

@@ -84,9 +84,13 @@ MILO = lambda place, w=760: dict(cam=C(place, "milo", "body", w), pcam=V(place, 
 # ------------------------------------------------------------------ cameras on the branch
 TW = (800, 300, 1400); TWP = WV("canopy", ["mango", "coco"], stage=BELLY, floor=.66, top=.44, pad=.06)       # the branch, both monkeys
 TWQ = (800, 250, 1560); TWPQ = WV("canopy", ["mango", "coco"], stage=BELLY, floor=.72, top=.5, pad=.06)
+_R = lambda c, dx=30: (c[0] + dx, c[1], c[2])     # stills r2: the baby's head touched the right edge of the back two-shot in 9:16: wider, a little to the right
+TWPK = _R(WV("canopy", ["mango", "coco"], stage=BACK, floor=.66, top=.44, pad=.15)); TWPKQ = _R(WV("canopy", ["mango", "coco"], stage=BACK, floor=.72, top=.5, pad=.15))
+TWPKS = _R(WV("canopy", ["mango", "coco"], stage=[MANGO, ("coco", "monkey_mback", 1200, MY, .7)], floor=.66, top=.44, pad=.15))     # after Coco's three swings
+AWPX = WV("canopy", ["coco", "baby"], stage=[MANGO, ("coco", "monkey_c", 1080, MY, .7), ("baby", "monkey_b", 1500, MY, .36)], floor=.68, top=.44, pad=.15)   # the explorer at the far end
 CC = (1080, 300, 900); CCP = WV("canopy", ["coco"], stage=BELLY, floor=.68, top=.42, pad=.12)                   # Coco, whole
 CQ = (1080, 250, 1250); CQP = WV("canopy", ["coco"], stage=BELLY, floor=.72, top=.52, pad=.12)                  # Coco, a question: her head low
-BC = (1080, 300, 720); BCP = (1080, 330, 860)                                                                 # her tummy and the tiny baby, close
+BC = (1080, 300, 720); BCP = (1080, 250, 1100)                                                                 # her tummy and the tiny baby, close
 KC = (1120, 290, 860); KCP = WV("canopy", ["coco"], stage=BACK, floor=.68, top=.42, pad=.1)                     # Coco with the baby on her back
 KQ = (1110, 240, 1250); KQP = WV("canopy", ["coco"], stage=BACK, floor=.72, top=.52, pad=.1)
 AW = (1200, 300, 1300); AWP = WV("canopy", ["coco", "baby"], stage=APART, floor=.68, top=.44, pad=.08)          # Coco and the little explorer
@@ -95,8 +99,8 @@ BBC = (1300, 340, 640); BBP = (1300, 360, 760)                                  
 
 # ------------------------------------------------------------------ boards (paper)
 ONE_A = [("m", "monkey_mbelly", 900, 900, 1.15)]
-ONEC = (960, 640, 1500); ONECP = (920, 720, 1560)
-ONEB = lambda hidden=True: prop("n1", A4.badge(1), 1340, 520, 1.6, hidden, p=(1160, 470, 1.1))
+ONEC = (960, 640, 1500); ONECP = (920, 560, 1700)
+ONEB = lambda hidden=True: prop("n1", A4.badge(1), 1340, 520, 1.6, hidden, p=(1180, 560, 1.1))
 TWO_A = [("m1", "monkey_mbelly", 640, 900, .95), ("m2", "monkey_mback", 1240, 900, .95)]
 TWOC = (960, 600, 1700); TWOCP = (950, 720, 2050)
 DASH = lambda hidden=False: prop("da", A.dash, 940, 520, 1.0, hidden, p=(940, 420, .8))
@@ -105,7 +109,7 @@ BELT = lambda baby_hidden=False: prop("tb", A.tailbelt, 960, 600, 1.0, p=(960, 8
 HIDE_BABY_TAIL = ("to", 0, "#{p}tb-baby", {"opacity": 0, "duration": .01}, "")
 MILK_A = [("m", "monkey_mbelly", 900, 900, 1.15)]
 MILK = lambda hidden=True: prop("mk", A.milk, 1180, 560, 1.2, hidden, p=(1120, 560, .9))
-MILKC = (960, 640, 1500); MILKCP = (940, 720, 1560)
+MILKC = (960, 640, 1500); MILKCP = (940, 560, 1700)
 Q16 = lambda c: (c[0], c[1] - 10, round(c[2] * 1.12))       # question views on a board: a little wider, room for the signs on top
 Q9 = lambda c: (c[0], c[1] - 180, round(c[2] * 1.12))       # 9:16 question views on a board: the picture low, under the two stacked signs
 
@@ -142,10 +146,10 @@ SHOTS = [
       props=[ONEB()], fx=[SHOW("w:one", "#{p}n1_w", "a big 1"), PULSE("w:One:2", "#{p}n1", 1.15, 1), HUG("w:hug", "m")],
       words=[("w:one", "ONE BABY!", .5, .1, 1.0, "sun", (.5, .32), .85)]),
     S("zoo", say="Hold up one finger. Just one, like one little baby!", part=1, q=True, tag="one finger", pause=2.8, fx=[("hop", "w:Hold", "milo"), ("hop", "w:one,", "milo"), ("hop", "wait:1.2", "milo")],
-      words=[("w:finger.", "1", .8, .3, 1.3, "sun", (.5, .33), 1.1), ("w:one,", "JUST ONE!", .8, .55, .9, "sun", (.5, .5), .8)], **MILO("zoo", 940)),
+      words=[("w:finger.", "1", .8, .3, 1.3, "sun", (.5, .33), 1.1), ("w:one,", "JUST ONE!", .8, .55, .9, "sun", (.5, .42), .8)], **MILO("zoo", 940)),
     S("canopy", W(CQ, .96), "Hmm. Is a new baby spider monkey born with fur? Yes, or no?", part=1, q=True, tag="question 1x", pause=3.2, pcam=W(CQP, .98), pcam2=W(CQP, 1.02), cam2=W(CQ, 1.0),
       fx=[BOB("w:fur?"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
-    S("canopy", W(BC, .92), "A baby spider monkey is born with fur, and with its eyes open.", part=1, tag="fur and eyes open", pcam=W(BCP, .9), cam2=W(BC, .86),
+    S("canopy", W(BC, .92), "A baby spider monkey is born with fur, and with its eyes open.", part=1, tag="fur and eyes open", pcam=BCP, pcam2=W(BCP, 1.04), cam2=W(BC, .86),
       fx=[BOB("w:fur,"), ("face", "w:eyes", "coco", "wow")],
       words=[("w:fur,", "FUR!", .2, .2, 1.1, "sun", (.3, .3), .95), ("w:open.", "EYES OPEN!", .78, .2, .9, "sun", (.7, .36), .8)]),
     S("canopy", W(BC, 1.1), "The baby peeks out at Milo. Peekaboo!", part=1, tag="peekaboo", pcam=W(BCP, 1.1), cam2=W(BC, 1.16),
@@ -155,25 +159,25 @@ SHOTS = [
     S("canopy", BC, "Her tummy! The tiny baby clings tight, and goes everywhere with Mama.", part=1, tag="clings tight", pcam=BCP, cam2=W(BC, 1.08),
       fx=[HUG("w:clings", n=3), ("face", "w:tummy!", "coco", "happy")], words=[("w:tight,", "HOLD TIGHT!", .78, .2, .95, "sun", (.5, .33), .85)]),
     S("figtree", TW, "Coco climbs along the branch, and the baby holds on. Hug, hug!", part=1, tag="climb and hold", trans="iris", pcam=TWP, cam2=W(TW, .94),
-      fx=[SWING("w:climbs", "coco", 220, 2.0), HUG("w:Hug,:1", n=2), ("hop", "w:holds", "mango")],
+      fx=[SWING("w:climbs", "coco", -140, 2.0), HUG("w:Hug,:1", n=2), ("hop", "w:holds", "mango")],
       words=[("w:Hug,:1", "HUG, HUG!", .55, .2, 1.0, "sun", (.5, .32), .85)]),
     S("zoo_eve", say="Give yourself a big hug, like the baby. Hug, hug!", part=1, q=True, tag="hug yourself", pause=2.8, fx=[("hop", "w:Give", "milo"), ("hop", "w:Hug,:1", "milo")],
       words=[("w:hug,", "HUG!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo_eve", 940)),
-    S("figtree", W(CC, 1.08), "Say it with me. First, the tummy!", part=1, q=True, tag="say it: tummy", move={"coco": (1300, MY, .7)}, pcam=WV("figtree", ["coco"], stage=[MANGO, ("coco", "monkey_mbelly", 1300, MY, .7)], floor=.68, top=.42, pad=.12),
+    S("figtree", (1300, 300, 970), "Say it with me. First, the tummy!", part=1, q=True, tag="say it: tummy", move={"coco": (1300, MY, .7)}, pcam=WV("figtree", ["coco"], stage=[MANGO, ("coco", "monkey_mbelly", 1300, MY, .7)], floor=.68, top=.42, pad=.12),
       cam2=(1300, 300, 900), fx=[HUG("w:tummy!")], words=[("w:Say", "SAY IT!", .22, .22, 1.1, "sun", (.5, .35), .9)]),
     S("figtree", TWQ, "Quick check! Does a tiny baby monkey ride on Mama's tummy? Yes, or no?", part=1, q=True, tag="question 1c", pause=3.2, pcam=TWPQ, pcam2=W(TWPQ, .98), cam2=W(TWQ, .96),
       fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("figtree", BC, "Yes! On Mama's tummy. Great job, friends!", part=1, tag="great job 1", pcam=BCP, cam2=W(BC, 1.06),
       fx=[("face", 0.02, "coco", "happy"), ("hop", "w:Great", "coco")], words=[("w:Great", "GREAT!", .8, .2, 1.2, "sun", (.5, .35), 1.0)]),
     # ---------------------------------------------------------------- PART 2: the back
-    S("blossom", W(TW, 1.02), "Riding place number two! The baby grows bigger, and stronger.", part=2, q=True, tag="place 2", trans="iris", actors=BACK, pcam=TWP, cam2=W(TW, 1.08),
+    S("blossom", W(TW, 1.02), "Riding place number two! The baby grows bigger, and stronger.", part=2, q=True, tag="place 2", trans="iris", actors=BACK, pcam=TWPK, cam2=W(TW, 1.08),
       fx=[BOB("w:bigger,"), ("hop", "w:stronger.", "coco")],
-      words=[("w:two!", "2", .14, .2, 1.4, "sun", (.25, .3), 1.2), ("w:stronger.", "STRONGER!", .55, .2, .95, "sun", (.6, .32), .85)]),
+      words=[("w:two!", "2", .14, .2, 1.4, "sun", (.25, .3), 1.2), ("w:stronger.", "STRONGER!", .55, .2, .95, "sun", (.62, .39), .85)]),
     S("blossom", KQ, "Hmm. Where does a bigger baby ride? On Mama's back, or on a leaf?", part=2, q=True, tag="question 2a", pause=3.2, actors=BACK, pcam=KQP, pcam2=W(KQP, .97), cam2=W(KQ, .95),
       fx=[("signs", "w:back,", ["BACK", "LEAF"], 0, "wait:2.0")]),
     S("blossom", KC, "On her back! A piggyback ride!", part=2, tag="piggyback", actors=BACK, pcam=KCP, cam2=W(KC, .92),
       fx=[BOB("w:back!"), ("face", "w:piggyback", "coco", "happy")], words=[("w:piggyback", "PIGGYBACK!", .3, .2, .95, "sun", (.5, .32), .8)]),
-    S("blossom", TWQ, "Hmm. Is the baby riding on Coco's back, or on Mango's back?", part=2, q=True, tag="question 2x", pause=3.2, actors=BACK, pcam=TWPQ, pcam2=W(TWPQ, .98), cam2=W(TWQ, .96),
+    S("blossom", TWQ, "Hmm. Is the baby riding on Coco's back, or on Mango's back?", part=2, q=True, tag="question 2x", pause=3.2, actors=BACK, pcam=TWPKQ, pcam2=W(TWPKQ, .98), cam2=W(TWQ, .96),
       fx=[("signs", "w:Coco's", ["COCO", "MANGO"], 0, "wait:2.0")]),
     S("blossom", KC, "On Coco's back! Mama gives the piggyback ride.", part=2, tag="Coco's back", actors=BACK, pcam=W(KCP, 1.04), cam2=W(KC, .94),
       fx=[BOB("w:back!"), ("hop", "w:Mama", "coco")], words=[("w:Coco's", "COCO!", .22, .2, 1.1, "sun", (.5, .32), .9)]),
@@ -197,12 +201,12 @@ SHOTS = [
       words=[("w:Click!", "CLICK!", .25, .14, 1.1, "sun", (.4, .31), .9)]),
     S("zoo_eve", say="Wiggle your arm, like a long monkey tail. Wiggle, wiggle!", part=2, q=True, tag="wiggle like a tail", pause=2.8, fx=[("hop", "w:Wiggle:1", "milo"), ("hop", "w:wiggle:2", "milo")],
       words=[("w:wiggle:2", "WIGGLE!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo_eve", 1300)),
-    S("blossom", W(TW, 1.04), "Let's count Coco's swings! One, two, three!", part=2, q=True, tag="count the swings", actors=BACK, pcam=W(TWP, 1.04), cam2=W(TW, .96),
-      fx=[SWING("w:One,", "coco", 70, .5), SWING("w:two,", "coco", 70, .5), SWING("w:three!", "coco", 70, .5), BOB("w:three!")],
+    S("blossom", (860, 300, 1450), "Let's count Coco's swings! One, two, three!", part=2, q=True, tag="count the swings", actors=BACK, pcam=TWPKS, cam2=(860, 300, 1480),
+      fx=[SWING("w:One,", "coco", 40, .5), SWING("w:two,", "coco", 40, .5), SWING("w:three!", "coco", 40, .5), BOB("w:three!")],
       words=[("w:One,", "1", .3, .14, 1.0, "sun", (.25, .3), .9), ("w:two,", "2", .5, .14, 1.0, "sun", (.5, .3), .9), ("w:three!", "3", .7, .14, 1.0, "sun", (.75, .3), .9)]),
     S("blossom", W(KC, 1.12), "Say it with me. Then, the back!", part=2, q=True, tag="say it: back", actors=BACK, pcam=W(KCP, 1.12), cam2=W(KC, 1.2),
       fx=[BOB("w:back!")], words=[("w:Say", "SAY IT!", .2, .2, 1.1, "sun", (.5, .35), .9)]),
-    S("canopy", TWQ, "Quick check! Does a bigger baby ride on Mama's back? Yes, or no?", part=2, q=True, tag="question 2c", pause=3.2, actors=BACK, pcam=TWPQ, pcam2=W(TWPQ, .98), cam2=W(TWQ, .96),
+    S("canopy", TWQ, "Quick check! Does a bigger baby ride on Mama's back? Yes, or no?", part=2, q=True, tag="question 2c", pause=3.2, actors=BACK, pcam=TWPKQ, pcam2=W(TWPKQ, .98), cam2=W(TWQ, .96),
       fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("canopy", KC, "Yes! A piggyback ride. Super!", part=2, tag="super", actors=BACK, pcam=KCP, cam2=W(KC, 1.06),
       fx=[("face", 0.02, "coco", "happy"), ("hop", "w:Super!", "coco")], words=[("w:Super!", "SUPER!", .2, .2, 1.3, "sun", (.5, .35), 1.0)]),
@@ -222,7 +226,7 @@ SHOTS = [
       words=[("w:Brush,:1", "BRUSH!", .78, .2, 1.0, "sun", (.5, .32), .85)]),
     S("zoo", say="Pretend to brush your hair. Brush, brush, brush!", part=3, q=True, tag="brush your hair", pause=3.0, fx=[("hop", "w:Pretend", "milo"), ("hop", "w:brush:1", "milo"), ("hop", "w:brush:3", "milo")],
       words=[("w:Brush,:1", "BRUSH!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo", 940)),
-    S("canopy_eve", W(AW, 1.04), "When the baby is bigger, it climbs off, and explores on its own.", part=3, tag="explores", actors=APART, pcam=W(AWP, 1.06), cam2=W(AW, 1.1),
+    S("canopy_eve", W(AW, 1.04), "When the baby is bigger, it climbs off, and explores on its own.", part=3, tag="explores", actors=APART, pcam=AWPX, cam2=W(AW, 1.1),
       fx=[("walk", "w:climbs", "baby", 200, 1.6), ("face", "w:explores", "baby", "wow")], words=[("w:explores", "EXPLORE!", .5, .2, 1.0, "sun", (.5, .32), .85)]),
     S("canopy_eve", AQ, "Hmm. Does the little explorer go far away, or stay close to Mama?", part=3, q=True, tag="question 3b", pause=3.2, actors=APART, pcam=AQP, pcam2=W(AQP, .97), cam2=W(AQ, .95),
       fx=[("signs", "w:far", ["FAR", "CLOSE"], 1, "wait:2.0")]),
@@ -233,14 +237,14 @@ SHOTS = [
     S("canopy_eve", W(AW, 1.08), "Then it hurries back to Mama, for a big hug!", part=3, tag="back for a hug", actors=APART, pcam=W(AWP, 1.08), cam2=W(AW, 1.14),
       props=[prop("h4", art2.heart, 1170, 240, .8, True, p=(1170, 230, .7))],
       fx=[("walk", "w:hurries", "baby", -120, 1.0), SHOW("w:hug!", "#{p}h4_w", "a heart"), ("hop", "w:hug!", "coco")], words=[("w:hug!", "HUG!", .78, .2, 1.1, "sun", (.5, .33), .9)]),
-    S("canopy_eve", BBC, "Let's count the baby's little steps! One, two, three!", part=3, q=True, tag="count the steps", actors=APART, pcam=BBP, cam2=W(BBC, 1.12),
+    S("canopy_eve", (1340, 330, 760), "Let's count the baby's little steps! One, two, three!", part=3, q=True, tag="count the steps", hide=["coco"], actors=APART, pcam=BBP, cam2=(1340, 330, 800),
       fx=[("walk", "w:One,", "baby", 40, .4), ("walk", "w:two,", "baby", 40, .4), ("walk", "w:three!", "baby", 40, .4)],
-      words=[("w:One,", "1", .2, .2, 1.1, "sun", (.25, .3), 1.0), ("w:two,", "2", .5, .2, 1.1, "sun", (.5, .3), 1.0), ("w:three!", "3", .8, .2, 1.1, "sun", (.75, .3), 1.0)]),
+      words=[("w:One,", "1", .5, .2, 1.1, "sun", (.25, .3), 1.0), ("w:two,", "2", .68, .2, 1.1, "sun", (.5, .3), 1.0), ("w:three!", "3", .86, .2, 1.1, "sun", (.75, .3), 1.0)]),
     S("zoo_eve", say="Take three little steps, and come back. One, two, three!", part=3, q=True, tag="three steps", pause=2.8, fx=[("hop", "w:Take", "milo"), ("hop", "w:One,", "milo"), ("hop", "w:three:2", "milo")],
       words=[("w:back.", "COME BACK!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo_eve", 1300)),
     S("canopy_eve", W(AW, .9), "Say it with me. Babies stay close to Mama!", part=3, q=True, tag="say it: close", actors=APART, pcam=W(AWP, .94), cam2=W(AW, .84),
       fx=[("hop", "w:close", "baby"), ("hop", "w:Mama!", "coco")], words=[("w:Say", "SAY IT!", .2, .2, 1.1, "sun", (.5, .35), .9)]),
-    S("blossom", TWQ, "Quick check! Does a young spider monkey stay close to its mama? Yes, or no?", part=3, q=True, tag="question 3c", pause=3.2, actors=APART, pcam=TWPQ, pcam2=W(TWPQ, .98), cam2=W(TWQ, .96),
+    S("blossom", AQ, "Quick check! Does a young spider monkey stay close to its mama? Yes, or no?", part=3, q=True, tag="question 3c", pause=3.2, actors=APART, pcam=AQP, pcam2=W(AQP, .98), cam2=W(AQ, .96),
       fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("blossom", AW, "Yes! Close to Mama, always. You remembered!", part=3, tag="you remembered", actors=APART, pcam=AWP, cam2=W(AW, 1.06),
       fx=[("face", 0.02, "baby", "happy"), ("hop", "w:Yes!", "baby"), ("hop", "w:remembered!", "coco")], words=[("w:Yes!", "YES!", .78, .2, 1.3, "sun", (.5, .35), 1.0)]),
@@ -263,30 +267,37 @@ SHOTS = [
     S("paper_pink", (960, 600, 1800), "First the tummy, then the back, and always close to Mama. You found where a baby monkey rides!", part=4, trans="iris", tag="recap",
       pcam=(950, 720, 2100), cam2=(960, 610, 1900), actors=TWO_A, props=[DASH(), prop("h3", art2.heart, 940, 300, 1.1, p=(940, 280, .9))],
       fx=[HUG("w:tummy,", "m1"), BOB("w:back,", "m2"), PULSE("w:close", "#{p}h3", 1.2, 1)],
-      words=[("w:tummy,", "1", .18, .14, 1.1, "sun", (.25, .3), 1.0), ("w:back,", "2", .82, .14, 1.1, "sun", (.75, .3), 1.0), ("w:close", "3", .5, .12, 1.1, "sun", (.5, .25), 1.0)]),
+      words=[("w:tummy,", "1", .18, .14, 1.1, "sun", (.25, .3), 1.0), ("w:back,", "2", .82, .14, 1.1, "sun", (.75, .3), 1.0), ("w:close", "3", .5, .07, 1.1, "sun", (.5, .25), 1.0)]),
     S("zoo_eve", say="Hug yourself. Pat your back. And wiggle like a tail!", part=4, q=True, tag="all three moves", pause=1.6,
       fx=[("hop", "w:Hug", "milo"), ("hop", "w:Pat", "milo"), ("hop", "w:wiggle", "milo")],
       words=[("w:wiggle", "WIGGLE!", .82, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo_eve", 940)),
-    S("canopy_eve", W(TW, 1.04), "Thank you, Coco, little baby, and Mango! Have a happy day of climbing and swinging!", part=4, tag="goodbye Coco", actors=BACK, pcam=W(TWP, 1.04), cam2=W(TW, 1.1),
+    S("canopy_eve", W(TW, 1.04), "Thank you, Coco, little baby, and Mango! Have a happy day of climbing and swinging!", part=4, tag="goodbye Coco", actors=BACK, pcam=W(TWPK, 1.04), cam2=W(TW, 1.1),
       fx=[("hop", "w:Coco,", "coco"), BOB("w:baby,"), ("hop", "w:Mango!", "mango"), ("hop", "w:happy", "mango"), SWING("w:swinging!", "coco", 80, .8)],
       words=[("w:happy", "HAPPY DAY!", .5, .2, 1.0, "sun", (.5, .35), .85)]),
     S("zoo_eve", say=SUBSCRIBE_LINE, part=4, tag="goodbye: like and subscribe", fx=[("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo")],
       words=[("w:Thank", "THANK YOU!", .8, .16, .66, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
     *intro_shots(),      # the main intro again as the last shots (owner, Nov 20 4:50 PM: at the beginning and at the end of every new long video)
 ]
+MANGO_X = (520 - 110, 520 + 110, MY - 270)      # Mango's reach on the branch (x left, x right, head top)
+def _whole(c, portrait=False):
+    w = c[2] * 9 / 16 if portrait else c[2]; h = c[2] if portrait else c[2] * 9 / 16
+    return c[0] - w / 2 < MANGO_X[0] and c[0] + w / 2 > MANGO_X[1] and c[1] - h / 2 < MANGO_X[2]
+for _s in SHOTS:        # Mango only where she is whole in both pictures; otherwise she is not on the branch in that shot (stills r1: cut at the left edge)
+    if _s["place"] in ("canopy", "figtree", "blossom", "canopy_eve") and not _s.get("say_only") and _s["cam"] and "mango" not in _s["hide"]:
+        if not (_whole(_s["cam"]) and _whole(_s["cam2"] or _s["cam"]) and (_s["pcam"] is None or (_whole(_s["pcam"], True) and _whole(_s["pcam2"] or _s["pcam"], True)))): _s["hide"].append("mango")
 for _s in SHOTS:        # a picture board never drifts closer: it only pulls out a little (16:9 and 9:16)
     if _s["place"].startswith("paper") and _s["pcam"] and not _s["pcam2"]: _s["pcam2"] = W(_s["pcam"], 1.04)
     if _s["place"].startswith("paper") and not _s["cam2"]: _s["cam2"] = W(_s["cam"], 1.04)
 
 SHORTS = [
     {"id": "zc_ep26_short1", "title": "What Is on This Monkey's Tummy?", "band": ("WHAT IS ON", "HER TUMMY?"), "thumb_text": "HUG!", "part": 1,
-     "extra_first": [S("canopy", W(BC, 1.06), "What is on this monkey's tummy?", part=1, q=True, tag="hook: on her tummy?", pcam=W(BCP, 1.08), pcam2=W(BCP, 1.14), cam2=W(BC, 1.12),
+     "extra_first": [S("canopy", W(BC, 1.06), "What is on this monkey's tummy?", part=1, q=True, tag="hook: on her tummy?", hide=["mango"], pcam=W(BCP, 1.08), pcam2=W(BCP, 1.14), cam2=W(BC, 1.12),
                        fx=[BOB(0.3), HUG("w:monkey's")], words=[("w:this", "?", .8, .2, 1.8, "sun", (.78, .36), 1.5)])]},
     {"id": "zc_ep26_short2", "title": "Why Does a Baby Monkey Ride Piggyback?", "band": ("PIGGYBACK", "RIDE?"), "thumb_text": "HOLD ON!", "part": 2,
-     "extra_first": [S("blossom", W(KC, 1.06), "Why does a baby monkey ride piggyback?", part=2, q=True, tag="hook: piggyback?", actors=BACK, pcam=W(KCP, 1.06), pcam2=W(KCP, 1.12), cam2=W(KC, 1.12),
+     "extra_first": [S("blossom", W(KC, 1.06), "Why does a baby monkey ride piggyback?", part=2, q=True, tag="hook: piggyback?", hide=["mango"], actors=BACK, pcam=W(KCP, 1.06), pcam2=W(KCP, 1.12), cam2=W(KC, 1.12),
                        fx=[BOB(0.3), TAILW("w:baby")], words=[("w:baby", "?", .2, .2, 1.8, "sun", (.25, .36), 1.5)])]},
     {"id": "zc_ep26_short3", "title": "Does a Baby Monkey Stay Close to Mama?", "band": ("CLOSE TO", "MAMA?"), "thumb_text": "EXPLORE!", "part": 3,
-     "extra_first": [S("canopy_eve", W(AW, 1.02), "Does a baby monkey stay close to Mama?", part=3, q=True, tag="hook: close to Mama?", actors=APART, pcam=W(AWP, 1.1), pcam2=W(AWP, 1.16), cam2=W(AW, 1.08),
+     "extra_first": [S("canopy_eve", W(AW, 1.02), "Does a baby monkey stay close to Mama?", part=3, q=True, tag="hook: close to Mama?", hide=["mango"], actors=APART, pcam=W(AWP, 1.1), pcam2=W(AWP, 1.16), cam2=W(AW, 1.08),
                        fx=[("walk", 0.3, "baby", 120, 1.0), ("walk", "w:close", "baby", -120, 1.0)], words=[("w:stay", "?", .2, .2, 1.8, "sun", (.25, .36), 1.5)])]},
 ]
 

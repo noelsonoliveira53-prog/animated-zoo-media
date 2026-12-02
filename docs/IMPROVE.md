@@ -296,3 +296,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep24_short3.mp4)
 - 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep25_short1.mp4)
 - 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep25_short2.mp4)
+- 2026-12-02: Dec 2 daily run gate (why: review of cartoon/zc_ep25_short3.mp4)

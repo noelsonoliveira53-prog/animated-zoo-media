@@ -361,3 +361,4 @@
 | 2026-12-02 | cartoon/zc_ep24_short3.mp4 | cartoon_short_90 | PASS | - | - | Dec 2 daily run gate |
 | 2026-12-02 | cartoon/zc_ep25_short1.mp4 | cartoon_short_90 | PASS | - | - | Dec 2 daily run gate |
 | 2026-12-02 | cartoon/zc_ep25_short2.mp4 | cartoon_short_90 | PASS | - | - | Dec 2 daily run gate |
+| 2026-12-02 | cartoon/zc_ep25_short3.mp4 | cartoon_short_90 | PASS | - | - | Dec 2 daily run gate |

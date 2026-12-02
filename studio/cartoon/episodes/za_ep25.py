@@ -260,11 +260,11 @@ SHOTS = [
     S("stones_snow", (960, 700, 1300), RHYME, who="poppy", beat="solution", tag="the snowflake rhyme",
       hide=["milo"], actors=[PB(740, 900)], props=[ST(), FLAKE_ON_STONE()], fx=[("face", 0.02, "poppy", "happy"), ("nod", "w:slow,", "poppy"), ("nod", "w:stay,", "poppy"), TWINKLE("w:prettiest")],
       words=[("w:Snowflake,:1", "SNOWFLAKE, SNOWFLAKE!", .54, .1, .45, "pill"), ("w:six", "SIX LITTLE ARMS!", .54, .2, .45, "sun"), ("w:Cold", "COLD AND DARK!", .54, .3, .45, "pill")]),
-    S("stones_snow", WIDE, who="", sing=SING_PLAY, beat="song", tag="song: snowflake, snowflake", cam2=(1000, 560, 1760),
+    S("stones_snow", WIDE, who="", sing=SING_PLAY, beat="song", tag="song: snowflake, snowflake", cam2=(1060, 640, 1460),
       actors=[PB(740, 900), MF(1500, 540)], props=[ST(), FLAKE_ON_STONE()],
-      fx=[("face", 0.02, "poppy", "happy"), TWINKLE(TB(0), n=11), ("hop", TB(2), "milo"), ("hop", TB(6), "milo"), ("nod", TB(8), "poppy"), ("hop", TB(12), "milo"),
+      fx=[("face", 0.02, "poppy", "happy"), TWINKLE(TB(0), n=11), ("hop", TB(2), "milo"), ("fly", TB(4), "milo", 1260, 600, 1.6), ("walk", TB(5), "poppy", 120, 2.0), ("nod", TB(8), "poppy"), ("fly", TB(10), "milo", 1460, 520, 1.6), ("hop", TB(13), "milo"),
           ("word", TB(0), "SNOWFLAKE, SNOWFLAKE!", {"x": 900, "y": 180, "size": 60, "cls": "sun", "hold": 4.4})],
-      words=[(TB(8), "SIX LITTLE ARMS!", .5, .2, .62, "pill")]),
+      words=[(TB(8), "SIX LITTLE ARMS!", .56, .3, .62, "pill")]),
     # ------------------------------------------------------------ WARM ENDING: evening, thank-yous
     S("arctic_eve", WIDE, "The snow stops, and the sun goes down. Poppy and Milo look at the snowflake, on the cold, dark stone.", trans="iris", beat="ending", tag="evening on the shore",
       cam2=(960, 560, 1860), props=[ST(1060, 960, .8), FK(1060, 960 - 62 * .8 - 40, .55, False)],
@@ -290,8 +290,8 @@ SHOTS = [
       cam2=(960, 560, 1860), props=[ST(1060, 960, .8), FK(1060, 960 - 62 * .8 - 40, .55, False)], fx=[("face", 0.02, "poppy", "happy"), ("hop", "w:snowy", "milo"), ("nod", "w:See", "poppy")],
       words=[("w:snowy", "WHAT A DAY!", .5, .16, .62, "sun"), ("w:See", "SEE YOU SOON!", .5, .3, .5, "pill")]),
     # the goodbye asks to like and subscribe (owner, Nov 27 2026 7:29 PM): Milo alone, the last shot before the closing intro
-    S("arctic_eve", MCL("arctic_eve"), SUBSCRIBE_LINE, beat="ending", tag="goodbye: like and subscribe", hide=["poppy"],
-      fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo")],
+    S("arctic_eve", MCL("arctic_eve"), SUBSCRIBE_LINE, beat="ending", tag="goodbye: like and subscribe", hide=["poppy"], cam2=MCL("arctic_eve", 1150, 0, -120),
+      fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Thank", "milo"), ("fly", "w:like:1", "milo", 1400, 480, 1.4), ("hop", "w:subscribe,", "milo"), ("fly", "w:See", "milo", 1500, 520, 1.2), ("hop", "w:time!", "milo")],
       words=[("w:Thank", "THANK YOU!", .8, .18, .7, "sun")]),
     *intro_shots(),      # and again as the last shots: the video ends on the logo with the whole cast
 ]
@@ -303,6 +303,6 @@ for _s in SHOTS:                      # the snow falls (in the background, behin
 THUMBS = {
     "za_ep25": {"place": "arctic_snow", "cam": (1000, 620, 1300),
                 "actors": [("bear", 760, 960, .95, False, "")],
-                "props": [(A.bigflake, 760 + 346 * .95, 960 - 330 * .95, 1.0)],
-                "words": [("SO PRETTY!", 1340, 200, 120, "sun", -4)]},
+                "props": [(A.bigflake, 1290, 560, 1.4)],                       # just in front of her nose (nose tip at about 1110, 680)
+                "words": [("SO PRETTY!", 1150, 140, 130, "sun", -4)]},
 }

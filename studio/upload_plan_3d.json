@@ -4477,11 +4477,45 @@
   "date": "2026-12-06",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Poppy Catch a Snowflake?",
-  "note": "Claimed Dec 1 2026 7:30 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVKEWT4758jLWZ3p8j): Arctic week, Poppy the polar bear cub. Building."
+  "note": "Claimed and built Dec 1 2026 by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVKEWT4758jLWZ3p8j): Arctic week, Poppy the polar bear cub (Milo). Facts read at the source Dec 1 about 7:45 PM ET (NOAA SciJinks/NESDIS, UCAR Center for Science Education x2; quotes in the episode docstring); the premise's 'easiest to see on something cold and dark' was not taught as a fact (no page says why; the cold dark stone is the story). Plan check passing, listen.py --episode: no click, CLASH lines only the bed's known E over F, none in the tune shots; stills of every shot (end, middle, questions with both signs up, changed shots again); rendered in 4K twice (render 1 failed pace_check at the tune shot and the like-and-subscribe shot, fixed); AV1 4K 345.4 s (about 315 s own content + the main intro at both ends) with the like-and-subscribe goodbye; pace 0 stretches over 8 s, watermark and corner sheet, bookends, frames of the finished render looked at (middle and end of every shot, every answer reveal, the rhyme and both tune shots), listen.py on the file (measures, does not hear), thumbnail looked at full size and at 168x94, review.py PASS. New places: arctic_snow, field_snow, hilltop_snow, hillmid_snow, stones_snow. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep25.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it.",
+  "series": "Milo's Zoo Adventures",
+  "description": "Can Poppy catch a snowflake? The first snow of winter is falling, and Poppy the polar bear cub wants to catch just one snowflake and see its shape. But it melts on her tongue, it melts on her paw, and on the white snow she cannot see it at all... Then Poppy has her very own idea. A gentle Arctic adventure for ages 2-6 about thinking it through, with questions to answer, moves to copy, a snowflake to count and a little tune.\nKids see that a snowflake is made of ice, tiny ice crystals stuck together, that a snowflake has six sides, and that people catch snowflakes on black paper to look at them, holding the paper by its edges so warm hands do not melt them.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNOAA SciJinks (how do snowflakes form?); UCAR Center for Science Education (what are snowflakes?; catching snowflakes).\n\n#TheAnimatedZoo #Snowflakes #PolarBear #Snow #KidsCartoon #KidsLearning",
+  "tags": [
+   "snowflakes for kids",
+   "snowflake shape",
+   "snow for kids",
+   "polar bear cub",
+   "polar bear for kids",
+   "arctic animals for kids",
+   "winter for kids",
+   "first snow",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep25.jpg",
+  "thumb_text": "SO PRETTY!",
+  "seconds": 345.4,
+  "hashtags_topic": [
+   "#Snowflakes",
+   "#PolarBear",
+   "#Snow"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Snowflakes",
+   "#PolarBear",
+   "#Snow",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

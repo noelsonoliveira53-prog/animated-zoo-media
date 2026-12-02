@@ -560,10 +560,10 @@
  "plan": {
   "length": 345.4,
   "shots": 56,
-  "visual_changes": 456,
-  "mean_gap": 0.76,
-  "longest_gap": 5.16,
-  "longest_gap_at": 319.1,
+  "visual_changes": 461,
+  "mean_gap": 0.75,
+  "longest_gap": 4.51,
+  "longest_gap_at": 193.6,
   "over_6s": [],
   "places": [
    "arctic_snow",
@@ -2232,9 +2232,14 @@
    "milo hops"
   ],
   [
-   257.93,
+   256.68,
    "action",
-   "milo hops"
+   "milo flies"
+  ],
+  [
+   257.31,
+   "action",
+   "poppy walks"
   ],
   [
    259.18,
@@ -2247,7 +2252,12 @@
    "SIX LITTLE ARMS!"
   ],
   [
-   261.68,
+   260.43,
+   "action",
+   "milo flies"
+  ],
+  [
+   262.3,
    "action",
    "milo hops"
   ],
@@ -2527,7 +2537,22 @@
    "THANK YOU!"
   ],
   [
+   321.06,
+   "action",
+   "milo flies"
+  ],
+  [
    324.23,
+   "action",
+   "milo hops"
+  ],
+  [
+   327.77,
+   "action",
+   "milo flies"
+  ],
+  [
+   328.44,
    "action",
    "milo hops"
   ],

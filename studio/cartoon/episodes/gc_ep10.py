@@ -234,7 +234,7 @@ SHOTS = [
       fx=[ON("w:month!", "#{p}rw-lab", "ABOUT A MONTH"), PULSE("w:again.", "#{p}rw-back", 2, 1.05)]),
     S("gyard", YARD, "Here is a surprise. You can often see the Moon in the daytime, too!", part=3, trans="iris", tag="daytime moon", pcam=YARDP, props=[dmoon()], cam2=W(YARD, .94),
       fx=IDEA("w:surprise.") + [PULSE("w:daytime,", "#{p}dm-p2", 2, 1.06)], words=[("w:daytime,", "DAYTIME!", .4, .2, 1.0, "sun", (.5, .36), .85)]),
-    S("gyard", (1300, 420, 1100), "Does the Moon look bright, or faint and pale, in the blue sky?", part=3, q=True, tag="question 8", pause=3.2, pcam=(1150, 420, 1300), hide=["gizmo"], props=[dmoon()], cam2=(1300, 420, 1000),
+    S("gyard", (1350, 300, 1100), "Does the Moon look bright, or faint and pale, in the blue sky?", part=3, q=True, tag="question 8", pause=3.2, pcam=(1150, 420, 1300), hide=["gizmo"], props=[dmoon()], cam2=(1350, 300, 1000),
       fx=[("signs", "w:bright,", ["BRIGHT", "PALE"], 1, "wait:2.0")]),
     S("gyard", GCAM("gyard", 1500), "Faint and pale! It is often there in the day, if you look.", part=3, tag="pale", pcam=(760, 600, 1800), props=[dmoon()],
       fx=[PULSE("w:pale!", "#{p}dm-p2", 2, 1.06), HOP("w:look.")], words=[("w:pale!", "PALE!", .25, .2, 1.0, "sun", (.5, .36), .85)]),
@@ -280,7 +280,7 @@ SHORTS = [
     {"id": "gc_ep10_short2", "title": "What Is a New Moon? Gizmo Explains", "band": ("WHAT IS A", "NEW MOON?"), "thumb_text": "GROWING!", "part": 2,
      "extra_first": [S("paper_gz", MCLOSE, "What is a new Moon? Let's find out!", part=2, q=True, tag="hook: new moon", pcam=MCLOSEP, who="gizmo", pcam2=W(MCLOSEP, .92),
                        cam2=W(MCLOSE, .9), props=[b_moon(0)], fx=[PULSE(0.3, "#{p}bm-ms-base", 2, 1.05)], words=[(0.4, "?", .2, .2, 1.8, "sun", (.5, .36), 1.2)])]},
-    {"id": "gc_ep10_short3", "title": "How Long Is a Moon Cycle? Gizmo Explains", "band": ("MOON CYCLE:", "HOW LONG?"), "thumb_text": "A MONTH!", "part": 3,
+    {"id": "gc_ep10_short3", "title": "How Long Is a Moon Cycle? Gizmo Explains", "band": ("MOON CYCLE:", "HOW LONG?"), "thumb_text": "MONTHLY!", "part": 3,
      "extra_first": [S("paper_gz", BOARD, "How long is a Moon cycle? Let's count!", part=3, q=True, tag="hook: how long", pcam=PBOARD, who="gizmo", pcam2=W(PBOARD, 1.04),
                        cam2=W(BOARD, .96), props=[b_row()], fx=[HL(0.2, "#{p}rw", 0, 7, .25)], words=[(0.4, "?", .5, .16, 1.8, "sun", (.5, .36), 1.2)])]},
 ]
@@ -293,15 +293,15 @@ for _sp in SHORTS:
 # thumbnails (thumb.py): the example in the picture, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "gc_ep10": {"place": "gnight", "cam": (1000, 560, 1300), "actors": [("gizmo", NX, NY, NS)],
-                "props": [(A.ms(1), 1260, 400, 1.3)],
+                "props": [(A.ms(1), 1260, 470, 1.25)],
                 "words": [("SO THIN!", 1300, 860, 170, "sun")]},
     "gc_ep10_short1": {"place": "paper_gz", "cam": (960, 640, 1300), "actors": [],
-                       "props": [(A.sunmoon, 960, 640, .95)],
+                       "props": [(A.sunmoon, 990, 600, .6)],
                        "words": [("SUNLIGHT!", 540, 1620, 190, "sun")]},
     "gc_ep10_short2": {"place": "paper_gz", "cam": (960, 640, 1300), "actors": [],
                        "props": [(A.ms(1), 960, 520, 1.6)],
                        "words": [("GROWING!", 540, 1620, 200, "sun")]},
     "gc_ep10_short3": {"place": "paper_gz", "cam": (960, 600, 1300), "actors": [],
-                       "props": [(A.moonrow, 960, 600, 1.0)],
-                       "words": [("A MONTH!", 540, 1620, 220, "sun")]},
+                       "props": [(A.moonrow, 960, 600, .55)],
+                       "words": [("MONTHLY!", 540, 1620, 200, "sun")]},
 }

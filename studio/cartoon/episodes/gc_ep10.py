@@ -192,7 +192,7 @@ SHOTS = [
       fx=[PULSE("w:cannot", "#{p}bm-ms-base", 2, 1.04)], words=[("w:new:1", "NEW MOON!", .5, .16, .95, "sun", (.5, .36), .8)]),
     S("paper_gz", MCLOSE, "Then, a thin sliver of light shows. It is called a crescent!", part=2, tag="crescent", pcam=MCLOSEP, cam2=W(MCLOSE, .9), pcam2=W(MCLOSEP, .92), props=[b_moon(0)],
       fx=PH("w:sliver", "#{p}bm-ms", 0, 1, .8, "a thin crescent appears"), words=[("w:crescent!", "CRESCENT!", .5, .16, .95, "sun", (.5, .36), .8)]),
-    S("paper_gz", W(BOARD, .92), "Next, we see half of its face lit up. A half Moon!", part=2, tag="half moon", pcam=PBOARD, cam2=W(BOARD, .84), props=[b_moon(1)],
+    S("paper_gz", W(BOARD, .92), "Next, we see half of its face lit up. A half Moon!", part=2, tag="half moon", pcam=(960, 700, 1200), pcam2=(960, 700, 1120), cam2=W(BOARD, .84), props=[b_moon(1)],     # 9:16 push-in: Short 2 render 1 had 8.8 s with no change here (pace_check)
       fx=PH("w:half:1", "#{p}bm-ms", 1, 2, .8, "the Moon is half lit"), words=[("w:Moon!", "HALF MOON!", .5, .16, .95, "sun", (.5, .36), .8)]),
     S("paper_gz", QCAM, "Look, crescent, then half. Is the lit part getting bigger, or smaller?", part=2, q=True, tag="question 5", pause=3.2, pcam=PBOARD, cam2=(960, 560, 1600), props=[b_moon(1)],
       fx=PH("w:crescent,", "#{p}bm-ms", 1, 1, .1, "") + PH("w:half.", "#{p}bm-ms", 1, 2, .6, "crescent, then half") + [("signs", "w:bigger,", ["BIGGER", "SMALLER"], 0, "wait:2.0")]),

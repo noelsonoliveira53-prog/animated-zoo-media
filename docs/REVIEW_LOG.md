@@ -362,3 +362,7 @@
 | 2026-12-02 | cartoon/zc_ep25_short1.mp4 | cartoon_short_90 | PASS | - | - | Dec 2 daily run gate |
 | 2026-12-02 | cartoon/zc_ep25_short2.mp4 | cartoon_short_90 | PASS | - | - | Dec 2 daily run gate |
 | 2026-12-02 | cartoon/zc_ep25_short3.mp4 | cartoon_short_90 | PASS | - | - | Dec 2 daily run gate |
+| 2026-12-03 | cartoon/gc_ep10.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-03 | cartoon/gc_ep10_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-03 | cartoon/gc_ep10_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-03 | cartoon/gc_ep10_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

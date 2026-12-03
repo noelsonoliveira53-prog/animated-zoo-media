@@ -1,0 +1,1790 @@
+{
+ "id": "zc_ep28_short2",
+ "total": 88.92137500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 88.9,
+  "shots": 17,
+  "visual_changes": 100,
+  "mean_gap": 0.89,
+  "longest_gap": 4.16,
+  "longest_gap_at": 47.7,
+  "over_6s": [],
+  "places": [
+   "hogswim",
+   "hogpond",
+   "climblog",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 11,
+  "longest_without_question": 22.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.23,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "165/165",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 27.3,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "in the little pond hook: how does it get out?"
+  ],
+  [
+   0.2,
+   "action",
+   "the legs paddle"
+  ],
+  [
+   1.82,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new shot",
+   "in the little pond secret 2"
+  ],
+  [
+   3.19,
+   "action",
+   "the legs paddle"
+  ],
+  [
+   4.08,
+   "word",
+   "2"
+  ],
+  [
+   5.76,
+   "action",
+   "hazel swims forward"
+  ],
+  [
+   6.37,
+   "word",
+   "OUT?"
+  ],
+  [
+   7.5,
+   "new shot",
+   "in the little pond question 2a"
+  ],
+  [
+   9.15,
+   "action",
+   "hazel bobs in the water"
+  ],
+  [
+   10.23,
+   "sign",
+   "STONES"
+  ],
+  [
+   10.58,
+   "sign",
+   "JUMP"
+  ],
+  [
+   12.51,
+   "thinking dot",
+   "1"
+  ],
+  [
+   13.18,
+   "thinking dot",
+   "2"
+  ],
+  [
+   13.86,
+   "thinking dot",
+   "3"
+  ],
+  [
+   14.34,
+   "answer",
+   "STONES"
+  ],
+  [
+   15.62,
+   "new place",
+   "the little pond in the night forest climbs out on the stones"
+  ],
+  [
+   16.02,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   17.16,
+   "word",
+   "CLIMB!"
+  ],
+  [
+   19.18,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   19.18,
+   "action",
+   "she reaches the top of the bank"
+  ],
+  [
+   20.62,
+   "new shot",
+   "the little pond in the night forest a gentle slope"
+  ],
+  [
+   21.78,
+   "action",
+   "an arrow points at the stones"
+  ],
+  [
+   22.29,
+   "word",
+   "SLOPE!"
+  ],
+  [
+   22.78,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   25.0,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   26.25,
+   "new shot",
+   "the little pond in the night forest out on the bank"
+  ],
+  [
+   26.32,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   26.32,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   26.83,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   28.88,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   28.88,
+   "action",
+   "she is out on the bank"
+  ],
+  [
+   28.88,
+   "word",
+   "OUT!"
+  ],
+  [
+   29.69,
+   "new place",
+   "the clearing with the slanting log question 2b"
+  ],
+  [
+   31.37,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   32.4,
+   "sign",
+   "YES"
+  ],
+  [
+   32.75,
+   "sign",
+   "NO"
+  ],
+  [
+   33.91,
+   "thinking dot",
+   "1"
+  ],
+  [
+   34.58,
+   "thinking dot",
+   "2"
+  ],
+  [
+   35.26,
+   "thinking dot",
+   "3"
+  ],
+  [
+   35.74,
+   "answer",
+   "YES"
+  ],
+  [
+   36.88,
+   "new shot",
+   "the clearing with the slanting log climbs the log"
+  ],
+  [
+   36.92,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   38.55,
+   "word",
+   "CLIMB!"
+  ],
+  [
+   39.68,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   40.47,
+   "word",
+   "UP!"
+  ],
+  [
+   41.56,
+   "new shot",
+   "the clearing with the slanting log count the steps"
+  ],
+  [
+   43.56,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   43.56,
+   "word",
+   "1"
+  ],
+  [
+   43.88,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   43.88,
+   "word",
+   "2"
+  ],
+  [
+   44.14,
+   "action",
+   "hazel steps along"
+  ],
+  [
+   44.14,
+   "word",
+   "3"
+  ],
+  [
+   45.0,
+   "new place",
+   "the zoo gate climb in place"
+  ],
+  [
+   45.22,
+   "action",
+   "milo hops"
+  ],
+  [
+   47.72,
+   "action",
+   "milo hops"
+  ],
+  [
+   47.72,
+   "action",
+   "milo hops"
+  ],
+  [
+   47.72,
+   "word",
+   "UP!"
+  ],
+  [
+   51.88,
+   "new place",
+   "the picture board question 2c"
+  ],
+  [
+   53.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   55.38,
+   "sign",
+   "HAND"
+  ],
+  [
+   55.73,
+   "sign",
+   "STAR"
+  ],
+  [
+   57.31,
+   "thinking dot",
+   "1"
+  ],
+  [
+   57.98,
+   "thinking dot",
+   "2"
+  ],
+  [
+   58.66,
+   "thinking dot",
+   "3"
+  ],
+  [
+   59.14,
+   "answer",
+   "HAND"
+  ],
+  [
+   60.31,
+   "new shot",
+   "the picture board board: handprint"
+  ],
+  [
+   61.14,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   61.14,
+   "word",
+   "HAND!"
+  ],
+  [
+   64.27,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   65.31,
+   "new shot",
+   "the picture board count the toes"
+  ],
+  [
+   67.3,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   67.3,
+   "word",
+   "1"
+  ],
+  [
+   67.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   67.62,
+   "word",
+   "2"
+  ],
+  [
+   67.89,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   67.89,
+   "word",
+   "3"
+  ],
+  [
+   68.14,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   68.14,
+   "word",
+   "4"
+  ],
+  [
+   68.45,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   68.45,
+   "word",
+   "5"
+  ],
+  [
+   69.38,
+   "new place",
+   "the zoo at sunset wiggle five fingers"
+  ],
+  [
+   69.62,
+   "action",
+   "milo hops"
+  ],
+  [
+   71.19,
+   "action",
+   "milo hops"
+  ],
+  [
+   71.65,
+   "word",
+   "5!"
+  ],
+  [
+   74.31,
+   "action",
+   "milo hops"
+  ],
+  [
+   75.94,
+   "new place",
+   "the clearing with the slanting log say it: climb"
+  ],
+  [
+   76.14,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   76.14,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   79.06,
+   "new place",
+   "the picture board question 2d"
+  ],
+  [
+   80.38,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   81.87,
+   "sign",
+   "FIVE"
+  ],
+  [
+   82.22,
+   "sign",
+   "TWO"
+  ],
+  [
+   83.56,
+   "thinking dot",
+   "1"
+  ],
+  [
+   84.23,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.9,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.39,
+   "answer",
+   "FIVE"
+  ],
+  [
+   86.56,
+   "new shot",
+   "the picture board super"
+  ],
+  [
+   86.84,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   87.45,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "hogswim",
+   "say": "How does a hedgehog get out of a pond?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.219291666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.23
+    ],
+    [
+     "does",
+     0.23,
+     0.38
+    ],
+    [
+     "a",
+     0.38,
+     0.41
+    ],
+    [
+     "hedgehog",
+     0.41,
+     1.22
+    ],
+    [
+     "get",
+     1.22,
+     1.4
+    ],
+    [
+     "out",
+     1.4,
+     1.48
+    ],
+    [
+     "of",
+     1.48,
+     1.57
+    ],
+    [
+     "a",
+     1.57,
+     1.61
+    ],
+    [
+     "pond?",
+     1.61,
+     2.219
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how does it get out?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hogswim",
+   "say": "Secret number two! Now Hazel wants to get out of the pond.",
+   "t0": 3.125,
+   "t1": 7.5,
+   "v0": 3.179291666666667,
+   "dur": 4.046625,
+   "words": [
+    [
+     "Secret",
+     0.01,
+     0.58
+    ],
+    [
+     "number",
+     0.58,
+     0.9
+    ],
+    [
+     "two!",
+     0.9,
+     1.43
+    ],
+    [
+     "Now",
+     1.83,
+     2.14
+    ],
+    [
+     "Hazel",
+     2.14,
+     2.58
+    ],
+    [
+     "wants",
+     2.58,
+     2.91
+    ],
+    [
+     "to",
+     2.91,
+     2.99
+    ],
+    [
+     "get",
+     2.99,
+     3.19
+    ],
+    [
+     "out",
+     3.19,
+     3.3
+    ],
+    [
+     "of",
+     3.3,
+     3.37
+    ],
+    [
+     "the",
+     3.37,
+     3.45
+    ],
+    [
+     "pond.",
+     3.45,
+     4.047
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hogswim",
+   "say": "Hmm. How does Hazel get out? Up the stones, or a big jump?",
+   "t0": 7.5,
+   "t1": 15.625,
+   "v0": 7.765916666666667,
+   "dur": 4.25875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "How",
+     0.37,
+     0.61
+    ],
+    [
+     "does",
+     0.61,
+     0.78
+    ],
+    [
+     "Hazel",
+     0.78,
+     1.19
+    ],
+    [
+     "get",
+     1.19,
+     1.38
+    ],
+    [
+     "out?",
+     1.38,
+     1.75
+    ],
+    [
+     "Up",
+     2.19,
+     2.37
+    ],
+    [
+     "the",
+     2.37,
+     2.46
+    ],
+    [
+     "stones,",
+     2.46,
+     3.21
+    ],
+    [
+     "or",
+     3.21,
+     3.37
+    ],
+    [
+     "a",
+     3.37,
+     3.41
+    ],
+    [
+     "big",
+     3.41,
+     3.77
+    ],
+    [
+     "jump?",
+     3.77,
+     4.259
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hogpond",
+   "say": "Up the stones! She climbs out, step by step. Climb, climb!",
+   "t0": 15.625,
+   "t1": 20.625,
+   "v0": 15.764666666666665,
+   "dur": 4.51325,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.26
+    ],
+    [
+     "stones!",
+     0.26,
+     1.07
+    ],
+    [
+     "She",
+     1.22,
+     1.4
+    ],
+    [
+     "climbs",
+     1.4,
+     1.8
+    ],
+    [
+     "out,",
+     1.8,
+     2.03
+    ],
+    [
+     "step",
+     2.03,
+     2.31
+    ],
+    [
+     "by",
+     2.31,
+     2.54
+    ],
+    [
+     "step.",
+     2.54,
+     3.04
+    ],
+    [
+     "Climb,",
+     3.42,
+     3.91
+    ],
+    [
+     "climb!",
+     3.91,
+     4.51
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "climbs out on the stones",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hogpond",
+   "say": "A pond needs a gentle slope of stones, so hedgehogs can climb out.",
+   "t0": 20.625,
+   "t1": 26.25,
+   "v0": 20.81791666666667,
+   "dur": 4.9504166666666665,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "pond",
+     0.07,
+     0.62
+    ],
+    [
+     "needs",
+     0.62,
+     0.91
+    ],
+    [
+     "a",
+     0.91,
+     0.96
+    ],
+    [
+     "gentle",
+     0.96,
+     1.47
+    ],
+    [
+     "slope",
+     1.47,
+     1.87
+    ],
+    [
+     "of",
+     1.87,
+     1.96
+    ],
+    [
+     "stones,",
+     1.96,
+     2.71
+    ],
+    [
+     "so",
+     3.03,
+     3.21
+    ],
+    [
+     "hedgehogs",
+     3.21,
+     3.98
+    ],
+    [
+     "can",
+     3.98,
+     4.18
+    ],
+    [
+     "climb",
+     4.18,
+     4.6
+    ],
+    [
+     "out.",
+     4.6,
+     4.95
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a gentle slope",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hogpond",
+   "say": "Stone, by stone, by stone. She is out!",
+   "t0": 26.25,
+   "t1": 29.6875,
+   "v0": 26.308333333333337,
+   "dur": 3.0407083333333333,
+   "words": [
+    [
+     "Stone,",
+     0.01,
+     0.52
+    ],
+    [
+     "by",
+     0.52,
+     0.67
+    ],
+    [
+     "stone,",
+     0.67,
+     1.11
+    ],
+    [
+     "by",
+     1.11,
+     1.32
+    ],
+    [
+     "stone.",
+     1.32,
+     1.93
+    ],
+    [
+     "She",
+     2.25,
+     2.45
+    ],
+    [
+     "is",
+     2.45,
+     2.57
+    ],
+    [
+     "out!",
+     2.57,
+     3.04
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "out on the bank",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "climblog",
+   "say": "Hmm. Is a hedgehog a good climber? Yes, or no?",
+   "t0": 29.6875,
+   "t1": 36.875,
+   "v0": 29.889041666666675,
+   "dur": 3.532875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.53
+    ],
+    [
+     "Is",
+     0.53,
+     0.67
+    ],
+    [
+     "a",
+     0.67,
+     0.7
+    ],
+    [
+     "hedgehog",
+     0.7,
+     1.27
+    ],
+    [
+     "a",
+     1.27,
+     1.31
+    ],
+    [
+     "good",
+     1.31,
+     1.48
+    ],
+    [
+     "climber?",
+     1.48,
+     2.12
+    ],
+    [
+     "Yes,",
+     2.51,
+     2.96
+    ],
+    [
+     "or",
+     2.96,
+     3.12
+    ],
+    [
+     "no?",
+     3.12,
+     3.53
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "climblog",
+   "say": "Yes! Hedgehogs are good climbers. Up the log she goes!",
+   "t0": 36.875,
+   "t1": 41.5625,
+   "v0": 37.16191666666668,
+   "dur": 3.901291666666667,
+   "words": [
+    [
+     "Yes!",
+     0.02,
+     0.51
+    ],
+    [
+     "Hedgehogs",
+     0.51,
+     1.14
+    ],
+    [
+     "are",
+     1.14,
+     1.2
+    ],
+    [
+     "good",
+     1.2,
+     1.39
+    ],
+    [
+     "climbers.",
+     1.39,
+     2.15
+    ],
+    [
+     "Up",
+     2.52,
+     2.69
+    ],
+    [
+     "the",
+     2.69,
+     2.79
+    ],
+    [
+     "log",
+     2.79,
+     3.15
+    ],
+    [
+     "she",
+     3.15,
+     3.31
+    ],
+    [
+     "goes!",
+     3.31,
+     3.9
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "climbs the log",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "climblog",
+   "say": "Let's count Hazel's steps! One, two, three!",
+   "t0": 41.5625,
+   "t1": 45.0,
+   "v0": 41.60320833333334,
+   "dur": 3.0753333333333335,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.35
+    ],
+    [
+     "count",
+     0.35,
+     0.64
+    ],
+    [
+     "Hazel's",
+     0.64,
+     1.16
+    ],
+    [
+     "steps!",
+     1.16,
+     1.66
+    ],
+    [
+     "One,",
+     1.96,
+     2.28
+    ],
+    [
+     "two,",
+     2.28,
+     2.54
+    ],
+    [
+     "three!",
+     2.54,
+     3.07
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the steps",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Climb in place, like Hazel. Reach up, and up, and up!",
+   "t0": 45.0,
+   "t1": 51.875,
+   "v0": 45.218541666666674,
+   "dur": 3.6020833333333333,
+   "words": [
+    [
+     "Climb",
+     0.0,
+     0.37
+    ],
+    [
+     "in",
+     0.37,
+     0.5
+    ],
+    [
+     "place,",
+     0.5,
+     0.96
+    ],
+    [
+     "like",
+     0.96,
+     1.15
+    ],
+    [
+     "Hazel.",
+     1.15,
+     1.76
+    ],
+    [
+     "Reach",
+     2.21,
+     2.5
+    ],
+    [
+     "up,",
+     2.5,
+     2.71
+    ],
+    [
+     "and",
+     2.71,
+     2.84
+    ],
+    [
+     "up,",
+     2.84,
+     3.08
+    ],
+    [
+     "and",
+     3.08,
+     3.25
+    ],
+    [
+     "up!",
+     3.25,
+     3.6
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "climb in place",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Hazel's front footprint looks like a tiny... hand, or a star?",
+   "t0": 51.875,
+   "t1": 60.3125,
+   "v0": 52.160625,
+   "dur": 4.6634166666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "Hazel's",
+     0.46,
+     1.01
+    ],
+    [
+     "front",
+     1.01,
+     1.25
+    ],
+    [
+     "footprint",
+     1.25,
+     1.73
+    ],
+    [
+     "looks",
+     1.73,
+     1.97
+    ],
+    [
+     "like",
+     1.97,
+     2.11
+    ],
+    [
+     "a",
+     2.11,
+     2.16
+    ],
+    [
+     "tiny...",
+     2.16,
+     2.85
+    ],
+    [
+     "hand,",
+     3.22,
+     3.8
+    ],
+    [
+     "or",
+     3.8,
+     4.01
+    ],
+    [
+     "a",
+     4.01,
+     4.04
+    ],
+    [
+     "star?",
+     4.04,
+     4.66
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "A tiny hand! Her front feet leave prints like tiny handprints.",
+   "t0": 60.3125,
+   "t1": 65.3125,
+   "v0": 60.564041666666675,
+   "dur": 4.552458333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.12
+    ],
+    [
+     "tiny",
+     0.12,
+     0.58
+    ],
+    [
+     "hand!",
+     0.58,
+     1.15
+    ],
+    [
+     "Her",
+     1.54,
+     1.64
+    ],
+    [
+     "front",
+     1.64,
+     1.95
+    ],
+    [
+     "feet",
+     1.95,
+     2.25
+    ],
+    [
+     "leave",
+     2.25,
+     2.54
+    ],
+    [
+     "prints",
+     2.54,
+     3.01
+    ],
+    [
+     "like",
+     3.01,
+     3.24
+    ],
+    [
+     "tiny",
+     3.24,
+     3.71
+    ],
+    [
+     "handprints.",
+     3.71,
+     4.55
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: handprint",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Let's count her toes! One, two, three, four, five!",
+   "t0": 65.3125,
+   "t1": 69.375,
+   "v0": 65.65650000000001,
+   "dur": 3.41675,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.32
+    ],
+    [
+     "count",
+     0.32,
+     0.59
+    ],
+    [
+     "her",
+     0.59,
+     0.69
+    ],
+    [
+     "toes!",
+     0.69,
+     1.35
+    ],
+    [
+     "One,",
+     1.64,
+     1.96
+    ],
+    [
+     "two,",
+     1.96,
+     2.23
+    ],
+    [
+     "three,",
+     2.23,
+     2.48
+    ],
+    [
+     "four,",
+     2.48,
+     2.79
+    ],
+    [
+     "five!",
+     2.79,
+     3.417
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the toes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Hold up your hand, and wiggle your five fingers!",
+   "t0": 69.375,
+   "t1": 75.9375,
+   "v0": 69.61325000000001,
+   "dur": 3.1769583333333333,
+   "words": [
+    [
+     "Hold",
+     0.01,
+     0.36
+    ],
+    [
+     "up",
+     0.36,
+     0.49
+    ],
+    [
+     "your",
+     0.49,
+     0.59
+    ],
+    [
+     "hand,",
+     0.59,
+     1.14
+    ],
+    [
+     "and",
+     1.4,
+     1.58
+    ],
+    [
+     "wiggle",
+     1.58,
+     1.9
+    ],
+    [
+     "your",
+     1.9,
+     2.04
+    ],
+    [
+     "five",
+     2.04,
+     2.45
+    ],
+    [
+     "fingers!",
+     2.45,
+     3.177
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "wiggle five fingers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "climblog",
+   "say": "Say it with me. Hedgehogs can climb!",
+   "t0": 75.9375,
+   "t1": 79.0625,
+   "v0": 76.13020833333334,
+   "dur": 2.732375,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.9
+    ],
+    [
+     "Hedgehogs",
+     1.18,
+     1.89
+    ],
+    [
+     "can",
+     1.89,
+     2.09
+    ],
+    [
+     "climb!",
+     2.09,
+     2.73
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: climb",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Quick check! How many toes on each foot? Five, or two?",
+   "t0": 79.0625,
+   "t1": 86.5625,
+   "v0": 79.40258333333335,
+   "dur": 3.6667083333333332,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.6
+    ],
+    [
+     "How",
+     0.6,
+     0.76
+    ],
+    [
+     "many",
+     0.76,
+     0.98
+    ],
+    [
+     "toes",
+     0.98,
+     1.43
+    ],
+    [
+     "on",
+     1.43,
+     1.53
+    ],
+    [
+     "each",
+     1.53,
+     1.71
+    ],
+    [
+     "foot?",
+     1.71,
+     2.15
+    ],
+    [
+     "Five,",
+     2.47,
+     3.03
+    ],
+    [
+     "or",
+     3.03,
+     3.16
+    ],
+    [
+     "two?",
+     3.16,
+     3.667
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Five! Super!",
+   "t0": 86.5625,
+   "t1": 88.52137500000003,
+   "v0": 86.8092916666667,
+   "dur": 1.2920833333333333,
+   "words": [
+    [
+     "Five!",
+     0.03,
+     0.64
+    ],
+    [
+     "Super!",
+     0.64,
+     1.29
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

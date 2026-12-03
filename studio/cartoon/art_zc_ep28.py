@@ -82,7 +82,7 @@ def bg_hogpond(p):
     mid = ('<path d="M-500 760 C200 700 700 730 1200 712 S2000 706 2420 744 L2420 820 L-500 820Z" fill="#3f6f86"/>'
            + A17._bush(160, 790, .7, ("#2f6a5a", "#3a7f6a", "#479277")) + A17._fern(1880, 800, .9, "#3f8f7a"))
     earth = (f'<path d="M-500 {BANK} L{POND_L} {BANK} C{POND_L + 40} {BANK + 120} {POND_L + 30} {POND_B - 60} {POND_L + 60} {POND_B} '
-             f'L{RAMP0[0]} {RAMP0[1]} L{RAMP1[0]} {RAMP1[1]} L2420 {BANK} L2420 1700 L-500 1700Z" fill="#5a4a5e"/>'
+             f'L{RAMP0[0]} {RAMP0[1]} L{RAMP1[0]} {RAMP1[1]} L2420 {BANK} L2420 2600 L-500 2600Z" fill="#5a4a5e"/>'
              f'<path d="M-500 {BANK} L{POND_L} {BANK} L{POND_L} {BANK + 34} L-500 {BANK + 34}Z M{RAMP1[0]} {BANK} L2420 {BANK} L2420 {BANK + 34} L{RAMP1[0] - 40} {BANK + 34}Z" fill="#548a8a"/>'
              f'<path d="M-500 {BANK} L{POND_L} {BANK} M{RAMP1[0]} {BANK} L2420 {BANK}" stroke="#6aa59a" stroke-width="16" stroke-linecap="round"/>')
     ramp = _pebbles(7, RAMP0[0] + 10, RAMP0[1] - 18, RAMP1[0] - 10, RAMP1[1] - 18, 40)

@@ -117,7 +117,7 @@ HB = C("leafwood", "hazel", "all", 1300, 160, -60); HBP = WV("leafwood", ["hazel
 LG = (900, 720, 1300); LGP = (900, 700, 2100)                # Hazel's legs and the ruler
 PRINT = lambda: prop("fp", A.frontprint, 960, 640, 1.0, p=(960, 760, .8))
 FPC = (960, 560, 1500); FPCP = (960, 640, 1750)
-SKY = lambda: [prop("sd", lambda q: A17.skycard(q, False), 620, 560, 1.2, p=(960, 670, .9)), prop("sn", lambda q: A17.skycard(q, True), 1300, 560, 1.2, p=(960, 1010, .9))]
+SKY = lambda: [prop("sd", lambda q: A17.skycard(q, False), 620, 560, 1.2, p=(960, 600, .85)), prop("sn", lambda q: A17.skycard(q, True), 1300, 560, 1.2, p=(960, 920, .85))]
 SKC = (960, 560, 1500); SKCP = (960, 700, 1750)
 PATH = lambda: prop("np", A.nightpath, 960, 560, .88, p=(960, 780, .62))
 NPC = (960, 560, 1800); NPCP = (960, 700, 1750)
@@ -239,10 +239,10 @@ SHOTS = [
       move={"hazel": (L1[0], L1[1], 1.0)},
       fx=[TILT(-A.LOG_DEG), STEP("w:Up", L3[0], L3[1], 2.4), BOUNCE("w:Up", 2.4), ("face", 0.05, "hazel", "happy")],
       words=[("w:climbers.", "CLIMB!", .2, .16, 1.0, "sun", (.55, .28), .9), ("w:goes!", "UP!", .82, .16, 1.0, "sun", (.95, .27), .9)]),
-    S("climblog", W(LC, .94), "Let's count Hazel's steps! One, two, three!", part=2, q=True, tag="count the steps", pcam=(860, 700, 1850), pcam2=(1080, 620, 1900), cam2=W(LC, .9),
+    S("climblog", W(LC, .94), "Let's count Hazel's steps! One, two, three!", part=2, q=True, tag="count the steps", pcam=(950, 640, 2200), pcam2=(950, 640, 2260), cam2=W(LC, .9),
       move={"hazel": (L1[0], L1[1], 1.0)},
       fx=[TILT(-A.LOG_DEG), STEP("w:One,", *A.LOG_TOP(330), .5), STEP("w:two,", *A.LOG_TOP(510), .5), STEP("w:three!", L3[0], L3[1], .5)],
-      words=[("w:One,", "1", .27, .1, 1.0, "sun", (.4, .62), .9), ("w:two,", "2", .37, .1, 1.0, "sun", (.55, .62), .9), ("w:three!", "3", .47, .1, 1.0, "sun", (.7, .62), .9)]),
+      words=[("w:One,", "1", .27, .1, 1.0, "sun", (.45, .62), .9), ("w:two,", "2", .37, .1, 1.0, "sun", (.55, .62), .9), ("w:three!", "3", .47, .1, 1.0, "sun", (.65, .62), .9)]),
     S("zoo", say="Climb in place, like Hazel. Reach up, and up, and up!", part=2, q=True, tag="climb in place", pause=2.8,
       fx=[("hop", "w:Climb", "milo"), ("hop", "w:up,:1", "milo"), ("hop", "w:up!", "milo")],
       words=[("w:up,:1", "UP!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo", 1300)),
@@ -364,8 +364,8 @@ SHORTS = [
 THUMBS = {
     "zc_ep28": {"place": "hogswim", "cam": (1040, 840, 900), "actors": [("hog_swim", 1000, WY + 55, 1.0, False, "")], "props": [(A.pond_glass, 0, 0, 1.0)],
                 "words": [("SPLISH!", 560, 960, 170, "sun")]},
-    "zc_ep28_short1": {"place": "hogswim", "cam": (1040, 860, 800), "actors": [("hog_swim", 1000, WY + 55, 1.0, False, "")], "props": [(A.pond_glass, 0, 0, 1.0)],
+    "zc_ep28_short1": {"place": "hogswim", "cam": (1030, 820, 1350), "actors": [("hog_swim", 1000, WY + 55, 1.0, False, "")], "props": [(A.pond_glass, 0, 0, 1.0)],
                        "words": [("SPLASH!", 540, 1620, 190, "sun")]},
-    "zc_ep28_short2": {"place": "hogpond", "cam": (1600, 760, 1000), "actors": [("hedgehog", 1840, A.BANK, 1.0, False, "")], "words": [("STEP UP!", 540, 1620, 190, "sun")]},
-    "zc_ep28_short3": {"place": "paper_blue", "cam": (960, 560, 1600), "props": [(A.nightpath, 960, 560, 1.0)], "words": [("LONG WAY!", 540, 1620, 200, "sun")]},
+    "zc_ep28_short2": {"place": "hogpond", "cam": (1680, 760, 1500), "actors": [("hedgehog", 1760, A.BANK, 1.0, False, "")], "words": [("STEP UP!", 540, 1620, 190, "sun")]},
+    "zc_ep28_short3": {"place": "leafwood", "cam": (640, 760, 1350), "actors": [("hedgehog", 640, 950, 1.0, False, "")], "words": [("LONG WAY!", 540, 1620, 200, "sun")]},
 }

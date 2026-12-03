@@ -124,8 +124,8 @@ def moonrow(pid, r=62, gap=150):
     ms_ = "".join(f'<g id="{pid}-m{k}" transform="translate({x0 + k * gap:.0f} 0)">{moonface(f"{pid}-r{k}", k, r, True)}</g>' for k in range(8))
     back = (f'<g id="{pid}-back"><path d="M{x0 + 7 * gap:.0f} {r + 30} C{x0 + 7 * gap:.0f} {r + 130} {x0:.0f} {r + 130} {x0:.0f} {r + 40}" stroke="{ACC}" stroke-width="10" fill="none" stroke-linecap="round"/>'
             f'<path d="M{x0 - 26:.0f} {r + 70} L{x0:.0f} {r + 26} L{x0 + 26:.0f} {r + 70}Z" fill="{ACC}"/></g>')
-    lab = (f'<g id="{pid}-lab" opacity="0"><rect x="-300" y="{r + 150}" width="600" height="96" rx="40" fill="{SUN}" stroke="{NAVY}" stroke-width="8"/>'
-           f'<text x="0" y="{r + 218}" text-anchor="middle" font-family="{FONT}" font-weight="700" font-size="64" fill="{NAVY}">ABOUT A MONTH</text></g>')
+    lab = (f'<g id="{pid}-lab" opacity="0"><rect x="-300" y="{-r - 170}" width="600" height="96" rx="40" fill="{SUN}" stroke="{NAVY}" stroke-width="8"/>'
+           f'<text x="0" y="{-r - 102}" text-anchor="middle" font-family="{FONT}" font-weight="700" font-size="64" fill="{NAVY}">ABOUT A MONTH</text></g>')
     return (f'<g id="{pid}"><rect x="{x0 - 110:.0f}" y="{-r - 60}" width="{7 * gap + 220:.0f}" height="{2 * r + 120}" rx="50" fill="#1d3a8a" stroke="{NAVY}" stroke-width="8"/>'
             f'{ms_}{back}{lab}<g id="{pid}-hl"><circle cx="{x0:.0f}" cy="0" r="{r + 22}" fill="none" stroke="{ACC}" stroke-width="12"/></g></g>')
 

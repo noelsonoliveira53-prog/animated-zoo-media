@@ -111,25 +111,25 @@ def CIRCLE(at, what="Gizmo draws a circle in the air"):
 
 # ------------------------------------------------------------------ places, cameras, props
 # the night hill: Gizmo at x 560, the grass from y 800; the Moon is a prop up on the right
-NIGHT = (900, 560, 1800); NIGHTP = (880, 560, 1800)
+NIGHT = (900, 560, 1800); NIGHTP = (760, 560, 1800)
 def nmoon(show=1, x=1350, y=330, s=.85, name="mn"): return prop(name, A.ms(show), x, y, s, p=(1120, 470, .7))
-NMOON = (1300, 420, 1000); NMOONP = (1250, 470, 1200)       # close on the Moon
+NMOON = (1350, 300, 1000); NMOONP = (1250, 470, 1200)       # close on the Moon
 
 # the picture board: props between the signs and the caption (their tops below about 0.35 of the view)
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 QCAM = (960, 560, 1500)
-def b_moon(show=1, name="bm"): return prop(name, A.ns(show), 960, 650, .9, p=(960, 720, .95))
-def b_sun(): return prop("sm", A.sunmoon, 960, 650, .95, p=(960, 720, .8))
-def b_orbit(): return prop("ob", A.orbit, 960, 640, .85, p=(960, 720, .7))
-def b_row(): return prop("rw", A.moonrow, 960, 600, 1.05, p=(960, 720, .78))
+def b_moon(show=1, name="bm"): return prop(name, A.ns(show), 960, 650, .9, p=(960, 720, .8))
+def b_sun(): return prop("sm", A.sunmoon, 960, 650, .95, p=(990, 720, .68))
+def b_orbit(): return prop("ob", A.orbit, 960, 600, .75, p=(990, 720, .6))
+def b_row(): return prop("rw", A.moonrow, 960, 600, 1.05, p=(960, 720, .7))
 MCLOSE = (960, 650, 1150); MCLOSEP = (960, 690, 1300)       # close on the board Moon
 
 # the lab window at night (art_gc_ep04.night covers the window, centre (960, 350))
-WINW = (960, 480, 1700); WINP = (960, 520, 1500)
+WINW = (960, 480, 1700); WINP = (1060, 520, 1500)
 def wnight(): return prop("wn", A4.night, 960, 350, 1.0)
 
 # the sunny yard: a pale daytime Moon high on the right, no Sun in the picture
-YARD = (900, 600, 1800); YARDP = (900, 600, 1800)
+YARD = (900, 600, 1800); YARDP = (760, 600, 1800)
 def dmoon(): return prop("dm", A.ms(2, ghost=False, day=True), 1400, 330, .7, p=(1100, 430, .65))
 
 SHOTS = [
@@ -161,8 +161,8 @@ SHOTS = [
       fx=[ON("w:half", "#{p}sm-half", "HALF marks the lit half"), PULSE("w:dark.", "#{p}sm-moon", 1, 1.03)], words=[("w:dark.", "DARK!", .84, .2, .9, "sun", (.5, .36), .8)]),
     S("paper_gz", (960, 600, 1600), "How much of the Moon does the Sun light up? Half, or all of it?", part=1, q=True, tag="question 2", pause=3.2, pcam=(960, 470, 1750), cam2=(960, 600, 1500), pcam2=(960, 470, 1820),
       props=[b_sun()], fx=[("signs", "w:Half,", ["HALF", "ALL"], 0, "wait:2.0")]),
-    S("paper_gz", (1180, 640, 1100), "Half! Always the half that faces the Sun.", part=1, tag="half answer", pcam=(1150, 650, 1300), cam2=(1180, 640, 1000), pcam2=(1150, 650, 1250), props=[b_sun()],
-      fx=[ON("w:Half!", "#{p}sm-half", "HALF marks the lit half"), PULSE("w:faces", "#{p}sm-lit", 2, 1.04)], words=[("w:Half!", "HALF!", .25, .2, 1.0, "sun", (.5, .36), .85)]),
+    S("paper_gz", (960, 620, 1450), "Half! Always the half that faces the Sun.", part=1, tag="half answer", pcam=(1150, 650, 1300), cam2=(980, 620, 1380), pcam2=(1150, 650, 1250), props=[b_sun()],
+      fx=[ON("w:Half!", "#{p}sm-half", "HALF marks the lit half"), PULSE("w:faces", "#{p}sm-lit", 2, 1.04), PULSE("w:Sun.", "#{p}sm-sun", 1, 1.06)]),
     S("gwindow", WINW, "From my window, I can see the Moon. Tonight, it looks thin.", part=1, tag="the window", pcam=WINP, hide=["gizmo"], props=[wnight()], cam2=W(WINW, .92),
       words=[("w:thin.", "THIN!", .3, .2, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", MCLOSE, "Here is a secret. The Moon's shape is not changing at all!", part=1, tag="secret", pcam=MCLOSEP, cam2=W(MCLOSE, .9), pcam2=W(MCLOSEP, .92), props=[b_moon(1)],
@@ -207,36 +207,36 @@ SHOTS = [
     S("glab", GCAM("glab", 1150), "Make a big round full Moon with your arms!", part=2, q=True, tag="arms full moon", pause=1.4, pcam=GPL("glab"),
       fx=UP("w:Make", 2.4) + [HOP("w:arms!")], words=[("w:round", "ROUND!", .82, .62, .9, "sun", (.5, .67), .8)]),
     S("paper_gz", BOARD, "When the Moon is on the far side of the Earth from the Sun, we see its whole lit half.", part=2, tag="far side", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_orbit()],
-      fx=[ORBIT(0.2, "#{p}ob", 4, .6), PULSE("w:whole", "#{p}ob-spin", 2, 1.05)], words=[("w:whole", "ALL LIT!", .5, .16, 1.0, "sun", (.5, .36), .85)]),
+      fx=[("fromto", 0.2, "#{p}ob-spin", {"rotation": 180, "svgOrigin": "0 0"}, {"rotation": 360, "svgOrigin": "0 0", "duration": 2.4, "ease": "power1.inOut"}, "the ring goes from the new Moon to the far side"), PULSE("w:whole", "#{p}ob-spin", 2, 1.05)], words=[("w:whole", "ALL LIT!", .5, .16, 1.0, "sun", (.5, .36), .85)]),
     S("gbench", (900, 560, 1500), "Say it with me, friends. New Moon, full Moon!", part=2, q=True, tag="say it 2", pcam=GPL("gbench"), fx=[HOP("w:New"), HOP("w:full")],
       words=[("w:full", "FULL!", .78, .62, .9, "sun", (.5, .36), .75)]),
     S("paper_gz", BOARD, "From new Moon to full Moon, the lit part we see grows. And then what happens?", part=2, tag="part 2 recap", pcam=PBOARD, props=[b_row()],
       fx=[HL(0.3, "#{p}rw", 0, 4, .55)], words=[("w:then", "THEN?", .5, .16, 1.1, "sun", (.5, .36), .9)]),
     # ---------------------------------------------------------------- PART 3: waning, the month, the daytime Moon
-    S("paper_gz", W(BOARD, .94), "After the full Moon, the lit part we see gets smaller, night after night.", part=3, trans="iris", tag="smaller", pcam=PBOARD, cam2=W(BOARD, .86), props=[b_row()],
+    S("paper_gz", BOARD, "After the full Moon, the lit part we see gets smaller, night after night.", part=3, trans="iris", tag="smaller", pcam=PBOARD, cam2=W(BOARD, .96), props=[b_row()],
       fx=[HLSET("#{p}rw", 4), HL("w:smaller,", "#{p}rw", 4, 7, .6)], words=[("w:smaller,", "SMALLER!", .5, .16, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", QCAM, "When the Moon gets smaller, is it waxing, or waning?", part=3, q=True, tag="question 6", pause=3.2, pcam=PBOARD, cam2=(960, 560, 1650), props=[b_moon(5)],
       fx=PH(0.4, "#{p}bm-ms", 5, 6, .8, "the lit part shrinks") + [("signs", "w:waxing,", ["WAXING", "WANING"], 1, "wait:2.0")]),
     S("paper_gz", (960, 650, 1300), "Waning! Waning means it is getting smaller.", part=3, tag="waning", pcam=(960, 640, 1450), cam2=(960, 650, 1200), pcam2=(960, 640, 1400), props=[b_moon(6)],
       fx=PH("w:getting", "#{p}bm-ms", 6, 7, .8, "the lit part shrinks"), words=[("w:Waning!", "WANING!", .5, .16, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "The Moon keeps going around, so we see less and less of its lit half.", part=3, tag="less and less", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_orbit()],
-      fx=[("fromto", 0, "#{p}ob-spin", {"rotation": 180, "svgOrigin": "0 0"}, {"rotation": 180, "svgOrigin": "0 0", "duration": .01}, ""), ORBIT("w:going", "#{p}ob", 3, .7)],
+      fx=[ORBIT("w:going", "#{p}ob", 3, .7)],
       words=[("w:less:2", "LESS!", .5, .16, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", MCLOSE, "Half again, then a thin crescent, then a new Moon, once more.", part=3, tag="back to new", pcam=MCLOSEP, cam2=W(MCLOSE, .9), pcam2=W(MCLOSEP, .92), props=[b_moon(6)],
       fx=PH("w:crescent,", "#{p}bm-ms", 6, 7, .6, "a thin crescent") + PH("w:new", "#{p}bm-ms", 7, 0, .6, "a new Moon"), words=[("w:once", "AGAIN!", .5, .16, 1.0, "sun", (.5, .36), .85)]),
     S("glab", GCAM("glab", 1150), "Curl up small, like a thin crescent Moon!", part=3, q=True, tag="curl", pause=1.4, pcam=GPL("glab"), fx=[CURL("w:Curl", 1.6)],
       words=[("w:small,", "SMALL!", .82, .62, .9, "sun", (.5, .67), .8)]),
-    S("paper_gz", BOARD, "From one new Moon to the next takes about twenty nine and a half days.", part=3, tag="the days", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_row()],
+    S("paper_gz", BOARD, "From one new Moon to the next takes about twenty nine and a half days.", part=3, tag="the days", pcam=PBOARD, cam2=W(BOARD, .96), props=[b_row()],
       fx=[HL(0.3, "#{p}rw", 0, 7, .4), PULSE("w:half", "#{p}rw-back", 2, 1.04)], words=[("w:days.", "29 AND A HALF!", .5, .16, .85, "sun", (.5, .36), .7)]),
     S("paper_gz", QCAM, "Is that about a month, or about a day?", part=3, q=True, tag="question 7", pause=3.2, pcam=PBOARD, cam2=(960, 560, 1600), props=[b_row()],
       fx=[HLSET("#{p}rw", 0), ("signs", "w:month,", ["A MONTH", "A DAY"], 0, "wait:2.0")]),
-    S("paper_gz", W(BOARD, .92), "About a month! Then the Moon starts it all over again.", part=3, tag="a month", pcam=PBOARD, cam2=W(BOARD, .84), props=[b_row()],
-      fx=[ON("w:month!", "#{p}rw-lab", "ABOUT A MONTH"), PULSE("w:again.", "#{p}rw-back", 2, 1.05)], words=[("w:over", "AGAIN!", .5, .16, 1.0, "sun", (.5, .36), .85)]),
+    S("paper_gz", BOARD, "About a month! Then the Moon starts it all over again.", part=3, tag="a month", pcam=PBOARD, cam2=W(BOARD, .96), props=[b_row()],
+      fx=[ON("w:month!", "#{p}rw-lab", "ABOUT A MONTH"), PULSE("w:again.", "#{p}rw-back", 2, 1.05)]),
     S("gyard", YARD, "Here is a surprise. You can often see the Moon in the daytime, too!", part=3, trans="iris", tag="daytime moon", pcam=YARDP, props=[dmoon()], cam2=W(YARD, .94),
       fx=IDEA("w:surprise.") + [PULSE("w:daytime,", "#{p}dm-p2", 2, 1.06)], words=[("w:daytime,", "DAYTIME!", .4, .2, 1.0, "sun", (.5, .36), .85)]),
-    S("gyard", (1300, 420, 1100), "Does the Moon look bright, or faint and pale, in the blue sky?", part=3, q=True, tag="question 8", pause=3.2, pcam=(1150, 560, 1300), hide=["gizmo"], props=[dmoon()], cam2=(1300, 420, 1000),
+    S("gyard", (1300, 420, 1100), "Does the Moon look bright, or faint and pale, in the blue sky?", part=3, q=True, tag="question 8", pause=3.2, pcam=(1150, 420, 1300), hide=["gizmo"], props=[dmoon()], cam2=(1300, 420, 1000),
       fx=[("signs", "w:bright,", ["BRIGHT", "PALE"], 1, "wait:2.0")]),
-    S("gyard", GCAM("gyard", 1500), "Faint and pale! It is often there in the day, if you look.", part=3, tag="pale", pcam=(900, 600, 1800), props=[dmoon()],
+    S("gyard", GCAM("gyard", 1500), "Faint and pale! It is often there in the day, if you look.", part=3, tag="pale", pcam=(760, 600, 1800), props=[dmoon()],
       fx=[PULSE("w:pale!", "#{p}dm-p2", 2, 1.06), HOP("w:look.")], words=[("w:pale!", "PALE!", .25, .2, 1.0, "sun", (.5, .36), .85)]),
     S("gyard", (1300, 420, 1100), "Look, today the daytime Moon is a half Moon!", part=3, tag="daytime half", pcam=(1150, 560, 1300), hide=["gizmo"], props=[dmoon()], cam2=W((1300, 420, 1100), .9),
       fx=[PULSE("w:half", "#{p}dm-p2", 2, 1.06)], words=[("w:half", "HALF!", .25, .2, 1.0, "sun", (.5, .36), .85)]),
@@ -269,6 +269,7 @@ for _s in SHOTS:
     _s["who"] = "gizmo"        # Gizmo speaks every line, so his mouth moves
     if _s["place"].startswith("paper") and _s["pcam"] and not _s["pcam2"]: _s["pcam2"] = W(_s["pcam"], 1.04)     # a picture board never drifts closer (zc_ep08)
     if _s["place"].startswith("paper") and not _s["cam2"]: _s["cam2"] = W(_s["cam"], 1.04)
+    if _s["place"] in ("gnight", "gyard") and _s["pcam"] and not _s["pcam2"]: _s["pcam2"] = W(_s["pcam"], 1.04)     # a wide 9:16 view only pulls out (Gizmo at the edge)
     for _f in _s["fx"]:        # 9:16: a word never sits on the title band's second line
         if _f[0] == "word" and len(_f) > 3 and "p" in _f[3] and _s["pcam"]: _f[3]["p"]["y"] = max(_f[3]["p"]["y"], round(_s["pcam"][1] - .15 * _s["pcam"][2]))
 
@@ -281,7 +282,7 @@ SHORTS = [
                        cam2=W(MCLOSE, .9), props=[b_moon(0)], fx=[PULSE(0.3, "#{p}bm-ms-base", 2, 1.05)], words=[(0.4, "?", .2, .2, 1.8, "sun", (.5, .36), 1.2)])]},
     {"id": "gc_ep10_short3", "title": "How Long Is a Moon Cycle? Gizmo Explains", "band": ("MOON CYCLE:", "HOW LONG?"), "thumb_text": "A MONTH!", "part": 3,
      "extra_first": [S("paper_gz", BOARD, "How long is a Moon cycle? Let's count!", part=3, q=True, tag="hook: how long", pcam=PBOARD, who="gizmo", pcam2=W(PBOARD, 1.04),
-                       cam2=W(BOARD, .92), props=[b_row()], fx=[HL(0.2, "#{p}rw", 0, 7, .25)], words=[(0.4, "?", .5, .16, 1.8, "sun", (.5, .36), 1.2)])]},
+                       cam2=W(BOARD, .96), props=[b_row()], fx=[HL(0.2, "#{p}rw", 0, 7, .25)], words=[(0.4, "?", .5, .16, 1.8, "sun", (.5, .36), 1.2)])]},
 ]
 for _sp in SHORTS:
     for _s in _sp["extra_first"]:

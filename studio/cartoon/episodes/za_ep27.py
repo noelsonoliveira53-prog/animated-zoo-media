@@ -258,8 +258,8 @@ SHOTS = [
 
 # thumbnail (thumb.py): Milo resting in the shade of Sandy on the hot sand, the sun on the left; 2 words, none of the title's words, no watermark
 THUMBS = {
-    "za_ep27": {"place": "hotdunes", "cam": (900, 640, 1300),
-                "actors": [("calf", 700, 960, .7, False, ""), ("milo", 1060, 980, .62, False, "")],
-                "props": [(A.shade, 740, 970, 1.3)],
-                "words": [("SO COOL!", 1240, 230, 140, "sun", -5)]},
+    "za_ep27": {"place": "hotdunes", "cam": (980, 600, 1500),
+                "actors": [("calf", 620, 960, .64, False, ""), ("milo", 1080, 965, .56, False, "")],
+                "props": [(lambda p: f'<ellipse id="{p}" cx="0" cy="0" rx="300" ry="34" fill="#7a4a2a" opacity=".38"/>', 1000, 975, 1.0)],
+                "words": [("SO COOL!", 1420, 300, 140, "sun", -5)]},
 }

@@ -4808,12 +4808,42 @@
   "date": "2026-12-04",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Tumble Play Hide-and-Seek?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 3 2026 8:50 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfXtkwXUKFgrXkEmMBJ): Savanna week, Tumble the baby elephant, hide-and-seek. Building."
+  "note": "Claimed and built Dec 3 2026 by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfXtkwXUKFgrXkEmMBJ): Savanna week, Tumble the baby elephant, hide-and-seek. Facts read at the source Dec 3 (National Geographic, Live Science, ElephantVoices, Ranger Rick; quotes in the episode docstring), plan check passing (377.2 s, 714/714 words, 61/61 cuts on the half-beat), listen.py --episode clean inside the tunes, stills of every shot (end and middle) in two full rounds plus the fixed shots, rendered once in 4K: pace 0 stretches over 8 s, MARK yes and corner sheet looked at, BOOKENDS yes, 74 frames of the finished render looked at (every shot end, every answer reveal, rhyme and tune shots), listen.py on the file (measures, does not hear), AV1 4K 377.2 s, thumbnail looked at full size and at 168x94, review.py PASS. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep28.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it on Dec 4 1:30 PM.",
+  "description": "Can Tumble play hide-and-seek? Milo and Tumble the baby elephant play a game on the savanna, and Tumble wants to hide. But the little bush is too small, the big rock is not wide enough, and the little tree is too thin: Milo finds him every time! Then Tumble has his very own idea at the water hole... A gentle savanna adventure for ages 2-6 about being big and finding your own way, with questions to answer, moves to copy and a little tune.\nKids see that African elephants are the biggest animals on land, that an elephant can use its trunk like a snorkel to breathe in the water, and that elephants spray water all over themselves with their trunks.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic (African elephant); Live Science (Elephants: facts about Earth's largest living land animals); ElephantVoices (The Elephant Ethogram: snorkel); Ranger Rick, National Wildlife Federation (elephant snorkels).\n\n#TheAnimatedZoo #Elephant #HideAndSeek #KidsCartoon #KidsLearning",
+  "tags": [
+   "elephant for kids",
+   "baby elephant",
+   "hide and seek for kids",
+   "hide and seek cartoon",
+   "savanna animals for kids",
+   "elephant trunk",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "nature for kids",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep28.jpg",
+  "thumb_text": "WHERE?",
+  "seconds": 377.2,
+  "hashtags_topic": [
+   "#Elephant",
+   "#HideAndSeek"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Elephant",
+   "#HideAndSeek",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

@@ -4734,12 +4734,40 @@
   "date": "2026-12-07",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "How Do Polar Bears Swim?",
   "series": "Animal Facts with Milo",
-  "note": "Claimed Dec 3 2026 by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfV2nYViBFRzXf8TrGj): Arctic week, Poppy the polar bear cub. In production."
+  "note": "Claimed and built Dec 3 2026 by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfV2nYViBFRzXf8TrGj): Arctic week, Poppy the polar bear cub swimming. Facts read at the source today (SeaWorld Polar Bear Adaptations, San Diego Zoo Wildlife Alliance Polar Bear and 21 Cool Polar Bear Facts, National Geographic Kids and National Geographic Polar Bear, AMNH OLogy polar bear, Calgary Zoo Polar Bears; quotes in the episode docstring; Toronto Zoo did not load, nothing taken from it); plan check passing; listen.py --episode: no click, CLASH lines only the bed's known E over F, no tune shot outside the intro (measures, does not hear); stills of every shot in 16:9 (3 rounds) and 9:16 (2 rounds plus fix rounds and thinking-time stills); frames of the finished files looked at (every answer reveal); 4K, pace, watermark and corner sheet, bookends (lesson), listen.py on the files; thumbnails looked at; review.py PASS. New art the owner has not seen: Poppy in a swimming pose (bear_swim), a new side-view place under and above the water (arctic_sea) with see-through water, a ruler, a boat with a rudder, a clock, a polar bear nose board. Run note docs/cartoon/runs/zc_ep27.md. NOT uploaded: the daily run schedules it.",
+  "description": "How do polar bears swim? Find Poppy the polar bear cub's three swim secrets with Milo the bluebird! A gentle Arctic animal lesson for ages 2-6 with questions to answer, strokes to count, moves to copy and a quiz at the end.\nKids learn that polar bears are very strong swimmers that paddle with their big front paws, dog-paddle style, and a paw can be about 30 cm across; that their back legs stay flat behind them and steer, like a boat's rudder; and that polar bears can swim for hours at a time, far across the sea, and swim under the water too, where their nose closes and they can see well.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSeaWorld (All About Polar Bears: Adaptations); San Diego Zoo Wildlife Alliance (Polar Bear; 21 Cool Polar Bear Facts); National Geographic Kids (Polar Bear); National Geographic (Polar Bear); American Museum of Natural History (OLogy: polar bear); Wilder Institute's Calgary Zoo (Polar Bears).\n\n#TheAnimatedZoo #PolarBear #ArcticAnimals #AnimalFacts #KidsLearning",
+  "tags": [
+   "how do polar bears swim",
+   "polar bear swimming",
+   "polar bear facts for kids",
+   "polar bear",
+   "arctic animals for kids",
+   "polar bear paws",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep27.jpg",
+  "thumb_text": "PADDLE!",
+  "seconds": 370.2,
+  "hashtags_topic": [
+   "#PolarBear",
+   "#ArcticAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#PolarBear",
+   "#ArcticAnimals",
+   "#AnimalFacts",
+   "#KidsLearning"
+  ]
  }
 ]

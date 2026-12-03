@@ -320,7 +320,7 @@ SHORTS = [
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "zc_ep27": {"place": "arctic_sea", "cam": (1150, 640, 1000), "actors": [("bear_swim", 960, SY + 215, 1.0, False, "")], "props": [(A.sea_glass, 960, SY, 1.0), (A.swirl, 1340, 780, .9)],
-                "words": [("PADDLE!", 620, 170, 170, "sun")]},
+                "words": [("PADDLE!", 600, 975, 170, "sun")]},
     "zc_ep27_short1": {"place": "arctic_sea", "cam": (1200, 680, 900), "actors": [("bear_swim", 960, SY + 215, 1.0, False, "")], "props": [(A.sea_glass, 960, SY, 1.0), (A.swirl, 1330, 780, .8)],
                        "words": [("STROKE!", 540, 1620, 190, "sun")]},
     "zc_ep27_short2": {"place": "paper_blue", "cam": (960, 600, 1300), "props": [(A.boat, 960, 760, 1.15), (A.turn_arrow, 1000, 380, .8)], "words": [("TURN!", 540, 1620, 230, "sun")]},

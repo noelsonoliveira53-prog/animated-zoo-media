@@ -1,0 +1,1794 @@
+{
+ "id": "zc_ep27_short1",
+ "total": 89.61050000000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.6,
+  "shots": 17,
+  "visual_changes": 107,
+  "mean_gap": 0.84,
+  "longest_gap": 5.58,
+  "longest_gap_at": 69.7,
+  "over_6s": [],
+  "places": [
+   "arctic_sea",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 20.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.27,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "159/159",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 23.3,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the Arctic sea, above and under the water hook: which paws?"
+  ],
+  [
+   0.2,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   0.2,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   0.69,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the Arctic sea, above and under the water question 1x"
+  ],
+  [
+   4.92,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   4.92,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   6.35,
+   "sign",
+   "YES"
+  ],
+  [
+   6.7,
+   "sign",
+   "NO"
+  ],
+  [
+   7.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   8.54,
+   "thinking dot",
+   "2"
+  ],
+  [
+   9.21,
+   "thinking dot",
+   "3"
+  ],
+  [
+   9.7,
+   "answer",
+   "YES"
+  ],
+  [
+   10.94,
+   "new shot",
+   "the Arctic sea, above and under the water strong swimmers"
+  ],
+  [
+   11.15,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   11.15,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   12.79,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   12.79,
+   "word",
+   "STRONG!"
+  ],
+  [
+   14.44,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   16.25,
+   "new shot",
+   "the Arctic sea, above and under the water secret 1"
+  ],
+  [
+   17.82,
+   "word",
+   "1"
+  ],
+  [
+   18.65,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   20.15,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.15,
+   "word",
+   "PAWS!"
+  ],
+  [
+   21.25,
+   "new shot",
+   "the Arctic sea, above and under the water question 1a"
+  ],
+  [
+   22.46,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   23.69,
+   "sign",
+   "PADDLE"
+  ],
+  [
+   24.04,
+   "sign",
+   "CLAP"
+  ],
+  [
+   25.53,
+   "thinking dot",
+   "1"
+  ],
+  [
+   26.2,
+   "thinking dot",
+   "2"
+  ],
+  [
+   26.87,
+   "thinking dot",
+   "3"
+  ],
+  [
+   27.36,
+   "answer",
+   "PADDLE"
+  ],
+  [
+   28.44,
+   "new shot",
+   "the Arctic sea, above and under the water paddles"
+  ],
+  [
+   29.01,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   29.01,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   29.01,
+   "word",
+   "PADDLE!"
+  ],
+  [
+   30.92,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   30.92,
+   "action",
+   "the water swirls back"
+  ],
+  [
+   32.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   33.75,
+   "new shot",
+   "the Arctic sea, above and under the water reach and push"
+  ],
+  [
+   33.89,
+   "action",
+   "the paw reaches forward"
+  ],
+  [
+   33.89,
+   "word",
+   "REACH!"
+  ],
+  [
+   34.8,
+   "action",
+   "the paw pushes back"
+  ],
+  [
+   34.8,
+   "action",
+   "the water swirls back"
+  ],
+  [
+   34.8,
+   "word",
+   "PUSH!"
+  ],
+  [
+   36.53,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   37.5,
+   "new shot",
+   "the Arctic sea, above and under the water dog paddle"
+  ],
+  [
+   38.48,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   38.48,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   40.76,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   40.76,
+   "word",
+   "DOG PADDLE!"
+  ],
+  [
+   42.19,
+   "new place",
+   "the zoo gate paddle your arms"
+  ],
+  [
+   42.3,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.84,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.84,
+   "word",
+   "PADDLE!"
+  ],
+  [
+   47.32,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.06,
+   "new place",
+   "the picture board question 1b"
+  ],
+  [
+   50.72,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   51.12,
+   "sign",
+   "BIG"
+  ],
+  [
+   51.47,
+   "sign",
+   "TINY"
+  ],
+  [
+   52.73,
+   "thinking dot",
+   "1"
+  ],
+  [
+   53.41,
+   "thinking dot",
+   "2"
+  ],
+  [
+   54.08,
+   "thinking dot",
+   "3"
+  ],
+  [
+   54.57,
+   "answer",
+   "BIG"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the picture board board: paw and ruler"
+  ],
+  [
+   55.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   55.99,
+   "word",
+   "BIG!"
+  ],
+  [
+   58.43,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   59.17,
+   "action",
+   "a ruler under the paw"
+  ],
+  [
+   60.0,
+   "new shot",
+   "the picture board board: thirty centimeters"
+  ],
+  [
+   60.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.21,
+   "word",
+   "30 CM!"
+  ],
+  [
+   63.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   65.0,
+   "new place",
+   "the Arctic sea, above and under the water count the strokes"
+  ],
+  [
+   67.11,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   67.11,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   67.11,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   67.11,
+   "word",
+   "1"
+  ],
+  [
+   67.42,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   67.42,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   67.42,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   67.42,
+   "word",
+   "2"
+  ],
+  [
+   67.65,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   67.65,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   67.65,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   67.65,
+   "word",
+   "3"
+  ],
+  [
+   68.44,
+   "new place",
+   "the zoo at sunset spread your fingers"
+  ],
+  [
+   68.73,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.73,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.73,
+   "word",
+   "WIDE!"
+  ],
+  [
+   75.31,
+   "new place",
+   "the Arctic sea, above and under the water say it: paddle"
+  ],
+  [
+   75.62,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   76.77,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   76.77,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   78.44,
+   "new shot",
+   "the Arctic sea, above and under the water question 1c"
+  ],
+  [
+   79.22,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   80.71,
+   "sign",
+   "FRONT"
+  ],
+  [
+   81.06,
+   "sign",
+   "BACK"
+  ],
+  [
+   83.11,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.79,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.46,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.95,
+   "answer",
+   "FRONT"
+  ],
+  [
+   86.25,
+   "new shot",
+   "the Arctic sea, above and under the water great job 1"
+  ],
+  [
+   86.27,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   86.38,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   86.38,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   87.46,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "arctic_sea",
+   "say": "Which paws does a polar bear paddle with?",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.578,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.27
+    ],
+    [
+     "paws",
+     0.27,
+     0.75
+    ],
+    [
+     "does",
+     0.75,
+     0.93
+    ],
+    [
+     "a",
+     0.93,
+     0.97
+    ],
+    [
+     "polar",
+     0.97,
+     1.46
+    ],
+    [
+     "bear",
+     1.46,
+     1.76
+    ],
+    [
+     "paddle",
+     1.76,
+     2.21
+    ],
+    [
+     "with?",
+     2.21,
+     2.578
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: which paws?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Hmm. Is a polar bear a strong swimmer? Yes, or no?",
+   "t0": 3.4375,
+   "t1": 10.9375,
+   "v0": 3.538,
+   "dur": 3.838041666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.41
+    ],
+    [
+     "Is",
+     0.41,
+     0.6
+    ],
+    [
+     "a",
+     0.6,
+     0.64
+    ],
+    [
+     "polar",
+     0.64,
+     1.14
+    ],
+    [
+     "bear",
+     1.14,
+     1.35
+    ],
+    [
+     "a",
+     1.35,
+     1.38
+    ],
+    [
+     "strong",
+     1.38,
+     1.85
+    ],
+    [
+     "swimmer?",
+     1.85,
+     2.39
+    ],
+    [
+     "Yes,",
+     2.81,
+     3.27
+    ],
+    [
+     "or",
+     3.27,
+     3.43
+    ],
+    [
+     "no?",
+     3.43,
+     3.838
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1x",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Yes! Polar bears are very strong swimmers. Paddle, paddle, paddle!",
+   "t0": 10.9375,
+   "t1": 16.25,
+   "v0": 11.116041666666666,
+   "dur": 4.934666666666667,
+   "words": [
+    [
+     "Yes!",
+     0.03,
+     0.49
+    ],
+    [
+     "Polar",
+     0.49,
+     0.9
+    ],
+    [
+     "bears",
+     0.9,
+     1.28
+    ],
+    [
+     "are",
+     1.28,
+     1.33
+    ],
+    [
+     "very",
+     1.33,
+     1.67
+    ],
+    [
+     "strong",
+     1.67,
+     2.14
+    ],
+    [
+     "swimmers.",
+     2.14,
+     2.84
+    ],
+    [
+     "Paddle,",
+     3.32,
+     3.95
+    ],
+    [
+     "paddle,",
+     3.95,
+     4.38
+    ],
+    [
+     "paddle!",
+     4.38,
+     4.93
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "strong swimmers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Swim secret number one! Look at Poppy's big front paws.",
+   "t0": 16.25,
+   "t1": 21.25,
+   "v0": 16.590708333333335,
+   "dur": 4.183833333333333,
+   "words": [
+    [
+     "Swim",
+     0.01,
+     0.46
+    ],
+    [
+     "secret",
+     0.46,
+     0.95
+    ],
+    [
+     "number",
+     0.95,
+     1.23
+    ],
+    [
+     "one!",
+     1.23,
+     1.68
+    ],
+    [
+     "Look",
+     2.06,
+     2.23
+    ],
+    [
+     "at",
+     2.23,
+     2.33
+    ],
+    [
+     "Poppy's",
+     2.33,
+     2.95
+    ],
+    [
+     "big",
+     2.95,
+     3.23
+    ],
+    [
+     "front",
+     3.23,
+     3.56
+    ],
+    [
+     "paws.",
+     3.56,
+     4.18
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Hmm. What does she do with her front paws? Paddle, or clap?",
+   "t0": 21.25,
+   "t1": 28.4375,
+   "v0": 21.31454166666667,
+   "dur": 3.72475,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "What",
+     0.37,
+     0.54
+    ],
+    [
+     "does",
+     0.54,
+     0.68
+    ],
+    [
+     "she",
+     0.68,
+     0.8
+    ],
+    [
+     "do",
+     0.8,
+     0.94
+    ],
+    [
+     "with",
+     0.94,
+     1.07
+    ],
+    [
+     "her",
+     1.07,
+     1.15
+    ],
+    [
+     "front",
+     1.15,
+     1.45
+    ],
+    [
+     "paws?",
+     1.45,
+     2.03
+    ],
+    [
+     "Paddle,",
+     2.38,
+     3.0
+    ],
+    [
+     "or",
+     3.0,
+     3.17
+    ],
+    [
+     "clap?",
+     3.17,
+     3.72
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "She paddles! Her big front paws push the water. Stroke, stroke!",
+   "t0": 28.4375,
+   "t1": 33.75,
+   "v0": 28.779291666666673,
+   "dur": 4.564041666666666,
+   "words": [
+    [
+     "She",
+     0.03,
+     0.23
+    ],
+    [
+     "paddles!",
+     0.23,
+     0.93
+    ],
+    [
+     "Her",
+     1.06,
+     1.2
+    ],
+    [
+     "big",
+     1.2,
+     1.45
+    ],
+    [
+     "front",
+     1.45,
+     1.72
+    ],
+    [
+     "paws",
+     1.72,
+     2.14
+    ],
+    [
+     "push",
+     2.14,
+     2.48
+    ],
+    [
+     "the",
+     2.48,
+     2.57
+    ],
+    [
+     "water.",
+     2.57,
+     3.04
+    ],
+    [
+     "Stroke,",
+     3.43,
+     3.93
+    ],
+    [
+     "stroke!",
+     3.93,
+     4.56
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "paddles",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Reach forward, and push back. Reach, and push!",
+   "t0": 33.75,
+   "t1": 37.5,
+   "v0": 33.88333333333334,
+   "dur": 3.22225,
+   "words": [
+    [
+     "Reach",
+     0.01,
+     0.35
+    ],
+    [
+     "forward,",
+     0.35,
+     0.78
+    ],
+    [
+     "and",
+     0.78,
+     0.92
+    ],
+    [
+     "push",
+     0.92,
+     1.19
+    ],
+    [
+     "back.",
+     1.19,
+     1.7
+    ],
+    [
+     "Reach,",
+     2.04,
+     2.5
+    ],
+    [
+     "and",
+     2.5,
+     2.65
+    ],
+    [
+     "push!",
+     2.65,
+     3.22
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "reach and push",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Polar bears swim like a dog paddling. A dog paddle!",
+   "t0": 37.5,
+   "t1": 42.1875,
+   "v0": 37.64558333333334,
+   "dur": 4.118708333333333,
+   "words": [
+    [
+     "Polar",
+     0.0,
+     0.41
+    ],
+    [
+     "bears",
+     0.41,
+     0.83
+    ],
+    [
+     "swim",
+     0.83,
+     1.31
+    ],
+    [
+     "like",
+     1.31,
+     1.48
+    ],
+    [
+     "a",
+     1.48,
+     1.52
+    ],
+    [
+     "dog",
+     1.52,
+     1.9
+    ],
+    [
+     "paddling.",
+     1.9,
+     2.59
+    ],
+    [
+     "A",
+     3.04,
+     3.11
+    ],
+    [
+     "dog",
+     3.11,
+     3.57
+    ],
+    [
+     "paddle!",
+     3.57,
+     4.119
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "dog paddle",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Paddle your arms, like a polar bear. Paddle, paddle!",
+   "t0": 42.1875,
+   "t1": 49.0625,
+   "v0": 42.30429166666667,
+   "dur": 3.4931666666666668,
+   "words": [
+    [
+     "Paddle",
+     0.0,
+     0.36
+    ],
+    [
+     "your",
+     0.36,
+     0.57
+    ],
+    [
+     "arms,",
+     0.57,
+     1.07
+    ],
+    [
+     "like",
+     1.07,
+     1.22
+    ],
+    [
+     "a",
+     1.22,
+     1.26
+    ],
+    [
+     "polar",
+     1.26,
+     1.71
+    ],
+    [
+     "bear.",
+     1.71,
+     2.11
+    ],
+    [
+     "Paddle,",
+     2.54,
+     2.93
+    ],
+    [
+     "paddle!",
+     2.93,
+     3.49
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "paddle your arms",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Are a polar bear's paws big, or tiny?",
+   "t0": 49.0625,
+   "t1": 55.9375,
+   "v0": 49.137458333333335,
+   "dur": 3.1079166666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Are",
+     0.62,
+     0.72
+    ],
+    [
+     "a",
+     0.72,
+     0.76
+    ],
+    [
+     "polar",
+     0.76,
+     1.18
+    ],
+    [
+     "bear's",
+     1.18,
+     1.58
+    ],
+    [
+     "paws",
+     1.58,
+     1.98
+    ],
+    [
+     "big,",
+     1.98,
+     2.32
+    ],
+    [
+     "or",
+     2.32,
+     2.48
+    ],
+    [
+     "tiny?",
+     2.48,
+     3.108
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Big! A polar bear's paw can be as wide as this ruler.",
+   "t0": 55.9375,
+   "t1": 60.0,
+   "v0": 55.985375000000005,
+   "dur": 3.675375,
+   "words": [
+    [
+     "Big!",
+     0.0,
+     0.48
+    ],
+    [
+     "A",
+     0.7,
+     0.76
+    ],
+    [
+     "polar",
+     0.76,
+     1.22
+    ],
+    [
+     "bear's",
+     1.22,
+     1.63
+    ],
+    [
+     "paw",
+     1.63,
+     1.97
+    ],
+    [
+     "can",
+     1.97,
+     2.2
+    ],
+    [
+     "be",
+     2.2,
+     2.32
+    ],
+    [
+     "as",
+     2.32,
+     2.44
+    ],
+    [
+     "wide",
+     2.44,
+     2.8
+    ],
+    [
+     "as",
+     2.8,
+     2.95
+    ],
+    [
+     "this",
+     2.95,
+     3.18
+    ],
+    [
+     "ruler.",
+     3.18,
+     3.67
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: paw and ruler",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Thirty centimeters across! A big paw pushes lots of water.",
+   "t0": 60.0,
+   "t1": 65.0,
+   "v0": 60.200750000000006,
+   "dur": 4.390083333333333,
+   "words": [
+    [
+     "Thirty",
+     0.01,
+     0.42
+    ],
+    [
+     "centimeters",
+     0.42,
+     1.09
+    ],
+    [
+     "across!",
+     1.09,
+     1.76
+    ],
+    [
+     "A",
+     2.17,
+     2.23
+    ],
+    [
+     "big",
+     2.23,
+     2.57
+    ],
+    [
+     "paw",
+     2.57,
+     2.93
+    ],
+    [
+     "pushes",
+     2.93,
+     3.42
+    ],
+    [
+     "lots",
+     3.42,
+     3.78
+    ],
+    [
+     "of",
+     3.78,
+     3.89
+    ],
+    [
+     "water.",
+     3.89,
+     4.39
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: thirty centimeters",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Let's count Poppy's strokes! One, two, three!",
+   "t0": 65.0,
+   "t1": 68.4375,
+   "v0": 65.13083333333334,
+   "dur": 3.05125,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.65
+    ],
+    [
+     "Poppy's",
+     0.65,
+     1.07
+    ],
+    [
+     "strokes!",
+     1.07,
+     1.72
+    ],
+    [
+     "One,",
+     1.98,
+     2.29
+    ],
+    [
+     "two,",
+     2.29,
+     2.52
+    ],
+    [
+     "three!",
+     2.52,
+     3.05
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the strokes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Spread your fingers wide, like a big polar bear paw!",
+   "t0": 68.4375,
+   "t1": 75.3125,
+   "v0": 68.72208333333334,
+   "dur": 3.5561666666666665,
+   "words": [
+    [
+     "Spread",
+     0.01,
+     0.39
+    ],
+    [
+     "your",
+     0.39,
+     0.49
+    ],
+    [
+     "fingers",
+     0.49,
+     1.01
+    ],
+    [
+     "wide,",
+     1.01,
+     1.57
+    ],
+    [
+     "like",
+     1.89,
+     2.06
+    ],
+    [
+     "a",
+     2.06,
+     2.1
+    ],
+    [
+     "big",
+     2.1,
+     2.39
+    ],
+    [
+     "polar",
+     2.39,
+     2.81
+    ],
+    [
+     "bear",
+     2.81,
+     3.07
+    ],
+    [
+     "paw!",
+     3.07,
+     3.556
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "spread your fingers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Say it with me. Front paws paddle!",
+   "t0": 75.3125,
+   "t1": 78.4375,
+   "v0": 75.61825000000002,
+   "dur": 2.4692083333333334,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.34
+    ],
+    [
+     "it",
+     0.34,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.94
+    ],
+    [
+     "Front",
+     1.15,
+     1.44
+    ],
+    [
+     "paws",
+     1.44,
+     1.86
+    ],
+    [
+     "paddle!",
+     1.86,
+     2.469
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: paddle",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Quick check! Which paws paddle? Front paws, or back paws?",
+   "t0": 78.4375,
+   "t1": 86.25,
+   "v0": 78.62745833333335,
+   "dur": 3.9989166666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.59
+    ],
+    [
+     "Which",
+     0.59,
+     0.83
+    ],
+    [
+     "paws",
+     0.83,
+     1.21
+    ],
+    [
+     "paddle?",
+     1.21,
+     1.73
+    ],
+    [
+     "Front",
+     2.08,
+     2.37
+    ],
+    [
+     "paws,",
+     2.37,
+     2.92
+    ],
+    [
+     "or",
+     2.92,
+     3.01
+    ],
+    [
+     "back",
+     3.01,
+     3.37
+    ],
+    [
+     "paws?",
+     3.37,
+     3.999
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Front paws! Great job, friends!",
+   "t0": 86.25,
+   "t1": 89.21050000000004,
+   "v0": 86.36637500000003,
+   "dur": 2.424125,
+   "words": [
+    [
+     "Front",
+     0.01,
+     0.32
+    ],
+    [
+     "paws!",
+     0.32,
+     0.95
+    ],
+    [
+     "Great",
+     1.09,
+     1.39
+    ],
+    [
+     "job,",
+     1.39,
+     1.77
+    ],
+    [
+     "friends!",
+     1.77,
+     2.42
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

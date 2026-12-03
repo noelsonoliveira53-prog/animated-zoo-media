@@ -1,0 +1,1845 @@
+{
+ "id": "zc_ep27_short3",
+ "total": 89.65241666666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.7,
+  "shots": 17,
+  "visual_changes": 107,
+  "mean_gap": 0.84,
+  "longest_gap": 4.66,
+  "longest_gap_at": 56.9,
+  "over_6s": [],
+  "places": [
+   "arctic_sea",
+   "zoo_eve",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_pink"
+  ],
+  "questions": 10,
+  "longest_without_question": 17.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.27,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "169/169",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 32.0,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the Arctic sea, above and under the water hook: how long?"
+  ],
+  [
+   0.2,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   0.2,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   0.2,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   0.6,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "new shot",
+   "the Arctic sea, above and under the water secret 3"
+  ],
+  [
+   3.01,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   3.01,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   4.25,
+   "word",
+   "3"
+  ],
+  [
+   5.28,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   7.17,
+   "word",
+   "?"
+  ],
+  [
+   7.5,
+   "new shot",
+   "the Arctic sea, above and under the water question 3a"
+  ],
+  [
+   7.73,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   7.73,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   8.66,
+   "sign",
+   "A LITTLE"
+  ],
+  [
+   9.01,
+   "sign",
+   "HOURS"
+  ],
+  [
+   10.75,
+   "thinking dot",
+   "1"
+  ],
+  [
+   11.42,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.1,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.58,
+   "answer",
+   "HOURS"
+  ],
+  [
+   13.75,
+   "new place",
+   "the picture board board: hours"
+  ],
+  [
+   14.21,
+   "action",
+   "the clock's long hand goes round"
+  ],
+  [
+   14.21,
+   "word",
+   "HOURS!"
+  ],
+  [
+   16.66,
+   "action",
+   "the clock's long hand goes round"
+  ],
+  [
+   18.12,
+   "new place",
+   "the Arctic sea, above and under the water far across the sea"
+  ],
+  [
+   18.32,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   18.32,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   18.32,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   19.13,
+   "word",
+   "FAR, FAR!"
+  ],
+  [
+   22.5,
+   "new place",
+   "the zoo at sunset swim in place"
+  ],
+  [
+   22.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   24.67,
+   "word",
+   "PADDLE!"
+  ],
+  [
+   25.18,
+   "action",
+   "milo hops"
+  ],
+  [
+   27.79,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.38,
+   "new place",
+   "the Arctic sea, above and under the water question 3b"
+  ],
+  [
+   31.37,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   32.88,
+   "sign",
+   "YES"
+  ],
+  [
+   33.23,
+   "sign",
+   "NO"
+  ],
+  [
+   34.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   35.19,
+   "thinking dot",
+   "2"
+  ],
+  [
+   35.86,
+   "thinking dot",
+   "3"
+  ],
+  [
+   36.35,
+   "answer",
+   "YES"
+  ],
+  [
+   37.5,
+   "new shot",
+   "the Arctic sea, above and under the water question 3n"
+  ],
+  [
+   38.99,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   40.33,
+   "sign",
+   "CLOSE"
+  ],
+  [
+   40.68,
+   "sign",
+   "OPEN"
+  ],
+  [
+   42.4,
+   "thinking dot",
+   "1"
+  ],
+  [
+   43.07,
+   "thinking dot",
+   "2"
+  ],
+  [
+   43.74,
+   "thinking dot",
+   "3"
+  ],
+  [
+   44.23,
+   "answer",
+   "CLOSE"
+  ],
+  [
+   45.31,
+   "new shot",
+   "the Arctic sea, above and under the water dive"
+  ],
+  [
+   45.51,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   46.59,
+   "action",
+   "bubbles"
+  ],
+  [
+   46.59,
+   "action",
+   "bubbles rise"
+  ],
+  [
+   46.59,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   46.59,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   48.05,
+   "word",
+   "NOSE!"
+  ],
+  [
+   50.0,
+   "new place",
+   "the picture board (pink) board: nose closes"
+  ],
+  [
+   51.79,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   51.79,
+   "word",
+   "OPEN!"
+  ],
+  [
+   53.56,
+   "action",
+   "the nostrils close"
+  ],
+  [
+   53.56,
+   "action",
+   "two closed slits"
+  ],
+  [
+   53.56,
+   "word",
+   "CLOSED!"
+  ],
+  [
+   54.69,
+   "new place",
+   "the zoo gate pinch your nose"
+  ],
+  [
+   54.88,
+   "action",
+   "milo hops"
+  ],
+  [
+   55.72,
+   "word",
+   "PINCH!"
+  ],
+  [
+   56.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   61.56,
+   "new place",
+   "the Arctic sea, above and under the water count the bubbles"
+  ],
+  [
+   62.05,
+   "action",
+   "bubbles"
+  ],
+  [
+   63.78,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   63.78,
+   "word",
+   "1"
+  ],
+  [
+   64.08,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.08,
+   "word",
+   "2"
+  ],
+  [
+   64.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.31,
+   "action",
+   "bubbles rise"
+  ],
+  [
+   64.31,
+   "word",
+   "3"
+  ],
+  [
+   65.31,
+   "new shot",
+   "the Arctic sea, above and under the water sees well, a minute"
+  ],
+  [
+   66.83,
+   "action",
+   "bear looks wow"
+  ],
+  [
+   67.22,
+   "word",
+   "SEE!"
+  ],
+  [
+   68.78,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   68.78,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   68.78,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   70.04,
+   "action",
+   "bubbles"
+  ],
+  [
+   70.04,
+   "action",
+   "bubbles rise"
+  ],
+  [
+   70.04,
+   "word",
+   "1 MINUTE!"
+  ],
+  [
+   70.94,
+   "new shot",
+   "the Arctic sea, above and under the water up again"
+  ],
+  [
+   70.96,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   70.99,
+   "action",
+   "Poppy comes up"
+  ],
+  [
+   73.48,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   73.48,
+   "action",
+   "a splash"
+  ],
+  [
+   73.48,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   73.75,
+   "new shot",
+   "the Arctic sea, above and under the water say it: hours"
+  ],
+  [
+   74.02,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.16,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   75.16,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   77.5,
+   "new shot",
+   "the Arctic sea, above and under the water question 3c"
+  ],
+  [
+   77.75,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   77.75,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   81.83,
+   "sign",
+   "YES"
+  ],
+  [
+   82.18,
+   "sign",
+   "NO"
+  ],
+  [
+   83.44,
+   "thinking dot",
+   "1"
+  ],
+  [
+   84.12,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.79,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.28,
+   "answer",
+   "YES"
+  ],
+  [
+   86.56,
+   "new place",
+   "the picture board you remembered"
+  ],
+  [
+   86.71,
+   "action",
+   "the clock's long hand goes round"
+  ],
+  [
+   86.71,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "arctic_sea",
+   "say": "How long can a polar bear swim?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 2.0417916666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.18
+    ],
+    [
+     "long",
+     0.18,
+     0.54
+    ],
+    [
+     "can",
+     0.54,
+     0.67
+    ],
+    [
+     "a",
+     0.67,
+     0.71
+    ],
+    [
+     "polar",
+     0.71,
+     1.16
+    ],
+    [
+     "bear",
+     1.16,
+     1.46
+    ],
+    [
+     "swim?",
+     1.46,
+     2.04
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: how long?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Swim secret number three! How long can a polar bear swim?",
+   "t0": 2.8125,
+   "t1": 7.5,
+   "v0": 3.0017916666666666,
+   "dur": 4.175375,
+   "words": [
+    [
+     "Swim",
+     0.01,
+     0.45
+    ],
+    [
+     "secret",
+     0.45,
+     0.97
+    ],
+    [
+     "number",
+     0.97,
+     1.25
+    ],
+    [
+     "three!",
+     1.25,
+     1.77
+    ],
+    [
+     "How",
+     2.12,
+     2.28
+    ],
+    [
+     "long",
+     2.28,
+     2.64
+    ],
+    [
+     "can",
+     2.64,
+     2.76
+    ],
+    [
+     "a",
+     2.76,
+     2.81
+    ],
+    [
+     "polar",
+     2.81,
+     3.27
+    ],
+    [
+     "bear",
+     3.27,
+     3.58
+    ],
+    [
+     "swim?",
+     3.58,
+     4.17
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Hmm. Just a little while, or for hours?",
+   "t0": 7.5,
+   "t1": 13.75,
+   "v0": 7.7171666666666665,
+   "dur": 2.546291666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.41
+    ],
+    [
+     "Just",
+     0.62,
+     0.91
+    ],
+    [
+     "a",
+     0.91,
+     0.94
+    ],
+    [
+     "little",
+     0.94,
+     1.13
+    ],
+    [
+     "while,",
+     1.13,
+     1.57
+    ],
+    [
+     "or",
+     1.57,
+     1.7
+    ],
+    [
+     "for",
+     1.7,
+     1.93
+    ],
+    [
+     "hours?",
+     1.93,
+     2.546
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "For hours! Polar bears can swim for hours at a time.",
+   "t0": 13.75,
+   "t1": 18.125,
+   "v0": 14.003458333333333,
+   "dur": 3.8719166666666665,
+   "words": [
+    [
+     "For",
+     0.0,
+     0.21
+    ],
+    [
+     "hours!",
+     0.21,
+     0.87
+    ],
+    [
+     "Polar",
+     1.14,
+     1.51
+    ],
+    [
+     "bears",
+     1.51,
+     1.9
+    ],
+    [
+     "can",
+     1.9,
+     2.06
+    ],
+    [
+     "swim",
+     2.06,
+     2.45
+    ],
+    [
+     "for",
+     2.45,
+     2.66
+    ],
+    [
+     "hours",
+     2.66,
+     3.13
+    ],
+    [
+     "at",
+     3.13,
+     3.25
+    ],
+    [
+     "a",
+     3.25,
+     3.3
+    ],
+    [
+     "time.",
+     3.3,
+     3.87
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: hours",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "They can swim far, far across the sea, without a rest!",
+   "t0": 18.125,
+   "t1": 22.5,
+   "v0": 18.415375,
+   "dur": 3.5852916666666665,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.14
+    ],
+    [
+     "can",
+     0.14,
+     0.31
+    ],
+    [
+     "swim",
+     0.31,
+     0.71
+    ],
+    [
+     "far,",
+     0.71,
+     1.28
+    ],
+    [
+     "far",
+     1.56,
+     1.86
+    ],
+    [
+     "across",
+     1.86,
+     2.21
+    ],
+    [
+     "the",
+     2.21,
+     2.29
+    ],
+    [
+     "sea,",
+     2.29,
+     2.69
+    ],
+    [
+     "without",
+     2.69,
+     2.97
+    ],
+    [
+     "a",
+     2.97,
+     3.0
+    ],
+    [
+     "rest!",
+     3.0,
+     3.58
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "far across the sea",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Swim in place with Poppy. Paddle, paddle, paddle!",
+   "t0": 22.5,
+   "t1": 29.375,
+   "v0": 22.54066666666667,
+   "dur": 3.731333333333333,
+   "words": [
+    [
+     "Swim",
+     0.01,
+     0.43
+    ],
+    [
+     "in",
+     0.43,
+     0.59
+    ],
+    [
+     "place",
+     0.59,
+     0.97
+    ],
+    [
+     "with",
+     0.97,
+     1.13
+    ],
+    [
+     "Poppy.",
+     1.13,
+     1.8
+    ],
+    [
+     "Paddle,",
+     2.13,
+     2.64
+    ],
+    [
+     "paddle,",
+     2.64,
+     3.16
+    ],
+    [
+     "paddle!",
+     3.16,
+     3.73
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "swim in place",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Hmm. Can a polar bear swim under the water, too? Yes, or no?",
+   "t0": 29.375,
+   "t1": 37.5,
+   "v0": 29.612000000000005,
+   "dur": 4.419625,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.39
+    ],
+    [
+     "Can",
+     0.39,
+     0.6
+    ],
+    [
+     "a",
+     0.6,
+     0.64
+    ],
+    [
+     "polar",
+     0.64,
+     1.09
+    ],
+    [
+     "bear",
+     1.09,
+     1.36
+    ],
+    [
+     "swim",
+     1.36,
+     1.76
+    ],
+    [
+     "under",
+     1.76,
+     1.91
+    ],
+    [
+     "the",
+     1.91,
+     2.01
+    ],
+    [
+     "water,",
+     2.01,
+     2.39
+    ],
+    [
+     "too?",
+     2.39,
+     2.81
+    ],
+    [
+     "Yes,",
+     3.27,
+     3.8
+    ],
+    [
+     "or",
+     3.8,
+     4.0
+    ],
+    [
+     "no?",
+     4.0,
+     4.42
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Hmm. When Poppy dives, does her nose close, or stay open?",
+   "t0": 37.5,
+   "t1": 45.3125,
+   "v0": 37.77162500000001,
+   "dur": 4.136833333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "When",
+     0.65,
+     0.79
+    ],
+    [
+     "Poppy",
+     0.79,
+     1.22
+    ],
+    [
+     "dives,",
+     1.22,
+     1.88
+    ],
+    [
+     "does",
+     1.88,
+     2.08
+    ],
+    [
+     "her",
+     2.08,
+     2.16
+    ],
+    [
+     "nose",
+     2.16,
+     2.56
+    ],
+    [
+     "close,",
+     2.56,
+     3.12
+    ],
+    [
+     "or",
+     3.12,
+     3.3
+    ],
+    [
+     "stay",
+     3.3,
+     3.61
+    ],
+    [
+     "open?",
+     3.61,
+     4.137
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3n",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Yes! Poppy dives under. And her nose closes up tight!",
+   "t0": 45.3125,
+   "t1": 50.0,
+   "v0": 45.648458333333345,
+   "dur": 4.162458333333333,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.47
+    ],
+    [
+     "Poppy",
+     0.47,
+     0.94
+    ],
+    [
+     "dives",
+     0.94,
+     1.41
+    ],
+    [
+     "under.",
+     1.41,
+     1.83
+    ],
+    [
+     "And",
+     2.19,
+     2.32
+    ],
+    [
+     "her",
+     2.32,
+     2.4
+    ],
+    [
+     "nose",
+     2.4,
+     2.89
+    ],
+    [
+     "closes",
+     2.89,
+     3.44
+    ],
+    [
+     "up",
+     3.44,
+     3.62
+    ],
+    [
+     "tight!",
+     3.62,
+     4.16
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "dive",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "On top, her nose is open. Under the water, it closes!",
+   "t0": 50.0,
+   "t1": 54.6875,
+   "v0": 50.35091666666668,
+   "dur": 3.9936666666666665,
+   "words": [
+    [
+     "On",
+     0.01,
+     0.24
+    ],
+    [
+     "top,",
+     0.24,
+     0.7
+    ],
+    [
+     "her",
+     0.7,
+     0.83
+    ],
+    [
+     "nose",
+     0.83,
+     1.28
+    ],
+    [
+     "is",
+     1.28,
+     1.44
+    ],
+    [
+     "open.",
+     1.44,
+     1.95
+    ],
+    [
+     "Under",
+     2.37,
+     2.58
+    ],
+    [
+     "the",
+     2.58,
+     2.69
+    ],
+    [
+     "water,",
+     2.69,
+     3.11
+    ],
+    [
+     "it",
+     3.11,
+     3.21
+    ],
+    [
+     "closes!",
+     3.21,
+     3.99
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: nose closes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Pinch your nose closed, like a diving polar bear!",
+   "t0": 54.6875,
+   "t1": 61.5625,
+   "v0": 54.884583333333346,
+   "dur": 3.4796666666666667,
+   "words": [
+    [
+     "Pinch",
+     0.0,
+     0.32
+    ],
+    [
+     "your",
+     0.32,
+     0.42
+    ],
+    [
+     "nose",
+     0.42,
+     0.84
+    ],
+    [
+     "closed,",
+     0.84,
+     1.52
+    ],
+    [
+     "like",
+     1.8,
+     1.97
+    ],
+    [
+     "a",
+     1.97,
+     2.02
+    ],
+    [
+     "diving",
+     2.02,
+     2.58
+    ],
+    [
+     "polar",
+     2.58,
+     3.02
+    ],
+    [
+     "bear!",
+     3.02,
+     3.48
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "pinch your nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Let's count Poppy's bubbles! One, two, three!",
+   "t0": 61.5625,
+   "t1": 65.3125,
+   "v0": 61.70425000000001,
+   "dur": 3.1582083333333335,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.35
+    ],
+    [
+     "count",
+     0.35,
+     0.67
+    ],
+    [
+     "Poppy's",
+     0.67,
+     1.15
+    ],
+    [
+     "bubbles!",
+     1.15,
+     1.82
+    ],
+    [
+     "One,",
+     2.08,
+     2.38
+    ],
+    [
+     "two,",
+     2.38,
+     2.61
+    ],
+    [
+     "three!",
+     2.61,
+     3.158
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the bubbles",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Under the water, her eyes see well. And she can stay under for more than a minute!",
+   "t0": 65.3125,
+   "t1": 70.9375,
+   "v0": 65.40245833333334,
+   "dur": 5.142541666666666,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.29
+    ],
+    [
+     "the",
+     0.29,
+     0.39
+    ],
+    [
+     "water,",
+     0.39,
+     1.03
+    ],
+    [
+     "her",
+     1.21,
+     1.43
+    ],
+    [
+     "eyes",
+     1.43,
+     1.82
+    ],
+    [
+     "see",
+     1.82,
+     2.09
+    ],
+    [
+     "well.",
+     2.09,
+     2.53
+    ],
+    [
+     "And",
+     2.97,
+     3.1
+    ],
+    [
+     "she",
+     3.1,
+     3.22
+    ],
+    [
+     "can",
+     3.22,
+     3.38
+    ],
+    [
+     "stay",
+     3.38,
+     3.76
+    ],
+    [
+     "under",
+     3.76,
+     3.99
+    ],
+    [
+     "for",
+     3.99,
+     4.14
+    ],
+    [
+     "more",
+     4.14,
+     4.44
+    ],
+    [
+     "than",
+     4.44,
+     4.6
+    ],
+    [
+     "a",
+     4.6,
+     4.64
+    ],
+    [
+     "minute!",
+     4.64,
+     5.14
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sees well, a minute",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Then up she comes again. Splash!",
+   "t0": 70.9375,
+   "t1": 73.75,
+   "v0": 71.08500000000002,
+   "dur": 2.391208333333333,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.22
+    ],
+    [
+     "up",
+     0.22,
+     0.38
+    ],
+    [
+     "she",
+     0.38,
+     0.53
+    ],
+    [
+     "comes",
+     0.53,
+     0.86
+    ],
+    [
+     "again.",
+     0.86,
+     1.35
+    ],
+    [
+     "Splash!",
+     1.6,
+     2.39
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "up again",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Say it with me. Polar bears swim for hours!",
+   "t0": 73.75,
+   "t1": 77.5,
+   "v0": 74.01620833333337,
+   "dur": 3.183291666666667,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.51
+    ],
+    [
+     "me.",
+     0.51,
+     0.83
+    ],
+    [
+     "Polar",
+     1.14,
+     1.56
+    ],
+    [
+     "bears",
+     1.56,
+     1.92
+    ],
+    [
+     "swim",
+     1.92,
+     2.34
+    ],
+    [
+     "for",
+     2.34,
+     2.53
+    ],
+    [
+     "hours!",
+     2.53,
+     3.18
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: hours",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Quick check! Can a polar bear swim for a long, long time? Yes, or no?",
+   "t0": 77.5,
+   "t1": 86.5625,
+   "v0": 77.73950000000004,
+   "dur": 5.215875,
+   "words": [
+    [
+     "Quick",
+     0.01,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.68
+    ],
+    [
+     "Can",
+     0.68,
+     0.87
+    ],
+    [
+     "a",
+     0.87,
+     0.92
+    ],
+    [
+     "polar",
+     0.92,
+     1.31
+    ],
+    [
+     "bear",
+     1.31,
+     1.58
+    ],
+    [
+     "swim",
+     1.58,
+     2.05
+    ],
+    [
+     "for",
+     2.05,
+     2.25
+    ],
+    [
+     "a",
+     2.25,
+     2.31
+    ],
+    [
+     "long,",
+     2.31,
+     2.77
+    ],
+    [
+     "long",
+     2.77,
+     3.08
+    ],
+    [
+     "time?",
+     3.08,
+     3.58
+    ],
+    [
+     "Yes,",
+     4.09,
+     4.65
+    ],
+    [
+     "or",
+     4.65,
+     4.81
+    ],
+    [
+     "no?",
+     4.81,
+     5.216
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Yes! For hours. You remembered!",
+   "t0": 86.5625,
+   "t1": 89.2524166666667,
+   "v0": 86.69537500000004,
+   "dur": 2.1370416666666667,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.5
+    ],
+    [
+     "For",
+     0.5,
+     0.7
+    ],
+    [
+     "hours.",
+     0.7,
+     1.28
+    ],
+    [
+     "You",
+     1.28,
+     1.48
+    ],
+    [
+     "remembered!",
+     1.48,
+     2.137
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

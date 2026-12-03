@@ -46,9 +46,9 @@
 [INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
 [hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
 [BrowserManager] Browser launched (HeadlessChrome/158.0.8127.88, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
-[initSession:screenshot] page.goto start (0ms)
-[initSession:screenshot] page.goto complete (206ms)
-[initSession:screenshot] GSAP proxy flush complete (213ms)
+[initSession:screenshot] page.goto start (1ms)
+[initSession:screenshot] page.goto complete (244ms)
+[initSession:screenshot] GSAP proxy flush complete (250ms)
 [Browser:WARN] GSAP target #s0c1,#s0c2 not found. https://gsap.com
 [Browser:WARN] GSAP target #s1c1,#s1c2 not found. https://gsap.com
 [Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
@@ -69,15 +69,11 @@
 [Browser:WARN] GSAP target #s69c1,#s69c2 not found. https://gsap.com
 [Browser:WARN] GSAP target #s70c1,#s70c2 not found. https://gsap.com
 [HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
-[initSession:screenshot] pollHfReady complete (1236ms)
-[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1241ms)
-[initSession:screenshot] applyVideoMetadataHints complete (1241ms)
-[initSession:screenshot] media + fonts + tailwind ready (1245ms)
-[initSession:screenshot] static-frame dedup: disabled (eligible) (1275ms)
-
-  This project pins hyperframes@0.8.231 (latest 0.10.10).
-  Bump it: npx hyperframes@latest upgrade --project
-
+[initSession:screenshot] pollHfReady complete (1470ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1478ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1478ms)
+[initSession:screenshot] media + fonts + tailwind ready (1482ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1512ms)
 4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep27/zc_ep27.mp4
 FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep27/zc_ep27.mp4 370.2 s
 EXIT 0

@@ -123,14 +123,14 @@ def saguaro(p):
                 f'<path d="M{x0 + dx} {y0 - 10} V{y0 - up + 10}" stroke="{D}" stroke-width="6" fill="none"/>')
     sp = "".join(f'<path d="M{x} {y} l{d * 14} -8 M{x} {y} l{d * 14} 8" stroke="#fff3c4" stroke-width="4" stroke-linecap="round"/>' for x, y, d in
                  ((-52, -160, -1), (52, -240, 1), (-52, -380, -1), (52, -520, 1), (-52, -640, -1), (52, -760, 1), (-180, -380, -1), (180, -500, 1), (-150, -660, -1)))
-    shade = f'<path d="M20 4 L560 -6 Q600 4 560 16 L20 18Z" fill="{SHADE}" opacity=".35"/>'
+    shade = f'<path d="M20 -6 L620 -16 Q680 4 620 24 L20 26Z" fill="{SHADE}" opacity=".42"/>'
     trunk = (f'<rect x="-60" y="-820" width="120" height="830" rx="60" fill="{INK}"/><rect x="-52" y="-812" width="104" height="818" rx="52" fill="{G}"/>'
              + "".join(f'<path d="M{x} -20 V-790" stroke="{D}" stroke-width="6"/>' for x in (-20, 20)))
     return (f'<g id="{p}">{shade}' + arm(-40, -260, -110, 170) + arm(40, -380, 110, 180) + arm(-40, -560, -80, 140, 50) + trunk + sp + '</g>')
 
 
 def duneshade(p):
-    return (f'<g id="{p}"><path d="M0 -6 C120 -40 420 -30 620 0 C420 40 120 46 0 30Z" fill="{SHADE}" opacity=".36"/></g>')
+    return (f'<g id="{p}"><path d="M-80 -40 C120 -70 460 -50 660 6 C460 70 120 80 -80 60Z" fill="{SHADE}" opacity=".42"/></g>')
 
 
 def shade(p):

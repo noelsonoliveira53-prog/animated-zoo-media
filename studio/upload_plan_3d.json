@@ -4687,12 +4687,45 @@
   "date": "2026-12-03",
   "time": "3:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Sandy Find Some Shade?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 2 2026 7:30 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVBcsf7f7eexSYzp9Q): Desert week, Sandy the baby camel. In production."
+  "note": "Claimed and built Dec 2 2026 by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVBcsf7f7eexSYzp9Q): Desert week, Sandy the baby camel (Milo, Mama). Facts read at the source Dec 2 about 7:45 PM ET (Natural History Museum London, San Diego Zoo Wildlife Alliance Library, Live Science, Popular Science; quotes in the episode docstring). Plan check passing (run again right before to_upload), listen.py --episode: no click, CLASH lines only the bed's known E over F and the reveal bell, none in the tune shots; stills of every shot (end twice, middle, questions with signs up, changed shots again); rendered in 4K twice (render 1: pace_check 8.2 s and 8.5 s, sun cut at the top, a head at the frame edge, legs board touching the top; all fixed); AV1 4K 337.2 s (about 307 s own content + the main intro at both ends) with the like-and-subscribe goodbye; pace 0 stretches over 8 s, watermark and corner sheet, bookends, frames of both renders looked at (middle and end of every shot, every answer reveal, the rhyme and both tune shots), listen.py on the file (measures, does not hear), thumbnail looked at full size and at 168x94, review.py PASS. New places: hotdunes, smallrock, cactusspot, bigdune, dusk. Nobody has heard the voices or tunes. Run note docs/cartoon/runs/za_ep27.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it.",
+  "description": "Can Sandy find some shade? It is a hot day in the desert, and Milo the bluebird needs a cool, shady spot to rest his wings. Sandy the baby camel helps him look. But the little rock's shade is too small, the tall cactus is too prickly, and the big dune's shade moves away... Then Sandy has her very own idea. A gentle desert adventure for ages 2-6 about helping a friend, with questions to answer, moves to copy, cactus arms to count and a little tune.\nKids see that a camel's thick coat keeps the heat out on hot desert days, that a camel's long legs keep its body up, away from the hot ground, and that desert nights are much cooler than desert days.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNatural History Museum, London (how camels survive in deserts); San Diego Zoo Wildlife Alliance Library (camel fact sheet); Live Science (why deserts get cold at night); Popular Science (how hot it gets in the desert).\n\n#TheAnimatedZoo #Camel #Desert #Shade #KidsCartoon #KidsLearning",
+  "tags": [
+   "baby camel",
+   "camel for kids",
+   "desert for kids",
+   "desert animals for kids",
+   "shade for kids",
+   "hot and cold for kids",
+   "friendship story for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "nature for kids",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep27.jpg",
+  "thumb_text": "SO COOL!",
+  "seconds": 337.2,
+  "hashtags_topic": [
+   "#Camel",
+   "#Desert",
+   "#Shade"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Camel",
+   "#Desert",
+   "#Shade",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

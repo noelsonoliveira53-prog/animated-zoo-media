@@ -1,8 +1,8 @@
 # gc_ep10 "Why Does the Moon Change Shape? Gizmo Explains" (Gizmo daily run, Dec 2 9:40 PM to Dec 3 ET, session_014CFVfVv9yttgEVQvko89Hvv)
 
 ## Result in one line
-A new 2D explainer on the Moon's phases (Gizmo's main intro at both ends) and its three Shorts were built and checked; entries "to_upload" for
-Dec 5 2:10 PM (explainer) and Dec 6 7:10 PM / Dec 7 12:10 PM / Dec 8 8:10 AM (Shorts). Upload: see "Upload" below.
+A new 2D explainer on the Moon's phases (Gizmo's main intro at both ends) and its three Shorts were built, checked and SCHEDULED on Gizmo Explains:
+gc_ep10 _ZrT_nfw1YU (Dec 5 2:10 PM), gc_ep10_short1 WYdc0KNDcIU (Dec 6 7:10 PM), gc_ep10_short2 NsZg0YTpS38 (Dec 7 12:10 PM), gc_ep10_short3 oHcnZTjgiK8 (Dec 8 8:10 AM).
 
 `upload_guard.py --audit --channel gizmo` at the start: 36 live videos, 0 failures. `--next` printed nothing unfinished and no Shorts missing;
 this run took the next title (gc_ep10, "Why Does the Moon Change Shape?", angle "we see the sunlit part; the Moon keeps its shape"), claimed in
@@ -67,3 +67,23 @@ Safe: copy-me actions are arms out wide, a circle in the air, curling up small, 
 - How Gizmo's voice and the music sound to a person (listen.py measures; it does not hear). Pronunciation ("gibbous", "waning") is Noelson's call.
 - review.py: no lesson spec for the word check, no --job for the scene plan (as for gc_ep01-09).
 - No dub tracks (the 3-language rule waits for Noelson's yes on a voice).
+
+## Upload
+Dec 3, about 12:40-1:10 AM ET.
+- No other upload commit in the 30 minutes before (the newest commits were this run's own and za_ep27's in-production build). Studio was on The Animated Zoo
+  and was switched with avatar menu > Switch account > Gizmo Explains; drawer "Gizmo Explains" and URL channel id UCJaMYOrKCEA54kaOMyYNiKQ read before arming
+  each file and again on each dialog's Schedule step.
+- window.__SHA = cf5e8a0 (the "to_upload" commit); window.__PLAN = upload_plan_gizmo_v3.json (helpers pasted, zmeta reading __PLAN); upload_guard OK TO UPLOAD x4;
+  zlive live = [] on the Videos list (rows_read 18) and the Shorts list (30); each armed file's size matched the local file (81685961 = AV1 of render 2; Shorts
+  40027415 / 46332121 (render 2) / 47141478); thumbnails 109771 / 145178 / 133520 / 146420 bytes, matching brand/gizmo.
+- Made for kids, custom thumbnail (data: image in the dialog, looked at), title and description (hashtag line last) from the plan; date typed first, then time;
+  each confirmation read ("will be set to public on December 5, 2026 at 2:10 PM", Dec 6 7:10 PM, Dec 7 12:10 PM, Dec 8 8:10 AM). Each id committed and pushed
+  right after its confirmation.
+- Studio's checks: the explainer showed "We're still checking your content" (acknowledged with "Got it", as for gc_ep06-09); Shorts 1-3 read "Checks complete.
+  No issues found." when scheduled.
+- Dialog note: on the Shorts the first click on Schedule (right after the time's Return) did nothing; a second click after zread() scheduled (once only after
+  the checks had finished). The "Select files" click also missed twice on Shorts 2 and 3 (window.__q stayed 1); clicking it again (by ref) worked.
+- Upload count: upload_guard counted 10 in the 24 hours before (commit log), 14 with these four; Studio showed no "Daily upload limit reached".
+- Studio switched back to The Animated Zoo (drawer "The Animated Zoo", URL UC1YuY8nqnViTtm85qxE_M1w).
+- Disk: the session's disk filled during the upload prep (a `git fetch --deepen=60` had grown .git to 21 GB); the full checkout's old videos were taken out of
+  the working tree with the light sparse-checkout pattern (nothing deleted from git).

@@ -1,0 +1,1867 @@
+{
+ "id": "zc_ep29_short1",
+ "total": 89.15204166666669,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.2,
+  "shots": 16,
+  "visual_changes": 100,
+  "mean_gap": 0.89,
+  "longest_gap": 4.21,
+  "longest_gap_at": 4.9,
+  "over_6s": [],
+  "places": [
+   "tbeach",
+   "zoo_eve",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 16.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.57,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "184/184",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 25.0,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the beach at night hook: how does it hatch?"
+  ],
+  [
+   0.2,
+   "action",
+   "the sand wiggles"
+  ],
+  [
+   0.87,
+   "action",
+   "b1 pops up out of the sand"
+  ],
+  [
+   2.63,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new place",
+   "the picture board secret 1"
+  ],
+  [
+   4.92,
+   "word",
+   "1"
+  ],
+  [
+   9.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   9.13,
+   "word",
+   "EGGS!"
+  ],
+  [
+   10.0,
+   "new shot",
+   "the picture board question 1a"
+  ],
+  [
+   12.16,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   14.43,
+   "sign",
+   "NOSE"
+  ],
+  [
+   14.78,
+   "sign",
+   "TAIL"
+  ],
+  [
+   16.51,
+   "thinking dot",
+   "1"
+  ],
+  [
+   17.18,
+   "thinking dot",
+   "2"
+  ],
+  [
+   17.86,
+   "thinking dot",
+   "3"
+  ],
+  [
+   18.34,
+   "answer",
+   "NOSE"
+  ],
+  [
+   19.69,
+   "new shot",
+   "the picture board board: the egg hatches"
+  ],
+  [
+   23.1,
+   "action",
+   "a crack in the shell"
+  ],
+  [
+   23.1,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.51,
+   "action",
+   "the baby's head peeks out"
+  ],
+  [
+   24.51,
+   "action",
+   "the top of the shell pops off"
+  ],
+  [
+   24.51,
+   "word",
+   "CRACK!"
+  ],
+  [
+   25.31,
+   "new shot",
+   "the picture board board: the bump on the nose"
+  ],
+  [
+   26.8,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.8,
+   "action",
+   "an arrow points at the bump"
+  ],
+  [
+   26.8,
+   "word",
+   "BUMP!"
+  ],
+  [
+   27.38,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.62,
+   "new place",
+   "the zoo at sunset tap your nose"
+  ],
+  [
+   30.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   33.68,
+   "action",
+   "milo hops"
+  ],
+  [
+   33.68,
+   "word",
+   "TAP, TAP!"
+  ],
+  [
+   36.1,
+   "action",
+   "milo hops"
+  ],
+  [
+   37.81,
+   "new place",
+   "the picture board board: they dig up"
+  ],
+  [
+   39.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   41.65,
+   "action",
+   "the babies dig up"
+  ],
+  [
+   41.96,
+   "word",
+   "UP!"
+  ],
+  [
+   43.44,
+   "new shot",
+   "the picture board question 1b"
+  ],
+  [
+   45.21,
+   "sign",
+   "ALONE"
+  ],
+  [
+   45.56,
+   "sign",
+   "TOGETHER"
+  ],
+  [
+   47.2,
+   "thinking dot",
+   "1"
+  ],
+  [
+   47.87,
+   "thinking dot",
+   "2"
+  ],
+  [
+   48.54,
+   "thinking dot",
+   "3"
+  ],
+  [
+   49.03,
+   "answer",
+   "TOGETHER"
+  ],
+  [
+   50.31,
+   "new shot",
+   "the picture board board: all together"
+  ],
+  [
+   50.73,
+   "word",
+   "TOGETHER!"
+  ],
+  [
+   51.63,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   52.84,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   52.84,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   53.21,
+   "action",
+   "sand flies up"
+  ],
+  [
+   53.21,
+   "action",
+   "they dig higher"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the picture board board: dig and rest"
+  ],
+  [
+   56.29,
+   "action",
+   "they dig a little more"
+  ],
+  [
+   56.85,
+   "word",
+   "REST!"
+  ],
+  [
+   57.68,
+   "action",
+   "they dig a little more"
+  ],
+  [
+   58.66,
+   "action",
+   "they dig a little more"
+  ],
+  [
+   58.66,
+   "word",
+   "UP!"
+  ],
+  [
+   59.69,
+   "new place",
+   "the zoo gate dig with your hands"
+  ],
+  [
+   60.05,
+   "action",
+   "milo hops"
+  ],
+  [
+   62.4,
+   "action",
+   "milo hops"
+  ],
+  [
+   62.4,
+   "word",
+   "DIG!"
+  ],
+  [
+   65.26,
+   "action",
+   "milo hops"
+  ],
+  [
+   66.88,
+   "new place",
+   "the beach at night count the babies"
+  ],
+  [
+   67.08,
+   "action",
+   "the sand wiggles"
+  ],
+  [
+   69.98,
+   "action",
+   "b1 pops up out of the sand"
+  ],
+  [
+   69.98,
+   "word",
+   "1"
+  ],
+  [
+   70.34,
+   "action",
+   "b2 pops up out of the sand"
+  ],
+  [
+   70.34,
+   "word",
+   "2"
+  ],
+  [
+   70.62,
+   "action",
+   "b3 pops up out of the sand"
+  ],
+  [
+   70.62,
+   "word",
+   "3"
+  ],
+  [
+   71.56,
+   "new shot",
+   "the beach at night out at night"
+  ],
+  [
+   71.94,
+   "action",
+   "b1 crawls along"
+  ],
+  [
+   71.94,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   71.94,
+   "action",
+   "b2 crawls along"
+  ],
+  [
+   71.94,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   71.94,
+   "action",
+   "b3 crawls along"
+  ],
+  [
+   71.94,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   72.44,
+   "word",
+   "NIGHT!"
+  ],
+  [
+   75.0,
+   "new shot",
+   "the beach at night say it: dig up together"
+  ],
+  [
+   75.07,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   75.07,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   75.07,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   75.07,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   75.07,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   78.75,
+   "new shot",
+   "the beach at night question 1c"
+  ],
+  [
+   80.28,
+   "action",
+   "b1 nods"
+  ],
+  [
+   81.6,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   81.6,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   81.6,
+   "sign",
+   "YES"
+  ],
+  [
+   81.95,
+   "sign",
+   "NO"
+  ],
+  [
+   83.17,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.85,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.52,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.01,
+   "answer",
+   "YES"
+  ],
+  [
+   86.25,
+   "new shot",
+   "the beach at night great job 1"
+  ],
+  [
+   86.27,
+   "action",
+   "b1 looks happy"
+  ],
+  [
+   86.44,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   86.44,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   86.44,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   86.44,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   87.01,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "tbeach",
+   "say": "How does a baby sea turtle get out of its egg?",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.5782083333333334,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.26
+    ],
+    [
+     "does",
+     0.26,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.45
+    ],
+    [
+     "baby",
+     0.45,
+     0.93
+    ],
+    [
+     "sea",
+     0.93,
+     1.21
+    ],
+    [
+     "turtle",
+     1.21,
+     1.67
+    ],
+    [
+     "get",
+     1.67,
+     1.86
+    ],
+    [
+     "out",
+     1.86,
+     1.97
+    ],
+    [
+     "of",
+     1.97,
+     2.04
+    ],
+    [
+     "its",
+     2.04,
+     2.21
+    ],
+    [
+     "egg?",
+     2.21,
+     2.578
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: how does it hatch?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Baby secret number one! Deep under the sand, the babies are inside their eggs.",
+   "t0": 3.4375,
+   "t1": 10.0,
+   "v0": 3.5382083333333334,
+   "dur": 6.133041666666666,
+   "words": [
+    [
+     "Baby",
+     0.0,
+     0.51
+    ],
+    [
+     "secret",
+     0.51,
+     1.08
+    ],
+    [
+     "number",
+     1.08,
+     1.38
+    ],
+    [
+     "one!",
+     1.38,
+     1.88
+    ],
+    [
+     "Deep",
+     2.43,
+     2.77
+    ],
+    [
+     "under",
+     2.77,
+     2.97
+    ],
+    [
+     "the",
+     2.97,
+     3.06
+    ],
+    [
+     "sand,",
+     3.06,
+     3.69
+    ],
+    [
+     "the",
+     3.91,
+     4.01
+    ],
+    [
+     "babies",
+     4.01,
+     4.63
+    ],
+    [
+     "are",
+     4.63,
+     4.79
+    ],
+    [
+     "inside",
+     4.79,
+     5.4
+    ],
+    [
+     "their",
+     5.4,
+     5.59
+    ],
+    [
+     "eggs.",
+     5.59,
+     6.13
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. How does a baby open its egg? With a tiny bump on its nose, or with its tail?",
+   "t0": 10.0,
+   "t1": 19.6875,
+   "v0": 10.21125,
+   "dur": 5.812875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.47
+    ],
+    [
+     "How",
+     0.47,
+     0.68
+    ],
+    [
+     "does",
+     0.68,
+     0.82
+    ],
+    [
+     "a",
+     0.82,
+     0.86
+    ],
+    [
+     "baby",
+     0.86,
+     1.39
+    ],
+    [
+     "open",
+     1.39,
+     1.76
+    ],
+    [
+     "its",
+     1.76,
+     1.95
+    ],
+    [
+     "egg?",
+     1.95,
+     2.33
+    ],
+    [
+     "With",
+     2.83,
+     2.97
+    ],
+    [
+     "a",
+     2.97,
+     3.01
+    ],
+    [
+     "tiny",
+     3.01,
+     3.58
+    ],
+    [
+     "bump",
+     3.58,
+     3.93
+    ],
+    [
+     "on",
+     3.93,
+     4.05
+    ],
+    [
+     "its",
+     4.05,
+     4.22
+    ],
+    [
+     "nose,",
+     4.22,
+     4.81
+    ],
+    [
+     "or",
+     4.81,
+     5.01
+    ],
+    [
+     "with",
+     5.01,
+     5.17
+    ],
+    [
+     "its",
+     5.17,
+     5.35
+    ],
+    [
+     "tail?",
+     5.35,
+     5.81
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "With its nose! A tiny, pointy bump on its nose cuts the shell. Crack!",
+   "t0": 19.6875,
+   "t1": 25.3125,
+   "v0": 19.764125,
+   "dur": 5.331666666666667,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.18
+    ],
+    [
+     "its",
+     0.18,
+     0.36
+    ],
+    [
+     "nose!",
+     0.36,
+     0.97
+    ],
+    [
+     "A",
+     1.23,
+     1.3
+    ],
+    [
+     "tiny,",
+     1.3,
+     1.9
+    ],
+    [
+     "pointy",
+     1.9,
+     2.41
+    ],
+    [
+     "bump",
+     2.41,
+     2.68
+    ],
+    [
+     "on",
+     2.68,
+     2.79
+    ],
+    [
+     "its",
+     2.79,
+     2.94
+    ],
+    [
+     "nose",
+     2.94,
+     3.34
+    ],
+    [
+     "cuts",
+     3.34,
+     3.69
+    ],
+    [
+     "the",
+     3.69,
+     3.78
+    ],
+    [
+     "shell.",
+     3.78,
+     4.3
+    ],
+    [
+     "Crack!",
+     4.75,
+     5.33
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the egg hatches",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Look! Here is the little bump, on the tip of its nose. Hello, baby!",
+   "t0": 25.3125,
+   "t1": 30.625,
+   "v0": 25.63579166666667,
+   "dur": 4.518125,
+   "words": [
+    [
+     "Look!",
+     0.0,
+     0.39
+    ],
+    [
+     "Here",
+     0.39,
+     0.73
+    ],
+    [
+     "is",
+     0.73,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.91
+    ],
+    [
+     "little",
+     0.91,
+     1.16
+    ],
+    [
+     "bump,",
+     1.16,
+     1.5
+    ],
+    [
+     "on",
+     1.5,
+     1.66
+    ],
+    [
+     "the",
+     1.66,
+     1.74
+    ],
+    [
+     "tip",
+     1.74,
+     2.01
+    ],
+    [
+     "of",
+     2.01,
+     2.1
+    ],
+    [
+     "its",
+     2.1,
+     2.27
+    ],
+    [
+     "nose.",
+     2.27,
+     2.91
+    ],
+    [
+     "Hello,",
+     3.37,
+     3.87
+    ],
+    [
+     "baby!",
+     3.87,
+     4.518
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "board: the bump on the nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Tap the tip of your nose, like the baby turtle. Tap, tap!",
+   "t0": 30.625,
+   "t1": 37.8125,
+   "v0": 30.693916666666674,
+   "dur": 3.885375,
+   "words": [
+    [
+     "Tap",
+     0.0,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.47
+    ],
+    [
+     "tip",
+     0.47,
+     0.71
+    ],
+    [
+     "of",
+     0.71,
+     0.78
+    ],
+    [
+     "your",
+     0.78,
+     0.89
+    ],
+    [
+     "nose,",
+     0.89,
+     1.36
+    ],
+    [
+     "like",
+     1.36,
+     1.51
+    ],
+    [
+     "the",
+     1.51,
+     1.6
+    ],
+    [
+     "baby",
+     1.6,
+     2.01
+    ],
+    [
+     "turtle.",
+     2.01,
+     2.51
+    ],
+    [
+     "Tap,",
+     2.99,
+     3.31
+    ],
+    [
+     "tap!",
+     3.31,
+     3.88
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "tap your nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "All the babies hatch at about the same time. Then they dig up, up, up!",
+   "t0": 37.8125,
+   "t1": 43.4375,
+   "v0": 37.91929166666667,
+   "dur": 5.094625,
+   "words": [
+    [
+     "All",
+     0.1,
+     0.31
+    ],
+    [
+     "the",
+     0.31,
+     0.4
+    ],
+    [
+     "babies",
+     0.4,
+     0.89
+    ],
+    [
+     "hatch",
+     0.89,
+     1.31
+    ],
+    [
+     "at",
+     1.31,
+     1.64
+    ],
+    [
+     "about",
+     1.64,
+     1.86
+    ],
+    [
+     "the",
+     1.86,
+     1.93
+    ],
+    [
+     "same",
+     1.93,
+     2.31
+    ],
+    [
+     "time.",
+     2.31,
+     2.86
+    ],
+    [
+     "Then",
+     3.36,
+     3.58
+    ],
+    [
+     "they",
+     3.58,
+     3.73
+    ],
+    [
+     "dig",
+     3.73,
+     4.04
+    ],
+    [
+     "up,",
+     4.04,
+     4.45
+    ],
+    [
+     "up,",
+     4.45,
+     4.76
+    ],
+    [
+     "up!",
+     4.76,
+     5.09
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: they dig up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Do the babies dig alone, or all together?",
+   "t0": 43.4375,
+   "t1": 50.3125,
+   "v0": 43.55391666666667,
+   "dur": 3.1570416666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Do",
+     0.67,
+     0.81
+    ],
+    [
+     "the",
+     0.81,
+     0.9
+    ],
+    [
+     "babies",
+     0.9,
+     1.45
+    ],
+    [
+     "dig",
+     1.45,
+     1.66
+    ],
+    [
+     "alone,",
+     1.66,
+     2.22
+    ],
+    [
+     "or",
+     2.22,
+     2.39
+    ],
+    [
+     "all",
+     2.39,
+     2.57
+    ],
+    [
+     "together?",
+     2.57,
+     3.157
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "All together! When one baby digs, the others dig too. Dig, dig, dig!",
+   "t0": 50.3125,
+   "t1": 55.9375,
+   "v0": 50.45095833333334,
+   "dur": 5.275458333333333,
+   "words": [
+    [
+     "All",
+     0.0,
+     0.28
+    ],
+    [
+     "together!",
+     0.28,
+     1.08
+    ],
+    [
+     "When",
+     1.08,
+     1.18
+    ],
+    [
+     "one",
+     1.18,
+     1.43
+    ],
+    [
+     "baby",
+     1.43,
+     1.78
+    ],
+    [
+     "digs,",
+     1.78,
+     2.25
+    ],
+    [
+     "the",
+     2.25,
+     2.39
+    ],
+    [
+     "others",
+     2.39,
+     2.76
+    ],
+    [
+     "dig",
+     2.76,
+     3.03
+    ],
+    [
+     "too.",
+     3.03,
+     3.52
+    ],
+    [
+     "Dig,",
+     3.99,
+     4.38
+    ],
+    [
+     "dig,",
+     4.38,
+     4.79
+    ],
+    [
+     "dig!",
+     4.79,
+     5.27
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: all together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Dig, and rest. Dig, and rest. Up they go!",
+   "t0": 55.9375,
+   "t1": 59.6875,
+   "v0": 56.26641666666667,
+   "dur": 3.229125,
+   "words": [
+    [
+     "Dig,",
+     0.02,
+     0.43
+    ],
+    [
+     "and",
+     0.43,
+     0.58
+    ],
+    [
+     "rest.",
+     0.58,
+     1.11
+    ],
+    [
+     "Dig,",
+     1.41,
+     1.68
+    ],
+    [
+     "and",
+     1.68,
+     1.8
+    ],
+    [
+     "rest.",
+     1.8,
+     2.39
+    ],
+    [
+     "Up",
+     2.39,
+     2.56
+    ],
+    [
+     "they",
+     2.56,
+     2.71
+    ],
+    [
+     "go!",
+     2.71,
+     3.229
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: dig and rest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Dig with your hands, like the babies. Dig, dig, dig!",
+   "t0": 59.6875,
+   "t1": 66.875,
+   "v0": 60.03554166666667,
+   "dur": 3.7046666666666668,
+   "words": [
+    [
+     "Dig",
+     0.01,
+     0.28
+    ],
+    [
+     "with",
+     0.28,
+     0.41
+    ],
+    [
+     "your",
+     0.41,
+     0.5
+    ],
+    [
+     "hands,",
+     0.5,
+     1.01
+    ],
+    [
+     "like",
+     1.01,
+     1.16
+    ],
+    [
+     "the",
+     1.16,
+     1.24
+    ],
+    [
+     "babies.",
+     1.24,
+     1.97
+    ],
+    [
+     "Dig,",
+     2.36,
+     2.78
+    ],
+    [
+     "dig,",
+     2.78,
+     3.2
+    ],
+    [
+     "dig!",
+     3.2,
+     3.7
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "dig with your hands",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Pop, pop, pop! Let's count the babies. One, two, three!",
+   "t0": 66.875,
+   "t1": 71.5625,
+   "v0": 67.08020833333333,
+   "dur": 4.14325,
+   "words": [
+    [
+     "Pop,",
+     0.0,
+     0.4
+    ],
+    [
+     "pop,",
+     0.4,
+     0.81
+    ],
+    [
+     "pop!",
+     0.81,
+     1.36
+    ],
+    [
+     "Let's",
+     1.36,
+     1.56
+    ],
+    [
+     "count",
+     1.56,
+     1.82
+    ],
+    [
+     "the",
+     1.82,
+     1.9
+    ],
+    [
+     "babies.",
+     1.9,
+     2.59
+    ],
+    [
+     "One,",
+     2.9,
+     3.26
+    ],
+    [
+     "two,",
+     3.26,
+     3.54
+    ],
+    [
+     "three!",
+     3.54,
+     4.14
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the babies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "They come out at night, when the sand is cool.",
+   "t0": 71.5625,
+   "t1": 75.0,
+   "v0": 71.76345833333333,
+   "dur": 2.758125,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.18
+    ],
+    [
+     "come",
+     0.18,
+     0.47
+    ],
+    [
+     "out",
+     0.47,
+     0.61
+    ],
+    [
+     "at",
+     0.61,
+     0.68
+    ],
+    [
+     "night,",
+     0.68,
+     1.16
+    ],
+    [
+     "when",
+     1.37,
+     1.52
+    ],
+    [
+     "the",
+     1.52,
+     1.58
+    ],
+    [
+     "sand",
+     1.58,
+     2.03
+    ],
+    [
+     "is",
+     2.03,
+     2.18
+    ],
+    [
+     "cool.",
+     2.18,
+     2.758
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "out at night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Say it with me. Baby turtles dig up together!",
+   "t0": 75.0,
+   "t1": 78.75,
+   "v0": 75.06158333333335,
+   "dur": 3.23275,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.93
+    ],
+    [
+     "Baby",
+     1.27,
+     1.67
+    ],
+    [
+     "turtles",
+     1.67,
+     2.22
+    ],
+    [
+     "dig",
+     2.22,
+     2.43
+    ],
+    [
+     "up",
+     2.43,
+     2.58
+    ],
+    [
+     "together!",
+     2.58,
+     3.23
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: dig up together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Quick check! Do the babies dig up together? Yes, or no?",
+   "t0": 78.75,
+   "t1": 86.25,
+   "v0": 78.83433333333335,
+   "dur": 3.8520416666666666,
+   "words": [
+    [
+     "Quick",
+     0.01,
+     0.23
+    ],
+    [
+     "check!",
+     0.23,
+     0.71
+    ],
+    [
+     "Do",
+     0.71,
+     0.85
+    ],
+    [
+     "the",
+     0.85,
+     0.94
+    ],
+    [
+     "babies",
+     0.94,
+     1.45
+    ],
+    [
+     "dig",
+     1.45,
+     1.66
+    ],
+    [
+     "up",
+     1.66,
+     1.79
+    ],
+    [
+     "together?",
+     1.79,
+     2.38
+    ],
+    [
+     "Yes,",
+     2.77,
+     3.24
+    ],
+    [
+     "or",
+     3.24,
+     3.42
+    ],
+    [
+     "no?",
+     3.42,
+     3.85
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Yes! Great job, friends!",
+   "t0": 86.25,
+   "t1": 88.75204166666668,
+   "v0": 86.42637500000002,
+   "dur": 1.9056666666666666,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.58
+    ],
+    [
+     "Great",
+     0.58,
+     0.91
+    ],
+    [
+     "job,",
+     0.91,
+     1.28
+    ],
+    [
+     "friends!",
+     1.28,
+     1.906
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

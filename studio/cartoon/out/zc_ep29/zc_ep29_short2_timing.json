@@ -1,0 +1,2011 @@
+{
+ "id": "zc_ep29_short2",
+ "total": 88.6490416666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.6,
+  "shots": 17,
+  "visual_changes": 123,
+  "mean_gap": 0.72,
+  "longest_gap": 4.29,
+  "longest_gap_at": 0.7,
+  "over_6s": [],
+  "places": [
+   "tbeach",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 21.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.21,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "187/187",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 27.1,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the beach at night hook: which way?"
+  ],
+  [
+   0.2,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   0.2,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   0.2,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   0.2,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   0.71,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "the beach at night secret 2"
+  ],
+  [
+   5.92,
+   "word",
+   "2"
+  ],
+  [
+   7.53,
+   "action",
+   "b3 nods"
+  ],
+  [
+   8.88,
+   "action",
+   "b1 nods"
+  ],
+  [
+   9.39,
+   "word",
+   "WHICH WAY?"
+  ],
+  [
+   9.69,
+   "new shot",
+   "the beach at night question 2a"
+  ],
+  [
+   12.37,
+   "sign",
+   "DUNES"
+  ],
+  [
+   12.72,
+   "sign",
+   "SEA"
+  ],
+  [
+   13.16,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   14.64,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.31,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.99,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.47,
+   "answer",
+   "SEA"
+  ],
+  [
+   17.81,
+   "new shot",
+   "the beach at night the moon shines on the sea"
+  ],
+  [
+   17.98,
+   "word",
+   "SHINY!"
+  ],
+  [
+   19.42,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.63,
+   "action",
+   "the moonlight twinkles on the water"
+  ],
+  [
+   22.19,
+   "new place",
+   "the picture board (blue) board: dark and bright"
+  ],
+  [
+   22.32,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   22.32,
+   "word",
+   "DARK"
+  ],
+  [
+   23.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.7,
+   "word",
+   "BRIGHT!"
+  ],
+  [
+   25.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.5,
+   "new place",
+   "the beach at night that way"
+  ],
+  [
+   28.61,
+   "action",
+   "b1 crawls along"
+  ],
+  [
+   28.61,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   28.61,
+   "action",
+   "b2 crawls along"
+  ],
+  [
+   28.61,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   28.61,
+   "action",
+   "b3 crawls along"
+  ],
+  [
+   28.61,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   28.61,
+   "action",
+   "b4 crawls along"
+  ],
+  [
+   28.61,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   30.69,
+   "action",
+   "an arrow points to the sea"
+  ],
+  [
+   30.94,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.94,
+   "word",
+   "THAT WAY!"
+  ],
+  [
+   31.56,
+   "new shot",
+   "the beach at night question 2b"
+  ],
+  [
+   34.23,
+   "sign",
+   "MOON"
+  ],
+  [
+   34.58,
+   "sign",
+   "SUN"
+  ],
+  [
+   35.94,
+   "thinking dot",
+   "1"
+  ],
+  [
+   36.62,
+   "thinking dot",
+   "2"
+  ],
+  [
+   37.29,
+   "thinking dot",
+   "3"
+  ],
+  [
+   37.78,
+   "answer",
+   "MOON"
+  ],
+  [
+   39.06,
+   "new shot",
+   "the beach at night count the stars"
+  ],
+  [
+   39.31,
+   "word",
+   "MOON!"
+  ],
+  [
+   41.82,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   41.82,
+   "word",
+   "3"
+  ],
+  [
+   42.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   42.99,
+   "word",
+   "1"
+  ],
+  [
+   43.35,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   43.35,
+   "word",
+   "2"
+  ],
+  [
+   44.38,
+   "new place",
+   "the zoo gate point to the sea"
+  ],
+  [
+   44.75,
+   "action",
+   "milo hops"
+  ],
+  [
+   46.32,
+   "action",
+   "milo hops"
+  ],
+  [
+   46.32,
+   "word",
+   "POINT!"
+  ],
+  [
+   48.81,
+   "action",
+   "milo hops"
+  ],
+  [
+   50.31,
+   "new place",
+   "the beach at night follow the light"
+  ],
+  [
+   51.32,
+   "action",
+   "b1 crawls along"
+  ],
+  [
+   51.32,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   51.32,
+   "action",
+   "b2 crawls along"
+  ],
+  [
+   51.32,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   51.32,
+   "action",
+   "b3 crawls along"
+  ],
+  [
+   51.32,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   51.32,
+   "action",
+   "b4 crawls along"
+  ],
+  [
+   51.32,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   52.59,
+   "word",
+   "CRAWL!"
+  ],
+  [
+   54.38,
+   "new shot",
+   "the beach at night they hurry"
+  ],
+  [
+   54.78,
+   "action",
+   "b1 crawls along"
+  ],
+  [
+   54.78,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   54.78,
+   "action",
+   "b2 crawls along"
+  ],
+  [
+   54.78,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   54.78,
+   "action",
+   "b3 crawls along"
+  ],
+  [
+   54.78,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   54.78,
+   "action",
+   "b4 crawls along"
+  ],
+  [
+   54.78,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   55.39,
+   "word",
+   "QUICK!"
+  ],
+  [
+   57.5,
+   "new shot",
+   "the beach at night question 2d"
+  ],
+  [
+   59.81,
+   "sign",
+   "DUNES"
+  ],
+  [
+   60.16,
+   "sign",
+   "SEA"
+  ],
+  [
+   61.98,
+   "thinking dot",
+   "1"
+  ],
+  [
+   62.66,
+   "thinking dot",
+   "2"
+  ],
+  [
+   63.33,
+   "thinking dot",
+   "3"
+  ],
+  [
+   63.82,
+   "answer",
+   "SEA"
+  ],
+  [
+   65.0,
+   "new shot",
+   "the beach at night a shiny road"
+  ],
+  [
+   65.59,
+   "word",
+   "SEA!"
+  ],
+  [
+   66.75,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   69.17,
+   "action",
+   "the moonlight twinkles"
+  ],
+  [
+   70.0,
+   "new shot",
+   "the beach at night the line where the sky meets the sea"
+  ],
+  [
+   70.42,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   70.42,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   70.42,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   70.42,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   70.87,
+   "action",
+   "the line where the sky meets the sea lights up"
+  ],
+  [
+   71.72,
+   "word",
+   "SKY"
+  ],
+  [
+   72.18,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   72.6,
+   "word",
+   "SEA"
+  ],
+  [
+   73.44,
+   "new shot",
+   "the beach at night say it: crawl to the bright sea"
+  ],
+  [
+   73.64,
+   "action",
+   "b1 crawls along"
+  ],
+  [
+   73.64,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   73.64,
+   "action",
+   "b2 crawls along"
+  ],
+  [
+   73.64,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   73.64,
+   "action",
+   "b3 crawls along"
+  ],
+  [
+   73.64,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   73.64,
+   "action",
+   "b4 crawls along"
+  ],
+  [
+   73.64,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   73.64,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   77.5,
+   "new place",
+   "the picture board (blue) question 2c"
+  ],
+  [
+   79.98,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   79.98,
+   "sign",
+   "DARK"
+  ],
+  [
+   80.33,
+   "sign",
+   "BRIGHT"
+  ],
+  [
+   80.88,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   82.13,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.81,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.48,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.97,
+   "answer",
+   "BRIGHT"
+  ],
+  [
+   85.31,
+   "new shot",
+   "the picture board (blue) super"
+  ],
+  [
+   85.67,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   86.65,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "tbeach",
+   "say": "Little sea turtles on the sand at night. Which way is the sea?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.126083333333334,
+   "words": [
+    [
+     "Little",
+     0.01,
+     0.29
+    ],
+    [
+     "sea",
+     0.29,
+     0.61
+    ],
+    [
+     "turtles",
+     0.61,
+     1.13
+    ],
+    [
+     "on",
+     1.13,
+     1.29
+    ],
+    [
+     "the",
+     1.29,
+     1.36
+    ],
+    [
+     "sand",
+     1.36,
+     1.83
+    ],
+    [
+     "at",
+     1.83,
+     1.92
+    ],
+    [
+     "night.",
+     1.92,
+     2.36
+    ],
+    [
+     "Which",
+     2.73,
+     3.03
+    ],
+    [
+     "way",
+     3.03,
+     3.29
+    ],
+    [
+     "is",
+     3.29,
+     3.47
+    ],
+    [
+     "the",
+     3.47,
+     3.56
+    ],
+    [
+     "sea?",
+     3.56,
+     4.126
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: which way?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Secret number two! The babies are out. Which way is the sea?",
+   "t0": 5.0,
+   "t1": 9.6875,
+   "v0": 5.086083333333334,
+   "dur": 4.304375,
+   "words": [
+    [
+     "Secret",
+     0.01,
+     0.52
+    ],
+    [
+     "number",
+     0.52,
+     0.83
+    ],
+    [
+     "two!",
+     0.83,
+     1.35
+    ],
+    [
+     "The",
+     1.6,
+     1.7
+    ],
+    [
+     "babies",
+     1.7,
+     2.28
+    ],
+    [
+     "are",
+     2.28,
+     2.44
+    ],
+    [
+     "out.",
+     2.44,
+     2.85
+    ],
+    [
+     "Which",
+     3.06,
+     3.32
+    ],
+    [
+     "way",
+     3.32,
+     3.55
+    ],
+    [
+     "is",
+     3.55,
+     3.71
+    ],
+    [
+     "the",
+     3.71,
+     3.79
+    ],
+    [
+     "sea?",
+     3.79,
+     4.3
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Hmm. Which way is brighter? The dark dunes, or the shiny sea?",
+   "t0": 9.6875,
+   "t1": 17.8125,
+   "v0": 9.930458333333334,
+   "dur": 4.223541666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.47
+    ],
+    [
+     "Which",
+     0.47,
+     0.75
+    ],
+    [
+     "way",
+     0.75,
+     0.89
+    ],
+    [
+     "is",
+     0.89,
+     1.02
+    ],
+    [
+     "brighter?",
+     1.02,
+     1.61
+    ],
+    [
+     "The",
+     2.02,
+     2.11
+    ],
+    [
+     "dark",
+     2.11,
+     2.44
+    ],
+    [
+     "dunes,",
+     2.44,
+     3.04
+    ],
+    [
+     "or",
+     3.04,
+     3.15
+    ],
+    [
+     "the",
+     3.15,
+     3.23
+    ],
+    [
+     "shiny",
+     3.23,
+     3.75
+    ],
+    [
+     "sea?",
+     3.75,
+     4.22
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "The shiny sea! The moon and the stars shine on the water.",
+   "t0": 17.8125,
+   "t1": 22.1875,
+   "v0": 17.894000000000002,
+   "dur": 3.878791666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "shiny",
+     0.09,
+     0.6
+    ],
+    [
+     "sea!",
+     0.6,
+     1.08
+    ],
+    [
+     "The",
+     1.45,
+     1.53
+    ],
+    [
+     "moon",
+     1.53,
+     1.94
+    ],
+    [
+     "and",
+     1.94,
+     2.07
+    ],
+    [
+     "the",
+     2.07,
+     2.13
+    ],
+    [
+     "stars",
+     2.13,
+     2.74
+    ],
+    [
+     "shine",
+     2.74,
+     3.17
+    ],
+    [
+     "on",
+     3.17,
+     3.29
+    ],
+    [
+     "the",
+     3.29,
+     3.36
+    ],
+    [
+     "water.",
+     3.36,
+     3.879
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the moon shines on the sea",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Dark on this side. Bright on this side. The sea is the brightest place!",
+   "t0": 22.1875,
+   "t1": 27.5,
+   "v0": 22.312791666666673,
+   "dur": 4.946625,
+   "words": [
+    [
+     "Dark",
+     0.01,
+     0.39
+    ],
+    [
+     "on",
+     0.39,
+     0.5
+    ],
+    [
+     "this",
+     0.5,
+     0.66
+    ],
+    [
+     "side.",
+     0.66,
+     1.18
+    ],
+    [
+     "Bright",
+     1.39,
+     1.8
+    ],
+    [
+     "on",
+     1.8,
+     1.9
+    ],
+    [
+     "this",
+     1.9,
+     2.06
+    ],
+    [
+     "side.",
+     2.06,
+     2.57
+    ],
+    [
+     "The",
+     2.96,
+     3.04
+    ],
+    [
+     "sea",
+     3.04,
+     3.46
+    ],
+    [
+     "is",
+     3.46,
+     3.6
+    ],
+    [
+     "the",
+     3.6,
+     3.68
+    ],
+    [
+     "brightest",
+     3.68,
+     4.41
+    ],
+    [
+     "place!",
+     4.41,
+     4.947
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: dark and bright",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "So the babies crawl to the brightest place. That way!",
+   "t0": 27.5,
+   "t1": 31.5625,
+   "v0": 27.799416666666676,
+   "dur": 3.5597916666666665,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.28
+    ],
+    [
+     "babies",
+     0.28,
+     0.81
+    ],
+    [
+     "crawl",
+     0.81,
+     1.17
+    ],
+    [
+     "to",
+     1.17,
+     1.28
+    ],
+    [
+     "the",
+     1.28,
+     1.37
+    ],
+    [
+     "brightest",
+     1.37,
+     1.97
+    ],
+    [
+     "place.",
+     1.97,
+     2.5
+    ],
+    [
+     "That",
+     2.89,
+     3.14
+    ],
+    [
+     "way!",
+     3.14,
+     3.56
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "that way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Hmm. What is shining in the sky? The moon, or the sun?",
+   "t0": 31.5625,
+   "t1": 39.0625,
+   "v0": 31.899208333333345,
+   "dur": 3.557125,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.36
+    ],
+    [
+     "What",
+     0.36,
+     0.52
+    ],
+    [
+     "is",
+     0.52,
+     0.59
+    ],
+    [
+     "shining",
+     0.59,
+     1.13
+    ],
+    [
+     "in",
+     1.13,
+     1.21
+    ],
+    [
+     "the",
+     1.21,
+     1.28
+    ],
+    [
+     "sky?",
+     1.28,
+     1.87
+    ],
+    [
+     "The",
+     2.26,
+     2.33
+    ],
+    [
+     "moon,",
+     2.33,
+     2.82
+    ],
+    [
+     "or",
+     2.82,
+     2.95
+    ],
+    [
+     "the",
+     2.95,
+     3.04
+    ],
+    [
+     "sun?",
+     3.04,
+     3.557
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "The moon! And little stars. Let's count three stars. One, two, three!",
+   "t0": 39.0625,
+   "t1": 44.375,
+   "v0": 39.19633333333335,
+   "dur": 4.9715,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "moon!",
+     0.11,
+     0.62
+    ],
+    [
+     "And",
+     0.62,
+     0.81
+    ],
+    [
+     "little",
+     0.81,
+     1.02
+    ],
+    [
+     "stars.",
+     1.02,
+     1.74
+    ],
+    [
+     "Let's",
+     2.07,
+     2.32
+    ],
+    [
+     "count",
+     2.32,
+     2.62
+    ],
+    [
+     "three",
+     2.62,
+     2.87
+    ],
+    [
+     "stars.",
+     2.87,
+     3.52
+    ],
+    [
+     "One,",
+     3.79,
+     4.15
+    ],
+    [
+     "two,",
+     4.15,
+     4.42
+    ],
+    [
+     "three!",
+     4.42,
+     4.97
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the stars",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Point to the bright sea! Point, point!",
+   "t0": 44.375,
+   "t1": 50.3125,
+   "v0": 44.70783333333335,
+   "dur": 2.583,
+   "words": [
+    [
+     "Point",
+     0.04,
+     0.37
+    ],
+    [
+     "to",
+     0.37,
+     0.46
+    ],
+    [
+     "the",
+     0.46,
+     0.55
+    ],
+    [
+     "bright",
+     0.55,
+     0.9
+    ],
+    [
+     "sea!",
+     0.9,
+     1.39
+    ],
+    [
+     "Point,",
+     1.61,
+     2.04
+    ],
+    [
+     "point!",
+     2.04,
+     2.58
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "point to the sea",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "The babies follow the light. Crawl, crawl, crawl!",
+   "t0": 50.3125,
+   "t1": 54.375,
+   "v0": 50.63083333333334,
+   "dur": 3.4190416666666668,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "babies",
+     0.12,
+     0.69
+    ],
+    [
+     "follow",
+     0.69,
+     1.06
+    ],
+    [
+     "the",
+     1.06,
+     1.18
+    ],
+    [
+     "light.",
+     1.18,
+     1.66
+    ],
+    [
+     "Crawl,",
+     1.96,
+     2.42
+    ],
+    [
+     "crawl,",
+     2.42,
+     2.85
+    ],
+    [
+     "crawl!",
+     2.85,
+     3.419
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "follow the light",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "They hurry, quick, quick, quick, to the sea!",
+   "t0": 54.375,
+   "t1": 57.5,
+   "v0": 54.589875000000006,
+   "dur": 2.5323333333333333,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.19
+    ],
+    [
+     "hurry,",
+     0.19,
+     0.8
+    ],
+    [
+     "quick,",
+     0.8,
+     1.18
+    ],
+    [
+     "quick,",
+     1.18,
+     1.48
+    ],
+    [
+     "quick,",
+     1.48,
+     1.77
+    ],
+    [
+     "to",
+     1.77,
+     1.91
+    ],
+    [
+     "the",
+     1.91,
+     1.98
+    ],
+    [
+     "sea!",
+     1.98,
+     2.53
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "they hurry",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Hmm. Where is the moon? Over the dunes, or over the sea?",
+   "t0": 57.5,
+   "t1": 65.0,
+   "v0": 57.66220833333334,
+   "dur": 3.833458333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Where",
+     0.4,
+     0.69
+    ],
+    [
+     "is",
+     0.69,
+     0.83
+    ],
+    [
+     "the",
+     0.83,
+     0.92
+    ],
+    [
+     "moon?",
+     0.92,
+     1.39
+    ],
+    [
+     "Over",
+     1.8,
+     2.04
+    ],
+    [
+     "the",
+     2.04,
+     2.15
+    ],
+    [
+     "dunes,",
+     2.15,
+     2.8
+    ],
+    [
+     "or",
+     2.8,
+     3.0
+    ],
+    [
+     "over",
+     3.0,
+     3.21
+    ],
+    [
+     "the",
+     3.21,
+     3.31
+    ],
+    [
+     "sea?",
+     3.31,
+     3.83
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Over the sea! Its light shines on the water, like a shiny road.",
+   "t0": 65.0,
+   "t1": 70.0,
+   "v0": 65.23566666666667,
+   "dur": 4.449916666666667,
+   "words": [
+    [
+     "Over",
+     0.0,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.35
+    ],
+    [
+     "sea!",
+     0.35,
+     0.89
+    ],
+    [
+     "Its",
+     1.34,
+     1.51
+    ],
+    [
+     "light",
+     1.51,
+     1.8
+    ],
+    [
+     "shines",
+     1.8,
+     2.34
+    ],
+    [
+     "on",
+     2.34,
+     2.46
+    ],
+    [
+     "the",
+     2.46,
+     2.53
+    ],
+    [
+     "water,",
+     2.53,
+     3.17
+    ],
+    [
+     "like",
+     3.17,
+     3.34
+    ],
+    [
+     "a",
+     3.34,
+     3.37
+    ],
+    [
+     "shiny",
+     3.37,
+     3.93
+    ],
+    [
+     "road.",
+     3.93,
+     4.45
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a shiny road",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "They look for the line where the sky meets the sea.",
+   "t0": 70.0,
+   "t1": 73.4375,
+   "v0": 70.22558333333335,
+   "dur": 2.8638333333333335,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.19
+    ],
+    [
+     "look",
+     0.19,
+     0.39
+    ],
+    [
+     "for",
+     0.39,
+     0.54
+    ],
+    [
+     "the",
+     0.54,
+     0.64
+    ],
+    [
+     "line",
+     0.64,
+     1.32
+    ],
+    [
+     "where",
+     1.32,
+     1.42
+    ],
+    [
+     "the",
+     1.42,
+     1.49
+    ],
+    [
+     "sky",
+     1.49,
+     1.95
+    ],
+    [
+     "meets",
+     1.95,
+     2.28
+    ],
+    [
+     "the",
+     2.28,
+     2.37
+    ],
+    [
+     "sea.",
+     2.37,
+     2.86
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the line where the sky meets the sea",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Say it with me. Baby turtles crawl to the bright sea!",
+   "t0": 73.4375,
+   "t1": 77.5,
+   "v0": 73.62941666666669,
+   "dur": 3.5803333333333334,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "Baby",
+     1.27,
+     1.67
+    ],
+    [
+     "turtles",
+     1.67,
+     2.22
+    ],
+    [
+     "crawl",
+     2.22,
+     2.58
+    ],
+    [
+     "to",
+     2.58,
+     2.69
+    ],
+    [
+     "the",
+     2.69,
+     2.78
+    ],
+    [
+     "bright",
+     2.78,
+     3.11
+    ],
+    [
+     "sea!",
+     3.11,
+     3.58
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: crawl to the bright sea",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Quick check! Do the babies crawl to the dark, or to the bright light?",
+   "t0": 77.5,
+   "t1": 85.3125,
+   "v0": 77.74975000000002,
+   "dur": 3.8982916666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.29
+    ],
+    [
+     "check!",
+     0.29,
+     0.78
+    ],
+    [
+     "Do",
+     0.94,
+     1.07
+    ],
+    [
+     "the",
+     1.07,
+     1.16
+    ],
+    [
+     "babies",
+     1.16,
+     1.67
+    ],
+    [
+     "crawl",
+     1.67,
+     2.04
+    ],
+    [
+     "to",
+     2.04,
+     2.15
+    ],
+    [
+     "the",
+     2.15,
+     2.23
+    ],
+    [
+     "dark,",
+     2.23,
+     2.82
+    ],
+    [
+     "or",
+     2.82,
+     2.95
+    ],
+    [
+     "to",
+     2.95,
+     3.05
+    ],
+    [
+     "the",
+     3.05,
+     3.13
+    ],
+    [
+     "bright",
+     3.13,
+     3.44
+    ],
+    [
+     "light?",
+     3.44,
+     3.898
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "To the bright light! Super, friends!",
+   "t0": 85.3125,
+   "t1": 88.2490416666667,
+   "v0": 85.3880416666667,
+   "dur": 2.441,
+   "words": [
+    [
+     "To",
+     0.05,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.28
+    ],
+    [
+     "bright",
+     0.28,
+     0.59
+    ],
+    [
+     "light!",
+     0.59,
+     1.05
+    ],
+    [
+     "Super,",
+     1.26,
+     1.76
+    ],
+    [
+     "friends!",
+     1.76,
+     2.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

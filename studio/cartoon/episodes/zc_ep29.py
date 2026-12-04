@@ -166,7 +166,7 @@ SHOTS = [
     # ---------------------------------------------------------------- PART 1: out of the egg, up through the sand
     S("paper", CUTC, "Baby secret number one! Deep under the sand, the babies are inside their eggs.", part=1, q=True, tag="secret 1", trans="iris", pcam=CUTCP,
       props=[CUT()], fx=[PULSE("w:eggs.", "#{p}nc-b1", 1.12, 2)],
-      words=[("w:one!", "1", .34, .05, 1.4, "sun", (.22, .36), 1.2), ("w:eggs.", "EGGS!", .76, .05, 1.0, "sun", (.7, .36), .9)]),
+      words=[("w:one!", "1", .34, .1, 1.4, "sun", (.22, .36), 1.2), ("w:eggs.", "EGGS!", .76, .09, 1.0, "sun", (.7, .36), .9)]),
     S("paper", Q16(EGGC), "Hmm. How does a baby open its egg? With a tiny bump on its nose, or with its tail?", part=1, q=True, tag="question 1a", pause=3.2, pcam=Q9(EGGCP), cam2=W(Q16(EGGC), 1.04),
       props=[EGG()], fx=[PULSE("w:egg?", "#{p}he-e", 1.04, 2, "50% 100%"), ("signs", "w:nose,", ["NOSE", "TAIL"], 0, "wait:2.0")]),
     S("paper", EGGC, "With its nose! A tiny, pointy bump on its nose cuts the shell. Crack!", part=1, tag="board: the egg hatches", pcam=EGGCP, cam2=W(EGGC, 1.04),
@@ -213,11 +213,10 @@ SHOTS = [
       words=[("w:Say", "SAY IT!", .5, .16, 1.1, "sun", (.5, .32), .9)]),
     S("tbeach", Q16(NQ), "Quick check! Do the babies dig up together? Yes, or no?", part=1, q=True, tag="question 1c", pause=3.2, pcam=Q9(NQP), cam2=W(Q16(NQ), 1.04),
       hide=["b4"], move={k: (x + 60, y - 230, s) for k, (x, y, s) in IN_NEST.items()}, props=[NF()],
-      fx=[NOD("w:dig", "b1"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
-    S("tbeach", W(NQ, 1.1), "Yes! Great job, friends!", part=1, tag="great job 1", pcam=W(NQP, 1.06), cam2=W(NQ, 1.18),
-      hide=["b4"], move={k: (x + 60, y - 230, s) for k, (x, y, s) in IN_NEST.items()}, props=[NF()],
-      fx=[*PADDLE("w:Yes!", 3, "b1"), *PADDLE("w:Yes!", 3, "b2"), *PADDLE("w:Yes!", 3, "b3"), ("face", 0.02, "b1", "happy")],
-      words=[("w:Great", "GREAT!", .72, .18, 1.2, "sun", (.5, .32), 1.0)]),
+      fx=[NOD("w:dig", "b1"), *PADDLE("w:Yes,", 4, "b2"), *PADDLE("w:Yes,", 4, "b3"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
+    S("tbeach", W(CR, 1.04), "Yes! Great job, friends!", part=1, tag="great job 1", pcam=W(CRP, 1.04), cam2=W(CR, 1.12), pcam2=W(CRP, 1.1),
+      move=dict(ON_SAND), props=[], fx=[*[p_ for b in BABIES for p_ in PADDLE("w:Yes!", 3, b)], ("face", 0.02, "b1", "happy")],
+      words=[("w:Great", "GREAT!", .46, .2, 1.2, "sun", (.5, .32), 1.0)]),
     # ---------------------------------------------------------------- PART 2: to the bright sea
     S("tbeach", BW, "Secret number two! The babies are out. Which way is the sea?", part=2, q=True, tag="secret 2", trans="iris", pcam=BWP, pcam2=W(BWP, 1.04), cam2=W(BW, 1.04),
       move=dict(ON_SAND), props=[MP()], fx=[NOD("w:out.", "b3"), NOD("w:sea?", "b1")],
@@ -363,13 +362,20 @@ SHORTS = [
                        move=dict(NEAR_SEA), props=[MP()], fx=[*[c for b in ("b1", "b2", "b3") for c in CRAWL(0.2, b, 60, 1.6)]], words=[("w:next?", "?", .82, .2, 1.8, "sun", (.75, .3), 1.5)])]},
 ]
 
+def HATCHED(q):   # the thumbnail's egg as in the "crack" shot: the bottom half of the shell with the baby's head out of it (no top, no whole egg)
+    s = A.hatch_egg(q)
+    for part, op in (("-head", "1"), ("-e-whole", "0"), ("-e-bot", "1")):
+        s = s.replace(f'id="{q}{part}" opacity="0"', f'id="{q}{part}" opacity="{op}"').replace(f'<g id="{q}{part}">', f'<g id="{q}{part}" opacity="{op}">')
+    return s
+
+
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep29": {"place": "tbeach", "cam": (1250, 760, 1000), "actors": [("turtle_baby", 1120, 1000, .75, False, "")], "props": [(A.moonpath, 0, 0, 1.0)],
-                "words": [("GO, GO!", 560, 900, 170, "sun")]},
-    "zc_ep29_short1": {"place": "paper", "cam": (960, 760, 1000), "props": [(lambda q: A.hatch_egg(q).replace('id="' + q + '-head" opacity="0"', 'id="' + q + '-head" opacity="1"'), 960, 960, 1.0)],
+    "zc_ep29": {"place": "tbeach", "cam": (1230, 700, 1050), "actors": [("turtle_baby", 1120, 1000, .75, False, "")], "props": [(A.moonpath, 0, 0, 1.0)],
+                "words": [("GO, GO!", 520, 190, 170, "sun")]},
+    "zc_ep29_short1": {"place": "paper", "cam": (960, 760, 1000), "props": [(HATCHED, 900, 1000, 1.15)],
                        "words": [("CRACK!", 540, 1620, 190, "sun")]},
-    "zc_ep29_short2": {"place": "tbeach", "cam": (1300, 720, 1100), "actors": [("turtle_baby", 1150, 1000, .7, False, "")], "props": [(A.moonpath, 0, 0, 1.0)],
+    "zc_ep29_short2": {"place": "tbeach", "cam": (1340, 720, 1100), "actors": [("turtle_baby", 1250, 1000, .7, False, "")], "props": [(A.moonpath, 0, 0, 1.0)],
                        "words": [("SHINY!", 540, 1620, 190, "sun")]},
     "zc_ep29_short3": {"place": "nightsea", "cam": (900, 600, 1100), "actors": [("turtle_baby", 860, 650, .8, False, "")], "words": [("SPLASH!", 540, 1620, 190, "sun")]},
 }

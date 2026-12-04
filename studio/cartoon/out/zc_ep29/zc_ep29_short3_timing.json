@@ -1,0 +1,1977 @@
+{
+ "id": "zc_ep29_short3",
+ "total": 88.45412500000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.5,
+  "shots": 17,
+  "visual_changes": 136,
+  "mean_gap": 0.65,
+  "longest_gap": 4.22,
+  "longest_gap_at": 73.3,
+  "over_6s": [],
+  "places": [
+   "tbeach",
+   "nightsea",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 19.7,
+  "first_words_at": 0.42,
+  "shot_mean": 5.2,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "167/167",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 33.5,
+   "onset_err_max_ms": 110.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the beach at night hook: what next?"
+  ],
+  [
+   0.2,
+   "action",
+   "b1 crawls along"
+  ],
+  [
+   0.2,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   0.2,
+   "action",
+   "b2 crawls along"
+  ],
+  [
+   0.2,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   0.2,
+   "action",
+   "b3 crawls along"
+  ],
+  [
+   0.2,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   3.73,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the beach at night secret 3"
+  ],
+  [
+   5.69,
+   "word",
+   "3"
+  ],
+  [
+   7.24,
+   "action",
+   "b1 crawls along"
+  ],
+  [
+   7.24,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   7.24,
+   "action",
+   "b2 crawls along"
+  ],
+  [
+   7.24,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   7.24,
+   "action",
+   "b3 crawls along"
+  ],
+  [
+   7.24,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   8.69,
+   "word",
+   "?"
+  ],
+  [
+   9.69,
+   "new shot",
+   "the beach at night question 3a"
+  ],
+  [
+   11.08,
+   "action",
+   "b3 nods"
+  ],
+  [
+   11.08,
+   "sign",
+   "SWIM"
+  ],
+  [
+   11.43,
+   "sign",
+   "SLEEP"
+  ],
+  [
+   13.11,
+   "thinking dot",
+   "1"
+  ],
+  [
+   13.78,
+   "thinking dot",
+   "2"
+  ],
+  [
+   14.46,
+   "thinking dot",
+   "3"
+  ],
+  [
+   14.94,
+   "answer",
+   "SWIM"
+  ],
+  [
+   16.25,
+   "new shot",
+   "the beach at night into the waves"
+  ],
+  [
+   16.57,
+   "word",
+   "SWIM!"
+  ],
+  [
+   17.13,
+   "action",
+   "b1 crawls along"
+  ],
+  [
+   17.13,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   17.13,
+   "action",
+   "b2 crawls along"
+  ],
+  [
+   17.13,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   17.13,
+   "action",
+   "b3 crawls along"
+  ],
+  [
+   17.13,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   17.13,
+   "action",
+   "b4 crawls along"
+  ],
+  [
+   17.13,
+   "action",
+   "b4 paddles"
+  ],
+  [
+   18.83,
+   "action",
+   "a splash"
+  ],
+  [
+   18.83,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   20.0,
+   "new place",
+   "in the sea at night flippers paddle"
+  ],
+  [
+   20.1,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   20.1,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   20.1,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   20.17,
+   "word",
+   "FLAP!"
+  ],
+  [
+   22.2,
+   "action",
+   "b1 swims along"
+  ],
+  [
+   22.2,
+   "action",
+   "b2 swims along"
+  ],
+  [
+   22.2,
+   "action",
+   "b3 swims along"
+  ],
+  [
+   22.2,
+   "word",
+   "PADDLE!"
+  ],
+  [
+   25.0,
+   "new shot",
+   "in the sea at night three swimmers"
+  ],
+  [
+   25.1,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   25.1,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   25.1,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   25.58,
+   "action",
+   "b1 swims along"
+  ],
+  [
+   25.58,
+   "action",
+   "b2 swims along"
+  ],
+  [
+   25.58,
+   "action",
+   "b3 swims along"
+  ],
+  [
+   27.5,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   29.38,
+   "new shot",
+   "in the sea at night count the flaps"
+  ],
+  [
+   31.43,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   31.43,
+   "word",
+   "1"
+  ],
+  [
+   31.73,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   31.73,
+   "word",
+   "2"
+  ],
+  [
+   31.99,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   31.99,
+   "word",
+   "3"
+  ],
+  [
+   32.81,
+   "new shot",
+   "in the sea at night Tula says hello"
+  ],
+  [
+   32.83,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   32.91,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   32.91,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   32.91,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   33.92,
+   "action",
+   "Tula waves her flipper"
+  ],
+  [
+   35.93,
+   "word",
+   "HELLO!"
+  ],
+  [
+   37.81,
+   "new shot",
+   "in the sea at night question 3d"
+  ],
+  [
+   37.91,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   37.91,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   37.91,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   40.4,
+   "sign",
+   "YES"
+  ],
+  [
+   40.75,
+   "sign",
+   "NO"
+  ],
+  [
+   41.92,
+   "thinking dot",
+   "1"
+  ],
+  [
+   42.59,
+   "thinking dot",
+   "2"
+  ],
+  [
+   43.26,
+   "thinking dot",
+   "3"
+  ],
+  [
+   43.75,
+   "answer",
+   "NO"
+  ],
+  [
+   45.0,
+   "new shot",
+   "in the sea at night keep on swimming"
+  ],
+  [
+   45.1,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   45.1,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   45.1,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   45.17,
+   "word",
+   "NO!"
+  ],
+  [
+   45.73,
+   "action",
+   "b1 swims along"
+  ],
+  [
+   45.73,
+   "action",
+   "b2 swims along"
+  ],
+  [
+   45.73,
+   "action",
+   "b3 swims along"
+  ],
+  [
+   47.11,
+   "word",
+   "SWIM!"
+  ],
+  [
+   49.06,
+   "new place",
+   "the zoo at sunset flap your arms"
+  ],
+  [
+   49.33,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.71,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.71,
+   "word",
+   "FLAP!"
+  ],
+  [
+   54.3,
+   "action",
+   "milo hops"
+  ],
+  [
+   55.94,
+   "new place",
+   "in the sea at night question 3b"
+  ],
+  [
+   56.04,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   56.04,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   56.04,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   58.54,
+   "sign",
+   "A LITTLE"
+  ],
+  [
+   58.89,
+   "sign",
+   "LONG"
+  ],
+  [
+   60.98,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.66,
+   "thinking dot",
+   "2"
+  ],
+  [
+   62.33,
+   "thinking dot",
+   "3"
+  ],
+  [
+   62.82,
+   "answer",
+   "LONG"
+  ],
+  [
+   64.06,
+   "new place",
+   "the picture board (blue) board: day and night"
+  ],
+  [
+   64.3,
+   "word",
+   "LONG!"
+  ],
+  [
+   66.9,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   67.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   68.61,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   69.38,
+   "new place",
+   "in the sea at night out to the big sea"
+  ],
+  [
+   69.47,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   69.47,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   69.47,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   69.65,
+   "action",
+   "b1 swims along"
+  ],
+  [
+   69.65,
+   "action",
+   "b2 swims along"
+  ],
+  [
+   69.65,
+   "action",
+   "b3 swims along"
+  ],
+  [
+   71.76,
+   "word",
+   "BIG SEA!"
+  ],
+  [
+   73.12,
+   "new shot",
+   "in the sea at night say it: swim and swim"
+  ],
+  [
+   73.22,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   73.22,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   73.22,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   73.28,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   77.5,
+   "new shot",
+   "in the sea at night question 3c"
+  ],
+  [
+   77.6,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   77.6,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   77.6,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   80.51,
+   "sign",
+   "SWIM"
+  ],
+  [
+   80.86,
+   "sign",
+   "DIG"
+  ],
+  [
+   82.34,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.02,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.69,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.18,
+   "answer",
+   "SWIM"
+  ],
+  [
+   85.31,
+   "new shot",
+   "in the sea at night you remembered"
+  ],
+  [
+   85.33,
+   "action",
+   "b2 looks happy"
+  ],
+  [
+   85.41,
+   "action",
+   "b1 paddles"
+  ],
+  [
+   85.41,
+   "action",
+   "b2 paddles"
+  ],
+  [
+   85.41,
+   "action",
+   "b3 paddles"
+  ],
+  [
+   85.61,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "tbeach",
+   "say": "Baby sea turtles reach the waves. What happens next?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.9165,
+   "words": [
+    [
+     "Baby",
+     0.0,
+     0.47
+    ],
+    [
+     "sea",
+     0.47,
+     0.75
+    ],
+    [
+     "turtles",
+     0.75,
+     1.27
+    ],
+    [
+     "reach",
+     1.27,
+     1.59
+    ],
+    [
+     "the",
+     1.59,
+     1.68
+    ],
+    [
+     "waves.",
+     1.68,
+     2.28
+    ],
+    [
+     "What",
+     2.63,
+     2.8
+    ],
+    [
+     "happens",
+     2.8,
+     3.31
+    ],
+    [
+     "next?",
+     3.31,
+     3.917
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: what next?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Secret number three! The babies reach the water. What do they do?",
+   "t0": 4.6875,
+   "t1": 9.6875,
+   "v0": 4.8765,
+   "dur": 4.3990833333333335,
+   "words": [
+    [
+     "Secret",
+     0.01,
+     0.53
+    ],
+    [
+     "number",
+     0.53,
+     0.81
+    ],
+    [
+     "three!",
+     0.81,
+     1.4
+    ],
+    [
+     "The",
+     1.67,
+     1.76
+    ],
+    [
+     "babies",
+     1.76,
+     2.36
+    ],
+    [
+     "reach",
+     2.36,
+     2.69
+    ],
+    [
+     "the",
+     2.69,
+     2.78
+    ],
+    [
+     "water.",
+     2.78,
+     3.3
+    ],
+    [
+     "What",
+     3.58,
+     3.7
+    ],
+    [
+     "do",
+     3.7,
+     3.81
+    ],
+    [
+     "they",
+     3.81,
+     3.97
+    ],
+    [
+     "do?",
+     3.97,
+     4.399
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Hmm. Do the babies swim, or go to sleep?",
+   "t0": 9.6875,
+   "t1": 16.25,
+   "v0": 9.815583333333333,
+   "dur": 2.8070833333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.41
+    ],
+    [
+     "Do",
+     0.59,
+     0.71
+    ],
+    [
+     "the",
+     0.71,
+     0.8
+    ],
+    [
+     "babies",
+     0.8,
+     1.26
+    ],
+    [
+     "swim,",
+     1.26,
+     1.86
+    ],
+    [
+     "or",
+     1.86,
+     2.05
+    ],
+    [
+     "go",
+     2.05,
+     2.19
+    ],
+    [
+     "to",
+     2.19,
+     2.26
+    ],
+    [
+     "sleep?",
+     2.26,
+     2.807
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "They swim! Into the waves they go. Splash!",
+   "t0": 16.25,
+   "t1": 20.0,
+   "v0": 16.362666666666666,
+   "dur": 3.2527916666666665,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.21
+    ],
+    [
+     "swim!",
+     0.21,
+     0.77
+    ],
+    [
+     "Into",
+     0.77,
+     1.02
+    ],
+    [
+     "the",
+     1.02,
+     1.11
+    ],
+    [
+     "waves",
+     1.11,
+     1.56
+    ],
+    [
+     "they",
+     1.56,
+     1.71
+    ],
+    [
+     "go.",
+     1.71,
+     2.17
+    ],
+    [
+     "Splash!",
+     2.47,
+     3.25
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "into the waves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Flap, flap! Their little flippers paddle, paddle, paddle in the water.",
+   "t0": 20.0,
+   "t1": 25.0,
+   "v0": 20.155458333333335,
+   "dur": 4.527,
+   "words": [
+    [
+     "Flap,",
+     0.01,
+     0.45
+    ],
+    [
+     "flap!",
+     0.45,
+     0.96
+    ],
+    [
+     "Their",
+     0.96,
+     1.31
+    ],
+    [
+     "little",
+     1.31,
+     1.5
+    ],
+    [
+     "flippers",
+     1.5,
+     2.04
+    ],
+    [
+     "paddle,",
+     2.04,
+     2.57
+    ],
+    [
+     "paddle,",
+     2.76,
+     3.27
+    ],
+    [
+     "paddle",
+     3.27,
+     3.78
+    ],
+    [
+     "in",
+     3.78,
+     3.91
+    ],
+    [
+     "the",
+     3.91,
+     3.98
+    ],
+    [
+     "water.",
+     3.98,
+     4.527
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "flippers paddle",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Three little swimmers, under the moon. Splash, splash!",
+   "t0": 25.0,
+   "t1": 29.375,
+   "v0": 25.22245833333334,
+   "dur": 3.7074583333333333,
+   "words": [
+    [
+     "Three",
+     0.03,
+     0.36
+    ],
+    [
+     "little",
+     0.36,
+     0.57
+    ],
+    [
+     "swimmers,",
+     0.57,
+     1.17
+    ],
+    [
+     "under",
+     1.17,
+     1.37
+    ],
+    [
+     "the",
+     1.37,
+     1.46
+    ],
+    [
+     "moon.",
+     1.46,
+     1.9
+    ],
+    [
+     "Splash,",
+     2.28,
+     2.89
+    ],
+    [
+     "splash!",
+     2.89,
+     3.707
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "three swimmers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Let's count the flipper flaps! One, two, three!",
+   "t0": 29.375,
+   "t1": 32.8125,
+   "v0": 29.469916666666673,
+   "dur": 3.090708333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.68
+    ],
+    [
+     "flipper",
+     0.68,
+     1.07
+    ],
+    [
+     "flaps!",
+     1.07,
+     1.69
+    ],
+    [
+     "One,",
+     1.96,
+     2.26
+    ],
+    [
+     "two,",
+     2.26,
+     2.52
+    ],
+    [
+     "three!",
+     2.52,
+     3.09
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the flaps",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Look! Tula waves her flipper, like this. Hello, little swimmers!",
+   "t0": 32.8125,
+   "t1": 37.8125,
+   "v0": 33.10062500000001,
+   "dur": 4.2603333333333335,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.42
+    ],
+    [
+     "Tula",
+     0.42,
+     0.82
+    ],
+    [
+     "waves",
+     0.82,
+     1.19
+    ],
+    [
+     "her",
+     1.19,
+     1.28
+    ],
+    [
+     "flipper,",
+     1.28,
+     1.73
+    ],
+    [
+     "like",
+     1.73,
+     2.0
+    ],
+    [
+     "this.",
+     2.0,
+     2.38
+    ],
+    [
+     "Hello,",
+     2.83,
+     3.32
+    ],
+    [
+     "little",
+     3.32,
+     3.52
+    ],
+    [
+     "swimmers!",
+     3.52,
+     4.26
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula says hello",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Hmm. Do the babies stop to sleep? Yes, or no?",
+   "t0": 37.8125,
+   "t1": 45.0,
+   "v0": 37.90095833333334,
+   "dur": 3.529333333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Do",
+     0.45,
+     0.6
+    ],
+    [
+     "the",
+     0.6,
+     0.69
+    ],
+    [
+     "babies",
+     0.69,
+     1.12
+    ],
+    [
+     "stop",
+     1.12,
+     1.47
+    ],
+    [
+     "to",
+     1.47,
+     1.58
+    ],
+    [
+     "sleep?",
+     1.58,
+     2.11
+    ],
+    [
+     "Yes,",
+     2.5,
+     2.92
+    ],
+    [
+     "or",
+     2.92,
+     3.11
+    ],
+    [
+     "no?",
+     3.11,
+     3.529
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "No! They keep on swimming. Swim, little turtles, swim!",
+   "t0": 45.0,
+   "t1": 49.0625,
+   "v0": 45.17029166666668,
+   "dur": 3.6029583333333335,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.41
+    ],
+    [
+     "They",
+     0.41,
+     0.56
+    ],
+    [
+     "keep",
+     0.56,
+     0.79
+    ],
+    [
+     "on",
+     0.79,
+     0.98
+    ],
+    [
+     "swimming.",
+     0.98,
+     1.56
+    ],
+    [
+     "Swim,",
+     1.94,
+     2.36
+    ],
+    [
+     "little",
+     2.36,
+     2.57
+    ],
+    [
+     "turtles,",
+     2.57,
+     3.08
+    ],
+    [
+     "swim!",
+     3.08,
+     3.6
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "keep on swimming",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Flap your arms, like little flippers. Flap, flap!",
+   "t0": 49.0625,
+   "t1": 55.9375,
+   "v0": 49.31325000000001,
+   "dur": 3.4640416666666667,
+   "words": [
+    [
+     "Flap",
+     0.02,
+     0.39
+    ],
+    [
+     "your",
+     0.39,
+     0.53
+    ],
+    [
+     "arms,",
+     0.53,
+     1.01
+    ],
+    [
+     "like",
+     1.01,
+     1.19
+    ],
+    [
+     "little",
+     1.19,
+     1.37
+    ],
+    [
+     "flippers.",
+     1.37,
+     2.07
+    ],
+    [
+     "Flap,",
+     2.4,
+     2.87
+    ],
+    [
+     "flap!",
+     2.87,
+     3.46
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "flap your arms",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Hmm. How long do they swim? Just a little, or a long, long time?",
+   "t0": 55.9375,
+   "t1": 64.0625,
+   "v0": 56.117291666666674,
+   "dur": 4.379458333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.31
+    ],
+    [
+     "How",
+     0.31,
+     0.54
+    ],
+    [
+     "long",
+     0.54,
+     0.87
+    ],
+    [
+     "do",
+     0.87,
+     0.98
+    ],
+    [
+     "they",
+     0.98,
+     1.11
+    ],
+    [
+     "swim?",
+     1.11,
+     1.62
+    ],
+    [
+     "Just",
+     2.1,
+     2.38
+    ],
+    [
+     "a",
+     2.38,
+     2.42
+    ],
+    [
+     "little,",
+     2.42,
+     2.72
+    ],
+    [
+     "or",
+     2.72,
+     2.96
+    ],
+    [
+     "a",
+     2.96,
+     3.02
+    ],
+    [
+     "long,",
+     3.02,
+     3.54
+    ],
+    [
+     "long",
+     3.54,
+     3.84
+    ],
+    [
+     "time?",
+     3.84,
+     4.379
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A long, long time! They swim all day, and all night, and even more!",
+   "t0": 64.0625,
+   "t1": 69.375,
+   "v0": 64.23675000000001,
+   "dur": 4.877125,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "long,",
+     0.06,
+     0.59
+    ],
+    [
+     "long",
+     0.59,
+     0.91
+    ],
+    [
+     "time!",
+     0.91,
+     1.43
+    ],
+    [
+     "They",
+     1.95,
+     2.05
+    ],
+    [
+     "swim",
+     2.05,
+     2.43
+    ],
+    [
+     "all",
+     2.43,
+     2.66
+    ],
+    [
+     "day,",
+     2.66,
+     3.09
+    ],
+    [
+     "and",
+     3.09,
+     3.28
+    ],
+    [
+     "all",
+     3.28,
+     3.46
+    ],
+    [
+     "night,",
+     3.46,
+     3.92
+    ],
+    [
+     "and",
+     3.92,
+     4.07
+    ],
+    [
+     "even",
+     4.07,
+     4.37
+    ],
+    [
+     "more!",
+     4.37,
+     4.877
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: day and night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Swim, swim, swim, out to the big blue sea!",
+   "t0": 69.375,
+   "t1": 73.125,
+   "v0": 69.65387500000003,
+   "dur": 3.0785833333333334,
+   "words": [
+    [
+     "Swim,",
+     0.0,
+     0.51
+    ],
+    [
+     "swim,",
+     0.51,
+     1.11
+    ],
+    [
+     "swim,",
+     1.11,
+     1.63
+    ],
+    [
+     "out",
+     1.74,
+     1.93
+    ],
+    [
+     "to",
+     1.93,
+     2.03
+    ],
+    [
+     "the",
+     2.03,
+     2.11
+    ],
+    [
+     "big",
+     2.11,
+     2.35
+    ],
+    [
+     "blue",
+     2.35,
+     2.59
+    ],
+    [
+     "sea!",
+     2.59,
+     3.079
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "out to the big sea",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Say it with me. Baby turtles swim, and swim, and swim!",
+   "t0": 73.125,
+   "t1": 77.5,
+   "v0": 73.27245833333336,
+   "dur": 3.972208333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.51
+    ],
+    [
+     "me.",
+     0.51,
+     0.83
+    ],
+    [
+     "Baby",
+     1.24,
+     1.57
+    ],
+    [
+     "turtles",
+     1.57,
+     2.02
+    ],
+    [
+     "swim,",
+     2.02,
+     2.53
+    ],
+    [
+     "and",
+     2.53,
+     2.69
+    ],
+    [
+     "swim,",
+     2.69,
+     3.23
+    ],
+    [
+     "and",
+     3.23,
+     3.4
+    ],
+    [
+     "swim!",
+     3.4,
+     3.97
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: swim and swim",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Quick check! What do the babies do in the sea? Swim, or dig?",
+   "t0": 77.5,
+   "t1": 85.3125,
+   "v0": 77.7846666666667,
+   "dur": 4.070791666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.66
+    ],
+    [
+     "What",
+     0.66,
+     0.8
+    ],
+    [
+     "do",
+     0.8,
+     0.91
+    ],
+    [
+     "the",
+     0.91,
+     1.01
+    ],
+    [
+     "babies",
+     1.01,
+     1.48
+    ],
+    [
+     "do",
+     1.48,
+     1.63
+    ],
+    [
+     "in",
+     1.63,
+     1.72
+    ],
+    [
+     "the",
+     1.72,
+     1.79
+    ],
+    [
+     "sea?",
+     1.79,
+     2.33
+    ],
+    [
+     "Swim,",
+     2.73,
+     3.37
+    ],
+    [
+     "or",
+     3.37,
+     3.58
+    ],
+    [
+     "dig?",
+     3.58,
+     4.07
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightsea",
+   "say": "Swim! You remembered! Hooray!",
+   "t0": 85.3125,
+   "t1": 88.05412500000004,
+   "v0": 85.59545833333337,
+   "dur": 2.038666666666667,
+   "words": [
+    [
+     "Swim!",
+     0.01,
+     0.49
+    ],
+    [
+     "You",
+     0.49,
+     0.65
+    ],
+    [
+     "remembered!",
+     0.65,
+     1.28
+    ],
+    [
+     "Hooray!",
+     1.45,
+     2.039
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

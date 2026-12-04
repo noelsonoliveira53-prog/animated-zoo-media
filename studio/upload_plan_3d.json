@@ -4980,12 +4980,43 @@
   "date": "2026-12-06",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Clover Find the Hen's Eggs?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 4 2026 3:25 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfYGd5toqgFRhQqbY1N): Farm week, Clover the lamb, the hen's hidden nest. In production."
+  "note": "Claimed and built Dec 4 2026 by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfYGd5toqgFRhQqbY1N): Farm week, Clover the lamb, Penny the hen's hidden nest. Facts read at the source Dec 4 about 3:30 PM ET by the session's clock (Penn State Extension 4-H, Oklahoma Ag in the Classroom, Britannica Kids, Britannica, MSD Veterinary Manual, Omlet; quotes in the episode docstring). Plan check passing (373.5 s, 722/722 words, 65/65 cuts on the half-beat, 9/9 songs on a beat), listen.py --episode before the render: no click, CLASH lines only the bed's known E4 over F2, none in the three tune shots; stills of every shot (end and middle, questions with both signs up, changed shots again); rendered in 4K twice (render 1: pace_check 10.8 s at the like-and-subscribe goodbye, shot moved in front of the barn wall with a pull-out and two short flights; render 2: 0 stretches over 8 s, longest 7.5 s), MARK yes and corner sheet looked at, BOOKENDS yes, frames of both renders looked at (every shot end, every answer reveal, the rhyme and the three tune shots), listen.py on the file (measures, does not hear), AV1 4K 373.5 s with the like-and-subscribe goodbye, thumbnail looked at full size and at 168x94, review.py PASS. Nobody has heard the voices (Penny the hen's voice is new) or the tunes. Run note docs/cartoon/runs/za_ep30.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it on Dec 6 1:30 PM.",
+  "description": "Can Clover find the hen's eggs? Penny the hen has made a new nest, and she has hidden it very, very well. Clover the lamb looks in the soft hay, in an old bucket and behind the big barn door... but she only finds a feather, a sock and a sleepy cat! Then Clover has her very own idea. A gentle farm adventure for ages 2-6 about stopping to listen, with questions to answer, a count-along, moves to copy and a little tune.\nKids see that a hen lays her eggs in a nest and can hide it very well, that a hen sits on her eggs and her warm body heats them, and that the chicks hatch after twenty-one days.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nPenn State Extension 4-H (How the chicken incubates eggs naturally); Oklahoma Ag in the Classroom (Chickens and Eggs); Britannica Kids (chicken); Britannica (chicken); MSD Veterinary Manual (Laying and Reproduction in Backyard Poultry); Omlet (How to naturally incubate chicken eggs).\n\n#TheAnimatedZoo #Hen #Eggs #KidsCartoon #KidsLearning",
+  "tags": [
+   "hen for kids",
+   "chicken for kids",
+   "eggs for kids",
+   "lamb for kids",
+   "farm animals for kids",
+   "farm story for kids",
+   "hen and eggs",
+   "animal stories for kids",
+   "counting for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep30.jpg",
+  "thumb_text": "PEEK-A-BOO!",
+  "seconds": 373.5,
+  "hashtags_topic": [
+   "#Hen",
+   "#Eggs"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Hen",
+   "#Eggs",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

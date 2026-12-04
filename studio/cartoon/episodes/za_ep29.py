@@ -106,11 +106,11 @@ SPOT = NOSE(640, 948)
 SHOTS = [
     # ------------------------------------------------------------ HOOK: the promise in the first seconds: little lights blink around Hazel in the dark wood
     S("nightforest", (760, 640, 1300), "Who makes the little lights at night? Look! Blink, blink! Who can it be?", beat="hook", tag="hook: little lights blink round Hazel",
-      cam2=(780, 650, 1220), hide=["milo"], props=[SW(1120, 880)],
-      fx=[("face", 0.02, "hazel", "wow"), *LIGHTS(0.1, 15), UPLOOK("w:Look!", -10), ("lookat", "w:Who:2", "hazel", 0)],
-      words=[("w:lights", "LITTLE LIGHTS?", .36, .14, .66, "sun"), ("w:Blink,", "BLINK, BLINK!", .7, .3, .66, "pill")]),
-    S("nightforest", (800, 620, 1360), "Are the little lights up in the sky, or down by the grass?", q=True, beat="hook", tag="question: sky or grass", pause=3.2,
-      cam2=(810, 630, 1300), hide=["milo"], props=[SW(1150, 900)],
+      cam2=(760, 720, 960), hide=["milo"], actors=[HZ(300)], props=[SW(1120, 880)],
+      fx=[("face", 0.02, "hazel", "wow"), *LIGHTS(0.1, 15), SCURRY(0.1, 220, 1.6), UPLOOK("w:Look!", -10), ("lookat", "w:Who:2", "hazel", 0)],
+      words=[("w:lights", "LITTLE LIGHTS?", .4, .32, .62, "sun"), ("w:Blink,", "BLINK, BLINK!", .64, .46, .56, "pill")]),      # a real push-in and Hazel scurrying in (render 1: pace_check 10.5 s at 0:00)
+    S("nightforest", (900, 580, 1700), "Are the little lights up in the sky, or down by the grass?", q=True, beat="hook", tag="question: sky or grass", pause=3.2,
+      cam2=(900, 580, 1700), hide=["milo"], props=[SW(1150, 900)],
       fx=[("face", 0.02, "hazel", "wow"), *LIGHTS(0.1, 19), ("signs", "w:sky,", ["SKY", "GRASS"], 1, "wait:1.8")]),
     *intro_shots(),      # the main intro, right after the hook
     # ------------------------------------------------------------ GOAL: Hazel wants to find out who makes the little lights
@@ -332,6 +332,6 @@ for _s in SHOTS:
 THUMBS = {
     "za_ep29": {"place": "logglade", "cam": (1120, 640, 1300),
                 "actors": [("hedgehog", 900, 940, 1.35, False, "")],
-                "props": [(A.firefly, 900 + 288 * 1.35, 940 - 102 * 1.35, 1.3)],
+                "props": [(A.firefly, 1330, 750, 1.3)],
                 "words": [("GLOW!", 1450, 260, 190, "sun", -5)]},
 }

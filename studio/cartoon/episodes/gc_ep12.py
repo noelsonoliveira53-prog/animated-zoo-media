@@ -85,6 +85,9 @@ GPL = lambda place: WV(place, ["gizmo"], floor=.62, top=.42)        # Gizmo smal
 GCAM = lambda place, w=1000: C(place, "gizmo", "all", w)
 
 
+_gq = WV("gmusic", ["gizmo"], floor=.72, top=.42); GQ = (_gq[0], _gq[1] - 160, _gq[2])      # question 5 in 9:16: Gizmo lower, under the signs
+
+
 # ------------------------------------------------------------------ moves
 def SETON(*sels): return ("fromto", 0, ",".join(sels), {"opacity": 1}, {"opacity": 1, "duration": .01}, "")
 def FADE(at, a, b, d=.4, what="it changes"):
@@ -118,7 +121,7 @@ QBIG = (960, 560, 1800); PQBIG = (960, 470, 1980)        # a question's 20% pull
 def b_mouth(name="mo"): return prop(name, A.mouth, 960, 640, .62, p=(960, 720, .48))
 def b_trio(): return prop("tr", A.trio, 960, 600, .8, p=(960, 700, .62))
 def b_tooth(): return prop("tc", A.toothcut, 960, 620, .62, p=(960, 720, .5))
-def b_rows20(): return prop("r20", A.rows20, 960, 580, .9, p=(960, 690, .8))
+def b_rows20(): return prop("r20", A.rows20, 960, 600, .6, p=(960, 800, .62))
 def b_rows32(): return prop("r32", A.rows32, 960, 580, .75, p=(960, 690, .6))
 def b_wob(): return prop("wb", A.wobble, 960, 600, .75, p=(960, 690, .7))
 def b_kid(name="kd"): return prop(name, A.kidsmile, 960, 860, .9, p=(960, 900, .85))
@@ -127,8 +130,8 @@ def b_brush(): return prop("bb", A.brush, 960, 640, .9, p=(960, 720, .75))
 BCLOSE = (960, 650, 1150); BCLOSEP = (960, 690, 1300)       # close on a board picture
 
 # the bathroom: a toothbrush in Gizmo's view by the sink
-SINK = (960, 560, 1920); SINKP = (760, 600, 1700)
-def sbrush(): return prop("sb", A.brush, 1180, 400, .45, p=(1000, 420, .4))
+SINK = (960, 560, 1920); SINKP = (700, 600, 1700)
+def sbrush(): return prop("sb", A.brush, 1080, 505, .4, p=(1000, 505, .36))      # lying on the sink rim
 
 SHOTS = [
     # ---------------------------------------------------------------- HOOK
@@ -186,7 +189,7 @@ SHOTS = [
       fx=[ON("w:air", "#{p}mo-air", "puffs of air come out"), PULSE("w:sounds.", "#{p}mo-air", 2, 1.05)], words=[("w:air", "AIR!", .5, .14, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BCLOSE, "Try this. Touch your top teeth with your tongue, and say, three!", part=2, q=True, tag="say three", pause=2.0, pcam=BCLOSEP, cam2=W(BCLOSE, .92), pcam2=W(BCLOSEP, .94), props=[b_mouth()],
       fx=[ON("w:tongue,", "#{p}mo-tip", "the tongue touches the top teeth"), ON("w:three!", "#{p}mo-air", "")], words=[("w:three!", "THREE!", .5, .14, 1.0, "sun", (.5, .34), .85)]),
-    S("gmusic", (900, 600, 1600), "Do teeth help us talk? Yes, or no?", part=2, q=True, tag="question 5", pause=3.2, pcam=GP("gmusic"), cam2=(900, 600, 1900), pcam2=W(GP("gmusic"), 1.15),
+    S("gmusic", (900, 600, 1600), "Do teeth help us talk? Yes, or no?", part=2, q=True, tag="question 5", pause=3.2, pcam=GQ, cam2=(900, 600, 1900), pcam2=W(GQ, 1.15),
       fx=[HOP("w:talk?"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("paper_gz", W(BOARD, .94), "Yes! We need our teeth to talk, and to eat.", part=2, tag="need teeth", pcam=PBOARD, cam2=W(BOARD, .86), props=[b_mouth()],
       fx=[SETON("#{p}mo-air"), ON("w:eat.", "#{p}mo-mol", "")], words=[("w:Yes!", "YES!", .5, .14, 1.1, "sun", (.5, .34), .9)]),
@@ -196,19 +199,19 @@ SHOTS = [
       fx=[SETON("#{p}kq-shine"), BOB(0.4, "kq", -30, 1.0), ("signs", "w:shape,", ["SHAPE", "COLOR"], 0, "wait:2.0")]),
     S("gmusic", (900, 600, 1600), "Its shape! Teeth help give your face its shape.", part=2, tag="face shape", pcam=GP("gmusic"), cam2=W((900, 600, 1600), .9),
       fx=[HOP("w:shape!"), ("to", "w:face", "#{p}gizmo-body", {"scale": 1.06, "svgOrigin": "0 0", "duration": .3, "yoyo": True, "repeat": 3}, "Gizmo grins")],
-      words=[("w:shape!", "SHAPE!", .8, .3, 1.1, "sun", (.5, .62), .9)]),
+      words=[("w:shape!", "SHAPE!", .8, .3, 1.1, "sun", (.5, .36), .9)]),
     S("gmusic", GCAM("gmusic", 1300), "Give me your biggest smile, friends!", part=2, q=True, tag="big smile", pause=2.0, pcam=GPL("gmusic"),
       fx=WIDEARMS("w:biggest", 1.6) + [HOP("w:friends!")], words=[("w:smile,", "BIG SMILE!", .78, .3, .95, "sun", (.5, .67), .8)]),
     S("paper_gz", BOARD, "Now, let's look inside one tooth. The outside is covered in enamel.", part=2, trans="iris", tag="enamel", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_tooth()],
       fx=[PULSE("w:inside", "#{p}tc", 1, 1.03), ON("w:enamel.", "#{p}tc-eg", "the enamel glows")], words=[("w:enamel.", "ENAMEL!", .78, .14, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", QBIG, "Is enamel soft, like a pillow, or very, very hard?", part=2, q=True, tag="question 6", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_tooth()],
       fx=[SETON("#{p}tc-eg"), ("signs", "w:soft,", ["SOFT", "HARD"], 1, "wait:2.0")]),
-    S("gbench", (900, 560, 1500), "Very hard! Enamel is the hardest part of your whole body!", part=2, tag="hardest", pcam=GPL("gbench"), props=[prop("tc", A.toothcut, 1350, 520, .42, p=(760, 380, .3))],
-      fx=[SETON("#{p}tc-eg"), PULSE("w:hardest", "#{p}tc", 2, 1.05), HOP("w:body!")], words=[("w:hardest", "HARDEST!", .22, .2, 1.0, "sun", (.5, .62), .8)]),
+    S("gbench", (900, 560, 1500), "Very hard! Enamel is the hardest part of your whole body!", part=2, tag="hardest", pcam=GPL("gbench"), props=[prop("tc", A.toothcut, 1350, 520, .42, p=(800, 640, .28))],
+      fx=[SETON("#{p}tc-eg"), PULSE("w:hardest", "#{p}tc", 2, 1.05), HOP("w:body!")], words=[("w:hardest", "HARDEST!", .22, .2, 1.0, "sun", (.5, .36), .8)]),
     S("paper_gz", QBIG, "Which is harder? Your enamel, or your hair?", part=2, q=True, tag="question 7", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_kid("kq")],
       fx=[BOB(0.4, "kq", -30, 1.0), ("signs", "w:enamel,", ["ENAMEL", "HAIR"], 0, "wait:2.0")]),
-    S("glab", (GX, 640, 1400), "Enamel! It covers the outside of every tooth.", part=2, tag="enamel answer", pcam=GP("glab"), props=[prop("tc", A.toothcut, 1180, 560, .42, p=(860, 380, .3))],
-      fx=[SETON("#{p}tc-eg"), PULSE("w:covers", "#{p}tc", 2, 1.05), HOP("w:Enamel!")], words=[("w:Enamel!", "ENAMEL!", .22, .3, 1.0, "sun", (.5, .62), .85)]),
+    S("glab", (GX, 640, 1400), "Enamel! It covers the outside of every tooth.", part=2, tag="enamel answer", pcam=GP("glab"), props=[prop("tc", A.toothcut, 1180, 560, .42, p=(930, 520, .22))],
+      fx=[SETON("#{p}tc-eg"), PULSE("w:covers", "#{p}tc", 2, 1.05), HOP("w:Enamel!")], words=[("w:Enamel!", "ENAMEL!", .22, .3, 1.0, "sun", (.5, .36), .85)]),
     S("gbench", (900, 560, 1500), "Say it with me. Teeth help us talk, and smile!", part=2, q=True, tag="say it 2", pcam=GPL("gbench"), fx=[HOP("w:talk,"), HOP("w:smile!")],
       words=[("w:smile!", "SMILE!", .78, .62, .9, "sun", (.5, .36), .75)]),
     S("paper_gz", BOARD, "Teeth chew, talk, and smile. But how do teeth grow? Let's find out!", part=2, tag="part 2 recap", pcam=PBOARD, props=[b_kid()],
@@ -218,8 +221,8 @@ SHOTS = [
       fx=[PULSE("w:baby", "#{p}r20", 1, 1.04)], words=[("w:baby:1", "BABY TEETH!", .5, .14, .95, "sun", (.5, .34), .8)]),
     S("paper_gz", QBIG, "How many baby teeth do children have? Ten, or twenty?", part=3, q=True, tag="question 8", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_rows20()],
       fx=[("signs", "w:Ten,", ["10", "20"], 1, "wait:2.0")]),
-    S("paper_gz", (960, 600, 1300), "Twenty! A full set of baby teeth is twenty teeth.", part=3, tag="twenty", pcam=(960, 640, 1500), cam2=(960, 600, 1200), pcam2=(960, 640, 1420), props=[b_rows20()],
-      fx=[("count", "w:full", 20, 2.0, {"x": 960, "y": 560})], words=[("w:Twenty!", "20!", .82, .14, 1.0, "sun", (.5, .34), .85)]),
+    S("paper_gz", (960, 600, 1300), "Twenty! A full set of baby teeth is twenty teeth.", part=3, tag="twenty", pcam=(960, 640, 1500), cam2=(960, 600, 1200), pcam2=(960, 640, 1420), props=[prop("r20", A.rows20, 960, 600, .6, p=(960, 880, .45))],
+      fx=[("count", "w:full", 20, 2.0, {"x": 1480, "y": 600})], words=[("w:Twenty!", "20!", .82, .14, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "At about six years old, baby teeth start to get wobbly, and fall out.", part=3, trans="iris", tag="wobbly", pcam=PBOARD, cam2=W(BOARD, .92), props=[b_kid()],
       fx=[BOB("w:six", "kd", -30, .8), ON("w:fall", "#{p}kd-gap", "a front tooth is gone: a gap")], words=[("w:wobbly,", "WOBBLY!", .5, .14, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", W(BOARD, .94), "Look! They fall out to make way for the grown-up teeth!", part=3, tag="make way", pcam=PBOARD, cam2=W(BOARD, .86), props=[b_wob()],
@@ -231,13 +234,13 @@ SHOTS = [
     S("paper_gz", QBIG, "Do grown-ups have more teeth than children, or fewer?", part=3, q=True, tag="question 9", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_rows20()],
       fx=[PULSE(0.4, "#{p}r20", 1, 1.04), ("signs", "w:more", ["MORE", "FEWER"], 0, "wait:2.0")]),
     S("gsink", SINK, "More! By about twenty one, grown-ups have thirty two teeth.", part=3, tag="thirty two", pcam=SINKP, cam2=W(SINK, .94), props=[prop("r32", A.rows32, 1180, 230, .36, p=(980, 300, .3))],
-      fx=[HOP("w:More!"), ("count", "w:thirty", 32, 1.6, {"x": 1180, "y": 470})], words=[("w:More!", "32!", .2, .2, 1.1, "sun", (.5, .62), .9)]),
+      fx=[HOP("w:More!"), ("count", "w:thirty", 32, 1.6, {"x": 1180, "y": 470})], words=[("w:More!", "32!", .2, .2, 1.1, "sun", (.74, .6), .9)]),
     S("gsink", GCAM("gsink", 1300), "Teeth work hard every day, so we take good care of them, with a toothbrush!", part=3, tag="care", pcam=GP("gsink"), props=[sbrush()],
-      fx=[WAVE("w:Teeth", 2), BOB("w:care", "sb", -30, .8)], words=[("w:care", "CARE!", .8, .3, 1.0, "sun", (.5, .62), .85)]),
+      fx=[WAVE("w:Teeth", 2), BOB("w:care", "sb", -30, .8)], words=[("w:care", "CARE!", .8, .3, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", QBIG, "How many times a day do we brush our teeth? Two times, or one time?", part=3, q=True, tag="question 10", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_brush()],
       fx=[BOB(0.4, "bb", -30, 1.0), ("signs", "w:Two", ["TWO", "ONE"], 0, "wait:2.0")]),
     S("gsink", SINK, "Two times! Brush your teeth twice a day.", part=3, tag="twice", pcam=SINKP, cam2=W(SINK, .94), props=[sbrush()],
-      fx=[ON("w:Brush", "#{p}sb-foam", "foam on the brush"), BRUSH("w:Brush", 5)], words=[("w:Two", "TWICE!", .2, .2, 1.1, "sun", (.5, .62), .9)]),
+      fx=[ON("w:Brush", "#{p}sb-foam", "foam on the brush"), BRUSH("w:Brush", 5)], words=[("w:Two", "TWICE!", .2, .2, 1.1, "sun", (.5, .36), .9)]),
     S("paper_gz", BOARD, "And for how long? Two whole minutes, each time!", part=3, trans="iris", tag="two minutes", pcam=PBOARD, cam2=W(BOARD, .9), props=[b_timer()],
       fx=[SPIN("w:how", "#{p}tm", 2.6)], words=[("w:minutes,", "2 MINUTES!", .5, .12, .95, "sun", (.5, .34), .8)]),
     S("glab", (GX, 640, 1400), "Pretend to brush your teeth. Brush, brush, brush!", part=3, q=True, tag="brush", pause=2.0, pcam=GP("glab"),
@@ -255,8 +258,8 @@ SHOTS = [
       fx=[ON("w:bite.", "#{p}ka-bite", "a bite comes out of the apple"), BOB(0.3, "ka", -30, .8)], words=[("w:Front", "FRONT!", .78, .22, 1.1, "sun", (.5, .34), .9)]),
     S("paper_gz", QBIG, "What is the hardest part of your body? Enamel, or your nose?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), trans="iris", props=[b_tooth()],
       fx=[("signs", "w:Enamel,", ["ENAMEL", "NOSE"], 0, "wait:2.0")]),
-    S("gbench", (900, 560, 1500), "Enamel! It covers your teeth.", part=4, tag="quiz 2 answer", pcam=GPL("gbench"), props=[prop("tc", A.toothcut, 1350, 520, .42, p=(760, 380, .3))],
-      fx=[ON("w:Enamel!", "#{p}tc-eg", "the enamel glows"), HOP("w:teeth.")], words=[("w:Enamel!", "ENAMEL!", .22, .2, 1.0, "sun", (.5, .62), .85)]),
+    S("gbench", (900, 560, 1500), "Enamel! It covers your teeth.", part=4, tag="quiz 2 answer", pcam=GPL("gbench"), props=[prop("tc", A.toothcut, 1350, 520, .42, p=(800, 640, .28))],
+      fx=[ON("w:Enamel!", "#{p}tc-eg", "the enamel glows"), HOP("w:teeth.")], words=[("w:Enamel!", "ENAMEL!", .22, .2, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", QBIG, "How many baby teeth do children have? Twenty, or one hundred?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), trans="iris", props=[b_rows20()],
       fx=[("signs", "w:Twenty,", ["20", "100"], 0, "wait:2.0")]),
     S("gsink", SINK, "Twenty! And later, thirty two grown-up teeth.", part=4, tag="quiz 3 answer", pcam=SINKP, cam2=W(SINK, .94), props=[prop("r20", A.rows20, 1180, 230, .4, p=(980, 300, .34))],

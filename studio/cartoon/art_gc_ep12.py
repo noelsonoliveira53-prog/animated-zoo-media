@@ -106,10 +106,10 @@ def mouth(pid):
             f'<path d="M-390 40 C-360 190 -150 220 0 222 C150 220 360 190 390 40 C300 110 150 125 0 120 C-150 125 -300 110 -390 40Z" fill="{GUM}"/>')
     tongue = f'<g id="{pid}-tongue"><path d="M-250 150 C-240 40 -100 10 0 30 C100 10 240 40 250 150 C150 190 -150 190 -250 150Z" fill="{TONGUE}" stroke="{GUMD}" stroke-width="7"/><path d="M0 50 V140" stroke="{GUMD}" stroke-width="6" opacity=".6"/></g>'
     teeth = f'<g transform="translate(0 10)">{_rowteeth("", True)}</g><g transform="translate(0 -10)">{_rowteeth("", False)}</g>'
-    tip = f'<g id="{pid}-tip" opacity="0"><path d="M-70 120 C-80 0 -40 -50 0 -52 C40 -50 80 0 70 120Z" fill="{TONGUE}" stroke="{GUMD}" stroke-width="7"/></g>'
+    tip = f'<g id="{pid}-tip" opacity="0"><path d="M-70 120 C-80 -40 -40 -150 0 -152 C40 -150 80 -40 70 120Z" fill="{TONGUE}" stroke="{GUMD}" stroke-width="7"/></g>'
 
     def glow(kinds):
-        return (f'<g transform="translate(0 10)">{_rowteeth(kinds, True)}</g><g transform="translate(0 -10)">{_rowteeth(kinds, False)}</g>').replace(f'stroke="{TLINE}" stroke-width="6"', f'stroke="{GLOW}" stroke-width="16"')
+        return (f'<g transform="translate(0 10)">{_rowteeth(kinds, True)}</g><g transform="translate(0 -10)">{_rowteeth(kinds, False)}</g>').replace(f'stroke="{TLINE}" stroke-width="6"', f'stroke="{ACC}" stroke-width="14"')
     gl = (f'<g id="{pid}-inc" opacity="0">{glow("i")}</g><g id="{pid}-can" opacity="0">{glow("c")}</g><g id="{pid}-mol" opacity="0">{glow("m")}</g>')
     air = (f'<g id="{pid}-air" opacity="0">' + "".join(f'<path d="M{sg * 470} {y} q{sg * 40} -30 {sg * 80} 0 q{sg * 40} 30 {sg * 80} 0" stroke="{AIR}" stroke-width="18" fill="none" stroke-linecap="round"/>'
                                                      for sg in (-1, 1) for y in (-60, 0, 60)) + '</g>')
@@ -118,16 +118,22 @@ def mouth(pid):
 
 # ================================================================== the three kinds of teeth, big, side by side
 def trio(pid):
-    """Three big teeth on a strip of pink gum (gum line y 120), about 1000 wide, middle at (0, 0): -i the incisor (left, flat and thin edge,
-    like a scissor blade), -c the canine (middle, pointy), -m the molar (right, wide with bumps). Glows behind each (opacity 0): -ig, -cg, -mg."""
+    """Three big teeth on a strip of pink gum (gum line y 120), about 1000 wide, middle at (0, 0): -i the incisor (left: tall and flat with a
+    thin straight cutting edge on top, like a scissor blade), -c the canine (middle: a long point), -m the molar (right: wide and low with
+    three round bumps on top). Glows (opacity 0): -ig, -cg, -mg, a cyan ring around each tooth."""
     gum = f'<path d="M-520 120 Q0 100 520 120 V230 Q0 250 -520 230Z" fill="{GUM}" stroke="{GUMD}" stroke-width="8"/>'
+    inc = "M-90 130 C-96 20 -100 -100 -96 -190 L96 -190 C100 -100 96 20 90 130 Z"
+    can = "M-85 130 C-92 30 -88 -80 -60 -150 L0 -250 L60 -150 C88 -80 92 30 85 130 Z"
+    mol = "M-135 130 C-145 60 -150 0 -140 -60 Q-130 -110 -90 -105 Q-60 -150 -30 -110 Q0 -150 30 -110 Q60 -150 90 -105 Q130 -110 140 -60 C150 0 145 60 135 130 Z"
 
-    def big(fn, x, w, h, gid):
-        t = fn(0, 0, w, h)
-        return (f'<g id="{pid}-{gid}g" opacity="0" transform="translate({x} 130)"><ellipse cx="0" cy="{-h / 2:.0f}" rx="{w * .9:.0f}" ry="{h * .75:.0f}" fill="{GLOW}" opacity=".55"/></g>'
-                f'<g id="{pid}-{gid}" transform="translate({x} 130)">{t.replace("stroke-width=" + chr(34) + "6" + chr(34), "stroke-width=" + chr(34) + "10" + chr(34))}'
-                f'<path d="M{-w * .22:.0f} {-h * .2:.0f} V{-h * .75:.0f}" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".9"/></g>')
-    return (f'<g id="{pid}">{big(_incisor, -340, 200, 330, "i")}{big(_canine, 0, 190, 380, "c")}{big(_molar, 340, 280, 250, "m")}{gum}</g>')
+    def one(d, x, gid, shine):
+        return (f'<g id="{pid}-{gid}g" opacity="0" transform="translate({x} 0)"><path d="{d}" fill="none" stroke="{ACC}" stroke-width="44" stroke-linejoin="round"/></g>'
+                f'<g id="{pid}-{gid}" transform="translate({x} 0)"><path d="{d}" fill="{TOOTH}" stroke="{NAVY}" stroke-width="12" stroke-linejoin="round"/>{shine}</g>')
+    return (f'<g id="{pid}">'
+            + one(inc, -340, "i", f'<path d="M-50 -150 V60" stroke="#e8eefc" stroke-width="18" stroke-linecap="round"/><path d="M-96 -190 H96" stroke="{B2}" stroke-width="10" stroke-linecap="round"/>')
+            + one(can, 0, "c", f'<path d="M-40 -110 L-10 -200" stroke="#e8eefc" stroke-width="16" stroke-linecap="round"/>')
+            + one(mol, 340, "m", f'<path d="M-90 -40 V70" stroke="#e8eefc" stroke-width="18" stroke-linecap="round"/><path d="M-60 -105 Q-30 -80 0 -100 Q30 -80 60 -105" stroke="{TLINE}" stroke-width="7" fill="none"/>')
+            + gum + '</g>')
 
 
 # ================================================================== an apple, with a bite
@@ -190,12 +196,12 @@ def rows(pid, n=20):
     R = 260 if n == 20 else 380
     out = ""
     for row, sgn in (("u", -1), ("l", 1)):
-        out += f'<path d="M{-R - 40} {sgn * 20} A{R + 40} {R * .85 + 40:.0f} 0 0 {1 if sgn < 0 else 0} {R + 40} {sgn * 20}" fill="{GUM}" opacity=".45"/>'
+        out += f'<path d="M{-R} {sgn * 90} A{R} {R * .85:.0f} 0 0 {1 if sgn < 0 else 0} {R} {sgn * 90}" fill="none" stroke="{GUM}" stroke-width="{110 if n == 20 else 100}" stroke-linecap="round"/>'
         for k in range(half):
             a = math.pi * (k + .5) / half
-            x = -math.cos(a) * R; y = sgn * (40 + math.sin(a) * R * .85)
+            x = -math.cos(a) * R; y = sgn * (90 + math.sin(a) * R * .85)
             edge = abs(math.cos(a))
-            sz = 34 + 34 * edge if n == 20 else 30 + 36 * edge
+            sz = 48 + 30 * edge if n == 20 else 44 + 32 * edge
             out += (f'<rect x="{x - sz / 2:.0f}" y="{y - sz / 2:.0f}" width="{sz:.0f}" height="{sz:.0f}" rx="{sz * .35:.0f}" fill="{TOOTH}" stroke="{TLINE}" stroke-width="6" '
                     f'transform="rotate({math.degrees(a) - 90:.0f} {x:.0f} {y:.0f})"/>')
     return f'<g id="{pid}">{out}</g>'
@@ -216,7 +222,7 @@ def wobble(pid):
     adult = (f'<g id="{pid}-adult"><g transform="translate(0 260)">{_incisor(0, -30, 190, 250)}<path d="M-50 -90 V-220" stroke="#fff" stroke-width="14" stroke-linecap="round"/>'
              f'<path d="M-80 -30 C-70 60 -40 110 0 120 C40 110 70 60 80 -30Z" fill="#f4e6c6" stroke="{TLINE}" stroke-width="6"/></g></g>')
     side = "".join(_incisor(x, -30, 150, 180) for x in (-240, 240))
-    return f'<g id="{pid}">{adult}{gum}{side}{baby}</g>'
+    return f'<g id="{pid}">{gum}{adult}{side}{baby}</g>'
 
 
 # ================================================================== a toothbrush, a two-minute timer

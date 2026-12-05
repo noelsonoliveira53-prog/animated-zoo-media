@@ -1,0 +1,1810 @@
+{
+ "id": "gc_ep12_short3",
+ "total": 87.07650000000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.1,
+  "shots": 16,
+  "visual_changes": 87,
+  "mean_gap": 1.0,
+  "longest_gap": 5.4,
+  "longest_gap_at": 71.2,
+  "over_6s": [],
+  "places": [
+   "gmusic",
+   "gsink",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 20.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.44,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "186/186",
+  "sync": {
+   "pauses_checked": 13,
+   "onset_err_mean_ms": 25.4,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: baby teeth"
+  ],
+  [
+   0.3,
+   "action",
+   "the baby tooth wobbles"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the picture board (blueprint) baby teeth"
+  ],
+  [
+   5.63,
+   "action",
+   "a part lights up"
+  ],
+  [
+   5.63,
+   "word",
+   "BABY TEETH!"
+  ],
+  [
+   10.94,
+   "new shot",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   13.86,
+   "sign",
+   "10"
+  ],
+  [
+   14.21,
+   "sign",
+   "20"
+  ],
+  [
+   15.84,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.51,
+   "thinking dot",
+   "2"
+  ],
+  [
+   17.19,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.67,
+   "answer",
+   "20"
+  ],
+  [
+   18.75,
+   "new shot",
+   "the picture board (blueprint) twenty"
+  ],
+  [
+   19.1,
+   "word",
+   "20!"
+  ],
+  [
+   20.04,
+   "count",
+   "2"
+  ],
+  [
+   20.25,
+   "count",
+   "4"
+  ],
+  [
+   20.46,
+   "count",
+   "6"
+  ],
+  [
+   20.67,
+   "count",
+   "8"
+  ],
+  [
+   20.88,
+   "count",
+   "10"
+  ],
+  [
+   21.09,
+   "count",
+   "12"
+  ],
+  [
+   21.3,
+   "count",
+   "14"
+  ],
+  [
+   21.51,
+   "count",
+   "16"
+  ],
+  [
+   21.72,
+   "count",
+   "18"
+  ],
+  [
+   21.93,
+   "count",
+   "20"
+  ],
+  [
+   22.81,
+   "new shot",
+   "the picture board (blueprint) wobbly"
+  ],
+  [
+   23.47,
+   "action",
+   "it bobs up"
+  ],
+  [
+   26.22,
+   "word",
+   "WOBBLY!"
+  ],
+  [
+   26.99,
+   "action",
+   "a front tooth is gone: a gap"
+  ],
+  [
+   28.12,
+   "new shot",
+   "the picture board (blueprint) make way"
+  ],
+  [
+   28.32,
+   "action",
+   "the baby tooth wobbles"
+  ],
+  [
+   29.63,
+   "action",
+   "the baby tooth comes out"
+  ],
+  [
+   30.41,
+   "action",
+   "the grown-up tooth comes up"
+  ],
+  [
+   30.41,
+   "word",
+   "GROWN-UP!"
+  ],
+  [
+   31.88,
+   "new place",
+   "Gizmo's music corner count teeth"
+  ],
+  [
+   32.25,
+   "word",
+   "COUNT!"
+  ],
+  [
+   34.18,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   34.5,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   34.81,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   37.81,
+   "new place",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   38.21,
+   "action",
+   "a part lights up"
+  ],
+  [
+   38.9,
+   "sign",
+   "MORE"
+  ],
+  [
+   39.25,
+   "sign",
+   "FEWER"
+  ],
+  [
+   41.7,
+   "thinking dot",
+   "1"
+  ],
+  [
+   42.37,
+   "thinking dot",
+   "2"
+  ],
+  [
+   43.04,
+   "thinking dot",
+   "3"
+  ],
+  [
+   43.53,
+   "answer",
+   "MORE"
+  ],
+  [
+   44.69,
+   "new place",
+   "Gizmo's bathroom thirty two"
+  ],
+  [
+   44.95,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   44.95,
+   "word",
+   "32!"
+  ],
+  [
+   47.86,
+   "count",
+   "4"
+  ],
+  [
+   48.07,
+   "count",
+   "8"
+  ],
+  [
+   48.28,
+   "count",
+   "12"
+  ],
+  [
+   48.48,
+   "count",
+   "16"
+  ],
+  [
+   48.69,
+   "count",
+   "20"
+  ],
+  [
+   48.9,
+   "count",
+   "24"
+  ],
+  [
+   49.1,
+   "count",
+   "28"
+  ],
+  [
+   49.23,
+   "count",
+   "32"
+  ],
+  [
+   49.38,
+   "new shot",
+   "Gizmo's bathroom care"
+  ],
+  [
+   49.57,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   52.8,
+   "action",
+   "it bobs up"
+  ],
+  [
+   52.8,
+   "word",
+   "CARE!"
+  ],
+  [
+   55.0,
+   "new place",
+   "the picture board (blueprint) question 10"
+  ],
+  [
+   55.4,
+   "action",
+   "it bobs up"
+  ],
+  [
+   58.23,
+   "sign",
+   "TWO"
+  ],
+  [
+   58.58,
+   "sign",
+   "ONE"
+  ],
+  [
+   60.62,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.3,
+   "thinking dot",
+   "2"
+  ],
+  [
+   61.97,
+   "thinking dot",
+   "3"
+  ],
+  [
+   62.46,
+   "answer",
+   "TWO"
+  ],
+  [
+   63.75,
+   "new place",
+   "Gizmo's bathroom twice"
+  ],
+  [
+   63.88,
+   "word",
+   "TWICE!"
+  ],
+  [
+   64.79,
+   "action",
+   "Gizmo pretends to brush his teeth"
+  ],
+  [
+   64.79,
+   "action",
+   "foam on the brush"
+  ],
+  [
+   66.88,
+   "new place",
+   "the picture board (blueprint) two minutes"
+  ],
+  [
+   67.36,
+   "action",
+   "the timer's hand goes round"
+  ],
+  [
+   68.86,
+   "word",
+   "2 MINUTES!"
+  ],
+  [
+   70.62,
+   "new place",
+   "Gizmo's lab brush"
+  ],
+  [
+   70.67,
+   "action",
+   "Gizmo pretends to brush his teeth"
+  ],
+  [
+   71.16,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   71.16,
+   "word",
+   "BRUSH!"
+  ],
+  [
+   76.56,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   77.91,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.77,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.77,
+   "word",
+   "GROWN-UP!"
+  ],
+  [
+   80.31,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   85.0,
+   "word",
+   "THAT'S HOW!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Why do baby teeth fall out? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.0959583333333334,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.27
+    ],
+    [
+     "do",
+     0.27,
+     0.44
+    ],
+    [
+     "baby",
+     0.44,
+     0.82
+    ],
+    [
+     "teeth",
+     0.82,
+     1.15
+    ],
+    [
+     "fall",
+     1.15,
+     1.52
+    ],
+    [
+     "out?",
+     1.52,
+     2.09
+    ],
+    [
+     "Let's",
+     2.09,
+     2.35
+    ],
+    [
+     "find",
+     2.35,
+     2.73
+    ],
+    [
+     "out!",
+     2.73,
+     3.096
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: baby teeth",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When you are little, you have baby teeth. They start to come in when a baby is about six months old.",
+   "t0": 3.75,
+   "t1": 10.9375,
+   "v0": 4.055958333333333,
+   "dur": 6.615583333333333,
+   "words": [
+    [
+     "When",
+     0.02,
+     0.15
+    ],
+    [
+     "you",
+     0.15,
+     0.29
+    ],
+    [
+     "are",
+     0.29,
+     0.37
+    ],
+    [
+     "little,",
+     0.37,
+     1.11
+    ],
+    [
+     "you",
+     1.11,
+     1.25
+    ],
+    [
+     "have",
+     1.25,
+     1.57
+    ],
+    [
+     "baby",
+     1.57,
+     1.97
+    ],
+    [
+     "teeth.",
+     1.97,
+     2.6
+    ],
+    [
+     "They",
+     3.11,
+     3.24
+    ],
+    [
+     "start",
+     3.24,
+     3.53
+    ],
+    [
+     "to",
+     3.53,
+     3.63
+    ],
+    [
+     "come",
+     3.63,
+     3.93
+    ],
+    [
+     "in",
+     3.93,
+     4.05
+    ],
+    [
+     "when",
+     4.05,
+     4.21
+    ],
+    [
+     "a",
+     4.21,
+     4.26
+    ],
+    [
+     "baby",
+     4.26,
+     4.85
+    ],
+    [
+     "is",
+     4.85,
+     5.02
+    ],
+    [
+     "about",
+     5.02,
+     5.37
+    ],
+    [
+     "six",
+     5.37,
+     5.75
+    ],
+    [
+     "months",
+     5.75,
+     6.07
+    ],
+    [
+     "old.",
+     6.07,
+     6.61
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "baby teeth",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How many baby teeth do children have? Ten, or twenty?",
+   "t0": 10.9375,
+   "t1": 18.75,
+   "v0": 11.211541666666665,
+   "dur": 4.141416666666666,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.14
+    ],
+    [
+     "many",
+     0.14,
+     0.36
+    ],
+    [
+     "baby",
+     0.36,
+     0.77
+    ],
+    [
+     "teeth",
+     0.77,
+     1.11
+    ],
+    [
+     "do",
+     1.11,
+     1.26
+    ],
+    [
+     "children",
+     1.26,
+     1.71
+    ],
+    [
+     "have?",
+     1.71,
+     2.24
+    ],
+    [
+     "Ten,",
+     2.65,
+     3.11
+    ],
+    [
+     "or",
+     3.11,
+     3.39
+    ],
+    [
+     "twenty?",
+     3.39,
+     4.14
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Twenty! A full set of baby teeth is twenty teeth.",
+   "t0": 18.75,
+   "t1": 22.8125,
+   "v0": 19.092958333333332,
+   "dur": 3.382833333333333,
+   "words": [
+    [
+     "Twenty!",
+     0.01,
+     0.55
+    ],
+    [
+     "A",
+     0.78,
+     0.84
+    ],
+    [
+     "full",
+     0.84,
+     1.13
+    ],
+    [
+     "set",
+     1.13,
+     1.36
+    ],
+    [
+     "of",
+     1.36,
+     1.47
+    ],
+    [
+     "baby",
+     1.47,
+     1.86
+    ],
+    [
+     "teeth",
+     1.86,
+     2.24
+    ],
+    [
+     "is",
+     2.24,
+     2.45
+    ],
+    [
+     "twenty",
+     2.45,
+     2.81
+    ],
+    [
+     "teeth.",
+     2.81,
+     3.38
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "twenty",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "At about six years old, baby teeth start to get wobbly, and fall out.",
+   "t0": 22.8125,
+   "t1": 28.125,
+   "v0": 23.01579166666667,
+   "dur": 4.620666666666667,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.12
+    ],
+    [
+     "about",
+     0.12,
+     0.45
+    ],
+    [
+     "six",
+     0.45,
+     0.83
+    ],
+    [
+     "years",
+     0.83,
+     1.09
+    ],
+    [
+     "old,",
+     1.09,
+     1.5
+    ],
+    [
+     "baby",
+     1.84,
+     2.26
+    ],
+    [
+     "teeth",
+     2.26,
+     2.61
+    ],
+    [
+     "start",
+     2.61,
+     2.94
+    ],
+    [
+     "to",
+     2.94,
+     3.03
+    ],
+    [
+     "get",
+     3.03,
+     3.2
+    ],
+    [
+     "wobbly,",
+     3.2,
+     3.85
+    ],
+    [
+     "and",
+     3.85,
+     3.97
+    ],
+    [
+     "fall",
+     3.97,
+     4.35
+    ],
+    [
+     "out.",
+     4.35,
+     4.62
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "wobbly",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Look! They fall out to make way for the grown-up teeth!",
+   "t0": 28.125,
+   "t1": 31.875,
+   "v0": 28.17645833333334,
+   "dur": 3.2861666666666665,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.45
+    ],
+    [
+     "They",
+     0.45,
+     0.72
+    ],
+    [
+     "fall",
+     0.72,
+     1.14
+    ],
+    [
+     "out",
+     1.14,
+     1.35
+    ],
+    [
+     "to",
+     1.35,
+     1.45
+    ],
+    [
+     "make",
+     1.45,
+     1.71
+    ],
+    [
+     "way",
+     1.71,
+     2.01
+    ],
+    [
+     "for",
+     2.01,
+     2.15
+    ],
+    [
+     "the",
+     2.15,
+     2.23
+    ],
+    [
+     "grown-up",
+     2.23,
+     2.73
+    ],
+    [
+     "teeth!",
+     2.73,
+     3.286
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "make way",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Can you count your teeth with your tongue? One, two, three!",
+   "t0": 31.875,
+   "t1": 37.8125,
+   "v0": 32.00262500000001,
+   "dur": 3.383625,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.13
+    ],
+    [
+     "you",
+     0.13,
+     0.25
+    ],
+    [
+     "count",
+     0.25,
+     0.53
+    ],
+    [
+     "your",
+     0.53,
+     0.64
+    ],
+    [
+     "teeth",
+     0.64,
+     0.97
+    ],
+    [
+     "with",
+     0.97,
+     1.13
+    ],
+    [
+     "your",
+     1.13,
+     1.26
+    ],
+    [
+     "tongue?",
+     1.26,
+     1.79
+    ],
+    [
+     "One,",
+     2.18,
+     2.5
+    ],
+    [
+     "two,",
+     2.5,
+     2.81
+    ],
+    [
+     "three!",
+     2.81,
+     3.38
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count teeth",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Do grown-ups have more teeth than children, or fewer?",
+   "t0": 37.8125,
+   "t1": 44.6875,
+   "v0": 37.92625000000001,
+   "dur": 3.2824583333333335,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.18
+    ],
+    [
+     "grown-ups",
+     0.18,
+     0.71
+    ],
+    [
+     "have",
+     0.71,
+     0.97
+    ],
+    [
+     "more",
+     0.97,
+     1.24
+    ],
+    [
+     "teeth",
+     1.24,
+     1.66
+    ],
+    [
+     "than",
+     1.66,
+     1.83
+    ],
+    [
+     "children,",
+     1.83,
+     2.44
+    ],
+    [
+     "or",
+     2.44,
+     2.65
+    ],
+    [
+     "fewer?",
+     2.65,
+     3.28
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "More! By about twenty one, grown-ups have thirty two teeth.",
+   "t0": 44.6875,
+   "t1": 49.375,
+   "v0": 44.94870833333334,
+   "dur": 4.072416666666666,
+   "words": [
+    [
+     "More!",
+     0.0,
+     0.49
+    ],
+    [
+     "By",
+     0.49,
+     0.69
+    ],
+    [
+     "about",
+     0.69,
+     0.94
+    ],
+    [
+     "twenty",
+     0.94,
+     1.3
+    ],
+    [
+     "one,",
+     1.3,
+     1.69
+    ],
+    [
+     "grown-ups",
+     2.03,
+     2.57
+    ],
+    [
+     "have",
+     2.57,
+     2.76
+    ],
+    [
+     "thirty",
+     2.76,
+     3.24
+    ],
+    [
+     "two",
+     3.24,
+     3.49
+    ],
+    [
+     "teeth.",
+     3.49,
+     4.07
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "thirty two",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "Teeth work hard every day, so we take good care of them, with a toothbrush!",
+   "t0": 49.375,
+   "t1": 55.0,
+   "v0": 49.56112500000001,
+   "dur": 5.068291666666667,
+   "words": [
+    [
+     "Teeth",
+     0.01,
+     0.33
+    ],
+    [
+     "work",
+     0.33,
+     0.61
+    ],
+    [
+     "hard",
+     0.61,
+     1.08
+    ],
+    [
+     "every",
+     1.08,
+     1.36
+    ],
+    [
+     "day,",
+     1.36,
+     1.84
+    ],
+    [
+     "so",
+     2.2,
+     2.39
+    ],
+    [
+     "we",
+     2.39,
+     2.72
+    ],
+    [
+     "take",
+     2.72,
+     3.0
+    ],
+    [
+     "good",
+     3.0,
+     3.24
+    ],
+    [
+     "care",
+     3.24,
+     3.58
+    ],
+    [
+     "of",
+     3.58,
+     3.71
+    ],
+    [
+     "them,",
+     3.71,
+     3.94
+    ],
+    [
+     "with",
+     3.94,
+     4.08
+    ],
+    [
+     "a",
+     4.08,
+     4.14
+    ],
+    [
+     "toothbrush!",
+     4.14,
+     5.068
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "care",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How many times a day do we brush our teeth? Two times, or one time?",
+   "t0": 55.0,
+   "t1": 63.75,
+   "v0": 55.16941666666668,
+   "dur": 4.967583333333334,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.12
+    ],
+    [
+     "many",
+     0.12,
+     0.37
+    ],
+    [
+     "times",
+     0.37,
+     0.84
+    ],
+    [
+     "a",
+     0.84,
+     0.89
+    ],
+    [
+     "day",
+     0.89,
+     1.24
+    ],
+    [
+     "do",
+     1.24,
+     1.37
+    ],
+    [
+     "we",
+     1.37,
+     1.5
+    ],
+    [
+     "brush",
+     1.5,
+     1.86
+    ],
+    [
+     "our",
+     1.86,
+     1.98
+    ],
+    [
+     "teeth?",
+     1.98,
+     2.62
+    ],
+    [
+     "Two",
+     3.06,
+     3.29
+    ],
+    [
+     "times,",
+     3.29,
+     3.98
+    ],
+    [
+     "or",
+     3.98,
+     4.18
+    ],
+    [
+     "one",
+     4.18,
+     4.5
+    ],
+    [
+     "time?",
+     4.5,
+     4.968
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 10",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "Two times! Brush your teeth twice a day.",
+   "t0": 63.75,
+   "t1": 66.875,
+   "v0": 63.87700000000002,
+   "dur": 2.660416666666667,
+   "words": [
+    [
+     "Two",
+     0.0,
+     0.19
+    ],
+    [
+     "times!",
+     0.19,
+     0.91
+    ],
+    [
+     "Brush",
+     0.91,
+     1.3
+    ],
+    [
+     "your",
+     1.3,
+     1.44
+    ],
+    [
+     "teeth",
+     1.44,
+     1.76
+    ],
+    [
+     "twice",
+     1.76,
+     2.18
+    ],
+    [
+     "a",
+     2.18,
+     2.24
+    ],
+    [
+     "day.",
+     2.24,
+     2.66
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "twice",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And for how long? Two whole minutes, each time!",
+   "t0": 66.875,
+   "t1": 70.625,
+   "v0": 67.07741666666669,
+   "dur": 3.0509166666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "for",
+     0.13,
+     0.28
+    ],
+    [
+     "how",
+     0.28,
+     0.48
+    ],
+    [
+     "long?",
+     0.48,
+     1.04
+    ],
+    [
+     "Two",
+     1.37,
+     1.54
+    ],
+    [
+     "whole",
+     1.54,
+     1.78
+    ],
+    [
+     "minutes,",
+     1.78,
+     2.2
+    ],
+    [
+     "each",
+     2.2,
+     2.51
+    ],
+    [
+     "time!",
+     2.51,
+     3.05
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "two minutes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Pretend to brush your teeth. Brush, brush, brush!",
+   "t0": 70.625,
+   "t1": 76.5625,
+   "v0": 70.66833333333336,
+   "dur": 3.4408333333333334,
+   "words": [
+    [
+     "Pretend",
+     0.0,
+     0.42
+    ],
+    [
+     "to",
+     0.42,
+     0.49
+    ],
+    [
+     "brush",
+     0.49,
+     0.82
+    ],
+    [
+     "your",
+     0.82,
+     0.95
+    ],
+    [
+     "teeth.",
+     0.95,
+     1.47
+    ],
+    [
+     "Brush,",
+     1.81,
+     2.31
+    ],
+    [
+     "brush,",
+     2.31,
+     2.83
+    ],
+    [
+     "brush!",
+     2.83,
+     3.44
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "brush",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Baby teeth, grown-up teeth!",
+   "t0": 76.5625,
+   "t1": 80.3125,
+   "v0": 76.6491666666667,
+   "dur": 3.1870833333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "Baby",
+     1.26,
+     1.66
+    ],
+    [
+     "teeth,",
+     1.66,
+     2.12
+    ],
+    [
+     "grown-up",
+     2.12,
+     2.65
+    ],
+    [
+     "teeth!",
+     2.65,
+     3.187
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Teeth bite and chew, help us talk, and come in two sets. That is how teeth help us!",
+   "t0": 80.3125,
+   "t1": 86.67650000000005,
+   "v0": 80.37625000000004,
+   "dur": 5.88025,
+   "words": [
+    [
+     "Teeth",
+     0.01,
+     0.28
+    ],
+    [
+     "bite",
+     0.28,
+     0.68
+    ],
+    [
+     "and",
+     0.68,
+     0.84
+    ],
+    [
+     "chew,",
+     0.84,
+     1.39
+    ],
+    [
+     "help",
+     1.58,
+     1.82
+    ],
+    [
+     "us",
+     1.82,
+     2.0
+    ],
+    [
+     "talk,",
+     2.0,
+     2.49
+    ],
+    [
+     "and",
+     2.49,
+     2.63
+    ],
+    [
+     "come",
+     2.63,
+     2.86
+    ],
+    [
+     "in",
+     2.86,
+     3.0
+    ],
+    [
+     "two",
+     3.0,
+     3.24
+    ],
+    [
+     "sets.",
+     3.24,
+     3.81
+    ],
+    [
+     "That",
+     4.29,
+     4.5
+    ],
+    [
+     "is",
+     4.5,
+     4.62
+    ],
+    [
+     "how",
+     4.62,
+     4.85
+    ],
+    [
+     "teeth",
+     4.85,
+     5.2
+    ],
+    [
+     "help",
+     5.2,
+     5.51
+    ],
+    [
+     "us!",
+     5.51,
+     5.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

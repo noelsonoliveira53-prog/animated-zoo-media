@@ -1,0 +1,1753 @@
+{
+ "id": "gc_ep12_short2",
+ "total": 89.31808333333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.3,
+  "shots": 17,
+  "visual_changes": 78,
+  "mean_gap": 1.15,
+  "longest_gap": 3.92,
+  "longest_gap_at": 4.9,
+  "over_6s": [],
+  "places": [
+   "gmusic",
+   "gbench",
+   "glab"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 8,
+  "longest_without_question": 15.3,
+  "first_words_at": 0.42,
+  "shot_mean": 5.25,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "180/180",
+  "sync": {
+   "pauses_checked": 12,
+   "onset_err_mean_ms": 30.8,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: talk"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   0.6,
+   "action",
+   "puffs of air come out"
+  ],
+  [
+   1.2,
+   "action",
+   "a part lights up"
+  ],
+  [
+   4.06,
+   "new place",
+   "Gizmo's music corner talk"
+  ],
+  [
+   4.92,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   4.92,
+   "word",
+   "TALK!"
+  ],
+  [
+   8.84,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   10.0,
+   "new place",
+   "the picture board (blueprint) air"
+  ],
+  [
+   11.39,
+   "action",
+   "puffs of air come out"
+  ],
+  [
+   11.39,
+   "word",
+   "AIR!"
+  ],
+  [
+   14.05,
+   "action",
+   "a part lights up"
+  ],
+  [
+   15.31,
+   "new shot",
+   "the picture board (blueprint) say three"
+  ],
+  [
+   17.86,
+   "action",
+   "the tongue touches the top teeth"
+  ],
+  [
+   18.69,
+   "word",
+   "THREE!"
+  ],
+  [
+   21.56,
+   "new place",
+   "Gizmo's music corner question 5"
+  ],
+  [
+   22.76,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   23.57,
+   "sign",
+   "YES"
+  ],
+  [
+   23.92,
+   "sign",
+   "NO"
+  ],
+  [
+   25.21,
+   "thinking dot",
+   "1"
+  ],
+  [
+   25.88,
+   "thinking dot",
+   "2"
+  ],
+  [
+   26.56,
+   "thinking dot",
+   "3"
+  ],
+  [
+   27.04,
+   "answer",
+   "YES"
+  ],
+  [
+   28.12,
+   "new place",
+   "the picture board (blueprint) need teeth"
+  ],
+  [
+   28.47,
+   "word",
+   "YES!"
+  ],
+  [
+   31.56,
+   "new shot",
+   "the picture board (blueprint) smile"
+  ],
+  [
+   32.38,
+   "action",
+   "the smile sparkles"
+  ],
+  [
+   32.38,
+   "word",
+   "SMILE!"
+  ],
+  [
+   33.72,
+   "action",
+   "it bobs up"
+  ],
+  [
+   35.62,
+   "new shot",
+   "the picture board (blueprint) question shape"
+  ],
+  [
+   36.02,
+   "action",
+   "it bobs up"
+  ],
+  [
+   38.47,
+   "sign",
+   "SHAPE"
+  ],
+  [
+   38.82,
+   "sign",
+   "COLOR"
+  ],
+  [
+   40.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   41.46,
+   "thinking dot",
+   "2"
+  ],
+  [
+   42.13,
+   "thinking dot",
+   "3"
+  ],
+  [
+   42.62,
+   "answer",
+   "SHAPE"
+  ],
+  [
+   43.75,
+   "new place",
+   "Gizmo's music corner face shape"
+  ],
+  [
+   44.22,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   44.22,
+   "word",
+   "SHAPE!"
+  ],
+  [
+   45.63,
+   "action",
+   "Gizmo grins"
+  ],
+  [
+   46.88,
+   "new shot",
+   "Gizmo's music corner big smile"
+  ],
+  [
+   47.7,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   48.14,
+   "word",
+   "BIG SMILE!"
+  ],
+  [
+   48.66,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   51.56,
+   "new place",
+   "the picture board (blueprint) enamel"
+  ],
+  [
+   52.73,
+   "action",
+   "a part lights up"
+  ],
+  [
+   56.19,
+   "action",
+   "the enamel glows"
+  ],
+  [
+   56.19,
+   "word",
+   "ENAMEL!"
+  ],
+  [
+   57.19,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   58.02,
+   "sign",
+   "SOFT"
+  ],
+  [
+   58.37,
+   "sign",
+   "HARD"
+  ],
+  [
+   61.68,
+   "thinking dot",
+   "1"
+  ],
+  [
+   62.36,
+   "thinking dot",
+   "2"
+  ],
+  [
+   63.03,
+   "thinking dot",
+   "3"
+  ],
+  [
+   63.52,
+   "answer",
+   "HARD"
+  ],
+  [
+   64.69,
+   "new place",
+   "Gizmo's work bench hardest"
+  ],
+  [
+   67.29,
+   "action",
+   "a part lights up"
+  ],
+  [
+   67.29,
+   "word",
+   "HARDEST!"
+  ],
+  [
+   68.71,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   69.69,
+   "new place",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   70.09,
+   "action",
+   "it bobs up"
+  ],
+  [
+   71.31,
+   "sign",
+   "ENAMEL"
+  ],
+  [
+   71.66,
+   "sign",
+   "HAIR"
+  ],
+  [
+   73.23,
+   "thinking dot",
+   "1"
+  ],
+  [
+   73.9,
+   "thinking dot",
+   "2"
+  ],
+  [
+   74.57,
+   "thinking dot",
+   "3"
+  ],
+  [
+   75.06,
+   "answer",
+   "ENAMEL"
+  ],
+  [
+   76.25,
+   "new place",
+   "Gizmo's lab enamel answer"
+  ],
+  [
+   76.48,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.48,
+   "word",
+   "ENAMEL!"
+  ],
+  [
+   77.43,
+   "action",
+   "a part lights up"
+  ],
+  [
+   80.0,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   82.01,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   82.6,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   82.6,
+   "word",
+   "SMILE!"
+  ],
+  [
+   83.75,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   87.03,
+   "word",
+   "GROW?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How do teeth help us talk? Listen to the air!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.2830833333333334,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.26
+    ],
+    [
+     "do",
+     0.26,
+     0.43
+    ],
+    [
+     "teeth",
+     0.43,
+     0.76
+    ],
+    [
+     "help",
+     0.76,
+     1.03
+    ],
+    [
+     "us",
+     1.03,
+     1.17
+    ],
+    [
+     "talk?",
+     1.17,
+     1.74
+    ],
+    [
+     "Listen",
+     2.05,
+     2.51
+    ],
+    [
+     "to",
+     2.51,
+     2.61
+    ],
+    [
+     "the",
+     2.61,
+     2.81
+    ],
+    [
+     "air!",
+     2.81,
+     3.28
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: talk",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Teeth help us talk, too! Together with your lips and tongue, they help make words.",
+   "t0": 4.0625,
+   "t1": 10.0,
+   "v0": 4.243083333333334,
+   "dur": 5.2908333333333335,
+   "words": [
+    [
+     "Teeth",
+     0.01,
+     0.26
+    ],
+    [
+     "help",
+     0.26,
+     0.54
+    ],
+    [
+     "us",
+     0.54,
+     0.68
+    ],
+    [
+     "talk,",
+     0.68,
+     1.03
+    ],
+    [
+     "too!",
+     1.03,
+     1.54
+    ],
+    [
+     "Together",
+     2.03,
+     2.44
+    ],
+    [
+     "with",
+     2.44,
+     2.64
+    ],
+    [
+     "your",
+     2.64,
+     2.79
+    ],
+    [
+     "lips",
+     2.79,
+     3.15
+    ],
+    [
+     "and",
+     3.15,
+     3.32
+    ],
+    [
+     "tongue,",
+     3.32,
+     3.75
+    ],
+    [
+     "they",
+     3.75,
+     4.07
+    ],
+    [
+     "help",
+     4.07,
+     4.31
+    ],
+    [
+     "make",
+     4.31,
+     4.6
+    ],
+    [
+     "words.",
+     4.6,
+     5.29
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "talk",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Teeth help control the air that comes out of your mouth, to make sounds.",
+   "t0": 10.0,
+   "t1": 15.3125,
+   "v0": 10.073916666666666,
+   "dur": 4.827916666666667,
+   "words": [
+    [
+     "Teeth",
+     0.01,
+     0.29
+    ],
+    [
+     "help",
+     0.29,
+     0.57
+    ],
+    [
+     "control",
+     0.57,
+     1.13
+    ],
+    [
+     "the",
+     1.13,
+     1.32
+    ],
+    [
+     "air",
+     1.32,
+     1.68
+    ],
+    [
+     "that",
+     1.68,
+     1.87
+    ],
+    [
+     "comes",
+     1.87,
+     2.23
+    ],
+    [
+     "out",
+     2.23,
+     2.41
+    ],
+    [
+     "of",
+     2.41,
+     2.51
+    ],
+    [
+     "your",
+     2.51,
+     2.62
+    ],
+    [
+     "mouth,",
+     2.62,
+     3.22
+    ],
+    [
+     "to",
+     3.57,
+     3.69
+    ],
+    [
+     "make",
+     3.69,
+     3.98
+    ],
+    [
+     "sounds.",
+     3.98,
+     4.828
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "air",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Try this. Touch your top teeth with your tongue, and say, three!",
+   "t0": 15.3125,
+   "t1": 21.5625,
+   "v0": 15.441833333333332,
+   "dur": 3.887208333333333,
+   "words": [
+    [
+     "Try",
+     0.0,
+     0.37
+    ],
+    [
+     "this.",
+     0.37,
+     0.76
+    ],
+    [
+     "Touch",
+     1.17,
+     1.41
+    ],
+    [
+     "your",
+     1.41,
+     1.52
+    ],
+    [
+     "top",
+     1.52,
+     1.87
+    ],
+    [
+     "teeth",
+     1.87,
+     2.17
+    ],
+    [
+     "with",
+     2.17,
+     2.31
+    ],
+    [
+     "your",
+     2.31,
+     2.42
+    ],
+    [
+     "tongue,",
+     2.42,
+     2.87
+    ],
+    [
+     "and",
+     2.87,
+     3.0
+    ],
+    [
+     "say,",
+     3.0,
+     3.25
+    ],
+    [
+     "three!",
+     3.25,
+     3.887
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say three",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Do teeth help us talk? Yes, or no?",
+   "t0": 21.5625,
+   "t1": 28.125,
+   "v0": 21.869041666666668,
+   "dur": 2.8544583333333335,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.18
+    ],
+    [
+     "teeth",
+     0.18,
+     0.48
+    ],
+    [
+     "help",
+     0.48,
+     0.74
+    ],
+    [
+     "us",
+     0.74,
+     0.89
+    ],
+    [
+     "talk?",
+     0.89,
+     1.44
+    ],
+    [
+     "Yes,",
+     1.7,
+     2.12
+    ],
+    [
+     "or",
+     2.12,
+     2.33
+    ],
+    [
+     "no?",
+     2.33,
+     2.85
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Yes! We need our teeth to talk, and to eat.",
+   "t0": 28.125,
+   "t1": 31.5625,
+   "v0": 28.463500000000003,
+   "dur": 2.7017083333333334,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.52
+    ],
+    [
+     "We",
+     0.52,
+     0.7
+    ],
+    [
+     "need",
+     0.7,
+     0.91
+    ],
+    [
+     "our",
+     0.91,
+     1.03
+    ],
+    [
+     "teeth",
+     1.03,
+     1.32
+    ],
+    [
+     "to",
+     1.32,
+     1.45
+    ],
+    [
+     "talk,",
+     1.45,
+     1.93
+    ],
+    [
+     "and",
+     1.93,
+     2.12
+    ],
+    [
+     "to",
+     2.12,
+     2.3
+    ],
+    [
+     "eat.",
+     2.3,
+     2.7
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "need teeth",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Teeth help us smile, too. Look at this big smile!",
+   "t0": 31.5625,
+   "t1": 35.625,
+   "v0": 31.70520833333334,
+   "dur": 3.519375,
+   "words": [
+    [
+     "Teeth",
+     0.01,
+     0.26
+    ],
+    [
+     "help",
+     0.26,
+     0.53
+    ],
+    [
+     "us",
+     0.53,
+     0.67
+    ],
+    [
+     "smile,",
+     0.67,
+     1.17
+    ],
+    [
+     "too.",
+     1.17,
+     1.64
+    ],
+    [
+     "Look",
+     2.01,
+     2.22
+    ],
+    [
+     "at",
+     2.22,
+     2.31
+    ],
+    [
+     "this",
+     2.31,
+     2.5
+    ],
+    [
+     "big",
+     2.5,
+     2.8
+    ],
+    [
+     "smile!",
+     2.8,
+     3.519
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "smile",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What else do teeth help give your face? Its shape, or a new color?",
+   "t0": 35.625,
+   "t1": 43.75,
+   "v0": 35.76458333333334,
+   "dur": 4.53575,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.2
+    ],
+    [
+     "else",
+     0.2,
+     0.42
+    ],
+    [
+     "do",
+     0.42,
+     0.59
+    ],
+    [
+     "teeth",
+     0.59,
+     0.9
+    ],
+    [
+     "help",
+     0.9,
+     1.16
+    ],
+    [
+     "give",
+     1.16,
+     1.36
+    ],
+    [
+     "your",
+     1.36,
+     1.47
+    ],
+    [
+     "face?",
+     1.47,
+     2.11
+    ],
+    [
+     "Its",
+     2.55,
+     2.71
+    ],
+    [
+     "shape,",
+     2.71,
+     3.26
+    ],
+    [
+     "or",
+     3.26,
+     3.59
+    ],
+    [
+     "a",
+     3.59,
+     3.62
+    ],
+    [
+     "new",
+     3.62,
+     3.92
+    ],
+    [
+     "color?",
+     3.92,
+     4.536
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question shape",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Its shape! Teeth help give your face its shape.",
+   "t0": 43.75,
+   "t1": 46.875,
+   "v0": 44.04033333333334,
+   "dur": 2.6272083333333334,
+   "words": [
+    [
+     "Its",
+     0.0,
+     0.18
+    ],
+    [
+     "shape!",
+     0.18,
+     0.62
+    ],
+    [
+     "Teeth",
+     0.62,
+     1.02
+    ],
+    [
+     "help",
+     1.02,
+     1.31
+    ],
+    [
+     "give",
+     1.31,
+     1.48
+    ],
+    [
+     "your",
+     1.48,
+     1.59
+    ],
+    [
+     "face",
+     1.59,
+     1.96
+    ],
+    [
+     "its",
+     1.96,
+     2.13
+    ],
+    [
+     "shape.",
+     2.13,
+     2.627
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "face shape",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Give me your biggest smile, friends!",
+   "t0": 46.875,
+   "t1": 51.5625,
+   "v0": 47.20754166666668,
+   "dur": 2.154625,
+   "words": [
+    [
+     "Give",
+     0.01,
+     0.23
+    ],
+    [
+     "me",
+     0.23,
+     0.34
+    ],
+    [
+     "your",
+     0.34,
+     0.49
+    ],
+    [
+     "biggest",
+     0.49,
+     0.93
+    ],
+    [
+     "smile,",
+     0.93,
+     1.45
+    ],
+    [
+     "friends!",
+     1.45,
+     2.15
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "big smile",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Now, let's look inside one tooth. The outside is covered in enamel.",
+   "t0": 51.5625,
+   "t1": 57.1875,
+   "v0": 51.90216666666668,
+   "dur": 4.97325,
+   "words": [
+    [
+     "Now,",
+     0.0,
+     0.3
+    ],
+    [
+     "let's",
+     0.3,
+     0.63
+    ],
+    [
+     "look",
+     0.63,
+     0.83
+    ],
+    [
+     "inside",
+     0.83,
+     1.31
+    ],
+    [
+     "one",
+     1.31,
+     1.58
+    ],
+    [
+     "tooth.",
+     1.58,
+     2.15
+    ],
+    [
+     "The",
+     2.59,
+     2.75
+    ],
+    [
+     "outside",
+     2.75,
+     3.51
+    ],
+    [
+     "is",
+     3.51,
+     3.68
+    ],
+    [
+     "covered",
+     3.68,
+     4.15
+    ],
+    [
+     "in",
+     4.15,
+     4.29
+    ],
+    [
+     "enamel.",
+     4.29,
+     4.97
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "enamel",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Is enamel soft, like a pillow, or very, very hard?",
+   "t0": 57.1875,
+   "t1": 64.6875,
+   "v0": 57.41541666666668,
+   "dur": 3.7826666666666666,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.17
+    ],
+    [
+     "enamel",
+     0.17,
+     0.6
+    ],
+    [
+     "soft,",
+     0.6,
+     1.48
+    ],
+    [
+     "like",
+     1.48,
+     1.66
+    ],
+    [
+     "a",
+     1.66,
+     1.7
+    ],
+    [
+     "pillow,",
+     1.7,
+     2.14
+    ],
+    [
+     "or",
+     2.14,
+     2.3
+    ],
+    [
+     "very,",
+     2.3,
+     2.82
+    ],
+    [
+     "very",
+     2.82,
+     3.2
+    ],
+    [
+     "hard?",
+     3.2,
+     3.78
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Very hard! Enamel is the hardest part of your whole body!",
+   "t0": 64.6875,
+   "t1": 69.6875,
+   "v0": 64.93808333333335,
+   "dur": 4.332208333333333,
+   "words": [
+    [
+     "Very",
+     0.01,
+     0.38
+    ],
+    [
+     "hard!",
+     0.38,
+     1.02
+    ],
+    [
+     "Enamel",
+     1.47,
+     2.09
+    ],
+    [
+     "is",
+     2.09,
+     2.28
+    ],
+    [
+     "the",
+     2.28,
+     2.35
+    ],
+    [
+     "hardest",
+     2.35,
+     3.01
+    ],
+    [
+     "part",
+     3.01,
+     3.26
+    ],
+    [
+     "of",
+     3.26,
+     3.34
+    ],
+    [
+     "your",
+     3.34,
+     3.46
+    ],
+    [
+     "whole",
+     3.46,
+     3.77
+    ],
+    [
+     "body!",
+     3.77,
+     4.33
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "hardest",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Which is harder? Your enamel, or your hair?",
+   "t0": 69.6875,
+   "t1": 76.25,
+   "v0": 69.81029166666669,
+   "dur": 2.928541666666667,
+   "words": [
+    [
+     "Which",
+     0.02,
+     0.23
+    ],
+    [
+     "is",
+     0.23,
+     0.35
+    ],
+    [
+     "harder?",
+     0.35,
+     0.97
+    ],
+    [
+     "Your",
+     1.29,
+     1.5
+    ],
+    [
+     "enamel,",
+     1.5,
+     2.1
+    ],
+    [
+     "or",
+     2.1,
+     2.25
+    ],
+    [
+     "your",
+     2.25,
+     2.44
+    ],
+    [
+     "hair?",
+     2.44,
+     2.929
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Enamel! It covers the outside of every tooth.",
+   "t0": 76.25,
+   "t1": 80.0,
+   "v0": 76.47883333333336,
+   "dur": 3.113375,
+   "words": [
+    [
+     "Enamel!",
+     0.0,
+     0.68
+    ],
+    [
+     "It",
+     0.83,
+     0.95
+    ],
+    [
+     "covers",
+     0.95,
+     1.34
+    ],
+    [
+     "the",
+     1.34,
+     1.5
+    ],
+    [
+     "outside",
+     1.5,
+     2.12
+    ],
+    [
+     "of",
+     2.12,
+     2.25
+    ],
+    [
+     "every",
+     2.25,
+     2.52
+    ],
+    [
+     "tooth.",
+     2.52,
+     3.11
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "enamel answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Teeth help us talk, and smile!",
+   "t0": 80.0,
+   "t1": 83.75,
+   "v0": 80.13220833333337,
+   "dur": 3.224875,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.54
+    ],
+    [
+     "me.",
+     0.54,
+     0.86
+    ],
+    [
+     "Teeth",
+     1.2,
+     1.49
+    ],
+    [
+     "help",
+     1.49,
+     1.73
+    ],
+    [
+     "us",
+     1.73,
+     1.88
+    ],
+    [
+     "talk,",
+     1.88,
+     2.32
+    ],
+    [
+     "and",
+     2.32,
+     2.47
+    ],
+    [
+     "smile!",
+     2.47,
+     3.22
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Teeth chew, talk, and smile. But how do teeth grow? Let's find out!",
+   "t0": 83.75,
+   "t1": 88.91808333333337,
+   "v0": 83.89708333333337,
+   "dur": 4.601,
+   "words": [
+    [
+     "Teeth",
+     0.01,
+     0.27
+    ],
+    [
+     "chew,",
+     0.27,
+     0.68
+    ],
+    [
+     "talk,",
+     0.68,
+     1.05
+    ],
+    [
+     "and",
+     1.05,
+     1.18
+    ],
+    [
+     "smile.",
+     1.18,
+     1.87
+    ],
+    [
+     "But",
+     2.28,
+     2.42
+    ],
+    [
+     "how",
+     2.42,
+     2.65
+    ],
+    [
+     "do",
+     2.65,
+     2.81
+    ],
+    [
+     "teeth",
+     2.81,
+     3.13
+    ],
+    [
+     "grow?",
+     3.13,
+     3.71
+    ],
+    [
+     "Let's",
+     3.71,
+     3.97
+    ],
+    [
+     "find",
+     3.97,
+     4.34
+    ],
+    [
+     "out!",
+     4.34,
+     4.6
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

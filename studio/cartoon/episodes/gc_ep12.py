@@ -303,7 +303,7 @@ THUMBS = {
                 "props": [(_on(A.apple, "bite"), 820, 520, .95)],
                 "words": [("CRUNCH!", 1400, 800, 170, "sun")]},
     "gc_ep12_short1": {"place": "paper_gz", "cam": (960, 640, 1300), "actors": [],
-                       "props": [(_on(A.trio, "ig"), 960, 640, .7)],
+                       "props": [(_on(A.trio, "ig"), 960, 700, .6)],
                        "words": [("SCISSORS!", 540, 1620, 170, "sun")]},
     "gc_ep12_short2": {"place": "paper_gz", "cam": (960, 640, 1300), "actors": [],
                        "props": [(_on(A.toothcut, "eg"), 960, 680, .8)],

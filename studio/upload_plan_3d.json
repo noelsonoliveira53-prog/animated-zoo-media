@@ -5025,12 +5025,42 @@
   "date": "2026-12-05",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Tumble Move the Big Log?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 4 2026 about 7:45 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfXriQTdXtLnJcVzLz1): Savanna week, Tumble and the log on the path to the water hole. in_production."
+  "note": "Claimed and built Dec 4 2026 by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfXriQTdXtLnJcVzLz1): Savanna week, Tumble and the big log on the path to the water hole. Facts read at the source Dec 4 about 7:55 PM ET (San Diego Zoo Wildlife Alliance, BBC Discover Wildlife, Scholastic Science World; quotes in the episode docstring). Plan check passing (357.2 s, 700/700 words, 59/59 cuts on the half-beat, 8/8 songs on a beat), listen.py --episode before the render: no click, CLASH lines only in the bed under speech, none in the two tune shots; stills of every shot (end and middle, questions with both signs up, changed shots again); rendered in 4K once: pace_check 0 stretches over 8 s (longest 6.8 s), MARK yes and corner sheet looked at, BOOKENDS yes, frames of the finished file looked at (every shot end, every answer reveal, the rhyme and the two tune shots), listen.py on the file (measures, does not hear), AV1 4K 357.25 s with the like-and-subscribe goodbye, thumbnail looked at full size and at 168x94, review.py PASS. Nobody has heard the voices or the tunes. Run note docs/cartoon/runs/za_ep31.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it on Dec 5 1:30 PM.",
+  "description": "Can Tumble move the big log? Milo and Tumble the baby elephant are on their way to the water hole, but a big log has fallen right across the path! Tumble pushes it with his head, Milo pulls it with a vine, and they try a long stick... but the log stays still. Then Tumble has his very own idea. A gentle savanna adventure for ages 2-6 about trying again and finding your own way, with questions to answer, moves to copy and a little tune.\nKids see that an elephant's trunk has lots and lots of muscles, that an elephant uses its trunk like we use our hands, and that a trunk is strong enough to pick up a big log and gentle enough to pick up one little piece of straw.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance (African and Asian elephant); BBC Discover Wildlife (how the elephant got its trunk); Scholastic Science World (Tremendous Trunks).\n\n#TheAnimatedZoo #Elephant #ElephantTrunk #KidsCartoon #KidsLearning",
+  "tags": [
+   "elephant for kids",
+   "baby elephant",
+   "elephant trunk",
+   "elephant cartoon",
+   "savanna animals for kids",
+   "strong elephant",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "nature for kids",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep31.jpg",
+  "thumb_text": "SO STRONG!",
+  "seconds": 357.25,
+  "hashtags_topic": [
+   "#Elephant",
+   "#ElephantTrunk"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Elephant",
+   "#ElephantTrunk",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

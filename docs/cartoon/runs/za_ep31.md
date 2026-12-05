@@ -1,0 +1,46 @@
+# za_ep31 "Can Tumble Move the Big Log?" (cartoon adventure) - run note
+
+Built Dec 4 2026, about 7:40 PM - 10:30 PM ET by the session's clock, by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfXriQTdXtLnJcVzLz1).
+Slot: Dec 5 2026, 1:30 PM ET (from `upload_guard.py --next adventure`; unfinished_first was empty). Savanna week. Status at the end: to_upload. Not uploaded (the 6:31 AM daily run does that).
+
+Setup note: the session started with a full (non-sparse) checkout already in place in /home/claude/animated-zoo-media (clean, equal to origin/main, 34-44 GB free). It was used as it was (fetched), not removed and cloned again. `studio/zoo3d/setup.sh` was run (pyworld etc. were missing). cartoon/za_ep31.mp4 is added with `git add --sparse`.
+
+## New themes (build_plan.py)
+`--next adventure` printed no title (every adventure theme had a plan entry), so five new adventure themes were written into docs/cartoon/build_plan.py, one each for savanna, jungle, desert, arctic and ocean (farm and night forest had the two newest builds): "Can Tumble Move the Big Log?", "Who Is Hiding in Mango's Tree?" (sloth), "Who Has the Biggest Ears in the Desert?" (fennec fox), "Can Poppy Swim in the Icy Sea?", "Who Can Change Colour Under the Sea?" (octopus). Their facts are V (to read on the build day). The page's count check said 25 adventures while the file already had 30 (the Dec 2 build added five without changing it): now 35.
+
+## Story and facts
+Tumble (art2 calf, voice am_puck as in za_ep28) and Milo. A hot day; on the way to the water hole a big log lies across the path. Obstacle 1: Tumble pushes it with his head, it only wiggles. Obstacle 2: Milo pulls it with a vine in his beak, he is too little. Obstacle 3: a long stick under the log, Milo hops on the end, the stick bends, the log stays still. Low moment: Tumble sits down, a little sad ("Maybe we can't get to the water."; never crying; Milo stays). Tumble's own idea: Milo holds things with his beak, he can hold things with his trunk. He wraps his trunk round the end of the log, lifts it and carries it off the path. They walk on to the water hole and Tumble drinks with his trunk. Rhyme said by Tumble, tune on instruments (two `~` tune shots). Milo says only an elephant can lift a log like that; the children's copy-me moves are stomp, push the air, pull, hop, wrap your arm and lift it. Nobody is hurt, lost, crying or trapped; nobody is near or under the log when it moves.
+Facts read at the source today, Dec 4 about 7:55 PM ET (pages fetched by the session's page reader, quoted verbatim; quotes in the episode docstring):
+- San Diego Zoo Wildlife Alliance, elephant (animals.sandiegozoo.org/animals/elephant), loaded fully: "An elephant's trunk is so strong it can pick up large tree trunks and so agile that it can pick up a single piece of straw."; "Elephants also use their trunk like we use our hands: to grab, hold, pick up, reach, touch, pull, push, and throw."; drinking: the water goes only part way up the trunk, the trunk curls toward the mouth and the water pours in.
+- BBC Discover Wildlife, how the elephant got its trunk, loaded fully: "Containing tens of thousands of individual muscles"; "it can lift logs weighing more than 300kg".
+- Scholastic Science World, Tremendous Trunks, read in part: "An elephant's trunk, made up of approximately 40,000 muscles, is capable of lifting more than 700 pounds."
+- Not read: National Geographic and Live Science (the fetch was refused), so they are not cited.
+Said on screen (three fact boards, questions, recap): an elephant's trunk has lots and lots of muscles, tens of thousands; an elephant uses its trunk like we use our hands, to grab, to hold and to pick things up; a trunk is so strong it can pick up big logs and so gentle it can pick up one little piece of straw. Shown as story: Tumble drinking (water up the trunk, trunk curled to the mouth, poured in).
+Not said: an exact muscle count (40,000 / tens of thousands / 150,000 fascicles disagree), how heavy a log a calf can lift.
+
+## New files
+`studio/cartoon/episodes/za_ep31.py`, `studio/cartoon/art_za_ep31.py` (props log, vine, stick, strongboard, muscleboard, handboard, drinkboard (not used); a small side-view elephant head `_head` on the boards). Places reused: art2 savanna, acacia, rocks; art_za_ep28 bushland; art_za_ep21 waterhole; zoo_eve. No existing character, place or prop changed. One small edit outside the build's own files: docs/cartoon/build_plan.py (the five themes and its count check). No engine change.
+
+## Checks done (and what they showed)
+- Plan check: pass. 357.2 s file (own content about 327 s), 60 shots, 700/700 words placed, 59/59 cuts on the half-beat, 8/8 songs on a beat, longest stretch without change in the plan 4.8 s, 15 questions. Question and copy-me shots end on a pull-out at least 22% wider.
+- `listen.py --episode` before the render: key C, no click, no silence; CLASH lines at 7.4, 67.4, 307.4 s (E4 over F2, the bed's known colour; 307.4 s also E4+F4) and 114.7 s (B4+C6, 0.2 s), all in the bed under speech; none inside the two tune shots (266.9-276.9 s, 321.3-326.3 s). Picture looked at.
+- Stills: one at the end of every non-intro shot (round 1, 52 shots), all again after the fixes (round 2), the changed shots (round 3), a still in the MIDDLE of every non-intro shot (round 4: questions with both signs up during the thinking time, the lift and carry, the tune shots), the hook question again (rounds 5-6). Sheets in studio/cartoon/out/za_ep31/look/. No 9:16 stills: no Short is made from an adventure.
+- Render (4K, tmux, about 70 min): `--check4k` 3840x2160; pace_check --max 8: 0 stretches over 8 s (longest 6.8 s), first render passed; watermark check MARK yes, corner sheet looked at (sky, trees, board grid and word corners under the mark; nothing that matters); bookends.py BOOKENDS yes (beginning and end).
+- Frames of the finished render looked at: the end of every non-intro shot plus the middle of every question, copy-me, rhyme and tune shot (71 frames): every answer reveal shows the check on the right sign (BIG, TRUNK, NO, NO, LOG, NO, SAD, TRUNK, YES, TRUNK, LOG), words clear of faces and of the mark.
+- listen.py on the finished file: -15.4 LUFS, true peak -1.4 dB, no clicks, no silences, key C; picture looked at. listen.py measures, it does not hear: how the voices, the two tunes and the pronunciation sound has not been judged by anyone.
+- Thumbnail `brand/zoo/thumb_za_ep31.jpg`: Tumble with his trunk at the end of a big log on the savanna, "SO STRONG!" (none of the title's words). First version had the trunk hidden behind the log and Milo cut at the top, second had Milo cut at the right edge: Tumble moved so the trunk meets the log's end, Milo taken out. Looked at full size and at 168x94.
+- Hashtags `#TheAnimatedZoo #Elephant #ElephantTrunk #KidsCartoon #KidsLearning` (hashtags.py --check OK).
+- AV1 file and the last gates: see "Final file" below.
+
+## Defects found and fixed (stills)
+- The plan: a cue on "hold:2" (the word appears once as "hold" after "holds"), a cue word with a colon ("hands:") crashed the cue parser, and the aligner could not place "Hmm..." (line changed to "Tumble watches him, and thinks.").
+- Round 1: Tumble cut at the left edge in the hook and the hook question (camera and Tumble moved, the log moved right in those two shots); Tumble's trunk hidden behind the log's end in the log shots (Tumble at x 360/330/440 so the trunk tip meets the log's end face); a black wedge on the muscle board (an unfilled path drew black: removed) and the board's trunk read as a pipe (a small elephant head added at the root of each board trunk); TENS OF THOUSANDS!, GRAB/HOLD/PICK UP on the caption (moved up); answer signs over Milo in five question shots (Milo now sits on the log or stays low); THE BIG LOG!, A BIG LOG!, IN THE WAY!, BOING!, THE PATH IS CLEAR!, HOORAY!, PUSH/PULL/WRAP! on Milo (moved); Milo cut at the top in the low moment and the goodbye (lowered); Milo inside Tumble's head at the water hole (moved); the vine hung from the empty sky (now under the acacia's branch); the stick ran off the right edge of the world (now under the log's left end, mirrored); Tumble drank on dry land with his trunk far above the water (now he wades into the water hole).
+- Round 2: the log's leaves covered Milo's face where he perched on the log (perch moved right of the leaves); MY TRUNK! on the idea bulb; the muscle board's head cut by the left edge after the push-in (board moved right).
+- Round 4 (middles): the LITTLE sign touched Milo's crest at the start of the hook question's push (camera widened).
+
+## Not checked / open
+- Nobody has heard the voices, the two tunes or the pronunciation (listen.py measures only).
+- The board elephants (a small side-view head with the trunk) are a new drawing; they read as an elephant head and trunk in the stills, but have not been seen by the owner.
+- The 0.3 s small blue-and-yellow dot in frames just before an iris cut is the engine's iris wipe starting, as in every episode.
+- No Short is made from an adventure (as for every adventure).
+- The first-30-seconds retention test of the main intro is not part of this run.

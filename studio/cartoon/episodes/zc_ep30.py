@@ -298,7 +298,8 @@ SHOTS = [
     S("zoo_eve", WIDE, "Swish, grab, and snuggle! Now it is quiz time!", part=4, trans="iris", tag="quiz time", cam2=(960, 560, 1860), pcam=(960, 560, 1800),
       words=[("w:quiz", "QUIZ TIME!", .5, .3, 1.3, "sun", (.5, .33))], fx=[("hop", "w:quiz", "milo", 2)]),
     S("paper", (960, 560, 1500), "Whose tail swishes away the flies? The zebra, or the fox?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=(960, 500, 2000), cam2=(960, 560, 1560),
-      props=[prop("q1", A.ztail, 960, 380, .9, p=(960, 560, .8)), FLY(800, 640, "fl", 1.0)], fx=[SWISH(0.2, "#{p}q1-sw", 8), *BUZZ(0.1, "#{p}fl", 14), ("signs", "w:zebra,", ["ZEBRA", "FOX"], 0, "wait:2.0")]),
+      props=[prop("q1", A.ztail, 960, 380, .9, p=(960, 560, .8)), FLY(800, 640, "fl", 1.4)], fx=[SWISH(0.2, "#{p}q1-sw", 8), *BUZZ(0.1, "#{p}fl", 14), ("signs", "w:zebra,", ["ZEBRA", "FOX"], 0, "wait:2.0"),
+          ("to", "w:flies?", "#{p}fl", {"x": "+=260", "y": "-=60", "duration": 1.4, "ease": "sine.inOut"}, "the flies buzz across"), ("to", "w:fox?", "#{p}fl", {"x": "-=420", "y": "+=40", "duration": 1.8, "ease": "sine.inOut"}, "the flies buzz back")]),
     S("savanna", ZT2, "The zebra! Swish!", part=4, tag="quiz 1: the zebra", pcam=ZT2P, cam2=W(ZT2, 1.06),
       hide=["milo"], props=[FLY(ZX - 230, ZY - 300, "fl", .9)], fx=[ZSWISH(0.3, n=3), *SHOO("w:Swish!", "#{p}fl")], words=[("w:zebra!", "ZEBRA!", .2, .2, 1.2, "sun", (.5, .32), 1.0)]),
     S("paper", (960, 560, 1500), "Whose tail holds on to the branch? The monkey, or the zebra?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=(960, 500, 2000), cam2=(960, 560, 1560),
@@ -351,10 +352,10 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep30": {"place": "savanna", "cam": (860, 640, 1300), "props": [(A.bigbush, ZX + 90, ZY + 30, 1.05), (A.ztail, 700, 560, 1.0), (A.flies, 520, 780, 1.1)],
-                "actors": [("milo", 1450, 520, .9, True, "")], "words": [("WHO?", 470, 200, 200, "sun")]},
-    "zc_ep30_short1": {"place": "savanna", "cam": (760, 700, 1000), "props": [(A.bigbush, ZX + 90, ZY + 30, 1.05), (A.ztail, 700, 560, 1.0), (A.flies, 520, 780, 1.1)],
-                       "words": [("SWISH!", 540, 1620, 190, "sun")]},
+    "zc_ep30": {"place": "savanna", "cam": (900, 620, 1400), "props": [(A.bigbush, ZX + 90, ZY + 30, 1.05), (A.ztail, 700, 540, .9), (A.flies, 520, 760, 1.1)],
+                "actors": [("milo", 1430, 600, .75, True, "")], "words": [("WHO?", 470, 200, 200, "sun")]},
+    "zc_ep30_short1": {"place": "savanna", "cam": (740, 640, 1100), "props": [(A.bigbush, ZX + 90, ZY + 30, 1.05), (A.ztail, 700, 520, .9), (A.flies, 540, 700, 1.1)],
+                       "words": [("SWISH!", 540, 330, 190, "sun")]},
     "zc_ep30_short2": {"place": "canopy", "cam": (1000, 560, 1000), "props": [(A.mtail, HX, HY, 1.0)], "words": [("HOLD ON!", 540, 1620, 170, "sun")]},
-    "zc_ep30_short3": {"place": "arctic_eve", "cam": (960, 760, 1100), "props": [(A18.fox_curl, 960, 900, 1.4)], "words": [("COZY!", 540, 1620, 190, "sun")]},
+    "zc_ep30_short3": {"place": "arctic_eve", "cam": (960, 820, 1100), "props": [(A18.fox_curl, 960, 900, .9)], "words": [("COZY!", 540, 1620, 190, "sun")]},
 }

@@ -1,0 +1,1764 @@
+{
+ "id": "zc_ep30_short1",
+ "total": 88.79712500000002,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 88.8,
+  "shots": 16,
+  "visual_changes": 95,
+  "mean_gap": 0.93,
+  "longest_gap": 3.66,
+  "longest_gap_at": 28.1,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "zoo_eve"
+  ],
+  "picture_boards": [],
+  "questions": 8,
+  "longest_without_question": 22.5,
+  "first_words_at": 0.42,
+  "shot_mean": 5.55,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "169/169",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 33.5,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny savanna hook: whose tail?"
+  ],
+  [
+   0.1,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   0.1,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   3.55,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the sunny savanna tail 1"
+  ],
+  [
+   4.47,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   7.08,
+   "word",
+   "STRIPES!"
+  ],
+  [
+   8.26,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   8.26,
+   "word",
+   "TUFT!"
+  ],
+  [
+   9.77,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   10.62,
+   "new shot",
+   "the sunny savanna the flies"
+  ],
+  [
+   10.72,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   14.32,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   14.32,
+   "word",
+   "BUZZ!"
+  ],
+  [
+   15.94,
+   "new shot",
+   "the sunny savanna question 1a"
+  ],
+  [
+   16.04,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   16.14,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   16.54,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   16.89,
+   "sign",
+   "ELEPHANT"
+  ],
+  [
+   19.49,
+   "thinking dot",
+   "1"
+  ],
+  [
+   20.16,
+   "thinking dot",
+   "2"
+  ],
+  [
+   20.83,
+   "thinking dot",
+   "3"
+  ],
+  [
+   21.32,
+   "answer",
+   "ZEBRA"
+  ],
+  [
+   22.5,
+   "new shot",
+   "the sunny savanna the zebra"
+  ],
+  [
+   22.55,
+   "action",
+   "zeb looks happy"
+  ],
+  [
+   22.74,
+   "action",
+   "the bush moves away: it is the zebra"
+  ],
+  [
+   23.3,
+   "action",
+   "zeb nods"
+  ],
+  [
+   23.99,
+   "word",
+   "ZEBRA!"
+  ],
+  [
+   25.62,
+   "new shot",
+   "the sunny savanna swish the flies"
+  ],
+  [
+   25.73,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   28.14,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   31.8,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   31.8,
+   "word",
+   "SWISH!"
+  ],
+  [
+   32.81,
+   "new shot",
+   "the sunny savanna count the flies"
+  ],
+  [
+   34.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.7,
+   "word",
+   "1"
+  ],
+  [
+   34.96,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.96,
+   "word",
+   "2"
+  ],
+  [
+   35.16,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   35.16,
+   "word",
+   "3"
+  ],
+  [
+   35.81,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   35.81,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   37.81,
+   "new place",
+   "the zoo at sunset swish your arm"
+  ],
+  [
+   37.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   40.4,
+   "action",
+   "milo hops"
+  ],
+  [
+   40.4,
+   "word",
+   "SWISH!"
+  ],
+  [
+   43.0,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.69,
+   "new place",
+   "the sunny savanna two zebras"
+  ],
+  [
+   44.74,
+   "action",
+   "zeb looks happy"
+  ],
+  [
+   44.74,
+   "action",
+   "zeb2 looks happy"
+  ],
+  [
+   45.96,
+   "action",
+   "zeb nods"
+  ],
+  [
+   47.1,
+   "action",
+   "zeb2 nods"
+  ],
+  [
+   47.1,
+   "word",
+   "FRIENDS!"
+  ],
+  [
+   49.69,
+   "new shot",
+   "the sunny savanna question 1b"
+  ],
+  [
+   49.79,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   53.43,
+   "sign",
+   "YES"
+  ],
+  [
+   53.78,
+   "sign",
+   "NO"
+  ],
+  [
+   55.12,
+   "thinking dot",
+   "1"
+  ],
+  [
+   55.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   56.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   56.96,
+   "answer",
+   "YES"
+  ],
+  [
+   58.12,
+   "new shot",
+   "the sunny savanna swish for a friend"
+  ],
+  [
+   58.17,
+   "action",
+   "zeb2 looks happy"
+  ],
+  [
+   58.23,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   58.38,
+   "word",
+   "YES!"
+  ],
+  [
+   58.93,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   60.29,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   61.98,
+   "action",
+   "zeb2 nods"
+  ],
+  [
+   61.98,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   63.12,
+   "new shot",
+   "the sunny savanna grassy plains"
+  ],
+  [
+   63.18,
+   "action",
+   "zeb walks"
+  ],
+  [
+   65.24,
+   "word",
+   "GRASS!"
+  ],
+  [
+   66.3,
+   "action",
+   "zeb2 nods"
+  ],
+  [
+   67.19,
+   "new shot",
+   "the sunny savanna munch grass"
+  ],
+  [
+   67.78,
+   "action",
+   "the zebra bends down to the grass"
+  ],
+  [
+   69.0,
+   "action",
+   "the zebra munches"
+  ],
+  [
+   69.0,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   72.19,
+   "new shot",
+   "the sunny savanna say it: swish the flies"
+  ],
+  [
+   72.29,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   72.51,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.4,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   75.53,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   76.25,
+   "new shot",
+   "the sunny savanna question 1c"
+  ],
+  [
+   76.35,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   79.64,
+   "sign",
+   "FLIES"
+  ],
+  [
+   79.99,
+   "sign",
+   "LEAVES"
+  ],
+  [
+   81.72,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.4,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.07,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.56,
+   "answer",
+   "FLIES"
+  ],
+  [
+   84.69,
+   "new shot",
+   "the sunny savanna great job 1"
+  ],
+  [
+   84.71,
+   "action",
+   "zeb looks happy"
+  ],
+  [
+   84.89,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   84.89,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   85.69,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "savanna",
+   "say": "A tail is swishing behind the bush! Can you guess whose?",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.63875,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.12
+    ],
+    [
+     "tail",
+     0.12,
+     0.59
+    ],
+    [
+     "is",
+     0.59,
+     0.71
+    ],
+    [
+     "swishing",
+     0.71,
+     1.31
+    ],
+    [
+     "behind",
+     1.31,
+     1.63
+    ],
+    [
+     "the",
+     1.63,
+     1.7
+    ],
+    [
+     "bush!",
+     1.7,
+     2.19
+    ],
+    [
+     "Can",
+     2.51,
+     2.67
+    ],
+    [
+     "you",
+     2.67,
+     2.78
+    ],
+    [
+     "guess",
+     2.78,
+     3.13
+    ],
+    [
+     "whose?",
+     3.13,
+     3.639
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: whose tail?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the first tail. It has black stripes, and a black tuft at the end. Swish!",
+   "t0": 4.375,
+   "t1": 10.625,
+   "v0": 4.59875,
+   "dur": 5.828041666666667,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.37
+    ],
+    [
+     "is",
+     0.37,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.61
+    ],
+    [
+     "first",
+     0.61,
+     1.03
+    ],
+    [
+     "tail.",
+     1.03,
+     1.47
+    ],
+    [
+     "It",
+     1.76,
+     1.84
+    ],
+    [
+     "has",
+     1.84,
+     2.06
+    ],
+    [
+     "black",
+     2.06,
+     2.48
+    ],
+    [
+     "stripes,",
+     2.48,
+     3.05
+    ],
+    [
+     "and",
+     3.05,
+     3.19
+    ],
+    [
+     "a",
+     3.19,
+     3.23
+    ],
+    [
+     "black",
+     3.23,
+     3.66
+    ],
+    [
+     "tuft",
+     3.66,
+     4.02
+    ],
+    [
+     "at",
+     4.02,
+     4.1
+    ],
+    [
+     "the",
+     4.1,
+     4.24
+    ],
+    [
+     "end.",
+     4.24,
+     4.64
+    ],
+    [
+     "Swish!",
+     5.17,
+     5.828
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "tail 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "And look! Buzzy flies are flying all around it. Buzz, buzz!",
+   "t0": 10.625,
+   "t1": 15.9375,
+   "v0": 10.966791666666666,
+   "dur": 4.523541666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.15
+    ],
+    [
+     "look!",
+     0.15,
+     0.52
+    ],
+    [
+     "Buzzy",
+     0.52,
+     0.94
+    ],
+    [
+     "flies",
+     0.94,
+     1.43
+    ],
+    [
+     "are",
+     1.43,
+     1.48
+    ],
+    [
+     "flying",
+     1.48,
+     2.09
+    ],
+    [
+     "all",
+     2.09,
+     2.35
+    ],
+    [
+     "around",
+     2.35,
+     2.71
+    ],
+    [
+     "it.",
+     2.71,
+     2.94
+    ],
+    [
+     "Buzz,",
+     3.35,
+     3.9
+    ],
+    [
+     "buzz!",
+     3.9,
+     4.52
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Is it the zebra? Or is it the elephant?",
+   "t0": 15.9375,
+   "t1": 22.5,
+   "v0": 16.03033333333333,
+   "dur": 2.968625,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.51
+    ],
+    [
+     "zebra?",
+     0.51,
+     1.19
+    ],
+    [
+     "Or",
+     1.49,
+     1.72
+    ],
+    [
+     "is",
+     1.72,
+     1.92
+    ],
+    [
+     "it",
+     1.92,
+     2.04
+    ],
+    [
+     "the",
+     2.04,
+     2.2
+    ],
+    [
+     "elephant?",
+     2.2,
+     2.969
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "It is the zebra!",
+   "t0": 22.5,
+   "t1": 25.625,
+   "v0": 22.738958333333333,
+   "dur": 1.2524583333333332,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.21
+    ],
+    [
+     "is",
+     0.21,
+     0.47
+    ],
+    [
+     "the",
+     0.47,
+     0.56
+    ],
+    [
+     "zebra!",
+     0.56,
+     1.25
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the zebra",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the fun fact. A zebra swishes its tail, to brush away buzzy flies. Swish!",
+   "t0": 25.625,
+   "t1": 32.8125,
+   "v0": 25.731416666666668,
+   "dur": 6.688083333333333,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.3
+    ],
+    [
+     "is",
+     0.3,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.54
+    ],
+    [
+     "fun",
+     0.54,
+     0.93
+    ],
+    [
+     "fact.",
+     0.93,
+     1.52
+    ],
+    [
+     "A",
+     1.85,
+     1.93
+    ],
+    [
+     "zebra",
+     1.93,
+     2.41
+    ],
+    [
+     "swishes",
+     2.41,
+     2.92
+    ],
+    [
+     "its",
+     2.92,
+     3.12
+    ],
+    [
+     "tail,",
+     3.12,
+     3.6
+    ],
+    [
+     "to",
+     3.6,
+     3.75
+    ],
+    [
+     "brush",
+     3.75,
+     4.15
+    ],
+    [
+     "away",
+     4.15,
+     4.43
+    ],
+    [
+     "buzzy",
+     4.43,
+     4.87
+    ],
+    [
+     "flies.",
+     4.87,
+     5.54
+    ],
+    [
+     "Swish!",
+     6.07,
+     6.688
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "swish the flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Let's count the flies. One, two, three! Swish, swish, swish!",
+   "t0": 32.8125,
+   "t1": 37.8125,
+   "v0": 32.9595,
+   "dur": 4.3754583333333334,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.29
+    ],
+    [
+     "count",
+     0.29,
+     0.59
+    ],
+    [
+     "the",
+     0.59,
+     0.65
+    ],
+    [
+     "flies.",
+     0.65,
+     1.34
+    ],
+    [
+     "One,",
+     1.74,
+     2.0
+    ],
+    [
+     "two,",
+     2.0,
+     2.2
+    ],
+    [
+     "three!",
+     2.2,
+     2.72
+    ],
+    [
+     "Swish,",
+     2.85,
+     3.31
+    ],
+    [
+     "swish,",
+     3.31,
+     3.78
+    ],
+    [
+     "swish!",
+     3.78,
+     4.37
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Swish your arm, like a zebra's tail. Swish, swish!",
+   "t0": 37.8125,
+   "t1": 44.6875,
+   "v0": 37.87495833333333,
+   "dur": 3.603375,
+   "words": [
+    [
+     "Swish",
+     0.03,
+     0.37
+    ],
+    [
+     "your",
+     0.37,
+     0.53
+    ],
+    [
+     "arm,",
+     0.53,
+     0.91
+    ],
+    [
+     "like",
+     0.91,
+     1.09
+    ],
+    [
+     "a",
+     1.09,
+     1.15
+    ],
+    [
+     "zebra's",
+     1.15,
+     1.68
+    ],
+    [
+     "tail.",
+     1.68,
+     2.13
+    ],
+    [
+     "Swish,",
+     2.53,
+     3.01
+    ],
+    [
+     "swish!",
+     3.01,
+     3.6
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "swish your arm",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Zebras like to stand close together, with a friend. Hello, friend!",
+   "t0": 44.6875,
+   "t1": 49.6875,
+   "v0": 44.81833333333333,
+   "dur": 4.557958333333334,
+   "words": [
+    [
+     "Zebras",
+     0.03,
+     0.53
+    ],
+    [
+     "like",
+     0.53,
+     0.69
+    ],
+    [
+     "to",
+     0.69,
+     0.78
+    ],
+    [
+     "stand",
+     0.78,
+     1.14
+    ],
+    [
+     "close",
+     1.14,
+     1.5
+    ],
+    [
+     "together,",
+     1.5,
+     2.1
+    ],
+    [
+     "with",
+     2.1,
+     2.24
+    ],
+    [
+     "a",
+     2.24,
+     2.28
+    ],
+    [
+     "friend.",
+     2.28,
+     2.87
+    ],
+    [
+     "Hello,",
+     3.36,
+     3.9
+    ],
+    [
+     "friend!",
+     3.9,
+     4.558
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "two zebras",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Can a zebra swish the flies off its friend? Yes, or no?",
+   "t0": 49.6875,
+   "t1": 58.125,
+   "v0": 49.91629166666666,
+   "dur": 4.7195,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Can",
+     0.42,
+     0.62
+    ],
+    [
+     "a",
+     0.62,
+     0.66
+    ],
+    [
+     "zebra",
+     0.66,
+     1.11
+    ],
+    [
+     "swish",
+     1.11,
+     1.53
+    ],
+    [
+     "the",
+     1.53,
+     1.62
+    ],
+    [
+     "flies",
+     1.62,
+     2.14
+    ],
+    [
+     "off",
+     2.14,
+     2.37
+    ],
+    [
+     "its",
+     2.37,
+     2.55
+    ],
+    [
+     "friend?",
+     2.55,
+     3.06
+    ],
+    [
+     "Yes,",
+     3.51,
+     4.07
+    ],
+    [
+     "or",
+     4.07,
+     4.3
+    ],
+    [
+     "no?",
+     4.3,
+     4.72
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Swish! The flies fly away from its friend. Thank you!",
+   "t0": 58.125,
+   "t1": 63.125,
+   "v0": 58.375791666666665,
+   "dur": 4.252666666666666,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.55
+    ],
+    [
+     "Swish!",
+     0.55,
+     1.02
+    ],
+    [
+     "The",
+     1.02,
+     1.33
+    ],
+    [
+     "flies",
+     1.33,
+     1.91
+    ],
+    [
+     "fly",
+     1.91,
+     2.22
+    ],
+    [
+     "away",
+     2.22,
+     2.5
+    ],
+    [
+     "from",
+     2.5,
+     2.68
+    ],
+    [
+     "its",
+     2.68,
+     2.84
+    ],
+    [
+     "friend.",
+     2.84,
+     3.33
+    ],
+    [
+     "Thank",
+     3.6,
+     3.96
+    ],
+    [
+     "you!",
+     3.96,
+     4.25
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "swish for a friend",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Zebras live on the big, grassy plains of Africa.",
+   "t0": 63.125,
+   "t1": 67.1875,
+   "v0": 63.16845833333333,
+   "dur": 3.7995833333333335,
+   "words": [
+    [
+     "Zebras",
+     0.01,
+     0.59
+    ],
+    [
+     "live",
+     0.59,
+     1.0
+    ],
+    [
+     "on",
+     1.0,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.26
+    ],
+    [
+     "big,",
+     1.26,
+     1.76
+    ],
+    [
+     "grassy",
+     2.07,
+     2.55
+    ],
+    [
+     "plains",
+     2.55,
+     3.07
+    ],
+    [
+     "of",
+     3.07,
+     3.13
+    ],
+    [
+     "Africa.",
+     3.13,
+     3.8
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "grassy plains",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "And they eat grass. Munch, munch, munch! Yummy, yummy grass!",
+   "t0": 67.1875,
+   "t1": 72.1875,
+   "v0": 67.50804166666667,
+   "dur": 4.4495,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "they",
+     0.13,
+     0.27
+    ],
+    [
+     "eat",
+     0.27,
+     0.47
+    ],
+    [
+     "grass.",
+     0.47,
+     1.13
+    ],
+    [
+     "Munch,",
+     1.49,
+     1.9
+    ],
+    [
+     "munch,",
+     1.9,
+     2.25
+    ],
+    [
+     "munch!",
+     2.25,
+     2.73
+    ],
+    [
+     "Yummy,",
+     3.0,
+     3.45
+    ],
+    [
+     "yummy",
+     3.45,
+     3.78
+    ],
+    [
+     "grass!",
+     3.78,
+     4.449
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "munch grass",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Say it with me. A zebra swishes the flies away!",
+   "t0": 72.1875,
+   "t1": 76.25,
+   "v0": 72.49754166666668,
+   "dur": 3.5475416666666666,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.91
+    ],
+    [
+     "A",
+     1.28,
+     1.36
+    ],
+    [
+     "zebra",
+     1.36,
+     1.9
+    ],
+    [
+     "swishes",
+     1.9,
+     2.38
+    ],
+    [
+     "the",
+     2.38,
+     2.5
+    ],
+    [
+     "flies",
+     2.5,
+     3.03
+    ],
+    [
+     "away!",
+     3.03,
+     3.548
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: swish the flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Quick check! What does a zebra's tail brush away? Flies, or leaves?",
+   "t0": 76.25,
+   "t1": 84.6875,
+   "v0": 76.58508333333334,
+   "dur": 4.650791666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.67
+    ],
+    [
+     "What",
+     0.67,
+     0.9
+    ],
+    [
+     "does",
+     0.9,
+     1.03
+    ],
+    [
+     "a",
+     1.03,
+     1.08
+    ],
+    [
+     "zebra's",
+     1.08,
+     1.58
+    ],
+    [
+     "tail",
+     1.58,
+     1.92
+    ],
+    [
+     "brush",
+     1.92,
+     2.2
+    ],
+    [
+     "away?",
+     2.2,
+     2.67
+    ],
+    [
+     "Flies,",
+     3.05,
+     3.83
+    ],
+    [
+     "or",
+     3.83,
+     3.97
+    ],
+    [
+     "leaves?",
+     3.97,
+     4.65
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Flies! Great job, friends! Swish, swish!",
+   "t0": 84.6875,
+   "t1": 88.39712500000002,
+   "v0": 84.97587500000002,
+   "dur": 3.00125,
+   "words": [
+    [
+     "Flies!",
+     0.04,
+     0.71
+    ],
+    [
+     "Great",
+     0.71,
+     1.01
+    ],
+    [
+     "job,",
+     1.01,
+     1.34
+    ],
+    [
+     "friends!",
+     1.34,
+     1.85
+    ],
+    [
+     "Swish,",
+     2.01,
+     2.42
+    ],
+    [
+     "swish!",
+     2.42,
+     3.0
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

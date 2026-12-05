@@ -401,3 +401,7 @@
 | 2026-12-04 | cartoon/gc_ep12_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-04 | cartoon/gc_ep12_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-04 | cartoon/gc_ep12_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-05 | cartoon/zc_ep30.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-05 | cartoon/zc_ep30_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-05 | cartoon/zc_ep30_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-05 | cartoon/zc_ep30_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

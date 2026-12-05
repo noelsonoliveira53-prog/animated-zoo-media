@@ -1,0 +1,1750 @@
+{
+ "id": "zc_ep30_short3",
+ "total": 90.12775000000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.1,
+  "shots": 15,
+  "visual_changes": 83,
+  "mean_gap": 1.09,
+  "longest_gap": 4.13,
+  "longest_gap_at": 0.2,
+  "over_6s": [],
+  "places": [
+   "arctic_eve",
+   "zoo_eve"
+  ],
+  "picture_boards": [],
+  "questions": 9,
+  "longest_without_question": 23.4,
+  "first_words_at": 0.42,
+  "shot_mean": 6.01,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "181/181",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 25.6,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the Arctic shore in the evening hook: whose fluffy tail?"
+  ],
+  [
+   0.2,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   4.33,
+   "word",
+   "?"
+  ],
+  [
+   5.31,
+   "new shot",
+   "the Arctic shore in the evening tail 3"
+  ],
+  [
+   5.99,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   7.56,
+   "word",
+   "WHITE!"
+  ],
+  [
+   8.91,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   8.91,
+   "word",
+   "FLUFFY!"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the Arctic shore in the evening question 3a"
+  ],
+  [
+   11.86,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   12.14,
+   "sign",
+   "FOX"
+  ],
+  [
+   12.49,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   14.89,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.56,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.23,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.72,
+   "answer",
+   "FOX"
+  ],
+  [
+   17.81,
+   "new shot",
+   "the Arctic shore in the evening the fox"
+  ],
+  [
+   17.86,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   18.14,
+   "action",
+   "the snow drift goes: it is the fox"
+  ],
+  [
+   19.25,
+   "action",
+   "fox nods"
+  ],
+  [
+   19.96,
+   "word",
+   "FOX!"
+  ],
+  [
+   21.56,
+   "new shot",
+   "the Arctic shore in the evening cold and snowy"
+  ],
+  [
+   25.46,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.29,
+   "action",
+   "fox nods"
+  ],
+  [
+   26.29,
+   "word",
+   "SNOWY!"
+  ],
+  [
+   29.06,
+   "new shot",
+   "the Arctic shore in the evening the fox curls up"
+  ],
+  [
+   30.95,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   32.1,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   32.1,
+   "word",
+   "WRAP!"
+  ],
+  [
+   35.0,
+   "new shot",
+   "the Arctic shore in the evening question 3b"
+  ],
+  [
+   35.4,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   37.5,
+   "sign",
+   "BLANKET"
+  ],
+  [
+   37.85,
+   "sign",
+   "HAT"
+  ],
+  [
+   39.38,
+   "thinking dot",
+   "1"
+  ],
+  [
+   40.05,
+   "thinking dot",
+   "2"
+  ],
+  [
+   40.72,
+   "thinking dot",
+   "3"
+  ],
+  [
+   41.21,
+   "answer",
+   "BLANKET"
+  ],
+  [
+   42.5,
+   "new shot",
+   "the Arctic shore in the evening a warm blanket"
+  ],
+  [
+   42.72,
+   "word",
+   "BLANKET!"
+  ],
+  [
+   44.48,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   47.27,
+   "word",
+   "COZY!"
+  ],
+  [
+   48.44,
+   "new place",
+   "the zoo at sunset wrap your arms"
+  ],
+  [
+   48.52,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.29,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.29,
+   "word",
+   "HUG!"
+  ],
+  [
+   54.64,
+   "action",
+   "milo hops"
+  ],
+  [
+   56.25,
+   "new place",
+   "the Arctic shore in the evening count the snowflakes"
+  ],
+  [
+   59.51,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   59.51,
+   "word",
+   "1"
+  ],
+  [
+   59.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   59.85,
+   "word",
+   "2"
+  ],
+  [
+   60.1,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.1,
+   "word",
+   "3"
+  ],
+  [
+   60.94,
+   "new shot",
+   "the Arctic shore in the evening question 3c"
+  ],
+  [
+   61.34,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   63.26,
+   "sign",
+   "WARM"
+  ],
+  [
+   63.61,
+   "sign",
+   "COLD"
+  ],
+  [
+   65.07,
+   "thinking dot",
+   "1"
+  ],
+  [
+   65.75,
+   "thinking dot",
+   "2"
+  ],
+  [
+   66.42,
+   "thinking dot",
+   "3"
+  ],
+  [
+   66.91,
+   "answer",
+   "WARM"
+  ],
+  [
+   68.12,
+   "new shot",
+   "the Arctic shore in the evening good morning fox"
+  ],
+  [
+   68.34,
+   "word",
+   "WARM!"
+  ],
+  [
+   68.82,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   69.02,
+   "action",
+   "fox nods"
+  ],
+  [
+   69.02,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   71.79,
+   "action",
+   "fox nods"
+  ],
+  [
+   72.81,
+   "new shot",
+   "the Arctic shore in the evening say it: a warm blanket"
+  ],
+  [
+   72.91,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.95,
+   "action",
+   "the fox swishes its tail"
+  ],
+  [
+   76.49,
+   "action",
+   "fox nods"
+  ],
+  [
+   77.5,
+   "new shot",
+   "the Arctic shore in the evening question 3d"
+  ],
+  [
+   77.9,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   81.24,
+   "sign",
+   "SLEEPS"
+  ],
+  [
+   81.59,
+   "sign",
+   "EATS"
+  ],
+  [
+   83.53,
+   "thinking dot",
+   "1"
+  ],
+  [
+   84.2,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.88,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.36,
+   "answer",
+   "SLEEPS"
+  ],
+  [
+   86.56,
+   "new shot",
+   "the Arctic shore in the evening you remembered"
+  ],
+  [
+   86.58,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   87.76,
+   "action",
+   "fox nods"
+  ],
+  [
+   87.76,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "arctic_eve",
+   "say": "A fluffy white tail is poking out of the snow! Can you guess whose?",
+   "t0": 0.0,
+   "t1": 5.3125,
+   "v0": 0.42,
+   "dur": 4.443125,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "fluffy",
+     0.09,
+     0.62
+    ],
+    [
+     "white",
+     0.62,
+     0.99
+    ],
+    [
+     "tail",
+     0.99,
+     1.4
+    ],
+    [
+     "is",
+     1.4,
+     1.57
+    ],
+    [
+     "poking",
+     1.57,
+     2.04
+    ],
+    [
+     "out",
+     2.04,
+     2.13
+    ],
+    [
+     "of",
+     2.13,
+     2.19
+    ],
+    [
+     "the",
+     2.19,
+     2.26
+    ],
+    [
+     "snow!",
+     2.26,
+     2.85
+    ],
+    [
+     "Can",
+     3.28,
+     3.43
+    ],
+    [
+     "you",
+     3.43,
+     3.55
+    ],
+    [
+     "guess",
+     3.55,
+     3.91
+    ],
+    [
+     "whose?",
+     3.91,
+     4.44
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: whose fluffy tail?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Here is the third tail. It is white, and big, and so fluffy! Whose tail is it?",
+   "t0": 5.3125,
+   "t1": 11.5625,
+   "v0": 5.403125,
+   "dur": 5.714291666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.59
+    ],
+    [
+     "third",
+     0.59,
+     1.03
+    ],
+    [
+     "tail.",
+     1.03,
+     1.5
+    ],
+    [
+     "It",
+     1.95,
+     2.02
+    ],
+    [
+     "is",
+     2.02,
+     2.16
+    ],
+    [
+     "white,",
+     2.16,
+     2.66
+    ],
+    [
+     "and",
+     2.66,
+     2.87
+    ],
+    [
+     "big,",
+     2.87,
+     3.2
+    ],
+    [
+     "and",
+     3.2,
+     3.33
+    ],
+    [
+     "so",
+     3.33,
+     3.51
+    ],
+    [
+     "fluffy!",
+     3.51,
+     4.21
+    ],
+    [
+     "Whose",
+     4.56,
+     4.82
+    ],
+    [
+     "tail",
+     4.82,
+     5.21
+    ],
+    [
+     "is",
+     5.21,
+     5.4
+    ],
+    [
+     "it?",
+     5.4,
+     5.71
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "tail 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Is it the fox? Or is it the zebra?",
+   "t0": 11.5625,
+   "t1": 17.8125,
+   "v0": 11.657416666666666,
+   "dur": 2.7431666666666668,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.39
+    ],
+    [
+     "the",
+     0.39,
+     0.48
+    ],
+    [
+     "fox?",
+     0.48,
+     1.24
+    ],
+    [
+     "Or",
+     1.47,
+     1.68
+    ],
+    [
+     "is",
+     1.68,
+     1.85
+    ],
+    [
+     "it",
+     1.85,
+     1.96
+    ],
+    [
+     "the",
+     1.96,
+     2.04
+    ],
+    [
+     "zebra?",
+     2.04,
+     2.74
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "It is the Arctic fox!",
+   "t0": 17.8125,
+   "t1": 21.5625,
+   "v0": 18.140583333333336,
+   "dur": 1.8238333333333334,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.21
+    ],
+    [
+     "is",
+     0.21,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.62
+    ],
+    [
+     "Arctic",
+     0.62,
+     1.11
+    ],
+    [
+     "fox!",
+     1.11,
+     1.82
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the fox",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Here is the fun fact. The Arctic fox lives where it is cold and snowy. Look at all the snow!",
+   "t0": 21.5625,
+   "t1": 29.0625,
+   "v0": 21.70441666666667,
+   "dur": 6.885,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.98
+    ],
+    [
+     "fact.",
+     0.98,
+     1.58
+    ],
+    [
+     "The",
+     1.94,
+     2.09
+    ],
+    [
+     "Arctic",
+     2.09,
+     2.52
+    ],
+    [
+     "fox",
+     2.52,
+     3.01
+    ],
+    [
+     "lives",
+     3.01,
+     3.41
+    ],
+    [
+     "where",
+     3.41,
+     3.55
+    ],
+    [
+     "it",
+     3.55,
+     3.61
+    ],
+    [
+     "is",
+     3.61,
+     3.76
+    ],
+    [
+     "cold",
+     3.76,
+     4.38
+    ],
+    [
+     "and",
+     4.38,
+     4.59
+    ],
+    [
+     "snowy.",
+     4.59,
+     5.33
+    ],
+    [
+     "Look",
+     5.68,
+     5.9
+    ],
+    [
+     "at",
+     5.9,
+     5.99
+    ],
+    [
+     "all",
+     5.99,
+     6.16
+    ],
+    [
+     "the",
+     6.16,
+     6.24
+    ],
+    [
+     "snow!",
+     6.24,
+     6.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "cold and snowy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Nap time! The fox curls up, and wraps its fluffy tail around its body.",
+   "t0": 29.0625,
+   "t1": 35.0,
+   "v0": 29.129416666666675,
+   "dur": 5.4355416666666665,
+   "words": [
+    [
+     "Nap",
+     0.0,
+     0.36
+    ],
+    [
+     "time!",
+     0.36,
+     0.93
+    ],
+    [
+     "The",
+     1.25,
+     1.33
+    ],
+    [
+     "fox",
+     1.33,
+     1.82
+    ],
+    [
+     "curls",
+     1.82,
+     2.26
+    ],
+    [
+     "up,",
+     2.26,
+     2.57
+    ],
+    [
+     "and",
+     2.82,
+     2.97
+    ],
+    [
+     "wraps",
+     2.97,
+     3.35
+    ],
+    [
+     "its",
+     3.35,
+     3.53
+    ],
+    [
+     "fluffy",
+     3.53,
+     3.97
+    ],
+    [
+     "tail",
+     3.97,
+     4.45
+    ],
+    [
+     "around",
+     4.45,
+     4.78
+    ],
+    [
+     "its",
+     4.78,
+     4.92
+    ],
+    [
+     "body.",
+     4.92,
+     5.43
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the fox curls up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Hmm. What is the fluffy tail like? A blanket, or a hat?",
+   "t0": 35.0,
+   "t1": 42.5,
+   "v0": 35.10495833333334,
+   "dur": 3.7859583333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "What",
+     0.37,
+     0.59
+    ],
+    [
+     "is",
+     0.59,
+     0.71
+    ],
+    [
+     "the",
+     0.71,
+     0.78
+    ],
+    [
+     "fluffy",
+     0.78,
+     1.26
+    ],
+    [
+     "tail",
+     1.26,
+     1.61
+    ],
+    [
+     "like?",
+     1.61,
+     1.97
+    ],
+    [
+     "A",
+     2.33,
+     2.4
+    ],
+    [
+     "blanket,",
+     2.4,
+     3.09
+    ],
+    [
+     "or",
+     3.09,
+     3.23
+    ],
+    [
+     "a",
+     3.23,
+     3.26
+    ],
+    [
+     "hat?",
+     3.26,
+     3.786
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "A blanket! The fluffy tail keeps the fox warm, when it sleeps. Cozy!",
+   "t0": 42.5,
+   "t1": 48.4375,
+   "v0": 42.63091666666668,
+   "dur": 5.336875,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "blanket!",
+     0.09,
+     0.92
+    ],
+    [
+     "The",
+     0.92,
+     1.02
+    ],
+    [
+     "fluffy",
+     1.02,
+     1.49
+    ],
+    [
+     "tail",
+     1.49,
+     1.85
+    ],
+    [
+     "keeps",
+     1.85,
+     2.2
+    ],
+    [
+     "the",
+     2.2,
+     2.29
+    ],
+    [
+     "fox",
+     2.29,
+     2.8
+    ],
+    [
+     "warm,",
+     2.8,
+     3.27
+    ],
+    [
+     "when",
+     3.27,
+     3.39
+    ],
+    [
+     "it",
+     3.39,
+     3.51
+    ],
+    [
+     "sleeps.",
+     3.51,
+     4.12
+    ],
+    [
+     "Cozy!",
+     4.64,
+     5.337
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a warm blanket",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Wrap your arms around you, like a cozy fox tail. Hug, hug!",
+   "t0": 48.4375,
+   "t1": 56.25,
+   "v0": 48.50779166666668,
+   "dur": 4.615125,
+   "words": [
+    [
+     "Wrap",
+     0.01,
+     0.34
+    ],
+    [
+     "your",
+     0.34,
+     0.49
+    ],
+    [
+     "arms",
+     0.49,
+     0.89
+    ],
+    [
+     "around",
+     0.89,
+     1.26
+    ],
+    [
+     "you,",
+     1.26,
+     1.54
+    ],
+    [
+     "like",
+     1.54,
+     1.72
+    ],
+    [
+     "a",
+     1.72,
+     1.76
+    ],
+    [
+     "cozy",
+     1.76,
+     2.34
+    ],
+    [
+     "fox",
+     2.34,
+     2.84
+    ],
+    [
+     "tail.",
+     2.84,
+     3.28
+    ],
+    [
+     "Hug,",
+     3.78,
+     4.08
+    ],
+    [
+     "hug!",
+     4.08,
+     4.61
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "wrap your arms",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Snow falls. Let's count the snowflakes. One, two, three!",
+   "t0": 56.25,
+   "t1": 60.9375,
+   "v0": 56.46291666666667,
+   "dur": 4.189875,
+   "words": [
+    [
+     "Snow",
+     0.02,
+     0.44
+    ],
+    [
+     "falls.",
+     0.44,
+     1.18
+    ],
+    [
+     "Let's",
+     1.18,
+     1.43
+    ],
+    [
+     "count",
+     1.43,
+     1.72
+    ],
+    [
+     "the",
+     1.72,
+     1.78
+    ],
+    [
+     "snowflakes.",
+     1.78,
+     2.68
+    ],
+    [
+     "One,",
+     3.05,
+     3.39
+    ],
+    [
+     "two,",
+     3.39,
+     3.64
+    ],
+    [
+     "three!",
+     3.64,
+     4.19
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the snowflakes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Hmm. Does the tail keep the fox warm, or cold?",
+   "t0": 60.9375,
+   "t1": 68.125,
+   "v0": 61.19279166666667,
+   "dur": 3.393666666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Does",
+     0.65,
+     0.85
+    ],
+    [
+     "the",
+     0.85,
+     0.93
+    ],
+    [
+     "tail",
+     0.93,
+     1.28
+    ],
+    [
+     "keep",
+     1.28,
+     1.47
+    ],
+    [
+     "the",
+     1.47,
+     1.55
+    ],
+    [
+     "fox",
+     1.55,
+     2.07
+    ],
+    [
+     "warm,",
+     2.07,
+     2.62
+    ],
+    [
+     "or",
+     2.62,
+     2.78
+    ],
+    [
+     "cold?",
+     2.78,
+     3.39
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Warm! Good morning, fox! It wakes up, warm and happy.",
+   "t0": 68.125,
+   "t1": 72.8125,
+   "v0": 68.32645833333335,
+   "dur": 4.043125,
+   "words": [
+    [
+     "Warm!",
+     0.01,
+     0.49
+    ],
+    [
+     "Good",
+     0.49,
+     0.69
+    ],
+    [
+     "morning,",
+     0.69,
+     1.09
+    ],
+    [
+     "fox!",
+     1.09,
+     1.83
+    ],
+    [
+     "It",
+     2.21,
+     2.33
+    ],
+    [
+     "wakes",
+     2.33,
+     2.65
+    ],
+    [
+     "up,",
+     2.65,
+     2.92
+    ],
+    [
+     "warm",
+     2.92,
+     3.37
+    ],
+    [
+     "and",
+     3.37,
+     3.46
+    ],
+    [
+     "happy.",
+     3.46,
+     4.04
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "good morning fox",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Say it with me. A fox's fluffy tail is a warm blanket!",
+   "t0": 72.8125,
+   "t1": 77.5,
+   "v0": 72.90958333333336,
+   "dur": 4.238,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "A",
+     1.34,
+     1.39
+    ],
+    [
+     "fox's",
+     1.39,
+     2.04
+    ],
+    [
+     "fluffy",
+     2.04,
+     2.46
+    ],
+    [
+     "tail",
+     2.46,
+     2.9
+    ],
+    [
+     "is",
+     2.9,
+     3.08
+    ],
+    [
+     "a",
+     3.08,
+     3.13
+    ],
+    [
+     "warm",
+     3.13,
+     3.58
+    ],
+    [
+     "blanket!",
+     3.58,
+     4.238
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: a warm blanket",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Quick check! When does the fox wrap up in its tail? When it sleeps, or when it eats?",
+   "t0": 77.5,
+   "t1": 86.5625,
+   "v0": 77.68758333333336,
+   "dur": 5.355708333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.26
+    ],
+    [
+     "check!",
+     0.26,
+     0.7
+    ],
+    [
+     "When",
+     0.7,
+     0.93
+    ],
+    [
+     "does",
+     0.93,
+     1.09
+    ],
+    [
+     "the",
+     1.09,
+     1.16
+    ],
+    [
+     "fox",
+     1.16,
+     1.66
+    ],
+    [
+     "wrap",
+     1.66,
+     1.96
+    ],
+    [
+     "up",
+     1.96,
+     2.1
+    ],
+    [
+     "in",
+     2.1,
+     2.19
+    ],
+    [
+     "its",
+     2.19,
+     2.37
+    ],
+    [
+     "tail?",
+     2.37,
+     2.85
+    ],
+    [
+     "When",
+     3.33,
+     3.44
+    ],
+    [
+     "it",
+     3.44,
+     3.55
+    ],
+    [
+     "sleeps,",
+     3.55,
+     4.22
+    ],
+    [
+     "or",
+     4.22,
+     4.49
+    ],
+    [
+     "when",
+     4.49,
+     4.69
+    ],
+    [
+     "it",
+     4.69,
+     4.8
+    ],
+    [
+     "eats?",
+     4.8,
+     5.356
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "When it sleeps! You remembered! Hooray!",
+   "t0": 86.5625,
+   "t1": 89.72775000000004,
+   "v0": 86.78329166666671,
+   "dur": 2.5244583333333335,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.15
+    ],
+    [
+     "it",
+     0.15,
+     0.25
+    ],
+    [
+     "sleeps!",
+     0.25,
+     0.83
+    ],
+    [
+     "You",
+     0.83,
+     0.98
+    ],
+    [
+     "remembered!",
+     0.98,
+     1.66
+    ],
+    [
+     "Hooray!",
+     1.89,
+     2.52
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

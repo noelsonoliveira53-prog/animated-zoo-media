@@ -1,0 +1,47 @@
+{
+ "length": 368.3,
+ "shots": 68,
+ "visual_changes": 490,
+ "mean_gap": 0.75,
+ "longest_gap": 5.16,
+ "longest_gap_at": 342.3,
+ "over_6s": [],
+ "places": [
+  "savanna",
+  "zoo_eve",
+  "intro_gate",
+  "intro_logo",
+  "canopy",
+  "zoo",
+  "arctic_eve"
+ ],
+ "picture_boards": [
+  "paper_blue",
+  "paper_pink",
+  "paper"
+ ],
+ "questions": 31,
+ "longest_without_question": 37.1,
+ "first_words_at": 0.42,
+ "shot_mean": 5.42,
+ "main_intro": {
+  "at": [
+   16.6,
+   352.5
+  ],
+  "seconds": 30.2
+ },
+ "fails": [],
+ "words_placed": "664/664",
+ "sync": {
+  "pauses_checked": 66,
+  "onset_err_mean_ms": 27.9,
+  "onset_err_max_ms": 100.0,
+  "suspect_words": [],
+  "cuts": 67,
+  "cuts_on_the_half_beat": 67,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}
+EXIT 0

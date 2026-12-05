@@ -340,7 +340,7 @@ for _s in SHOTS:        # a picture board never drifts closer: it only pulls out
     if _s["place"].startswith("paper") and not _s["cam2"]: _s["cam2"] = W(_s["cam"], 1.04)
 
 SHORTS = [
-    {"id": "zc_ep31_short1", "title": "Where Does a Mama Polar Bear Make Her Den?", "band": ("WHERE IS", "THE DEN?"), "thumb_text": "DIG!", "part": 1,
+    {"id": "zc_ep31_short1", "title": "Where Does a Mama Polar Bear Make Her Den?", "band": ("WHERE IS", "THE DEN?"), "thumb_text": "IN SNOW!", "part": 1,
      "extra_first": [S("denhill", W(DOORC, .96), "Where does a mama polar bear make her den?", part=1, q=True, tag="hook: where is the den?", hide=["bear"], pcam=W(DOORCP, .96), pcam2=W(DOORCP, 1.06), cam2=W(DOORC, 1.04),
                        props=[DOOR(), FALL()], fx=[SNOWING(0.1, 3.5), SHOW(0.3, "#{p}dr-glow", "a warm light in the door")], words=[("w:den?", "?", .82, .2, 1.8, "sun", (.75, .36), 1.5)])]},
     {"id": "zc_ep31_short2", "title": "How Tiny Is a Baby Polar Bear?", "band": ("HOW TINY IS", "A CUB?"), "thumb_text": "SO SMALL!", "part": 2,
@@ -356,8 +356,8 @@ SHORTS = [
 THUMBS = {
     "zc_ep31": {"place": "denhill", "cam": (DX - 120, 740, 900), "props": [(lambda p: A.door(p, True, False, True), DX, FY, 1.25), (A.snowfall, DX - 380, 470, .8)],
                 "words": [("PEEK-A-BOO!", 520, 960, 140, "sun")]},
-    "zc_ep31_short1": {"place": "denhill", "cam": (900, 560, 1300), "actors": [("bear", 640, 930, 1.5, False, "")], "props": [(A.door, DX, FY, 1.0)], "words": [("DIG!", 540, 1620, 260, "sun")]},
-    "zc_ep31_short2": {"place": "paper", "cam": (960, 680, 1300), "props": [(A.newborn, 960, 640, 1.15), (A27.ruler, 990, 840, 1.15)], "words": [("SO", 540, 1440, 200, ""), ("SMALL!", 540, 1660, 220, "sun")]},
-    "zc_ep31_short3": {"place": "denhill", "cam": (1100, 560, 1800), "actors": [("bear", 990, 930, .55, False, ""), ("bear", 1260, 930, .55, False, "")],
-                       "props": [(A.sunray, 2000, -80, 1.0), (lambda p: A.door(p, False, False, True), DX, FY, 1.0)], "words": [("HELLO", 540, 1440, 200, ""), ("SUN!", 540, 1660, 230, "sun")]},
+    "zc_ep31_short1": {"place": "denhill", "cam": (DX - 40, 640, 1150), "props": [(lambda p: A.door(p, False, False, True), DX, FY, 1.3), (A.snowfall, DX - 60, 330, 1.0)], "words": [("IN SNOW!", 540, 1640, 210, "sun")]},
+    "zc_ep31_short2": {"place": "paper", "cam": (975, 700, 1320), "props": [(A.newborn, 960, 620, 1.05), (A27.ruler, 990, 830, 1.05)], "words": [("SO", 540, 1440, 200, ""), ("SMALL!", 540, 1660, 220, "sun")]},
+    "zc_ep31_short3": {"place": "denhill", "cam": (980, 700, 1680), "actors": [("bear", 780, 930, .62, False, ""), ("bear", 1150, 930, .62, False, "")],
+                       "props": [(A.sunray, 1500, -80, 1.0)], "words": [("HELLO", 540, 1440, 200, ""), ("SUN!", 540, 1660, 230, "sun")]},
 }

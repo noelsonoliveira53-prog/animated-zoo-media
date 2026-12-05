@@ -42,7 +42,7 @@ def _bear(pid, s, x=0, y=0, flip=False):
 # ================================================================== places
 def bg_denhill(p):
     """Outside the den: sky, far hills, flat snow on the left and a big snowdrift on the right."""
-    far = (art._sky(p, SKYT, SKYB, y1=1100) + art._sun(p + "sun", 330, 210, 70, "#fff7c9") + art._cloud(p + "c1", 820, 150, .8) + art._cloud(p + "c2", 1500, 110, .6)
+    far = (f'<rect x="-900" y="-2600" width="3700" height="1720" fill="{SKYT}"/>' + art._sky(p, SKYT, SKYB, y1=1100) + art._sun(p + "sun", 330, 210, 70, "#fff7c9") + art._cloud(p + "c1", 820, 150, .8) + art._cloud(p + "c2", 1500, 110, .6)
            + '<path d="M-500 700 L-120 470 L260 660 L620 430 L980 660 L1400 470 L1800 650 L2420 520 L2420 800 L-500 800Z" fill="#dcefff"/>'
            '<path d="M-120 470 L0 544 L-80 570Z M620 430 L740 520 L640 548Z M1400 470 L1520 548 L1420 574Z" fill="#fff"/>')
     mid = ('<path d="M-500 900 C200 870 700 890 1000 880 L2420 880 L2420 2600 L-500 2600Z" fill="#eef7ff"/>'
@@ -56,7 +56,7 @@ def bg_denhill(p):
 
 def bg_denroom(p):
     """Inside the den: a lit dome of snow, a white floor, a tunnel up to the right with daylight, an air hole in the roof."""
-    far = (f'<rect x="-500" y="-900" width="2920" height="3600" fill="#5d7fc4"/>'
+    far = (f'<rect x="-900" y="-2600" width="3700" height="5400" fill="#5d7fc4"/>'
            f'<path d="M-500 {FLOOR_Y} C-460 300 200 40 900 30 C1500 24 1900 200 2000 520 L2000 {FLOOR_Y}Z" fill="#8fb0e6"/>'
            f'<path d="M-300 {FLOOR_Y} C-240 380 260 150 900 140 C1420 136 1760 290 1840 560 L1840 {FLOOR_Y}Z" fill="#a9c6f0"/>'
            '<path d="M1700 700 L2420 300 L2420 520 L1840 860Z" fill="#7a9bd8"/>'

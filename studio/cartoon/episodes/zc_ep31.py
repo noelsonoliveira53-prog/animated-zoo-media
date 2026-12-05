@@ -333,7 +333,7 @@ SHOTS = [
       words=[("w:happy,", "HAPPY DAY!", .78, .16, 1.0, "sun", (.6, .33), .85)]),
     S("zoo_eve", say=SUBSCRIBE_LINE, part=4, tag="goodbye: like and subscribe", fx=[("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo"), ("fly", "w:supporting", "milo", 1180, 900, 1.2), ("fly", "w:See", "milo", 960, 940, 1.0)],
       words=[("w:Thank", "THANK YOU!", .8, .16, .66, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
-    *intro_shots(),      # the main intro again as the last shots (owner, Nov 20 4:50 PM: at the beginning and at the end of every new long video)
+    *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # IMPROVE Dec 5: no iris disc before the closing intro (a cut on the bar line); the main intro again as the last shots (owner, Nov 20 4:50 PM: at the beginning and at the end of every new long video)
 ]
 for _s in SHOTS:        # a picture board never drifts closer: it only pulls out a little (16:9 and 9:16)
     if _s["place"].startswith("paper") and _s["pcam"] and not _s["pcam2"]: _s["pcam2"] = W(_s["pcam"], 1.04)

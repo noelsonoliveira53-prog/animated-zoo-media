@@ -1,0 +1,1831 @@
+{
+ "id": "zc_ep31_short2",
+ "total": 89.89883333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.9,
+  "shots": 18,
+  "visual_changes": 105,
+  "mean_gap": 0.86,
+  "longest_gap": 2.84,
+  "longest_gap_at": 43.4,
+  "over_6s": [],
+  "places": [
+   "denroom",
+   "zoo_eve",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_pink"
+  ],
+  "questions": 11,
+  "longest_without_question": 15.6,
+  "first_words_at": 0.42,
+  "shot_mean": 4.99,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "165/165",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 23.3,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: how tiny?"
+  ],
+  [
+   0.2,
+   "action",
+   "the cub breathes"
+  ],
+  [
+   0.64,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new place",
+   "inside the snow den secret 2"
+  ],
+  [
+   4.56,
+   "word",
+   "2"
+  ],
+  [
+   5.7,
+   "action",
+   "mama looks"
+  ],
+  [
+   6.3,
+   "word",
+   "?"
+  ],
+  [
+   6.84,
+   "action",
+   "mama looks"
+  ],
+  [
+   7.19,
+   "new shot",
+   "inside the snow den question 2a"
+  ],
+  [
+   7.29,
+   "action",
+   "a snowflake turns"
+  ],
+  [
+   9.48,
+   "sign",
+   "WINTER"
+  ],
+  [
+   9.83,
+   "sign",
+   "SUMMER"
+  ],
+  [
+   11.36,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.04,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.71,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.2,
+   "answer",
+   "WINTER"
+  ],
+  [
+   14.38,
+   "new shot",
+   "inside the snow den born in winter"
+  ],
+  [
+   14.84,
+   "word",
+   "WINTER!"
+  ],
+  [
+   16.33,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   16.33,
+   "action",
+   "two tiny cubs at Mama's tummy"
+  ],
+  [
+   17.04,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.44,
+   "new shot",
+   "inside the snow den question 2b"
+  ],
+  [
+   19.11,
+   "action",
+   "the cubs snuggle up to Mama"
+  ],
+  [
+   21.11,
+   "sign",
+   "ONE"
+  ],
+  [
+   21.46,
+   "sign",
+   "TWO"
+  ],
+  [
+   22.64,
+   "thinking dot",
+   "1"
+  ],
+  [
+   23.31,
+   "thinking dot",
+   "2"
+  ],
+  [
+   23.98,
+   "thinking dot",
+   "3"
+  ],
+  [
+   24.47,
+   "answer",
+   "TWO"
+  ],
+  [
+   25.62,
+   "new shot",
+   "inside the snow den count the twins"
+  ],
+  [
+   28.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.31,
+   "word",
+   "1"
+  ],
+  [
+   28.57,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.57,
+   "word",
+   "2"
+  ],
+  [
+   29.38,
+   "new place",
+   "the picture board question 2c"
+  ],
+  [
+   30.58,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.89,
+   "sign",
+   "BIG"
+  ],
+  [
+   31.24,
+   "sign",
+   "TINY"
+  ],
+  [
+   32.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   32.96,
+   "action",
+   "the cub breathes"
+  ],
+  [
+   33.2,
+   "thinking dot",
+   "2"
+  ],
+  [
+   33.87,
+   "thinking dot",
+   "3"
+  ],
+  [
+   34.36,
+   "answer",
+   "TINY"
+  ],
+  [
+   35.62,
+   "new shot",
+   "the picture board board: cub and ruler"
+  ],
+  [
+   35.78,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   35.78,
+   "word",
+   "TINY!"
+  ],
+  [
+   37.84,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.5,
+   "action",
+   "a ruler under the cub"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the picture board board: eyes closed"
+  ],
+  [
+   39.79,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   40.2,
+   "word",
+   "CLOSED!"
+  ],
+  [
+   42.44,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   42.44,
+   "word",
+   "SOFT!"
+  ],
+  [
+   43.44,
+   "new place",
+   "the zoo at sunset close your eyes"
+  ],
+  [
+   46.28,
+   "action",
+   "milo hops"
+  ],
+  [
+   47.0,
+   "action",
+   "milo hops"
+  ],
+  [
+   47.0,
+   "word",
+   "PEEK!"
+  ],
+  [
+   49.11,
+   "action",
+   "milo hops"
+  ],
+  [
+   50.62,
+   "new place",
+   "inside the snow den question 2d"
+  ],
+  [
+   52.07,
+   "action",
+   "the cubs snuggle up to Mama"
+  ],
+  [
+   53.47,
+   "action",
+   "mama nods"
+  ],
+  [
+   53.47,
+   "sign",
+   "MILK"
+  ],
+  [
+   53.82,
+   "sign",
+   "JUICE"
+  ],
+  [
+   55.16,
+   "thinking dot",
+   "1"
+  ],
+  [
+   55.84,
+   "thinking dot",
+   "2"
+  ],
+  [
+   56.51,
+   "thinking dot",
+   "3"
+  ],
+  [
+   57.0,
+   "answer",
+   "MILK"
+  ],
+  [
+   58.12,
+   "new place",
+   "the picture board (pink) board: milk"
+  ],
+  [
+   58.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   58.99,
+   "word",
+   "MILK!"
+  ],
+  [
+   61.31,
+   "action",
+   "the cubs grow"
+  ],
+  [
+   61.31,
+   "word",
+   "GROW!"
+  ],
+  [
+   62.81,
+   "new place",
+   "inside the snow den snuggle"
+  ],
+  [
+   63.46,
+   "action",
+   "the cubs snuggle up to Mama"
+  ],
+  [
+   63.46,
+   "word",
+   "SNUGGLE!"
+  ],
+  [
+   64.32,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   65.42,
+   "action",
+   "mama nods"
+  ],
+  [
+   66.25,
+   "new place",
+   "the zoo gate hug yourself"
+  ],
+  [
+   67.51,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.79,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.79,
+   "word",
+   "HUG!"
+  ],
+  [
+   70.81,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.5,
+   "new place",
+   "the picture board board: eyes open"
+  ],
+  [
+   73.34,
+   "word",
+   "1 MONTH!"
+  ],
+  [
+   74.3,
+   "action",
+   "the eyes open"
+  ],
+  [
+   74.3,
+   "action",
+   "the eyes open"
+  ],
+  [
+   76.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   76.33,
+   "word",
+   "PEEK!"
+  ],
+  [
+   76.56,
+   "new place",
+   "inside the snow den say it: milk"
+  ],
+  [
+   76.88,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   78.07,
+   "action",
+   "the cubs snuggle up to Mama"
+  ],
+  [
+   79.37,
+   "action",
+   "mama nods"
+  ],
+  [
+   80.31,
+   "new place",
+   "the picture board (pink) question 2e"
+  ],
+  [
+   81.8,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   82.63,
+   "sign",
+   "MILK"
+  ],
+  [
+   82.98,
+   "sign",
+   "WATER"
+  ],
+  [
+   84.4,
+   "thinking dot",
+   "1"
+  ],
+  [
+   84.83,
+   "action",
+   "the cubs snuggle up to Mama"
+  ],
+  [
+   85.07,
+   "thinking dot",
+   "2"
+  ],
+  [
+   85.74,
+   "thinking dot",
+   "3"
+  ],
+  [
+   86.23,
+   "answer",
+   "MILK"
+  ],
+  [
+   87.5,
+   "new place",
+   "inside the snow den you remembered 2"
+  ],
+  [
+   87.52,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   87.67,
+   "action",
+   "the cubs snuggle up to Mama"
+  ],
+  [
+   88.35,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper",
+   "say": "How tiny is a baby polar bear?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.288,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.22
+    ],
+    [
+     "tiny",
+     0.22,
+     0.81
+    ],
+    [
+     "is",
+     0.81,
+     0.93
+    ],
+    [
+     "a",
+     0.93,
+     0.97
+    ],
+    [
+     "baby",
+     0.97,
+     1.44
+    ],
+    [
+     "polar",
+     1.44,
+     1.84
+    ],
+    [
+     "bear?",
+     1.84,
+     2.288
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how tiny?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "Sleepy secret number two! Who is born in the den?",
+   "t0": 3.125,
+   "t1": 7.1875,
+   "v0": 3.2479999999999998,
+   "dur": 3.5885,
+   "words": [
+    [
+     "Sleepy",
+     0.01,
+     0.51
+    ],
+    [
+     "secret",
+     0.51,
+     1.0
+    ],
+    [
+     "number",
+     1.0,
+     1.31
+    ],
+    [
+     "two!",
+     1.31,
+     1.8
+    ],
+    [
+     "Who",
+     2.1,
+     2.29
+    ],
+    [
+     "is",
+     2.29,
+     2.45
+    ],
+    [
+     "born",
+     2.45,
+     2.85
+    ],
+    [
+     "in",
+     2.85,
+     2.97
+    ],
+    [
+     "the",
+     2.97,
+     3.05
+    ],
+    [
+     "den?",
+     3.05,
+     3.588
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "Hmm. When are the cubs born? In winter, or in summer?",
+   "t0": 7.1875,
+   "t1": 14.375,
+   "v0": 7.376499999999999,
+   "dur": 3.50125,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "When",
+     0.37,
+     0.55
+    ],
+    [
+     "are",
+     0.55,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.7
+    ],
+    [
+     "cubs",
+     0.7,
+     1.11
+    ],
+    [
+     "born?",
+     1.11,
+     1.58
+    ],
+    [
+     "In",
+     1.96,
+     2.1
+    ],
+    [
+     "winter,",
+     2.1,
+     2.7
+    ],
+    [
+     "or",
+     2.7,
+     2.86
+    ],
+    [
+     "in",
+     2.86,
+     2.99
+    ],
+    [
+     "summer?",
+     2.99,
+     3.5
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "In winter! Mama has her cubs, in the cozy den.",
+   "t0": 14.375,
+   "t1": 18.4375,
+   "v0": 14.61775,
+   "dur": 3.4570416666666666,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.22
+    ],
+    [
+     "winter!",
+     0.22,
+     0.77
+    ],
+    [
+     "Mama",
+     1.07,
+     1.4
+    ],
+    [
+     "has",
+     1.4,
+     1.62
+    ],
+    [
+     "her",
+     1.62,
+     1.71
+    ],
+    [
+     "cubs,",
+     1.71,
+     2.22
+    ],
+    [
+     "in",
+     2.22,
+     2.35
+    ],
+    [
+     "the",
+     2.35,
+     2.42
+    ],
+    [
+     "cozy",
+     2.42,
+     2.97
+    ],
+    [
+     "den.",
+     2.97,
+     3.457
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "born in winter",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "Hmm. How many cubs, most of the time? One, or two?",
+   "t0": 18.4375,
+   "t1": 25.625,
+   "v0": 18.61479166666667,
+   "dur": 3.536208333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.34
+    ],
+    [
+     "How",
+     0.34,
+     0.5
+    ],
+    [
+     "many",
+     0.5,
+     0.72
+    ],
+    [
+     "cubs,",
+     0.72,
+     1.19
+    ],
+    [
+     "most",
+     1.19,
+     1.42
+    ],
+    [
+     "of",
+     1.42,
+     1.49
+    ],
+    [
+     "the",
+     1.49,
+     1.57
+    ],
+    [
+     "time?",
+     1.57,
+     2.04
+    ],
+    [
+     "One,",
+     2.5,
+     2.87
+    ],
+    [
+     "or",
+     2.87,
+     3.05
+    ],
+    [
+     "two?",
+     3.05,
+     3.536
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "Two! Twin cubs. Let's count them. One, two!",
+   "t0": 25.625,
+   "t1": 29.375,
+   "v0": 25.891000000000005,
+   "dur": 3.173375,
+   "words": [
+    [
+     "Two!",
+     0.02,
+     0.39
+    ],
+    [
+     "Twin",
+     0.39,
+     0.72
+    ],
+    [
+     "cubs.",
+     0.72,
+     1.22
+    ],
+    [
+     "Let's",
+     1.22,
+     1.51
+    ],
+    [
+     "count",
+     1.51,
+     1.82
+    ],
+    [
+     "them.",
+     1.82,
+     2.1
+    ],
+    [
+     "One,",
+     2.42,
+     2.68
+    ],
+    [
+     "two!",
+     2.68,
+     3.17
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the twins",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Is a new cub big, or tiny?",
+   "t0": 29.375,
+   "t1": 35.625,
+   "v0": 29.604375000000008,
+   "dur": 2.4326666666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Is",
+     0.64,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.81
+    ],
+    [
+     "new",
+     0.81,
+     0.98
+    ],
+    [
+     "cub",
+     0.98,
+     1.29
+    ],
+    [
+     "big,",
+     1.29,
+     1.64
+    ],
+    [
+     "or",
+     1.64,
+     1.77
+    ],
+    [
+     "tiny?",
+     1.77,
+     2.43
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Tiny! A new cub is about as long as this ruler.",
+   "t0": 35.625,
+   "t1": 39.375,
+   "v0": 35.777041666666676,
+   "dur": 3.238,
+   "words": [
+    [
+     "Tiny!",
+     0.0,
+     0.61
+    ],
+    [
+     "A",
+     0.85,
+     0.91
+    ],
+    [
+     "new",
+     0.91,
+     1.17
+    ],
+    [
+     "cub",
+     1.17,
+     1.54
+    ],
+    [
+     "is",
+     1.54,
+     1.69
+    ],
+    [
+     "about",
+     1.69,
+     1.92
+    ],
+    [
+     "as",
+     1.92,
+     2.06
+    ],
+    [
+     "long",
+     2.06,
+     2.33
+    ],
+    [
+     "as",
+     2.33,
+     2.47
+    ],
+    [
+     "this",
+     2.47,
+     2.72
+    ],
+    [
+     "ruler.",
+     2.72,
+     3.238
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: cub and ruler",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Its eyes are closed, and its fur is thin and soft.",
+   "t0": 39.375,
+   "t1": 43.4375,
+   "v0": 39.555041666666675,
+   "dur": 3.510083333333333,
+   "words": [
+    [
+     "Its",
+     0.01,
+     0.23
+    ],
+    [
+     "eyes",
+     0.23,
+     0.56
+    ],
+    [
+     "are",
+     0.56,
+     0.64
+    ],
+    [
+     "closed,",
+     0.64,
+     1.32
+    ],
+    [
+     "and",
+     1.54,
+     1.68
+    ],
+    [
+     "its",
+     1.68,
+     1.82
+    ],
+    [
+     "fur",
+     1.82,
+     2.09
+    ],
+    [
+     "is",
+     2.09,
+     2.31
+    ],
+    [
+     "thin",
+     2.31,
+     2.69
+    ],
+    [
+     "and",
+     2.69,
+     2.88
+    ],
+    [
+     "soft.",
+     2.88,
+     3.51
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: eyes closed",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Close your eyes, like a tiny cub. Now open them! Peek!",
+   "t0": 43.4375,
+   "t1": 50.625,
+   "v0": 43.60512500000001,
+   "dur": 3.982458333333333,
+   "words": [
+    [
+     "Close",
+     0.0,
+     0.36
+    ],
+    [
+     "your",
+     0.36,
+     0.5
+    ],
+    [
+     "eyes,",
+     0.5,
+     0.94
+    ],
+    [
+     "like",
+     0.94,
+     1.09
+    ],
+    [
+     "a",
+     1.09,
+     1.14
+    ],
+    [
+     "tiny",
+     1.14,
+     1.59
+    ],
+    [
+     "cub.",
+     1.59,
+     2.04
+    ],
+    [
+     "Now",
+     2.44,
+     2.67
+    ],
+    [
+     "open",
+     2.67,
+     3.13
+    ],
+    [
+     "them!",
+     3.13,
+     3.39
+    ],
+    [
+     "Peek!",
+     3.39,
+     3.98
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "close your eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "Hmm. What do the cubs drink? Mama's milk, or juice?",
+   "t0": 50.625,
+   "t1": 58.125,
+   "v0": 50.92758333333334,
+   "dur": 3.750375,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "What",
+     0.37,
+     0.53
+    ],
+    [
+     "do",
+     0.53,
+     0.65
+    ],
+    [
+     "the",
+     0.65,
+     0.73
+    ],
+    [
+     "cubs",
+     0.73,
+     1.14
+    ],
+    [
+     "drink?",
+     1.14,
+     1.64
+    ],
+    [
+     "Mama's",
+     1.98,
+     2.54
+    ],
+    [
+     "milk,",
+     2.54,
+     2.96
+    ],
+    [
+     "or",
+     2.96,
+     3.12
+    ],
+    [
+     "juice?",
+     3.12,
+     3.75
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Mama's milk! Her rich milk helps the cubs grow, fast!",
+   "t0": 58.125,
+   "t1": 62.8125,
+   "v0": 58.41795833333334,
+   "dur": 3.9535416666666667,
+   "words": [
+    [
+     "Mama's",
+     0.01,
+     0.57
+    ],
+    [
+     "milk!",
+     0.57,
+     1.07
+    ],
+    [
+     "Her",
+     1.37,
+     1.51
+    ],
+    [
+     "rich",
+     1.51,
+     1.81
+    ],
+    [
+     "milk",
+     1.81,
+     2.11
+    ],
+    [
+     "helps",
+     2.11,
+     2.43
+    ],
+    [
+     "the",
+     2.43,
+     2.51
+    ],
+    [
+     "cubs",
+     2.51,
+     2.89
+    ],
+    [
+     "grow,",
+     2.89,
+     3.27
+    ],
+    [
+     "fast!",
+     3.27,
+     3.95
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: milk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "The cubs snuggle close to Mama, to keep warm.",
+   "t0": 62.8125,
+   "t1": 66.25,
+   "v0": 62.911500000000004,
+   "dur": 3.061125,
+   "words": [
+    [
+     "The",
+     0.01,
+     0.12
+    ],
+    [
+     "cubs",
+     0.12,
+     0.55
+    ],
+    [
+     "snuggle",
+     0.55,
+     1.03
+    ],
+    [
+     "close",
+     1.03,
+     1.32
+    ],
+    [
+     "to",
+     1.32,
+     1.41
+    ],
+    [
+     "Mama,",
+     1.41,
+     1.85
+    ],
+    [
+     "to",
+     2.11,
+     2.22
+    ],
+    [
+     "keep",
+     2.22,
+     2.51
+    ],
+    [
+     "warm.",
+     2.51,
+     3.06
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "snuggle",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Give yourself a big snuggle! Hug, hug!",
+   "t0": 66.25,
+   "t1": 72.5,
+   "v0": 66.51262500000001,
+   "dur": 2.779333333333333,
+   "words": [
+    [
+     "Give",
+     0.02,
+     0.25
+    ],
+    [
+     "yourself",
+     0.25,
+     0.68
+    ],
+    [
+     "a",
+     0.68,
+     0.73
+    ],
+    [
+     "big",
+     0.73,
+     1.0
+    ],
+    [
+     "snuggle!",
+     1.0,
+     1.65
+    ],
+    [
+     "Hug,",
+     1.97,
+     2.28
+    ],
+    [
+     "hug!",
+     2.28,
+     2.779
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hug yourself",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "In the first month, the cubs open their eyes. Peek!",
+   "t0": 72.5,
+   "t1": 76.5625,
+   "v0": 72.63195833333334,
+   "dur": 3.70075,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.17
+    ],
+    [
+     "the",
+     0.17,
+     0.24
+    ],
+    [
+     "first",
+     0.24,
+     0.71
+    ],
+    [
+     "month,",
+     0.71,
+     1.05
+    ],
+    [
+     "the",
+     1.05,
+     1.21
+    ],
+    [
+     "cubs",
+     1.21,
+     1.67
+    ],
+    [
+     "open",
+     1.67,
+     2.02
+    ],
+    [
+     "their",
+     2.02,
+     2.21
+    ],
+    [
+     "eyes.",
+     2.21,
+     2.79
+    ],
+    [
+     "Peek!",
+     3.16,
+     3.7
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: eyes open",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "Say it with me. Cubs drink Mama's milk!",
+   "t0": 76.5625,
+   "t1": 80.3125,
+   "v0": 76.87270833333335,
+   "dur": 2.996208333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.91
+    ],
+    [
+     "Cubs",
+     1.2,
+     1.6
+    ],
+    [
+     "drink",
+     1.6,
+     1.94
+    ],
+    [
+     "Mama's",
+     1.94,
+     2.5
+    ],
+    [
+     "milk!",
+     2.5,
+     2.996
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: milk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Quick check! What do the cubs drink? Milk, or water?",
+   "t0": 80.3125,
+   "t1": 87.5,
+   "v0": 80.40891666666668,
+   "dur": 3.50075,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.64
+    ],
+    [
+     "What",
+     0.64,
+     0.78
+    ],
+    [
+     "do",
+     0.78,
+     0.9
+    ],
+    [
+     "the",
+     0.9,
+     0.98
+    ],
+    [
+     "cubs",
+     0.98,
+     1.39
+    ],
+    [
+     "drink?",
+     1.39,
+     1.89
+    ],
+    [
+     "Milk,",
+     2.22,
+     2.64
+    ],
+    [
+     "or",
+     2.64,
+     2.89
+    ],
+    [
+     "water?",
+     2.89,
+     3.5
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2e",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "Milk! You remembered!",
+   "t0": 87.5,
+   "t1": 89.49883333333335,
+   "v0": 87.64966666666669,
+   "dur": 1.4291666666666667,
+   "words": [
+    [
+     "Milk!",
+     0.02,
+     0.56
+    ],
+    [
+     "You",
+     0.56,
+     0.7
+    ],
+    [
+     "remembered!",
+     0.7,
+     1.429
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "you remembered 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -5165,12 +5165,43 @@
   "date": "2026-12-07",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Hiding in Mango's Tree?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 5 2026 ~9:00 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfUkJcNDUnz9vnsmCvi): Jungle week, Mango the spider monkey meets a sleepy sloth. In production."
+  "note": "Claimed and built Dec 5 2026 by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfUkJcNDUnz9vnsmCvi): Jungle week, Mango the spider monkey meets Sunny the sloth (new character, voice bf_emma slowed to .68). Facts read at the source Dec 5 about 9:30 AM ET (Smithsonian's National Zoo, National Geographic, San Diego Zoo Wildlife Alliance, National Geographic Kids; quotes in the episode docstring). Plan check passing (366.0 s, 670/670 words, 58/58 cuts on the half-beat, 8/8 songs on a beat), listen.py --episode before the render: no click, CLASH lines only the bed's known E4 over F2, none in the two tune shots; stills of every shot (end and middle, changed shots again); rendered in 4K twice (render 1 frames: Sunny cut at the top and a word on her in 'it does not come down', fixed; render 2: only that shot changed, every other looked-at frame identical): pace_check 0 stretches over 8 s (longest 6.8 s), MARK yes and corner sheet looked at, BOOKENDS yes, frames of the finished file looked at (every shot end, every answer reveal, rhyme and tune shots, last frames), listen.py on the file (measures, does not hear), AV1 4K 366.0 s with the like-and-subscribe goodbye, thumbnail looked at full size and at 168x94, review.py PASS. Nobody has heard the voices or the tunes; Sunny is a new drawing. Run note docs/cartoon/runs/za_ep32.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it on Dec 7 5:30 AM.",
+  "description": "Who is hiding in Mango's tree? Something green and furry is hanging way up high, and Mango the spider monkey wants to say hello. She calls, she waves, she waits with a yummy fruit... but it does not come down! Then Mango has her very own idea. A gentle jungle adventure for ages 2-6 about patience and making a new friend, with questions to answer, moves to copy and a little tune.\nKids see that a sloth is one of the slowest animals in the world, that a sloth spends most of its time in the trees hanging upside down, and that tiny green plants called algae can grow on a sloth's fur and help it hide in the leaves.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSmithsonian's National Zoo (why are sloths so slow); National Geographic (three-toed sloths); San Diego Zoo Wildlife Alliance (two-toed sloth); National Geographic Kids (sloth).\n\n#TheAnimatedZoo #Sloth #SpiderMonkey #KidsCartoon #KidsLearning",
+  "tags": [
+   "sloth for kids",
+   "sloth cartoon",
+   "slow animals",
+   "spider monkey",
+   "monkey for kids",
+   "jungle animals for kids",
+   "rainforest for kids",
+   "making friends story",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep32.jpg",
+  "thumb_text": "HELLO, SLOWPOKE!",
+  "seconds": 366.0,
+  "hashtags_topic": [
+   "#Sloth",
+   "#SpiderMonkey"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Sloth",
+   "#SpiderMonkey",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

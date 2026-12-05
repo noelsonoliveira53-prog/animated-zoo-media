@@ -1,0 +1,65 @@
+song 2.5s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_b30bd5f8f5e9
+song 2.5s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_d55acebaa0e3
+song 5.0s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_2016cc70fa23
+song 10.0s  0 sung words  2 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_d60465d18e67
+song 5.0s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_2d1c7a2f0f27
+{
+ "length": 356.6,
+ "shots": 59,
+ "visual_changes": 559,
+ "mean_gap": 0.64,
+ "longest_gap": 5.41,
+ "longest_gap_at": 195.0,
+ "over_6s": [],
+ "places": [
+  "hotdunes",
+  "intro_gate",
+  "intro_logo",
+  "sandflat",
+  "cactusspot",
+  "rocky",
+  "dusk",
+  "night",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper",
+  "paper_blue",
+  "paper_pink"
+ ],
+ "questions": 16,
+ "longest_without_question": 55.4,
+ "first_words_at": 0.42,
+ "shot_mean": 6.04,
+ "main_intro": {
+  "at": [
+   13.1,
+   340.6
+  ],
+  "seconds": 30.7
+ },
+ "beats": {
+  "hook": 2,
+  "song": 8,
+  "goal": 4,
+  "obstacle1": 4,
+  "obstacle2": 5,
+  "obstacle3": 4,
+  "low": 4,
+  "solution": 9,
+  "fact": 6,
+  "ending": 11
+ },
+ "fails": [],
+ "words_placed": "689/689",
+ "sync": {
+  "pauses_checked": 64,
+  "onset_err_mean_ms": 27.8,
+  "onset_err_max_ms": 110.0,
+  "suspect_words": [],
+  "cuts": 58,
+  "cuts_on_the_half_beat": 58,
+  "songs_entering_on_a_beat": "8/8",
+  "process": "3D (beat)"
+ }
+}

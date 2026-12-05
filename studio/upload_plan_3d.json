@@ -5253,12 +5253,46 @@
   "date": "2026-12-07",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Has the Biggest Ears in the Desert?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 5 2026 by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfZP7HZzsbw5fgr8hw4): Desert week, Sandy the baby camel and a little fennec fox. In production."
+  "note": "Claimed and built Dec 5 2026 by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfZP7HZzsbw5fgr8hw4): Desert week, Sandy the baby camel meets Finn the fennec fox (the fennec rig of zc_ep12; voice af_sky as used for other small characters). Facts read at the source Dec 5 about 3:35 PM ET by the session's clock (Smithsonian's National Zoo, San Diego Zoo Wildlife Alliance, National Geographic, National Geographic Kids; quotes in the episode docstring). Plan check passing (355.4 s plan, 689/689 words, 58/58 cuts on the half-beat, 8/8 songs on a beat), listen.py --episode before the render: no click, CLASH lines only in the bed under speech, none in the two tune shots; stills of every shot (end and middle, changed shots again); a 1080p draft render first (pace_check and 121 frames looked at, defects fixed), then rendered in 4K twice (render 1 frames: a word over Milo's crest and words next to the watermark, fixed; render 2: only those six shots changed, every other looked-at frame identical): pace_check 0 stretches over 8 s (longest 7.5 s), MARK yes and corner sheet looked at, BOOKENDS yes, frames of the finished file looked at (every shot middle and end, every answer reveal, rhyme and tune shots, last frames), listen.py on the file (measures, does not hear), AV1 4K 356.6 s with the like-and-subscribe goodbye, thumbnail looked at full size and at 168x94, review.py PASS. Nobody has heard the voices or the tunes. Run note docs/cartoon/runs/za_ep33.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it on Dec 7 1:30 PM.",
+  "description": "Who has the biggest ears in the desert? Two tall ears are peeking over a sand hill, and Sandy the baby camel wants to know whose they are. She follows little footprints, looks by the tall cactus and finds a sand hill with a round door... but every time, the ears pop down and are gone! Then Sandy has her very own idea. A gentle desert adventure for ages 2-6 about being quiet and patient, with questions to answer, moves to copy, footprints to count and a little tune.\nKids see that a fennec fox has very big ears that let heat out and help it stay cool, that a fennec fox digs a den in the sand and stays inside in the hot day, and that it comes out at night, when the desert is cool.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSmithsonian's National Zoo (fennec fox); San Diego Zoo Wildlife Alliance (fennec fox); National Geographic (fennec fox); National Geographic Kids (fennec fox).\n\n#TheAnimatedZoo #FennecFox #Camel #Desert #KidsCartoon #KidsLearning",
+  "tags": [
+   "fennec fox",
+   "fennec fox for kids",
+   "desert fox",
+   "big ears",
+   "baby camel",
+   "camel for kids",
+   "desert animals for kids",
+   "desert for kids",
+   "night animals for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep33.jpg",
+  "thumb_text": "PEEK!",
+  "seconds": 356.6,
+  "hashtags_topic": [
+   "#FennecFox",
+   "#Camel",
+   "#Desert"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#FennecFox",
+   "#Camel",
+   "#Desert",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

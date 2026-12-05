@@ -134,7 +134,7 @@ MH = (HX, 610, 1000); MHP = (HX, 600, 1150)                    # Mango hanging, 
 MHC = (HX, 700, 680); MHCP = (HX, 640, 820)                    # her face, close (upside down)
 MTC = (HX, 470, 560); MTCP = (HX, 600, 900)                    # the tail round the branch, close
 MSIT = (MX, 290, 1000); MSITP = (MX, 260, 1150)                # Mango sitting, whole
-MCLUE = (HX, 620, 1200); MCLUEP = (HX, 620, 1500)              # the tail clue over the leaves
+MCLUE = (HX, 620, 1200); MCLUEP = (HX, 540, 1300)              # the tail clue over the leaves
 FB = C("arctic_eve", "fox", "all", 1300, 0, -60); FBP = WV("arctic_eve", ["fox"], floor=.72, top=.46, pad=.12)
 FCLUE = (820, 720, 1500); FCLUEP = (760, 700, 1900)            # the drift with the fluffy tail
 FCLUEC = (560, 780, 1000); FCLUECP = (560, 760, 1250)
@@ -326,6 +326,10 @@ SHOTS = [
       words=[("w:Thank", "THANK YOU!", .8, .16, .66, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
     *intro_shots(),      # the main intro again as the last shots (owner, Nov 20 4:50 PM: at the beginning and at the end of every new long video)
 ]
+for _s in SHOTS:        # every question and quiz shot pulls out 20% (9:16 15%) during its thinking time: sign motion alone read as no visual change (IMPROVE gc_ep11, zc_ep26; zc_ep30 render 1: 8.8 s at question 2b, 8.2 s at quiz 1)
+    if _s.get("pause", 0) >= 3.0 and (_s["tag"].startswith("question") or _s["tag"] in ("quiz 1", "quiz 2", "quiz 3", "hook: big or tiny?")):
+        _s["cam2"] = W(_s["cam"], 1.2)
+        if _s["pcam"]: _s["pcam2"] = W(_s["pcam"], 1.06 if _s["place"] == "canopy" else 1.15)      # the canopy ends below the hill: a 15% wider 9:16 view showed a strip under it
 for _s in SHOTS:        # a picture board never drifts closer: it only pulls out a little (16:9 and 9:16)
     if _s["place"].startswith("paper") and _s["pcam"] and not _s["pcam2"]: _s["pcam2"] = W(_s["pcam"], 1.04)
     if _s["place"].startswith("paper") and not _s["cam2"]: _s["cam2"] = W(_s["cam"], 1.04)

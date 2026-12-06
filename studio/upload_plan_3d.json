@@ -5301,12 +5301,44 @@
   "date": "2026-12-09",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Can Poppy Swim in the Icy Sea?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 5 2026 7:40 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfZ7Z9t3z6SJFMmqWcV): Arctic week, Poppy the polar bear cub."
+  "note": "Claimed and built Dec 5 2026 by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfZ7Z9t3z6SJFMmqWcV): Arctic week, Poppy the polar bear cub learns to swim by watching Mama (seal friends, story only). Facts read at the source Dec 5 about 8:00 PM ET by the session's clock (National Geographic Kids, National Geographic, American Museum of Natural History OLogy; SeaWorld and San Diego Zoo pages could not be read and nothing was taken from them; quotes in the episode docstring). Plan check passing (347.9 s, 645/645 words, 56/56 cuts on the half-beat, 8/8 songs on a beat), listen.py --episode before the render: no click, CLASH lines only in the bed under speech, none in the two tune shots; stills of every shot (end and middle, changed shots again over 9 rounds); render 1 (4K) failed pace_check (10.2 s still tune shot) and its frames showed small placement defects: fixed, stills again, render 2: --check4k 3840x2160, pace_check 0 stretches over 8 s (longest 7.5 s), MARK yes and corner sheet looked at, BOOKENDS yes, 124 frames of the AV1 file looked at (middle and end of every shot, every answer reveal, rhyme and tune shots, last frame), listen.py on the file (measures, does not hear), AV1 4K 347.9 s with the like-and-subscribe goodbye, thumbnail looked at full size and at 168x94, review.py PASS. Nobody has heard the voices or the tunes. Run note docs/cartoon/runs/za_ep34.md. Cartoon adventure format approved by Noelson Nov 16 3:36 PM. NOT uploaded: the daily run schedules it on Dec 9 5:30 AM.",
+  "description": "Can Poppy swim in the icy sea? Her seal friends are swimming to the big ice floe, and Poppy the polar bear cub wants to swim there too. But the water feels so cold, the floe is too far to reach, and when she tries, her paws just splash and splash... Then Poppy watches Mama swim and has her very own idea. A gentle Arctic adventure for ages 2-6 about watching, thinking and trying again, with questions to answer, moves to copy and a little tune.\nKids see that polar bears are very strong swimmers that paddle with their big front paws and steer with their back paws, and that thick fur and a warm layer of fat keep a polar bear warm in the cold Arctic.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (polar bear); National Geographic (polar bear); American Museum of Natural History (OLogy: polar bear).\n\n#TheAnimatedZoo #PolarBear #Arctic #Swimming #KidsCartoon #KidsLearning",
+  "tags": [
+   "polar bear",
+   "polar bear cub",
+   "polar bear swimming",
+   "polar bears for kids",
+   "arctic animals for kids",
+   "can polar bears swim",
+   "seals",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep34.jpg",
+  "thumb_text": "SPLASH!",
+  "hashtags_topic": [
+   "#PolarBear",
+   "#Arctic",
+   "#Swimming"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#PolarBear",
+   "#Arctic",
+   "#Swimming",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ],
+  "seconds": 347.9
  }
 ]

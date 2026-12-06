@@ -138,7 +138,7 @@ EVE = [MR(*RT), T(560, 600, .45), O(CORAL_X, REEF_Y)]
 SHOTS = [
     # ------------------------------------------------------------ HOOK: the promise from the first frame: an orange octopus turns purple in the coral; the tune plays from frame one
     S("rainbowreef", (CORAL_X, 700, 1100), "Who can change colour under the sea? Look! This little octopus is orange. And now, he is purple!", beat="hook", tag="hook: orange to purple",
-      cam2=(CORAL_X, 690, 1300), hide=["milo", "tula"], actors=REEF, props=[BUBB(1180, 700)],
+      cam2=(CORAL_X, 690, 1300), hide=["milo", "tula"], actors=REEF, props=[BUBB(830, 790)],
       fx=[("face", 0.02, "ollie", "happy"), WAVE(0.1, 3), RISE(0.2, 2), *SKIN("w:purple!", 3), ("face", "w:purple!", "ollie", "wow")],
       words=[("w:colour", "COLOUR?", .74, .16, .8, "sun"), ("w:orange.", "ORANGE!", .74, .3, .66, "pill"), ("w:purple!", "PURPLE!", .74, .3, .66, "pill")]),
     S("rainbowreef", (CORAL_X - 100, 690, 1400), "Can you still see him? Yes, or no?", q=True, beat="hook", tag="question: can you see him", pause=3.2,
@@ -172,13 +172,13 @@ SHOTS = [
     S("paper", (960, 560, 1300), "How many arms does an octopus have? Two, or eight?", q=True, beat="fact", tag="question: two or eight", pause=3.2,
       cam2=(960, 570, 1600), props=[prop("ab", A.armsboard, 960, 520, 1.0)], fx=[("signs", "w:Two,", ["2", "8"], 1, "wait:1.8"), *[("to", "wait:0.6", "#{p}abo-a%d" % i, {"rotation": 6 if i % 2 else -6, "svgOrigin": "%d %d" % A.ARM_ROOT[i], "duration": .4, "yoyo": True, "repeat": 5}, "the arms sway" if i == 0 else "") for i in range(8)]]),
     # ------------------------------------------------------------ OBSTACLE 1: grey by the rocks
-    S("rocks", WIDE, "Ready or not! Ollie swims to the big grey rocks, and he turns grey, just like a rock!", trans="iris", beat="obstacle1", tag="Ollie turns grey by the rocks",
+    S("rocks", WIDE, "Ready or not! Ollie swims to the big grey rocks, and he turns grey, just like a rock!", trans="cut", beat="obstacle1", tag="Ollie turns grey by the rocks",
       cam2=(1100, 600, 1500), hide=["tula"], actors=[O(ROCK_X, ROCKS_Y)], props=[BUBB(ROCK_X + 160, 760)],
       fx=[("face", 0.02, "ollie", "happy"), ("fromto", 0.1, "#{p}ollie_w", {"x": ROCK_X - 500, "y": ROCKS_Y - 200}, {"x": ROCK_X, "y": ROCKS_Y, "duration": 2.2, "ease": "sine.inOut"}, "Ollie swims to the rocks"),
           *SKIN("w:grey,:2", 1), RISE("w:grey,:2", 2)],
       words=[("w:grey,:2", "GREY!", .66, .3, .8, "sun"), ("w:rock!", "LIKE A ROCK!", .66, .44, .6, "pill")]),
-    S("rocks", WIDE, "Tula looks, and looks. Rock, rock, rock. She swims right past him!", beat="obstacle1", tag="Tula swims past the rocks",
-      cam2=(1000, 580, 1700), actors=ROCKS_PASS, fx=[*START(1), ("face", 0.02, "tula", "happy"), FLAP(0.2, 13), SWIM(0.3, 1500, 6.4), BLINK("w:past", 1)],
+    S("rocks", (800, 640, 1350), "Tula looks, and looks. Rock, rock, rock. She swims right past him!", beat="obstacle1", tag="Tula swims past the rocks",
+      cam2=(1180, 650, 1450), actors=ROCKS_PASS, fx=[*START(1), ("face", 0.02, "tula", "happy"), FLAP(0.2, 13), SWIM(0.3, 1500, 6.4), BLINK("w:past", 1)],
       words=[("w:Rock,:1", "ROCK?", .4, .2, .6, "pill"), ("w:Rock,:2", "ROCK?", .58, .2, .6, "pill"), ("w:past", "RIGHT PAST HIM!", .5, .34, .56, "sun")]),
     S("rocks", (1150, 680, 1300), "Where is Ollie hiding? By the rocks, or in the coral?", q=True, beat="obstacle1", tag="question: rocks or coral", pause=3.2,
       cam2=(1150, 690, 1600), hide=["tula"], actors=[O(ROCK_X, ROCKS_Y)], props=[CIRCLE(ROCK_X, ROCKS_Y - 110, .85)],
@@ -187,7 +187,7 @@ SHOTS = [
       hide=["tula"], actors=[O(ROCK_X, ROCKS_Y)], fx=[*START(1), *SKIN("w:Peek-a-boo!", 0), ("face", "w:Peek-a-boo!", "ollie", "happy"), ("hop", "w:Here", "ollie"), *ARMS("w:orange", 2)],
       words=[("w:Peek-a-boo!", "PEEK-A-BOO!", .3, .26, .66, "sun"), ("w:Here", "HEE HEE!", .3, .4, .66, "pill")]),
     # ------------------------------------------------------------ OBSTACLE 2: sandy on the sand
-    S("sandy_sea", WIDE, "Now Ollie hides on the soft sand. He turns sandy yellow, just like the sand!", trans="iris", beat="obstacle2", tag="Ollie turns sandy",
+    S("sandy_sea", WIDE, "Now Ollie hides on the soft sand. He turns sandy yellow, just like the sand!", trans="cut", beat="obstacle2", tag="Ollie turns sandy",
       cam2=(1050, 560, 1800), hide=["tula"], actors=[MF(1500, 300), O(SAND_X, SAND_Y)], props=[BUBB(SAND_X - 180, 820)],
       fx=[("face", 0.02, "ollie", "happy"), ("fromto", 0.1, "#{p}ollie_w", {"x": SAND_X + 520, "y": SAND_Y - 260}, {"x": SAND_X, "y": SAND_Y, "duration": 2.0, "ease": "sine.inOut"}, "Ollie swims to the sand"),
           *SKIN("w:sandy", 2), RISE("w:sand.", 2), ("fly", "w:soft", "milo", 1300, 290, 1.6)],
@@ -213,7 +213,7 @@ SHOTS = [
       cam2=(960, 610, 1600), props=[prop("cb", A.colourboard, 960, 620, .85)],
       fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:1.8"), ("to", "wait:0.6", "#{p}cbm1,#{p}cbm2,#{p}cbm3", {"y": -16, "duration": .3, "yoyo": True, "repeat": 5, "stagger": .3}, "the octopuses hop")]),
     # ------------------------------------------------------------ OBSTACLE 3: purple in the rainbow reef
-    S("rainbowreef", WIDE, "Then Ollie hides in the rainbow reef. He turns purple, like the coral!", trans="iris", beat="obstacle3", tag="Ollie turns purple in the reef",
+    S("rainbowreef", WIDE, "Then Ollie hides in the rainbow reef. He turns purple, like the coral!", trans="cut", beat="obstacle3", tag="Ollie turns purple in the reef",
       cam2=(900, 600, 1600), hide=["tula", "milo"], props=[BUBB(CORAL_X + 170, 760)],
       fx=[("face", 0.02, "ollie", "happy"), ("fromto", 0.1, "#{p}ollie_w", {"x": CORAL_X - 600, "y": REEF_Y - 250}, {"x": CORAL_X, "y": REEF_Y, "duration": 2.0, "ease": "sine.inOut"}, "Ollie swims into the reef"),
           *SKIN("w:purple,", 3), RISE("w:coral!", 2)],
@@ -251,11 +251,11 @@ SHOTS = [
       cam2=(CORAL_X - 100, 670, 1150), hide=["milo"], actors=[T(380, 620, .45), O(CORAL_X, REEF_Y)],
       fx=[*START(3), ("face", 0.02, "tula", "happy"), FLAP(0.2, 7), SWIM(0.2, 250, 2.4), *SKIN("w:Found", 0), ("face", "w:Found", "ollie", "happy"), ("hop", "w:Ollie!", "ollie"), *ARMS("w:Ollie!", 2)],
       words=[("w:Found", "FOUND YOU!", .72, .16, .7, "sun"), ("w:Ollie!", "HEE HEE!", .72, .3, .62, "pill")]),
-    S("rocks", WIDE, "They play again. Ollie turns grey by the rocks, but Tula looks for his eyes. Found you!", trans="iris", beat="solution", tag="found you by the rocks",
+    S("rocks", WIDE, "They play again. Ollie turns grey by the rocks, but Tula looks for his eyes. Found you!", trans="cut", beat="solution", tag="found you by the rocks",
       cam2=(1100, 600, 1500), actors=[T(380, 600), O(ROCK_X, ROCKS_Y)],
       fx=[*START(1), ("face", 0.02, "tula", "happy"), FLAP(0.2, 11), SWIM("w:looks", 520, 3.0), BLINK("w:eyes.", 1), *SKIN("w:Found", 0), ("hop", "w:you!", "ollie")],
-      words=[("w:eyes.", "THE EYES!", .7, .2, .66, "sun"), ("w:Found", "FOUND YOU!", .7, .34, .62, "pill")]),
-    S("sandy_sea", WIDE, "Ollie turns sandy on the sand, but there are his eyes! Found you again!", trans="iris", beat="solution", tag="found you on the sand",
+      words=[("w:eyes.", "THE EYES!", .74, .24, .62, "sun"), ("w:Found", "FOUND YOU!", .74, .38, .58, "pill")]),
+    S("sandy_sea", WIDE, "Ollie turns sandy on the sand, but there are his eyes! Found you again!", trans="cut", beat="solution", tag="found you on the sand",
       cam2=(1100, 620, 1500), hide=["milo"], actors=[T(380, 690), MF(1500, 290), O(SAND_X, SAND_Y)],
       fx=[*START(2), ("face", 0.02, "tula", "happy"), FLAP(0.2, 11), SWIM("w:sandy", 460, 3.0), BLINK("w:eyes!", 1), *SKIN("w:Found", 0), ("hop", "w:again!", "ollie")],
       words=[("w:eyes!", "THE EYES!", .46, .3, .66, "sun"), ("w:Found", "FOUND YOU AGAIN!", .46, .42, .5, "pill")]),
@@ -278,7 +278,7 @@ SHOTS = [
       cam2=(1120, 760, 1400), hide=["milo", "tula"], fx=[("face", 0.02, "ollie", "happy"), *ARMS("w:Wiggle", 8, 11, .3)],
       words=[("w:Wiggle", "WIGGLE!", .78, .2, .7, "sun"), ("wait:0.4", "YOUR TURN!", .78, .34, .62, "pill")]),
     # ------------------------------------------------------------ WARM ENDING: evening at the reef, the colour game, the rhyme and the tune
-    S("rainbowreef_eve", WIDE, "In the evening, Tula and Ollie play the colour game together. Grey, sandy, purple, and orange!", trans="iris", beat="ending", tag="evening colour game",
+    S("rainbowreef_eve", WIDE, "In the evening, Tula and Ollie play the colour game together. Grey, sandy, purple, and orange!", trans="cut", beat="ending", tag="evening colour game",
       cam2=(900, 600, 1700), actors=EVE, hide=["milo"], fx=[("face", 0.02, "ollie", "happy"), *SKIN("w:Grey,", 1, .5), *SKIN("w:sandy,", 2, .5), *SKIN("w:purple,", 3, .5), *SKIN("w:orange!", 0, .5),
                                               FLAP(0.2, 13), ("hop", "w:orange!", "ollie"), ("hop", "w:game", "tula")],
       words=[("w:game", "THE COLOUR GAME!", .5, .24, .56, "sun")]),
@@ -301,7 +301,7 @@ SHOTS = [
       cam2=(900, 650, 1700), actors=EVE, hide=["milo"], fx=[("face", 0.02, "ollie", "happy"), ("signs", "w:Six,", ["6", "8"], 1, "wait:1.8"), *ARMS("wait:0.6", 3, 8)]),
     S("rocks", (1150, 680, 1300), "And what colour did Ollie turn, by the rocks? Grey, or pink?", q=True, beat="ending", tag="question: grey or pink", pause=3.2,
       cam2=(1150, 690, 1600), hide=["tula"], actors=[O(ROCK_X, ROCKS_Y)], fx=[*START(1), ("signs", "w:Grey,", ["GREY", "PINK"], 0, "wait:1.8"), BLINK("wait:0.6", 2)]),
-    S("rainbowreef_eve", WIDE, RHYME, trans="iris", beat="ending", tag="the closing rhyme", cam2=(960, 540, 1760),
+    S("rainbowreef_eve", WIDE, RHYME, trans="cut", beat="ending", tag="the closing rhyme", cam2=(960, 540, 1760),
       actors=EVE, hide=["milo"], fx=[("face", 0.02, "ollie", "happy"), *SKIN("w:Grey", 1, .5), *SKIN("w:sandy", 2, .5), *SKIN("w:Purple", 3, .5), *SKIN("w:eyes,", 0, .5),
                       ("hop", "w:grand?", "tula"), FLAP(0.2, 15), ("hop", "w:play!", "ollie")],
       words=[("w:Grey", "GREY! SANDY!", .5, .14, .5, "pill"), ("w:Purple", "PURPLE!", .5, .23, .5, "pill"), ("w:eyes,", "LOOK FOR THE EYES!", .5, .32, .46, "sun")]),
@@ -312,12 +312,13 @@ SHOTS = [
       cam2=(900, 650, 1500), actors=EVE, hide=["milo"], fx=[("face", 0.02, "ollie", "happy"), ("hop", "w:colourful", "tula"), WAVE("w:See", 4), FLAP("w:See", 7), ("hop", "w:friends!", "ollie")],
       words=[("w:colourful", "COLOURFUL DAY!", .5, .14, .56, "sun"), ("w:See", "SEE YOU SOON!", .5, .27, .5, "pill")]),
     # the goodbye asks to like and subscribe (owner, Nov 27 2026 7:29 PM): Milo alone, the last shot before the closing intro
-    S("zoo_eve", C("zoo_eve", "milo", "body", 760, 0, -40), SUBSCRIBE_LINE, trans="iris", beat="ending", tag="goodbye: like and subscribe", actors=[("milo", "milo", 1180, 440, .62, False, True)],
+    S("zoo_eve", C("zoo_eve", "milo", "body", 760, 0, -40), SUBSCRIBE_LINE, trans="cut", beat="ending", tag="goodbye: like and subscribe", actors=[("milo", "milo", 1180, 440, .62, False, True)],
       cam2=C("zoo_eve", "milo", "body", 1150, 0, -40),
-      fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Thank", "milo"), ("fly", "w:forget", "milo", 1100, 470, 1.2), ("hop", "w:subscribe,", "milo"), ("fly", "w:supporting", "milo", 1240, 430, 1.2), ("hop", "w:See", "milo")],
+      fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Thank", "milo"), ("fly", "w:forget", "milo", 1100, 470, 1.2), ("hop", "w:subscribe,", "milo"), ("fly", "w:supporting", "milo", 1160, 450, 1.2), ("hop", "w:See", "milo")],
       words=[("w:Thank", "THANK YOU!", .8, .18, .8, "sun")]),
     *intro_shots(),      # and again as the last shots: the video ends on the logo with the whole cast
 ]
+_i = next(k for k, x in enumerate(SHOTS) if (x.get("tag") or "").startswith("INTRO 1")); SHOTS[_i] = dict(SHOTS[_i], trans="cut")      # the first intro enters on a cut too: no iris disc at 14 s (render 1 frames)
 SHOTS[0]["score"] = "score_za_ep35:score"; SHOTS[0]["score_shots"] = 2      # the colour tune on recorded instruments from the first frame of the hook (IMPROVE Dec 6)
 SHOTS[-4] = dict(SHOTS[-4], trans="cut")      # the closing intro enters on a cut, not the iris (IMPROVE Dec 6, zc_ep31: no blue disc)
 
@@ -335,5 +336,5 @@ THUMBS = {
     "za_ep35": {"place": "sandy_sea", "cam": (SAND_X, 760, 1000),
                 "actors": [("octopus", SAND_X, SAND_Y, .95, False, _HALF + "gsap.set('#P-browL',{y:-12});gsap.set('#P-browR',{y:-12});")],
                 "props": [],
-                "words": [("SPOT ME?", SAND_X + 330, 400, 150, "sun", -6)]},
+                "words": [("SPOT ME?", 1580, 190, 130, "sun", -6)]},
 }

@@ -116,14 +116,14 @@ def octopus(pid):
     head = []
     for k, (f, sh, ln, sp) in enumerate(SKINS):
         marks = ""
-        if k == 0: marks = (f'<ellipse cx="-70" cy="-400" rx="30" ry="16" fill="{sp}" opacity=".85" transform="rotate(-30 -70 -400)"/>'
-                            f'<circle cx="60" cy="-410" r="12" fill="{sp}" opacity=".7"/><circle cx="100" cy="-370" r="9" fill="{sp}" opacity=".7"/>'
+        if k == 0: marks = (f'<ellipse cx="-74" cy="-362" rx="28" ry="15" fill="{sp}" opacity=".85" transform="rotate(-30 -74 -362)"/>'
+                            f'<circle cx="50" cy="-378" r="12" fill="{sp}" opacity=".7"/><circle cx="96" cy="-344" r="9" fill="{sp}" opacity=".7"/>'
                             f'<ellipse cx="-96" cy="-212" rx="22" ry="13" fill="#ff5f8a" opacity=".55"/><ellipse cx="96" cy="-212" rx="22" ry="13" fill="#ff5f8a" opacity=".55"/>')
-        if k == 1: marks = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{sh}"/><circle cx="{x - 3}" cy="{y - 4}" r="{r * .4:.0f}" fill="{sp}"/>' for x, y, r in ((-90, -380, 22), (40, -420, 16), (96, -350, 20), (-40, -330, 12), (120, -260, 12), (-120, -280, 14)))
-        if k == 2: marks = "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="{sh}"/>' for x, y in ((-100, -380), (-60, -420), (0, -400), (60, -430), (110, -380), (-130, -300), (130, -300), (-20, -350), (40, -360), (90, -320), (-80, -330), (0, -440)))
-        if k == 3: marks = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{sp}" stroke="{sh}" stroke-width="4"/>' for x, y, r in ((-90, -390, 16), (-30, -428, 12), (40, -410, 15), (100, -360, 13), (-120, -300, 11), (126, -290, 10), (0, -360, 10)))
+        if k == 1: marks = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{sh}"/><circle cx="{x - 3}" cy="{y - 4}" r="{r * .4:.0f}" fill="{sp}"/>' for x, y, r in ((-86, -352, 20), (40, -382, 15), (92, -332, 18), (-30, -340, 12), (118, -262, 11), (-118, -284, 13)))
+        if k == 2: marks = "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="{sh}"/>' for x, y in ((-100, -350), (-60, -380), (0, -388), (60, -382), (110, -340), (-128, -300), (128, -300), (-20, -350), (40, -350), (90, -310), (-80, -320), (20, -372)))
+        if k == 3: marks = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{sp}" stroke="{sh}" stroke-width="4"/>' for x, y, r in ((-86, -360, 15), (-28, -386, 12), (40, -378, 14), (98, -340, 12), (-118, -298, 11), (122, -290, 10), (0, -346, 10)))
         head.append(f'<g class="sk{k}" opacity="{1 if k == 0 else 0}"><path d="{MANTLE}" fill="{f}" stroke="{ln}" stroke-width="10" stroke-linejoin="round"/>'
-                    f'<path d="M-112 -300 C-110 -380 -60 -428 -10 -432" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity=".25"/>{marks}</g>')
+                    f'<path d="M-106 -300 C-106 -360 -66 -390 -18 -394" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity=".25"/>{marks}</g>')
     eL, eR = (-58, -276), (58, -276)
     face = (f'<ellipse cx="{eL[0]}" cy="{eL[1]}" rx="46" ry="50" fill="#fff" stroke="#3a1a10" stroke-width="7"/>'
             f'<ellipse cx="{eR[0]}" cy="{eR[1]}" rx="46" ry="50" fill="#fff" stroke="#3a1a10" stroke-width="7"/>'

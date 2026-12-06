@@ -1,0 +1,1793 @@
+{
+ "id": "gc_ep13_short2",
+ "total": 92.97591666666672,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 93.0,
+  "shots": 16,
+  "visual_changes": 81,
+  "mean_gap": 1.15,
+  "longest_gap": 5.08,
+  "longest_gap_at": 86.6,
+  "over_6s": [],
+  "places": [
+   "gtrack",
+   "glab",
+   "gmusic"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 19.5,
+  "first_words_at": 0.42,
+  "shot_mean": 5.81,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "187/187",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 25.7,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: steer"
+  ],
+  [
+   0.2,
+   "action",
+   "the handlebars light up"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   1.4,
+   "action",
+   "the brake lever is squeezed and the pads press on the rim"
+  ],
+  [
+   4.06,
+   "new place",
+   "the bike path in the park two wheels"
+  ],
+  [
+   4.22,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   5.09,
+   "action",
+   "both wheels light up"
+  ],
+  [
+   5.09,
+   "word",
+   "TWO!"
+  ],
+  [
+   7.75,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   8.75,
+   "new place",
+   "the picture board (blueprint) wheel parts"
+  ],
+  [
+   9.35,
+   "action",
+   "the hub lights up"
+  ],
+  [
+   9.35,
+   "word",
+   "HUB!"
+  ],
+  [
+   10.86,
+   "action",
+   "the spokes light up"
+  ],
+  [
+   12.15,
+   "action",
+   "the rim lights up"
+  ],
+  [
+   13.14,
+   "action",
+   "the tyre lights up"
+  ],
+  [
+   14.06,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   16.44,
+   "sign",
+   "AIR"
+  ],
+  [
+   16.79,
+   "sign",
+   "WATER"
+  ],
+  [
+   18.09,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.76,
+   "thinking dot",
+   "2"
+  ],
+  [
+   19.44,
+   "thinking dot",
+   "3"
+  ],
+  [
+   19.92,
+   "answer",
+   "AIR"
+  ],
+  [
+   21.25,
+   "new shot",
+   "the picture board (blueprint) air"
+  ],
+  [
+   21.35,
+   "action",
+   "a part lights up"
+  ],
+  [
+   21.35,
+   "word",
+   "AIR!"
+  ],
+  [
+   22.53,
+   "action",
+   "dots of air in the tyre"
+  ],
+  [
+   23.75,
+   "new shot",
+   "the picture board (blueprint) handlebars"
+  ],
+  [
+   24.91,
+   "word",
+   "STEER?"
+  ],
+  [
+   25.96,
+   "action",
+   "a part lights up"
+  ],
+  [
+   26.34,
+   "action",
+   "the handlebars light up"
+  ],
+  [
+   27.81,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   31.38,
+   "sign",
+   "FRONT"
+  ],
+  [
+   31.73,
+   "sign",
+   "BACK"
+  ],
+  [
+   33.96,
+   "thinking dot",
+   "1"
+  ],
+  [
+   34.63,
+   "thinking dot",
+   "2"
+  ],
+  [
+   35.31,
+   "thinking dot",
+   "3"
+  ],
+  [
+   35.79,
+   "answer",
+   "FRONT"
+  ],
+  [
+   36.88,
+   "new place",
+   "the bike path in the park steer"
+  ],
+  [
+   37.29,
+   "action",
+   "the front wheel lights up"
+  ],
+  [
+   37.29,
+   "word",
+   "FRONT!"
+  ],
+  [
+   38.76,
+   "action",
+   "the bike rolls: pedals, chain and wheels turn"
+  ],
+  [
+   41.5,
+   "action",
+   "a curved arrow: the bike turns"
+  ],
+  [
+   43.12,
+   "new place",
+   "Gizmo's lab steer copy"
+  ],
+  [
+   46.07,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   46.07,
+   "action",
+   "Gizmo steers left and right"
+  ],
+  [
+   46.07,
+   "word",
+   "STEER!"
+  ],
+  [
+   47.51,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   50.62,
+   "new place",
+   "the picture board (blueprint) brakes"
+  ],
+  [
+   50.84,
+   "word",
+   "STOP!"
+  ],
+  [
+   51.86,
+   "action",
+   "the brake lever lights up"
+  ],
+  [
+   52.77,
+   "action",
+   "the brake lever is squeezed and the pads press on the rim"
+  ],
+  [
+   54.38,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   57.03,
+   "sign",
+   "RIM"
+  ],
+  [
+   57.38,
+   "sign",
+   "SEAT"
+  ],
+  [
+   58.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   59.53,
+   "thinking dot",
+   "2"
+  ],
+  [
+   60.2,
+   "thinking dot",
+   "3"
+  ],
+  [
+   60.69,
+   "answer",
+   "RIM"
+  ],
+  [
+   61.88,
+   "new shot",
+   "the picture board (blueprint) pads"
+  ],
+  [
+   62.08,
+   "action",
+   "the wheel turns, slows down and stops"
+  ],
+  [
+   62.21,
+   "word",
+   "RIM!"
+  ],
+  [
+   63.47,
+   "action",
+   "the brake pads light up"
+  ],
+  [
+   67.5,
+   "new place",
+   "Gizmo's lab squeeze copy"
+  ],
+  [
+   67.57,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   69.75,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   70.49,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   73.44,
+   "new place",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   73.84,
+   "action",
+   "it bobs up"
+  ],
+  [
+   76.79,
+   "sign",
+   "HELMET"
+  ],
+  [
+   77.14,
+   "sign",
+   "PARTY HAT"
+  ],
+  [
+   79.47,
+   "thinking dot",
+   "1"
+  ],
+  [
+   80.14,
+   "thinking dot",
+   "2"
+  ],
+  [
+   80.82,
+   "thinking dot",
+   "3"
+  ],
+  [
+   81.3,
+   "answer",
+   "HELMET"
+  ],
+  [
+   82.5,
+   "new place",
+   "Gizmo's music corner helmet"
+  ],
+  [
+   82.78,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   83.55,
+   "action",
+   "it bobs up"
+  ],
+  [
+   85.53,
+   "action",
+   "the helmet sparkles"
+  ],
+  [
+   85.53,
+   "word",
+   "SAFER!"
+  ],
+  [
+   86.56,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   91.64,
+   "word",
+   "BEGIN?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How do we steer and stop a bike? Let's find out!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.189416666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.24
+    ],
+    [
+     "do",
+     0.24,
+     0.33
+    ],
+    [
+     "we",
+     0.33,
+     0.46
+    ],
+    [
+     "steer",
+     0.46,
+     0.88
+    ],
+    [
+     "and",
+     0.88,
+     1.0
+    ],
+    [
+     "stop",
+     1.0,
+     1.38
+    ],
+    [
+     "a",
+     1.38,
+     1.42
+    ],
+    [
+     "bike?",
+     1.42,
+     1.98
+    ],
+    [
+     "Let's",
+     2.29,
+     2.55
+    ],
+    [
+     "find",
+     2.55,
+     2.91
+    ],
+    [
+     "out!",
+     2.91,
+     3.189
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: steer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "A bicycle has two wheels. Let's look at one wheel up close!",
+   "t0": 4.0625,
+   "t1": 8.75,
+   "v0": 4.149416666666667,
+   "dur": 4.278208333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "bicycle",
+     0.07,
+     0.68
+    ],
+    [
+     "has",
+     0.68,
+     0.94
+    ],
+    [
+     "two",
+     0.94,
+     1.22
+    ],
+    [
+     "wheels.",
+     1.22,
+     1.87
+    ],
+    [
+     "Let's",
+     2.27,
+     2.54
+    ],
+    [
+     "look",
+     2.54,
+     2.73
+    ],
+    [
+     "at",
+     2.73,
+     2.82
+    ],
+    [
+     "one",
+     2.82,
+     3.17
+    ],
+    [
+     "wheel",
+     3.17,
+     3.46
+    ],
+    [
+     "up",
+     3.46,
+     3.6
+    ],
+    [
+     "close!",
+     3.6,
+     4.278
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "two wheels",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "It has a hub in the middle, thin spokes, a metal rim, and a rubber tire.",
+   "t0": 8.75,
+   "t1": 14.0625,
+   "v0": 8.967625,
+   "dur": 4.714166666666666,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.11
+    ],
+    [
+     "has",
+     0.11,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.38
+    ],
+    [
+     "hub",
+     0.38,
+     0.78
+    ],
+    [
+     "in",
+     0.78,
+     0.9
+    ],
+    [
+     "the",
+     0.9,
+     0.97
+    ],
+    [
+     "middle,",
+     0.97,
+     1.37
+    ],
+    [
+     "thin",
+     1.55,
+     1.89
+    ],
+    [
+     "spokes,",
+     1.89,
+     2.72
+    ],
+    [
+     "a",
+     2.72,
+     2.78
+    ],
+    [
+     "metal",
+     2.78,
+     3.18
+    ],
+    [
+     "rim,",
+     3.18,
+     3.61
+    ],
+    [
+     "and",
+     3.61,
+     3.76
+    ],
+    [
+     "a",
+     3.76,
+     3.79
+    ],
+    [
+     "rubber",
+     3.79,
+     4.17
+    ],
+    [
+     "tire.",
+     4.17,
+     4.71
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "wheel parts",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is inside a bike tire? Air, or water?",
+   "t0": 14.0625,
+   "t1": 21.25,
+   "v0": 14.221791666666665,
+   "dur": 3.3817916666666665,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.37
+    ],
+    [
+     "inside",
+     0.37,
+     0.84
+    ],
+    [
+     "a",
+     0.84,
+     0.87
+    ],
+    [
+     "bike",
+     0.87,
+     1.19
+    ],
+    [
+     "tire?",
+     1.19,
+     1.78
+    ],
+    [
+     "Air,",
+     2.22,
+     2.56
+    ],
+    [
+     "or",
+     2.56,
+     2.76
+    ],
+    [
+     "water?",
+     2.76,
+     3.38
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Air! Bike tires are filled with air.",
+   "t0": 21.25,
+   "t1": 23.75,
+   "v0": 21.343583333333335,
+   "dur": 2.182166666666667,
+   "words": [
+    [
+     "Air!",
+     0.01,
+     0.28
+    ],
+    [
+     "Bike",
+     0.28,
+     0.61
+    ],
+    [
+     "tires",
+     0.61,
+     1.14
+    ],
+    [
+     "are",
+     1.14,
+     1.19
+    ],
+    [
+     "filled",
+     1.19,
+     1.56
+    ],
+    [
+     "with",
+     1.56,
+     1.77
+    ],
+    [
+     "air.",
+     1.77,
+     2.18
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "air",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Now, how do we steer? We hold the handlebars.",
+   "t0": 23.75,
+   "t1": 27.8125,
+   "v0": 24.065750000000005,
+   "dur": 3.299375,
+   "words": [
+    [
+     "Now,",
+     0.0,
+     0.36
+    ],
+    [
+     "how",
+     0.36,
+     0.61
+    ],
+    [
+     "do",
+     0.61,
+     0.71
+    ],
+    [
+     "we",
+     0.71,
+     0.84
+    ],
+    [
+     "steer?",
+     0.84,
+     1.41
+    ],
+    [
+     "We",
+     1.78,
+     1.89
+    ],
+    [
+     "hold",
+     1.89,
+     2.2
+    ],
+    [
+     "the",
+     2.2,
+     2.27
+    ],
+    [
+     "handlebars.",
+     2.27,
+     3.299
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "handlebars",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When you turn the handlebars, which wheel turns? The front wheel, or the back wheel?",
+   "t0": 27.8125,
+   "t1": 36.875,
+   "v0": 27.90512500000001,
+   "dur": 5.567833333333334,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.13
+    ],
+    [
+     "you",
+     0.13,
+     0.25
+    ],
+    [
+     "turn",
+     0.25,
+     0.54
+    ],
+    [
+     "the",
+     0.54,
+     0.61
+    ],
+    [
+     "handlebars,",
+     0.61,
+     1.51
+    ],
+    [
+     "which",
+     1.51,
+     1.74
+    ],
+    [
+     "wheel",
+     1.74,
+     2.14
+    ],
+    [
+     "turns?",
+     2.14,
+     2.9
+    ],
+    [
+     "The",
+     3.38,
+     3.47
+    ],
+    [
+     "front",
+     3.47,
+     3.82
+    ],
+    [
+     "wheel,",
+     3.82,
+     4.51
+    ],
+    [
+     "or",
+     4.51,
+     4.65
+    ],
+    [
+     "the",
+     4.65,
+     4.74
+    ],
+    [
+     "back",
+     4.74,
+     5.1
+    ],
+    [
+     "wheel?",
+     5.1,
+     5.568
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "The front wheel! Turning the handlebars moves the front wheel, and steers the bike.",
+   "t0": 36.875,
+   "t1": 43.125,
+   "v0": 37.21295833333335,
+   "dur": 5.4630833333333335,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "front",
+     0.08,
+     0.45
+    ],
+    [
+     "wheel!",
+     0.45,
+     1.02
+    ],
+    [
+     "Turning",
+     1.55,
+     1.9
+    ],
+    [
+     "the",
+     1.9,
+     1.96
+    ],
+    [
+     "handlebars",
+     1.96,
+     2.81
+    ],
+    [
+     "moves",
+     2.81,
+     3.22
+    ],
+    [
+     "the",
+     3.22,
+     3.3
+    ],
+    [
+     "front",
+     3.3,
+     3.64
+    ],
+    [
+     "wheel,",
+     3.64,
+     4.15
+    ],
+    [
+     "and",
+     4.15,
+     4.29
+    ],
+    [
+     "steers",
+     4.29,
+     4.84
+    ],
+    [
+     "the",
+     4.84,
+     4.93
+    ],
+    [
+     "bike.",
+     4.93,
+     5.46
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "steer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Hold your hands out, like on handlebars. Steer left, and steer right!",
+   "t0": 43.125,
+   "t1": 50.625,
+   "v0": 43.216041666666676,
+   "dur": 4.784666666666666,
+   "words": [
+    [
+     "Hold",
+     0.01,
+     0.28
+    ],
+    [
+     "your",
+     0.28,
+     0.39
+    ],
+    [
+     "hands",
+     0.39,
+     0.83
+    ],
+    [
+     "out,",
+     0.83,
+     1.11
+    ],
+    [
+     "like",
+     1.11,
+     1.33
+    ],
+    [
+     "on",
+     1.33,
+     1.44
+    ],
+    [
+     "handlebars.",
+     1.44,
+     2.4
+    ],
+    [
+     "Steer",
+     2.85,
+     3.25
+    ],
+    [
+     "left,",
+     3.25,
+     3.77
+    ],
+    [
+     "and",
+     3.77,
+     3.9
+    ],
+    [
+     "steer",
+     3.9,
+     4.29
+    ],
+    [
+     "right!",
+     4.29,
+     4.78
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "steer copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "To stop, we use the brakes. Squeeze the brake lever!",
+   "t0": 50.625,
+   "t1": 54.375,
+   "v0": 50.740708333333345,
+   "dur": 3.3920416666666666,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.1
+    ],
+    [
+     "stop,",
+     0.1,
+     0.63
+    ],
+    [
+     "we",
+     0.63,
+     0.78
+    ],
+    [
+     "use",
+     0.78,
+     1.03
+    ],
+    [
+     "the",
+     1.03,
+     1.12
+    ],
+    [
+     "brakes.",
+     1.12,
+     1.72
+    ],
+    [
+     "Squeeze",
+     2.03,
+     2.48
+    ],
+    [
+     "the",
+     2.48,
+     2.56
+    ],
+    [
+     "brake",
+     2.56,
+     2.9
+    ],
+    [
+     "lever!",
+     2.9,
+     3.39
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "brakes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What do the brakes squeeze? The wheel's rim, or the seat?",
+   "t0": 54.375,
+   "t1": 61.875,
+   "v0": 54.67275000000001,
+   "dur": 3.698541666666667,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.26
+    ],
+    [
+     "the",
+     0.26,
+     0.34
+    ],
+    [
+     "brakes",
+     0.34,
+     0.7
+    ],
+    [
+     "squeeze?",
+     0.7,
+     1.37
+    ],
+    [
+     "The",
+     1.76,
+     1.86
+    ],
+    [
+     "wheel's",
+     1.86,
+     2.36
+    ],
+    [
+     "rim,",
+     2.36,
+     2.86
+    ],
+    [
+     "or",
+     2.86,
+     3.01
+    ],
+    [
+     "the",
+     3.01,
+     3.12
+    ],
+    [
+     "seat?",
+     3.12,
+     3.699
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The rim! Brake pads squeeze the sides of the rim, and the wheel stops.",
+   "t0": 61.875,
+   "t1": 67.5,
+   "v0": 62.11129166666667,
+   "dur": 4.905083333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "rim!",
+     0.1,
+     0.62
+    ],
+    [
+     "Brake",
+     1.06,
+     1.36
+    ],
+    [
+     "pads",
+     1.36,
+     1.8
+    ],
+    [
+     "squeeze",
+     1.8,
+     2.4
+    ],
+    [
+     "the",
+     2.4,
+     2.49
+    ],
+    [
+     "sides",
+     2.49,
+     2.94
+    ],
+    [
+     "of",
+     2.94,
+     3.04
+    ],
+    [
+     "the",
+     3.04,
+     3.11
+    ],
+    [
+     "rim,",
+     3.11,
+     3.58
+    ],
+    [
+     "and",
+     3.58,
+     3.74
+    ],
+    [
+     "the",
+     3.74,
+     3.8
+    ],
+    [
+     "wheel",
+     3.8,
+     4.19
+    ],
+    [
+     "stops.",
+     4.19,
+     4.9
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "pads",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Squeeze your hands, like brakes. Squeeze, and stop!",
+   "t0": 67.5,
+   "t1": 73.4375,
+   "v0": 67.55637500000002,
+   "dur": 3.568583333333333,
+   "words": [
+    [
+     "Squeeze",
+     0.01,
+     0.42
+    ],
+    [
+     "your",
+     0.42,
+     0.57
+    ],
+    [
+     "hands,",
+     0.57,
+     1.1
+    ],
+    [
+     "like",
+     1.1,
+     1.29
+    ],
+    [
+     "brakes.",
+     1.29,
+     1.85
+    ],
+    [
+     "Squeeze,",
+     2.19,
+     2.81
+    ],
+    [
+     "and",
+     2.81,
+     2.93
+    ],
+    [
+     "stop!",
+     2.93,
+     3.569
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "squeeze copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What do we wear on our heads when we ride a bike? A helmet, or a party hat?",
+   "t0": 73.4375,
+   "t1": 82.5,
+   "v0": 73.66495833333336,
+   "dur": 5.317041666666666,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.24
+    ],
+    [
+     "we",
+     0.24,
+     0.35
+    ],
+    [
+     "wear",
+     0.35,
+     0.61
+    ],
+    [
+     "on",
+     0.61,
+     0.74
+    ],
+    [
+     "our",
+     0.74,
+     0.87
+    ],
+    [
+     "heads",
+     0.87,
+     1.36
+    ],
+    [
+     "when",
+     1.36,
+     1.51
+    ],
+    [
+     "we",
+     1.51,
+     1.62
+    ],
+    [
+     "ride",
+     1.62,
+     1.96
+    ],
+    [
+     "a",
+     1.96,
+     2.01
+    ],
+    [
+     "bike?",
+     2.01,
+     2.6
+    ],
+    [
+     "A",
+     3.07,
+     3.13
+    ],
+    [
+     "helmet,",
+     3.13,
+     4.01
+    ],
+    [
+     "or",
+     4.01,
+     4.22
+    ],
+    [
+     "a",
+     4.22,
+     4.26
+    ],
+    [
+     "party",
+     4.26,
+     4.83
+    ],
+    [
+     "hat?",
+     4.83,
+     5.317
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "A helmet! Wearing a helmet makes riding much safer.",
+   "t0": 82.5,
+   "t1": 86.5625,
+   "v0": 82.72200000000004,
+   "dur": 3.3920416666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "helmet!",
+     0.06,
+     0.83
+    ],
+    [
+     "Wearing",
+     0.83,
+     1.29
+    ],
+    [
+     "a",
+     1.29,
+     1.32
+    ],
+    [
+     "helmet",
+     1.32,
+     1.79
+    ],
+    [
+     "makes",
+     1.79,
+     2.09
+    ],
+    [
+     "riding",
+     2.09,
+     2.57
+    ],
+    [
+     "much",
+     2.57,
+     2.81
+    ],
+    [
+     "safer.",
+     2.81,
+     3.39
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "helmet",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Handlebars steer, brakes stop, and tires hold air. How did bikes begin?",
+   "t0": 86.5625,
+   "t1": 92.57591666666671,
+   "v0": 86.65404166666671,
+   "dur": 5.501875,
+   "words": [
+    [
+     "Handlebars",
+     0.0,
+     0.73
+    ],
+    [
+     "steer,",
+     0.73,
+     1.2
+    ],
+    [
+     "brakes",
+     1.2,
+     1.68
+    ],
+    [
+     "stop,",
+     1.68,
+     2.12
+    ],
+    [
+     "and",
+     2.12,
+     2.27
+    ],
+    [
+     "tires",
+     2.27,
+     2.81
+    ],
+    [
+     "hold",
+     2.81,
+     3.2
+    ],
+    [
+     "air.",
+     3.2,
+     3.66
+    ],
+    [
+     "How",
+     4.17,
+     4.36
+    ],
+    [
+     "did",
+     4.36,
+     4.6
+    ],
+    [
+     "bikes",
+     4.6,
+     4.99
+    ],
+    [
+     "begin?",
+     4.99,
+     5.5
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

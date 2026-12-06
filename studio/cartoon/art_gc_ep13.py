@@ -211,7 +211,7 @@ def gears(pid):
 def hill(pid):
     """A green hill about 1500 wide rising from left to right (its slope: y = 260 at x -700 up to y -60 at x 760), and a small bicycle on it (-ride: the
     bike group, starts at the bottom; move it x +500, y -110 to ride up the slope); the bike's wheels -bk-wr / -bk-wf and crank -bk-crank turn."""
-    slope = (f'<path d="M-760 300 L-700 260 L760 -60 L800 -60 L800 420 L-760 420Z" fill="#74c06f" stroke="{NAVY}" stroke-width="8" stroke-linejoin="round"/>'
+    slope = (f'<path d="M-1400 300 L-700 260 L760 -60 L1500 -60 L1500 1400 L-1400 1400Z" fill="#74c06f"/><path d="M-1400 300 L-700 260 L760 -60 L1500 -60" stroke="{NAVY}" stroke-width="8" fill="none" stroke-linejoin="round"/>'
              f'<path d="M-700 260 L760 -60" stroke="{PATH}" stroke-width="36"/><path d="M-700 260 L760 -60" stroke="#aab1bf" stroke-width="5"/>'
              + "".join(_flower(x, y, .6, c) for x, y, c in ((-400, 330, "#ff7aa2"), (100, 230, SUN), (520, 120, "#fff"))))
     b = bike(pid + "-bk", -12)

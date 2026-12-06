@@ -64,7 +64,7 @@ EP = {"id": "gc_ep13", "nest": True, "beat": True, "voice": "am_michael", "speed
       "description": ("How does a bicycle move? Gizmo the robot rolls on a base, so he finds out how a bike goes: you push the pedals with your "
                       "feet, the pedals turn a big gear, and the chain turns the back wheel, so the bike moves forward. A gentle science lesson "
                       "for ages 4-8 with questions to answer, things to try and a quiz at the end.\n"
-                      "Kids learn the parts of a wheel, that bike tyres are filled with air, that the handlebars steer the front wheel, that "
+                      "Kids learn the parts of a wheel, that bike tires are filled with air, that the handlebars steer the front wheel, that "
                       "brake pads squeeze the rim to stop, that a helmet makes riding safer, that the first two-wheeled machine of 1817 had no "
                       "pedals, and that gears make riding over hills much easier.\n\n"
                       + BOILER + "\n\n" + SRC),
@@ -193,11 +193,11 @@ SHOTS = [
       fx=[WAVE("w:bicycle", 2), ON("w:two", "#{p}bk-rwg", ""), ON("w:two", "#{p}bk-fwg", "both wheels light up"), HOP("w:close!")], words=[("w:two", "TWO!", .5, .2, 1.1, "sun", (.5, .36), .9)]),
     S("paper_gz", WHEEL, "It has a hub in the middle, thin spokes, a metal rim, and a rubber tire.", part=2, tag="wheel parts", pcam=WHEELP, cam2=W(WHEEL, .92), pcam2=W(WHEELP, .94), props=[b_wheel()],
       fx=[ON("w:hub", "#{p}wh-hubg", "the hub lights up"), ON("w:spokes,", "#{p}wh-spg", "the spokes light up"), ON("w:rim,", "#{p}wh-rimg", "the rim lights up"), ON("w:tire.", "#{p}wh-tg", "the tyre lights up")],
-      words=[("w:hub", "HUB!", .2, .14, 1.0, "sun", (.5, .34), .85)]),
+      words=[("w:hub", "HUB!", .85, .16, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", QBIG, "What is inside a bike tire? Air, or water?", part=2, q=True, tag="question 5", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_bike()],
       fx=[SETON("#{p}bk-tg"), ("signs", "w:Air,", ["AIR", "WATER"], 0, "wait:2.0")]),
     S("paper_gz", WHEEL, "Air! Bike tires are filled with air.", part=2, tag="air", pcam=WHEELP, cam2=W(WHEEL, .92), pcam2=W(WHEELP, .94), props=[b_wheel()],
-      fx=[SETON("#{p}wh-tg"), ON("w:filled", "#{p}wh-air", "dots of air in the tyre"), PULSE("w:air.", "#{p}wh-air", 2, 1.03)], words=[("w:Air!", "AIR!", .2, .14, 1.1, "sun", (.5, .34), .9)]),
+      fx=[SETON("#{p}wh-tg"), ON("w:filled", "#{p}wh-air", "dots of air in the tyre"), PULSE("w:air.", "#{p}wh-air", 2, 1.03)], words=[("w:Air!", "AIR!", .85, .16, 1.1, "sun", (.5, .34), .9)]),
     S("paper_gz", BARS, "Now, how do we steer? We hold the handlebars.", part=2, trans="iris", tag="handlebars", pcam=BARSP, cam2=W(BARS, .92), pcam2=W(BARSP, .94), props=[b_bars()],
       fx=[ON("w:handlebars.", "#{p}hb-hg", "the handlebars light up"), PULSE("w:hold", "#{p}hb-hg", 2, 1.02)], words=[("w:steer?", "STEER?", .8, .14, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", QBIG, "When you turn the handlebars, which wheel turns? The front wheel, or the back wheel?", part=2, q=True, tag="question 6", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_bike()],
@@ -213,7 +213,7 @@ SHOTS = [
       fx=[SETON("#{p}bk-lg"), ("signs", "w:rim,", ["RIM", "SEAT"], 0, "wait:2.0")]),
     S("paper_gz", WHEEL, "The rim! Brake pads squeeze the sides of the rim, and the wheel stops.", part=2, tag="pads", pcam=WHEELP, cam2=W(WHEEL, .92), pcam2=W(WHEELP, .94), props=[b_wheel()],
       fx=[SPIN(0.2, "#{p}wh-wf", 1.2, 4.6, 0, 0, "power2.out", "the wheel turns, slows down and stops"), ON("w:pads", "#{p}wh-bpg", "the brake pads light up"),
-          ON("w:rim,", "#{p}wh-rimg", "")] + SQUEEZE("w:squeeze", "wh")[1:], words=[("w:rim!", "RIM!", .2, .14, 1.1, "sun", (.5, .34), .9)]),
+          ON("w:rim,", "#{p}wh-rimg", "")] + SQUEEZE("w:squeeze", "wh")[1:], words=[("w:rim!", "RIM!", .85, .16, 1.1, "sun", (.5, .34), .9)]),
     S("glab", (GX, 640, 1400), "Squeeze your hands, like brakes. Squeeze, and stop!", part=2, q=True, tag="squeeze copy", pause=2.0, pcam=GP("glab"),
       fx=[CURL("w:Squeeze:2", 1.0), HOP("w:stop!")], words=[("w:Squeeze:1", "SQUEEZE!", .22, .3, 1.0, "sun", (.5, .36), .8)]),
     S("paper_gz", QBIG, "What do we wear on our heads when we ride a bike? A helmet, or a party hat?", part=2, q=True, tag="question 8", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
@@ -319,15 +319,15 @@ def _on(fn, *parts):
     return f
 THUMBS = {
     "gc_ep13": {"place": "gtrack", "cam": (960, 560, 1150), "actors": [],
-                "props": [(_on(A.bike, "pg", "cg"), 820, 560, .82)],
-                "words": [("PEDAL POWER!", 1380, 260, 140, "sun")]},
+                "props": [(_on(A.bike, "pg", "cg"), 900, 600, .74)],
+                "words": [("PEDAL POWER!", 960, 150, 150, "sun")]},
     "gc_ep13_short1": {"place": "paper_gz", "cam": (960, 640, 1300), "actors": [],
                        "props": [(_on(A.bike, "cg"), 1000, 560, 1.3)],
                        "words": [("PULL!", 540, 1620, 220, "sun")]},
     "gc_ep13_short2": {"place": "paper_gz", "cam": (960, 640, 1300), "actors": [],
-                       "props": [(_on(A.bike, "lg", "bpg"), 760, 800, 1.2)],
+                       "props": [(_on(A.bike, "lg", "bpg"), 700, 820, 1.25)],
                        "words": [("SQUEEZE!", 540, 1620, 190, "sun")]},
     "gc_ep13_short3": {"place": "paper_gz", "cam": (960, 640, 1300), "actors": [],
-                       "props": [(_on(A.draisine, "mid"), 960, 600, .62)],
+                       "props": [(_on(A.draisine, "mid"), 960, 700, .68)],
                        "words": [("1817!", 540, 1620, 220, "sun")]},
 }

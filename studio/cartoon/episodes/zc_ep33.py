@@ -210,7 +210,7 @@ SHOTS = [
     S("meadow", MH, "Warm! Great job, friends!", part=1, tag="great job 1", pcam=MHP, cam2=W(MH, 1.08), pcam2=W(MHP, 1.06),
       fx=[("face", 0.02, "clover", "happy"), BOUNCE("w:Great", .8), FLUFF("w:Warm!", n=1)], words=[("w:Great", "GREAT!", .5, .16, 1.2, "sun", (.5, .31), 1.0)]),
     # ---------------------------------------------------------------- PART 2: the rain (lanolin, raindrops roll off, a little bit waterproof)
-    S("rainmeadow", W(RN, .94), "Woolly secret number two! Plip, plop. Here comes the rain.", part=2, q=True, tag="secret 2", pcam=W(RNP, .96), cam2=W(RN, 1.02), pcam2=W(RNP, 1.02),
+    S("rainmeadow", W(RN, .94), "Woolly secret number two! Plip, plop. Here comes the rain.", part=2, q=True, tag="secret 2", pcam=(750, RNP[1] - 60, round(RNP[2] * 1.16)), cam2=W(RN, 1.02), pcam2=(780, RNP[1] - 60, round(RNP[2] * 1.2)),
       move={"clover": (660, 945, .52)}, props=[DRP("rainmeadow", 0, .55, "da", True)],
       fx=[STEP("w:secret", 160, 1.4), BOUNCE("w:secret", 1.4), LOOKUP("w:Plip,", d=1.2), SHOW("w:rain.", "#{p}da_w", "raindrops land on her wool")],
       words=[("w:two!", "2", .78, .2, 1.4, "sun", (.75, .3), 1.2), ("w:Plip,", "PLIP!", .5, .15, 1.0, "sun", (.5, .34), .9)]),
@@ -242,7 +242,7 @@ SHOTS = [
       move={"clover": (620, 945, .52)}, props=[DRP("rainmeadow", 0, .55, "dd", x=560)],
       fx=[ROLL("w:waterproof.", "#{p}dd-a", -60, 220), ROLL("w:little", "#{p}dd-b", -30, 230), ROLL("w:waterproof.", "#{p}dd-c", 60, 220), STEP("w:trot!", 280, 1.4), BOUNCE("w:trot!", 1.4), ("face", "w:Look", "clover", "happy")],
       words=[("w:waterproof.", "WATERPROOF!", .5, .14, .9, "sun", (.5, .34), .8)]),
-    S("puddlefield", PF, "The rain stops, and look, a rainbow! Clover's wool kept her cozy.", part=2, tag="rainbow", pcam=PFP, cam2=W(PF, 1.1), pcam2=W(PFP, 1.06),
+    S("puddlefield", PF, "The rain stops, and look, a rainbow! Clover's wool kept her cozy.", part=2, tag="rainbow", pcam=(640, PFP[1] - 60, round(PFP[2] * 1.16)), cam2=W(PF, 1.1), pcam2=(660, PFP[1] - 60, round(PFP[2] * 1.2)),
       move={"clover": (520, 945, .52)}, fx=[STEP("w:stops,", 200, 1.2), LOOKUP("w:rainbow!", d=1.0), FLUFF("w:cozy.", n=1), ("face", "w:wool", "clover", "happy")],
       words=[("w:rainbow!", "RAINBOW!", .5, .14, 1.0, "sun", (.5, .34), .9)]),
     S("zoo", say="Make a roof over your head with your hands. Keep the rain out!", part=2, q=True, tag="hand roof", pause=2.8,

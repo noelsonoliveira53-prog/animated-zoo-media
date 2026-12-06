@@ -616,6 +616,7 @@ def mix_parts(film, total, ep):
         env = np.convolve(env, np.ones(3600) / 3600, mode="same")
         mu = music(total + .5); fade = np.minimum(1, np.minimum(np.arange(len(mu)) / SR / 1.0, (len(mu) - np.arange(len(mu))) / SR / 2.0)); m = min(n, len(mu))
         bed[:m] += mu[:m] * env[:m] * fade[:m] * ep.get("music", 0.5)
+    scores = []
     for i, s in enumerate(film.shots):      # a score played on recorded instruments across several shots (score_intro.py); the lesson bed steps aside, the score dips under the voice
         if not s.get("score"): continue
         import importlib
@@ -627,7 +628,8 @@ def mix_parts(film, total, ep):
         if closes: hold[a1:] = 0
         hold[max(0, a0 - fi):a0] = np.linspace(1, 0, a0 - max(0, a0 - fi))
         if not closes: hold[a1:min(n, a1 + fi)] = np.linspace(0, 1, min(n, a1 + fi) - a1)      # Nov 21 2026: this ramp also ran when the score closes the film and let the bed swell back for 0.3 s under the last chord (gc_ep01: an F of the bed against the final C chord at 338.7 s)
-        bed *= hold; m = min(len(sc), n - a0); bed[a0:a0 + m] += sc[:m] * duck[a0:a0 + m] * s.get("score_gain", 1.0)
+        bed *= hold; m = min(len(sc), n - a0); scores.append((a0, sc[:m] * duck[a0:a0 + m] * s.get("score_gain", 1.0)))
+    for a0, x in scores: bed[a0:a0 + len(x)] += x      # Dec 6 2026 (za_ep35): every score is added AFTER all the holds; before, the main intro's hold (and its 0.3 s ramp) also wiped the end of a score right before it (a hole in the sound at 14.4 s). Same result when the scores' hold ranges do not touch (every older episode)
     for t, name in film.snd:
         x = sfx(name) * (0.5 if name in ("pop", "tick") else 0.7); a0 = int(max(0, t) * SR); bed[a0:a0 + len(x)] += x[:n - a0]
     return voice, bed

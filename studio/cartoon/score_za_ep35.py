@@ -40,6 +40,8 @@ def score(shots):
     start = max(0.0, shots[0]["t0"]); end = shots[-1]["t1"]
     n = compose(end - start - .2)
     a = sf2render.render(n, end - start + 1.0, 24000)
-    k = int(24000 * .35); fade = np.ones(len(a), np.float32); e = int(24000 * (end - start))      # out by the shot's end: the intro's own score starts there
-    fade[max(0, e - k):e] = np.linspace(1, 0, min(k, e)); fade[e:] = 0
+    # the last C chord rings 0.45 s into the intro's first shot and fades there (render 1/2: a fade to nothing by the shot's end left a 0.3 s hole
+    # in the sound at 14.4 s before the intro's music entered); the intro's own score starts on a C harp chord, so the two overlap in C
+    k = int(24000 * .5); fade = np.ones(len(a), np.float32); e = int(24000 * (end - start - .05))
+    fade[e:e + k] = np.linspace(1, 0, len(fade[e:e + k])); fade[e + k:] = 0
     return a * fade, start, end

@@ -5475,13 +5475,42 @@
   "date": "2026-12-09",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Why Do Sheep Have Woolly Coats?",
   "series": "Animal Facts with Milo",
-  "note": "Claimed Dec 6 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfV5keQpMqM2WUx6QkY): Farm week, why sheep have woolly coats. in_production."
+  "note": "Claimed and built Dec 6 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfV5keQpMqM2WUx6QkY): Farm week, why sheep have woolly coats (warm: curly wool and tiny pockets of air; the rain: lanolin; growing: shearing once a year, yarn). Facts read at the source that day (American Wool Council, Britannica Kids, UMass Extension, Wonderopolis, British Wool, Harvard SITN; quotes in the episode docstring). Plan check passing; listen.py --episode: no click, one CLASH line (the bed's known E over F at 287.4 s), none inside a tune shot (measures, does not hear); stills of every shot in 16:9 and 9:16; frames of the finished files looked at (every answer reveal); 4K, pace, watermark and corner sheets, bookends (lesson), listen.py on the files; thumbnails looked at; review.py PASS. New art the owner has not seen: the snowy meadow and the rainy meadow (the meadow recoloured), the wool-fibre, lanolin and growing-wool boards, raindrops, snowflakes, a jam jar. Run note docs/cartoon/runs/zc_ep33.md.",
+  "description": "Why do sheep have woolly coats? Find Clover the lamb's three woolly secrets with Milo the bluebird! A gentle farm animal lesson for ages 2-6 with questions to answer, air pockets and raindrops to count, moves to copy and a quiz at the end.\nKids learn that wool keeps a sheep warm in winter, like a cozy coat, because each wool hair is wavy and curly and the curls hold lots of tiny pockets of air; that sheep make an oily wax called lanolin that helps keep the rain out of their wool; and that a sheep's wool keeps on growing, so once a year, most often in spring, sheep get a wool haircut called shearing, just like a haircut, and the wool is spun into yarn for warm sweaters and blankets.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nAmerican Wool Council (questions about wool); Britannica Kids (wool); UMass Amherst Extension (Sheep Shearing); Wonderopolis (Do Sheep Shrink When It Rains?); British Wool (How wool keeps us warm); Harvard SITN (Why don't sheep shrink in the rain?).\n\n#TheAnimatedZoo #Sheep #Wool #AnimalFacts #KidsLearning",
+  "tags": [
+   "why do sheep have wool",
+   "sheep wool for kids",
+   "woolly coat",
+   "lanolin",
+   "sheep facts for kids",
+   "farm animals for kids",
+   "where does wool come from",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep33.jpg",
+  "thumb_text": "SO COZY!",
+  "seconds": 374.6,
+  "hashtags_topic": [
+   "#Sheep",
+   "#Wool"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Sheep",
+   "#Wool",
+   "#AnimalFacts",
+   "#KidsLearning"
+  ]
  },
  {
   "file": "cartoon/za_ep36.mp4",

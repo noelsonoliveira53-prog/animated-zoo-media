@@ -66,8 +66,8 @@ EP = {"id": "zc_ep33", "nest": True, "beat": True, "voice": "af_heart", "speed":
                       "for ages 2-6 with questions to answer, air pockets and raindrops to count, moves to copy and a quiz at the end.\n"
                       "Kids learn that wool keeps a sheep warm in winter, like a cozy coat, because each wool hair is wavy and curly and the curls "
                       "hold lots of tiny pockets of air; that sheep make an oily wax called lanolin that helps keep the rain out of their wool; and "
-                      "that a sheep's wool keeps on growing, so once a year, most often in spring, sheep get a wool haircut called shearing that does "
-                      "not hurt, and the wool is spun into yarn for warm sweaters and blankets.\n\n"
+                      "that a sheep's wool keeps on growing, so once a year, most often in spring, sheep get a wool haircut called shearing, just like "
+                      "a haircut, and the wool is spun into yarn for warm sweaters and blankets.\n\n"
                       "The Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. "
                       "Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\n"
                       "WHERE THE FACTS COME FROM\nAmerican Wool Council (questions about wool); Britannica Kids (wool); UMass Amherst Extension "
@@ -163,7 +163,7 @@ SHOTS = [
       move={"clover": (420, 945, .52)}, fx=[("walk", "w:Clover:1", "clover", 220, 1.4), ("face", 0.05, "clover", "happy"), ("nod", "w:Hello,", "clover"), FLUFF("w:soft,", n=1)],
       words=[("w:Hello,", "HELLO!", .5, .2, 1.0, "pill", (.5, .33), .9)]),
     # ---------------------------------------------------------------- PART 1: warm (wool keeps her warm; curly hairs; tiny pockets of air)
-    S("snowmeadow", W(SN, .92), "Woolly secret number one! Look, it is snowing on the farm.", part=1, q=True, tag="secret 1", pcam=W(SNP, .94), cam2=W(SN, 1.0), pcam2=W(SNP, 1.02),
+    S("snowmeadow", W(SN, .92), "Woolly secret number one! Look, it is snowing on the farm.", part=1, q=True, tag="secret 1", pcam=(690, SNP[1] - 60, round(SNP[2] * 1.16)), cam2=W(SN, 1.0), pcam2=(720, SNP[1] - 60, round(SNP[2] * 1.2)),
       move={"clover": (600, 945, .52)}, props=[FLK(560, 420, 1.0)], fx=[STEP("w:secret", 160, 1.4), BOUNCE("w:secret", 1.4), DRIFT(0.2, "#{p}fk_w", 80, 200, 5.0), LOOKUP("w:snowing", d=1.0)],
       words=[("w:one!", "1", .78, .2, 1.4, "sun", (.75, .3), 1.2), ("w:snowing", "SNOW!", .5, .15, 1.0, "sun", (.5, .34), .9)]),
     S("snowmeadow", SNQ, "Hmm. In the snow, does Clover's woolly coat keep her warm, or cold?", part=1, q=True, tag="question 1a", pause=3.2, pcam=SNQP, cam2=Q20(SNQ), pcam2=Q20(SNQP),
@@ -176,7 +176,7 @@ SHOTS = [
       props=[FLK(1280, 380, 1.1, "fk2")], fx=[DRIFT(0.1, "#{p}fk2_w", -60, 260, 5.0), ("face", "w:snug", "clover", "happy"), BOUNCE("w:cozy", 1.0), CHEW("w:wool.")],
       words=[("w:cozy", "COZY!", .5, .16, 1.0, "sun", (.5, .34), .9)]),
     S("paper", BRDQ, "Hmm. Let's look very close at her wool. Is each little hair straight, or curly?", part=1, q=True, tag="question 1b", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ), pcam2=Q20(BRDQP),
-      props=[FIB(1250, 660, 1.25, p=(960, 1110, .9)), prop("st", A.straight, 620, 680, 1.2, p=(960, 720, .85))],
+      props=[FIB(1250, 660, 1.25, p=(1210, 800, .8)), prop("st", A.straight, 620, 680, 1.2, p=(650, 800, .75))],
       fx=[PULSE("w:straight,", "#{p}st", 1.08), PULSE("w:curly?", "#{p}fb", 1.08), ("signs", "w:straight,", ["STRAIGHT", "CURLY"], 1, "wait:2.0"),
           ("to", "end", "#{p}st_w", {"x": "-=80", "duration": 2.4, "ease": "sine.inOut"}, "the straight card slides aside"),
           ("to", "end", "#{p}fb_w", {"x": "+=60", "duration": 2.4, "ease": "sine.inOut"}, "the wool card slides aside")]),
@@ -187,7 +187,7 @@ SHOTS = [
       fx=[("hop", "w:Make", "milo"), ("hop", "w:curl,:2", "milo"), ("hop", "wait:1.2", "milo")],
       words=[("w:Curl,", "CURL!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo", 940)),
     S("paper", BRDQ, "Hmm. What is hiding in between the curls? Tiny pockets of air, or jam?", part=1, q=True, tag="question 1c", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ), pcam2=Q20(BRDQP),
-      props=[FIB(760, 660, 1.3, p=(960, 820, 1.0)), prop("jj", A.jamjar, 1400, 760, .9, p=(960, 1240, .6))],
+      props=[FIB(760, 660, 1.3, p=(850, 780, 1.0)), prop("jj", A.jamjar, 1400, 760, .9, p=(1330, 880, .6))],
       fx=[("signs", "w:air,", ["AIR", "JAM"], 0, "wait:2.0"), ("to", 0.1, "#{p}fb_w", {"x": "+=60", "duration": 8.0, "ease": "none"}, "the wool card drifts"),
           ("to", "end", "#{p}jj_w", {"x": "+=160", "opacity": .3, "duration": 2.4, "ease": "sine.inOut"}, "the jam slides away")]),
     S("paper", BRD, "Air! The curly wool holds lots of tiny pockets of air, and the air keeps the warm in.", part=1, tag="board: air pockets", pcam=BRDP, cam2=W(BRD, 1.04),
@@ -222,7 +222,7 @@ SHOTS = [
                                                 ("face", "w:coat.", "clover", "happy")],
       words=[("w:roll", "ROLL OFF!", .78, .16, .9, "sun", (.5, .34), .8)]),
     S("paper_blue", BRDQ, "Hmm. Sheep make something special that covers their wool. Is it oily wax, or jam?", part=2, q=True, tag="question 2b", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ), pcam2=Q20(BRDQP),
-      props=[LAN(760, 660, 1.3, p=(960, 820, 1.0)), prop("jj", A.jamjar, 1400, 760, .9, p=(960, 1240, .6))],
+      props=[LAN(760, 660, 1.3, p=(850, 780, 1.0)), prop("jj", A.jamjar, 1400, 760, .9, p=(1330, 880, .6))],
       fx=[PULSE("w:wax,", "#{p}ln", 1.08), ("signs", "w:wax,", ["WAX", "JAM"], 0, "wait:2.0"), ("to", 0.1, "#{p}ln_w", {"x": "+=60", "duration": 8.0, "ease": "none"}, "the wax card drifts"),
           ("to", "end", "#{p}jj_w", {"x": "+=160", "opacity": .3, "duration": 2.4, "ease": "sine.inOut"}, "the jam slides away")]),
     S("paper_blue", BRD, "Oily wax! It is called lanolin. Lanolin covers the wool, and helps keep the water out.", part=2, tag="board: lanolin", pcam=BRDP, cam2=W(BRD, 1.04),
@@ -238,7 +238,7 @@ SHOTS = [
     S("zoo_eve", say="Wiggle your fingers, like falling rain. Plip, plop, plip!", part=2, q=True, tag="rain fingers", pause=2.8,
       fx=[("hop", "w:Wiggle", "milo"), ("hop", "w:plop,", "milo"), ("hop", "wait:1.2", "milo")],
       words=[("w:Plip,", "PLIP PLOP!", .78, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
-    S("rainmeadow", RN, "With her lanolin, Clover is a little bit waterproof. Look at her trot!", part=2, tag="a little waterproof", pcam=RNP, cam2=W(RN, 1.1), pcam2=W(RNP, 1.06),
+    S("rainmeadow", RN, "With her lanolin, Clover is a little bit waterproof. Look at her trot!", part=2, tag="a little waterproof", pcam=(760, RNP[1] - 60, round(RNP[2] * 1.18)), cam2=W(RN, 1.1), pcam2=(800, RNP[1] - 60, round(RNP[2] * 1.24)),
       move={"clover": (620, 945, .52)}, props=[DRP("rainmeadow", 0, .55, "dd", x=560)],
       fx=[ROLL("w:waterproof.", "#{p}dd-a", -60, 220), ROLL("w:little", "#{p}dd-b", -30, 230), ROLL("w:waterproof.", "#{p}dd-c", 60, 220), STEP("w:trot!", 280, 1.4), BOUNCE("w:trot!", 1.4), ("face", "w:Look", "clover", "happy")],
       words=[("w:waterproof.", "WATERPROOF!", .5, .14, .9, "sun", (.5, .34), .8)]),
@@ -252,7 +252,7 @@ SHOTS = [
       props=[DRP("rainmeadow", 0, .7, "de")], fx=[ROLL("w:Lanolin", "#{p}de-a", -80, 240), ROLL("w:keep", "#{p}de-b", -30, 250), ROLL("w:out!", "#{p}de-c", 50, 240), BOB("w:Say", n=2)],
       words=[("w:Say", "SAY IT!", .5, .14, 1.1, "sun", (.5, .32), .9)]),
     S("paper_blue", BRDQ, "Quick check! What helps keep the rain out of her wool? Lanolin, or a cookie?", part=2, q=True, tag="question 2d", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ), pcam2=Q20(BRDQP),
-      props=[LAN(760, 660, 1.3, p=(960, 820, 1.0)), prop("ck", A20.cookie, 1400, 700, 1.0, p=(960, 1250, .7))],
+      props=[LAN(760, 660, 1.3, p=(850, 780, 1.0)), prop("ck", A20.cookie, 1400, 700, 1.0, p=(1330, 800, .7))],
       fx=[("signs", "w:Lanolin,", ["LANOLIN", "COOKIE"], 0, "wait:2.0"), ("to", 0.1, "#{p}ln_w", {"x": "+=60", "duration": 8.0, "ease": "none"}, "the wax card drifts"),
           ROLL("w:Lanolin,", "#{p}ln-drop", 230, 120, 1.0), ("to", "end", "#{p}ck_w", {"x": "+=160", "opacity": .3, "duration": 2.4, "ease": "sine.inOut"}, "the cookie slides away")]),
     S("puddlefield", W(PF, .9), "Lanolin! Super job, friends!", part=2, tag="super 2", pcam=W(PFP, .94), cam2=W(PF, .98),
@@ -292,7 +292,7 @@ SHOTS = [
     S("meadow", W(MH, 1.06), "Say it with me. A sheep's wool keeps on growing!", part=3, q=True, tag="say it: growing", pcam=W(MHP, 1.04), cam2=W(MH, 1.16), pcam2=W(MHP, 1.12),
       fx=[FLUFF("w:Say", n=1), FLUFF("w:growing!", n=1), BOB("w:wool", n=2)], words=[("w:Say", "SAY IT!", .5, .16, 1.1, "sun", (.5, .32), .9)]),
     S("paper_pink", BRDQ, "Quick check! What can wool become? A sweater, or a sandwich?", part=3, q=True, tag="question 3d", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ), pcam2=Q20(BRDQP),
-      props=[prop("sq", A18.sweater, 640, 640, 1.0, p=(960, 820, .8)), prop("sd", A18.sandwich, 1320, 680, 1.1, p=(960, 1160, .9))],
+      props=[prop("sq", A18.sweater, 640, 640, 1.0, p=(960, 700, .8)), prop("sd", A18.sandwich, 1320, 680, 1.1, p=(960, 990, .75))],
       fx=[("to", 0.1, "#{p}sq_w", {"x": "+=80", "duration": 8.0, "ease": "none"}, "the sweater drifts"), ("signs", "w:sweater,", ["SWEATER", "SANDWICH"], 0, "wait:2.0"),
           ("to", "end", "#{p}sd_w", {"x": "+=160", "opacity": .3, "duration": 2.4, "ease": "sine.inOut"}, "the sandwich slides away")]),
     S("paper_pink", W(BRD, .96), "A sweater! You remembered, friends!", part=3, tag="you remembered", pcam=BRDP, cam2=W(BRD, 1.02),
@@ -356,8 +356,8 @@ SHORTS = [
 THUMBS = {
     "zc_ep33": {"place": "snowmeadow", "cam": C("snowmeadow", "clover", "body", 560, 40, -40), "actors": [("lamb", 760, 945, .52, False, "")], "props": [(A.flakes, 560, 640, .7)],
                 "words": [("SO COZY!", 960, 200, 130, "sun")]},
-    "zc_ep33_short1": {"place": "paper", "cam": (960, 660, 1000), "props": [(A.fibers, 960, 620, 1.2)], "words": [("COZY CURLS!", 540, 1640, 170, "sun")]},
-    "zc_ep33_short2": {"place": "rainmeadow", "cam": C("rainmeadow", "clover", "body", 640, 40, -30), "actors": [("lamb", 820, 945, .52, False, "")], "props": [(A.drops, 810, 680, .8)],
+    "zc_ep33_short1": {"place": "paper", "cam": (960, 660, 1000), "props": [(A.fibers, 960, 640, 1.0)], "words": [("COZY CURLS!", 540, 1640, 170, "sun")]},
+    "zc_ep33_short2": {"place": "rainmeadow", "cam": C("rainmeadow", "clover", "body", 780, 40, -10), "actors": [("lamb", 820, 945, .52, False, "")], "props": [(A.drops, 770, 690, .75)],
                        "words": [("DRIP DROP!", 540, 1640, 190, "sun")]},
-    "zc_ep33_short3": {"place": "paper", "cam": (960, 700, 1000), "props": [(A.woolgrow, 960, 860, 1.6)], "words": [("BIGGER!", 540, 1640, 210, "sun")]},
+    "zc_ep33_short3": {"place": "paper", "cam": (960, 700, 1000), "props": [(A.woolgrow, 905, 860, 1.05)], "words": [("BIGGER!", 540, 1640, 210, "sun")]},
 }

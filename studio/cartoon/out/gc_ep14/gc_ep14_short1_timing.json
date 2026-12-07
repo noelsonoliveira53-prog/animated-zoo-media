@@ -1,0 +1,1783 @@
+{
+ "id": "gc_ep14_short1",
+ "total": 89.70470833333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.7,
+  "shots": 15,
+  "visual_changes": 81,
+  "mean_gap": 1.11,
+  "longest_gap": 3.86,
+  "longest_gap_at": 39.9,
+  "over_6s": [],
+  "places": [
+   "gyard",
+   "gnight",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 14.7,
+  "first_words_at": 0.42,
+  "shot_mean": 5.98,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "189/189",
+  "sync": {
+   "pauses_checked": 11,
+   "onset_err_mean_ms": 23.6,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: sun star"
+  ],
+  [
+   0.2,
+   "action",
+   "the Sun's glow pulses"
+  ],
+  [
+   0.2,
+   "action",
+   "the Sun's rays turn"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the picture board (blueprint) own light"
+  ],
+  [
+   3.95,
+   "action",
+   "the Sun's rays turn"
+  ],
+  [
+   5.18,
+   "action",
+   "the Sun's glow pulses"
+  ],
+  [
+   6.78,
+   "word",
+   "DAYTIME!"
+  ],
+  [
+   9.06,
+   "new place",
+   "the sunny yard question 1"
+  ],
+  [
+   9.36,
+   "action",
+   "the Sun's glow pulses"
+  ],
+  [
+   9.8,
+   "sign",
+   "PLANET"
+  ],
+  [
+   10.15,
+   "sign",
+   "STAR"
+  ],
+  [
+   11.85,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.52,
+   "thinking dot",
+   "2"
+  ],
+  [
+   13.19,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.68,
+   "answer",
+   "STAR"
+  ],
+  [
+   15.0,
+   "new place",
+   "the picture board (blueprint) star"
+  ],
+  [
+   15.16,
+   "action",
+   "the Sun's glow pulses"
+  ],
+  [
+   15.16,
+   "word",
+   "STAR!"
+  ],
+  [
+   15.2,
+   "action",
+   "the Sun's rays turn"
+  ],
+  [
+   18.12,
+   "new place",
+   "the sunny yard ball of gas"
+  ],
+  [
+   19.59,
+   "action",
+   "the Sun's glow pulses"
+  ],
+  [
+   19.59,
+   "word",
+   "GLOWING!"
+  ],
+  [
+   21.72,
+   "action",
+   "Gizmo turns away from the Sun"
+  ],
+  [
+   23.44,
+   "new place",
+   "the night hill question 2"
+  ],
+  [
+   23.74,
+   "action",
+   "the stars twinkle"
+  ],
+  [
+   26.63,
+   "sign",
+   "STARS"
+  ],
+  [
+   26.98,
+   "sign",
+   "BUBBLES"
+  ],
+  [
+   28.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   29.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   30.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   30.63,
+   "answer",
+   "STARS"
+  ],
+  [
+   31.88,
+   "new shot",
+   "the night hill stars"
+  ],
+  [
+   32.06,
+   "action",
+   "the stars twinkle"
+  ],
+  [
+   32.06,
+   "word",
+   "STARS!"
+  ],
+  [
+   34.28,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   37.19,
+   "new place",
+   "Gizmo's lab arm sun"
+  ],
+  [
+   37.35,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   39.89,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   39.89,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   39.89,
+   "word",
+   "SHINE!"
+  ],
+  [
+   43.75,
+   "new place",
+   "the picture board (blueprint) travels"
+  ],
+  [
+   44.39,
+   "action",
+   "a dot of sunlight travels from the Sun to the Earth"
+  ],
+  [
+   46.58,
+   "action",
+   "the Earth's side lights up"
+  ],
+  [
+   46.58,
+   "word",
+   "EARTH!"
+  ],
+  [
+   49.38,
+   "new shot",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   49.67,
+   "action",
+   "a dot of sunlight travels from the Sun to the Earth"
+  ],
+  [
+   53.03,
+   "sign",
+   "MINUTES"
+  ],
+  [
+   53.38,
+   "sign",
+   "DAYS"
+  ],
+  [
+   55.5,
+   "thinking dot",
+   "1"
+  ],
+  [
+   56.18,
+   "thinking dot",
+   "2"
+  ],
+  [
+   56.85,
+   "thinking dot",
+   "3"
+  ],
+  [
+   57.34,
+   "answer",
+   "MINUTES"
+  ],
+  [
+   58.44,
+   "new shot",
+   "the picture board (blueprint) 8 minutes"
+  ],
+  [
+   58.77,
+   "action",
+   "a little clock"
+  ],
+  [
+   58.77,
+   "action",
+   "the clock's hand goes round"
+  ],
+  [
+   59.32,
+   "word",
+   "8 MINUTES!"
+  ],
+  [
+   60.81,
+   "action",
+   "a dot of sunlight travels from the Sun to the Earth"
+  ],
+  [
+   64.06,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   64.56,
+   "action",
+   "sunbeams reach the flower"
+  ],
+  [
+   66.5,
+   "sign",
+   "PLANTS"
+  ],
+  [
+   66.85,
+   "sign",
+   "ROCKS"
+  ],
+  [
+   68.45,
+   "thinking dot",
+   "1"
+  ],
+  [
+   69.12,
+   "thinking dot",
+   "2"
+  ],
+  [
+   69.8,
+   "thinking dot",
+   "3"
+  ],
+  [
+   70.28,
+   "answer",
+   "PLANTS"
+  ],
+  [
+   71.56,
+   "new place",
+   "the sunny yard plants"
+  ],
+  [
+   71.7,
+   "action",
+   "sunbeams reach the leaves"
+  ],
+  [
+   71.7,
+   "word",
+   "PLANTS!"
+  ],
+  [
+   74.1,
+   "action",
+   "sparkles of food in the leaves"
+  ],
+  [
+   74.86,
+   "action",
+   "a part lights up"
+  ],
+  [
+   75.94,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   77.53,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.08,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.08,
+   "word",
+   "STAR!"
+  ],
+  [
+   79.34,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   80.63,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   81.56,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   83.71,
+   "action",
+   "a dot of sunlight travels from the Sun to the Earth"
+  ],
+  [
+   85.38,
+   "action",
+   "the clock's hand goes round"
+  ],
+  [
+   86.83,
+   "word",
+   "WHAT ELSE?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Is the Sun really a star? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.04575,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.19
+    ],
+    [
+     "the",
+     0.19,
+     0.29
+    ],
+    [
+     "Sun",
+     0.29,
+     0.73
+    ],
+    [
+     "really",
+     0.73,
+     1.07
+    ],
+    [
+     "a",
+     1.07,
+     1.13
+    ],
+    [
+     "star?",
+     1.13,
+     1.78
+    ],
+    [
+     "Let's",
+     2.07,
+     2.31
+    ],
+    [
+     "find",
+     2.31,
+     2.67
+    ],
+    [
+     "out!",
+     2.67,
+     3.046
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: sun star",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Some things make their own light. The light of daytime comes from the Sun!",
+   "t0": 3.75,
+   "t1": 9.0625,
+   "v0": 4.00575,
+   "dur": 4.67075,
+   "words": [
+    [
+     "Some",
+     0.01,
+     0.28
+    ],
+    [
+     "things",
+     0.28,
+     0.66
+    ],
+    [
+     "make",
+     0.66,
+     0.94
+    ],
+    [
+     "their",
+     0.94,
+     1.17
+    ],
+    [
+     "own",
+     1.17,
+     1.39
+    ],
+    [
+     "light.",
+     1.39,
+     1.8
+    ],
+    [
+     "The",
+     2.25,
+     2.33
+    ],
+    [
+     "light",
+     2.33,
+     2.67
+    ],
+    [
+     "of",
+     2.67,
+     2.77
+    ],
+    [
+     "daytime",
+     2.77,
+     3.53
+    ],
+    [
+     "comes",
+     3.53,
+     3.87
+    ],
+    [
+     "from",
+     3.87,
+     4.05
+    ],
+    [
+     "the",
+     4.05,
+     4.12
+    ],
+    [
+     "Sun!",
+     4.12,
+     4.67
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "own light",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Is the Sun a planet, or a star?",
+   "t0": 9.0625,
+   "t1": 15.0,
+   "v0": 9.2165,
+   "dur": 2.1437083333333335,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.23
+    ],
+    [
+     "Sun",
+     0.23,
+     0.52
+    ],
+    [
+     "a",
+     0.52,
+     0.58
+    ],
+    [
+     "planet,",
+     0.58,
+     1.15
+    ],
+    [
+     "or",
+     1.15,
+     1.39
+    ],
+    [
+     "a",
+     1.39,
+     1.42
+    ],
+    [
+     "star?",
+     1.42,
+     2.14
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A star! The Sun is our closest star.",
+   "t0": 15.0,
+   "t1": 18.125,
+   "v0": 15.100208333333333,
+   "dur": 2.687,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "star!",
+     0.06,
+     0.76
+    ],
+    [
+     "The",
+     0.76,
+     0.9
+    ],
+    [
+     "Sun",
+     0.9,
+     1.33
+    ],
+    [
+     "is",
+     1.33,
+     1.46
+    ],
+    [
+     "our",
+     1.46,
+     1.56
+    ],
+    [
+     "closest",
+     1.56,
+     2.14
+    ],
+    [
+     "star.",
+     2.14,
+     2.687
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "star",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "A star is a hot, glowing ball of gas. Never look right at the Sun!",
+   "t0": 18.125,
+   "t1": 23.4375,
+   "v0": 18.327208333333335,
+   "dur": 4.851166666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "star",
+     0.05,
+     0.61
+    ],
+    [
+     "is",
+     0.61,
+     0.74
+    ],
+    [
+     "a",
+     0.74,
+     0.78
+    ],
+    [
+     "hot,",
+     0.78,
+     1.26
+    ],
+    [
+     "glowing",
+     1.26,
+     1.86
+    ],
+    [
+     "ball",
+     1.86,
+     2.2
+    ],
+    [
+     "of",
+     2.2,
+     2.3
+    ],
+    [
+     "gas.",
+     2.3,
+     2.95
+    ],
+    [
+     "Never",
+     3.39,
+     3.69
+    ],
+    [
+     "look",
+     3.69,
+     3.92
+    ],
+    [
+     "right",
+     3.92,
+     4.15
+    ],
+    [
+     "at",
+     4.15,
+     4.24
+    ],
+    [
+     "the",
+     4.24,
+     4.33
+    ],
+    [
+     "Sun!",
+     4.33,
+     4.85
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "ball of gas",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "At night, what are the tiny lights in the sky? Stars, or bubbles?",
+   "t0": 23.4375,
+   "t1": 31.875,
+   "v0": 23.718375000000005,
+   "dur": 4.589708333333333,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.12
+    ],
+    [
+     "night,",
+     0.12,
+     0.38
+    ],
+    [
+     "what",
+     0.38,
+     0.57
+    ],
+    [
+     "are",
+     0.57,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.74
+    ],
+    [
+     "tiny",
+     0.74,
+     1.22
+    ],
+    [
+     "lights",
+     1.22,
+     1.59
+    ],
+    [
+     "in",
+     1.59,
+     1.71
+    ],
+    [
+     "the",
+     1.71,
+     1.78
+    ],
+    [
+     "sky?",
+     1.78,
+     2.43
+    ],
+    [
+     "Stars,",
+     2.91,
+     3.68
+    ],
+    [
+     "or",
+     3.68,
+     3.86
+    ],
+    [
+     "bubbles?",
+     3.86,
+     4.59
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Stars! Every star is a hot, glowing ball of gas, like our Sun.",
+   "t0": 31.875,
+   "t1": 37.1875,
+   "v0": 32.04808333333334,
+   "dur": 4.760833333333333,
+   "words": [
+    [
+     "Stars!",
+     0.01,
+     0.85
+    ],
+    [
+     "Every",
+     0.85,
+     1.09
+    ],
+    [
+     "star",
+     1.09,
+     1.58
+    ],
+    [
+     "is",
+     1.58,
+     1.71
+    ],
+    [
+     "a",
+     1.71,
+     1.75
+    ],
+    [
+     "hot,",
+     1.75,
+     2.23
+    ],
+    [
+     "glowing",
+     2.23,
+     2.87
+    ],
+    [
+     "ball",
+     2.87,
+     3.2
+    ],
+    [
+     "of",
+     3.2,
+     3.29
+    ],
+    [
+     "gas,",
+     3.29,
+     4.0
+    ],
+    [
+     "like",
+     4.0,
+     4.22
+    ],
+    [
+     "our",
+     4.22,
+     4.34
+    ],
+    [
+     "Sun.",
+     4.34,
+     4.76
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "stars",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Make a big, round Sun with your arms. Shine, shine!",
+   "t0": 37.1875,
+   "t1": 43.75,
+   "v0": 37.34891666666667,
+   "dur": 3.7445416666666667,
+   "words": [
+    [
+     "Make",
+     0.0,
+     0.19
+    ],
+    [
+     "a",
+     0.19,
+     0.24
+    ],
+    [
+     "big,",
+     0.24,
+     0.63
+    ],
+    [
+     "round",
+     0.63,
+     0.98
+    ],
+    [
+     "Sun",
+     0.98,
+     1.2
+    ],
+    [
+     "with",
+     1.2,
+     1.36
+    ],
+    [
+     "your",
+     1.36,
+     1.52
+    ],
+    [
+     "arms.",
+     1.52,
+     2.17
+    ],
+    [
+     "Shine,",
+     2.54,
+     3.08
+    ],
+    [
+     "shine!",
+     3.08,
+     3.74
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "arm sun",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Sunlight travels all the way from the Sun to the Earth, through empty space.",
+   "t0": 43.75,
+   "t1": 49.375,
+   "v0": 43.83345833333333,
+   "dur": 5.127791666666667,
+   "words": [
+    [
+     "Sunlight",
+     0.01,
+     0.56
+    ],
+    [
+     "travels",
+     0.56,
+     1.07
+    ],
+    [
+     "all",
+     1.07,
+     1.4
+    ],
+    [
+     "the",
+     1.4,
+     1.47
+    ],
+    [
+     "way",
+     1.47,
+     1.78
+    ],
+    [
+     "from",
+     1.78,
+     1.98
+    ],
+    [
+     "the",
+     1.98,
+     2.05
+    ],
+    [
+     "Sun",
+     2.05,
+     2.45
+    ],
+    [
+     "to",
+     2.45,
+     2.54
+    ],
+    [
+     "the",
+     2.54,
+     2.75
+    ],
+    [
+     "Earth,",
+     2.75,
+     3.25
+    ],
+    [
+     "through",
+     3.62,
+     3.95
+    ],
+    [
+     "empty",
+     3.95,
+     4.39
+    ],
+    [
+     "space.",
+     4.39,
+     5.128
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "travels",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How long does sunlight take to reach us? About eight minutes, or about eight days?",
+   "t0": 49.375,
+   "t1": 58.4375,
+   "v0": 49.50125,
+   "dur": 5.515875,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.2
+    ],
+    [
+     "long",
+     0.2,
+     0.63
+    ],
+    [
+     "does",
+     0.63,
+     0.8
+    ],
+    [
+     "sunlight",
+     0.8,
+     1.38
+    ],
+    [
+     "take",
+     1.38,
+     1.66
+    ],
+    [
+     "to",
+     1.66,
+     1.77
+    ],
+    [
+     "reach",
+     1.77,
+     2.13
+    ],
+    [
+     "us?",
+     2.13,
+     2.5
+    ],
+    [
+     "About",
+     3.01,
+     3.34
+    ],
+    [
+     "eight",
+     3.34,
+     3.53
+    ],
+    [
+     "minutes,",
+     3.53,
+     4.05
+    ],
+    [
+     "or",
+     4.05,
+     4.33
+    ],
+    [
+     "about",
+     4.33,
+     4.69
+    ],
+    [
+     "eight",
+     4.69,
+     4.9
+    ],
+    [
+     "days?",
+     4.9,
+     5.516
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "About eight minutes! Sunlight travels a long, long way to reach us.",
+   "t0": 58.4375,
+   "t1": 64.0625,
+   "v0": 58.757125,
+   "dur": 4.8257916666666665,
+   "words": [
+    [
+     "About",
+     0.01,
+     0.35
+    ],
+    [
+     "eight",
+     0.35,
+     0.56
+    ],
+    [
+     "minutes!",
+     0.56,
+     1.13
+    ],
+    [
+     "Sunlight",
+     1.58,
+     2.05
+    ],
+    [
+     "travels",
+     2.05,
+     2.53
+    ],
+    [
+     "a",
+     2.53,
+     2.58
+    ],
+    [
+     "long,",
+     2.58,
+     3.23
+    ],
+    [
+     "long",
+     3.23,
+     3.73
+    ],
+    [
+     "way",
+     3.73,
+     3.99
+    ],
+    [
+     "to",
+     3.99,
+     4.11
+    ],
+    [
+     "reach",
+     4.11,
+     4.47
+    ],
+    [
+     "us.",
+     4.47,
+     4.826
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "8 minutes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What uses sunlight to make food? Plants, or rocks?",
+   "t0": 64.0625,
+   "t1": 71.5625,
+   "v0": 64.12291666666667,
+   "dur": 3.8404166666666666,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.2
+    ],
+    [
+     "uses",
+     0.2,
+     0.56
+    ],
+    [
+     "sunlight",
+     0.56,
+     1.1
+    ],
+    [
+     "to",
+     1.1,
+     1.2
+    ],
+    [
+     "make",
+     1.2,
+     1.41
+    ],
+    [
+     "food?",
+     1.41,
+     2.0
+    ],
+    [
+     "Plants,",
+     2.38,
+     2.88
+    ],
+    [
+     "or",
+     2.88,
+     3.1
+    ],
+    [
+     "rocks?",
+     3.1,
+     3.84
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Plants! Plants use light energy to make sugar, their food.",
+   "t0": 71.5625,
+   "t1": 75.9375,
+   "v0": 71.70333333333335,
+   "dur": 3.7817083333333334,
+   "words": [
+    [
+     "Plants!",
+     0.0,
+     0.55
+    ],
+    [
+     "Plants",
+     0.68,
+     1.11
+    ],
+    [
+     "use",
+     1.11,
+     1.34
+    ],
+    [
+     "light",
+     1.34,
+     1.7
+    ],
+    [
+     "energy",
+     1.7,
+     2.12
+    ],
+    [
+     "to",
+     2.12,
+     2.2
+    ],
+    [
+     "make",
+     2.2,
+     2.4
+    ],
+    [
+     "sugar,",
+     2.4,
+     3.0
+    ],
+    [
+     "their",
+     3.0,
+     3.16
+    ],
+    [
+     "food.",
+     3.16,
+     3.78
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "plants",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. The Sun is a star! One more time. The Sun is a star!",
+   "t0": 75.9375,
+   "t1": 81.5625,
+   "v0": 76.02504166666668,
+   "dur": 5.287083333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.23
+    ],
+    [
+     "it",
+     0.23,
+     0.31
+    ],
+    [
+     "with",
+     0.31,
+     0.48
+    ],
+    [
+     "me,",
+     0.48,
+     0.69
+    ],
+    [
+     "friends.",
+     0.69,
+     1.26
+    ],
+    [
+     "The",
+     1.4,
+     1.5
+    ],
+    [
+     "Sun",
+     1.5,
+     1.84
+    ],
+    [
+     "is",
+     1.84,
+     1.99
+    ],
+    [
+     "a",
+     1.99,
+     2.05
+    ],
+    [
+     "star!",
+     2.05,
+     2.87
+    ],
+    [
+     "One",
+     2.87,
+     3.05
+    ],
+    [
+     "more",
+     3.05,
+     3.31
+    ],
+    [
+     "time.",
+     3.31,
+     3.93
+    ],
+    [
+     "The",
+     3.93,
+     4.04
+    ],
+    [
+     "Sun",
+     4.04,
+     4.4
+    ],
+    [
+     "is",
+     4.4,
+     4.54
+    ],
+    [
+     "a",
+     4.54,
+     4.6
+    ],
+    [
+     "star!",
+     4.6,
+     5.287
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The Sun is a star, and its light reaches us in about eight minutes. But what else makes light? Let's see!",
+   "t0": 81.5625,
+   "t1": 89.30470833333335,
+   "v0": 81.85212500000002,
+   "dur": 7.032583333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "Sun",
+     0.12,
+     0.59
+    ],
+    [
+     "is",
+     0.59,
+     0.77
+    ],
+    [
+     "a",
+     0.77,
+     0.83
+    ],
+    [
+     "star,",
+     0.83,
+     1.58
+    ],
+    [
+     "and",
+     1.58,
+     1.69
+    ],
+    [
+     "its",
+     1.69,
+     1.86
+    ],
+    [
+     "light",
+     1.86,
+     2.16
+    ],
+    [
+     "reaches",
+     2.16,
+     2.65
+    ],
+    [
+     "us",
+     2.65,
+     2.85
+    ],
+    [
+     "in",
+     2.85,
+     2.94
+    ],
+    [
+     "about",
+     2.94,
+     3.34
+    ],
+    [
+     "eight",
+     3.34,
+     3.53
+    ],
+    [
+     "minutes.",
+     3.53,
+     4.05
+    ],
+    [
+     "But",
+     4.05,
+     4.14
+    ],
+    [
+     "what",
+     4.69,
+     4.98
+    ],
+    [
+     "else",
+     4.98,
+     5.25
+    ],
+    [
+     "makes",
+     5.25,
+     5.59
+    ],
+    [
+     "light?",
+     5.59,
+     5.95
+    ],
+    [
+     "Let's",
+     6.3,
+     6.62
+    ],
+    [
+     "see!",
+     6.62,
+     7.03
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

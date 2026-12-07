@@ -320,6 +320,6 @@ THUMBS = {
                        "props": [(A.firefly, 1000, 600, 2.0)],
                        "words": [("BLINK!", 540, 1620, 220, "sun")]},
     "gc_ep14_short3": {"place": "paper_gz", "cam": (960, 640, 1300), "actors": [],
-                       "props": [(A.torch, 1000, 700, .66)],
+                       "props": [(A.torch, 975, 720, .56)],
                        "words": [("ZOOM!", 540, 1620, 220, "sun")]},
 }

@@ -1,0 +1,1708 @@
+{
+ "id": "gc_ep14_short2",
+ "total": 90.56129166666668,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.6,
+  "shots": 14,
+  "visual_changes": 74,
+  "mean_gap": 1.22,
+  "longest_gap": 5.75,
+  "longest_gap_at": 49.2,
+  "over_6s": [],
+  "places": [
+   "gshow",
+   "glab",
+   "gnight",
+   "gpark"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 20.3,
+  "first_words_at": 0.42,
+  "shot_mean": 6.47,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "184/184",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 29.4,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: glow"
+  ],
+  [
+   0.2,
+   "action",
+   "the firefly's wings flap"
+  ],
+  [
+   0.3,
+   "action",
+   "it blinks"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new place",
+   "Gizmo's shadow-show corner lamp"
+  ],
+  [
+   5.68,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   5.68,
+   "action",
+   "the lamp switches on"
+  ],
+  [
+   5.68,
+   "word",
+   "CLICK!"
+  ],
+  [
+   7.58,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   8.75,
+   "new place",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   9.15,
+   "action",
+   "it blinks"
+  ],
+  [
+   10.95,
+   "sign",
+   "LAMP"
+  ],
+  [
+   11.3,
+   "sign",
+   "BLOCK"
+  ],
+  [
+   13.18,
+   "thinking dot",
+   "1"
+  ],
+  [
+   13.85,
+   "thinking dot",
+   "2"
+  ],
+  [
+   14.53,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.01,
+   "answer",
+   "LAMP"
+  ],
+  [
+   16.25,
+   "new shot",
+   "the picture board (blueprint) lamp answer"
+  ],
+  [
+   16.53,
+   "action",
+   "a ring around the lamp"
+  ],
+  [
+   16.53,
+   "action",
+   "it blinks"
+  ],
+  [
+   16.53,
+   "word",
+   "LAMP!"
+  ],
+  [
+   20.01,
+   "action",
+   "a ring around the block"
+  ],
+  [
+   21.88,
+   "new place",
+   "Gizmo's lab click copy"
+  ],
+  [
+   23.91,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   23.91,
+   "word",
+   "CLICK!"
+  ],
+  [
+   24.43,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   27.5,
+   "new place",
+   "the picture board (blueprint) firefly"
+  ],
+  [
+   27.8,
+   "action",
+   "the firefly's wings flap"
+  ],
+  [
+   31.03,
+   "action",
+   "it blinks"
+  ],
+  [
+   31.03,
+   "word",
+   "FIREFLY!"
+  ],
+  [
+   34.69,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   34.99,
+   "action",
+   "the firefly's wings flap"
+  ],
+  [
+   37.4,
+   "sign",
+   "TAIL END"
+  ],
+  [
+   37.75,
+   "sign",
+   "HEAD"
+  ],
+  [
+   39.91,
+   "thinking dot",
+   "1"
+  ],
+  [
+   40.58,
+   "thinking dot",
+   "2"
+  ],
+  [
+   41.26,
+   "thinking dot",
+   "3"
+  ],
+  [
+   41.74,
+   "answer",
+   "TAIL END"
+  ],
+  [
+   42.81,
+   "new place",
+   "the night hill flies talk"
+  ],
+  [
+   43.5,
+   "action",
+   "the fireflies blink one after the other"
+  ],
+  [
+   46.95,
+   "word",
+   "BLINK!"
+  ],
+  [
+   48.44,
+   "new place",
+   "the picture board (blueprint) squid"
+  ],
+  [
+   48.74,
+   "action",
+   "the squid waves its arms"
+  ],
+  [
+   49.25,
+   "action",
+   "it blinks"
+  ],
+  [
+   49.25,
+   "word",
+   "SQUID!"
+  ],
+  [
+   55.0,
+   "new place",
+   "Gizmo's lab blink copy"
+  ],
+  [
+   55.31,
+   "action",
+   "Gizmo rocks side to side"
+  ],
+  [
+   55.31,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   55.31,
+   "word",
+   "BLINK!"
+  ],
+  [
+   57.08,
+   "action",
+   "Gizmo opens and closes his hands, like a blinking firefly"
+  ],
+  [
+   57.08,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   58.09,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   59.58,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   63.12,
+   "new place",
+   "the night hill question 7"
+  ],
+  [
+   63.52,
+   "action",
+   "the stars twinkle"
+  ],
+  [
+   65.4,
+   "sign",
+   "YES"
+  ],
+  [
+   65.75,
+   "sign",
+   "NO"
+  ],
+  [
+   67.13,
+   "thinking dot",
+   "1"
+  ],
+  [
+   67.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   68.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   68.96,
+   "answer",
+   "NO"
+  ],
+  [
+   70.31,
+   "new place",
+   "the picture board (blueprint) moonlight"
+  ],
+  [
+   74.17,
+   "action",
+   "sunbeams go from the Sun to the Moon"
+  ],
+  [
+   75.12,
+   "action",
+   "and bounce from the Moon to the Earth"
+  ],
+  [
+   75.12,
+   "word",
+   "BOUNCE!"
+  ],
+  [
+   76.88,
+   "new place",
+   "the sunny park after the rain say it 2"
+  ],
+  [
+   78.35,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   79.01,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   79.01,
+   "word",
+   "SUNLIGHT!"
+  ],
+  [
+   80.15,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   81.54,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   82.81,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   83.98,
+   "action",
+   "it blinks"
+  ],
+  [
+   89.18,
+   "word",
+   "HOW?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Can animals make their own light? Let's find out!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.232875,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.19
+    ],
+    [
+     "animals",
+     0.19,
+     0.79
+    ],
+    [
+     "make",
+     0.79,
+     1.04
+    ],
+    [
+     "their",
+     1.04,
+     1.25
+    ],
+    [
+     "own",
+     1.25,
+     1.47
+    ],
+    [
+     "light?",
+     1.47,
+     1.9
+    ],
+    [
+     "Let's",
+     2.22,
+     2.48
+    ],
+    [
+     "find",
+     2.48,
+     2.84
+    ],
+    [
+     "out!",
+     2.84,
+     3.23
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: glow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gshow",
+   "say": "People make light too. Click! A lamp gives off its own light!",
+   "t0": 4.0625,
+   "t1": 8.75,
+   "v0": 4.192875,
+   "dur": 4.114458333333333,
+   "words": [
+    [
+     "People",
+     0.0,
+     0.32
+    ],
+    [
+     "make",
+     0.32,
+     0.55
+    ],
+    [
+     "light",
+     0.55,
+     0.82
+    ],
+    [
+     "too.",
+     0.82,
+     1.3
+    ],
+    [
+     "Click!",
+     1.49,
+     1.96
+    ],
+    [
+     "A",
+     2.24,
+     2.29
+    ],
+    [
+     "lamp",
+     2.29,
+     2.71
+    ],
+    [
+     "gives",
+     2.71,
+     3.02
+    ],
+    [
+     "off",
+     3.02,
+     3.24
+    ],
+    [
+     "its",
+     3.24,
+     3.39
+    ],
+    [
+     "own",
+     3.39,
+     3.65
+    ],
+    [
+     "light!",
+     3.65,
+     4.11
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "lamp",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Which one makes its own light? The lamp, or the wooden block?",
+   "t0": 8.75,
+   "t1": 16.25,
+   "v0": 8.847333333333331,
+   "dur": 3.846375,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.22
+    ],
+    [
+     "one",
+     0.22,
+     0.45
+    ],
+    [
+     "makes",
+     0.45,
+     0.76
+    ],
+    [
+     "its",
+     0.76,
+     0.93
+    ],
+    [
+     "own",
+     0.93,
+     1.14
+    ],
+    [
+     "light?",
+     1.14,
+     1.6
+    ],
+    [
+     "The",
+     2.0,
+     2.1
+    ],
+    [
+     "lamp,",
+     2.1,
+     2.58
+    ],
+    [
+     "or",
+     2.58,
+     2.8
+    ],
+    [
+     "the",
+     2.8,
+     2.89
+    ],
+    [
+     "wooden",
+     2.89,
+     3.29
+    ],
+    [
+     "block?",
+     3.29,
+     3.846
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The lamp! The wooden block makes no light. It only bounces light back.",
+   "t0": 16.25,
+   "t1": 21.875,
+   "v0": 16.433708333333332,
+   "dur": 4.968958333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "lamp!",
+     0.1,
+     0.66
+    ],
+    [
+     "The",
+     0.95,
+     1.03
+    ],
+    [
+     "wooden",
+     1.03,
+     1.43
+    ],
+    [
+     "block",
+     1.43,
+     1.83
+    ],
+    [
+     "makes",
+     1.83,
+     2.1
+    ],
+    [
+     "no",
+     2.1,
+     2.28
+    ],
+    [
+     "light.",
+     2.28,
+     2.81
+    ],
+    [
+     "It",
+     3.13,
+     3.25
+    ],
+    [
+     "only",
+     3.25,
+     3.58
+    ],
+    [
+     "bounces",
+     3.58,
+     4.17
+    ],
+    [
+     "light",
+     4.17,
+     4.48
+    ],
+    [
+     "back.",
+     4.48,
+     4.969
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "lamp answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Pretend to switch on a lamp. Click, and glow!",
+   "t0": 21.875,
+   "t1": 27.5,
+   "v0": 21.942666666666668,
+   "dur": 3.1209583333333333,
+   "words": [
+    [
+     "Pretend",
+     0.0,
+     0.51
+    ],
+    [
+     "to",
+     0.51,
+     0.59
+    ],
+    [
+     "switch",
+     0.59,
+     0.99
+    ],
+    [
+     "on",
+     0.99,
+     1.08
+    ],
+    [
+     "a",
+     1.08,
+     1.12
+    ],
+    [
+     "lamp.",
+     1.12,
+     1.66
+    ],
+    [
+     "Click,",
+     1.97,
+     2.3
+    ],
+    [
+     "and",
+     2.3,
+     2.49
+    ],
+    [
+     "glow!",
+     2.49,
+     3.12
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "click copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Some animals make their own light, too. Look, a firefly! A firefly is an insect.",
+   "t0": 27.5,
+   "t1": 34.6875,
+   "v0": 27.803625000000004,
+   "dur": 6.489916666666667,
+   "words": [
+    [
+     "Some",
+     0.0,
+     0.3
+    ],
+    [
+     "animals",
+     0.3,
+     0.87
+    ],
+    [
+     "make",
+     0.87,
+     1.1
+    ],
+    [
+     "their",
+     1.1,
+     1.33
+    ],
+    [
+     "own",
+     1.33,
+     1.55
+    ],
+    [
+     "light,",
+     1.55,
+     1.86
+    ],
+    [
+     "too.",
+     1.86,
+     2.34
+    ],
+    [
+     "Look,",
+     2.88,
+     3.11
+    ],
+    [
+     "a",
+     3.11,
+     3.23
+    ],
+    [
+     "firefly!",
+     3.23,
+     4.23
+    ],
+    [
+     "A",
+     4.49,
+     4.54
+    ],
+    [
+     "firefly",
+     4.54,
+     5.47
+    ],
+    [
+     "is",
+     5.47,
+     5.66
+    ],
+    [
+     "an",
+     5.66,
+     5.75
+    ],
+    [
+     "insect.",
+     5.75,
+     6.49
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "firefly",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does a firefly glow? At the end of its body, or on its head?",
+   "t0": 34.6875,
+   "t1": 42.8125,
+   "v0": 34.83354166666667,
+   "dur": 4.588375,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.13
+    ],
+    [
+     "does",
+     0.13,
+     0.3
+    ],
+    [
+     "a",
+     0.3,
+     0.35
+    ],
+    [
+     "firefly",
+     0.35,
+     1.27
+    ],
+    [
+     "glow?",
+     1.27,
+     1.85
+    ],
+    [
+     "At",
+     2.28,
+     2.4
+    ],
+    [
+     "the",
+     2.4,
+     2.57
+    ],
+    [
+     "end",
+     2.57,
+     2.79
+    ],
+    [
+     "of",
+     2.79,
+     2.88
+    ],
+    [
+     "its",
+     2.88,
+     3.03
+    ],
+    [
+     "body,",
+     3.03,
+     3.56
+    ],
+    [
+     "or",
+     3.56,
+     3.84
+    ],
+    [
+     "on",
+     3.84,
+     4.0
+    ],
+    [
+     "its",
+     4.0,
+     4.16
+    ],
+    [
+     "head?",
+     4.16,
+     4.588
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "At the end of its body! Fireflies use their light to talk to each other.",
+   "t0": 42.8125,
+   "t1": 48.4375,
+   "v0": 43.16191666666667,
+   "dur": 4.833208333333333,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.34
+    ],
+    [
+     "end",
+     0.34,
+     0.6
+    ],
+    [
+     "of",
+     0.6,
+     0.69
+    ],
+    [
+     "its",
+     0.69,
+     0.83
+    ],
+    [
+     "body!",
+     0.83,
+     1.45
+    ],
+    [
+     "Fireflies",
+     1.94,
+     2.88
+    ],
+    [
+     "use",
+     2.88,
+     3.15
+    ],
+    [
+     "their",
+     3.15,
+     3.3
+    ],
+    [
+     "light",
+     3.3,
+     3.66
+    ],
+    [
+     "to",
+     3.66,
+     3.79
+    ],
+    [
+     "talk",
+     3.79,
+     4.12
+    ],
+    [
+     "to",
+     4.12,
+     4.29
+    ],
+    [
+     "each",
+     4.29,
+     4.48
+    ],
+    [
+     "other.",
+     4.48,
+     4.83
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "flies talk",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Many kinds of squid make their own light, too. The deep ocean is full of glowing animals!",
+   "t0": 48.4375,
+   "t1": 55.0,
+   "v0": 48.535125,
+   "dur": 6.235375,
+   "words": [
+    [
+     "Many",
+     0.0,
+     0.34
+    ],
+    [
+     "kinds",
+     0.34,
+     0.63
+    ],
+    [
+     "of",
+     0.63,
+     0.71
+    ],
+    [
+     "squid",
+     0.71,
+     1.19
+    ],
+    [
+     "make",
+     1.19,
+     1.43
+    ],
+    [
+     "their",
+     1.43,
+     1.65
+    ],
+    [
+     "own",
+     1.65,
+     1.88
+    ],
+    [
+     "light,",
+     1.88,
+     2.19
+    ],
+    [
+     "too.",
+     2.19,
+     2.71
+    ],
+    [
+     "The",
+     3.23,
+     3.35
+    ],
+    [
+     "deep",
+     3.35,
+     3.78
+    ],
+    [
+     "ocean",
+     3.78,
+     4.26
+    ],
+    [
+     "is",
+     4.26,
+     4.43
+    ],
+    [
+     "full",
+     4.43,
+     4.81
+    ],
+    [
+     "of",
+     4.81,
+     4.92
+    ],
+    [
+     "glowing",
+     4.92,
+     5.48
+    ],
+    [
+     "animals!",
+     5.48,
+     6.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "squid",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Blink like a firefly. Open your hands, close your hands. Glow, blink!",
+   "t0": 55.0,
+   "t1": 63.125,
+   "v0": 55.3105,
+   "dur": 5.3195,
+   "words": [
+    [
+     "Blink",
+     0.0,
+     0.33
+    ],
+    [
+     "like",
+     0.33,
+     0.51
+    ],
+    [
+     "a",
+     0.51,
+     0.55
+    ],
+    [
+     "firefly.",
+     0.55,
+     1.54
+    ],
+    [
+     "Open",
+     1.77,
+     2.09
+    ],
+    [
+     "your",
+     2.09,
+     2.24
+    ],
+    [
+     "hands,",
+     2.24,
+     2.78
+    ],
+    [
+     "close",
+     2.78,
+     3.09
+    ],
+    [
+     "your",
+     3.09,
+     3.24
+    ],
+    [
+     "hands.",
+     3.24,
+     3.89
+    ],
+    [
+     "Glow,",
+     4.27,
+     4.73
+    ],
+    [
+     "blink!",
+     4.73,
+     5.319
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "blink copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Does the Moon make its own light? Yes, or no?",
+   "t0": 63.125,
+   "t1": 70.3125,
+   "v0": 63.37,
+   "dur": 3.2710833333333333,
+   "words": [
+    [
+     "Does",
+     0.0,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.31
+    ],
+    [
+     "Moon",
+     0.31,
+     0.65
+    ],
+    [
+     "make",
+     0.65,
+     0.87
+    ],
+    [
+     "its",
+     0.87,
+     1.03
+    ],
+    [
+     "own",
+     1.03,
+     1.25
+    ],
+    [
+     "light?",
+     1.25,
+     1.68
+    ],
+    [
+     "Yes,",
+     2.03,
+     2.52
+    ],
+    [
+     "or",
+     2.52,
+     2.77
+    ],
+    [
+     "no?",
+     2.77,
+     3.27
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "No! The Moon does not make its own light. Moonlight is sunlight that bounces off the Moon.",
+   "t0": 70.3125,
+   "t1": 76.875,
+   "v0": 70.38108333333334,
+   "dur": 6.1394166666666665,
+   "words": [
+    [
+     "No!",
+     0.01,
+     0.62
+    ],
+    [
+     "The",
+     0.62,
+     0.7
+    ],
+    [
+     "Moon",
+     0.7,
+     1.04
+    ],
+    [
+     "does",
+     1.04,
+     1.24
+    ],
+    [
+     "not",
+     1.24,
+     1.45
+    ],
+    [
+     "make",
+     1.45,
+     1.67
+    ],
+    [
+     "its",
+     1.67,
+     1.82
+    ],
+    [
+     "own",
+     1.82,
+     2.05
+    ],
+    [
+     "light.",
+     2.05,
+     2.48
+    ],
+    [
+     "Moonlight",
+     2.98,
+     3.68
+    ],
+    [
+     "is",
+     3.68,
+     3.79
+    ],
+    [
+     "sunlight",
+     3.79,
+     4.5
+    ],
+    [
+     "that",
+     4.5,
+     4.74
+    ],
+    [
+     "bounces",
+     4.74,
+     5.31
+    ],
+    [
+     "off",
+     5.31,
+     5.55
+    ],
+    [
+     "the",
+     5.55,
+     5.65
+    ],
+    [
+     "Moon.",
+     5.65,
+     6.139
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "moonlight",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Say it with me. Moonlight is sunlight! One more time. Moonlight is sunlight!",
+   "t0": 76.875,
+   "t1": 82.8125,
+   "v0": 77.0605,
+   "dur": 5.255416666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.85
+    ],
+    [
+     "Moonlight",
+     1.29,
+     1.86
+    ],
+    [
+     "is",
+     1.86,
+     1.95
+    ],
+    [
+     "sunlight!",
+     1.95,
+     2.61
+    ],
+    [
+     "One",
+     2.61,
+     2.84
+    ],
+    [
+     "more",
+     2.84,
+     3.09
+    ],
+    [
+     "time.",
+     3.09,
+     3.75
+    ],
+    [
+     "Moonlight",
+     3.75,
+     4.39
+    ],
+    [
+     "is",
+     4.39,
+     4.48
+    ],
+    [
+     "sunlight!",
+     4.48,
+     5.25
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Lamps glow, fireflies glow, and the Moon shines with sunlight. Now, how does light travel?",
+   "t0": 82.8125,
+   "t1": 90.16129166666667,
+   "v0": 82.85591666666667,
+   "dur": 6.885375,
+   "words": [
+    [
+     "Lamps",
+     0.01,
+     0.42
+    ],
+    [
+     "glow,",
+     0.42,
+     1.12
+    ],
+    [
+     "fireflies",
+     1.12,
+     1.94
+    ],
+    [
+     "glow,",
+     1.94,
+     2.44
+    ],
+    [
+     "and",
+     2.44,
+     2.57
+    ],
+    [
+     "the",
+     2.57,
+     2.63
+    ],
+    [
+     "Moon",
+     2.63,
+     3.02
+    ],
+    [
+     "shines",
+     3.02,
+     3.66
+    ],
+    [
+     "with",
+     3.66,
+     3.82
+    ],
+    [
+     "sunlight.",
+     3.82,
+     4.56
+    ],
+    [
+     "Now,",
+     5.1,
+     5.47
+    ],
+    [
+     "how",
+     5.47,
+     5.78
+    ],
+    [
+     "does",
+     5.78,
+     6.02
+    ],
+    [
+     "light",
+     6.02,
+     6.32
+    ],
+    [
+     "travel?",
+     6.32,
+     6.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

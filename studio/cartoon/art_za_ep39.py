@@ -18,7 +18,7 @@ import art_zc_ep18 as A18
 TIP = A18.AFOX["tip"]
 
 
-def _lump(p, line, shade, face_op, ears_op, lw):
+def _lump(p, line, shade, face_op, ears_op, lw, open_bottom=False):
     body = "M-150 0 C-164 -74 -92 -132 0 -132 C92 -132 164 -74 150 0Z"
     ear = lambda x, r: (f'<g transform="translate({x} -118) rotate({r})"><path d="M-22 6 C-26 -22 -14 -46 0 -54 C14 -46 24 -22 20 6Z" fill="#ffffff" stroke="{line}" stroke-width="{lw}"/>'
                         f'<path d="M-10 0 C-12 -16 -6 -30 0 -36 C6 -30 12 -16 10 0Z" fill="{A18.AFOX["ear"]}"/></g>')
@@ -26,13 +26,13 @@ def _lump(p, line, shade, face_op, ears_op, lw):
     eye = lambda x, y: f'<circle cx="{x}" cy="{y}" r="14" fill="#2a2a30"/><circle cx="{x + 4}" cy="{y - 5}" r="5" fill="#fff"/>'
     face = (f'<g id="{p}-face" opacity="{face_op}">{eye(58, -78)}{eye(108, -74)}<ellipse cx="134" cy="-44" rx="14" ry="11" fill="{TIP}"/>'
             f'<ellipse cx="130" cy="-48" rx="5" ry="3" fill="#fff" opacity=".5"/></g>')
-    return (f'<g id="{p}"><g id="{p}-wig">{ears}<path d="{body}" fill="#ffffff" stroke="{line}" stroke-width="{lw}" stroke-linejoin="round"/>'
+    return (f'<g id="{p}"><g id="{p}-wig">{ears}' + (f'<path d="{body}" fill="#ffffff"/><path d="{body[:-1]}" fill="none" stroke="{line}" stroke-width="{lw}" stroke-linecap="round"/>' if open_bottom else f'<path d="{body}" fill="#ffffff" stroke="{line}" stroke-width="{lw}" stroke-linejoin="round"/>') + f''
             f'<path d="M-118 -30 C-60 -4 40 -2 122 -26" stroke="{shade}" stroke-width="10" fill="none" stroke-linecap="round"/>'
             f'<path d="M-96 -84 C-70 -108 -30 -118 6 -116" stroke="{shade}" stroke-width="8" fill="none" stroke-linecap="round"/>{face}</g></g>')
 
 
 def foxlump(p): return _lump(p, "#e3eefa", "#dcecfb", 0, 0, 5)
-def foxlump_thumb(p): return _lump(p, "#6f8fb0", "#b9d3ea", 1, 1, 9)
+def foxlump_thumb(p): return _lump(p, "#6f8fb0", "#b9d3ea", 1, 1, 9, True)      # no line along the snow
 
 
 def ftracks(p, col="#9fb8d2"):

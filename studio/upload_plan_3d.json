@@ -5733,12 +5733,46 @@
   "date": "2026-12-10",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Hiding in the White, White Snow?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 7 2026 about 3:15 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfWUBYNgqTayDkn6iMd): Arctic week, Poppy the polar bear cub and an Arctic fox. In production."
+  "note": "Claimed Dec 7 2026 about 3:12 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfWUBYNgqTayDkn6iMd): Arctic week, Poppy the polar bear cub and an Arctic fox. Built and checked the same day (run note docs/cartoon/runs/za_ep39.md): plan check, listen.py --episode, stills of every shot, 4K render 1 of 1, pace 0 over 8 s, watermark and corner sheet, bookends, frames of the render and of the AV1 file, listen.py on the file (measures, does not hear), review.py. Nobody has heard the voices or the tunes.",
+  "description": "Who is hiding in the white, white snow? Little footprints cross the snow near Poppy's hill, but Poppy the polar bear cub and Milo cannot see who made them. They look behind a snowdrift, beside a big block of ice and from the top of the hill: everything is white! Then Poppy has her very own idea. A gentle Arctic adventure for ages 2-6 about being still and watching closely, with questions to answer, moves to copy, footprints to count and a little tune.\nKids see that an Arctic fox has a white coat in winter, that the white coat helps it blend in with the snow, and that in summer its coat turns brown or grey.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nColumbus Zoo (Arctic fox); National Geographic (Arctic fox); National Geographic Kids (Arctic fox); Britannica Kids (Arctic fox); Ross Park Zoo (Arctic fox); WWF (Arctic foxes).\n\n#TheAnimatedZoo #ArcticFox #Arctic #Camouflage #KidsCartoon #KidsLearning",
+  "tags": [
+   "arctic fox",
+   "arctic fox for kids",
+   "arctic fox cartoon",
+   "polar bear cub",
+   "polar bear for kids",
+   "arctic animals for kids",
+   "animal camouflage for kids",
+   "snow animals",
+   "hide and seek",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep39.jpg",
+  "thumb_text": "FOUND YOU!",
+  "seconds": 342.9,
+  "hashtags_topic": [
+   "#ArcticFox",
+   "#Arctic",
+   "#Camouflage"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#ArcticFox",
+   "#Arctic",
+   "#Camouflage",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

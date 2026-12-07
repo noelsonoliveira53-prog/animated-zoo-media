@@ -1,0 +1,1792 @@
+{
+ "id": "zc_ep34_short2",
+ "total": 87.9210416666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.9,
+  "shots": 15,
+  "visual_changes": 102,
+  "mean_gap": 0.86,
+  "longest_gap": 5.19,
+  "longest_gap_at": 64.2,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "zoo",
+   "mudhole",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_pink",
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 14.1,
+  "first_words_at": 0.42,
+  "shot_mean": 5.86,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "170/170",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 29.4,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny savanna hook: can they get sunburned?"
+  ],
+  [
+   0.1,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   0.3,
+   "action",
+   "tumble looks up"
+  ],
+  [
+   1.56,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "new shot",
+   "the sunny savanna secret 2"
+  ],
+  [
+   2.6,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   3.19,
+   "action",
+   "tumble walks"
+  ],
+  [
+   4.01,
+   "word",
+   "2"
+  ],
+  [
+   7.37,
+   "action",
+   "mama looks up"
+  ],
+  [
+   7.37,
+   "action",
+   "tumble looks up"
+  ],
+  [
+   9.77,
+   "word",
+   "BRIGHT!"
+  ],
+  [
+   10.62,
+   "new shot",
+   "the sunny savanna question 2a"
+  ],
+  [
+   10.72,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   12.34,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   14.83,
+   "sign",
+   "YES"
+  ],
+  [
+   15.18,
+   "sign",
+   "NO"
+  ],
+  [
+   16.46,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.9,
+   "action",
+   "tumble steps along"
+  ],
+  [
+   17.14,
+   "thinking dot",
+   "2"
+  ],
+  [
+   17.81,
+   "thinking dot",
+   "3"
+  ],
+  [
+   18.3,
+   "answer",
+   "YES"
+  ],
+  [
+   19.38,
+   "new shot",
+   "the sunny savanna can sunburn"
+  ],
+  [
+   19.43,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   21.42,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   23.02,
+   "action",
+   "tumble's head bobs"
+  ],
+  [
+   23.02,
+   "word",
+   "SUNBURN!"
+  ],
+  [
+   24.06,
+   "new place",
+   "the picture board question 2b"
+  ],
+  [
+   24.16,
+   "action",
+   "the card drifts"
+  ],
+  [
+   27.35,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.35,
+   "sign",
+   "MUD"
+  ],
+  [
+   27.7,
+   "sign",
+   "JAM"
+  ],
+  [
+   28.78,
+   "action",
+   "the wrong picture slides away"
+  ],
+  [
+   29.27,
+   "thinking dot",
+   "1"
+  ],
+  [
+   29.94,
+   "thinking dot",
+   "2"
+  ],
+  [
+   30.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   31.1,
+   "answer",
+   "MUD"
+  ],
+  [
+   32.19,
+   "new place",
+   "the picture board (pink) board: mud like sunscreen"
+  ],
+  [
+   33.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.33,
+   "picture",
+   "ss"
+  ],
+  [
+   34.33,
+   "word",
+   "SUNSCREEN!"
+  ],
+  [
+   36.57,
+   "picture",
+   "ar"
+  ],
+  [
+   37.32,
+   "picture",
+   "x"
+  ],
+  [
+   38.12,
+   "new place",
+   "the zoo gate pat on sunscreen"
+  ],
+  [
+   38.44,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.44,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.44,
+   "word",
+   "PAT PAT!"
+  ],
+  [
+   43.16,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.69,
+   "new place",
+   "the sunny savanna dust bath"
+  ],
+  [
+   44.74,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   45.96,
+   "picture",
+   "pa"
+  ],
+  [
+   45.96,
+   "word",
+   "DUST BATH!"
+  ],
+  [
+   48.02,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   48.67,
+   "picture",
+   "pa"
+  ],
+  [
+   49.24,
+   "picture",
+   "pb"
+  ],
+  [
+   50.0,
+   "new shot",
+   "the sunny savanna count sand puffs"
+  ],
+  [
+   50.34,
+   "action",
+   "tumble's head bobs"
+  ],
+  [
+   52.32,
+   "action",
+   "sand puff 1"
+  ],
+  [
+   52.32,
+   "word",
+   "1"
+  ],
+  [
+   52.64,
+   "action",
+   "sand puff 2"
+  ],
+  [
+   52.64,
+   "word",
+   "2"
+  ],
+  [
+   52.88,
+   "action",
+   "sand puff 3"
+  ],
+  [
+   52.88,
+   "word",
+   "3"
+  ],
+  [
+   55.0,
+   "new shot",
+   "the sunny savanna both cover up"
+  ],
+  [
+   55.05,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   55.05,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   55.44,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   56.55,
+   "picture",
+   "pd"
+  ],
+  [
+   58.22,
+   "picture",
+   "pe"
+  ],
+  [
+   58.22,
+   "word",
+   "COVER UP!"
+  ],
+  [
+   58.76,
+   "action",
+   "mama nods"
+  ],
+  [
+   59.69,
+   "new place",
+   "the mud hole fresh coat"
+  ],
+  [
+   59.79,
+   "action",
+   "tumble walks"
+  ],
+  [
+   61.33,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   62.95,
+   "action",
+   "mud covers tumble"
+  ],
+  [
+   62.95,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   62.95,
+   "picture",
+   "sf"
+  ],
+  [
+   62.95,
+   "word",
+   "SPLAT!"
+  ],
+  [
+   64.06,
+   "new place",
+   "the zoo at sunset toss pretend sand"
+  ],
+  [
+   64.2,
+   "action",
+   "milo hops"
+  ],
+  [
+   64.2,
+   "action",
+   "milo hops"
+  ],
+  [
+   64.2,
+   "word",
+   "TOSS!"
+  ],
+  [
+   69.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.94,
+   "new place",
+   "the mud hole say it: sunscreen"
+  ],
+  [
+   71.22,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   71.22,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   72.35,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   72.97,
+   "action",
+   "tumble's head bobs"
+  ],
+  [
+   74.38,
+   "new place",
+   "the picture board (blue) question 2d"
+  ],
+  [
+   74.47,
+   "action",
+   "the card drifts"
+  ],
+  [
+   78.22,
+   "sign",
+   "MUD"
+  ],
+  [
+   78.57,
+   "sign",
+   "COOKIE"
+  ],
+  [
+   79.74,
+   "action",
+   "the wrong picture slides away"
+  ],
+  [
+   80.23,
+   "thinking dot",
+   "1"
+  ],
+  [
+   80.9,
+   "thinking dot",
+   "2"
+  ],
+  [
+   81.58,
+   "thinking dot",
+   "3"
+  ],
+  [
+   82.06,
+   "answer",
+   "MUD"
+  ],
+  [
+   83.44,
+   "new place",
+   "the mud hole super 2"
+  ],
+  [
+   83.46,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   85.69,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   85.69,
+   "picture",
+   "sc"
+  ],
+  [
+   85.69,
+   "word",
+   "SUPER!"
+  ],
+  [
+   86.46,
+   "action",
+   "mama lifts his trunk"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "savanna",
+   "say": "Can elephants get sunburned?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.8582916666666667,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.21
+    ],
+    [
+     "elephants",
+     0.21,
+     0.92
+    ],
+    [
+     "get",
+     0.92,
+     1.14
+    ],
+    [
+     "sunburned?",
+     1.14,
+     1.858
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: can they get sunburned?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Mud secret number two! Tumble and Mama walk in the sunshine. Look up. The sun is big and bright.",
+   "t0": 2.5,
+   "t1": 10.625,
+   "v0": 2.8182916666666666,
+   "dur": 7.480958333333334,
+   "words": [
+    [
+     "Mud",
+     0.01,
+     0.37
+    ],
+    [
+     "secret",
+     0.37,
+     0.88
+    ],
+    [
+     "number",
+     0.88,
+     1.19
+    ],
+    [
+     "two!",
+     1.19,
+     1.69
+    ],
+    [
+     "Tumble",
+     2.11,
+     2.51
+    ],
+    [
+     "and",
+     2.51,
+     2.62
+    ],
+    [
+     "Mama",
+     2.62,
+     2.96
+    ],
+    [
+     "walk",
+     2.96,
+     3.38
+    ],
+    [
+     "in",
+     3.38,
+     3.46
+    ],
+    [
+     "the",
+     3.46,
+     3.53
+    ],
+    [
+     "sunshine.",
+     3.53,
+     4.41
+    ],
+    [
+     "Look",
+     4.55,
+     4.75
+    ],
+    [
+     "up.",
+     4.75,
+     5.06
+    ],
+    [
+     "The",
+     5.56,
+     5.64
+    ],
+    [
+     "sun",
+     5.64,
+     6.03
+    ],
+    [
+     "is",
+     6.03,
+     6.25
+    ],
+    [
+     "big",
+     6.25,
+     6.73
+    ],
+    [
+     "and",
+     6.73,
+     6.95
+    ],
+    [
+     "bright.",
+     6.95,
+     7.48
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Elephant skin is thick. Can it still get a sunburn? Yes, or no?",
+   "t0": 10.625,
+   "t1": 19.375,
+   "v0": 10.83925,
+   "dur": 5.136833333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.39
+    ],
+    [
+     "Elephant",
+     0.39,
+     0.97
+    ],
+    [
+     "skin",
+     0.97,
+     1.28
+    ],
+    [
+     "is",
+     1.28,
+     1.5
+    ],
+    [
+     "thick.",
+     1.5,
+     1.89
+    ],
+    [
+     "Can",
+     2.28,
+     2.45
+    ],
+    [
+     "it",
+     2.45,
+     2.54
+    ],
+    [
+     "still",
+     2.54,
+     2.81
+    ],
+    [
+     "get",
+     2.81,
+     2.95
+    ],
+    [
+     "a",
+     2.95,
+     2.99
+    ],
+    [
+     "sunburn?",
+     2.99,
+     3.76
+    ],
+    [
+     "Yes,",
+     3.99,
+     4.5
+    ],
+    [
+     "or",
+     4.5,
+     4.72
+    ],
+    [
+     "no?",
+     4.72,
+     5.137
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Elephant skin is thick, but it can still get a sunburn.",
+   "t0": 19.375,
+   "t1": 24.0625,
+   "v0": 19.716083333333334,
+   "dur": 4.0540416666666665,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.57
+    ],
+    [
+     "Elephant",
+     0.68,
+     1.15
+    ],
+    [
+     "skin",
+     1.15,
+     1.48
+    ],
+    [
+     "is",
+     1.48,
+     1.7
+    ],
+    [
+     "thick,",
+     1.7,
+     2.11
+    ],
+    [
+     "but",
+     2.4,
+     2.53
+    ],
+    [
+     "it",
+     2.53,
+     2.61
+    ],
+    [
+     "can",
+     2.61,
+     2.75
+    ],
+    [
+     "still",
+     2.75,
+     3.11
+    ],
+    [
+     "get",
+     3.11,
+     3.26
+    ],
+    [
+     "a",
+     3.26,
+     3.3
+    ],
+    [
+     "sunburn.",
+     3.3,
+     4.05
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "can sunburn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. What works like sunscreen for an elephant? Mud, or jam?",
+   "t0": 24.0625,
+   "t1": 32.1875,
+   "v0": 24.310125000000003,
+   "dur": 4.469916666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.41
+    ],
+    [
+     "What",
+     0.41,
+     0.59
+    ],
+    [
+     "works",
+     0.59,
+     0.86
+    ],
+    [
+     "like",
+     0.86,
+     1.01
+    ],
+    [
+     "sunscreen",
+     1.01,
+     1.68
+    ],
+    [
+     "for",
+     1.68,
+     1.86
+    ],
+    [
+     "an",
+     1.86,
+     1.93
+    ],
+    [
+     "elephant?",
+     1.93,
+     2.61
+    ],
+    [
+     "Mud,",
+     3.04,
+     3.65
+    ],
+    [
+     "or",
+     3.65,
+     3.83
+    ],
+    [
+     "jam?",
+     3.83,
+     4.47
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Mud! A coat of mud is like sunscreen. It keeps the hot sun off their skin.",
+   "t0": 32.1875,
+   "t1": 38.125,
+   "v0": 32.52004166666667,
+   "dur": 5.379083333333333,
+   "words": [
+    [
+     "Mud!",
+     0.0,
+     0.63
+    ],
+    [
+     "A",
+     0.63,
+     0.69
+    ],
+    [
+     "coat",
+     0.69,
+     1.01
+    ],
+    [
+     "of",
+     1.01,
+     1.11
+    ],
+    [
+     "mud",
+     1.11,
+     1.45
+    ],
+    [
+     "is",
+     1.45,
+     1.61
+    ],
+    [
+     "like",
+     1.61,
+     1.81
+    ],
+    [
+     "sunscreen.",
+     1.81,
+     2.7
+    ],
+    [
+     "It",
+     3.18,
+     3.3
+    ],
+    [
+     "keeps",
+     3.3,
+     3.6
+    ],
+    [
+     "the",
+     3.6,
+     3.69
+    ],
+    [
+     "hot",
+     3.69,
+     4.05
+    ],
+    [
+     "sun",
+     4.05,
+     4.37
+    ],
+    [
+     "off",
+     4.37,
+     4.62
+    ],
+    [
+     "their",
+     4.62,
+     4.8
+    ],
+    [
+     "skin.",
+     4.8,
+     5.379
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: mud like sunscreen",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Pat on pretend sunscreen. Pat, pat, pat!",
+   "t0": 38.125,
+   "t1": 44.6875,
+   "v0": 38.439125000000004,
+   "dur": 3.204375,
+   "words": [
+    [
+     "Pat",
+     0.0,
+     0.31
+    ],
+    [
+     "on",
+     0.31,
+     0.46
+    ],
+    [
+     "pretend",
+     0.46,
+     0.92
+    ],
+    [
+     "sunscreen.",
+     0.92,
+     1.74
+    ],
+    [
+     "Pat,",
+     2.09,
+     2.4
+    ],
+    [
+     "pat,",
+     2.4,
+     2.7
+    ],
+    [
+     "pat!",
+     2.7,
+     3.2
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "pat on sunscreen",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Elephants take dust baths too! They throw sand on their backs and heads.",
+   "t0": 44.6875,
+   "t1": 50.0,
+   "v0": 44.9835,
+   "dur": 4.804875,
+   "words": [
+    [
+     "Elephants",
+     0.04,
+     0.66
+    ],
+    [
+     "take",
+     0.66,
+     0.98
+    ],
+    [
+     "dust",
+     0.98,
+     1.36
+    ],
+    [
+     "baths",
+     1.36,
+     1.84
+    ],
+    [
+     "too!",
+     1.84,
+     2.24
+    ],
+    [
+     "They",
+     2.61,
+     2.73
+    ],
+    [
+     "throw",
+     2.73,
+     3.04
+    ],
+    [
+     "sand",
+     3.04,
+     3.47
+    ],
+    [
+     "on",
+     3.47,
+     3.56
+    ],
+    [
+     "their",
+     3.56,
+     3.69
+    ],
+    [
+     "backs",
+     3.69,
+     4.16
+    ],
+    [
+     "and",
+     4.16,
+     4.26
+    ],
+    [
+     "heads.",
+     4.26,
+     4.8
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "dust bath",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Let's count the sand puffs! One, two, three! Three sand puffs!",
+   "t0": 50.0,
+   "t1": 55.0,
+   "v0": 50.328375,
+   "dur": 4.474166666666667,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.32
+    ],
+    [
+     "count",
+     0.32,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.68
+    ],
+    [
+     "sand",
+     0.68,
+     1.08
+    ],
+    [
+     "puffs!",
+     1.08,
+     1.61
+    ],
+    [
+     "One,",
+     1.99,
+     2.31
+    ],
+    [
+     "two,",
+     2.31,
+     2.55
+    ],
+    [
+     "three!",
+     2.55,
+     3.07
+    ],
+    [
+     "Three",
+     3.23,
+     3.51
+    ],
+    [
+     "sand",
+     3.51,
+     3.92
+    ],
+    [
+     "puffs!",
+     3.92,
+     4.47
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count sand puffs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "A mud bath, or a dust bath, they both cover up the skin.",
+   "t0": 55.0,
+   "t1": 59.6875,
+   "v0": 55.34254166666667,
+   "dur": 3.9794583333333335,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "mud",
+     0.1,
+     0.46
+    ],
+    [
+     "bath,",
+     0.46,
+     0.94
+    ],
+    [
+     "or",
+     0.94,
+     1.16
+    ],
+    [
+     "a",
+     1.16,
+     1.21
+    ],
+    [
+     "dust",
+     1.21,
+     1.66
+    ],
+    [
+     "bath,",
+     1.66,
+     2.13
+    ],
+    [
+     "they",
+     2.42,
+     2.56
+    ],
+    [
+     "both",
+     2.56,
+     2.88
+    ],
+    [
+     "cover",
+     2.88,
+     3.24
+    ],
+    [
+     "up",
+     3.24,
+     3.35
+    ],
+    [
+     "the",
+     3.35,
+     3.42
+    ],
+    [
+     "skin.",
+     3.42,
+     3.979
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "both cover up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Then Tumble goes back for a fresh coat of mud. Splat!",
+   "t0": 59.6875,
+   "t1": 64.0625,
+   "v0": 59.862,
+   "dur": 3.794958333333333,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.26
+    ],
+    [
+     "Tumble",
+     0.26,
+     0.64
+    ],
+    [
+     "goes",
+     0.64,
+     0.92
+    ],
+    [
+     "back",
+     0.92,
+     1.24
+    ],
+    [
+     "for",
+     1.24,
+     1.44
+    ],
+    [
+     "a",
+     1.44,
+     1.47
+    ],
+    [
+     "fresh",
+     1.47,
+     1.87
+    ],
+    [
+     "coat",
+     1.87,
+     2.16
+    ],
+    [
+     "of",
+     2.16,
+     2.26
+    ],
+    [
+     "mud.",
+     2.26,
+     2.68
+    ],
+    [
+     "Splat!",
+     3.09,
+     3.79
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fresh coat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Toss pretend sand over your shoulder. Toss, toss!",
+   "t0": 64.0625,
+   "t1": 70.9375,
+   "v0": 64.19695833333334,
+   "dur": 3.6771666666666665,
+   "words": [
+    [
+     "Toss",
+     0.0,
+     0.33
+    ],
+    [
+     "pretend",
+     0.33,
+     0.79
+    ],
+    [
+     "sand",
+     0.79,
+     1.26
+    ],
+    [
+     "over",
+     1.26,
+     1.4
+    ],
+    [
+     "your",
+     1.4,
+     1.54
+    ],
+    [
+     "shoulder.",
+     1.54,
+     2.14
+    ],
+    [
+     "Toss,",
+     2.54,
+     3.06
+    ],
+    [
+     "toss!",
+     3.06,
+     3.677
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "toss pretend sand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Say it with me. Mud is like sunscreen!",
+   "t0": 70.9375,
+   "t1": 74.375,
+   "v0": 71.21412500000001,
+   "dur": 2.7058333333333335,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.54
+    ],
+    [
+     "me.",
+     0.54,
+     0.87
+    ],
+    [
+     "Mud",
+     1.14,
+     1.42
+    ],
+    [
+     "is",
+     1.42,
+     1.56
+    ],
+    [
+     "like",
+     1.56,
+     1.76
+    ],
+    [
+     "sunscreen!",
+     1.76,
+     2.706
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: sunscreen",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Quick check! What keeps the hot sun off an elephant's skin? Mud, or a cookie?",
+   "t0": 74.375,
+   "t1": 83.4375,
+   "v0": 74.45995833333335,
+   "dur": 5.281791666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.27
+    ],
+    [
+     "check!",
+     0.27,
+     0.74
+    ],
+    [
+     "What",
+     0.74,
+     0.97
+    ],
+    [
+     "keeps",
+     0.97,
+     1.25
+    ],
+    [
+     "the",
+     1.25,
+     1.33
+    ],
+    [
+     "hot",
+     1.33,
+     1.62
+    ],
+    [
+     "sun",
+     1.62,
+     1.9
+    ],
+    [
+     "off",
+     1.9,
+     2.07
+    ],
+    [
+     "an",
+     2.07,
+     2.14
+    ],
+    [
+     "elephant's",
+     2.14,
+     2.75
+    ],
+    [
+     "skin?",
+     2.75,
+     3.22
+    ],
+    [
+     "Mud,",
+     3.76,
+     4.38
+    ],
+    [
+     "or",
+     4.38,
+     4.6
+    ],
+    [
+     "a",
+     4.6,
+     4.63
+    ],
+    [
+     "cookie?",
+     4.63,
+     5.28
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Mud! It is like sunscreen. Super job, friends!",
+   "t0": 83.4375,
+   "t1": 87.52104166666669,
+   "v0": 83.48175000000002,
+   "dur": 3.619291666666667,
+   "words": [
+    [
+     "Mud!",
+     0.0,
+     0.44
+    ],
+    [
+     "It",
+     0.44,
+     0.53
+    ],
+    [
+     "is",
+     0.53,
+     0.77
+    ],
+    [
+     "like",
+     0.77,
+     0.95
+    ],
+    [
+     "sunscreen.",
+     0.95,
+     1.85
+    ],
+    [
+     "Super",
+     2.21,
+     2.56
+    ],
+    [
+     "job,",
+     2.56,
+     2.98
+    ],
+    [
+     "friends!",
+     2.98,
+     3.619
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

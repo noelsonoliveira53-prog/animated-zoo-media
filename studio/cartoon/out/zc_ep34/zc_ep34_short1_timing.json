@@ -1,0 +1,1745 @@
+{
+ "id": "zc_ep34_short1",
+ "total": 88.04450000000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 88.0,
+  "shots": 14,
+  "visual_changes": 94,
+  "mean_gap": 0.94,
+  "longest_gap": 4.88,
+  "longest_gap_at": 63.4,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "mudhole",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 20.6,
+  "first_words_at": 0.42,
+  "shot_mean": 6.29,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "172/172",
+  "sync": {
+   "pauses_checked": 13,
+   "onset_err_mean_ms": 20.8,
+   "onset_err_max_ms": 30.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: how does mud cool?"
+  ],
+  [
+   0.6,
+   "action",
+   "the wet mud fills the wrinkles"
+  ],
+  [
+   1.2,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   2.16,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new place",
+   "the sunny savanna secret 1"
+  ],
+  [
+   3.23,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   3.53,
+   "action",
+   "tumble walks"
+  ],
+  [
+   4.31,
+   "word",
+   "1"
+  ],
+  [
+   5.35,
+   "action",
+   "tumble looks up"
+  ],
+  [
+   6.3,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   6.3,
+   "word",
+   "HOT!"
+  ],
+  [
+   8.44,
+   "new shot",
+   "the sunny savanna question 1a"
+  ],
+  [
+   8.54,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   9.93,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   11.87,
+   "sign",
+   "MUD BATH"
+  ],
+  [
+   12.22,
+   "sign",
+   "SCARF"
+  ],
+  [
+   14.67,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.1,
+   "action",
+   "tumble steps along"
+  ],
+  [
+   15.34,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.01,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.5,
+   "answer",
+   "MUD BATH"
+  ],
+  [
+   17.81,
+   "new place",
+   "the mud hole mud cools"
+  ],
+  [
+   18.44,
+   "action",
+   "mud covers tumble"
+  ],
+  [
+   18.44,
+   "picture",
+   "sa"
+  ],
+  [
+   20.32,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   23.16,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   23.16,
+   "action",
+   "tumble's head bobs"
+  ],
+  [
+   23.16,
+   "word",
+   "COOL!"
+  ],
+  [
+   24.06,
+   "new shot",
+   "the mud hole splish splash"
+  ],
+  [
+   24.11,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   24.29,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   24.29,
+   "picture",
+   "sb"
+  ],
+  [
+   24.8,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   27.62,
+   "action",
+   "tumble lifts his trunk"
+  ],
+  [
+   29.06,
+   "new place",
+   "the picture board question 1b"
+  ],
+  [
+   29.16,
+   "action",
+   "the card drifts"
+  ],
+  [
+   33.02,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   33.02,
+   "sign",
+   "SMOOTH"
+  ],
+  [
+   33.37,
+   "sign",
+   "WRINKLY"
+  ],
+  [
+   33.92,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.48,
+   "action",
+   "the smooth card slides aside"
+  ],
+  [
+   34.96,
+   "thinking dot",
+   "1"
+  ],
+  [
+   35.64,
+   "thinking dot",
+   "2"
+  ],
+  [
+   36.31,
+   "thinking dot",
+   "3"
+  ],
+  [
+   36.8,
+   "answer",
+   "WRINKLY"
+  ],
+  [
+   38.12,
+   "new place",
+   "the picture board (blue) board: wrinkly"
+  ],
+  [
+   38.23,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.23,
+   "word",
+   "WRINKLY!"
+  ],
+  [
+   42.39,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   43.44,
+   "new shot",
+   "the picture board (blue) board: wrinkles hold mud"
+  ],
+  [
+   44.35,
+   "action",
+   "the wet mud fills the wrinkles"
+  ],
+  [
+   45.69,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   47.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   47.85,
+   "word",
+   "COOL!"
+  ],
+  [
+   49.38,
+   "new place",
+   "the zoo gate scrunch your nose"
+  ],
+  [
+   49.56,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.47,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.47,
+   "word",
+   "WRINKLE!"
+  ],
+  [
+   55.05,
+   "action",
+   "milo hops"
+  ],
+  [
+   56.56,
+   "new place",
+   "the picture board count mud splats"
+  ],
+  [
+   56.88,
+   "action",
+   "t's head bobs"
+  ],
+  [
+   59.57,
+   "picture",
+   "m0"
+  ],
+  [
+   59.57,
+   "word",
+   "1"
+  ],
+  [
+   59.91,
+   "picture",
+   "m1"
+  ],
+  [
+   59.91,
+   "word",
+   "2"
+  ],
+  [
+   60.18,
+   "picture",
+   "m2"
+  ],
+  [
+   60.18,
+   "word",
+   "3"
+  ],
+  [
+   62.5,
+   "new place",
+   "the zoo at sunset wiggle and roll"
+  ],
+  [
+   62.77,
+   "action",
+   "milo hops"
+  ],
+  [
+   63.41,
+   "action",
+   "milo hops"
+  ],
+  [
+   63.41,
+   "word",
+   "ROLL!"
+  ],
+  [
+   68.29,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.0,
+   "new place",
+   "the mud hole say it: cool"
+  ],
+  [
+   70.12,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   70.12,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   71.33,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   72.57,
+   "action",
+   "tumble's head bobs"
+  ],
+  [
+   73.44,
+   "new place",
+   "the sunny savanna question 1d"
+  ],
+  [
+   73.54,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   75.05,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   76.34,
+   "sign",
+   "YES"
+  ],
+  [
+   76.69,
+   "sign",
+   "NO"
+  ],
+  [
+   77.91,
+   "thinking dot",
+   "1"
+  ],
+  [
+   78.34,
+   "action",
+   "tumble steps along"
+  ],
+  [
+   78.58,
+   "thinking dot",
+   "2"
+  ],
+  [
+   79.26,
+   "thinking dot",
+   "3"
+  ],
+  [
+   79.74,
+   "answer",
+   "NO"
+  ],
+  [
+   80.94,
+   "new place",
+   "the mud hole great job 1"
+  ],
+  [
+   80.96,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   80.96,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   84.64,
+   "action",
+   "mama nods"
+  ],
+  [
+   85.78,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   85.78,
+   "word",
+   "GREAT!"
+  ],
+  [
+   86.56,
+   "action",
+   "tumble lifts his trunk"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper",
+   "say": "How does mud keep an elephant cool?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.229875,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.28
+    ],
+    [
+     "does",
+     0.28,
+     0.51
+    ],
+    [
+     "mud",
+     0.51,
+     0.85
+    ],
+    [
+     "keep",
+     0.85,
+     1.11
+    ],
+    [
+     "an",
+     1.11,
+     1.2
+    ],
+    [
+     "elephant",
+     1.2,
+     1.74
+    ],
+    [
+     "cool?",
+     1.74,
+     2.23
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: how does mud cool?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Mud secret number one! The sun is very hot on the savanna today.",
+   "t0": 3.125,
+   "t1": 8.4375,
+   "v0": 3.189875,
+   "dur": 4.961166666666666,
+   "words": [
+    [
+     "Mud",
+     0.0,
+     0.34
+    ],
+    [
+     "secret",
+     0.34,
+     0.85
+    ],
+    [
+     "number",
+     0.85,
+     1.12
+    ],
+    [
+     "one!",
+     1.12,
+     1.59
+    ],
+    [
+     "The",
+     2.09,
+     2.16
+    ],
+    [
+     "sun",
+     2.16,
+     2.59
+    ],
+    [
+     "is",
+     2.59,
+     2.8
+    ],
+    [
+     "very",
+     2.8,
+     3.11
+    ],
+    [
+     "hot",
+     3.11,
+     3.55
+    ],
+    [
+     "on",
+     3.55,
+     3.7
+    ],
+    [
+     "the",
+     3.7,
+     3.76
+    ],
+    [
+     "savanna",
+     3.76,
+     4.4
+    ],
+    [
+     "today.",
+     4.4,
+     4.96
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. How can Tumble cool down on a hot day? A mud bath, or a warm scarf?",
+   "t0": 8.4375,
+   "t1": 17.8125,
+   "v0": 8.691041666666665,
+   "dur": 5.488,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "How",
+     0.37,
+     0.63
+    ],
+    [
+     "can",
+     0.63,
+     0.83
+    ],
+    [
+     "Tumble",
+     0.83,
+     1.24
+    ],
+    [
+     "cool",
+     1.24,
+     1.57
+    ],
+    [
+     "down",
+     1.57,
+     1.86
+    ],
+    [
+     "on",
+     1.86,
+     1.96
+    ],
+    [
+     "a",
+     1.96,
+     1.99
+    ],
+    [
+     "hot",
+     1.99,
+     2.27
+    ],
+    [
+     "day?",
+     2.27,
+     2.63
+    ],
+    [
+     "A",
+     3.13,
+     3.18
+    ],
+    [
+     "mud",
+     3.18,
+     3.47
+    ],
+    [
+     "bath,",
+     3.47,
+     4.11
+    ],
+    [
+     "or",
+     4.11,
+     4.35
+    ],
+    [
+     "a",
+     4.35,
+     4.39
+    ],
+    [
+     "warm",
+     4.39,
+     4.81
+    ],
+    [
+     "scarf?",
+     4.81,
+     5.488
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "A mud bath! Elephants cannot sweat like you, so the wet mud helps them stay cool.",
+   "t0": 17.8125,
+   "t1": 24.0625,
+   "v0": 17.91904166666667,
+   "dur": 5.817708333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "mud",
+     0.1,
+     0.52
+    ],
+    [
+     "bath!",
+     0.52,
+     1.06
+    ],
+    [
+     "Elephants",
+     1.32,
+     1.95
+    ],
+    [
+     "cannot",
+     1.95,
+     2.4
+    ],
+    [
+     "sweat",
+     2.4,
+     2.7
+    ],
+    [
+     "like",
+     2.7,
+     2.93
+    ],
+    [
+     "you,",
+     2.93,
+     3.22
+    ],
+    [
+     "so",
+     3.59,
+     3.75
+    ],
+    [
+     "the",
+     3.75,
+     3.84
+    ],
+    [
+     "wet",
+     3.84,
+     4.16
+    ],
+    [
+     "mud",
+     4.16,
+     4.51
+    ],
+    [
+     "helps",
+     4.51,
+     4.83
+    ],
+    [
+     "them",
+     4.83,
+     4.96
+    ],
+    [
+     "stay",
+     4.96,
+     5.24
+    ],
+    [
+     "cool.",
+     5.24,
+     5.818
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "mud cools",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Splish, splash! The cool, wet mud feels so nice on his skin.",
+   "t0": 24.0625,
+   "t1": 29.0625,
+   "v0": 24.276750000000003,
+   "dur": 4.520791666666667,
+   "words": [
+    [
+     "Splish,",
+     0.01,
+     0.52
+    ],
+    [
+     "splash!",
+     0.52,
+     1.29
+    ],
+    [
+     "The",
+     1.66,
+     1.74
+    ],
+    [
+     "cool,",
+     1.74,
+     2.25
+    ],
+    [
+     "wet",
+     2.25,
+     2.59
+    ],
+    [
+     "mud",
+     2.59,
+     2.89
+    ],
+    [
+     "feels",
+     2.89,
+     3.17
+    ],
+    [
+     "so",
+     3.17,
+     3.34
+    ],
+    [
+     "nice",
+     3.34,
+     3.8
+    ],
+    [
+     "on",
+     3.8,
+     3.89
+    ],
+    [
+     "his",
+     3.89,
+     3.99
+    ],
+    [
+     "skin.",
+     3.99,
+     4.52
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "splish splash",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Let's look very close at elephant skin. Is it smooth, or wrinkly?",
+   "t0": 29.0625,
+   "t1": 38.125,
+   "v0": 29.337541666666674,
+   "dur": 5.1379166666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.47
+    ],
+    [
+     "Let's",
+     0.56,
+     0.85
+    ],
+    [
+     "look",
+     0.85,
+     1.02
+    ],
+    [
+     "very",
+     1.02,
+     1.35
+    ],
+    [
+     "close",
+     1.35,
+     1.78
+    ],
+    [
+     "at",
+     1.78,
+     1.85
+    ],
+    [
+     "elephant",
+     1.85,
+     2.36
+    ],
+    [
+     "skin.",
+     2.36,
+     2.89
+    ],
+    [
+     "Is",
+     3.4,
+     3.56
+    ],
+    [
+     "it",
+     3.56,
+     3.68
+    ],
+    [
+     "smooth,",
+     3.68,
+     4.33
+    ],
+    [
+     "or",
+     4.33,
+     4.58
+    ],
+    [
+     "wrinkly?",
+     4.58,
+     5.138
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Wrinkly! Elephant skin has lots of deep wrinkles and tiny cracks.",
+   "t0": 38.125,
+   "t1": 43.4375,
+   "v0": 38.215458333333345,
+   "dur": 4.839625,
+   "words": [
+    [
+     "Wrinkly!",
+     0.01,
+     0.65
+    ],
+    [
+     "Elephant",
+     0.91,
+     1.44
+    ],
+    [
+     "skin",
+     1.44,
+     1.89
+    ],
+    [
+     "has",
+     1.89,
+     2.11
+    ],
+    [
+     "lots",
+     2.11,
+     2.47
+    ],
+    [
+     "of",
+     2.47,
+     2.55
+    ],
+    [
+     "deep",
+     2.55,
+     2.92
+    ],
+    [
+     "wrinkles",
+     2.92,
+     3.56
+    ],
+    [
+     "and",
+     3.56,
+     3.75
+    ],
+    [
+     "tiny",
+     3.75,
+     4.17
+    ],
+    [
+     "cracks.",
+     4.17,
+     4.84
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: wrinkly",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "The wrinkles hold the wet mud and water, so the elephant stays cool for longer.",
+   "t0": 43.4375,
+   "t1": 49.375,
+   "v0": 43.59508333333334,
+   "dur": 5.4155,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "wrinkles",
+     0.11,
+     0.75
+    ],
+    [
+     "hold",
+     0.75,
+     1.08
+    ],
+    [
+     "the",
+     1.08,
+     1.17
+    ],
+    [
+     "wet",
+     1.17,
+     1.48
+    ],
+    [
+     "mud",
+     1.48,
+     1.92
+    ],
+    [
+     "and",
+     1.92,
+     2.09
+    ],
+    [
+     "water,",
+     2.09,
+     2.59
+    ],
+    [
+     "so",
+     2.99,
+     3.14
+    ],
+    [
+     "the",
+     3.14,
+     3.28
+    ],
+    [
+     "elephant",
+     3.28,
+     3.85
+    ],
+    [
+     "stays",
+     3.85,
+     4.25
+    ],
+    [
+     "cool",
+     4.25,
+     4.67
+    ],
+    [
+     "for",
+     4.67,
+     4.86
+    ],
+    [
+     "longer.",
+     4.86,
+     5.41
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: wrinkles hold mud",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Scrunch up your nose. Make lots of wrinkles! Wrinkle, wrinkle!",
+   "t0": 49.375,
+   "t1": 56.5625,
+   "v0": 49.55058333333334,
+   "dur": 3.98,
+   "words": [
+    [
+     "Scrunch",
+     0.01,
+     0.47
+    ],
+    [
+     "up",
+     0.47,
+     0.59
+    ],
+    [
+     "your",
+     0.59,
+     0.69
+    ],
+    [
+     "nose.",
+     0.69,
+     1.33
+    ],
+    [
+     "Make",
+     1.33,
+     1.52
+    ],
+    [
+     "lots",
+     1.52,
+     1.87
+    ],
+    [
+     "of",
+     1.87,
+     1.97
+    ],
+    [
+     "wrinkles!",
+     1.97,
+     2.59
+    ],
+    [
+     "Wrinkle,",
+     2.92,
+     3.44
+    ],
+    [
+     "wrinkle!",
+     3.44,
+     3.98
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "scrunch your nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Let's count the mud splats on Tumble! One, two, three! Three muddy splats!",
+   "t0": 56.5625,
+   "t1": 62.5,
+   "v0": 56.870583333333336,
+   "dur": 5.335083333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.68
+    ],
+    [
+     "mud",
+     0.68,
+     1.0
+    ],
+    [
+     "splats",
+     1.0,
+     1.46
+    ],
+    [
+     "on",
+     1.46,
+     1.62
+    ],
+    [
+     "Tumble!",
+     1.62,
+     2.19
+    ],
+    [
+     "One,",
+     2.7,
+     3.04
+    ],
+    [
+     "two,",
+     3.04,
+     3.31
+    ],
+    [
+     "three!",
+     3.31,
+     4.02
+    ],
+    [
+     "Three",
+     4.02,
+     4.28
+    ],
+    [
+     "muddy",
+     4.28,
+     4.6
+    ],
+    [
+     "splats!",
+     4.6,
+     5.33
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count mud splats",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Wiggle and roll, like you are in the mud. Roll, roll, roll!",
+   "t0": 62.5,
+   "t1": 70.0,
+   "v0": 62.74566666666667,
+   "dur": 4.022708333333333,
+   "words": [
+    [
+     "Wiggle",
+     0.02,
+     0.46
+    ],
+    [
+     "and",
+     0.46,
+     0.66
+    ],
+    [
+     "roll,",
+     0.66,
+     1.04
+    ],
+    [
+     "like",
+     1.16,
+     1.41
+    ],
+    [
+     "you",
+     1.41,
+     1.53
+    ],
+    [
+     "are",
+     1.53,
+     1.64
+    ],
+    [
+     "in",
+     1.64,
+     1.76
+    ],
+    [
+     "the",
+     1.76,
+     1.82
+    ],
+    [
+     "mud.",
+     1.82,
+     2.25
+    ],
+    [
+     "Roll,",
+     2.68,
+     3.2
+    ],
+    [
+     "roll,",
+     3.2,
+     3.58
+    ],
+    [
+     "roll!",
+     3.58,
+     4.02
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "wiggle and roll",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Say it with me. Mud keeps elephants cool!",
+   "t0": 70.0,
+   "t1": 73.4375,
+   "v0": 70.10837500000001,
+   "dur": 2.9941666666666666,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.94
+    ],
+    [
+     "Mud",
+     1.22,
+     1.53
+    ],
+    [
+     "keeps",
+     1.53,
+     1.91
+    ],
+    [
+     "elephants",
+     1.91,
+     2.46
+    ],
+    [
+     "cool!",
+     2.46,
+     2.99
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: cool",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Quick check! Can elephants sweat like you do? Yes, or no?",
+   "t0": 73.4375,
+   "t1": 80.9375,
+   "v0": 73.64254166666669,
+   "dur": 3.7815833333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.25
+    ],
+    [
+     "check!",
+     0.25,
+     0.65
+    ],
+    [
+     "Can",
+     0.65,
+     0.81
+    ],
+    [
+     "elephants",
+     0.81,
+     1.41
+    ],
+    [
+     "sweat",
+     1.41,
+     1.66
+    ],
+    [
+     "like",
+     1.66,
+     1.85
+    ],
+    [
+     "you",
+     1.85,
+     1.96
+    ],
+    [
+     "do?",
+     1.96,
+     2.3
+    ],
+    [
+     "Yes,",
+     2.7,
+     3.17
+    ],
+    [
+     "or",
+     3.17,
+     3.35
+    ],
+    [
+     "no?",
+     3.35,
+     3.78
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "No! Elephants cannot sweat, so the wet mud keeps them cool. Great job, friends!",
+   "t0": 80.9375,
+   "t1": 87.64450000000002,
+   "v0": 81.16412500000003,
+   "dur": 6.060375,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.48
+    ],
+    [
+     "Elephants",
+     0.59,
+     1.12
+    ],
+    [
+     "cannot",
+     1.12,
+     1.57
+    ],
+    [
+     "sweat,",
+     1.57,
+     2.08
+    ],
+    [
+     "so",
+     2.08,
+     2.24
+    ],
+    [
+     "the",
+     2.24,
+     2.33
+    ],
+    [
+     "wet",
+     2.33,
+     2.63
+    ],
+    [
+     "mud",
+     2.63,
+     2.96
+    ],
+    [
+     "keeps",
+     2.96,
+     3.31
+    ],
+    [
+     "them",
+     3.31,
+     3.48
+    ],
+    [
+     "cool.",
+     3.48,
+     3.99
+    ],
+    [
+     "Great",
+     4.62,
+     4.94
+    ],
+    [
+     "job,",
+     4.94,
+     5.4
+    ],
+    [
+     "friends!",
+     5.4,
+     6.06
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,5 +1,48 @@
 # Weekly review (The Animated Zoo), Mondays
 
+## Week Nov 30 - Dec 6, 2026 (read Mon Dec 7, daily run session_014CFVfVKwB3SqvtuUbTJtTt)
+
+Source: Studio > Analytics > Advanced mode (Content), "Last 7 days" = Nov 30 - Dec 6, per-video table sorted by watch time (top 50 rows read: views, watch time,
+subscribers, impressions, CTR, average view duration, % viewed); each title matched to its plan entry's format. Not read this week: traffic sources,
+retention graphs (drop points), likes. Every judgement is against the channel's own median of the rows read.
+
+Channel, 7 days: 110,681 views, 284.7 h watch time, 467,422 thumbnail impressions, CTR 2.6%, average view duration 0:22, +92 subscribers.
+
+### Pillars (only 2D pillars get slots; the 3D songs are "what came before")
+
+| Pillar | Videos in the top 50 | Views | Watch h | Seconds watched per view | Median CTR | Median % viewed |
+|---|---|---|---|---|---|---|
+| 2D adventures | 19 | 6,513 | 72.2 | 39.9 | 2.4% | 9.7% |
+| 2D fact lessons + Guess With Milo | 15 | 3,237 | 31.0 | 34.5 | 3.0% | 10.3% |
+| 2D lesson Shorts (cartoon_short_90) | 3 | 1,036 | 5.9 | 20.5 | 1.3% | 41.1% |
+| Compilations | 0 (none built yet) | - | - | - | - | - |
+| 3D songs and song Shorts (public, no slot) | Lion Short 65,260 / 86.5 h; Nest Short 17,224 / 24.4 h; 9 long songs 3,136 / 27.7 h | | | | | |
+
+Slot decision: NO slot moved. Adventures lead lessons on watch time per view for the second week (39.9 vs 34.5 s; last week 35.7 vs 33.4 s), but lessons win
+on CTR (3.0% vs 2.4%), so watch time per impression is even (about 0.96 vs 1.03 s), and adventures already hold three of the five long slots.
+
+### Top 3 (2D long videos by watch time)
+
+1. "Can Mango Build a Bed in the Trees?" (za_ep22): 959 views, 15.6 h, CTR 2.4%, AVD 0:50 (14.6%), 29,647 impressions (the most of any 2D video).
+2. "Can Tumble Find a Friend to Play With?" (za_ep21): 1,112 views, 11.6 h, CTR 5.0%, AVD 0:34 (9.8%).
+3. "What Do Sea Turtles Eat?" (zc_ep19): 683 views, 7.6 h, CTR 2.5%, AVD 0:37 (10.3%).
+What they share: one named friend (Mango, Tumble) or one animal and one plain, concrete goal in a short "Can ... ?" / "What ... ?" title; the two
+adventures are about a friend doing something together (a bed, a friend to play with). Best hold of the week: "Can a Turtle Leave Its Shell?" and
+"How Does Hazel Find Snacks at Night?" (AVD 0:53), small reach.
+
+### Bottom 3 (2D long videos in the top 50, by % viewed)
+
+1. "How Do Elephants Talk to Each Other?" (zc_ep25): 225 views, CTR 3.8% (above median), AVD 0:22, 5.9%.
+2. "Why Do Monkeys Have Long Tails?" (zc_ep04): 488 views, CTR 1.6% (below median), AVD 0:18, 6.0%.
+3. "Who Looks After a Baby Elephant?" (zc_ep07): 286 views, CTR 6.8% (best of the 2D long videos), AVD 0:19, 6.2% (bottom 3 for the second week).
+zc_ep25 and zc_ep07 are clicked well and lost in the first half-minute: no packaging change; the fix goes to the next lesson builds (docs/IMPROVE.md
+2026-12-07 "views"). zc_ep04 is weak on both: its title was changed in Studio to "Can a Monkey Hang by Its Tail?" (part 2 of the lesson, the most
+visual promise; the thumbnail's EXTRA HAND?! shares no word with it) (saved in Studio and read back after a reload).
+
+### Main-intro test (CLAUDE.md, first-30-s retention)
+
+Not read this week (no retention graph opened).
+
 ## Week Nov 23-29, 2026 (read Mon Nov 30, daily run session_014CFVfY3L8LzdWnUBoG2WAa)
 
 Source: Studio > Analytics > Advanced (Content), "Last 7 days" = Nov 23-29, per-video table (top 50 rows by views read), and the same range by traffic source.

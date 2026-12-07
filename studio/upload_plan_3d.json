@@ -2496,8 +2496,10 @@
   "thumb_set": true,
   "uploaded_note": "Nov 18 daily run about 5:15 PM ET: Studio dialog 'public on November 20, 2026 at 5:30 PM', made for kids, custom thumbnail",
   "title": "Can a Monkey Hang by Its Tail?",
-    "previous_titles": ["Why Do Monkeys Have Long Tails?"],
-    "retitled": "2026-12-07 weekly review (CTR 1.6%, 6.0% viewed)",
+  "previous_titles": [
+   "Why Do Monkeys Have Long Tails?"
+  ],
+  "retitled": "2026-12-07 weekly review (CTR 1.6%, 6.0% viewed)",
   "date": "2026-11-20",
   "time": "5:30 PM",
   "thumb": "brand/zoo/thumb_zc_ep04.jpg",
@@ -5520,7 +5522,7 @@
   "date": "2026-12-07",
   "time": "3:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
@@ -5559,7 +5561,10 @@
    "#Savanna",
    "#KidsCartoon",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "QUk8uxzIWYU",
+  "thumb_set": true,
+  "uploaded": "2026-12-07 daily run (session_014CFVfVKwB3SqvtuUbTJtTt)"
  },
  {
   "file": "cartoon/za_ep37.mp4",

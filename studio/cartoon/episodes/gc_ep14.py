@@ -111,23 +111,24 @@ def FLIES(at, sel, what="the fireflies blink one after the other"):
 # ------------------------------------------------------------------ cameras, props
 # the sunny yard (gyard): the Sun is a prop in the sky; Gizmo hidden unless he is framed
 YSUN = (1150, 470, 1300); YSUNP = (1150, 520, 1300)
-def ysun(name="su", s=.62): return prop(name, A.glowsun, 1250, 380, s, p=(1150, 520, .62))
+def ysun(name="su", s=.62, y=380): return prop(name, A.glowsun, 1250, y, s, p=(1150, 580, .5))
 YQ = (1150, 500, 1500); YQP = (1150, 560, 1500)          # a question in the yard (20% pull-out to 1800)
-def yplant(): return prop("pl", A.sunplant, 1150, 470, .78, p=(1150, 560, .72))
+def yplant(): return prop("pl", A.sunplant, 1150, 640, .78, p=(1150, 780, .6))
+YPLANT = (1150, 560, 1300); YPLANTP = (1150, 600, 1300)
 
 # the night hill (gnight)
 NIGHT = (960, 460, 1700); NIGHTP = (960, 460, 1500)
 def nstars(): return prop("ts", A.twinkles, 960, 330, .95, p=(960, 380, .55))
-def nflies(): return prop("nf", A.flies, 960, 600, .9, p=(960, 600, .58))
-def nmoon(): return prop("mo", A.moonbig, 1250, 300, .9, p=(960, 400, .8))
+def nflies(): return prop("nf", A.flies, 960, 580, 1.2, p=(960, 600, .62))
+def nmoon(): return prop("mo", A.moonbig, 1250, 370, .9, p=(1020, 580, .8))
 NMOON = (1150, 420, 1500); NMOONP = (1020, 450, 1400)
 
 # the shadow-show corner (gshow): the lamp on the floor at x 620, Gizmo at the left (x 230)
-SHOWC = (640, 600, 1300); SHOWCP = (500, 600, 1450)
+SHOWC = (640, 600, 1300); SHOWCP = (470, 600, 1500)
 def slamp(on=False): return prop("lp", lambda p: A.desklamp(p, on), 640, 830, 1.0, p=(600, 830, .9))
 SEE = (960, 540, 1500); SEEP = (960, 560, 1700)
 def sseeball(): return prop("sb", A.seeball, 1250, 560, .62, p=(980, 620, .58))
-SEEW = (1100, 560, 1700); SEEWP = (900, 600, 1800)       # Gizmo, the lamp, the ball and the eye
+SEEW = (1000, 560, 1800); SEEWP = (900, 600, 1800)       # Gizmo, the lamp, the ball and the eye
 
 # the picture board: props between the signs and the caption
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
@@ -136,9 +137,9 @@ def b_trio(): return prop("tr", A.trio, 960, 560, .72, p=(960, 620, .62))
 def b_sun(name="gs"): return prop(name, A.glowsun, 960, 580, .78, p=(960, 640, .9))
 def b_beam(): return prop("bm", A.sunbeam, 960, 600, .8, p=(960, 660, .62))
 def b_plant(): return prop("pl", A.sunplant, 960, 580, .78, p=(960, 660, .72))
-def b_lb(): return prop("lb", A.lampblock, 960, 560, .8, p=(960, 640, .62))
+def b_lb(s=.8, ps=.62): return prop("lb", A.lampblock, 960, 560, s, p=(960, 640, ps))
 def b_fly(name="ff"): return prop(name, A.firefly, 1000, 570, 1.8, p=(1000, 650, 1.6))
-def b_squid(): return prop("sq", A.squid, 960, 600, 1.0, p=(960, 680, 1.0))
+def b_squid(): return prop("sq", A.squid, 960, 540, .9, p=(960, 660, .95))
 def b_ml(): return prop("ml", A.moonlight, 960, 580, .8, p=(960, 650, .64))
 def b_torch(): return prop("tc", A.torch, 960, 590, .8, p=(990, 660, .66))
 def b_see(): return prop("sb", A.seeball, 960, 570, .78, p=(960, 660, .62))
@@ -164,11 +165,11 @@ SHOTS = [
       words=[("w:travels!", "LET'S GO!", .5, .14, 1.0, "sun", (.5, .34), .85)]),
     # ---------------------------------------------------------------- PART 1: the Sun and the stars
     S("paper_gz", BOARD, "Some things make their own light. The light of daytime comes from the Sun!", part=1, trans="iris", tag="own light", pcam=PBOARD, props=[b_sun()], cam2=W(BOARD, .88),
-      fx=[HALO("w:own", "#{p}gs", 6), SUNRAYS(0.2, "#{p}gs-s", 6.0)], words=[("w:daytime", "DAYTIME!", .82, .14, .95, "sun", (.5, .34), .8)]),
-    S("gyard", YQ, "Is the Sun a planet, or a star?", part=1, q=True, tag="question 1", pause=3.2, pcam=YQP, cam2=W(YQ, 1.2), pcam2=W(YQP, 1.2), hide=["gizmo"], props=[ysun()],
+      fx=[HALO("w:own", "#{p}gs", 6), SUNRAYS(0.2, "#{p}gs-s", 6.0)], words=[("w:daytime", "DAYTIME!", .74, .14, .95, "sun", (.5, .34), .8)]),
+    S("gyard", YQ, "Is the Sun a planet, or a star?", part=1, q=True, tag="question 1", pause=3.2, pcam=YQP, cam2=W(YQ, 1.2), pcam2=W(YQP, 1.2), hide=["gizmo"], props=[ysun(y=480)],
       fx=[HALO(0.3, "#{p}su", 6), ("signs", "w:planet,", ["PLANET", "STAR"], 1, "wait:2.0")]),
     S("paper_gz", W(BOARD, .9), "A star! The Sun is our closest star.", part=1, tag="star", pcam=PBOARD, props=[b_sun()], cam2=W(BOARD, .8),
-      fx=[HALO("w:star!", "#{p}gs", 4), SUNRAYS(0.2, "#{p}gs-s", 4.0)], words=[("w:star!", "STAR!", .82, .14, 1.1, "sun", (.5, .34), .9)]),
+      fx=[HALO("w:star!", "#{p}gs", 4), SUNRAYS(0.2, "#{p}gs-s", 4.0)], words=[("w:star!", "STAR!", .74, .14, 1.1, "sun", (.5, .34), .9)]),
     S("gyard", (900, 600, 1800), "A star is a hot, glowing ball of gas. Never look right at the Sun!", part=1, tag="ball of gas", pcam=GP("gyard"), cam2=(900, 600, 1900), props=[ysun("su", .5)],
       fx=[HALO("w:glowing", "#{p}su", 5), ("to", "w:Never", "#{p}gizmo-body", {"rotation": -6, "svgOrigin": "0 0", "duration": .4, "yoyo": True, "repeat": 1}, "Gizmo turns away from the Sun")],
       words=[("w:glowing", "GLOWING!", .5, .16, 1.0, "sun", (.5, .34), .85)]),
@@ -179,7 +180,7 @@ SHOTS = [
     S("glab", (GX, 640, 1400), "Make a big, round Sun with your arms. Shine, shine!", part=1, q=True, tag="arm sun", pause=2.2, pcam=GP("glab"),
       fx=UP("w:Make", 2.0) + [HOP("w:Shine,:1"), HOP("w:shine!")], words=[("w:Shine,:1", "SHINE!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "Sunlight travels all the way from the Sun to the Earth, through empty space.", part=1, trans="iris", tag="travels", pcam=PBOARD, props=[b_beam()], cam2=W(BOARD, .9),
-      fx=[TRAVEL("w:travels", "#{p}bm", 3.2), ON("w:Earth.", "#{p}bm-lit", "the Earth's side lights up")], words=[("w:Earth.", "EARTH!", .82, .14, 1.0, "sun", (.5, .34), .85)]),
+      fx=[TRAVEL("w:travels", "#{p}bm", 3.2), ON("w:Earth.", "#{p}bm-lit", "the Earth's side lights up")], words=[("w:Earth.", "EARTH!", .74, .14, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", QBIG, "How long does sunlight take to reach us? About eight minutes, or about eight days?", part=1, q=True, tag="question 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_beam()], fx=[TRAVEL(0.3, "#{p}bm", 5.0), ("signs", "w:minutes,", ["MINUTES", "DAYS"], 0, "wait:2.0")]),
     S("paper_gz", W(BOARD, .92), "About eight minutes! Sunlight travels a long, long way to reach us.", part=1, tag="8 minutes", pcam=PBOARD, props=[b_beam()], cam2=W(BOARD, .84),
@@ -187,9 +188,9 @@ SHOTS = [
       words=[("w:minutes!", "8 MINUTES!", .5, .14, .95, "sun", (.5, .34), .8)]),
     S("paper_gz", QBIG, "What uses sunlight to make food? Plants, or rocks?", part=1, q=True, tag="question 4", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_plant()],
       fx=[ON(0.5, "#{p}pl-rays", "sunbeams reach the flower"), ("signs", "w:Plants,", ["PLANTS", "ROCKS"], 0, "wait:2.0")]),
-    S("gyard", YSUN, "Plants! Plants use light energy to make sugar, their food.", part=1, tag="plants", pcam=YSUNP, hide=["gizmo"], props=[yplant()], cam2=W(YSUN, 1.1),
+    S("gyard", YPLANT, "Plants! Plants use light energy to make sugar, their food.", part=1, tag="plants", pcam=YPLANTP, hide=["gizmo"], props=[yplant()], cam2=W(YPLANT, 1.1),
       fx=[ON("w:Plants!", "#{p}pl-rays", "sunbeams reach the leaves"), ON("w:sugar,", "#{p}pl-food", "sparkles of food in the leaves"), PULSE("w:food.", "#{p}pl-food", 2, 1.08)],
-      words=[("w:Plants!", "PLANTS!", .82, .16, 1.0, "sun", (.5, .62), .85)]),
+      words=[("w:Plants!", "PLANTS!", .76, .16, 1.0, "sun", (.5, .34), .85)]),
     S("gbench", (900, 560, 1500), "Say it with me, friends. The Sun is a star! One more time. The Sun is a star!", part=1, q=True, tag="say it", pcam=GPL("gbench"), fx=[HOP("w:Sun:1"), HOP("w:star!:1"), *IDEA("w:time."), HOP("w:star!:2")],
       words=[("w:star!:1", "STAR!", .78, .62, .9, "sun", (.5, .36), .75)]),
     S("paper_gz", BOARD, "The Sun is a star, and its light reaches us in about eight minutes. But what else makes light? Let's see!", part=1, tag="part 1 recap", pcam=PBOARD, props=[b_beam()],
@@ -198,11 +199,11 @@ SHOTS = [
     # ---------------------------------------------------------------- PART 2: things that glow, the Moon
     S("gshow", SHOWC, "People make light too. Click! A lamp gives off its own light!", part=2, trans="iris", tag="lamp", pcam=SHOWCP, cam2=W(SHOWC, 1.08), props=[slamp()],
       fx=[ON("w:Click!", "#{p}lp-glow", "the lamp switches on"), HOP("w:Click!"), *IDEA("w:own")], words=[("w:Click!", "CLICK!", .78, .2, 1.1, "sun", (.5, .34), .9)]),
-    S("paper_gz", QBIG, "Which one makes its own light? The lamp, or the wooden block?", part=2, q=True, tag="question 5", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_lb()],
+    S("paper_gz", QBIG, "Which one makes its own light? The lamp, or the wooden block?", part=2, q=True, tag="question 5", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_lb(1.05, .85)],
       fx=[GLOW(0.4, "#{p}lb-lamp-glow", 3, .5), ("signs", "w:lamp,", ["LAMP", "BLOCK"], 0, "wait:2.0")]),
     S("paper_gz", W(BOARD, .92), "The lamp! The wooden block makes no light. It only bounces light back.", part=2, tag="lamp answer", pcam=PBOARD, props=[b_lb()], cam2=W(BOARD, .84),
       fx=[ON("w:lamp!", "#{p}lb-g0", "a ring around the lamp"), GLOW("w:lamp!", "#{p}lb-lamp-glow", 2, .5), ON("w:bounces", "#{p}lb-g1", "a ring around the block")],
-      words=[("w:lamp!", "LAMP!", .82, .14, 1.1, "sun", (.5, .34), .9)]),
+      words=[("w:lamp!", "LAMP!", .74, .14, 1.1, "sun", (.5, .34), .9)]),
     S("glab", (GX, 640, 1400), "Pretend to switch on a lamp. Click, and glow!", part=2, q=True, tag="click copy", pause=2.2, pcam=GP("glab"),
       fx=[HOP("w:Click,")] + IDEA("w:glow!"), words=[("w:Click,", "CLICK!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "Some animals make their own light, too. Look, a firefly! A firefly is an insect.", part=2, trans="iris", tag="firefly", pcam=PBOARD, props=[b_fly()], cam2=W(BOARD, .88),
@@ -212,22 +213,22 @@ SHOTS = [
     S("gnight", NIGHT, "At the end of its body! Fireflies use their light to talk to each other.", part=2, tag="flies talk", pcam=NIGHTP, cam2=W(NIGHT, 1.1), pcam2=W(NIGHTP, 1.1), hide=["gizmo"],
       props=[nflies()], fx=FLIES("w:end", "#{p}nf"), words=[("w:talk", "BLINK!", .8, .16, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "Many kinds of squid make their own light, too. The deep ocean is full of glowing animals!", part=2, tag="squid", pcam=PBOARD, props=[b_squid()], cam2=W(BOARD, .88),
-      fx=[GLOW("w:squid", "#{p}sq-glow", 7, .25), WAVEARMS(0.3, "#{p}sq", 9)], words=[("w:squid", "SQUID!", .82, .14, 1.0, "sun", (.5, .34), .85)]),
+      fx=[GLOW("w:squid", "#{p}sq-glow", 7, .25), WAVEARMS(0.3, "#{p}sq", 9)], words=[("w:squid", "SQUID!", .74, .14, 1.0, "sun", (.5, .34), .85)]),
     S("glab", (GX, 640, 1400), "Blink like a firefly. Open your hands, close your hands. Glow, blink!", part=2, q=True, tag="blink copy", pause=2.2, pcam=GP("glab"),
       fx=BLINK_HANDS("w:Open", 6) + [HOP("w:close"), HOP("w:Glow,"), HOP("w:blink!"), ("to", "w:blink!", "#{p}gizmo-body", {"rotation": 6, "svgOrigin": "0 0", "duration": .4, "yoyo": True, "repeat": 3}, "Gizmo rocks side to side")], words=[("w:Blink", "BLINK!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
     S("gnight", NMOON, "Does the Moon make its own light? Yes, or no?", part=2, q=True, tag="question 7", pause=3.2, pcam=NMOONP, cam2=W(NMOON, 1.2), pcam2=W(NMOONP, 1.2), hide=["gizmo"],
       props=[nmoon(), nstars()], fx=TWINKLE(0.4, "#{p}ts") + [("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0")]),
     S("paper_gz", BOARD, "No! The Moon does not make its own light. Moonlight is sunlight that bounces off the Moon.", part=2, tag="moonlight", pcam=PBOARD, props=[b_ml()], cam2=W(BOARD, .88),
       fx=[ON("w:sunlight", "#{p}ml-r1", "sunbeams go from the Sun to the Moon"), ON("w:bounces", "#{p}ml-r2", "and bounce from the Moon to the Earth")],
-      words=[("w:bounces", "BOUNCE!", .82, .14, 1.0, "sun", (.5, .34), .85)]),
-    S("gpark", (760, 580, 1500), "Say it with me. Moonlight is sunlight! One more time. Moonlight is sunlight!", part=2, q=True, tag="say it 2", pcam=GPL("gpark"), fx=[HOP("w:Moonlight:1"), HOP("w:sunlight!:1"), *IDEA("w:time."), HOP("w:sunlight!:2")],
-      words=[("w:sunlight!:1", "SUNLIGHT!", .7, .3, .9, "sun", (.5, .67), .75)]),
+      words=[("w:bounces", "BOUNCE!", .74, .14, 1.0, "sun", (.5, .34), .85)]),
+    S("gpark", GCAM("gpark", 1300), "Say it with me. Moonlight is sunlight! One more time. Moonlight is sunlight!", part=2, q=True, tag="say it 2", pcam=GPL("gpark"), fx=[HOP("w:Moonlight:1"), HOP("w:sunlight!:1"), *IDEA("w:time."), HOP("w:sunlight!:2")],
+      words=[("w:sunlight!:1", "SUNLIGHT!", .8, .55, .8, "sun", (.5, .67), .75)]),
     S("paper_gz", BOARD, "Lamps glow, fireflies glow, and the Moon shines with sunlight. Now, how does light travel?", part=2, tag="part 2 recap", pcam=PBOARD, props=[b_trio()],
       fx=[ON("w:Lamps", "#{p}tr-g1", ""), ON("w:fireflies", "#{p}tr-g2", ""), GLOW("w:fireflies", "#{p}tr-fly-glow", 3), ON("w:sunlight.", "#{p}tr-g0", "")],
-      words=[("w:travel?", "HOW?", .82, .14, 1.1, "sun", (.5, .34), .9)]),
+      words=[("w:travel?", "HOW?", .74, .14, 1.1, "sun", (.5, .34), .9)]),
     # ---------------------------------------------------------------- PART 3: how light travels, how we see
     S("paper_gz", BOARD, "Here is a flashlight. Its light usually travels in a straight line!", part=3, trans="iris", tag="flashlight", pcam=PBOARD, props=[b_torch()], cam2=W(BOARD, .9),
-      fx=[RAYS("w:light", "#{p}tc", 1.4)], words=[("w:straight", "STRAIGHT!", .82, .14, .95, "sun", (.5, .34), .8)]),
+      fx=[RAYS("w:light", "#{p}tc", 1.4)], words=[("w:straight", "STRAIGHT!", .74, .14, .95, "sun", (.5, .34), .8)]),
     S("paper_gz", QBIG, "Does light travel in straight lines, or in wiggly lines?", part=3, q=True, tag="question 8", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_torch()],
       fx=[RAYS(0.3, "#{p}tc", 2.4), ("signs", "w:straight", ["STRAIGHT", "WIGGLY"], 0, "wait:2.0")]),
     S("gshow", SHOWC, "Straight lines! Look, the lamp's light goes straight out.", part=3, tag="straight", pcam=SHOWCP, cam2=W(SHOWC, 1.1), props=[slamp(True)],
@@ -236,7 +237,7 @@ SHOTS = [
       fx=WIDEARMS("w:Hold", 2.2) + [HOP("w:Zoom!")], words=[("w:Zoom!", "ZOOM!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "We see things because of light. The lamp's light bounces off the ball.", part=3, trans="iris", tag="see ball", pcam=PBOARD, props=[b_see()], cam2=W(BOARD, .9),
       fx=[ON("w:lamp's", "#{p}sb-r1", "an arrow of light from the lamp to the ball"), ON("w:ball.", "#{p}sb-r2", "an arrow from the ball to the eye")],
-      words=[("w:see", "SEE!", .82, .14, 1.1, "sun", (.5, .34), .9)]),
+      words=[("w:see", "SEE!", .74, .14, 1.1, "sun", (.5, .34), .9)]),
     S("paper_gz", QBIG, "What helps us see the ball? Light, or a loud sound?", part=3, q=True, tag="question 9", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_see()],
       fx=[GLOW(0.4, "#{p}sb-lamp-glow", 3, .5), ("signs", "w:Light,", ["LIGHT", "SOUND"], 0, "wait:2.0")]),
     S("gshow", SEEW, "Light! Everything in the room bounces back the lamp's light, so we can see it.", part=3, tag="see answer", pcam=SEEWP, cam2=W(SEEW, 1.08), props=[sseeball()],
@@ -247,7 +248,7 @@ SHOTS = [
       props=[sseeball()], fx=[ON("w:bounces", "#{p}sb-r1", ""), ON("w:back", "#{p}sb-r2", ""), GLOW("w:Lamps", "#{p}sb-lamp-glow", 3, .5)],
       words=[("w:No!", "NO!", .82, .2, 1.1, "sun", (.5, .34), .9)]),
     S("paper_gz", BOARD, "Light is a kind of energy that we can see!", part=3, trans="iris", tag="energy", pcam=PBOARD, props=[b_sun()], cam2=W(BOARD, .88),
-      fx=[HALO("w:energy", "#{p}gs", 5), SUNRAYS(0.2, "#{p}gs-s", 4.0)], words=[("w:energy", "ENERGY!", .82, .14, 1.0, "sun", (.5, .34), .85)]),
+      fx=[HALO("w:energy", "#{p}gs", 5), SUNRAYS(0.2, "#{p}gs-s", 4.0)], words=[("w:energy", "ENERGY!", .74, .14, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", QBIG, "When you switch on a flashlight, does its light go fast, or slow?", part=3, q=True, tag="question 10", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_torch()],
       fx=[RAYS("w:switch", "#{p}tc", .5), ("signs", "w:fast,", ["FAST", "SLOW"], 0, "wait:2.0")]),
     S("gyard", (900, 600, 1800), "Super fast! Light is the fastest thing there is.", part=3, tag="fast", pcam=GP("gyard"), cam2=(900, 600, 1900), props=[ysun("su", .5)],
@@ -270,13 +271,13 @@ SHOTS = [
     S("paper_gz", QBIG, "Where does moonlight come from? The Sun, or a lamp inside the Moon?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), trans="iris",
       props=[b_ml()], fx=[("signs", "w:Sun,", ["THE SUN", "A LAMP"], 0, "wait:2.0")]),
     S("gnight", NMOON, "The Sun! Moonlight is sunlight that bounces off the Moon.", part=4, tag="quiz 2 answer", pcam=NMOONP, cam2=W(NMOON, 1.1), pcam2=W(NMOONP, 1.1), hide=["gizmo"],
-      props=[nmoon(), nstars()], fx=TWINKLE("w:Moonlight", "#{p}ts") + [PULSE("w:bounces", "#{p}mo", 2, 1.05)], words=[("w:Sun!", "THE SUN!", .5, .16, 1.0, "sun", (.5, .34), .85)]),
+      props=[nmoon()], fx=[PULSE("w:Moonlight", "#{p}mo", 2, 1.05), PULSE("w:bounces", "#{p}mo", 2, 1.05)], words=[("w:Sun!", "THE SUN!", .3, .3, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", QBIG, "What can make its own light? A firefly, or a rock?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), trans="iris", props=[b_fly()],
       fx=[FLAP(0.3, "#{p}ff", 20), GLOW(0.5, "#{p}ff-glow", 5, .4), ("signs", "w:firefly,", ["FIREFLY", "ROCK"], 0, "wait:2.0")]),
     S("gnight", NIGHT, "A firefly! Its body makes its own glowing light.", part=4, tag="quiz 3 answer", pcam=NIGHTP, cam2=W(NIGHT, 1.1), pcam2=W(NIGHTP, 1.1), hide=["gizmo"],
-      props=[nflies(), nstars()], fx=FLIES("w:firefly!", "#{p}nf") + TWINKLE("w:light.", "#{p}ts"), words=[("w:firefly!", "FIREFLY!", .78, .16, 1.0, "sun", (.5, .34), .85)]),
+      props=[nflies()], fx=FLIES("w:firefly!", "#{p}nf"), words=[("w:firefly!", "FIREFLY!", .78, .16, 1.0, "sun", (.5, .34), .85)]),
     S("gyard", (900, 600, 1800), "The Sun shines, lamps glow, and fireflies blink. Thanks for exploring with me!", part=4, tag="goodbye", pcam=GP("gyard"), cam2=(900, 600, 1900), props=[ysun("su", .5)],
-      fx=[WAVE("w:Thanks", 5), HOP("w:exploring"), HALO(0.3, "#{p}su", 6), SUNRAYS(0.3, "#{p}su-s", 6.0)], words=[("w:Thanks", "BYE-BYE!", .5, .2, 1.1, "pill", (.5, .36), .9)]),
+      fx=[WAVE("w:Thanks", 5), HOP("w:exploring"), HALO(0.3, "#{p}su", 6), SUNRAYS(0.3, "#{p}su-s", 6.0)], words=[("w:Thanks", "BYE-BYE!", .34, .22, 1.1, "pill", (.5, .36), .9)]),
     *gz_intro_shots(),      # the main intro again, as the last four shots
 ]
 for _s in SHOTS:

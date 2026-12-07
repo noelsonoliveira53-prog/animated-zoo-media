@@ -5644,13 +5644,42 @@
   "date": "2026-12-08",
   "time": "5:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Why Do Elephants Take Mud Baths?",
   "series": "Animal Facts with Milo",
-  "note": "Claimed Dec 7 2026 1:55 AM ET by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfXkY5THKENM7anQCBp): Savanna week, Tumble the baby elephant, why elephants take mud baths. Run note docs/cartoon/runs/zc_ep34.md. Taken over Dec 7 2026 1:25 PM ET by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfYS1dnuMhCgiF6GDvQ): the 1:47 AM build left no episode file, run note or commit after its claim."
+  "note": "Claimed Dec 7 2026 1:55 AM ET by the scheduled 1:47 AM lesson build (session_014CFVfXkY5THKENM7anQCBp), which left nothing after its claim; taken over and built Dec 7 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfYS1dnuMhCgiF6GDvQ): Savanna week, why elephants take mud baths (cool: no sweat, wet mud, wrinkles hold mud and water; sun: thick skin can still sunburn, mud like sunscreen, dust baths; bugs: skin feels a fly land, mud keeps biting bugs away). Facts read at the source that day (San Diego Zoo Wildlife Alliance, Taronga Zoo, WWF UK, University of Geneva, KEYT/Santa Barbara Zoo, National Geographic, Smithsonian; quotes in the episode docstring). Plan check passing; listen.py --episode: no click, CLASH lines only the bed's known E over F, none inside a tune shot (measures, does not hear); stills of every shot in 16:9 and 9:16; frames of the finished files looked at (every answer reveal); 4K, pace, watermark and corner sheets, bookends (lesson), listen.py on the files; thumbnails looked at; review.py PASS. New art the owner has not seen: the elephant-skin lens card (wrinkles with wet mud), a sunscreen bottle, a mud bowl, little flying bugs, a mud-coat shield. Run note docs/cartoon/runs/zc_ep34.md.",
+  "description": "Why do elephants take mud baths? Find Tumble the baby elephant's three mud secrets with Milo the bluebird! A gentle savanna animal lesson for ages 2-6 with questions to answer, mud splats and bugs to count, moves to copy and a quiz at the end.\nKids learn that elephants cannot sweat like we do, so a wet mud bath helps them stay cool, and their wrinkly skin holds the wet mud and water for longer; that elephant skin is thick but can still get a sunburn, so a coat of mud works like sunscreen, and elephants take dust baths too; and that elephant skin is so sensitive it can feel a fly land on it, so mud helps keep the biting bugs away.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance (Elephant); Taronga Zoo (Mud glorious mud); WWF UK (elephants); University of Geneva (How the African elephant cracked its skin to cool off); Santa Barbara Zoo via KEYT (Elephants use mud to keep cool); National Geographic (elephants in mud, Tsavo East); Smithsonian (Do animals get sunburned?).\n\n#TheAnimatedZoo #Elephant #MudBath #AnimalFacts #KidsLearning",
+  "tags": [
+   "why do elephants take mud baths",
+   "elephant mud bath",
+   "elephants for kids",
+   "baby elephant",
+   "elephant facts for kids",
+   "savanna animals for kids",
+   "why do elephants roll in mud",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep34.jpg",
+  "thumb_text": "SPLAT!",
+  "seconds": 381.5,
+  "hashtags_topic": [
+   "#Elephant",
+   "#MudBath"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Elephant",
+   "#MudBath",
+   "#AnimalFacts",
+   "#KidsLearning"
+  ]
  },
  {
   "file": "cartoon/za_ep38.mp4",

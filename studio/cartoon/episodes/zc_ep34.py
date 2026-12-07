@@ -353,10 +353,10 @@ SHORTS = [
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "zc_ep34": {"place": "mudhole", "cam": C("mudhole", "tumble", "all", 900, 40, -40), "actors": [("tumble_mud", 620, 1000, .6, False, "")],
-                "props": [(art3.mud_front, 960, 958, 1.0), (art3.splash, 520, 980, .6)], "words": [("SPLAT!", 1460, 220, 150, "sun")]},
-    "zc_ep34_short1": {"place": "paper", "cam": (960, 660, 1000), "props": [(lambda q: A.skin(q).replace(f'id="{q}-wet" opacity="0"', f'id="{q}-wet" opacity="1"'), 960, 640, 1.0)],
+                "props": [(art3.mud_front, 960, 958, 1.0), (art3.splash, 520, 980, .6)], "words": [("SPLAT!", 1500, 170, 150, "sun")]},
+    "zc_ep34_short1": {"place": "paper", "cam": (960, 660, 1000), "props": [(lambda q: A.skin(q).replace(f'id="{q}-wet" opacity="0"', f'id="{q}-wet" opacity="1"'), 960, 640, .78)],
                        "words": [("WRINKLES!", 540, 1640, 170, "sun")]},
-    "zc_ep34_short2": {"place": "paper_pink", "cam": (960, 660, 1000), "props": [(A.sunscreen, 820, 660, .9), (A.mudbowl, 1130, 820, .55)], "words": [("SUNSCREEN!", 540, 1640, 160, "sun")]},
-    "zc_ep34_short3": {"place": "mudhole", "cam": C("mudhole", "tumble", "head", 780, -60, 40), "actors": [("tumble_mud", 620, 1000, .6, False, "")],
-                       "props": [(art3.mud_front, 960, 958, 1.0), (A.bugs, 560, 560, .9)], "words": [("SHOO!", 540, 1640, 220, "sun")]},
+    "zc_ep34_short2": {"place": "paper_pink", "cam": (960, 660, 1000), "props": [(A.sunscreen, 860, 640, .85), (A.mudbowl, 1070, 860, .42)], "words": [("SUNSCREEN!", 540, 1640, 160, "sun")]},
+    "zc_ep34_short3": {"place": "mudhole", "cam": C("mudhole", "tumble", "head", 900, -110, 40), "actors": [("tumble_mud", 620, 1000, .6, False, "")],
+                       "props": [(art3.mud_front, 960, 958, 1.0), (A.bugs, 680, 560, .9)], "words": [("SHOO!", 540, 1640, 220, "sun")]},
 }

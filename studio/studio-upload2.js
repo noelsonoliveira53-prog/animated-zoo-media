@@ -42,4 +42,19 @@ window.zdate = () => { const di = [...document.querySelectorAll('input')].filter
 window.ztime = () => { const d = document.querySelector('ytcp-uploads-dialog'); const ti = d.querySelector('ytcp-datetime-picker input'); ti.focus(); ti.select(); return { date: d.querySelector('#datepicker-trigger').innerText, time: ti.value, active: document.activeElement === ti }; };
 window.zread = () => { const d = document.querySelector('ytcp-uploads-dialog'); const b = d.querySelector('#done-button'); const r = b.getBoundingClientRect(); return { date: d.querySelector('#datepicker-trigger').innerText, time: d.querySelector('ytcp-datetime-picker input').value, header: (d.querySelector('.progress-label') || {}).innerText, btn: b.innerText.trim(), btnAt: [Math.round((r.x + r.width / 2) * 800 / innerWidth), Math.round((r.y + r.height / 2) * 800 / innerWidth)] }; };   // click only when btn reads "Schedule"
 window.zdone = () => { const s = [...document.querySelectorAll('ytcp-video-share-dialog, tp-yt-paper-dialog, ytcp-dialog')].filter(x => /Video processing|Video scheduled/.test(x.innerText))[0]; const t = s ? s.innerText.slice(0, 260) : [...document.querySelectorAll('tp-yt-paper-dialog')].filter(x => x.offsetParent).map(x => x.innerText.slice(0, 200)); const c = s && s.querySelector('#close-button, ytcp-button#close-button'); if (c) c.click(); return t; };
+// zup(file, localBytes) (Dec 7, 2026): one call after zlive: arms the video (refuses a size different from the local file), Create > Upload videos > Select files by script,
+// zfill, the thumbnail through the uploader's own file input, then zsched. Then: date = REAL click (145,389) + screenshot (calendar open) + triple-click (130,102) + type + Return;
+// time = ztime() (focus + select by script) + type "3:30 PM" + Return, blank click (420,320), zread(), REAL click Schedule, zdone(). Worked 7 of 7 on Dec 7.
+// Do not reload the page (location.href) between uploads: the helpers are lost and eval of a fetched copy is refused (Trusted Types).
+window.zup = async (file, local) => { const sl = ms => new Promise(r => setTimeout(r, ms)); const out = {};
+  out.chan = (document.querySelector('#entity-name') || {}).innerText; if (out.chan !== 'The Animated Zoo') return { error: 'wrong channel', out };
+  out.vbytes = await window.armFile(file, file.split('/').pop(), 'video/mp4'); if (out.vbytes !== local) return { error: 'size mismatch', out };
+  (document.querySelector('ytcp-button.ytcpAppHeaderCreateIcon button') || document.querySelector('ytcp-button.ytcpAppHeaderCreateIcon')).click(); await sl(1200);
+  const up = [...document.querySelectorAll('tp-yt-paper-item')].find(e => /Upload videos/.test(e.innerText)); if (!up) return { error: 'no upload item', out }; up.click(); await sl(2500);
+  const sel = document.querySelector('#select-files-button'); if (!sel) return { error: 'no select', out }; sel.click(); await sl(7000);
+  out.fill = await window.zfill(file); await sl(1000);
+  const tu = document.querySelector('ytcp-uploads-dialog ytcp-thumbnail-uploader'); const inp = tu.querySelector('input[type=file]');
+  if (inp) { inp.click(); out.via = 'input'; } else { const b = [...tu.querySelectorAll('*')].find(e => e.children.length === 0 && /Upload file/.test(e.textContent)); if (b) b.click(); out.via = 'tile'; }
+  await sl(4000); out.thumbImgs = [...tu.querySelectorAll('img')].map(i => (i.src || '').slice(0, 22)); out.q = window.__q.length;
+  out.sched = await window.zsched(); return out; };
 'ready';

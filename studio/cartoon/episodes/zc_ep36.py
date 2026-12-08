@@ -364,24 +364,24 @@ for _s in SHOTS:        # a picture board never drifts closer: it only pulls out
 # Shorts: the first frame shows the mystery nose itself, large, with the question band; a plain cut into the part
 SHORTS = [
     {"id": "zc_ep36_short1", "title": "Whose Long Nose Is This? Guess With Milo", "band": ("WHOSE LONG", "NOSE?"), "thumb_text": "TRUNK!", "part": 1,
-     "extra_first": [S("savanna", CLUE, "A long nose is peeking out from behind the rock! Can you guess whose?", part=1, q=True, tag="hook: whose long nose?", pcam=CLUEP, pcam2=W(CLUEP, .94), cam2=W(CLUE, .94),
+     "extra_first": [S("savanna", (1250, 640, 1000), "A long nose is peeking out from behind the rock! Can you guess whose?", part=1, q=True, tag="hook: whose long nose?", pcam=(1330, 640, 1100), pcam2=(1330, 640, 1040), cam2=(1250, 640, 940),
                        hide=["tumble"], props=[TRUNK(), ROCK()], fx=[CURL(0.1, n=5), TIPS(0.8, n=3)],
                        words=[("w:whose?", "?", .8, .24, 1.8, "sun", (.75, .3), 1.5)])]},
     {"id": "zc_ep36_short2", "title": "Whose Nose Closes in the Sand? Guess With Milo", "band": ("WHOSE NOSE", "CLOSES?"), "thumb_text": "WHOOSH!", "part": 2,
-     "extra_first": [S("wind", DCLUE, "A nose closes in the blowing sand! Can you guess whose?", part=2, q=True, tag="hook: whose nose closes?", pcam=DCLUEP, pcam2=W(DCLUEP, .94), cam2=W(DCLUE, .94),
+     "extra_first": [S("wind", (1000, 450, 1000), "A nose closes in the blowing sand! Can you guess whose?", part=2, q=True, tag="hook: whose nose closes?", pcam=(1000, 500, 1100), pcam2=(1000, 500, 1040), cam2=(1000, 450, 940),
                        hide=["sandy"], props=[CNOSE(), DUNE(), PUFF(), WIND()], fx=[BLOW(0.1), DRIFTX(0.1, "#{p}wd_w", 500, 5), SHUT("w:closes"), OPEN("w:guess")],
                        words=[("w:whose?", "?", .8, .24, 1.8, "sun", (.75, .3), 1.5)])]},
     {"id": "zc_ep36_short3", "title": "Whose Black Nose Is in the Snow? Guess With Milo", "band": ("WHOSE BLACK", "NOSE?"), "thumb_text": "SNIFF SNIFF!", "part": 3,
-     "extra_first": [S("arctic", BCLUE, "A black nose is sniffing over the snow! Can you guess whose?", part=3, q=True, tag="hook: whose black nose?", pcam=BCLUEP, pcam2=W(BCLUEP, .94), cam2=W(BCLUE, .94),
+     "extra_first": [S("arctic", (1040, 500, 1000), "A black nose is sniffing over the snow! Can you guess whose?", part=3, q=True, tag="hook: whose black nose?", pcam=(1040, 540, 1100), pcam2=(1040, 540, 1040), cam2=(1040, 500, 940),
                        hide=["bear"], props=[BNOSE(), BANK(), SNIFF("sz", BX - 60, 420, .6)], fx=[AIR(0.1, "#{p}sz", 4), PULSE(0.4, "#{p}bn", 1.08, 3)],
                        words=[("w:whose?", "?", .8, .24, 1.8, "sun", (.75, .3), 1.5)])]},
 ]
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep36": {"place": "savanna", "cam": (1060, 640, 1300), "props": [(A.trunkpeek, TX + 480, 820, 1.0), (A.boulder, TX + 60, TY + 24, 1.0)],
-                "actors": [("milo", 1560, 760, .75, True, "")], "words": [("SNIFF!", 560, 210, 200, "sun")]},
-    "zc_ep36_short1": {"place": "savanna", "cam": (1120, 700, 1000), "props": [(A.trunkpeek, TX + 480, 820, 1.0), (A.boulder, TX + 60, TY + 24, 1.0)], "words": [("TRUNK!", 540, 1640, 190, "sun")]},
+    "zc_ep36": {"place": "savanna", "cam": (1150, 720, 1150), "props": [(A.trunkpeek, TX + 480, 820, 1.0), (A.boulder, TX + 60, TY + 24, 1.0)],
+                "actors": [("milo", 1590, 880, .66, True, "")], "words": [("SNIFF!", 560, 210, 200, "sun")]},
+    "zc_ep36_short1": {"place": "savanna", "cam": (1300, 700, 1100), "props": [(A.trunkpeek, TX + 480, 820, 1.0), (A.boulder, TX + 60, TY + 24, 1.0)], "words": [("TRUNK!", 540, 1640, 190, "sun")]},
     "zc_ep36_short2": {"place": "wind", "cam": (1000, 560, 1000), "props": [(A.cnose, SX + 100, 420, .7), (lambda q: A12.dune_mound(q, 1500, 700), SX + 100, SY + 60, 1.0)], "words": [("WHOOSH!", 540, 1640, 190, "sun")]},
-    "zc_ep36_short3": {"place": "arctic", "cam": (1040, 560, 1000), "props": [(A27.nose, BX + 80, 500, .6), (lambda q: A12.snow_bank(q, 1600, 600), BX + 40, BY + 60, 1.0)], "words": [("SNIFF SNIFF!", 540, 1640, 150, "sun")]},
+    "zc_ep36_short3": {"place": "arctic", "cam": (1040, 560, 1000), "props": [(A27.nose, BX + 80, 390, .7), (lambda q: A12.snow_bank(q, 1600, 600), BX + 40, BY + 60, 1.0)], "words": [("SNIFF SNIFF!", 540, 1640, 150, "sun")]},
 }

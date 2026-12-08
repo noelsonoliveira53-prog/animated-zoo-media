@@ -5967,12 +5967,41 @@
   "date": "2026-12-10",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Whose Nose Is This? Guess With Milo",
   "series": "Guess With Milo",
-  "note": "Claimed Dec 8 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfXNTnoH4CNhWqjpmYf): Guess With Milo, whose nose is this (elephant Tumble, camel Sandy, polar bear Poppy). In production."
+  "note": "Claimed and built Dec 8 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfXNTnoH4CNhWqjpmYf): Guess With Milo, whose nose is this (elephant Tumble: the trunk is a nose and top lip together, two nostrils, breathes and smells, grabs food; camel Sandy: slit nostrils that close against blowing sand, long eyelashes; polar bear Poppy: black nose, very strong sense of smell, sniffs the wind, smells food far away and under the snow). Facts read at the source that day (SDZWA, SDZWA Library elephant and camel fact sheets, Born Free, IFAW, NHM London, Nat Geo Kids, Denver Zoo, SeaWorld, Columbus Zoo, Toronto Zoo, University of Alberta; quotes in the episode docstring). Plan check passing; listen.py --episode: no click, CLASH lines only the bed's known E over F and the answer ding, none inside a tune shot (measures, does not hear); stills of every shot in 16:9 and 9:16 (end and +1.0 s); frames of the finished files looked at (every answer reveal); 4K, pace, watermark and corner sheets, bookends (lesson), listen.py on the files; thumbnails looked at; review.py PASS. New art the owner has not seen: a big grey boulder, Tumble's trunk drawn big as the clue, a camel snout card (front view, slit nostrils), sniff and smell lines, a nose-and-lip card, a camel eye card, a small snow heap. Run note docs/cartoon/runs/zc_ep36.md. NOT uploaded: the daily run schedules it.",
+  "description": "Whose nose is this? A long grey nose is peeking out from behind a rock! Play Guess With Milo: look at three mystery noses, say your guess, and meet the animal! A gentle guessing game for ages 2-6 with Milo the bluebird, with answer signs, thinking time, moves to copy and a quiz at the end.\nKids learn that an elephant's trunk is its nose and top lip together, with two nostrils at the end to breathe and smell, and that it can grab food; that a camel can close its long, thin nostrils to keep the blowing sand out, and its long eyelashes keep sand out of its eyes; and that a polar bear has a black nose and a very strong sense of smell, so it can smell food far, far away and even under the snow.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance (Elephant; Library fact sheets: African elephant, Camels); Born Free (Why do elephants have trunks?); IFAW (Animals with big noses); Natural History Museum, London (How do camels survive in deserts?); National Geographic Kids (Bactrian camel); Denver Zoo (Bactrian camel); SeaWorld (Polar bear senses); Columbus Zoo (Polar bear); Toronto Zoo (Polar bear); University of Alberta (How polar bears find their prey).\n\n#TheAnimatedZoo #AnimalNoses #GuessTheAnimal #AnimalFacts #KidsLearning",
+  "tags": [
+   "whose nose is this",
+   "guess with milo",
+   "guess the animal",
+   "animal noses for kids",
+   "elephant trunk",
+   "camel nose",
+   "polar bear nose",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep36.jpg",
+  "thumb_text": "SNIFF!",
+  "seconds": 377.1,
+  "hashtags_topic": [
+   "#AnimalNoses",
+   "#GuessTheAnimal"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#AnimalNoses",
+   "#GuessTheAnimal",
+   "#AnimalFacts",
+   "#KidsLearning"
+  ]
  }
 ]

@@ -59,7 +59,7 @@ def bigtree(pid, green=1, red=0):
              f'<path d="M-20 -300 L-150 -430 M20 -320 L140 -450" stroke="{BARK}" stroke-width="26" stroke-linecap="round"/>')
     base = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{YEL if k % 2 else ORG}"/>' for k, (x, y, r) in enumerate(_CROWN))
     dots = "".join(f'<circle cx="{x}" cy="{y}" r="{r * .45:.0f}" fill="{YEL}" opacity=".8"/>' for x, y, r in _CROWN[1::2])
-    reds = "".join(f'<circle cx="{x}" cy="{y}" r="{r * .7:.0f}" fill="{RED}"/>' for x, y, r in _CROWN[::3])
+    reds = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{RED if k % 2 else "#d0383a"}"/>' for k, (x, y, r) in enumerate(_CROWN[::3]))      # whole parts of the crown turn red (smaller dots looked like apples)
     grn = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{LGREEN if k % 2 else "#45a845"}"/>' for k, (x, y, r) in enumerate(_CROWN))
     pts = [(-200, -420, 20, ORG), (180, -440, -24, YEL), (-60, -500, 10, RED), (90, -380, -14, ORG)]
     lv = "".join(f'<g id="{pid}-l{k}" opacity="0"><g transform="translate({x} {y}) rotate({a}) scale(.22)">{leaf(f"{pid}-lv{k}", 0, 1 if c == RED else 0)}</g></g>' for k, (x, y, a, c) in enumerate(pts))

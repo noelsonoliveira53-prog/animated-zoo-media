@@ -111,9 +111,9 @@ def SWAY(at, n=3, what="Gizmo sways side to side, like a leaf floating down"):
 
 # ------------------------------------------------------------------ cameras, props
 # the park, in summer (gpark) and in autumn (gfall): Gizmo on the path at the left, a big tree as a prop on the right
-TREE = (1250, 650, 1400); TREEP = (1250, 600, 1500)
-def tree(green=1, red=0, name="bt", s=.85): return prop(name, lambda p: A.bigtree(p, green, red), 1250, 1000, s, p=(1250, 1000, s))
-TREEQ = (1250, 640, 1500); TREEQP = (1250, 560, 1600)
+TREE = (1250, 610, 1400); TREEP = (1250, 640, 1500)
+def tree(green=1, red=0, name="bt", s=.85): return prop(name, lambda p: A.bigtree(p, green, red), 1250, 1000, s, p=(1250, 1000, .66))      # 9:16: smaller, so its crown sits under the word and the signs
+TREEQ = (1250, 600, 1500); TREEQP = (1250, 560, 1600)
 GTREE = (900, 600, 1800)                                     # Gizmo and the tree
 def fdrift(): return prop("fd", A.fallers, 1150, 520, 1.0, p=(1150, 480, .62))
 # the yard with the Sun low in the sky (fall: less daylight)
@@ -126,7 +126,7 @@ def b_leaf(name="lf", green=1, red=0, sp=0): return prop(name, lambda p: A.leaf(
 def b_sunleaf(): return prop("sl", A.sunleaf, 960, 580, .85, p=(960, 660, .72))
 def b_day(): return prop("db", A.daybar, 960, 600, 1.0, p=(960, 660, .74))
 def b_carrot(): return prop("cl", A.carrotleaf, 960, 560, .85, p=(960, 650, .75))
-def b_pine(): return prop("pm", A.pinemaple, 960, 540, .8, p=(960, 640, .72))
+def b_pine(): return prop("pm", A.pinemaple, 960, 600, .62, p=(960, 660, .62))
 def b_trio(): return prop("tr", A.leaftrio, 960, 580, .85, p=(960, 650, .72))
 
 
@@ -134,7 +134,7 @@ SHOTS = [
     # ---------------------------------------------------------------- HOOK (the first frame: a big green tree that turns orange)
     S("gfall", TREE, "Why do leaves change color? Look! This green tree is turning yellow and orange!", q=True, tag="hook: the tree", pcam=TREEP, hide=["gizmo"], props=[tree()],
       cam2=W(TREE, 1.08), fx=[FADE("w:turning", "#{p}bt-gr", 2.6, 0, "the green crown fades to yellow and orange"), *DROPS("w:orange!", "#{p}bt")],
-      words=[("w:orange!", "WOW!", .2, .16, 1.0, "sun", (.5, .62), .85)]),
+      words=[("w:orange!", "WOW!", .2, .16, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "Green leaves can turn yellow, orange, and even red!", tag="hook: three leaves", pcam=PBOARD, props=[b_trio()], cam2=W(BOARD, .9),
       fx=[ON("w:Green", "#{p}tr-g0", "a ring around the green leaf"), ON("w:orange,", "#{p}tr-g1", "a ring around the yellow leaf"), ON("w:red!", "#{p}tr-g2", "a ring around the red leaf")],
       words=[("w:red!", "COLORS!", .5, .14, 1.0, "sun", (.5, .34), .85)]),
@@ -158,7 +158,7 @@ SHOTS = [
     S("paper_gz", QBIG, "Where is the chlorophyll? Inside the leaf, or inside a rock?", part=1, q=True, tag="question 1b", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_leaf()],
       fx=[PULSE(0.5, "#{p}lf", 2, 1.04), ("signs", "w:leaf,", ["LEAF", "ROCK"], 0, "wait:2.0")]),
     S("gpark", TREE, "Inside the leaf! Every green leaf on this tree is full of chlorophyll.", part=1, tag="leaf answer", pcam=TREEP, cam2=W(TREE, 1.08), hide=["gizmo"], props=[tree()],
-      fx=[PULSE("w:Every", "#{p}bt-gr", 2, 1.03), PULSE("w:full", "#{p}bt-gr", 1, 1.03)], words=[("w:leaf!", "IN THE LEAF!", .2, .16, .9, "sun", (.5, .62), .75)]),
+      fx=[PULSE("w:Every", "#{p}bt-gr", 2, 1.03), PULSE("w:full", "#{p}bt-gr", 1, 1.03)], words=[("w:leaf!", "IN THE LEAF!", .2, .16, .9, "sun", (.5, .34), .75)]),
     S("paper_gz", BOARD, "Chlorophyll uses sunlight to make food for the tree. Sweet sugar!", part=1, tag="food", pcam=PBOARD, props=[b_sunleaf()], cam2=W(BOARD, .9),
       fx=[ON("w:sunlight", "#{p}sl-rays", "sunbeams reach the leaf"), ON("w:food", "#{p}sl-lf-sp", "sparkles of sugar in the leaf"), PULSE("w:Sweet", "#{p}sl-lf-sp", 2, 1.08)],
       words=[("w:sugar!", "SUGAR!", .74, .14, 1.0, "sun", (.5, .34), .85)]),
@@ -171,7 +171,7 @@ SHOTS = [
     S("paper_gz", QBIG, "In summer, does a leaf make lots of chlorophyll, or none at all?", part=1, q=True, tag="question 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_leaf()],
       fx=[PULSE(0.5, "#{p}lf-gr", 2, 1.04), ("signs", "w:lots", ["LOTS", "NONE"], 0, "wait:2.0")]),
     S("gpark", TREE, "Lots! That is why summer leaves look so green.", part=1, tag="lots", pcam=TREEP, cam2=W(TREE, 1.08), hide=["gizmo"], props=[tree()],
-      fx=[PULSE("w:Lots!", "#{p}bt-gr", 2, 1.03)], words=[("w:Lots!", "LOTS!", .2, .16, 1.1, "sun", (.5, .62), .9)]),
+      fx=[PULSE("w:Lots!", "#{p}bt-gr", 2, 1.03)], words=[("w:Lots!", "LOTS!", .2, .16, 1.1, "sun", (.5, .34), .9)]),
     S("gbench", (900, 560, 1500), "Say it with me, friends. Chlorophyll makes leaves green! One more time. Chlorophyll makes leaves green!", part=1, q=True, tag="say it", pcam=GPL("gbench"),
       fx=[HOP("w:Chlorophyll:1"), HOP("w:green!:1"), *IDEA("w:time."), HOP("w:green!:2")], words=[("w:green!:1", "GREEN!", .78, .62, .9, "sun", (.5, .36), .75)]),
     S("paper_gz", BOARD, "Chlorophyll makes leaves green, and it makes food from sunlight. But why do leaves change in the fall? Let's see!", part=1, tag="part 1 recap", pcam=PBOARD, props=[b_sunleaf()],
@@ -191,7 +191,7 @@ SHOTS = [
     S("paper_gz", QBIG, "When the green fades, what colors show? Yellow and orange, or blue?", part=2, q=True, tag="question 5", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_leaf()],
       fx=[FADE(0.6, "#{p}lf-gr", 2.0, .45, "the green starts to fade"), ("signs", "w:Yellow", ["YELLOW", "BLUE"], 0, "wait:2.0")]),
     S("gfall", TREE, "Yellow and orange! The leaves turn bright and warm.", part=2, tag="yellow answer", pcam=TREEP, cam2=W(TREE, 1.08), hide=["gizmo"], props=[tree()],
-      fx=[FADE("w:Yellow", "#{p}bt-gr", 2.2, 0, "the green crown turns yellow and orange"), *DROPS("w:warm.", "#{p}bt")], words=[("w:Yellow", "ORANGE!", .2, .16, 1.0, "sun", (.5, .62), .85)]),
+      fx=[FADE("w:Yellow", "#{p}bt-gr", 2.2, 0, "the green crown turns yellow and orange"), *DROPS("w:warm.", "#{p}bt")], words=[("w:Yellow", "ORANGE!", .2, .16, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "Here is a secret. The yellow and orange were in the leaf all along! The green was hiding them, like a blanket!", part=2, tag="secret", pcam=PBOARD, props=[b_leaf()], cam2=W(BOARD, .88),
       fx=[PEEK("w:yellow", "#{p}lf-gr")], words=[("w:hiding", "HIDING!", .78, .14, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", QBIG, "Was the yellow in the leaf all summer long? Yes, or no?", part=2, q=True, tag="question 6", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_leaf()],
@@ -215,11 +215,11 @@ SHOTS = [
     S("paper_gz", QBIG, "Was the red hiding all summer, or is it made new in the fall?", part=3, q=True, tag="question 7", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_leaf("lf", 0, 1)],
       fx=[("signs", "w:hiding", ["HIDING", "NEW"], 1, "wait:2.0")]),
     S("gfall", TREE, "Made new! Red is a new color, made in the fall.", part=3, tag="new answer", pcam=TREEP, cam2=W(TREE, 1.08), hide=["gizmo"], props=[tree(0)],
-      fx=[FADE("w:Red", "#{p}bt-rd", 1.6, 1, "red patches appear on the tree")], words=[("w:new!", "NEW!", .2, .16, 1.1, "sun", (.5, .62), .9)]),
+      fx=[FADE("w:Red", "#{p}bt-rd", 1.6, 1, "red patches appear on the tree")], words=[("w:new!", "NEW!", .2, .16, 1.1, "sun", (.5, .34), .9)]),
     S("glab", (GX, 640, 1400), "Float like a falling leaf. Sway this way, sway that way, and land softly.", part=3, q=True, tag="sway copy", pause=2.2, pcam=GP("glab"),
       fx=[SWAY("w:Sway:1", 3), ("hop", "w:softly.", "gizmo", 1)], words=[("w:Sway:1", "SWAY!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
     S("gfall", TREE, "Then many trees drop their leaves. That saves energy for winter.", part=3, trans="iris", tag="drop", pcam=TREEP, cam2=W(TREE, 1.08), hide=["gizmo"], props=[tree(0, 1)],
-      fx=DROPS("w:drop", "#{p}bt"), words=[("w:winter.", "WINTER!", .2, .16, 1.0, "sun", (.5, .62), .85)]),
+      fx=DROPS("w:drop", "#{p}bt"), words=[("w:winter.", "WINTER!", .2, .16, 1.0, "sun", (.5, .34), .85)]),
     S("gfall", TREEQ, "Why do trees drop their leaves? To save energy, or to play a game?", part=3, q=True, tag="question 8", pause=3.2, pcam=TREEQP, cam2=W(TREEQ, 1.2), pcam2=W(TREEQP, 1.2), hide=["gizmo"],
       props=[tree(0, 1), fdrift()], fx=DRIFT(0.4, "#{p}fd") + [("signs", "w:save", ["ENERGY", "A GAME"], 0, "wait:2.0")]),
     S("gfall", GTREE, "To save energy! In winter, a tree lives on what it stored up in summer.", part=3, tag="energy", pcam=GP("gfall"), cam2=W(GTREE, 1.05), props=[tree(0, 1)],
@@ -245,7 +245,7 @@ SHOTS = [
     S("paper_gz", QBIG, "What makes leaves green? Chlorophyll, or green paint?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_leaf()],
       fx=[("signs", "w:Chlorophyll,", ["CHLOROPHYLL", "PAINT"], 0, "wait:2.0")]),
     S("gpark", TREE, "Chlorophyll! It makes leaves green, and makes food from sunlight.", part=4, tag="quiz 1 answer", pcam=TREEP, cam2=W(TREE, 1.08), hide=["gizmo"], props=[tree()],
-      fx=[PULSE("w:green,", "#{p}bt-gr", 2, 1.03)], words=[("w:Chlorophyll!", "GREEN!", .2, .16, 1.0, "sun", (.5, .62), .85)]),
+      fx=[PULSE("w:green,", "#{p}bt-gr", 2, 1.03)], words=[("w:Chlorophyll!", "GREEN!", .2, .16, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", QBIG, "What tells leaves to stop making green? Shorter days, or loud music?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), trans="iris",
       props=[b_day()], fx=[SHRINK(0.4, "#{p}db", .5, 3.0), ("signs", "w:Shorter", ["SHORT DAYS", "MUSIC"], 0, "wait:2.0")]),
     S("gyard", (900, 600, 1800), "Shorter days! Less sunlight, so the green fades away.", part=4, tag="quiz 2 answer", pcam=GP("gyard"), cam2=(900, 600, 1900), props=[ylow()],
@@ -255,7 +255,7 @@ SHOTS = [
     S("paper_gz", W(BOARD, .92), "Yellow! And red is a brand new color, made in the fall.", part=4, tag="quiz 3 answer", pcam=PBOARD, props=[b_trio()], cam2=W(BOARD, .84),
       fx=[ON("w:Yellow!", "#{p}tr-g1", "a ring around the yellow leaf"), ON("w:red", "#{p}tr-g2", "a ring around the red leaf")], words=[("w:Yellow!", "YELLOW!", .5, .14, 1.0, "sun", (.5, .34), .85)]),
     S("gfall", GTREE, "Green, yellow, orange, and red. Thanks for exploring with me!", part=4, tag="goodbye", pcam=GP("gfall"), cam2=W(GTREE, 1.05), props=[tree(0, 1)],
-      fx=[WAVE("w:Thanks", 5), HOP("w:exploring"), *DROPS(0.4, "#{p}bt")], words=[("w:Thanks", "BYE-BYE!", .5, .16, 1.1, "pill", (.5, .36), .9)]),
+      fx=[WAVE("w:Thanks", 5), HOP("w:exploring"), *DROPS(0.4, "#{p}bt")], words=[("w:Thanks", "BYE-BYE!", .3, .16, 1.1, "pill", (.5, .36), .9)]),
     *gz_intro_shots(),      # the main intro again, as the last four shots
 ]
 for _s in SHOTS:

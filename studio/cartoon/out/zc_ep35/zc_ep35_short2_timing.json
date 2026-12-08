@@ -1,0 +1,1868 @@
+{
+ "id": "zc_ep35_short2",
+ "total": 88.95925000000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.0,
+  "shots": 15,
+  "visual_changes": 105,
+  "mean_gap": 0.85,
+  "longest_gap": 4.78,
+  "longest_gap_at": 27.6,
+  "over_6s": [],
+  "places": [
+   "hotdunes",
+   "rocky",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 28.4,
+  "first_words_at": 0.42,
+  "shot_mean": 5.93,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "182/182",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 37.3,
+   "onset_err_max_ms": 110.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: walk on hot sand?"
+  ],
+  [
+   0.4,
+   "action",
+   "heat lines rise"
+  ],
+  [
+   0.4,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   1.4,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   1.79,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new place",
+   "the hot dunes at midday secret 2"
+  ],
+  [
+   3.23,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   3.23,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   3.52,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   4.36,
+   "word",
+   "2"
+  ],
+  [
+   5.35,
+   "action",
+   "sandy looks"
+  ],
+  [
+   5.84,
+   "word",
+   "HOT SAND!"
+  ],
+  [
+   7.22,
+   "action",
+   "sandy looks"
+  ],
+  [
+   9.69,
+   "new place",
+   "the picture board question 2a"
+  ],
+  [
+   9.79,
+   "action",
+   "the card drifts"
+  ],
+  [
+   12.92,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   12.92,
+   "sign",
+   "SHOE"
+  ],
+  [
+   13.27,
+   "sign",
+   "TOUGH PAD"
+  ],
+  [
+   14.17,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   14.68,
+   "action",
+   "the wrong picture slides away"
+  ],
+  [
+   15.17,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.84,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.52,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.0,
+   "answer",
+   "TOUGH PAD"
+  ],
+  [
+   18.12,
+   "new place",
+   "the picture board (blue) board: tough pad"
+  ],
+  [
+   18.52,
+   "word",
+   "TOUGH PAD!"
+  ],
+  [
+   18.89,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.75,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.12,
+   "new shot",
+   "the picture board (blue) board: pads on hot sand"
+  ],
+  [
+   25.26,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   25.83,
+   "action",
+   "heat lines rise from the sand"
+  ],
+  [
+   25.83,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   25.83,
+   "word",
+   "HOT SAND!"
+  ],
+  [
+   27.19,
+   "new place",
+   "the hot dunes at midday walks on hot sand"
+  ],
+  [
+   27.29,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   27.3,
+   "action",
+   "sandy walks"
+  ],
+  [
+   27.3,
+   "word",
+   "PLOD!"
+  ],
+  [
+   27.59,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   32.37,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   32.37,
+   "action",
+   "sandy nods"
+  ],
+  [
+   33.44,
+   "new place",
+   "the rocky spot rocky ground"
+  ],
+  [
+   33.5,
+   "action",
+   "sandy walks"
+  ],
+  [
+   34.61,
+   "word",
+   "ROCKY!"
+  ],
+  [
+   36.86,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   36.86,
+   "action",
+   "sandy nods"
+  ],
+  [
+   38.12,
+   "new place",
+   "the zoo gate pat your foot"
+  ],
+  [
+   38.4,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.4,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.4,
+   "word",
+   "PAT PAT!"
+  ],
+  [
+   42.73,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.38,
+   "new place",
+   "the hot dunes at midday question 2b"
+  ],
+  [
+   44.48,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   44.48,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   46.23,
+   "action",
+   "sandy's leg lifts"
+  ],
+  [
+   47.91,
+   "sign",
+   "NEAR"
+  ],
+  [
+   48.26,
+   "sign",
+   "HIGH UP"
+  ],
+  [
+   50.9,
+   "thinking dot",
+   "1"
+  ],
+  [
+   51.53,
+   "action",
+   "sandy nods"
+  ],
+  [
+   51.57,
+   "thinking dot",
+   "2"
+  ],
+  [
+   52.24,
+   "thinking dot",
+   "3"
+  ],
+  [
+   52.73,
+   "answer",
+   "HIGH UP"
+  ],
+  [
+   54.06,
+   "new shot",
+   "the hot dunes at midday long legs"
+  ],
+  [
+   54.16,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   54.16,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   54.16,
+   "word",
+   "HIGH UP!"
+  ],
+  [
+   55.45,
+   "picture",
+   "lb"
+  ],
+  [
+   57.12,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   59.69,
+   "new shot",
+   "the hot dunes at midday count legs"
+  ],
+  [
+   59.76,
+   "action",
+   "sandy nods"
+  ],
+  [
+   62.11,
+   "action",
+   "sandy's leg lifts"
+  ],
+  [
+   62.11,
+   "word",
+   "1"
+  ],
+  [
+   62.34,
+   "action",
+   "sandy's leg lifts"
+  ],
+  [
+   62.34,
+   "word",
+   "2"
+  ],
+  [
+   62.58,
+   "action",
+   "sandy's leg lifts"
+  ],
+  [
+   62.58,
+   "word",
+   "3"
+  ],
+  [
+   62.86,
+   "action",
+   "sandy's leg lifts"
+  ],
+  [
+   62.86,
+   "word",
+   "4"
+  ],
+  [
+   65.0,
+   "new place",
+   "the zoo at sunset stand up tall"
+  ],
+  [
+   65.35,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.87,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.87,
+   "word",
+   "TALL!"
+  ],
+  [
+   70.48,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.19,
+   "new place",
+   "the hot dunes at midday say it: tough pads"
+  ],
+  [
+   72.24,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   72.31,
+   "action",
+   "sandy nods"
+  ],
+  [
+   72.31,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.66,
+   "action",
+   "sandy looks"
+  ],
+  [
+   75.62,
+   "new place",
+   "the rocky spot question 2d"
+  ],
+  [
+   75.78,
+   "action",
+   "sandy walks"
+  ],
+  [
+   78.39,
+   "action",
+   "sandy's leg lifts"
+  ],
+  [
+   78.39,
+   "sign",
+   "FEET"
+  ],
+  [
+   78.74,
+   "sign",
+   "EARS"
+  ],
+  [
+   79.3,
+   "action",
+   "her ear twitches"
+  ],
+  [
+   80.41,
+   "thinking dot",
+   "1"
+  ],
+  [
+   81.09,
+   "thinking dot",
+   "2"
+  ],
+  [
+   81.76,
+   "thinking dot",
+   "3"
+  ],
+  [
+   82.25,
+   "answer",
+   "FEET"
+  ],
+  [
+   83.44,
+   "new place",
+   "the hot dunes at midday super 2"
+  ],
+  [
+   83.46,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   83.46,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   83.54,
+   "action",
+   "the heat lines wave"
+  ],
+  [
+   83.99,
+   "action",
+   "sandy's leg lifts"
+  ],
+  [
+   86.7,
+   "action",
+   "sandy nods"
+  ],
+  [
+   86.7,
+   "word",
+   "SUPER!"
+  ],
+  [
+   87.5,
+   "action",
+   "mama nods"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper",
+   "say": "How do camels walk on hot sand?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.2870833333333334,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.23
+    ],
+    [
+     "do",
+     0.23,
+     0.39
+    ],
+    [
+     "camels",
+     0.39,
+     0.97
+    ],
+    [
+     "walk",
+     0.97,
+     1.28
+    ],
+    [
+     "on",
+     1.28,
+     1.37
+    ],
+    [
+     "hot",
+     1.37,
+     1.73
+    ],
+    [
+     "sand?",
+     1.73,
+     2.287
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: walk on hot sand?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Foot secret number two! The sun is hot, and the desert sand gets very hot too.",
+   "t0": 3.125,
+   "t1": 9.6875,
+   "v0": 3.2470833333333333,
+   "dur": 5.98375,
+   "words": [
+    [
+     "Foot",
+     0.01,
+     0.3
+    ],
+    [
+     "secret",
+     0.3,
+     0.8
+    ],
+    [
+     "number",
+     0.8,
+     1.11
+    ],
+    [
+     "two!",
+     1.11,
+     1.6
+    ],
+    [
+     "The",
+     2.01,
+     2.1
+    ],
+    [
+     "sun",
+     2.1,
+     2.45
+    ],
+    [
+     "is",
+     2.45,
+     2.59
+    ],
+    [
+     "hot,",
+     2.59,
+     3.12
+    ],
+    [
+     "and",
+     3.26,
+     3.4
+    ],
+    [
+     "the",
+     3.4,
+     3.47
+    ],
+    [
+     "desert",
+     3.47,
+     3.97
+    ],
+    [
+     "sand",
+     3.97,
+     4.43
+    ],
+    [
+     "gets",
+     4.43,
+     4.74
+    ],
+    [
+     "very",
+     4.74,
+     5.17
+    ],
+    [
+     "hot",
+     5.17,
+     5.53
+    ],
+    [
+     "too.",
+     5.53,
+     5.98
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. What is on the bottom of a camel's foot? A shoe, or a tough pad?",
+   "t0": 9.6875,
+   "t1": 18.125,
+   "v0": 9.770833333333332,
+   "dur": 4.912333333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "What",
+     0.4,
+     0.62
+    ],
+    [
+     "is",
+     0.62,
+     0.77
+    ],
+    [
+     "on",
+     0.77,
+     0.88
+    ],
+    [
+     "the",
+     0.88,
+     0.96
+    ],
+    [
+     "bottom",
+     0.96,
+     1.44
+    ],
+    [
+     "of",
+     1.44,
+     1.53
+    ],
+    [
+     "a",
+     1.53,
+     1.58
+    ],
+    [
+     "camel's",
+     1.58,
+     2.18
+    ],
+    [
+     "foot?",
+     2.18,
+     2.61
+    ],
+    [
+     "A",
+     3.09,
+     3.15
+    ],
+    [
+     "shoe,",
+     3.15,
+     3.83
+    ],
+    [
+     "or",
+     3.83,
+     3.99
+    ],
+    [
+     "a",
+     3.99,
+     4.03
+    ],
+    [
+     "tough",
+     4.03,
+     4.4
+    ],
+    [
+     "pad?",
+     4.4,
+     4.91
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A tough pad! Under each foot is a big, tough, leathery pad.",
+   "t0": 18.125,
+   "t1": 23.125,
+   "v0": 18.423166666666667,
+   "dur": 4.3464583333333335,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "tough",
+     0.1,
+     0.47
+    ],
+    [
+     "pad!",
+     0.47,
+     1.01
+    ],
+    [
+     "Under",
+     1.4,
+     1.6
+    ],
+    [
+     "each",
+     1.6,
+     1.9
+    ],
+    [
+     "foot",
+     1.9,
+     2.17
+    ],
+    [
+     "is",
+     2.17,
+     2.32
+    ],
+    [
+     "a",
+     2.32,
+     2.37
+    ],
+    [
+     "big,",
+     2.37,
+     2.86
+    ],
+    [
+     "tough,",
+     2.86,
+     3.33
+    ],
+    [
+     "leathery",
+     3.33,
+     3.83
+    ],
+    [
+     "pad.",
+     3.83,
+     4.346
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: tough pad",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "The tough pads help a camel walk on the hot sand.",
+   "t0": 23.125,
+   "t1": 27.1875,
+   "v0": 23.309625000000004,
+   "dur": 3.4490416666666666,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.13
+    ],
+    [
+     "tough",
+     0.13,
+     0.48
+    ],
+    [
+     "pads",
+     0.48,
+     1.07
+    ],
+    [
+     "help",
+     1.24,
+     1.44
+    ],
+    [
+     "a",
+     1.44,
+     1.48
+    ],
+    [
+     "camel",
+     1.48,
+     1.95
+    ],
+    [
+     "walk",
+     1.95,
+     2.35
+    ],
+    [
+     "on",
+     2.35,
+     2.46
+    ],
+    [
+     "the",
+     2.46,
+     2.52
+    ],
+    [
+     "hot",
+     2.52,
+     2.9
+    ],
+    [
+     "sand.",
+     2.9,
+     3.449
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: pads on hot sand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Plod, plod, plod. Sandy walks on the hot sand, and her feet are just fine!",
+   "t0": 27.1875,
+   "t1": 33.4375,
+   "v0": 27.298666666666673,
+   "dur": 5.658166666666666,
+   "words": [
+    [
+     "Plod,",
+     0.0,
+     0.49
+    ],
+    [
+     "plod,",
+     0.49,
+     1.0
+    ],
+    [
+     "plod.",
+     1.0,
+     1.58
+    ],
+    [
+     "Sandy",
+     2.11,
+     2.57
+    ],
+    [
+     "walks",
+     2.57,
+     2.97
+    ],
+    [
+     "on",
+     2.97,
+     3.07
+    ],
+    [
+     "the",
+     3.07,
+     3.13
+    ],
+    [
+     "hot",
+     3.13,
+     3.51
+    ],
+    [
+     "sand,",
+     3.51,
+     4.05
+    ],
+    [
+     "and",
+     4.05,
+     4.28
+    ],
+    [
+     "her",
+     4.28,
+     4.37
+    ],
+    [
+     "feet",
+     4.37,
+     4.7
+    ],
+    [
+     "are",
+     4.7,
+     4.78
+    ],
+    [
+     "just",
+     4.78,
+     5.07
+    ],
+    [
+     "fine!",
+     5.07,
+     5.658
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "walks on hot sand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rocky",
+   "say": "Tough pads help on rocky, stony ground too. Step, step!",
+   "t0": 33.4375,
+   "t1": 38.125,
+   "v0": 33.496833333333335,
+   "dur": 4.307791666666667,
+   "words": [
+    [
+     "Tough",
+     0.0,
+     0.31
+    ],
+    [
+     "pads",
+     0.31,
+     0.71
+    ],
+    [
+     "help",
+     0.71,
+     0.96
+    ],
+    [
+     "on",
+     0.96,
+     1.11
+    ],
+    [
+     "rocky,",
+     1.11,
+     1.74
+    ],
+    [
+     "stony",
+     1.74,
+     2.14
+    ],
+    [
+     "ground",
+     2.14,
+     2.53
+    ],
+    [
+     "too.",
+     2.53,
+     2.96
+    ],
+    [
+     "Step,",
+     3.36,
+     3.77
+    ],
+    [
+     "step!",
+     3.77,
+     4.308
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "rocky ground",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Pat the bottom of your foot. Pat, pat, pat!",
+   "t0": 38.125,
+   "t1": 44.375,
+   "v0": 38.344625,
+   "dur": 2.869,
+   "words": [
+    [
+     "Pat",
+     0.06,
+     0.34
+    ],
+    [
+     "the",
+     0.34,
+     0.42
+    ],
+    [
+     "bottom",
+     0.42,
+     0.76
+    ],
+    [
+     "of",
+     0.76,
+     0.83
+    ],
+    [
+     "your",
+     0.83,
+     0.95
+    ],
+    [
+     "foot.",
+     0.95,
+     1.46
+    ],
+    [
+     "Pat,",
+     1.72,
+     2.03
+    ],
+    [
+     "pat,",
+     2.03,
+     2.34
+    ],
+    [
+     "pat!",
+     2.34,
+     2.869
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "pat your foot",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Hmm. Camels have long legs. Is her body near the hot sand, or high above it?",
+   "t0": 44.375,
+   "t1": 54.0625,
+   "v0": 44.553625,
+   "dur": 5.856791666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.41
+    ],
+    [
+     "Camels",
+     0.57,
+     1.1
+    ],
+    [
+     "have",
+     1.1,
+     1.32
+    ],
+    [
+     "long",
+     1.32,
+     1.68
+    ],
+    [
+     "legs.",
+     1.68,
+     2.25
+    ],
+    [
+     "Is",
+     2.74,
+     2.89
+    ],
+    [
+     "her",
+     2.89,
+     2.97
+    ],
+    [
+     "body",
+     2.97,
+     3.36
+    ],
+    [
+     "near",
+     3.36,
+     3.57
+    ],
+    [
+     "the",
+     3.57,
+     3.66
+    ],
+    [
+     "hot",
+     3.66,
+     4.06
+    ],
+    [
+     "sand,",
+     4.06,
+     4.64
+    ],
+    [
+     "or",
+     4.64,
+     4.84
+    ],
+    [
+     "high",
+     4.84,
+     5.23
+    ],
+    [
+     "above",
+     5.23,
+     5.58
+    ],
+    [
+     "it?",
+     5.58,
+     5.857
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "High above it! Long legs keep a camel's body high above the hot ground.",
+   "t0": 54.0625,
+   "t1": 59.6875,
+   "v0": 54.150416666666665,
+   "dur": 5.065958333333334,
+   "words": [
+    [
+     "High",
+     0.01,
+     0.35
+    ],
+    [
+     "above",
+     0.35,
+     0.71
+    ],
+    [
+     "it!",
+     0.71,
+     0.99
+    ],
+    [
+     "Long",
+     1.3,
+     1.75
+    ],
+    [
+     "legs",
+     1.75,
+     2.14
+    ],
+    [
+     "keep",
+     2.14,
+     2.34
+    ],
+    [
+     "a",
+     2.34,
+     2.38
+    ],
+    [
+     "camel's",
+     2.38,
+     2.97
+    ],
+    [
+     "body",
+     2.97,
+     3.33
+    ],
+    [
+     "high",
+     3.33,
+     3.78
+    ],
+    [
+     "above",
+     3.78,
+     4.11
+    ],
+    [
+     "the",
+     4.11,
+     4.18
+    ],
+    [
+     "hot",
+     4.18,
+     4.5
+    ],
+    [
+     "ground.",
+     4.5,
+     5.066
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "long legs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Let's count Sandy's long legs! One, two, three, four! Four long legs!",
+   "t0": 59.6875,
+   "t1": 65.0,
+   "v0": 59.756375,
+   "dur": 5.047041666666667,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.31
+    ],
+    [
+     "count",
+     0.31,
+     0.6
+    ],
+    [
+     "Sandy's",
+     0.6,
+     1.09
+    ],
+    [
+     "long",
+     1.09,
+     1.46
+    ],
+    [
+     "legs!",
+     1.46,
+     1.96
+    ],
+    [
+     "One,",
+     2.35,
+     2.58
+    ],
+    [
+     "two,",
+     2.58,
+     2.82
+    ],
+    [
+     "three,",
+     2.82,
+     3.1
+    ],
+    [
+     "four!",
+     3.1,
+     3.64
+    ],
+    [
+     "Four",
+     3.84,
+     4.16
+    ],
+    [
+     "long",
+     4.16,
+     4.53
+    ],
+    [
+     "legs!",
+     4.53,
+     5.047
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count legs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Stand up tall on your long legs. Tall, tall, tall!",
+   "t0": 65.0,
+   "t1": 72.1875,
+   "v0": 65.34341666666667,
+   "dur": 3.619875,
+   "words": [
+    [
+     "Stand",
+     0.01,
+     0.4
+    ],
+    [
+     "up",
+     0.4,
+     0.53
+    ],
+    [
+     "tall",
+     0.53,
+     0.93
+    ],
+    [
+     "on",
+     0.93,
+     1.04
+    ],
+    [
+     "your",
+     1.04,
+     1.15
+    ],
+    [
+     "long",
+     1.15,
+     1.5
+    ],
+    [
+     "legs.",
+     1.5,
+     2.0
+    ],
+    [
+     "Tall,",
+     2.31,
+     2.74
+    ],
+    [
+     "tall,",
+     2.74,
+     3.11
+    ],
+    [
+     "tall!",
+     3.11,
+     3.62
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "stand up tall",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Say it with me. Tough pads for hot sand!",
+   "t0": 72.1875,
+   "t1": 75.625,
+   "v0": 72.30329166666667,
+   "dur": 2.933625,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.52
+    ],
+    [
+     "me.",
+     0.52,
+     0.86
+    ],
+    [
+     "Tough",
+     1.12,
+     1.43
+    ],
+    [
+     "pads",
+     1.43,
+     1.91
+    ],
+    [
+     "for",
+     1.91,
+     2.03
+    ],
+    [
+     "hot",
+     2.03,
+     2.36
+    ],
+    [
+     "sand!",
+     2.36,
+     2.93
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: tough pads",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rocky",
+   "say": "Quick check! Where are the tough pads? On her feet, or on her ears?",
+   "t0": 75.625,
+   "t1": 83.4375,
+   "v0": 75.77691666666668,
+   "dur": 4.1495,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.23
+    ],
+    [
+     "check!",
+     0.23,
+     0.63
+    ],
+    [
+     "Where",
+     0.63,
+     0.89
+    ],
+    [
+     "are",
+     0.89,
+     0.93
+    ],
+    [
+     "the",
+     0.93,
+     1.04
+    ],
+    [
+     "tough",
+     1.04,
+     1.35
+    ],
+    [
+     "pads?",
+     1.35,
+     1.98
+    ],
+    [
+     "On",
+     2.35,
+     2.49
+    ],
+    [
+     "her",
+     2.49,
+     2.61
+    ],
+    [
+     "feet,",
+     2.61,
+     3.1
+    ],
+    [
+     "or",
+     3.1,
+     3.25
+    ],
+    [
+     "on",
+     3.25,
+     3.36
+    ],
+    [
+     "her",
+     3.36,
+     3.52
+    ],
+    [
+     "ears?",
+     3.52,
+     4.149
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "On her feet! Tough pads for hot sand. Super job, friends!",
+   "t0": 83.4375,
+   "t1": 88.55925000000002,
+   "v0": 83.66641666666669,
+   "dur": 4.472833333333333,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.19
+    ],
+    [
+     "her",
+     0.19,
+     0.32
+    ],
+    [
+     "feet!",
+     0.32,
+     0.87
+    ],
+    [
+     "Tough",
+     0.87,
+     1.15
+    ],
+    [
+     "pads",
+     1.15,
+     1.61
+    ],
+    [
+     "for",
+     1.61,
+     1.73
+    ],
+    [
+     "hot",
+     1.73,
+     2.03
+    ],
+    [
+     "sand.",
+     2.03,
+     2.58
+    ],
+    [
+     "Super",
+     3.03,
+     3.41
+    ],
+    [
+     "job,",
+     3.41,
+     3.83
+    ],
+    [
+     "friends!",
+     3.83,
+     4.47
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

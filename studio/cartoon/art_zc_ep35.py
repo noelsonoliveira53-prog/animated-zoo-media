@@ -81,7 +81,7 @@ def _toe(cx, cy, flip, p, nail=True):
     return t, n
 
 
-def bigprint(p):
+def bigprint(p, card=True):
     """The board picture: a round card of sand (radius 300) with ONE big round camel footprint pressed into it, seen from above: a wide round pad
     print split at the front into two toes (#<p>-tl, #<p>-tr, each with its toenail mark) that can spread apart. Anchored at its middle."""
     r = 300
@@ -90,18 +90,20 @@ def bigprint(p):
         return (f"M0 170 C{-120 * k} 175 {-215 * k} 110 {-215 * k} -10 C{-215 * k} -140 {-150 * k} -215 {-70 * k} -215 "
                 f"C{-28 * k} -215 {-8 * k} -190 {-8 * k} -150 L{-8 * k} 150Z")
     toes = ""
-    for nm, flip in (("tl", True), ("tr", False)):
+    for nm, flip in (("tl", False), ("tr", True)):        # half(False) is the LEFT toe
         k = -1 if flip else 1; d = half(flip)
         toes += (f'<g id="{p}-{nm}"><path d="{d}" fill="{PRINT_D}" stroke="{PRINT_D}" stroke-width="14" stroke-linejoin="round"/><path d="{d}" fill="{PRINT}" transform="translate({-6 * k} 6) scale(.94)"/>'
                  f'<ellipse cx="{-80 * k}" cy="-188" rx="34" ry="20" fill="{NAIL}" opacity=".85"/>'
                  f'<path d="M{-150 * k} 40 q{40 * k} 30 {90 * k} 10" stroke="{PRINT_D}" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/></g>')
+    if not card: return f'<g id="{p}"><g transform="translate(0 20) scale(1.05)">{toes}</g></g>'
     return (f'<g id="{p}"><circle r="{r + 18}" fill="#fff" stroke="{INK}" stroke-width="12"/><circle r="{r}" fill="{SAND}"/>'
             f'<path d="M-230 210 q60 -14 120 0 M90 240 q60 -14 120 0 M-260 -150 q50 -12 100 0" stroke="{SAND_D}" stroke-width="8" fill="none" stroke-linecap="round"/>'
             f'<g transform="translate(0 20) scale(1.05)">{toes}</g><circle r="{r}" fill="none" stroke="{INK}" stroke-width="8"/></g>')
 
 
-def birdprint(p):
+def birdprint(p, card=True):
     """The board picture: a round card of sand (radius 300) with ONE little bird footprint pressed into it. Anchored at its middle."""
+    if not card: return f'<g id="{p}"><g stroke="{PRINT_D}" stroke-width="20" stroke-linecap="round" fill="none"><path d="M0 50 L0 -70 M0 50 L-56 -46 M0 50 L56 -46 M0 50 L0 96"/></g></g>'
     return (f'<g id="{p}"><circle r="318" fill="#fff" stroke="{INK}" stroke-width="12"/><circle r="300" fill="{SAND}"/>'
             f'<g stroke="{PRINT_D}" stroke-width="20" stroke-linecap="round" fill="none"><path d="M0 50 L0 -70 M0 50 L-56 -46 M0 50 L56 -46 M0 50 L0 96"/></g>'
             f'<circle r="300" fill="none" stroke="{INK}" stroke-width="8"/></g>')

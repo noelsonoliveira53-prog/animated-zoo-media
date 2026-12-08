@@ -34,7 +34,7 @@ quoted these verbatim, each quote under 125 characters, some are fragments of lo
  [FPZ] Zoo New England, Franklin Park Zoo, Bactrian camel: "Its wide padded feet act as snowshoes, preventing them from sinking in the sand."
    "Long legs keep its body far from the hot ground during the day"
    "They maintain a constant speed by pacing, which consists of two legs on the same side of the camels' body moving at once"
- [LZ] Lincoln Park Zoo... (lincolnzoo.org, Dromedary camel): "Have flat, round feet to keep them from sinking in the sand."
+ [LZ] Lincoln Children's Zoo (lincolnzoo.org, Dromedary camel): "Have flat, round feet to keep them from sinking in the sand."
  [DZ] Detroit Zoo, Camel Spotlight: "large feet to keep them from sinking in the sand"
  Said as: camels have big, wide feet, like snowshoes [NHM, FPZ]; big, round feet help a camel walk on soft sand without sinking [NHM, LZ, DZ, FPZ];
  a camel has two toes on each foot [NHM, OAK], with a little toenail at the front [SDZL]; the two toes spread wide apart [OAK] (no sinking [OAK]);
@@ -142,8 +142,8 @@ def GROW(at, sel, d=.45): return ("fromto", at, sel, {"scaleY": .05, "transformO
 def PRINTS(at, nm, n, step):   # footprints appear one after another behind a walker (hidden from the first frame: a fromTo draws its start state)
     return [("fromto", at, f"#{{p}}{nm}-f{k}", {"opacity": 0}, {"opacity": 1, "duration": .2, "delay": k * step}, "a footprint appears" if k == 0 else "") for k in range(n)]
 def HIDEPR(nm, n): return [("fromto", 0, f"#{{p}}{nm}-f{k}", {"opacity": 0}, {"opacity": 0, "duration": .01}, "") for k in range(n)]
-def SPREAD(at, nm, n=2): return [("to", at, f"#{{p}}{nm}-tl", {"x": -46, "rotation": -8, "transformOrigin": "50% 100%", "duration": .35, "yoyo": True, "repeat": 2 * n - 1, "repeatDelay": .3, "ease": "back.out(2)"}, "the two toes spread apart"),
-                                 ("to", at, f"#{{p}}{nm}-tr", {"x": 46, "rotation": 8, "transformOrigin": "50% 100%", "duration": .35, "yoyo": True, "repeat": 2 * n - 1, "repeatDelay": .3, "ease": "back.out(2)"}, "")]
+def SPREAD(at, nm, n=2): return [("to", at, f"#{{p}}{nm}-tl", {"x": -30, "rotation": -5, "transformOrigin": "50% 100%", "duration": .35, "yoyo": True, "repeat": 2 * n - 1, "repeatDelay": .3, "ease": "back.out(2)"}, "the two toes spread apart"),
+                                 ("to", at, f"#{{p}}{nm}-tr", {"x": 30, "rotation": 5, "transformOrigin": "50% 100%", "duration": .35, "yoyo": True, "repeat": 2 * n - 1, "repeatDelay": .3, "ease": "back.out(2)"}, "")]
 def RAYS(nm, rot=60, d=9): return ("to", 0.1, f"#{{p}}{nm}-rays", {"rotation": rot, "svgOrigin": "0 0", "duration": d, "ease": "none"}, "the sun's rays turn")
 def WAVE(at, sel, d=6.0): return ("to", at, sel, {"y": "-=24", "duration": .6, "yoyo": True, "repeat": int(d / .6) | 1, "ease": "sine.inOut"}, "the heat lines wave")
 
@@ -189,9 +189,9 @@ LIEMOUND = lambda nm="lm": prop(nm, lambda q: A.sandmound(q, 780, 180, "#e1a661"
 SHOTS = [
     # ---------------------------------------------------------------- HOOK (cold open on the promise: Milo sinks in soft sand, Sandy does not)
     S("sandflat", SFW, "Why do camels have big, wide feet? Look! Milo's little feet sink in the soft sand. Sandy's big feet do not!", q=True, tag="hook: sink or not",
-      pcam=SFWP, cam2=W(SFW, 1.06), pcam2=W(SFWP, 1.04), move={"sandy": (760, GND, .54)},
-      props=[MOUND(), CPR("ca", 685)], fx=[GROW("w:sink", "#{p}mo"), SINK("w:sink"), ("face", "w:sink", "milo", "wow"), ("walk", "w:Sandy's", "sandy", 520, 3.0)]
-      + HIDEPR("ca", 6) + PRINTS("w:feet:2", "ca", 4, 1.1) + [NOD("w:not!"), HOPOUT("w:do"), ("to", "w:do", "#{p}mo", {"opacity": 0, "duration": .3}, ""), ("face", "w:do", "milo", "happy"), ("hop", "w:not!", "milo")],
+      pcam=SFWP, cam2=W(SFW, 1.12), pcam2=W(SFWP, 1.08), move={"sandy": (780, GND, .54)},
+      props=[MOUND(), CPR("ca", 705)], fx=[GROW("w:sink", "#{p}mo"), SINK("w:sink"), ("face", "w:sink", "milo", "wow"), ("walk", 0.1, "sandy", 540, 8.0), ("hop", "w:Look!", "milo")]
+      + HIDEPR("ca", 6) + PRINTS(0.4, "ca", 4, 2.5) + [NOD("w:not!"), HOPOUT("w:do"), ("to", "w:do", "#{p}mo", {"opacity": 0, "duration": .3}, ""), ("face", "w:do", "milo", "happy"), ("hop", "w:not!", "milo")],
       words=[("w:sink", "SINK!", .3, .4, 1.0, "sun", (.3, .36), .9), ("w:not!", "NO SINKING!", .6, .22, .8, "pill", (.6, .3), .8)]),
     S("sandflat", SFQ, "Hmm. Why does Sandy not sink? A long tail, or big, wide feet?", q=True, tag="hook: tail or feet?", pause=3.2, hide=["milo"], pcam=SFQP, cam2=Q20(SFQ), pcam2=Q20(SFQP),
       move={"sandy": (1000, GND, .54)}, fx=[("signs", "w:tail,", ["TAIL", "BIG FEET"], 1, "wait:2.0"), KICK("w:feet?", "fl"), NOD("wait:1.0"),
@@ -231,11 +231,11 @@ SHOTS = [
       props=[BIG(960, 680, 1.15, "bt", (960, 860, .95))], fx=[PULSE("w:toes", "#{p}bt", 1.08), ("signs", "w:Two,", ["TWO", "FIVE"], 0, "wait:2.0"),
                                                          ("to", 0.1, "#{p}bt_w", {"rotation": 6, "transformOrigin": "50% 50%", "duration": 8, "ease": "none"}, "the footprint turns a little")]),
     S("paper_blue", BRD, "Two! A camel has two toes on each foot, with a little toenail at the front.", part=1, tag="board: two toes", pcam=BRDP, cam2=W(BRD, 1.06),
-      props=[BIG(960, 700, 1.02, "bu", (960, 900, 1.0))], fx=[PULSE("w:Two!", "#{p}bu-tl", 1.12), PULSE("w:two", "#{p}bu-tr", 1.12), PULSE("w:toenail", "#{p}bu", 1.06)],
+      props=[BIG(960, 690, .95, "bu", (960, 900, 1.0))], fx=[PULSE("w:Two!", "#{p}bu-tl", 1.12), PULSE("w:two", "#{p}bu-tr", 1.12), PULSE("w:toenail", "#{p}bu", 1.06)],
       words=[("w:Two!", "TWO TOES!", .5, .2, 1.0, "sun", (.5, .31), .9)]),
-    S("paper_blue", BRD, "When the foot steps down, the two toes spread wide apart. No sinking!", part=1, tag="board: toes spread", pcam=BRDP, cam2=W(BRD, 1.06),
-      props=[BIG(960, 700, 1.02, "bv", (960, 900, 1.0))], fx=SPREAD("w:steps", "bv", 2) + [PULSE("w:No", "#{p}bv", 1.08)],
-      words=[("w:spread", "SPREAD!", .5, .2, 1.1, "sun", (.5, .31), 1.0)]),
+    S("paper_pink", BRD, "When the foot steps down, the two toes spread wide apart. No sinking!", part=1, tag="board: toes spread", pcam=BRDP, cam2=W(BRD, 1.06),
+      props=[BIG(780, 690, .95, "bv", (960, 900, 1.0))], fx=SPREAD("w:steps", "bv", 2) + [PULSE("w:No", "#{p}bv", 1.08)],
+      words=[("w:spread", "SPREAD!", .72, .3, 1.1, "sun", (.5, .31), 1.0)]),
     S("zoo_eve", say="Spread your fingers wide, like camel toes. Spread, spread!", part=1, q=True, tag="spread your fingers", pause=2.8,
       fx=[("hop", "w:Spread", "milo"), ("hop", "w:Spread,", "milo"), ("hop", "wait:1.2", "milo")],
       words=[("w:Spread,", "SPREAD!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
@@ -321,7 +321,7 @@ SHOTS = [
       fx=[("hop", "w:Kneel", "milo"), ("to", "w:Down,", "#{p}milo", {"y": "+=40", "duration": .5, "yoyo": True, "repeat": 3}, "Milo bobs down"), ("hop", "wait:1.2", "milo")],
       words=[("w:Down,", "DOWN!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo", 940)),
     S("cactusspot", CSS, "Rest time is over. Up she gets! When a camel walks, the two legs on one side step together.", part=3, tag="up and pacing",
-      pcam=CSSP, cam2=W(CSS, 1.1), pcam2=W(CSSP, 1.08), props=[LIEMOUND()],
+      pcam=(850, CSSP[1], 1500), cam2=W(CSS, 1.1), pcam2=(880, CSSP[1], 1600), props=[LIEMOUND()],
       fx=[("fromto", 0.02, "#{p}sandy", {"y": LIEY}, {"y": LIEY, "duration": .01}, ""), ("to", "w:Up", "#{p}sandy", {"y": 0, "duration": .7, "ease": "back.out(1.6)"}, "Sandy gets up"),
           ("to", "w:Up", "#{p}lm", {"opacity": 0, "duration": .4, "delay": .5}, "")] + PACE("w:two", 300, 2.4),
       words=[("w:together.", "TOGETHER!", .6, .26, 1.0, "sun", (.5, .34), .85)]),
@@ -352,7 +352,7 @@ SHOTS = [
     S("sandflat", SFQ, "What keeps a camel from sinking in soft sand? A long tail, or big, wide feet?", part=4, q=True, tag="quiz 1", pause=3.2, hide=["milo"], pcam=SFQP, cam2=Q20(SFQ),
       move={"sandy": (900, GND, .54)}, props=[CPR("cq", 825)], fx=[("signs", "w:tail,", ["TAIL", "BIG FEET"], 1, "wait:2.0"), ("walk", "w:keeps", "sandy", 200, 1.6)] + HIDEPR("cq", 6) + PRINTS("w:keeps", "cq", 2, .8)),
     S("paper_blue", W(BRD, .96), "Big, wide feet! With two toes that spread apart.", part=4, tag="quiz 1: big feet", pcam=BRDP, cam2=W(BRD, 1.04),
-      props=[BIG(960, 700, 1.02, "bw", (960, 900, 1.0))], fx=SPREAD("w:spread", "bw", 2) + [PULSE("w:Big,", "#{p}bw", 1.1)],
+      props=[BIG(960, 690, .95, "bw", (960, 900, 1.0))], fx=SPREAD("w:spread", "bw", 2) + [PULSE("w:Big,", "#{p}bw", 1.1)],
       words=[("w:Big,", "BIG FEET!", .5, .2, 1.1, "sun", (.5, .31), 1.0)]),
     S("paper", BRDQ, "What helps camel feet on the hot sand? Shoes, or tough pads?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ),
       props=[prop("sh2", A.shoe, 620, 700, 1.4, p=(780, 780, .8)), SOLE(1320, 680, .9, "sq2", (1240, 780, .58))],
@@ -402,10 +402,10 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep35": {"place": "paper", "cam": (960, 640, 1000), "props": [(A.bigprint, 820, 700, 1.15), (A.birdprint, 1270, 760, .9)],
-                "words": [("NO SINKING!", 960, 300, 150, "sun")]},
-    "zc_ep35_short1": {"place": "paper", "cam": (960, 660, 1000), "props": [(A.bigprint, 960, 640, .95)], "words": [("TWO TOES!", 540, 1640, 190, "sun")]},
-    "zc_ep35_short2": {"place": "paper_blue", "cam": (960, 660, 1000), "props": [(lambda q: A.sole(q).replace(f'id="{q}-heat" opacity="0"', f'id="{q}-heat" opacity="1"'), 960, 640, .9)],
+    "zc_ep35": {"place": "sandflat", "cam": (960, 930, 1250), "props": [(lambda q: A.bigprint(q, False).replace("#a8783a", "#6e4526").replace("#c99a52", "#a8743e"), 760, 1030, .95), (lambda q: A.birdprint(q, False).replace("#a8783a", "#6e4526"), 1330, 1060, 1.3)],
+                "words": [("NO SINKING!", 960, 170, 170, "sun")]},
+    "zc_ep35_short1": {"place": "paper", "cam": (960, 660, 1000), "props": [(A.bigprint, 960, 660, .8)], "words": [("TWO TOES!", 540, 1640, 190, "sun")]},
+    "zc_ep35_short2": {"place": "paper_blue", "cam": (960, 660, 1000), "props": [(lambda q: A.sole(q).replace(f'id="{q}-heat" opacity="0"', f'id="{q}-heat" opacity="1"'), 960, 660, .8)],
                        "words": [("TOUGH PADS!", 540, 1640, 160, "sun")]},
     "zc_ep35_short3": {"place": "paper_pink", "cam": (1120, 760, 1000), "actors": [("camel", 960, 960, .8, False, "")],
                        "props": [(A09.knee_pad, 960, 960, .8), (A09.ring, 960 + round(166 * .8), 960 - round(130 * .8), .8)], "words": [("REST TIME!", 540, 1640, 170, "sun")]},

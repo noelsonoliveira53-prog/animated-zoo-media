@@ -142,14 +142,15 @@ def BLINK(at, who="sandy"): return ("blinkslow", at, who)
 
 # ------------------------------------------------------------------ props
 ROCK = lambda: prop("rk", A.boulder, TX + 60, TY + 24, 1.0, p=(TX + 60, TY + 24, 1.0))
-TRUNK = lambda x=TX + 480, y=820, s=.85, nm="tp": prop(nm, A.trunkpeek, x, y, s, p=(x, y, s))
+TRUNK = lambda x=TX + 470, y=760, s=.85, nm="tp": prop(nm, A.trunkpeek, x, y, s, p=(x, y, s))
 DUNE = lambda: prop("du", lambda q: A12.dune_mound(q, 1500, 700), SX + 100, SY + 60, 1.0, p=(SX + 100, SY + 60, 1.0))
-CNOSE = lambda x=SX + 100, y=470, s=.42, nm="nz": prop(nm, art.big_nose, x, y, s, p=(x, y, s))
+CNOSE = lambda x=SX + 100, y=390, s=.5, nm="nz": prop(nm, A.cnose, x, y, s, p=(x, y, s))
 PUFF = lambda nm="pf", x=960, y=420, s=.8: prop(nm, art.sand_puffs, x, y, s, p=(x, y + 80, s))
 WIND = lambda nm="wd", x=520, y=380, s=1.2: prop(nm, art3.wind, x, y, s, p=(x + 200, y + 60, s))
 BANK = lambda: prop("bk", lambda q: A12.snow_bank(q, 1600, 600), BX + 40, BY + 60, 1.0, p=(BX + 40, BY + 60, 1.0))
-BNOSE = lambda x=BX + 80, y=470, s=.36, nm="bn": prop(nm, A27.nose, x, y, s, p=(x, y, s))
-SNIFF = lambda nm, x, y, s=.6, hid=False: prop(nm, A.sniff, x, y, s, hid, p=(x, y, s))
+BNOSE = lambda x=BX + 80, y=420, s=.5, nm="bn": prop(nm, A27.nose, x, y, s, p=(x, y, s))
+SNIFF = lambda nm, x, y, s=.6, hid=False, fl=False: prop(nm, lambda q: A.sniff(q, flip=fl), x, y, s, hid, p=(x, y, s))
+_BN = (BX + 390, BY - 300)                                  # Poppy's nose tip (rig head 240, -300; nose about 80 in front)
 SMELL = lambda nm, x, y, s=.8, hid=False: prop(nm, A.smell, x, y, s, hid, p=(x, y, s))
 _TIP = P("savanna", "tumble", "tip"); _BH = P("arctic", "bear", "head")
 
@@ -158,7 +159,7 @@ CLUE = (960, 640, 1500); CLUEP = (1120, 640, 1500)            # the rock with th
 TB = C("savanna", "tumble", "all", 1200, 40, -60); TBP = WV("savanna", ["tumble"], floor=.72, top=.44, pad=.1)
 TH = C("savanna", "tumble", "head", 820, 40, -60); THP = V("savanna", "tumble", "head", 1250, 40, 40)
 TT = C("savanna", "tumble", "tip", 760, -60, -120); TTP = V("savanna", "tumble", "tip", 1100, -80, -100)
-DCLUE = (1000, 560, 1500); DCLUEP = (1000, 560, 1500)         # the dune with the camel nose
+DCLUE = (1000, 540, 1500); DCLUEP = (1000, 560, 1500)         # the dune with the camel nose
 SB = C("wind", "sandy", "all", 1200, 20, -40); SBP = WV("wind", ["sandy"], floor=.72, top=.44, pad=.1)
 SH = C("wind", "sandy", "head", 760, -40, 20); SHP = V("wind", "sandy", "head", 1150, -60, 80)
 BCLUE = (1000, 600, 1500); BCLUEP = (1040, 600, 1500)         # the snow bank with the black nose
@@ -169,7 +170,7 @@ BRD = (960, 600, 1800); BRDP = (960, 640, 1900)                # a picture board
 SHOTS = [
     # ---------------------------------------------------------------- HOOK (cold open on the promise: a long grey trunk curling out from behind a rock, sniffing)
     S("savanna", CLUE, "Whose nose is this? Look! A long grey nose is peeking out from behind the rock!", q=True, tag="hook: the trunk", pcam=CLUEP, cam2=W(CLUE, .94), pcam2=W(CLUEP, .95),
-      hide=["tumble"], props=[TRUNK(), ROCK(), SNIFF("sa", TX + 680, 600, .6)],
+      hide=["tumble"], props=[TRUNK(), ROCK(), SNIFF("sa", TX + 730, 540, .6, fl=True)],
       fx=[CURL(0.1, n=5), TIPS("w:Look!", n=3), AIR(0.3, "#{p}sa", 4), DRIFTX(0.1, "#{p}tp_w", 60, 7)],
       words=[("w:nose:1", "?", .8, .24, 1.6, "sun", (.75, .3), 1.3)]),
     S("savanna", Q20(CLUE), "Is it a long nose, or a short nose? What do you think?", q=True, tag="hook: long or short?", pause=3.2, pcam=W(CLUEP, 1.05), cam2=W(Q20(CLUE), 1.2), pcam2=W(CLUEP, 1.2),
@@ -178,12 +179,12 @@ SHOTS = [
       words=[("w:Guess", "GUESS!", .8, .2, 1.0, "sun", (.5, .33), .9)], **MILO("zoo_eve", 900)),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # IMPROVE Dec 7: both intros enter on a cut
     S("paper_blue", BRD, "Three noses, and three mystery animals! Look closely, and say your guess.", q=True, tag="three noses", pcam=BRDP,
-      props=[prop("q1", A.trunkpeek, 300, 640, .8, p=(800, 560, .7)), prop("q2", art.big_nose, 1000, 560, .42, p=(1000, 840, .38)), prop("q3", A27.nose, 1580, 560, .5, p=(1000, 1160, .42))],
+      props=[prop("q1", A.trunkpeek, 300, 640, .8, p=(800, 560, .7)), prop("q2", A.cnose, 1000, 560, .5, p=(1000, 840, .4)), prop("q3", A27.nose, 1580, 560, .5, p=(1000, 1160, .42))],
       fx=[CURL("w:Three", "#{p}q1-cu", 2), SHUT("w:mystery", "#{p}q2-nl,#{p}q2-nr"), OPEN("w:Look", "#{p}q2-nl,#{p}q2-nr"), PULSE("w:closely,", "#{p}q3", 1.1)],
       words=[("w:guess.", "GUESS!", .5, .74, 1.0, "sun", (.5, .74), .9)]),
     # ---------------------------------------------------------------- PART 1: the elephant (Tumble)
     S("savanna", CLUE, "Here is the first nose. It is long and grey, and it curls up at the end. Sniff, sniff!", part=1, q=True, tag="nose 1", pcam=CLUEP, cam2=W(CLUE, .94), pcam2=W(CLUEP, .95),
-      hide=["tumble"], props=[TRUNK(), ROCK(), SNIFF("sb", TX + 680, 600, .6, True)],
+      hide=["tumble"], props=[TRUNK(), ROCK(), SNIFF("sb", TX + 730, 540, .6, True, True)],
       fx=[CURL("w:curls", n=2), TIPS("w:Sniff,", n=2), SHOW("w:Sniff,", "#{p}sb_w", "sniff lines show"), AIR("w:Sniff,", "#{p}sb", 2), DRIFTX(0.1, "#{p}tp_w", 50, 8)],
       words=[("w:long", "LONG!", .34, .3, .9, "sun", (.5, .3), .8), ("w:curls", "CURLY!", .72, .26, .9, "sun", (.5, .62), .8)]),
     S("savanna", Q20(CLUE), "Is it the elephant? Or is it the zebra?", part=1, q=True, tag="question 1a", pause=3.2, pcam=CLUEP, cam2=W(Q20(CLUE), 1.2), pcam2=W(CLUEP, 1.15),
@@ -201,28 +202,28 @@ SHOTS = [
     S("savanna", Q20(TB), "Hmm. Where are Tumble's nostrils? On his trunk, or on his ears?", part=1, q=True, tag="question 1b", pause=3.2, pcam=TBP, cam2=W(Q20(TB), 1.2), pcam2=W(TBP, 1.15),
       fx=[TFLAP("w:ears?", n=2), TSNIFF("w:trunk,", n=1), ("signs", "w:trunk,", ["TRUNK", "EARS"], 0, "wait:2.0")]),
     S("savanna", TT, "On his trunk! Two nostrils, at the very end. He breathes in, and out!", part=1, tag="breathe in and out", pcam=TTP, cam2=W(TT, .9), pcam2=W(TTP, .92),
-      props=[SNIFF("sc", _TIP[0] - 30, _TIP[1] + 10, .55, True)],
+      props=[SNIFF("sc", _TIP[0] + 30, _TIP[1] + 10, .55, True, True)],
       fx=[PULSE("w:Two", "#{p}tumble-trunk", 1.04, 2), SHOW("w:in,", "#{p}sc_w", "air goes in"), AIR("w:in,", "#{p}sc", 1), HIDE("w:out!", "#{p}sc_w", "air goes out")],
       words=[("w:Two", "TWO!", .74, .3, 1.0, "sun", (.5, .3), .9)]),
     S("zoo", say="Breathe in through your nose, like Tumble. In, and out!", part=1, q=True, tag="breathe like Tumble", pause=2.8,
       fx=[("hop", "w:Breathe", "milo"), ("to", "w:In,", "#{p}milo", {"scale": 1.08, "transformOrigin": "50% 100%", "duration": .8, "yoyo": True, "repeat": 3}, "Milo breathes in and out"), ("hop", "wait:1.2", "milo")],
       words=[("w:In,", "IN!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo", 940)),
     S("savanna", Q20(TB), "Hmm. Can Tumble smell with his trunk? Yes, or no?", part=1, q=True, tag="question 1c", pause=3.2, pcam=TBP, cam2=W(Q20(TB), 1.2), pcam2=W(TBP, 1.15),
-      props=[prop("fr", art2.fruit, TX + 640, TY - 20, .7, p=(TX + 520, TY - 20, .6)), SMELL("sm1", TX + 640, TY - 150, .7)],
+      props=[prop("fr", art2.fruit, TX + 560, TY - 10, .9, p=(TX + 400, TY + 30, .6)), SMELL("sm1", TX + 560, TY - 150, .7)],
       fx=[WAVY(0.1, "#{p}sm1", 9), TSNIFF("w:smell", n=2), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("savanna", W(TB, .92), "Yes! Sniff, sniff! Tumble smells a yummy fruit.", part=1, tag="smells a fruit", pcam=TBP, cam2=W(TB, .86), pcam2=W(TBP, .92),
-      props=[prop("fr", art2.fruit, TX + 640, TY - 20, .7, p=(TX + 520, TY - 20, .6)), SMELL("sm2", TX + 640, TY - 150, .7)],
+      props=[prop("fr", art2.fruit, TX + 470, TY - 10, .8, p=(TX + 340, TY - 30, .5)), SMELL("sm2", TX + 470, TY - 140, .65)],
       fx=[WAVY(0.1, "#{p}sm2", 6), TSNIFF("w:Sniff,:1", n=2), ("face", "w:yummy", "tumble", "happy"), PULSE("w:fruit.", "#{p}fr", 1.15)],
-      words=[("w:Yes!", "YES!", .62, .24, 1.0, "sun", (.5, .3), .9), ("w:yummy", "YUMMY!", .62, .4, .9, "pill", (.5, .4), .8)]),
-    S("savanna", TH, "His trunk can grab food, too. He picks up a leaf, and munch!", part=1, tag="grab a leaf", pcam=THP, cam2=W(TH, .94), pcam2=W(THP, .95),
-      props=[prop("lf", art3.leaf, _TIP[0] - 20, _TIP[1] + 30, .35, p=(_TIP[0] - 20, _TIP[1] + 30, .35))],
+      words=[("w:Yes!", "YES!", .3, .3, 1.0, "sun", (.5, .3), .9), ("w:yummy", "YUMMY!", .76, .5, .9, "pill", (.5, .4), .8)]),
+    S("savanna", W(TB, .86), "His trunk can grab food, too. He picks up a leaf, and munch!", part=1, tag="grab a leaf", pcam=TBP, cam2=W(TB, .8), pcam2=W(TBP, .9),
+      props=[prop("lf", art3.leaf, _TIP[0] - 30, _TIP[1] + 40, .4, p=(_TIP[0] - 110, _TIP[1] + 40, .3))],
       fx=[PULSE("w:grab", "#{p}lf", 1.2), TOOT("w:picks"), HIDE("w:munch!", "#{p}lf", "the leaf goes into his mouth"), ("face", "w:munch!", "tumble", "happy")],
       words=[("w:grab", "GRAB!", .3, .28, 1.0, "sun", (.5, .3), .9), ("w:munch!", "MUNCH!", .7, .26, 1.0, "pill", (.5, .42), .85)]),
     S("savanna", (TX + 260, 760, 1300), "Let's count the leaves. One, two, three! Yum, yum, yum!", part=1, q=True, tag="count the leaves", pcam=(TX + 300, 700, 1500), cam2=(TX + 260, 760, 1220), pcam2=(TX + 300, 700, 1420),
-      props=[prop(f"l{k}", art3.leaf, TX + 300 + k * 150, TY + 10, .3, p=(TX + 200 + k * 120, TY + 10, .28)) for k in range(3)],
+      props=[prop(f"l{k}", art3.leaf, TX + 250 + k * 210, TY + 10, .42, p=(TX + 230 + k * 150, TY + 10, .36)) for k in range(3)],
       fx=[PULSE("w:One,", "#{p}l0", 1.4), PULSE("w:two,", "#{p}l1", 1.4), PULSE("w:three!", "#{p}l2", 1.4), TSNIFF("w:Yum,:1", n=3),
           HIDE("w:Yum,:1", "#{p}l0"), HIDE("w:Yum,:2", "#{p}l1"), HIDE("w:yum!", "#{p}l2"), ("face", "w:Yum,:1", "tumble", "happy")],
-      words=[("w:One,", "1", .44, .4, 1.0, "sun", (.25, .3), .9), ("w:two,", "2", .56, .4, 1.0, "sun", (.5, .3), .9), ("w:three!", "3", .68, .4, 1.0, "sun", (.75, .3), .9)]),
+      words=[("w:One,", "1", .56, .6, 1.0, "sun", (.25, .32), .9), ("w:two,", "2", .72, .6, 1.0, "sun", (.5, .32), .9), ("w:three!", "3", .88, .6, 1.0, "sun", (.75, .32), .9)]),
     S("zoo_eve", say="Make a long trunk with your arm. Swing, swing!", part=1, q=True, tag="swing your trunk", pause=2.8,
       fx=[("hop", "w:Make", "milo"), ("to", "w:Swing,", "#{p}milo", {"rotation": 10, "svgOrigin": "0 0", "duration": .4, "yoyo": True, "repeat": 5}, "Milo swings"), ("hop", "wait:1.2", "milo")],
       words=[("w:Swing,", "SWING!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo_eve", 940)),
@@ -236,21 +237,21 @@ SHOTS = [
     # ---------------------------------------------------------------- PART 2: the camel (Sandy)
     S("wind", DCLUE, "Here is the second nose. It peeks over the sand. Look at the long, thin nostrils!", part=2, q=True, tag="nose 2", pcam=DCLUEP, cam2=W(DCLUE, .94), pcam2=W(DCLUEP, .95),
       hide=["sandy"], props=[CNOSE(), DUNE()], fx=[PULSE("w:nostrils!", "#{p}nz-nl", 1.2), PULSE("w:nostrils!", "#{p}nz-nr", 1.2), DRIFTX(0.1, "#{p}nz_w", 40, 9)],
-      words=[("w:thin", "THIN!", .7, .3, 1.0, "sun", (.5, .3), .9)]),
+      words=[("w:thin", "THIN!", .8, .3, 1.0, "sun", (.5, .62), .9)]),
     S("wind", W(DCLUE, 1.06), "Whoosh! Blowing sand! And the nose closes!", part=2, tag="the nose closes", pcam=W(DCLUEP, 1.04), cam2=W(DCLUE, .98), pcam2=W(DCLUEP, .98),
       hide=["sandy"], props=[CNOSE(), DUNE(), PUFF(), WIND()], fx=[BLOW(0.1), DRIFTX(0.1, "#{p}wd_w", 500, 5), SHUT("w:closes!")],
-      words=[("w:Whoosh!", "WHOOSH!", .34, .26, 1.0, "sun", (.5, .3), .9), ("w:closes!", "CLOSED!", .74, .3, 1.0, "pill", (.5, .62), .85)]),
+      words=[("w:Whoosh!", "WHOOSH!", .34, .26, 1.0, "sun", (.5, .56), .9), ("w:closes!", "CLOSED!", .74, .3, 1.0, "pill", (.5, .66), .85)]),
     S("wind", Q20(DCLUE), "Is it the camel? Or is it the monkey?", part=2, q=True, tag="question 2a", pause=3.2, pcam=DCLUEP, cam2=W(Q20(DCLUE), 1.2), pcam2=W(DCLUEP, 1.15),
       hide=["sandy"], props=[CNOSE(), DUNE(), PUFF()], fx=[BLOW(0.1, d=9.0), SHUT(0.05, d=.01), OPEN("w:camel?"), SHUT("w:monkey?"), ("signs", "w:camel?", ["CAMEL", "MONKEY"], 0, "wait:2.0")]),
     S("wind", SB, "It is the camel! Hello, Sandy!", part=2, tag="it is Sandy", pause=1.2, pcam=SBP, cam2=W(SB, 1.04), pcam2=W(SBP, 1.04),
       props=[DUNE()], fx=[HIDE("w:It", "#{p}du", "the dune moves away: it is Sandy"), ("face", 0.05, "sandy", "happy"), NOD("w:Sandy!", "sandy")],
       words=[("w:camel!", "CAMEL!", .5, .22, 1.1, "sun", (.5, .3), .9)]),
     S("paper_pink", BRD, "Here is the fun fact. A camel can close its nostrils, to keep the sand out!", part=2, tag="board: close the nostrils", pcam=(960, 640, 1700),
-      props=[prop("nz", art.big_nose, 960, 640, 1.1, p=(960, 700, .9)), prop("pf", art.sand_puffs, 960, 420, .7, p=(960, 500, .6))],
+      props=[prop("nz", A.cnose, 960, 640, .85, p=(960, 700, .75)), prop("pf", art.sand_puffs, 960, 420, .7, p=(960, 500, .6))],
       fx=[BLOW(0.1, d=8.0), SHUT("w:close"), PULSE("w:out!", "#{p}nz", 1.06)],
       words=[("w:close", "CLOSE!", .5, .22, 1.0, "sun", (.5, .3), .9)]),
     S("paper_pink", W(BRD, .9), "Open. Closed! Open. Closed! No sand gets in.", part=2, tag="board: open, closed", pcam=(960, 640, 1550), cam2=W(BRD, .86),
-      props=[prop("nz", art.big_nose, 960, 640, 1.1, p=(960, 700, .9))],
+      props=[prop("nz", A.cnose, 960, 640, .85, p=(960, 700, .75))],
       fx=[OPEN("w:Open.:1"), SHUT("w:Closed!:1"), OPEN("w:Open.:2"), SHUT("w:Closed!:2"), PULSE("w:sand", "#{p}nz", 1.06)],
       words=[("w:Open.:1", "OPEN", .3, .3, 1.0, "sun", (.3, .3), .8), ("w:Closed!:1", "CLOSED!", .7, .3, 1.0, "pill", (.7, .3), .8)]),
     S("zoo", say="Scrunch up your nose, like Sandy. Scrunch, scrunch!", part=2, q=True, tag="scrunch your nose", pause=2.8,
@@ -283,9 +284,9 @@ SHOTS = [
       words=[("w:Super,", "SUPER!", .62, .24, 1.2, "sun", (.5, .32), 1.0)]),
     # ---------------------------------------------------------------- PART 3: the polar bear (Poppy)
     S("arctic", BCLUE, "Here is the third nose. It is big and black, and it peeks over the snow. Sniff, sniff!", part=3, q=True, tag="nose 3", pcam=BCLUEP, cam2=W(BCLUE, .94), pcam2=W(BCLUEP, .95),
-      hide=["bear"], props=[BNOSE(), BANK(), SNIFF("sd", BX - 120, 470, .6, True)],
+      hide=["bear"], props=[BNOSE(), BANK(), SNIFF("sd", BX - 60, 420, .6, True)],
       fx=[PULSE("w:black,", "#{p}bn", 1.1), SHOW("w:Sniff,", "#{p}sd_w", "sniff lines show"), AIR("w:Sniff,", "#{p}sd", 2), PULSE("w:Sniff,", "#{p}bn", 1.08, 2), DRIFTX(0.1, "#{p}bn_w", 40, 9)],
-      words=[("w:black,", "BLACK!", .72, .3, 1.0, "sun", (.5, .3), .9)]),
+      words=[("w:black,", "BLACK!", .8, .3, 1.0, "sun", (.5, .62), .9)]),
     S("arctic", Q20(BCLUE), "Is it the zebra? Or is it the polar bear?", part=3, q=True, tag="question 3a", pause=3.2, pcam=BCLUEP, cam2=W(Q20(BCLUE), 1.2), pcam2=W(BCLUEP, 1.15),
       hide=["bear"], props=[BNOSE(), BANK()], fx=[PULSE(0.3, "#{p}bn", 1.08, 4), ("signs", "w:zebra?", ["ZEBRA", "POLAR BEAR"], 1, "wait:2.0")]),
     S("arctic", BB, "It is the polar bear! Hello, Poppy!", part=3, tag="it is Poppy", pause=1.2, pcam=BBP, cam2=W(BB, 1.04), pcam2=W(BBP, 1.04),
@@ -298,9 +299,9 @@ SHOTS = [
       fx=[("face", 0.05, "bear", "happy"), PULSE("w:black,", "#{p}bear-neck", 1.03), NOD("w:Boop!", "bear")],
       words=[("w:Boop!", "BOOP!", .3, .28, 1.1, "sun", (.5, .3), .9)]),
     S("arctic", W(BB, .94), "Sniff, sniff! Poppy sniffs the wind, and follows her nose.", part=3, tag="sniffs the wind", pcam=BBP, cam2=W(BB, 1.0), pcam2=W(BBP, 1.0),
-      props=[prop("wa", art3.wind, BX + 380, 480, 1.0, p=(BX + 200, 520, .9)), SNIFF("sf", _BH[0] - 20, _BH[1] - 20, .55)],
-      fx=[DRIFTX(0.1, "#{p}wa_w", -260, 6), AIR(0.2, "#{p}sf", 3), BSNIFF("w:Sniff,:1", n=3), ("to", "w:follows", "#{p}bear_w", {"x": "+=140", "duration": 2.0, "ease": "sine.inOut"}, "Poppy walks after the smell")],
-      words=[("w:wind,", "WIND!", .62, .26, 1.0, "sun", (.5, .3), .9)]),
+      props=[prop("wa", art3.wind, BX + 380, 380, 1.0, p=(BX + 200, 420, .9)), SNIFF("sf", _BN[0], _BN[1], .55, fl=True)],
+      fx=[DRIFTX(0.1, "#{p}wa_w", -260, 6), AIR(0.2, "#{p}sf", 3), HIDE("w:follows", "#{p}sf_w", "the sniff lines go"), BSNIFF("w:Sniff,:1", n=3), ("to", "w:follows", "#{p}bear_w", {"x": "+=140", "duration": 2.0, "ease": "sine.inOut"}, "Poppy walks after the smell")],
+      words=[("w:wind,", "WIND!", .34, .3, 1.0, "sun", (.5, .3), .9)]),
     S("arctic", Q20(BB), "Hmm. Can Poppy smell food far, far away? Yes, or no?", part=3, q=True, tag="question 3b", pause=3.2, pcam=BBP, cam2=W(Q20(BB), 1.2), pcam2=W(BBP, 1.15),
       fx=[BSNIFF("w:smell", n=2), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("arctic", (960, 600, 1920), "Yes! Far, far away, across the snow. Poppy can smell it!", part=3, tag="far far away", pcam=(1100, 560, 2300), cam2=(960, 590, 1990), pcam2=(1100, 560, 2380),
@@ -311,15 +312,15 @@ SHOTS = [
       fx=[("hop", "w:Sniff:1", "milo"), ("hop", "w:Sniff,", "milo"), ("hop", "wait:1.2", "milo")],
       words=[("w:Sniff,", "SNIFF!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo", 940)),
     S("arctic", Q20(BB), "Hmm. Can she smell food under the snow? Yes, or no?", part=3, q=True, tag="question 3c", pause=3.2, pcam=BBP, cam2=W(Q20(BB), 1.2), pcam2=W(BBP, 1.15),
-      props=[prop("mn", lambda q: A12.snow_bank(q, 420, 160), BX + 520, BY + 30, 1.0, p=(BX + 330, BY + 30, .8))], fx=[BSNIFF("w:smell", n=2), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
+      props=[prop("mn", lambda q: A.snowdome(q, 420, 160), BX + 400, BY + 30, 1.0, p=(BX + 300, BY + 30, .8))], fx=[BSNIFF("w:smell", n=2), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("arctic", W(BB, .94), "Yes! Even under the snow. Sniff, sniff! Here it is!", part=3, tag="under the snow", pcam=BBP, cam2=W(BB, .9), pcam2=W(BBP, .92),
-      props=[prop("mn", lambda q: A12.snow_bank(q, 420, 160), BX + 520, BY + 30, 1.0, p=(BX + 330, BY + 30, .8)), SMELL("sh", BX + 520, BY - 80, .6, True)],
+      props=[prop("mn", lambda q: A.snowdome(q, 420, 160), BX + 400, BY + 30, 1.0, p=(BX + 300, BY + 30, .8)), prop("sh", A.smell, BX + 400, BY - 80, .6, True, p=(BX + 300, BY - 70, .5))],
       fx=[SHOW("w:under", "#{p}sh_w", "smell lines rise from the snow"), WAVY("w:under", "#{p}sh", 5), BSNIFF("w:Sniff,:1", n=2), ("face", "w:Here", "bear", "happy"), NOD("w:Here", "bear")],
       words=[("w:under", "UNDER THE SNOW!", .5, .24, .8, "sun", (.5, .3), .7)]),
     S("arctic", BHC, "Let's count Poppy's sniffs. One, two, three!", part=3, q=True, tag="count the sniffs", pcam=BHCP, cam2=W(BHC, .94), pcam2=W(BHCP, .95),
-      props=[SNIFF("sk", _BH[0] - 20, _BH[1] - 20, .55, True)],
+      props=[SNIFF("sk", _BN[0], _BN[1], .55, True, True)],
       fx=[SHOW("w:One,", "#{p}sk_w", "sniff lines"), BSNIFF("w:One,", n=1), BSNIFF("w:two,", n=1), BSNIFF("w:three!", n=1), AIR("w:One,", "#{p}sk", 3)],
-      words=[("w:One,", "1", .3, .3, 1.0, "sun", (.25, .3), .9), ("w:two,", "2", .5, .24, 1.0, "sun", (.5, .3), .9), ("w:three!", "3", .7, .3, 1.0, "sun", (.75, .3), .9)]),
+      words=[("w:One,", "1", .3, .22, 1.0, "sun", (.25, .3), .9), ("w:two,", "2", .39, .22, 1.0, "sun", (.5, .3), .9), ("w:three!", "3", .48, .22, 1.0, "sun", (.75, .3), .9)]),
     S("arctic", W(BHC, 1.08), "Say it with me. A polar bear has a super nose!", part=3, q=True, tag="say it: a super nose", pcam=W(BHCP, 1.04), cam2=W(BHC, 1.0), pcam2=W(BHCP, 1.0),
       fx=[BSNIFF("w:super", n=1), ("face", 0.05, "bear", "happy")], words=[("w:Say", "SAY IT!", .34, .28, 1.1, "sun", (.5, .32), .9)]),
     S("arctic", Q20(BB), "Quick check! What color is a polar bear's nose? Black, or pink?", part=3, q=True, tag="question 3d", pause=3.2, pcam=BBP, cam2=W(Q20(BB), 1.2), pcam2=W(BBP, 1.15),
@@ -334,7 +335,7 @@ SHOTS = [
     S("savanna", TB, "The elephant! Toot!", part=4, tag="quiz 1: the elephant", pcam=TBP, cam2=W(TB, .94), fx=[TOOT("w:Toot!"), ("face", 0.05, "tumble", "happy")],
       words=[("w:elephant!", "ELEPHANT!", .5, .22, 1.1, "sun", (.5, .3), 1.0)]),
     S("paper", (960, 560, 1500), "Whose nose can close to keep out the sand? The camel, or the elephant?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=(960, 500, 2000), cam2=(960, 560, 1800),
-      props=[prop("k2", art.big_nose, 960, 640, .8, p=(960, 600, .7)), prop("pf", art.sand_puffs, 960, 420, .7, p=(960, 400, .6))],
+      props=[prop("k2", A.cnose, 960, 660, .7, p=(960, 620, .6)), prop("pf", art.sand_puffs, 960, 420, .7, p=(960, 400, .6))],
       fx=[BLOW(0.1, d=10.0), SHUT("w:close", "#{p}k2-nl,#{p}k2-nr"), OPEN("w:camel,", "#{p}k2-nl,#{p}k2-nr"), SHUT("w:elephant?", "#{p}k2-nl,#{p}k2-nr"), ("signs", "w:camel,", ["CAMEL", "ELEPHANT"], 0, "wait:2.0")]),
     S("wind", SB, "The camel! Close it tight!", part=4, tag="quiz 2: the camel", pcam=SBP, cam2=W(SB, .94), fx=[SNOSE("w:Close", k=.15), ("face", 0.05, "sandy", "happy"), NOD("w:camel!", "sandy")],
       words=[("w:camel!", "CAMEL!", .6, .24, 1.1, "sun", (.5, .3), 1.0)]),
@@ -372,7 +373,7 @@ SHORTS = [
                        words=[("w:whose?", "?", .8, .24, 1.8, "sun", (.75, .3), 1.5)])]},
     {"id": "zc_ep36_short3", "title": "Whose Black Nose Is in the Snow? Guess With Milo", "band": ("WHOSE BLACK", "NOSE?"), "thumb_text": "SNIFF SNIFF!", "part": 3,
      "extra_first": [S("arctic", BCLUE, "A black nose is sniffing over the snow! Can you guess whose?", part=3, q=True, tag="hook: whose black nose?", pcam=BCLUEP, pcam2=W(BCLUEP, .94), cam2=W(BCLUE, .94),
-                       hide=["bear"], props=[BNOSE(), BANK(), SNIFF("sz", BX - 120, 470, .6)], fx=[AIR(0.1, "#{p}sz", 4), PULSE(0.4, "#{p}bn", 1.08, 3)],
+                       hide=["bear"], props=[BNOSE(), BANK(), SNIFF("sz", BX - 60, 420, .6)], fx=[AIR(0.1, "#{p}sz", 4), PULSE(0.4, "#{p}bn", 1.08, 3)],
                        words=[("w:whose?", "?", .8, .24, 1.8, "sun", (.75, .3), 1.5)])]},
 ]
 
@@ -381,6 +382,6 @@ THUMBS = {
     "zc_ep36": {"place": "savanna", "cam": (1060, 640, 1300), "props": [(A.trunkpeek, TX + 480, 820, 1.0), (A.boulder, TX + 60, TY + 24, 1.0)],
                 "actors": [("milo", 1560, 760, .75, True, "")], "words": [("SNIFF!", 560, 210, 200, "sun")]},
     "zc_ep36_short1": {"place": "savanna", "cam": (1120, 700, 1000), "props": [(A.trunkpeek, TX + 480, 820, 1.0), (A.boulder, TX + 60, TY + 24, 1.0)], "words": [("TRUNK!", 540, 1640, 190, "sun")]},
-    "zc_ep36_short2": {"place": "wind", "cam": (1000, 560, 1000), "props": [(art.big_nose, SX + 100, 520, .7), (lambda q: A12.dune_mound(q, 1500, 700), SX + 100, SY + 60, 1.0)], "words": [("WHOOSH!", 540, 1640, 190, "sun")]},
+    "zc_ep36_short2": {"place": "wind", "cam": (1000, 560, 1000), "props": [(A.cnose, SX + 100, 420, .7), (lambda q: A12.dune_mound(q, 1500, 700), SX + 100, SY + 60, 1.0)], "words": [("WHOOSH!", 540, 1640, 190, "sun")]},
     "zc_ep36_short3": {"place": "arctic", "cam": (1040, 560, 1000), "props": [(A27.nose, BX + 80, 500, .6), (lambda q: A12.snow_bank(q, 1600, 600), BX + 40, BY + 60, 1.0)], "words": [("SNIFF SNIFF!", 540, 1640, 150, "sun")]},
 }

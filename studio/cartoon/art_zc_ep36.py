@@ -3,7 +3,11 @@ Tumble is art2's calf elephant ("tumble"), Sandy art's camel calf ("calf"), Popp
 polar bear muzzle card art_zc_ep27.nose, used as they are; the dune and snow bank that hide Sandy and Poppy are art_zc_ep12's.
   boulder    a big grey boulder that hides Tumble (drawn over the actors); (0, 0) the middle of its bottom, about 900 wide and 600 tall
   trunkpeek  the first clue: Tumble's own trunk (art2.elephant's trunk shape, colours and wrinkles), drawn 1.6 times bigger, coming out to the
-             right from (0, 0) and curling up at the tip, two nostrils at the tip; -cu curls (rotate about 0 0), -tip the tip end (sniff)
+             right from (0, 0) and curling up at the tip (no nostril dots: two dots on the tip read as a worm's eyes in stills r1); -cu curls
+             (rotate about -40 0), -tip the light rim at the tip end (sniff)
+  cnose      the second clue and its board card: the end of a camel's snout seen from the front, tapering up and back, with two long slit
+             nostrils (-nl, -nr: scaleY .12 closes them) in a lighter rim (art.big_nose with its lip groove read as a smiling face in r1);
+             about 560 wide and 640 tall, anchored at its middle
   sniff      three little curved air lines going IN to a nose (a sniff); (0, 0) where they end; -a -b -c each line
   smell      three soft wavy smell lines rising from (0, 0) (a smell in the air); -s0 -s1 -s2
   lipnose    a board card: a round "NOSE" picture (two nostrils) plus a round "LIP" picture (a smiling top lip), anchored at its middle
@@ -35,22 +39,20 @@ def trunkpeek(pid, c=ELE):
     d = "M-40 0 C120 -6 250 10 300 -70 C336 -130 320 -210 268 -236"
     wr = "".join(f'<path d="M{x} {y} q{dx} {dy} {2 * dx} {-4}" stroke="{c["shade"]}" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/>'
                  for x, y, dx, dy in ((60, -40, 6, 34), (130, -34, 6, 36), (200, -30, 8, 34), (262, -64, 22, 22), (286, -130, 26, 6)))
-    tip = (f'<g id="{pid}-tip"><ellipse cx="262" cy="-240" rx="44" ry="30" fill="{c["light"]}" stroke="{ln}" stroke-width="10" transform="rotate(-28 262 -240)"/>'
-           f'<ellipse cx="246" cy="-232" rx="11" ry="8" fill="#3a2a30" transform="rotate(-28 246 -232)"/>'
-           f'<ellipse cx="278" cy="-250" rx="11" ry="8" fill="#3a2a30" transform="rotate(-28 278 -250)"/></g>')
+    tip = (f'<g id="{pid}-tip"><path d="M236 -262 C252 -282 290 -270 296 -244" stroke="{c["light"]}" stroke-width="16" fill="none" stroke-linecap="round"/></g>')
     return (f'<g id="{pid}"><g id="{pid}-cu"><path d="{d}" stroke="{ln}" stroke-width="138" fill="none" stroke-linecap="round"/>'
             f'<path d="{d}" stroke="{c["fill"]}" stroke-width="110" fill="none" stroke-linecap="round"/>'
             f'<path d="M-30 30 C120 30 240 40 290 -20" stroke="{c["shade"]}" stroke-width="26" fill="none" stroke-linecap="round" opacity=".55"/>{wr}{tip}</g></g>')
 
 
-def sniff(pid, col="#ffffff"):
-    """Three curved air lines going in to a nose that sits at (0, 0) on their right."""
+def sniff(pid, col="#ffffff", flip=False):
+    """Three curved air lines going in to a nose that sits at (0, 0) on their right (flip=True: on their left, the air comes from the right)."""
     out = ""
     for k, (y, n) in enumerate(((-50, "a"), (0, "b"), (50, "c"))):
         dd = f"M-230 {y * 1.6:.0f} q60 {-20 if k != 1 else 0} 120 {-y * .3:.0f} q50 {-y * .2:.0f} 90 {-y * .9:.0f}"
         out += (f'<g id="{pid}-{n}"><path d="{dd}" stroke="{INK}" stroke-width="22" fill="none" stroke-linecap="round" opacity=".25"/>'
                 f'<path d="{dd}" stroke="{col}" stroke-width="12" fill="none" stroke-linecap="round"/></g>')
-    return f'<g id="{pid}">{out}</g>'
+    return f'<g id="{pid}">' + (f'<g transform="scale(-1 1)">{out}</g>' if flip else out) + '</g>'
 
 
 def smell(pid, col="#ffd23f"):
@@ -76,3 +78,26 @@ def eyecard(pid):
     """A round card with the camel eye and long lashes (art.big_eye, shrunk to fit), radius 190."""
     return (f'<g id="{pid}"><circle cx="0" cy="0" r="190" fill="#fff6e0" stroke="{INK}" stroke-width="12"/>'
             f'<g transform="scale(.48)">{art.big_eye(pid + "e")}</g></g>')
+
+
+def cnose(pid, c=art.CAMEL):
+    """The end of a camel's snout, front view (see the docstring): a round muzzle, the snout going back above it, two slit nostrils, the split
+    top lip as a small notch at the bottom."""
+    ln = c["line"]
+    back = f'<path d="M-170 -120 C-170 -260 -110 -330 0 -330 C110 -330 170 -260 170 -120Z" fill="{c["shade"]}" stroke="{ln}" stroke-width="14" stroke-linejoin="round"/>'
+    fur = "".join(f'<path d="M{x} {y} q10 -26 24 -40" stroke="{c["hair"]}" stroke-width="9" fill="none" stroke-linecap="round"/>' for x, y in ((-70, -250), (-10, -270), (50, -250)))
+    muz = f'<ellipse cx="0" cy="40" rx="280" ry="220" fill="{c["fill"]}" stroke="{ln}" stroke-width="14"/><ellipse cx="0" cy="-30" rx="170" ry="90" fill="{c["light"]}" opacity=".55"/>'
+    def slit(x, rot, nm):
+        return (f'<g transform="rotate({rot} {x} 10)"><g id="{pid}-{nm}"><ellipse cx="{x}" cy="10" rx="78" ry="34" fill="{c["light"]}" stroke="{c["shade"]}" stroke-width="8"/>'
+                f'<ellipse cx="{x}" cy="10" rx="60" ry="15" fill="#4a2a14"/></g></g>')
+    lip = f'<path d="M-40 262 L0 214 L40 262" stroke="{ln}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    return f'<g id="{pid}">{back}{fur}{muz}{slit(-120, 30, "nl")}{slit(120, -30, "nr")}{lip}</g>'
+
+
+def snowdome(pid, w=420, h=160):
+    """A small round heap of snow, (0, 0) the middle of its bottom; no sides below the ground line (art_zc_ep12.snow_bank's 600 px skirt
+    showed as a white box with outlined sides in the tall 9:16 view)."""
+    d = f"M{-w / 2} 10 C{-w * .42:.0f} {-h:.0f} {w * .42:.0f} {-h:.0f} {w / 2} 10Z"
+    return (f'<g id="{pid}"><ellipse cx="0" cy="10" rx="{w / 2 + 10:.0f}" ry="18" fill="#000" opacity=".06"/>'
+            f'<path d="{d}" fill="#ffffff"/><path d="M{-w / 2} 10 C{-w * .42:.0f} {-h:.0f} {w * .42:.0f} {-h:.0f} {w / 2} 10" fill="none" stroke="#b9d3ea" stroke-width="10" stroke-linecap="round"/>'
+            f'<path d="M{-w * .22:.0f} {-h * .45:.0f} q{w * .12:.0f} -{h * .18:.0f} {w * .24:.0f} -{h * .06:.0f}" stroke="#dbeaf7" stroke-width="14" fill="none" stroke-linecap="round"/></g>')

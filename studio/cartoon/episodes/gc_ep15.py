@@ -141,8 +141,8 @@ SHOTS = [
     S("glab", (GX, 640, 1000), "Hi! I'm Gizmo. Today, let's find out why leaves change color!", tag="hook: Gizmo", pcam=GP("glab"), fx=[WAVE("w:Hi!"), HOP("w:find")],
       words=[("w:Gizmo.", "GIZMO", .78, .3, 1.1, "pill", (.5, .36), .9)]),
     # ---------------------------------------------------------------- MAIN INTRO (right after the hook; again as the last four shots)
-    *gz_intro_shots(),
-    S("glab", WIDE, "Welcome to my lab, little leaf explorers!", trans="iris", tag="lab wide", cam2=W(WIDE, 1.0), pcam=(GX + 60, 640, 1500), fx=[WAVE("w:Welcome", 4)],
+    *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],      # the intro enters on a cut: the iris left a blue disc on Gizmo's screen (gc_ep15 frames, za_ep35 rule)
+    S("glab", WIDE, "Welcome to my lab, little leaf explorers!", trans="cut", tag="lab wide", cam2=W(WIDE, 1.0), pcam=(GX + 60, 640, 1500), fx=[WAVE("w:Welcome", 4)],
       words=[("w:lab,", "HELLO!", .74, .5, 1.2, "pill", (.5, .36), 1.0)]),
     S("paper_gz", W(BOARD, .94), "Today, we find out why leaves are green, why they turn yellow and orange, and where red comes from!", tag="today", pcam=PBOARD, props=[b_trio()], cam2=W(BOARD, .86),
       fx=[ON("w:green,", "#{p}tr-g0", ""), PULSE("w:green,", "#{p}tr-a", 1, 1.06), ON("w:yellow", "#{p}tr-g1", ""), PULSE("w:yellow", "#{p}tr-b", 1, 1.06),
@@ -242,12 +242,12 @@ SHOTS = [
     # ---------------------------------------------------------------- QUIZ + GOODBYE
     S("glab", WIDE, "Quiz time! Let's remember what we learned.", part=4, trans="iris", tag="quiz time", cam2=W(WIDE, 1.0), pcam=(GX + 60, 640, 1500), fx=IDEA("w:Quiz"),
       words=[("w:Quiz", "QUIZ TIME!", .45, .16, 1.3, "sun", (.5, .36), 1.0)]),
-    S("paper_gz", QBIG, "What makes leaves green? Chlorophyll, or green paint?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_leaf()],
-      fx=[("signs", "w:Chlorophyll,", ["CHLOROPHYLL", "PAINT"], 0, "wait:2.0")]),
-    S("gpark", TREE, "Chlorophyll! It makes leaves green, and makes food from sunlight.", part=4, tag="quiz 1 answer", pcam=TREEP, cam2=W(TREE, 1.08), hide=["gizmo"], props=[tree()],
-      fx=[PULSE("w:green,", "#{p}bt-gr", 2, 1.03)], words=[("w:Chlorophyll!", "GREEN!", .2, .16, 1.0, "sun", (.5, .34), .85)]),
-    S("paper_gz", QBIG, "What tells leaves to stop making green? Shorter days, or loud music?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), trans="iris",
-      props=[b_day()], fx=[SHRINK(0.4, "#{p}db", .5, 3.0), ("signs", "w:Shorter", ["SHORT DAYS", "MUSIC"], 0, "wait:2.0")]),
+    S("paper_gz", QBIG, "What color does chlorophyll make leaves? Green, or purple?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_leaf()],
+      fx=[("signs", "w:Green,", ["GREEN", "PURPLE"], 0, "wait:2.0")]),
+    S("gpark", TREE, "Green! Chlorophyll makes leaves green, and makes food from sunlight.", part=4, tag="quiz 1 answer", pcam=TREEP, cam2=W(TREE, 1.08), hide=["gizmo"], props=[tree()],
+      fx=[PULSE("w:green,:2", "#{p}bt-gr", 2, 1.03)], words=[("w:Green!:1", "GREEN!", .2, .16, 1.0, "sun", (.5, .34), .85)]),
+    S("paper_gz", QBIG, "What tells leaves to stop making green? Loud music, or shorter days?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), trans="iris",
+      props=[b_day()], fx=[SHRINK(0.4, "#{p}db", .5, 3.0), ("signs", "w:music,", ["MUSIC", "SHORTER"], 1, "wait:2.0")]),
     S("gyard", (900, 600, 1800), "Shorter days! Less sunlight, so the green fades away.", part=4, tag="quiz 2 answer", pcam=GP("gyard"), cam2=(900, 600, 1900), props=[ylow()],
       fx=[HOP("w:Shorter"), *IDEA("w:fades")], words=[("w:Shorter", "SHORTER!", .5, .16, .95, "sun", (.5, .34), .8)]),
     S("paper_gz", QBIG, "Which color was hiding under the green? Yellow, or red?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), trans="iris", props=[b_leaf()],
@@ -256,7 +256,7 @@ SHOTS = [
       fx=[ON("w:Yellow!", "#{p}tr-g1", "a ring around the yellow leaf"), ON("w:red", "#{p}tr-g2", "a ring around the red leaf")], words=[("w:Yellow!", "YELLOW!", .5, .14, 1.0, "sun", (.5, .34), .85)]),
     S("gfall", GTREE, "Green, yellow, orange, and red. Thanks for exploring with me!", part=4, tag="goodbye", pcam=GP("gfall"), cam2=W(GTREE, 1.05), props=[tree(0, 1)],
       fx=[WAVE("w:Thanks", 5), HOP("w:exploring"), *DROPS(0.4, "#{p}bt")], words=[("w:Thanks", "BYE-BYE!", .3, .16, 1.1, "pill", (.5, .36), .9)]),
-    *gz_intro_shots(),      # the main intro again, as the last four shots
+    *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],      # the main intro again, as the last four shots (entering on a cut)
 ]
 for _s in SHOTS:
     _s["who"] = "gizmo"        # Gizmo speaks every line, so his mouth moves
@@ -288,16 +288,16 @@ for _sp in SHORTS:
 
 # thumbnails (thumb.py): the example in the picture, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "gc_ep15": {"place": "gfall", "cam": (1250, 620, 1300), "actors": [],
+    "gc_ep15": {"place": "gfall", "cam": (1250, 590, 1300), "actors": [],
                 "props": [(lambda p: A.bigtree(p, 0, 1), 1250, 1000, .85)],
-                "words": [("FALL!", 960, 150, 170, "sun")]},
+                "words": [("FALL!", 290, 190, 170, "sun")]},
     "gc_ep15_short1": {"place": "paper_gz", "cam": (960, 600, 1300), "actors": [],
-                       "props": [(lambda p: A.leaf(p, 1, 0, 1), 960, 700, 1.4)],
-                       "words": [("YUM!", 540, 1620, 220, "sun")]},
+                       "props": [(lambda p: A.leaf(p, 1, 0, 1), 960, 600, 2.0)],
+                       "words": [("YUM!", 540, 1730, 220, "sun")]},
     "gc_ep15_short2": {"place": "paper_gz", "cam": (960, 600, 1300), "actors": [],
-                       "props": [(lambda p: A.leaf(p, 0), 960, 700, 1.4)],
-                       "words": [("PEEKABOO!", 540, 1620, 170, "sun")]},
+                       "props": [(lambda p: A.leaf(p, 0), 960, 600, 2.0)],
+                       "words": [("PEEKABOO!", 540, 1730, 170, "sun")]},
     "gc_ep15_short3": {"place": "paper_gz", "cam": (960, 600, 1300), "actors": [],
-                       "props": [(lambda p: A.leaf(p, 0, 1), 960, 700, 1.4)],
-                       "words": [("BRAND NEW!", 540, 1620, 160, "sun")]},
+                       "props": [(lambda p: A.leaf(p, 0, 1), 960, 600, 2.0)],
+                       "words": [("BRAND NEW!", 540, 1730, 160, "sun")]},
 }

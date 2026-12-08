@@ -1,6 +1,6 @@
 {
  "id": "gc_ep15",
- "total": 359.5866666666667,
+ "total": 360.8366666666667,
  "bpm": 96,
  "beats": [
   0.0,
@@ -578,10 +578,12 @@
   357.5,
   358.125,
   358.75,
-  359.375
+  359.375,
+  360.0,
+  360.625
  ],
  "plan": {
-  "length": 359.6,
+  "length": 360.8,
   "shots": 62,
   "visual_changes": 339,
   "mean_gap": 1.06,
@@ -604,19 +606,19 @@
   "questions": 21,
   "longest_without_question": 48.4,
   "first_words_at": 0.42,
-  "shot_mean": 5.8,
+  "shot_mean": 5.82,
   "main_intro": {
    "at": [
     15.9,
-    343.8
+    345.0
    ],
    "seconds": 30.2
   },
   "fails": [],
-  "words_placed": "665/665",
+  "words_placed": "666/666",
   "sync": {
    "pauses_checked": 54,
-   "onset_err_mean_ms": 21.1,
+   "onset_err_mean_ms": 20.6,
    "onset_err_max_ms": 60.0,
    "suspect_words": [],
    "cuts": 61,
@@ -1942,299 +1944,279 @@
    "the picture board (blueprint) quiz 1"
   ],
   [
-   303.69,
+   304.76,
    "sign",
-   "CHLOROPHYLL"
+   "GREEN"
   ],
   [
-   304.04,
+   305.11,
    "sign",
-   "PAINT"
+   "PURPLE"
   ],
   [
-   306.15,
+   306.69,
    "thinking dot",
    "1"
   ],
   [
-   306.83,
+   307.36,
    "thinking dot",
    "2"
   ],
   [
-   307.5,
+   308.03,
    "thinking dot",
    "3"
   ],
   [
-   307.99,
+   308.52,
    "answer",
-   "CHLOROPHYLL"
+   "GREEN"
   ],
   [
-   309.06,
+   309.69,
    "new place",
    "the sunny park after the rain quiz 1 answer"
   ],
   [
-   309.42,
+   309.95,
    "word",
    "GREEN!"
   ],
   [
-   311.18,
+   311.99,
    "action",
    "a part lights up"
   ],
   [
-   313.75,
+   314.69,
    "new place",
    "the picture board (blueprint) quiz 2"
   ],
   [
-   314.15,
+   315.09,
    "action",
    "the bar of daylight gets shorter"
   ],
   [
-   316.88,
-   "sign",
-   "SHORT DAYS"
-  ],
-  [
-   317.23,
+   318.42,
    "sign",
    "MUSIC"
   ],
   [
-   319.52,
+   318.77,
+   "sign",
+   "SHORTER"
+  ],
+  [
+   320.87,
    "thinking dot",
    "1"
   ],
   [
-   320.19,
+   321.55,
    "thinking dot",
    "2"
   ],
   [
-   320.86,
+   322.22,
    "thinking dot",
    "3"
   ],
   [
-   321.35,
+   322.71,
    "answer",
-   "SHORT DAYS"
+   "SHORTER"
   ],
   [
-   322.5,
+   324.06,
    "new place",
    "the sunny yard quiz 2 answer"
   ],
   [
-   322.77,
+   324.13,
    "action",
    "gizmo hops"
   ],
   [
-   322.77,
+   324.13,
    "word",
    "SHORTER!"
   ],
   [
-   325.39,
+   326.75,
    "action",
    "the antenna lights up"
   ],
   [
-   326.56,
+   328.12,
    "new place",
    "the picture board (blueprint) quiz 3"
   ],
   [
-   329.48,
+   330.83,
    "sign",
    "YELLOW"
   ],
   [
-   329.83,
+   331.18,
    "sign",
    "RED"
   ],
   [
-   331.31,
+   332.66,
    "thinking dot",
    "1"
   ],
   [
-   331.98,
+   333.33,
    "thinking dot",
    "2"
   ],
   [
-   332.65,
+   334.01,
    "thinking dot",
    "3"
   ],
   [
-   333.14,
+   334.49,
    "answer",
    "YELLOW"
   ],
   [
-   334.38,
+   335.62,
    "new shot",
    "the picture board (blueprint) quiz 3 answer"
   ],
   [
-   334.56,
+   335.91,
    "action",
    "a ring around the yellow leaf"
   ],
   [
-   334.56,
+   335.91,
    "word",
    "YELLOW!"
   ],
   [
-   335.37,
+   336.72,
    "action",
    "a ring around the red leaf"
   ],
   [
-   338.44,
+   340.0,
    "new place",
    "the park in autumn goodbye"
   ],
   [
-   338.84,
+   340.4,
    "action",
    "leaves fall from the tree"
   ],
   [
-   341.56,
+   342.92,
    "action",
    "Gizmo waves"
   ],
   [
-   341.56,
+   342.92,
    "word",
    "BYE-BYE!"
   ],
   [
-   342.08,
+   343.44,
    "action",
    "gizmo hops"
   ],
   [
-   343.75,
+   345.0,
    "action",
    "the gears turn"
   ],
   [
-   343.75,
+   345.0,
    "new place",
    "the idea space (Gizmo's main intro) INTRO 1: the idea"
   ],
   [
-   343.8,
+   345.05,
    "action",
    "Gizmo floats up"
   ],
   [
-   344.57,
+   345.82,
    "action",
    "a question mark pops up"
   ],
   [
-   344.88,
+   346.13,
    "action",
    "a question mark pops up"
   ],
   [
-   345.19,
+   346.44,
    "action",
    "a question mark pops up"
   ],
   [
-   345.94,
+   347.19,
    "action",
    "Gizmo has an idea"
   ],
   [
-   345.94,
+   347.19,
    "action",
    "light rings run out from the bulb"
   ],
   [
-   345.94,
+   347.19,
    "action",
    "the antenna lights up"
   ],
   [
-   347.19,
+   348.44,
    "action",
    "the gears turn"
   ],
   [
-   347.19,
+   348.44,
    "new shot",
    "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
   ],
   [
-   347.38,
+   348.63,
    "action",
    "a thing he explains pops up"
   ],
   [
-   349.06,
+   350.31,
    "action",
    "Gizmo lifts both arms"
   ],
   [
-   349.69,
+   350.94,
    "action",
    "light rings run out from the bulb"
   ],
   [
-   350.0,
+   351.25,
    "action",
    "a ring of light grows out of his bulb and fills the picture"
   ],
   [
-   350.31,
+   351.56,
    "action",
    "out of the flash"
   ],
   [
-   350.31,
+   351.56,
    "action",
    "the rays turn"
   ],
   [
-   350.31,
+   351.56,
    "new place",
    "the logo (Gizmo's main intro) INTRO 3: the logo"
-  ],
-  [
-   350.76,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   351.07,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   351.38,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   351.69,
-   "action",
-   "a letter drops in"
   ],
   [
    352.01,
@@ -2242,82 +2224,102 @@
    "a letter drops in"
   ],
   [
-   352.2,
+   352.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   352.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   352.94,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   353.26,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   353.45,
    "action",
    "EXPLAINS slams in"
   ],
   [
-   352.81,
+   354.06,
    "action",
    "confetti"
   ],
   [
-   352.81,
+   354.06,
    "action",
    "the line draws on"
   ],
   [
-   353.12,
+   354.37,
    "action",
    "Gizmo flies in beside the name"
   ],
   [
-   353.32,
+   354.57,
    "action",
    "the things pop up along the floor"
   ],
   [
-   353.44,
+   354.69,
    "action",
    "a shine runs along the letters"
   ],
   [
-   354.12,
+   355.37,
    "action",
    "the antenna lights up"
   ],
   [
-   354.25,
+   355.5,
    "action",
    "Gizmo waves"
   ],
   [
-   355.0,
+   356.25,
    "action",
    "the letters do a wave"
   ],
   [
-   355.62,
+   356.88,
    "new shot",
    "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
   ],
   [
-   355.75,
+   357.0,
    "action",
    "GIZMO lights up"
   ],
   [
-   356.25,
+   357.5,
    "action",
    "EXPLAINS lights up"
   ],
   [
-   357.17,
+   358.42,
    "action",
    "Gizmo lifts both arms"
   ],
   [
-   357.17,
+   358.42,
    "action",
    "confetti"
   ],
   [
-   357.17,
+   358.42,
    "action",
    "the antenna lights up"
   ],
   [
-   357.47,
+   358.72,
    "action",
    "the letters do a wave"
   ]
@@ -6098,51 +6100,56 @@
   },
   {
    "place": "paper_gz",
-   "say": "What makes leaves green? Chlorophyll, or green paint?",
+   "say": "What color does chlorophyll make leaves? Green, or purple?",
    "t0": 301.875,
-   "t1": 309.0625,
+   "t1": 309.6875,
    "v0": 301.9980416666666,
-   "dur": 3.66825,
+   "dur": 4.2005,
    "words": [
     [
      "What",
-     0.0,
-     0.17
+     0.01,
+     0.22
     ],
     [
-     "makes",
-     0.17,
-     0.44
+     "color",
+     0.22,
+     0.64
     ],
     [
-     "leaves",
-     0.44,
-     0.75
+     "does",
+     0.64,
+     0.89
     ],
     [
-     "green?",
-     0.75,
-     1.34
+     "chlorophyll",
+     0.89,
+     1.46
     ],
     [
-     "Chlorophyll,",
-     1.69,
-     2.48
+     "make",
+     1.46,
+     1.71
+    ],
+    [
+     "leaves?",
+     1.71,
+     2.38
+    ],
+    [
+     "Green,",
+     2.76,
+     3.37
     ],
     [
      "or",
-     2.48,
-     2.64
+     3.37,
+     3.58
     ],
     [
-     "green",
-     2.64,
-     3.08
-    ],
-    [
-     "paint?",
-     3.08,
-     3.668
+     "purple?",
+     3.58,
+     4.2
     ]
    ],
    "part": 4,
@@ -6154,61 +6161,61 @@
   },
   {
    "place": "gpark",
-   "say": "Chlorophyll! It makes leaves green, and makes food from sunlight.",
-   "t0": 309.0625,
-   "t1": 313.75,
-   "v0": 309.4062916666666,
-   "dur": 3.9772916666666664,
+   "say": "Green! Chlorophyll makes leaves green, and makes food from sunlight.",
+   "t0": 309.6875,
+   "t1": 314.6875,
+   "v0": 309.9385416666666,
+   "dur": 4.561208333333333,
    "words": [
     [
-     "Chlorophyll!",
+     "Green!",
      0.01,
-     0.85
+     0.75
     ],
     [
-     "It",
-     1.01,
-     1.09
+     "Chlorophyll",
+     0.75,
+     1.3
     ],
     [
      "makes",
-     1.09,
-     1.35
+     1.3,
+     1.59
     ],
     [
      "leaves",
-     1.35,
-     1.77
+     1.59,
+     2.05
     ],
     [
      "green,",
-     1.77,
-     2.44
+     2.05,
+     2.65
     ],
     [
      "and",
-     2.44,
-     2.58
+     2.98,
+     3.09
     ],
     [
      "makes",
-     2.58,
-     2.81
+     3.09,
+     3.35
     ],
     [
      "food",
-     2.81,
-     3.2
+     3.35,
+     3.77
     ],
     [
      "from",
-     3.2,
-     3.4
+     3.77,
+     3.97
     ],
     [
      "sunlight.",
-     3.4,
-     3.977
+     3.97,
+     4.56
     ]
    ],
    "part": 4,
@@ -6220,71 +6227,71 @@
   },
   {
    "place": "paper_gz",
-   "say": "What tells leaves to stop making green? Shorter days, or loud music?",
-   "t0": 313.75,
-   "t1": 322.5,
-   "v0": 313.9235833333333,
-   "dur": 5.106208333333333,
+   "say": "What tells leaves to stop making green? Loud music, or shorter days?",
+   "t0": 314.6875,
+   "t1": 324.0625,
+   "v0": 315.03974999999997,
+   "dur": 5.3457083333333335,
    "words": [
     [
      "What",
-     0.0,
-     0.22
+     0.01,
+     0.21
     ],
     [
      "tells",
-     0.22,
-     0.64
+     0.21,
+     0.6
     ],
     [
      "leaves",
-     0.64,
-     0.99
+     0.6,
+     0.97
     ],
     [
      "to",
-     0.99,
-     1.09
+     0.97,
+     1.06
     ],
     [
      "stop",
-     1.09,
-     1.5
+     1.06,
+     1.47
     ],
     [
      "making",
-     1.5,
-     1.89
+     1.47,
+     1.86
     ],
     [
      "green?",
-     1.89,
-     2.48
+     1.86,
+     2.46
     ],
     [
-     "Shorter",
-     2.96,
-     3.34
+     "Loud",
+     2.95,
+     3.38
     ],
     [
-     "days,",
-     3.34,
-     3.87
+     "music,",
+     3.38,
+     3.89
     ],
     [
      "or",
-     3.87,
-     4.07
+     3.89,
+     4.14
     ],
     [
-     "loud",
-     4.07,
-     4.55
+     "shorter",
+     4.14,
+     4.7
     ],
     [
-     "music?",
-     4.55,
-     5.106
+     "days?",
+     4.7,
+     5.346
     ]
    ],
    "part": 4,
@@ -6297,9 +6304,9 @@
   {
    "place": "gyard",
    "say": "Shorter days! Less sunlight, so the green fades away.",
-   "t0": 322.5,
-   "t1": 326.5625,
-   "v0": 322.7697916666666,
+   "t0": 324.0625,
+   "t1": 328.125,
+   "v0": 324.1254583333333,
    "dur": 3.5763333333333334,
    "words": [
     [
@@ -6358,9 +6365,9 @@
   {
    "place": "paper_gz",
    "say": "Which color was hiding under the green? Yellow, or red?",
-   "t0": 326.5625,
-   "t1": 334.375,
-   "v0": 326.88612499999994,
+   "t0": 328.125,
+   "t1": 335.625,
+   "v0": 328.24179166666664,
    "dur": 3.932625,
    "words": [
     [
@@ -6424,9 +6431,9 @@
   {
    "place": "paper_gz",
    "say": "Yellow! And red is a brand new color, made in the fall.",
-   "t0": 334.375,
-   "t1": 338.4375,
-   "v0": 334.5587499999999,
+   "t0": 335.625,
+   "t1": 340.0,
+   "v0": 335.9144166666666,
    "dur": 3.6017916666666667,
    "words": [
     [
@@ -6500,9 +6507,9 @@
   {
    "place": "gfall",
    "say": "Green, yellow, orange, and red. Thanks for exploring with me!",
-   "t0": 338.4375,
-   "t1": 343.75,
-   "v0": 338.7005416666666,
+   "t0": 340.0,
+   "t1": 345.0,
+   "v0": 340.0562083333333,
    "dur": 4.554458333333334,
    "words": [
     [
@@ -6566,9 +6573,9 @@
   {
    "place": "gz_intro",
    "say": "",
-   "t0": 343.75,
-   "t1": 347.1875,
-   "v0": 344.375,
+   "t0": 345.0,
+   "t1": 348.4375,
+   "v0": 345.625,
    "dur": 2.5,
    "words": [],
    "part": 0,
@@ -6581,9 +6588,9 @@
   {
    "place": "gz_intro",
    "say": "",
-   "t0": 347.1875,
-   "t1": 350.3125,
-   "v0": 347.5,
+   "t0": 348.4375,
+   "t1": 351.5625,
+   "v0": 348.75,
    "dur": 2.5,
    "words": [],
    "part": 0,
@@ -6596,9 +6603,9 @@
   {
    "place": "gz_logo",
    "say": "",
-   "t0": 350.3125,
-   "t1": 355.625,
-   "v0": 350.625,
+   "t0": 351.5625,
+   "t1": 356.875,
+   "v0": 351.875,
    "dur": 5.0,
    "words": [],
    "part": 0,
@@ -6611,9 +6618,9 @@
   {
    "place": "gz_logo",
    "say": "Gizmo Explains!",
-   "t0": 355.625,
-   "t1": 358.5866666666667,
-   "v0": 355.745,
+   "t0": 356.875,
+   "t1": 359.8366666666667,
+   "v0": 356.995,
    "dur": 1.4216666666666666,
    "words": [
     [

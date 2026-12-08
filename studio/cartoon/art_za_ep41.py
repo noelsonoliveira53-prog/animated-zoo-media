@@ -7,8 +7,8 @@ usually lack eyes"): pale cream, soft round bodies, a little tan head, no wings,
 
 Place (actors stand at y 930 like every savanna place):
   "moundplain"  the sunny savanna with one tall, bumpy red-brown termite mound on the right: base x 1250-1600 at y 935, top about (1420, 300),
-                three little dark openings at its foot (1330, 905), (1440, 918), (1540, 902) (MOUTHS). It is in the place's middle layer, so the
-                actors stand in front of it.
+                three little dark openings at its foot (1330, 905), (1440, 918), (1540, 902) (MOUTHS). It is drawn last in the place's near layer (the
+                middle layer is covered by the near ground below y 840), so the actors stand in front of it.
 Props (anchored as written; props are drawn IN FRONT of the actors):
   tpeek(p)      one tiny termite poking its head and feelers out of an opening: -t (hidden until shown). Anchored at the opening's middle.
   tline(p)      a line of seven tiny termites going up the mound's left side, each carrying a crumb of soil: -t0..-t6 (each hidden until shown),
@@ -53,7 +53,7 @@ def _mound(s=1.0, holes=True, bold=False):
 
 def bg_moundplain(p):
     far, mid, near = art2.bg_savanna(p)
-    return far, mid + f'<g transform="translate(1420 935)">{_mound()}</g>', near
+    return far, mid, near + f'<g transform="translate(1420 935)">{_mound()}</g>'      # in the near layer: the mid layer sits behind the near ground, which hid the foot
 
 
 art.BG.update({"moundplain": bg_moundplain})

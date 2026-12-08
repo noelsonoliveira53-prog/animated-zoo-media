@@ -44,6 +44,7 @@ def fix_pron(text):
     t = re.sub(r"\b([Rr])inged\b", lambda m: m.group(1) + "ingd", t)      # "ringed seal": the voice said ring-g-d (ɹˈɪŋɡd); "ringd" gives ɹˈɪŋd (zc_ep18, Nov 28)
     t = re.sub(r"\bTula\b", "Toola", t)      # the phonemizer read Tula as tʃəlˈæ ("chuh-LA"); "Toola" gives tˈuːlə (zc_ep19, Nov 29)
     t = re.sub(r"\b([Aa])lgae\b", lambda m: m.group(1) + "ljee", t)      # "algae" read ˈælɡiː (hard g); "aljee" gives ɐldʒˈiː (zc_ep19, Nov 29)
+    t = re.sub(r"\b([Cc])hlorophyll\b", lambda m: ("K" if m.group(1) == "C" else "k") + "lorofil", t)      # "chlorophyll" read klˌɔːɹoʊfˈɪl (stress at the end); "Klorofil" gives klˈɔːɹəfˌɪl (gc_ep15, Dec 7)
     return t
 
 

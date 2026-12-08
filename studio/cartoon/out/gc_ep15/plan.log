@@ -1,0 +1,45 @@
+{
+ "length": 359.6,
+ "shots": 62,
+ "visual_changes": 339,
+ "mean_gap": 1.06,
+ "longest_gap": 5.33,
+ "longest_gap_at": 202.5,
+ "over_6s": [],
+ "places": [
+  "gfall",
+  "glab",
+  "gz_intro",
+  "gz_logo",
+  "gpark",
+  "gmeadow",
+  "gbench",
+  "gyard"
+ ],
+ "picture_boards": [
+  "paper_gz"
+ ],
+ "questions": 21,
+ "longest_without_question": 48.4,
+ "first_words_at": 0.42,
+ "shot_mean": 5.8,
+ "main_intro": {
+  "at": [
+   15.9,
+   343.8
+  ],
+  "seconds": 30.2
+ },
+ "fails": [],
+ "words_placed": "665/665",
+ "sync": {
+  "pauses_checked": 54,
+  "onset_err_mean_ms": 21.1,
+  "onset_err_max_ms": 60.0,
+  "suspect_words": [],
+  "cuts": 61,
+  "cuts_on_the_half_beat": 61,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

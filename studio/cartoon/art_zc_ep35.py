@@ -23,17 +23,25 @@ import art
 from art import INK
 
 SAND = "#f0c878"; SAND_D = "#d9a854"; SAND_L = "#f8dc9c"; PRINT = "#c99a52"; PRINT_D = "#a8783a"
-PAD = "#8a5a34"; PAD_D = "#5e3a1c"; PAD_L = "#a8744a"; NAIL = "#3d2a1c"
+PAD = "#b07a4c"; PAD_D = "#6e4526"; PAD_L = "#cf9a68"; NAIL = "#3d2a1c"
 
 
-def sandmound(p, w=760):
-    h = w / 4
+def sandmound(p, w=760, h=None, col="#e4aa64", line="#d6964f", light="#eebf80"):
+    """A low mound of soft sand in the desert ground's own colours (art_za_ep23 sandflat: ground #e4aa64, ripples #d6964f)."""
+    h = h or w / 4
     d = (f"M{-w / 2:.0f} 0 C{-w / 2:.0f} {-h * .62:.0f} {-w * .34:.0f} {-h:.0f} {-w * .16:.0f} {-h * .98:.0f} "
          f"C{-w * .05:.0f} {-h * 1.05:.0f} {w * .08:.0f} {-h * 1.07:.0f} {w * .18:.0f} {-h * .99:.0f} C{w * .37:.0f} {-h:.0f} {w / 2:.0f} {-h * .62:.0f} {w / 2:.0f} 0Z")
     r = random.Random(7)
-    grains = "".join(f'<circle cx="{r.uniform(-w * .42, w * .42):.0f}" cy="{r.uniform(-h * .8, -h * .1):.0f}" r="{r.uniform(3, 6):.0f}" fill="{SAND_D}" opacity=".7"/>' for _ in range(int(w / 18)))
-    return (f'<g id="{p}"><path d="{d}" fill="{SAND_D}" stroke="{SAND_D}" stroke-width="14" stroke-linejoin="round"/><path d="{d}" fill="{SAND}"/>'
-            f'<path d="M{-w * .36:.0f} {-h * .7:.0f} C{-w * .2:.0f} {-h * .92:.0f} {w * .05:.0f} {-h * .96:.0f} {w * .26:.0f} {-h * .86:.0f}" stroke="{SAND_L}" stroke-width="{max(8, w / 50):.0f}" fill="none" stroke-linecap="round"/>{grains}</g>')
+    rip = "".join(f'<path d="M{x:.0f} {y:.0f} q{w * .06:.0f} -10 {w * .12:.0f} 0" stroke="{line}" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>'
+                  for x, y in [(r.uniform(-w * .4, w * .25), r.uniform(-h * .7, -h * .2)) for _ in range(max(2, int(w / 160)))])
+    return (f'<g id="{p}"><path d="{d}" fill="{col}"/>'
+            f'<path d="M{-w * .36:.0f} {-h * .72:.0f} C{-w * .2:.0f} {-h * .94:.0f} {w * .05:.0f} {-h * .98:.0f} {w * .26:.0f} {-h * .88:.0f}" stroke="{light}" stroke-width="{max(7, min(h / 8, w / 50)):.0f}" fill="none" stroke-linecap="round"/>{rip}</g>')
+
+
+def sandband(p, w=1700, h=140):
+    """A flat strip of desert sand for a board (top edge at y 0, w wide, h deep): a walker's feet stand on it."""
+    return (f'<g id="{p}"><rect x="{-w / 2}" y="0" width="{w}" height="{h}" rx="30" fill="#e4aa64" stroke="#c98a45" stroke-width="10"/>'
+            f'<path d="M{-w * .4} 50 q60 -14 120 0 M{-w * .05} 90 q60 -14 120 0 M{w * .25} 46 q60 -14 120 0" stroke="#d6964f" stroke-width="7" fill="none" stroke-linecap="round"/></g>')
 
 
 def _cp(x):
@@ -74,33 +82,55 @@ def _toe(cx, cy, flip, p, nail=True):
 
 
 def bigprint(p):
-    """One big round camel footprint from above (the print in the sand), two toes that spread."""
-    out = f'<g id="{p}"><ellipse cx="0" cy="40" rx="250" ry="70" fill="#000" opacity=".08"/>'
-    for nm, cx, flip in (("tl", -70, True), ("tr", 70, False)):
-        t, n = _toe(cx, 0, flip, p)
-        out += (f'<g id="{p}-{nm}"><path {t} fill="{PRINT_D}" stroke="{PRINT_D}" stroke-width="18" stroke-linejoin="round"/><path {t} fill="{PRINT}"/>{n}'
-                f'<ellipse cx="{cx + (-20 if flip else 20)}" cy="20" rx="30" ry="60" fill="{SAND_D}" opacity=".6"/></g>')
-    return out + '</g>'
+    """The board picture: a round card of sand (radius 300) with ONE big round camel footprint pressed into it, seen from above: a wide round pad
+    print split at the front into two toes (#<p>-tl, #<p>-tr, each with its toenail mark) that can spread apart. Anchored at its middle."""
+    r = 300
+    def half(flip):
+        k = -1 if flip else 1
+        return (f"M0 170 C{-120 * k} 175 {-215 * k} 110 {-215 * k} -10 C{-215 * k} -140 {-150 * k} -215 {-70 * k} -215 "
+                f"C{-28 * k} -215 {-8 * k} -190 {-8 * k} -150 L{-8 * k} 150Z")
+    toes = ""
+    for nm, flip in (("tl", True), ("tr", False)):
+        k = -1 if flip else 1; d = half(flip)
+        toes += (f'<g id="{p}-{nm}"><path d="{d}" fill="{PRINT_D}" stroke="{PRINT_D}" stroke-width="14" stroke-linejoin="round"/><path d="{d}" fill="{PRINT}" transform="translate({-6 * k} 6) scale(.94)"/>'
+                 f'<ellipse cx="{-80 * k}" cy="-188" rx="34" ry="20" fill="{NAIL}" opacity=".85"/>'
+                 f'<path d="M{-150 * k} 40 q{40 * k} 30 {90 * k} 10" stroke="{PRINT_D}" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/></g>')
+    return (f'<g id="{p}"><circle r="{r + 18}" fill="#fff" stroke="{INK}" stroke-width="12"/><circle r="{r}" fill="{SAND}"/>'
+            f'<path d="M-230 210 q60 -14 120 0 M90 240 q60 -14 120 0 M-260 -150 q50 -12 100 0" stroke="{SAND_D}" stroke-width="8" fill="none" stroke-linecap="round"/>'
+            f'<g transform="translate(0 20) scale(1.05)">{toes}</g><circle r="{r}" fill="none" stroke="{INK}" stroke-width="8"/></g>')
 
 
 def birdprint(p):
-    return (f'<g id="{p}" stroke="{PRINT_D}" stroke-width="18" stroke-linecap="round" fill="none">'
-            f'<path d="M0 40 L0 -60 M0 40 L-48 -40 M0 40 L48 -40 M0 40 L0 80"/></g>')
+    """The board picture: a round card of sand (radius 300) with ONE little bird footprint pressed into it. Anchored at its middle."""
+    return (f'<g id="{p}"><circle r="318" fill="#fff" stroke="{INK}" stroke-width="12"/><circle r="300" fill="{SAND}"/>'
+            f'<g stroke="{PRINT_D}" stroke-width="20" stroke-linecap="round" fill="none"><path d="M0 50 L0 -70 M0 50 L-56 -46 M0 50 L56 -46 M0 50 L0 96"/></g>'
+            f'<circle r="300" fill="none" stroke="{INK}" stroke-width="8"/></g>')
+
+
+def _half(flip):
+    k = -1 if flip else 1
+    return (f"M0 170 C{-120 * k} 175 {-215 * k} 110 {-215 * k} -10 C{-215 * k} -140 {-150 * k} -215 {-70 * k} -215 "
+            f"C{-28 * k} -215 {-8 * k} -190 {-8 * k} -150 L{-8 * k} 150Z")
 
 
 def sole(p):
+    """The bottom of a camel's foot on a round card (radius 280): the same round two-toed shape as the footprint, filled with a big, tough,
+    bumpy, leathery pad, a dark toenail at the front of each toe; #<p>-heat: wavy heat lines rising from the sand at the bottom (opacity 0)."""
     r = 280; rr = random.Random(5)
-    bumps = "".join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rr.uniform(6, 10):.0f}" fill="{PAD_D}" opacity=".55"/>'
-                    for x, y in [(rr.uniform(-150, 150), rr.uniform(-60, 170)) for _ in range(70)] if (x / 170) ** 2 + ((y - 50) / 150) ** 2 < 1)
-    toes = ""
-    for cx, flip in ((-70, True), (70, False)):
-        t, n = _toe(cx, -70, flip, p)
-        toes += f'<g transform="translate(0 0) scale(.82)"><path {t} fill="{PAD_L}" stroke="{PAD_D}" stroke-width="10" stroke-linejoin="round"/>{n}</g>'
-    heat = (f'<g id="{p}-heat" opacity="0">' + "".join(f'<path d="M{x} 250 q-18 -26 0 -52 q18 -26 0 -52" stroke="#ff7a2a" stroke-width="12" fill="none" stroke-linecap="round" opacity=".9"/>' for x in (-150, -50, 50, 150)) + '</g>')
+    foot = ""
+    for flip in (True, False):
+        k = -1 if flip else 1; d = _half(flip)
+        bumps_ = "".join(f'<circle cx="{k * x:.0f}" cy="{y:.0f}" r="{rr.uniform(5, 9):.0f}" fill="{PAD_D}" opacity=".45"/>'
+                        for x, y in [(rr.uniform(30, 190), rr.uniform(-170, 140)) for _ in range(40)] if ((x - 110) / 100) ** 2 + (y / 175) ** 2 < 1)
+        foot += (f'<path d="{d}" fill="{PAD_D}" stroke="{PAD_D}" stroke-width="16" stroke-linejoin="round"/><path d="{d}" fill="{PAD}"/>'
+                 f'<path d="M{-150 * k} -120 C{-120 * k} -175 {-70 * k} -185 {-40 * k} -160" stroke="{PAD_L}" stroke-width="22" fill="none" stroke-linecap="round" opacity=".8"/>'
+                 f'<path d="M{-30 * k} -212 C{-50 * k} -262 {-120 * k} -262 {-134 * k} -206 C{-100 * k} -222 {-60 * k} -222 {-30 * k} -212Z" fill="{NAIL}"/>')
+    bumps = "".join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rr.uniform(5, 9):.0f}" fill="{PAD_D}" opacity=".45"/>'
+                    for x, y in [(rr.uniform(-190, 190), rr.uniform(-170, 150)) for _ in range(110)] if 20 < abs(x) and ((abs(x) - 110) / 100) ** 2 + (y / 175) ** 2 < 1)
+    heat = (f'<g id="{p}-heat" opacity="0">' + "".join(f'<path d="M{x} 262 q-18 -26 0 -52 q18 -26 0 -52" stroke="#ff7a2a" stroke-width="12" fill="none" stroke-linecap="round" opacity=".9"/>' for x in (-170, -60, 60, 170)) + '</g>')
     return (f'<g id="{p}"><circle r="{r + 18}" fill="#fff" stroke="{INK}" stroke-width="12"/><circle r="{r}" fill="#fff4dc"/>'
-            f'<clipPath id="{p}-sc"><circle r="{r}"/></clipPath><rect x="-{r}" y="190" width="{2 * r}" height="100" fill="{SAND}" clip-path="url(#{p}-sc)"/>'
-            f'{toes}<ellipse cx="0" cy="60" rx="190" ry="160" fill="{PAD_D}"/><ellipse cx="0" cy="56" rx="180" ry="150" fill="{PAD}"/>'
-            f'<ellipse cx="-50" cy="0" rx="80" ry="34" fill="{PAD_L}" opacity=".6"/>{bumps}{heat}<circle r="{r}" fill="none" stroke="{INK}" stroke-width="8"/></g>')
+            f'<clipPath id="{p}-sc"><circle r="{r}"/></clipPath><rect x="-{r}" y="200" width="{2 * r}" height="100" fill="{SAND}" clip-path="url(#{p}-sc)"/>'
+            f'<g transform="translate(0 6) scale(.92)">{foot}{bumps}</g>{heat}<circle r="{r}" fill="none" stroke="{INK}" stroke-width="8"/></g>')
 
 
 def shoe(p):
@@ -113,8 +143,8 @@ def shoe(p):
 
 def chestpad(p):
     """Mama camel's chest pad (art.camel: the body's underside at the front, x about 120..190, y about -232)."""
-    return (f'<g id="{p}"><ellipse cx="146" cy="-228" rx="46" ry="22" fill="#8f5a2b" stroke="#5e3a1c" stroke-width="6"/>'
-            + "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#6e4526"/>' for x, y in ((124, -232), (140, -222), (156, -236), (170, -226), (150, -214))) + '</g>')
+    return (f'<g id="{p}"><ellipse cx="70" cy="-214" rx="46" ry="20" fill="#8f5a2b" stroke="#5e3a1c" stroke-width="6"/>'
+            + "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#6e4526"/>' for x, y in ((48, -218), (64, -208), (80, -222), (94, -212), (74, -200))) + '</g>')
 
 
 def legbar(p, h=300):

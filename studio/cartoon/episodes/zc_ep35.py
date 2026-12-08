@@ -163,13 +163,13 @@ HDC = C("hotdunes", "sandy", "head", 820, -80, 40); HDCP = V("hotdunes", "sandy"
 RKS = C("rocky", "sandy", "all", 1150, 120, -40); RKSP = V("rocky", "sandy", "all", 1500, 40, -10)
 CSS = C("cactusspot", "sandy", "all", 1100, 20, -40); CSSP = V("cactusspot", "sandy", "all", 1500, -30, -10)
 CSQ = QU(CSS, -60); CSQP = (CSSP[0], CSSP[1] - 120, round(CSSP[2] * 1.15))
-CSL = C("cactusspot", "sandy", "feet", 1000, 40, -150); CSLP = V("cactusspot", "sandy", "feet", 1300, 40, -260)     # her legs
+CSL = C("cactusspot", "sandy", "feet", 1400, 40, -200); CSLP = V("cactusspot", "sandy", "feet", 1300, 40, -260)     # her legs
 # boards (paper)
 BRD = (960, 600, 1800); BRDP = (960, 760, 1900)
 BRDQ = (960, 560, 1900); BRDQP = (960, 640, 2050)
 
 _SF = P("sandflat", "milo", "feet")
-MOUND = lambda nm="mo", x=_SF[0], w=260, y=GND + 14: prop(nm, lambda q: A.sandmound(q, w), x, y, 1.0, p=(x, y, 1.0))
+MOUND = lambda nm="mo", x=_SF[0], w=340, y=GND + 44: prop(nm, lambda q: A.sandmound(q, w, 92), x, y, 1.0, p=(x, y, 1.0))
 CPR = lambda nm, x0, y=GND + 8, s=1.0: prop(nm, A.cprints, x0, y, s, p=(x0, y, s))
 BIG = lambda x=960, y=620, s=1.0, nm="bp", p=(960, 860, .9): prop(nm, A.bigprint, x, y, s, p=p)
 SOLE = lambda x=960, y=600, s=1.0, nm="so", p=(960, 880, .85): prop(nm, A.sole, x, y, s, p=p)
@@ -179,11 +179,11 @@ MAMAB = lambda: [("e", "camel", 960, 960, .8)]                               # M
 KNEE = lambda nm="kp", hid=False: prop(nm, A09.knee_pad, 960, 960, .8, hid, p=(960, 960, .8))
 CHEST = lambda nm="cp", hid=False: prop(nm, A.chestpad, 960, 960, .8, hid, p=(960, 960, .8))
 RINGK = lambda nm="rk": prop(nm, A09.ring, 960 + round(166 * .8), 960 - round(130 * .8), .8, True, p=(960 + round(166 * .8), 960 - round(130 * .8), .8))
-RINGC = lambda nm="rc": prop(nm, lambda q: A09.ring(q, 70), 960 + round(146 * .8), 960 - round(228 * .8), .8, True, p=(960 + round(146 * .8), 960 - round(228 * .8), .8))
-MBRD = (1040, 640, 1500); MBRDP = (1080, 640, 1500)                         # Mama on the board: knees and chest in the middle
+RINGC = lambda nm="rc": prop(nm, lambda q: A09.ring(q, 64), 960 + round(70 * .8), 960 - round(214 * .8), .8, True, p=(960 + round(70 * .8), 960 - round(214 * .8), .8))
+MBRD = (1040, 640, 1500); MBRDP = (1080, 640, 1500); MBRDC = (1020, 720, 1150); MBRDCP = (1000, 640, 1700)      # close: knees and chest                         # Mama on the board: knees and chest in the middle
 LIEY = 105                                                                   # Sandy lying down: she goes down this far behind a sand mound
 _CS = P("cactusspot", "sandy", "feet")
-LIEMOUND = lambda nm="lm": prop(nm, lambda q: A.sandmound(q, 640), _CS[0] + 30, GND + 26, 1.0, p=(_CS[0] + 30, GND + 26, 1.0))
+LIEMOUND = lambda nm="lm": prop(nm, lambda q: A.sandmound(q, 780, 180, "#e1a661"), _CS[0] + 40, GND + 122, 1.0, p=(_CS[0] + 40, GND + 122, 1.0))
 
 
 SHOTS = [
@@ -191,8 +191,8 @@ SHOTS = [
     S("sandflat", SFW, "Why do camels have big, wide feet? Look! Milo's little feet sink in the soft sand. Sandy's big feet do not!", q=True, tag="hook: sink or not",
       pcam=SFWP, cam2=W(SFW, 1.06), pcam2=W(SFWP, 1.04), move={"sandy": (760, GND, .54)},
       props=[MOUND(), CPR("ca", 685)], fx=[GROW("w:sink", "#{p}mo"), SINK("w:sink"), ("face", "w:sink", "milo", "wow"), ("walk", "w:Sandy's", "sandy", 520, 3.0)]
-      + HIDEPR("ca", 4) + PRINTS("w:big", "ca", 4, .95) + [NOD("w:not!")],
-      words=[("w:sink", "SINK!", .3, .4, 1.0, "sun", (.3, .36), .9), ("w:not!", "NO SINKING!", .72, .26, .8, "pill", (.6, .3), .8)]),
+      + HIDEPR("ca", 6) + PRINTS("w:feet:2", "ca", 4, 1.1) + [NOD("w:not!"), HOPOUT("w:do"), ("to", "w:do", "#{p}mo", {"opacity": 0, "duration": .3}, ""), ("face", "w:do", "milo", "happy"), ("hop", "w:not!", "milo")],
+      words=[("w:sink", "SINK!", .3, .4, 1.0, "sun", (.3, .36), .9), ("w:not!", "NO SINKING!", .6, .22, .8, "pill", (.6, .3), .8)]),
     S("sandflat", SFQ, "Hmm. Why does Sandy not sink? A long tail, or big, wide feet?", q=True, tag="hook: tail or feet?", pause=3.2, hide=["milo"], pcam=SFQP, cam2=Q20(SFQ), pcam2=Q20(SFQP),
       move={"sandy": (1000, GND, .54)}, fx=[("signs", "w:tail,", ["TAIL", "BIG FEET"], 1, "wait:2.0"), KICK("w:feet?", "fl"), NOD("wait:1.0"),
                                           ("to", "w:Hmm.", "#{p}sandy-tail", {"rotation": 10, "svgOrigin": "-232 -340", "duration": .4, "yoyo": True, "repeat": 3}, "her tail swishes")]),
@@ -206,10 +206,10 @@ SHOTS = [
     # ---------------------------------------------------------------- PART 1: sand (snowshoe feet, no sinking, two toes that spread)
     S("sandflat", W(SFS, 1.05), "Foot secret number one! The sand here is soft and deep. Sandy walks along.", part=1, q=True, tag="secret 1", hide=["milo"],
       pcam=W(SFSP, 1.1), cam2=W(SFS, 1.12), pcam2=W(SFSP, 1.16), move={"sandy": (820, GND, .54)},
-      props=[CPR("cb", 745)], fx=[("walk", "w:Sandy", "sandy", 340, 2.2)] + HIDEPR("cb", 3) + PRINTS("w:Sandy", "cb", 3, .9) + [LOOK("w:soft", 10), LOOK("w:deep.", 0)],
+      props=[CPR("cb", 745)], fx=[("walk", "w:Sandy", "sandy", 340, 2.2)] + HIDEPR("cb", 6) + PRINTS("w:Sandy", "cb", 3, .9) + [LOOK("w:soft", 10), LOOK("w:deep.", 0)],
       words=[("w:one!", "1", .76, .24, 1.4, "sun", (.75, .3), 1.2), ("w:soft", "SOFT SAND!", .36, .28, .9, "sun", (.4, .36), .8)]),
     S("paper", BRDQ, "Hmm. Which feet sink in soft sand? Little bird feet, or big camel feet?", part=1, q=True, tag="question 1a", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ), pcam2=Q20(BRDQP),
-      props=[prop("bd", A.birdprint, 640, 680, 1.6, p=(620, 800, 1.1)), BIG(1300, 680, .9, "bq", (1290, 800, .6))],
+      props=[prop("bd", A.birdprint, 620, 680, .9, p=(700, 780, .62)), BIG(1320, 680, .9, "bq", (1220, 780, .62))],
       fx=[PULSE("w:bird", "#{p}bd", 1.15), PULSE("w:camel", "#{p}bq", 1.1), ("signs", "w:Little", ["LITTLE", "BIG"], 0, "wait:2.0"), DRIFTX(0.1, "#{p}bd_w", 60), SLIDE("#{p}bq_w")]),
     S("sandflat", SFM, "Little bird feet! Milo's thin feet sink right in. Hop, hop! Out he comes.", part=1, tag="Milo sinks and hops out", hide=["sandy"],
       pcam=SFMP, cam2=W(SFM, 1.1), pcam2=W(SFMP, 1.08), props=[MOUND()],
@@ -217,38 +217,38 @@ SHOTS = [
           ("hop", "w:hop!", "milo"), ("face", "w:Out", "milo", "happy")],
       words=[("w:Hop,:1", "HOP!", .72, .26, 1.0, "sun", (.5, .34), .9)]),
     S("paper_blue", BRD, "Camels have big, wide feet, like snowshoes!", part=1, tag="board: like snowshoes", pcam=BRDP, cam2=W(BRD, 1.05),
-      props=[BIG(700, 640, 1.0, "bs", (960, 760, .75)), prop("sn", A.snowshoe, 1340, 620, 1.0, True, p=(960, 1180, .75))],
+      props=[BIG(680, 700, .95, "bs", (960, 640, .55)), prop("sn", A.snowshoe, 1350, 700, 1.0, True, p=(960, 1030, .55))],
       fx=[PULSE("w:wide", "#{p}bs", 1.1), ("show", "w:snowshoes!", "sn")],
       words=[("w:snowshoes!", "SNOWSHOES!", .5, .2, 1.0, "sun", (.5, .31), .85)]),
-    S("paper_blue", BRD, "Big, round feet help a camel walk on soft sand, without sinking.", part=1, tag="board: no sinking", pcam=BRDP, cam2=W(BRD, 1.08),
-      actors=[("t", "calf", 760, 930, .62)], props=[CPR("cc", 760 - 75, 940, 1.0), prop("sm", lambda q: A.sandmound(q, 1500), 960, 1010, 1.0, p=(960, 1010, 1.0))],
-      fx=[("walk", "w:Big,", "t", 360, 2.6)] + HIDEPR("cc", 3) + PRINTS("w:Big,", "cc", 3, .9),
+    S("paper_blue", BRD, "Big, round feet help a camel walk on soft sand, without sinking.", part=1, tag="board: no sinking", pcam=(1000, 640, 1500), cam2=W(BRD, 1.08),
+      actors=[("t", "calf", 760, 930, .62)], props=[prop("sm", lambda q: A.sandband(q, 1900, 200), 960, 932, 1.0, p=(960, 932, 1.0)), CPR("cc", 760 - 75, 948, 1.0)],
+      fx=[("walk", "w:Big,", "t", 260, 2.2)] + HIDEPR("cc", 6) + PRINTS("w:Big,", "cc", 3, .9),
       words=[("w:without", "NO SINKING!", .5, .2, 1.0, "sun", (.5, .31), .85)]),
     S("zoo", say="Stamp your big, flat feet. Stamp, stamp, stamp!", part=1, q=True, tag="stamp your feet", pause=2.8,
       fx=[("hop", "w:Stamp", "milo"), ("hop", "w:Stamp,", "milo"), ("hop", "wait:1.2", "milo")],
       words=[("w:Stamp,", "STAMP!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo", 940)),
     S("paper", BRDQ, "Hmm. How many toes does a camel have on each foot? Two, or five?", part=1, q=True, tag="question 1b", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ), pcam2=Q20(BRDQP),
-      props=[BIG(960, 700, 1.1, "bt", (960, 880, .8))], fx=[PULSE("w:toes", "#{p}bt", 1.08), ("signs", "w:Two,", ["TWO", "FIVE"], 0, "wait:2.0"),
+      props=[BIG(960, 680, 1.15, "bt", (960, 860, .95))], fx=[PULSE("w:toes", "#{p}bt", 1.08), ("signs", "w:Two,", ["TWO", "FIVE"], 0, "wait:2.0"),
                                                          ("to", 0.1, "#{p}bt_w", {"rotation": 6, "transformOrigin": "50% 50%", "duration": 8, "ease": "none"}, "the footprint turns a little")]),
     S("paper_blue", BRD, "Two! A camel has two toes on each foot, with a little toenail at the front.", part=1, tag="board: two toes", pcam=BRDP, cam2=W(BRD, 1.06),
-      props=[BIG(960, 660, 1.2, "bu", (960, 900, 1.0))], fx=[PULSE("w:Two!", "#{p}bu-tl", 1.12), PULSE("w:two", "#{p}bu-tr", 1.12), PULSE("w:toenail", "#{p}bu", 1.06)],
+      props=[BIG(960, 700, 1.02, "bu", (960, 900, 1.0))], fx=[PULSE("w:Two!", "#{p}bu-tl", 1.12), PULSE("w:two", "#{p}bu-tr", 1.12), PULSE("w:toenail", "#{p}bu", 1.06)],
       words=[("w:Two!", "TWO TOES!", .5, .2, 1.0, "sun", (.5, .31), .9)]),
     S("paper_blue", BRD, "When the foot steps down, the two toes spread wide apart. No sinking!", part=1, tag="board: toes spread", pcam=BRDP, cam2=W(BRD, 1.06),
-      props=[BIG(960, 660, 1.2, "bv", (960, 900, 1.0))], fx=SPREAD("w:steps", "bv", 2) + [PULSE("w:No", "#{p}bv", 1.08)],
+      props=[BIG(960, 700, 1.02, "bv", (960, 900, 1.0))], fx=SPREAD("w:steps", "bv", 2) + [PULSE("w:No", "#{p}bv", 1.08)],
       words=[("w:spread", "SPREAD!", .5, .2, 1.1, "sun", (.5, .31), 1.0)]),
     S("zoo_eve", say="Spread your fingers wide, like camel toes. Spread, spread!", part=1, q=True, tag="spread your fingers", pause=2.8,
       fx=[("hop", "w:Spread", "milo"), ("hop", "w:Spread,", "milo"), ("hop", "wait:1.2", "milo")],
       words=[("w:Spread,", "SPREAD!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
     S("sandflat", (1000, 760, 1500), "Let's count Sandy's footprints! One, two, three! Three big footprints!", part=1, q=True, tag="count footprints", hide=["milo"],
-      pcam=(1000, 700, 1700), cam2=(1000, 760, 1560), pcam2=(1000, 700, 1760), move={"sandy": (1250, GND, .54)},
-      props=[CPR("cd", 700)], fx=HIDEPR("cd", 3) + [SHOW(f"w:{n}", f"#{{p}}cd-f{k}", f"footprint {k + 1}") for k, n in enumerate(("One,", "two,", "three!"))]
+      pcam=(1170, 700, 1700), cam2=(1000, 760, 1560), pcam2=(1170, 700, 1760), move={"sandy": (1350, GND, .54)},
+      props=[CPR("cd", 700)], fx=HIDEPR("cd", 6) + [SHOW(f"w:{n}", f"#{{p}}cd-f{k}", f"footprint {k + 1}") for k, n in enumerate(("One,", "two,", "three!"))]
       + [PULSE(f"w:{n}", f"#{{p}}cd-f{k}", 1.3) for k, n in enumerate(("One,", "two,", "three!"))] + [NOD("w:Let's"), LOOK("w:big", 8)],
-      words=[(f"w:{n}", str(k + 1), fx_, .62, 1.0, "sun", (pfx, .62), .8) for k, (n, fx_, pfx) in enumerate((("One,", .3, .25), ("two,", .41, .5), ("three!", .52, .75)))]),
+      words=[(f"w:{n}", str(k + 1), fx_, .62, 1.0, "sun", (pfx, .55), .8) for k, (n, fx_, pfx) in enumerate((("One,", .3, .17), ("two,", .41, .35), ("three!", .52, .53)))]),
     S("hotdunes", HDC, "Say it with me. Big, wide feet do not sink!", part=1, q=True, tag="say it: no sinking", hide=["mama"], pcam=HDCP, cam2=W(HDC, 1.12), pcam2=W(HDCP, 1.08),
       fx=[NOD("w:Say"), ("face", 0.05, "sandy", "happy"), LOOK("w:sink!", 8)],
       words=[("w:Say", "SAY IT!", .3, .3, 1.1, "sun", (.5, .32), .9)]),
     S("sandflat", SFQ, "Quick check! Do big, wide feet sink in soft sand? Yes, or no?", part=1, q=True, tag="question 1d", pause=3.2, hide=["milo"], pcam=SFQP, cam2=Q20(SFQ), pcam2=Q20(SFQP),
-      move={"sandy": (900, GND, .54)}, props=[CPR("ce", 825)], fx=[("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0"), ("walk", "w:Quick", "sandy", 200, 1.6)] + HIDEPR("ce", 2) + PRINTS("w:Quick", "ce", 2, .8)),
+      move={"sandy": (900, GND, .54)}, props=[CPR("ce", 825)], fx=[("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0"), ("walk", "w:Quick", "sandy", 200, 1.6)] + HIDEPR("ce", 6) + PRINTS("w:Quick", "ce", 2, .8)),
     S("hotdunes", HDW, "No! Big, wide feet do not sink. Great job, friends!", part=1, tag="great job 1", pcam=HDWP, cam2=W(HDW, 1.08), pcam2=W(HDWP, 1.06),
       fx=[("face", 0.02, "sandy", "happy"), ("face", 0.02, "mama", "happy"), ("nod", "w:Great", "mama"), NOD("w:friends!"), KICK("w:job,", "fl")],
       words=[("w:Great", "GREAT!", .36, .3, 1.2, "sun", (.5, .31), 1.0)]),
@@ -258,16 +258,16 @@ SHOTS = [
       fx=[RAYS("hs", 45, 6), WAVE(0.1, "#{p}ha"), WAVE(0.4, "#{p}hb"), LOOK("w:sun", -10), LOOK("w:sand", 8)],
       words=[("w:two!", "2", .76, .24, 1.4, "sun", (.75, .3), 1.2), ("w:hot", "HOT SAND!", .4, .3, 1.0, "sun", (.4, .36), .85)]),
     S("paper", BRDQ, "Hmm. What is on the bottom of a camel's foot? A shoe, or a tough pad?", part=2, q=True, tag="question 2a", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ), pcam2=Q20(BRDQP),
-      props=[prop("sh", A.shoe, 640, 700, 1.1, p=(620, 800, .7)), SOLE(1320, 680, .75, "sq", (1290, 800, .5))],
+      props=[prop("sh", A.shoe, 620, 700, 1.4, p=(780, 780, .8)), SOLE(1320, 680, .9, "sq", (1240, 780, .58))],
       fx=[PULSE("w:shoe,", "#{p}sh", 1.1), PULSE("w:pad?", "#{p}sq", 1.08), ("signs", "w:shoe,", ["SHOE", "TOUGH PAD"], 1, "wait:2.0"), DRIFTX(0.1, "#{p}sq_w", -60), SLIDE("#{p}sh_w", -160)]),
     S("paper_blue", BRD, "A tough pad! Under each foot is a big, tough, leathery pad.", part=2, tag="board: tough pad", pcam=BRDP, cam2=W(BRD, 1.06),
-      props=[SOLE(960, 620, 1.05, "sr", (960, 880, .9))], fx=[PULSE("w:pad!", "#{p}sr", 1.08), PULSE("w:leathery", "#{p}sr", 1.06)],
+      props=[SOLE(960, 660, .98, "sr", (960, 880, .9))], fx=[PULSE("w:pad!", "#{p}sr", 1.08), PULSE("w:leathery", "#{p}sr", 1.06)],
       words=[("w:tough,", "TOUGH PAD!", .5, .2, 1.0, "sun", (.5, .31), .85)]),
     S("paper_blue", BRD, "The tough pads help a camel walk on the hot sand.", part=2, tag="board: pads on hot sand", pcam=BRDP, cam2=W(BRD, 1.08),
-      props=[SOLE(960, 600, 1.05, "ss", (960, 860, .9))], fx=[SHOW("w:hot", "#{p}ss-heat", "heat lines rise from the sand"), WAVE("w:hot", "#{p}ss-heat", 3.0), PULSE("w:walk", "#{p}ss", 1.06)],
+      props=[SOLE(960, 660, .98, "ss", (960, 860, .9))], fx=[SHOW("w:hot", "#{p}ss-heat", "heat lines rise from the sand"), WAVE("w:hot", "#{p}ss-heat", 3.0), PULSE("w:walk", "#{p}ss", 1.06)],
       words=[("w:hot", "HOT SAND!", .5, .2, 1.0, "sun", (.5, .31), .9)]),
     S("hotdunes", W(HDS, 1.02), "Plod, plod, plod. Sandy walks on the hot sand, and her feet are just fine!", part=2, tag="walks on hot sand", hide=["mama"],
-      pcam=HDSP, cam2=W(HDS, 1.1), pcam2=W(HDSP, 1.08), move={"sandy": (460, GND, .54)}, props=[HEAT("hf", 1150, s=.9), HEAT("hg", 300, s=.8)],
+      pcam=(720, HDSP[1], 1600), cam2=W(HDS, 1.1), pcam2=(720, HDSP[1], 1680), move={"sandy": (460, GND, .54)}, props=[HEAT("hf", 1150, s=.9), HEAT("hg", 300, s=.8)],
       fx=[("walk", "w:Plod,:1", "sandy", 380, 3.2), WAVE(0.1, "#{p}hf", 7), WAVE(0.4, "#{p}hg", 7), ("face", "w:fine!", "sandy", "happy"), NOD("w:fine!")],
       words=[("w:Plod,:1", "PLOD!", .74, .26, 1.0, "sun", (.5, .34), .9)]),
     S("rocky", RKS, "Tough pads help on rocky, stony ground too. Step, step!", part=2, tag="rocky ground", pcam=RKSP, cam2=W(RKS, 1.08), pcam2=W(RKSP, 1.06),
@@ -278,13 +278,13 @@ SHOTS = [
       words=[("w:Pat,", "PAT PAT!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo", 940)),
     S("hotdunes", HDQ, "Hmm. Camels have long legs. Is her body near the hot sand, or high above it?", part=2, q=True, tag="question 2b", pause=3.2, hide=["mama"], pcam=HDQP, cam2=Q20(HDQ), pcam2=Q20(HDQP),
       props=[SUN(1300, 300, .45, "hq"), HEAT("hc", 980, s=.8)], fx=[("signs", "w:near", ["NEAR", "HIGH UP"], 1, "wait:2.0"), RAYS("hq"), WAVE(0.1, "#{p}hc", 9), KICK("w:legs.", "fl"), NOD("wait:0.8")]),
-    S("hotdunes", HDS, "High above it! Long legs keep a camel's body high above the hot ground.", part=2, tag="long legs", hide=["mama"], pcam=HDSP, cam2=W(HDS, 1.08), pcam2=W(HDSP, 1.06),
-      props=[prop("lb", lambda q: A.legbar(q, 190), 640 + 290, GND - 4, 1.0, True, p=(640 + 290, GND - 4, 1.0)), HEAT("hd", 400, s=.8)],
+    S("hotdunes", HDS, "High above it! Long legs keep a camel's body high above the hot ground.", part=2, tag="long legs", hide=["mama"], pcam=(HDSP[0], HDSP[1] + 60, HDSP[2]), cam2=W(HDS, 1.08), pcam2=(HDSP[0], HDSP[1] + 60, round(HDSP[2] * 1.06)),
+      props=[prop("lb", lambda q: A.legbar(q, 128), 638, GND - 4, 1.0, True, p=(638, GND - 4, 1.0)), HEAT("hd", 400, s=.8)],
       fx=[("show", "w:Long", "lb"), PULSE("w:body", "#{p}lb", 1.1), WAVE(0.1, "#{p}hd", 7), ("face", "w:High", "sandy", "happy")],
-      words=[("w:High", "HIGH UP!", .74, .24, 1.0, "sun", (.5, .34), .9)]),
+      words=[("w:High", "HIGH UP!", .74, .24, 1.0, "sun", (.3, .42), .8)]),
     S("hotdunes", W(HDS, .92), "Let's count Sandy's long legs! One, two, three, four! Four long legs!", part=2, q=True, tag="count legs", hide=["mama"], pcam=HDSP, cam2=W(HDS, .98), pcam2=W(HDSP, 1.04),
       fx=[KICK(f"w:{n}", leg) for n, leg in (("One,", "fl"), ("two,", "fl2"), ("three,", "bl"), ("four!:1", "bl2"))] + [NOD("w:Let's")],
-      words=[(f"w:{n}", str(k + 1), fx_, .3, 1.0, "sun", (pfx, .3), .8) for k, (n, fx_, pfx) in enumerate((("One,", .32, .2), ("two,", .46, .4), ("three,", .6, .6), ("four!:1", .74, .8)))]),
+      words=[(f"w:{n}", str(k + 1), fx_, .36, 1.0, "sun", (pfx, .3), .8) for k, (n, fx_, pfx) in enumerate((("One,", .16, .2), ("two,", .27, .4), ("three,", .38, .6), ("four!:1", .49, .8)))]),
     S("zoo_eve", say="Stand up tall on your long legs. Tall, tall, tall!", part=2, q=True, tag="stand up tall", pause=2.8,
       fx=[("hop", "w:Stand", "milo"), ("hop", "w:Tall,", "milo"), ("hop", "wait:1.2", "milo")],
       words=[("w:Tall,", "TALL!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo_eve", 940)),
@@ -306,13 +306,13 @@ SHOTS = [
       pcam=(MBRDP[0], MBRDP[1] - 60, round(MBRDP[2] * 1.15)), cam2=Q20(QU(MBRD, -40)), pcam2=Q20((MBRDP[0], MBRDP[1] - 60, round(MBRDP[2] * 1.15))),
       actors=MAMAB(), fx=[("signs", "w:knees,", ["KNEES", "NOSE"], 0, "wait:2.0"), ("nod", "w:else?", "e"),
                           ("to", 0.1, "#{p}e_w", {"x": "+=40", "duration": 9, "ease": "none"}, "Mama drifts a little")]),
-    S("paper_pink", MBRD, "On their knees! Camels have tough pads on their knees, and on their chest too.", part=3, tag="board: knee and chest pads", pcam=MBRDP, cam2=W(MBRD, 1.08),
+    S("paper_pink", MBRDC, "On their knees! Camels have tough pads on their knees, and on their chest too.", part=3, tag="board: knee and chest pads", pcam=MBRDCP, cam2=W(MBRDC, 1.08),
       actors=MAMAB(), props=[KNEE(), CHEST(), RINGK(), RINGC()], fx=[("show", "w:knees!", "rk"), PULSEO("w:knees,", "#{p}kp", 1.25, 2), ("show", "w:chest", "rc"), PULSE("w:chest", "#{p}cp", 1.2, 2)],
-      words=[("w:knees!", "KNEES!", .3, .3, 1.0, "sun", (.5, .31), .9), ("w:chest", "CHEST!", .74, .3, 1.0, "sun", (.5, .45), .9)]),
+      words=[("w:knees!", "KNEES!", .3, .3, 1.0, "sun", (.25, .31), .8), ("w:chest", "CHEST!", .74, .3, 1.0, "sun", (.7, .31), .8)]),
     S("cactusspot", CSS, "So a camel can lie down on the hot sand. Down goes Sandy. Ahh!", part=3, tag="Sandy lies down", pcam=CSSP, cam2=W(CSS, 1.1), pcam2=W(CSSP, 1.08),
       props=[LIEMOUND()], fx=[("to", "w:Down", "#{p}sandy", {"y": LIEY, "duration": 1.0, "ease": "power2.inOut"}, "Sandy lies down on the sand"),
                               ("face", "w:Ahh!", "sandy", "happy"), LOOK("w:Ahh!", 6)],
-      words=[("w:lie", "LIE DOWN!", .72, .26, 1.0, "sun", (.5, .34), .9)]),
+      words=[("w:lie", "LIE DOWN!", .3, .3, 1.0, "sun", (.5, .34), .9)]),
     S("cactusspot", W(CSS, .9), "Her tough pads rest on the warm sand. So comfy!", part=3, tag="resting on the sand", pcam=W(CSSP, .95), cam2=W(CSS, .98), pcam2=W(CSSP, 1.02),
       props=[LIEMOUND()], fx=[("fromto", 0.02, "#{p}sandy", {"y": LIEY}, {"y": LIEY, "duration": .01}, ""), ("face", 0.05, "sandy", "happy"), LOOK("w:rest", 10), LOOK("w:comfy!", -4),
                               ("to", "w:So", "#{p}sandy-tail", {"rotation": 10, "svgOrigin": "-232 -340", "duration": .4, "yoyo": True, "repeat": 3}, "her tail swishes")],
@@ -327,15 +327,15 @@ SHOTS = [
       words=[("w:together.", "TOGETHER!", .6, .26, 1.0, "sun", (.5, .34), .85)]),
     S("cactusspot", CSL, "This side, then that side. Step, step, step!", part=3, tag="pacing legs close", pcam=CSLP, cam2=W(CSL, 1.1), pcam2=W(CSLP, 1.08),
       move={"sandy": (560, GND, .54)}, fx=PACE("w:This", 320, 3.4) + [NOD("w:Step,:1")],
-      words=[("w:This", "THIS SIDE!", .36, .3, .9, "sun", (.35, .36), .8), ("w:that", "THAT SIDE!", .7, .3, .9, "pill", (.65, .44), .8)]),
+      words=[("w:This", "THIS SIDE!", .3, .2, .9, "sun", (.4, .33), .8), ("w:that", "THAT SIDE!", .3, .33, .9, "pill", (.4, .42), .8)]),
     S("cactusspot", CSQ, "Hmm. Which legs step together? The two in front, or the two on one side?", part=3, q=True, tag="question 3b", pause=3.2, pcam=CSQP, cam2=Q20(CSQ), pcam2=Q20(CSQP),
       move={"sandy": (420, GND, .54)}, fx=[("signs", "w:front,", ["FRONT", "ONE SIDE"], 1, "wait:2.0")] + PACE("w:Hmm.", 420, 3.6) + [NOD("wait:0.5")]),
     S("zoo_eve", say="Sway side to side, like a walking camel. Sway, sway!", part=3, q=True, tag="sway side to side", pause=2.8,
       fx=[("hop", "w:Sway", "milo"), ("to", "w:side", "#{p}milo", {"rotation": 10, "svgOrigin": "0 0", "duration": .4, "yoyo": True, "repeat": 5}, "Milo sways"), ("hop", "wait:1.2", "milo")],
       words=[("w:Sway,", "SWAY!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo_eve", 940)),
     S("cactusspot", W(CSS, .95), "Let's count Sandy's steps! One, two, three, four!", part=3, q=True, tag="count steps", pcam=CSSP, cam2=W(CSS, 1.04), pcam2=W(CSSP, 1.06),
-      move={"sandy": (380, GND, .54)}, fx=PACE("w:One,", 520, 3.2) + [NOD("w:Let's")],
-      words=[(f"w:{n}", str(k + 1), fx_, .3, 1.0, "sun", (pfx, .3), .8) for k, (n, fx_, pfx) in enumerate((("One,", .32, .2), ("two,", .46, .4), ("three,", .6, .6), ("four!", .74, .8)))]),
+      move={"sandy": (460, GND, .54)}, fx=PACE("w:One,", 440, 3.2) + [NOD("w:Let's")],
+      words=[(f"w:{n}", str(k + 1), fx_, .32, 1.0, "sun", (pfx, .3), .8) for k, (n, fx_, pfx) in enumerate((("One,", .1, .2), ("two,", .2, .4), ("three,", .3, .6), ("four!", .4, .8)))]),
     S("cactusspot", C("cactusspot", "sandy", "head", 820, -80, 40), "Say it with me. Camels have tough pads on their knees!", part=3, q=True, tag="say it: knee pads",
       pcam=V("cactusspot", "sandy", "head", 1300, -150, 120), cam2=W(C("cactusspot", "sandy", "head", 820, -80, 40), 1.12), pcam2=W(V("cactusspot", "sandy", "head", 1300, -150, 120), 1.08),
       fx=[NOD("w:Say"), ("face", 0.05, "sandy", "happy"), LOOK("w:knees!", 8)],
@@ -343,22 +343,22 @@ SHOTS = [
     S("cactusspot", CSQ, "Quick check! Can a camel lie down on the hot sand? Yes, or no?", part=3, q=True, tag="question 3d", pause=3.2, pcam=CSQP, cam2=Q20(CSQ), pcam2=Q20(CSQP),
       props=[LIEMOUND()], fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0"),
                               ("to", "w:lie", "#{p}sandy", {"y": LIEY, "duration": 1.0, "ease": "power2.inOut"}, "Sandy lies down"), LOOK("wait:0.6", 8)]),
-    S("paper_pink", W(MBRD, .96), "Yes! Tough pads on her knees and chest. You remembered, friends!", part=3, tag="you remembered", pcam=MBRDP, cam2=W(MBRD, 1.04),
+    S("paper_pink", MBRDC, "Yes! Tough pads on her knees and chest. You remembered, friends!", part=3, tag="you remembered", pcam=MBRDCP, cam2=W(MBRDC, 1.06),
       actors=MAMAB(), props=[KNEE(), CHEST(), RINGK("rk2"), RINGC("rc2")], fx=[("show", "w:knees", "rk2"), ("show", "w:chest.", "rc2"), ("nod", "w:remembered,", "e")],
       words=[("w:remembered,", "YES!", .3, .3, 1.3, "sun", (.5, .31), 1.0)]),
     # ---------------------------------------------------------------- QUIZ
     S("zoo_eve", WIDE, "Great job! Now it is quiz time!", part=4, tag="quiz time", cam2=(960, 560, 1860), pcam=(960, 560, 1800),
       words=[("w:quiz", "QUIZ TIME!", .5, .3, 1.3, "sun", (.5, .33))], fx=[("hop", "w:quiz", "milo", 2)]),
     S("sandflat", SFQ, "What keeps a camel from sinking in soft sand? A long tail, or big, wide feet?", part=4, q=True, tag="quiz 1", pause=3.2, hide=["milo"], pcam=SFQP, cam2=Q20(SFQ),
-      move={"sandy": (900, GND, .54)}, props=[CPR("cq", 825)], fx=[("signs", "w:tail,", ["TAIL", "BIG FEET"], 1, "wait:2.0"), ("walk", "w:keeps", "sandy", 200, 1.6)] + HIDEPR("cq", 2) + PRINTS("w:keeps", "cq", 2, .8)),
+      move={"sandy": (900, GND, .54)}, props=[CPR("cq", 825)], fx=[("signs", "w:tail,", ["TAIL", "BIG FEET"], 1, "wait:2.0"), ("walk", "w:keeps", "sandy", 200, 1.6)] + HIDEPR("cq", 6) + PRINTS("w:keeps", "cq", 2, .8)),
     S("paper_blue", W(BRD, .96), "Big, wide feet! With two toes that spread apart.", part=4, tag="quiz 1: big feet", pcam=BRDP, cam2=W(BRD, 1.04),
-      props=[BIG(960, 660, 1.2, "bw", (960, 900, 1.0))], fx=SPREAD("w:spread", "bw", 2) + [PULSE("w:Big,", "#{p}bw", 1.1)],
+      props=[BIG(960, 700, 1.02, "bw", (960, 900, 1.0))], fx=SPREAD("w:spread", "bw", 2) + [PULSE("w:Big,", "#{p}bw", 1.1)],
       words=[("w:Big,", "BIG FEET!", .5, .2, 1.1, "sun", (.5, .31), 1.0)]),
     S("paper", BRDQ, "What helps camel feet on the hot sand? Shoes, or tough pads?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=BRDQP, cam2=Q20(BRDQ),
-      props=[prop("sh2", A.shoe, 640, 700, 1.1, p=(620, 800, .7)), SOLE(1320, 680, .75, "sq2", (1290, 800, .5))],
+      props=[prop("sh2", A.shoe, 620, 700, 1.4, p=(780, 780, .8)), SOLE(1320, 680, .9, "sq2", (1240, 780, .58))],
       fx=[("signs", "w:Shoes,", ["SHOES", "TOUGH PADS"], 1, "wait:2.0"), DRIFTX(0.1, "#{p}sq2_w", -60), SLIDE("#{p}sh2_w", -160)]),
     S("paper_blue", W(BRD, .96), "Tough pads! Big, leathery pads under each foot.", part=4, tag="quiz 2: tough pads", pcam=BRDP, cam2=W(BRD, 1.04),
-      props=[SOLE(960, 600, 1.05, "st", (960, 860, .9))], fx=[SHOW("w:Tough", "#{p}st-heat", "heat lines rise from the sand"), WAVE("w:Tough", "#{p}st-heat", 3.0), PULSE("w:leathery", "#{p}st", 1.08)],
+      props=[SOLE(960, 660, .98, "st", (960, 860, .9))], fx=[SHOW("w:Tough", "#{p}st-heat", "heat lines rise from the sand"), WAVE("w:Tough", "#{p}st-heat", 3.0), PULSE("w:leathery", "#{p}st", 1.08)],
       words=[("w:Tough", "TOUGH PADS!", .5, .2, 1.0, "sun", (.5, .31), .85)]),
     S("paper_pink", QU(MBRD, -40), "Where else does a camel have tough pads? On its knees, or on its tail?", part=4, q=True, tag="quiz 3", pause=3.2,
       pcam=(MBRDP[0], MBRDP[1] - 60, round(MBRDP[2] * 1.15)), cam2=Q20(QU(MBRD, -40)),
@@ -366,12 +366,12 @@ SHOTS = [
                           ("to", 0.1, "#{p}e_w", {"x": "-=40", "duration": 9, "ease": "none"}, "Mama drifts a little")]),
     S("cactusspot", CSS, "On its knees! So it can lie down on the hot sand.", part=4, tag="quiz 3: knees", pcam=CSSP, cam2=W(CSS, 1.08), pcam2=W(CSSP, 1.06),
       props=[LIEMOUND()], fx=[("to", "w:lie", "#{p}sandy", {"y": LIEY, "duration": 1.0, "ease": "power2.inOut"}, "Sandy lies down"), ("face", "w:sand.", "sandy", "happy")],
-      words=[("w:knees!", "KNEES!", .72, .26, 1.1, "sun", (.5, .34), 1.0)]),
+      words=[("w:knees!", "KNEES!", .3, .3, 1.1, "sun", (.5, .34), 1.0)]),
     # ---------------------------------------------------------------- RECAP + GOODBYE + LIKE AND SUBSCRIBE
     S("paper", (960, 600, 1900), "Big, wide feet, tough pads, and pads on the knees. You found out why camels have big, wide feet!", part=4, tag="recap",
       pcam=(960, 760, 2000), cam2=(960, 610, 1980), actors=[("e", "camel", 1420, 860, .52)],
-      props=[BIG(430, 640, .75, "r1", (960, 560, .55)), SOLE(860, 620, .62, "r2", (960, 900, .5)), prop("r3", A09.knee_pad, 1420, 860, .52, p=(1420, 860, .52))],
-      fx=[PULSE("w:feet,", "#{p}r1_w", 1.12), PULSE("w:pads,", "#{p}r2_w", 1.12), PULSEO("w:knees.", "#{p}r3", 1.4, 2), PULSE("w:found", "#{p}r1_w", 1.06)],
+      props=[BIG(420, 640, .66, "r1", (960, 560, .5)), SOLE(900, 640, .66, "r2", (960, 900, .5)), prop("r3", A09.knee_pad, 1420, 860, .52, p=(1420, 860, .52)), prop("r4", A09.ring, 1420 + round(166 * .52), 860 - round(130 * .52), .52, True, p=(1420 + round(166 * .52), 860 - round(130 * .52), .52))],
+      fx=[PULSE("w:feet,", "#{p}r1_w", 1.12), PULSE("w:pads,", "#{p}r2_w", 1.12), PULSEO("w:knees.", "#{p}r3", 1.4, 2), ("show", "w:knees.", "r4"), PULSE("w:found", "#{p}r1_w", 1.06)],
       words=[("w:feet,", "1", .22, .22, 1.0, "sun", (.22, .28), .8), ("w:pads,", "2", .45, .22, 1.0, "sun", (.22, .45), .8), ("w:knees.", "3", .78, .22, 1.0, "sun", (.22, .62), .8)]),
     S("hotdunes", HDW, "Thank you, Sandy! Have a happy, sandy day!", part=4, tag="goodbye Sandy", pcam=HDWP, cam2=W(HDW, 1.08),
       fx=[("face", 0.02, "sandy", "happy"), ("face", 0.02, "mama", "happy"), NOD("w:Thank"), ("nod", "w:Sandy!", "mama"), KICK("w:happy,", "fl")],

@@ -353,8 +353,8 @@ for _s in SHOTS:
 
 # thumbnail (thumb.py): the promise: two big round owl eyes in a dark tree hole under the moon; 2 words, none of the title's words, no watermark
 THUMBS = {
-    "za_ep40": {"place": "owlwood", "cam": (960, 540, 1920),
-                "actors": [("hedgehog", 330, 1010, 1.0, False, "")],
-                "props": [(A.owl_thumb, 1240, 500, 1.0)],
-                "words": [("LOOK UP!", 1240, 950, 130, "sun", -4)]},
+    "za_ep40": {"place": "owlwood", "cam": (1260, 560, 1300),
+                "actors": [("hedgehog", 800, 925, .9, False, "")],
+                "props": [(A.owl_thumb, 1520, 430, .66)],
+                "words": [("LOOK UP!", 1300, 930, 150, "sun", -4)]},
 }

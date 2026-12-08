@@ -14,7 +14,7 @@ Props (anchored as written; props are drawn IN FRONT of the actors):
   windgust(p)   three curly wind lines and four leaves blowing: -w1..-w3, -lv0..-lv3. Anchored at the middle.
   turnarrow(p)  a curved arrow three quarters of the way round a circle (r 230): "very far round, not all the way". Anchored at its middle.
   owl_prop(p)   the owl rig's drawing as a prop (for the boards). Same parts as the rig.
-  owl_thumb(p)  the thumbnail: two big round owl eyes in a dark tree hole, with the tree round it. Anchored at the hole's middle.
+  owl_thumb(p)  the thumbnail: two big round owl eyes in a dark tree hole (its rim and the dark inside; put it on owlwood's trunk). Anchored at the hole's middle.
 """
 import art, art2, kit
 from art import INK, eye
@@ -97,12 +97,10 @@ def turnarrow(p):
 
 
 def owl_thumb(p):
-    trunk = ('<rect x="-330" y="-700" width="660" height="1400" rx="60" fill="#5a4636"/>'
-             + "".join(f'<path d="M{x} {y} q24 80 0 170" stroke="#3e2f24" stroke-width="14" fill="none" stroke-linecap="round"/>' for x, y in ((-250, -560), (230, -420), (-210, 260), (250, 300)))
-             + '<ellipse cx="0" cy="0" rx="250" ry="290" fill="#7a5a40"/><ellipse cx="0" cy="14" rx="210" ry="250" fill="#1c1430"/>')
-    one = lambda x: (f'<circle cx="{x}" cy="0" r="105" fill="#ffe98a" opacity=".25"/><circle cx="{x}" cy="0" r="80" fill="#ffd25a" stroke="#4a2f1c" stroke-width="8"/>'
+    one = lambda x: (f'<circle cx="{x}" cy="0" r="105" fill="#ffe98a" opacity=".22"/><circle cx="{x}" cy="0" r="80" fill="#ffd25a" stroke="#4a2f1c" stroke-width="8"/>'
                      f'<circle cx="{x}" cy="0" r="58" fill="{OWL["iris"]}"/><circle cx="{x}" cy="4" r="34" fill="#1a1428"/><circle cx="{x + 22}" cy="-22" r="14" fill="#fff"/>')
-    return f'<g id="{p}">{trunk}{one(-96)}{one(96)}</g>'
+    return (f'<g id="{p}"><ellipse cx="0" cy="0" rx="250" ry="290" fill="#7a5a40" stroke="#3a2c22" stroke-width="10"/><ellipse cx="0" cy="14" rx="210" ry="250" fill="#1c1430"/>'
+            f'{one(-96)}{one(96)}</g>')
 
 
 # ------------------------------------------------------------------ the place

@@ -5781,12 +5781,43 @@
   "date": "2026-12-13",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Says Hoo-Hoo in the Night Forest?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 7 2026 about 7:35 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVnfGHxkKB5rNujGJY): Night forest week, Hazel the hedgehog and an owl."
+  "note": "Claimed Dec 7 2026 about 7:35 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVnfGHxkKB5rNujGJY): Night forest week, Hazel the hedgehog and an owl. Built and checked the same day (run note docs/cartoon/runs/za_ep40.md): plan check, listen.py --episode, stills of every shot, 4K render (2 of 2: the first was cut off), pace 0 over 8 s, watermark and corner sheets, bookends, frames of the render and of the AV1 file, listen.py on the file (measures, does not hear), review.py. Nobody has heard the voices or the tunes.",
+  "description": "Who says hoo-hoo in the night forest? A soft hoo-hoo comes from the dark trees, and Hazel the hedgehog wants to meet whoever says it. Is it the wind in the leaves? The frog at the pond? Milo trying his very best hoo-hoo? Then Hazel has her very own idea. A gentle night forest adventure for ages 2-6 about being quiet and listening, with questions to answer, moves to copy and a little tune.\nKids see that most owls are awake at night and rest in the day, that an owl's big eyes help it see in the dark, and that an owl cannot move its eyes, so it turns its head very far round, but not all the way round.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance (Owl); Missouri Department of Conservation (Owl Facts); National Wildlife Federation (Great Horned Owl); National Geographic Kids (Great Horned Owl); SeaWorld (Great Horned Owl); Audubon (Fun Facts About Owls).\n\n#TheAnimatedZoo #Owl #NocturnalAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "owl for kids",
+   "owl cartoon",
+   "owls at night",
+   "night animals for kids",
+   "hedgehog for kids",
+   "hedgehog cartoon",
+   "great horned owl",
+   "nocturnal animals for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep40.jpg",
+  "thumb_text": "LOOK UP!",
+  "seconds": 336.0,
+  "hashtags_topic": [
+   "#Owl",
+   "#NocturnalAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Owl",
+   "#NocturnalAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

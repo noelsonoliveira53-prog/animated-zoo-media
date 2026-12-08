@@ -78,8 +78,13 @@ def _termite(k=1.0, crumb=False, legs=True):
 
 
 def tpeek(p):
-    return (f'<g id="{p}"><g id="{p}-t" opacity="0"><g transform="translate(-4 -2) rotate(-70)">{_termite(.42, legs=False)}</g></g>'
-            f'<ellipse cx="0" cy="6" rx="24" ry="9" fill="#3a1e12"/></g>')
+    """A termite's head, feelers and the top of its body coming up out of the opening (nothing below the hole's lip), drawn 1.6 times big so it reads."""
+    head = (f'<g id="{p}-t" opacity="0"><g transform="scale(1.6)">'
+            f'<ellipse cx="0" cy="-4" rx="12" ry="14" fill="{PALE}" stroke="{INK}" stroke-width="3.5"/>'
+            f'<path d="M-4 -30 q-10 -14 -20 -16 M4 -30 q10 -14 20 -16" stroke="{INK}" stroke-width="3" fill="none" stroke-linecap="round"/>'
+            f'<circle cx="0" cy="-22" r="11" fill="{HEAD}" stroke="{INK}" stroke-width="3.5"/>'
+            f'<path d="M-5 -18 q5 4 10 0" stroke="{INK}" stroke-width="2.5" fill="none" stroke-linecap="round"/></g></g>')
+    return f'<g id="{p}">{head}<ellipse cx="0" cy="8" rx="24" ry="10" fill="#3a1e12"/></g>'
 
 
 # where the seven termites of the line sit, relative to the first opening (1330, 905): up the mound's left side

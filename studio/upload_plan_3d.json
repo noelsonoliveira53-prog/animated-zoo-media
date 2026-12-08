@@ -5908,12 +5908,43 @@
   "date": "2026-12-09",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Built the Tall Mud Tower?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 8 2026 about 8:55 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfZ3hEdL6XbqYpdVwuv): Savanna week, Tumble the baby elephant and the termites' mound. Five new adventure themes written into docs/cartoon/build_plan.py first (upload_guard --next had no title)."
+  "note": "Claimed Dec 8 2026 about 8:55 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfZ3hEdL6XbqYpdVwuv): Savanna week, Tumble the baby elephant and the termites' mound (five new adventure themes written first). Built and checked the same day (run note docs/cartoon/runs/za_ep41.md): plan check, listen.py --episode, stills of every shot, 4K render (2 of 2: render 1 had TOGETHER! under the watermark at 4:45), pace 0 over 8 s, watermark and corner sheets, bookends, frames of the render and of the AV1 file, listen.py on the file (measures, does not hear), review.py. Nobody has heard the voices or the tunes.",
+  "description": "Who built the tall mud tower? A big, bumpy tower has popped up on the savanna, and Tumble the baby elephant wants to know who made it. Is it a bird's nest? Did tall Gigi the giraffe build it? Is it a house for an elephant? Tumble knocks and looks, but nobody comes out. Then Tumble has his very own idea. A gentle savanna adventure for ages 2-6 about looking closely, with questions to answer, moves to copy and a little tune.\nKids see that tiny termites build their mound out of soil, that a termite mound can be taller than a grown-up, and that thousands of termites live together in a big family called a colony.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (Termite); National Geographic (termite mounds); PBS Nature (The Incredible Termite Mound); Britannica (Termite: nests); Guinness World Records (Tallest animal-built structures).\n\n#TheAnimatedZoo #Termites #Elephant #KidsCartoon #KidsLearning",
+  "tags": [
+   "termites for kids",
+   "termite mound",
+   "termite cartoon",
+   "insects for kids",
+   "baby elephant",
+   "elephant cartoon",
+   "savanna animals for kids",
+   "giraffe for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep41.jpg",
+  "thumb_text": "SO BIG!",
+  "seconds": 357.9,
+  "hashtags_topic": [
+   "#Termites",
+   "#Elephant"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Termites",
+   "#Elephant",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

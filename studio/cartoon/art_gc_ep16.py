@@ -34,16 +34,16 @@ _HAIRS = [(-120, 196, -30), (-90, 150, 24), (120, 200, 30), (90, 170, -24), (-60
           (-30, 210, 26), (40, 220, -26)]
 
 
-def _roots(pid):
+def _roots(pid, rwet=0):
     r = "".join(f'<path d="{d}" stroke="{ROOTD}" stroke-width="24" fill="none" stroke-linecap="round"/>' for d in _ROOTS)
     r += "".join(f'<path d="{d}" stroke="{ROOT}" stroke-width="13" fill="none" stroke-linecap="round"/>' for d in _ROOTS)
     hairs = "".join(f'<path d="M{x} {y} l{14 * (1 if a > 0 else -1)} {abs(a)}" stroke="{ROOT}" stroke-width="5" stroke-linecap="round"/>' for x, y, a in _HAIRS)
     rw = "".join(f'<path d="{d}" stroke="{WATER}" stroke-width="8" fill="none" stroke-linecap="round"/>' for d in _ROOTS)
-    return f'{r}<g id="{pid}-hairs">{hairs}</g><g id="{pid}-rw" opacity="0">{rw}</g>'
+    return f'{r}<g id="{pid}-hairs">{hairs}</g><g id="{pid}-rw" opacity="{rwet}">{rw}</g>'
 
 
 # ================================================================== a plant that drinks
-def plant(pid, wet=0, pot=True, roots=True, droop=0, s_pot=1.0):
+def plant(pid, wet=0, pot=True, roots=True, droop=0, s_pot=1.0, rwet=0):
     """A leafy plant; the top of the soil at (0, 0), the stem up to y -540, the top leaf to about -700, the roots down to y 310 (in a see-through
     pot from y -10 to 330 when pot). Parts: -rw the water in the roots (opacity), -tube three pale tiny tubes in the stem (opacity 0), -rise the water
     in the stem (a blue line; the engine grows it from the bottom; opacity wet), -lw the water in the leaves (blue veins, opacity), -vap water vapor
@@ -54,7 +54,7 @@ def plant(pid, wet=0, pot=True, roots=True, droop=0, s_pot=1.0):
         out.append(f'<path d="M-230 -10 L-182 330 H182 L230 -10Z" fill="{GLASS}" opacity=".55"/>'
                    f'<path d="M-224 14 L-184 322 H184 L224 14Z" fill="{SOIL[0]}"/><path d="M-210 120 L-196 220 M-180 60 L-172 100" stroke="{SOIL[2]}" stroke-width="10" stroke-linecap="round" opacity=".6"/>'
                    + "".join(f'<circle cx="{x}" cy="{y}" r="7" fill="{SOIL[1]}"/>' for x, y in ((-120, 60), (110, 90), (-40, 280), (140, 280), (-150, 260), (60, 40))))
-    if roots: out.append(_roots(pid))
+    if roots: out.append(_roots(pid, rwet))
     if pot:
         out.append(f'<path d="M-230 -10 L-182 330 H182 L230 -10" fill="none" stroke="{NAVY}" stroke-width="12" stroke-linejoin="round"/>'
                    f'<rect x="-250" y="-34" width="500" height="34" rx="14" fill="{GLASS}" stroke="{NAVY}" stroke-width="10"/>'
@@ -79,7 +79,7 @@ def plant_wet(pid): return plant(pid, 1)
 
 
 # ================================================================== a root close up
-def rootzoom(pid):
+def rootzoom(pid, inside=0):
     """A round close-up view (r 430) of the soil with one thick root across it and its fine hairs (-hairs); -in the water inside the root (opacity 0);
     drops of water -d0..-d3 in the soil (each its own group, no transform: the engine moves each into the root)."""
     root = "M-440 -200 C-200 -120 60 -40 440 160"
@@ -93,7 +93,7 @@ def rootzoom(pid):
             f'<circle r="452" fill="{SILVER}" stroke="{NAVY}" stroke-width="12"/><g clip-path="url(#{pid}-c)"><rect x="-460" y="-460" width="920" height="920" fill="{SOIL[0]}"/>'
             + "".join(f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r * .7:.0f}" fill="#b49a7a" stroke="#7a6248" stroke-width="5"/>' for x, y, r in ((-300, 200, 34), (200, -300, 28), (330, -60, 22), (-120, 320, 24)))
             + f'<g id="{pid}-hairs">{hairs}</g><path d="{root}" stroke="{ROOTD}" stroke-width="96" fill="none" stroke-linecap="round"/><path d="{root}" stroke="{ROOT}" stroke-width="74" fill="none" stroke-linecap="round"/>'
-            f'<g id="{pid}-in" opacity="0"><path d="{root}" stroke="{WATER}" stroke-width="26" fill="none" stroke-linecap="round" opacity=".85"/></g>{dr}</g>'
+            f'<g id="{pid}-in" opacity="{inside}"><path d="{root}" stroke="{WATER}" stroke-width="26" fill="none" stroke-linecap="round" opacity=".85"/></g>{dr}</g>'
             f'<circle r="430" fill="none" stroke="{NAVY}" stroke-width="12"/></g>')
 
 
@@ -140,7 +140,7 @@ def celery(pid):
 _HOLES = [(-60, -250), (40, -180), (-90, -80), (70, -40), (-40, 40), (90, 110), (-90, 170), (20, 250), (-20, -110), (30, 330)]
 
 
-def leafholes(pid):
+def leafholes(pid, show=0):
     """A big leaf seen close up (about 900 tall, middle at (0, 40)); -holes its tiny holes (opacity 0), each a little mouth-shaped opening; -vap
     puffs of water vapor coming out of them (opacity 0; the engine lifts them)."""
     hole = lambda x, y: (f'<g transform="translate({x} {y})"><ellipse rx="30" ry="18" fill="#2f8a4a" stroke="#1d5e33" stroke-width="5"/>'
@@ -150,7 +150,7 @@ def leafholes(pid):
     return (f'<g id="{pid}"><g transform="translate(0 40) rotate(-8) scale(2.2)"><path d="{LEAF}" fill="{GREEN[0]}" stroke="{GREEN[1]}" stroke-width="7" stroke-linejoin="round"/>'
             f'<path d="M0 -160 L0 165 ' + " ".join(f"M0 {y} L{s * w} {y - 46}" for y, w in ((-80, 60), (-10, 88), (60, 92), (120, 64)) for s in (-1, 1))
             + f'" stroke="{GREEN[1]}" stroke-width="4" fill="none" opacity=".6"/><path d="M0 170 L0 230" stroke="{GREEN[1]}" stroke-width="9" stroke-linecap="round"/></g>'
-            f'<g id="{pid}-holes" opacity="0">' + "".join(hole(x, y) for x, y in _HOLES) + f'</g><g id="{pid}-vap" opacity="0">{vap}</g></g>')
+            f'<g id="{pid}-holes" opacity="{show}">' + "".join(hole(x, y) for x, y in _HOLES) + f'</g><g id="{pid}-vap" opacity="{show}">{vap}</g></g>')
 
 
 # ================================================================== a tall plant and a droopy one

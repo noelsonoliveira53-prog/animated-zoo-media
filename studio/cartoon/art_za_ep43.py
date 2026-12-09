@@ -35,7 +35,7 @@ SH_INK, SH_FILL, SH_DARK, SH_BELLY = "#8a4b12", "#ffb347", "#e98a2a", "#ffe3a8"
 DX, DY = 25, -485                        # where the seahorse's own drawing sits on its blade (its tail coil on the blade at y -250)
 POUCH = (DX - 48, DY + 26)               # the middle of the round pouch, prop coordinates
 FIN = (DX + 78, DY - 6)                  # the root of the back fin
-BABY_AT = ((-250, -90), (-130, -210), (-300, -320), (-150, -400), (-60, -100))   # where the babies swim to, from the pouch
+BABY_AT = ((-230, 40), (-390, -90), (-270, -230), (-440, -330), (-300, -430))   # where the babies swim to, from the pouch
 
 
 # ------------------------------------------------------------------ the seahorse
@@ -81,7 +81,7 @@ def seahorse(p, full=True):
 def babies(p):
     out = ""
     for k in range(5):
-        s = (.2, .17, .19, .16, .18)[k]
+        s = (.32, .28, .3, .27, .29)[k]
         out += f'<g id="{p}-b{k}" opacity="0"><g id="{p}-bb{k}"><g transform="scale({s})">{_seahorse(p, 1.0, pid=False, blink=False)}</g></g></g>'
     return f'<g id="{p}">{out}</g>'
 

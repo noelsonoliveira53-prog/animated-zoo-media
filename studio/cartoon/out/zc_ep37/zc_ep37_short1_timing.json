@@ -1,0 +1,1835 @@
+{
+ "id": "zc_ep37_short1",
+ "total": 91.66500000000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.7,
+  "shots": 15,
+  "visual_changes": 98,
+  "mean_gap": 0.94,
+  "longest_gap": 5.11,
+  "longest_gap_at": 63.6,
+  "over_6s": [],
+  "places": [
+   "acacia",
+   "zoo",
+   "savanna"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 17.8,
+  "first_words_at": 0.42,
+  "shot_mean": 6.11,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "182/182",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 21.1,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the tall acacia tree hook: the tallest"
+  ],
+  [
+   0.1,
+   "action",
+   "gigi munches"
+  ],
+  [
+   0.3,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   2.26,
+   "word",
+   "?"
+  ],
+  [
+   3.1,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   6.88,
+   "new shot",
+   "the tall acacia tree secret 1: so tall"
+  ],
+  [
+   10.56,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   10.56,
+   "word",
+   "TALL!"
+  ],
+  [
+   12.6,
+   "action",
+   "gigi munches"
+  ],
+  [
+   12.6,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   14.06,
+   "new place",
+   "the picture board (blue) question 1a"
+  ],
+  [
+   15.67,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   15.67,
+   "sign",
+   "GIRAFFE"
+  ],
+  [
+   16.02,
+   "sign",
+   "ELEPHANT"
+  ],
+  [
+   16.98,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   18.76,
+   "thinking dot",
+   "1"
+  ],
+  [
+   19.43,
+   "thinking dot",
+   "2"
+  ],
+  [
+   20.11,
+   "thinking dot",
+   "3"
+  ],
+  [
+   20.59,
+   "answer",
+   "GIRAFFE"
+  ],
+  [
+   21.88,
+   "new shot",
+   "the picture board (blue) the tallest on land"
+  ],
+  [
+   21.93,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   21.93,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   22.02,
+   "action",
+   "gigi nods"
+  ],
+  [
+   23.64,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   23.64,
+   "word",
+   "TALLEST!"
+  ],
+  [
+   25.62,
+   "new place",
+   "the tall acacia tree the neck reaches high leaves"
+  ],
+  [
+   25.68,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   26.92,
+   "action",
+   "gigi munches"
+  ],
+  [
+   27.52,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   28.02,
+   "word",
+   "HIGH UP!"
+  ],
+  [
+   31.88,
+   "new shot",
+   "the tall acacia tree question 1x: up high or down low"
+  ],
+  [
+   32.08,
+   "action",
+   "gigi munches"
+  ],
+  [
+   32.17,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   34.64,
+   "sign",
+   "UP HIGH"
+  ],
+  [
+   34.99,
+   "sign",
+   "DOWN LOW"
+  ],
+  [
+   36.76,
+   "thinking dot",
+   "1"
+  ],
+  [
+   37.44,
+   "thinking dot",
+   "2"
+  ],
+  [
+   38.11,
+   "thinking dot",
+   "3"
+  ],
+  [
+   38.6,
+   "answer",
+   "UP HIGH"
+  ],
+  [
+   39.69,
+   "new shot",
+   "the tall acacia tree count the bites"
+  ],
+  [
+   39.74,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   44.33,
+   "action",
+   "gigi munches"
+  ],
+  [
+   44.33,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   44.33,
+   "word",
+   "1"
+  ],
+  [
+   44.66,
+   "action",
+   "gigi munches"
+  ],
+  [
+   44.66,
+   "word",
+   "2"
+  ],
+  [
+   44.99,
+   "action",
+   "gigi munches"
+  ],
+  [
+   44.99,
+   "word",
+   "3"
+  ],
+  [
+   45.94,
+   "new shot",
+   "the tall acacia tree Tumble looks up"
+  ],
+  [
+   46.79,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   46.79,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   46.79,
+   "word",
+   "UP, UP!"
+  ],
+  [
+   48.08,
+   "action",
+   "gigi munches"
+  ],
+  [
+   48.08,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   50.31,
+   "new shot",
+   "the tall acacia tree question 1b"
+  ],
+  [
+   51.59,
+   "action",
+   "Tumble stands on his tiptoes"
+  ],
+  [
+   51.59,
+   "action",
+   "Tumble stretches his trunk up"
+  ],
+  [
+   53.15,
+   "sign",
+   "YES"
+  ],
+  [
+   53.5,
+   "sign",
+   "NO"
+  ],
+  [
+   54.69,
+   "thinking dot",
+   "1"
+  ],
+  [
+   55.37,
+   "thinking dot",
+   "2"
+  ],
+  [
+   56.04,
+   "thinking dot",
+   "3"
+  ],
+  [
+   56.53,
+   "answer",
+   "NO"
+  ],
+  [
+   57.81,
+   "new shot",
+   "the tall acacia tree too high for Tumble"
+  ],
+  [
+   58.87,
+   "action",
+   "Tumble stands on his tiptoes"
+  ],
+  [
+   58.87,
+   "action",
+   "Tumble stretches his trunk up"
+  ],
+  [
+   58.87,
+   "word",
+   "TOO HIGH!"
+  ],
+  [
+   60.03,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   61.87,
+   "action",
+   "gigi munches"
+  ],
+  [
+   61.87,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   61.87,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   63.44,
+   "new place",
+   "the zoo gate stretch up tall"
+  ],
+  [
+   63.58,
+   "action",
+   "Milo stretches up"
+  ],
+  [
+   63.58,
+   "action",
+   "milo hops"
+  ],
+  [
+   63.58,
+   "word",
+   "STRETCH!"
+  ],
+  [
+   68.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.31,
+   "new place",
+   "the tall acacia tree acacia leaves"
+  ],
+  [
+   70.36,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   70.65,
+   "action",
+   "gigi munches"
+  ],
+  [
+   72.27,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   72.27,
+   "word",
+   "ACACIA!"
+  ],
+  [
+   75.31,
+   "new shot",
+   "the tall acacia tree say it: high leaves"
+  ],
+  [
+   75.36,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   75.38,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   76.72,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   77.56,
+   "action",
+   "gigi munches"
+  ],
+  [
+   79.38,
+   "new place",
+   "the sunny savanna question 1c"
+  ],
+  [
+   80.69,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   82.94,
+   "sign",
+   "GIRAFFE"
+  ],
+  [
+   83.29,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   85.24,
+   "thinking dot",
+   "1"
+  ],
+  [
+   85.91,
+   "thinking dot",
+   "2"
+  ],
+  [
+   86.59,
+   "thinking dot",
+   "3"
+  ],
+  [
+   87.07,
+   "answer",
+   "GIRAFFE"
+  ],
+  [
+   88.44,
+   "new shot",
+   "the sunny savanna great job 1"
+  ],
+  [
+   88.46,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   88.62,
+   "action",
+   "gigi nods"
+  ],
+  [
+   89.53,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "acacia",
+   "say": "Who is the tallest animal on land? Look! Her neck goes all the way up to the treetop!",
+   "t0": 0.0,
+   "t1": 6.875,
+   "v0": 0.42,
+   "dur": 6.059916666666667,
+   "words": [
+    [
+     "Who",
+     0.03,
+     0.24
+    ],
+    [
+     "is",
+     0.24,
+     0.46
+    ],
+    [
+     "the",
+     0.46,
+     0.55
+    ],
+    [
+     "tallest",
+     0.55,
+     1.22
+    ],
+    [
+     "animal",
+     1.22,
+     1.67
+    ],
+    [
+     "on",
+     1.67,
+     1.84
+    ],
+    [
+     "land?",
+     1.84,
+     2.32
+    ],
+    [
+     "Look!",
+     2.68,
+     3.19
+    ],
+    [
+     "Her",
+     3.6,
+     3.71
+    ],
+    [
+     "neck",
+     3.71,
+     4.07
+    ],
+    [
+     "goes",
+     4.07,
+     4.37
+    ],
+    [
+     "all",
+     4.37,
+     4.68
+    ],
+    [
+     "the",
+     4.68,
+     4.77
+    ],
+    [
+     "way",
+     4.77,
+     5.01
+    ],
+    [
+     "up",
+     5.01,
+     5.11
+    ],
+    [
+     "to",
+     5.11,
+     5.24
+    ],
+    [
+     "the",
+     5.24,
+     5.32
+    ],
+    [
+     "treetop!",
+     5.32,
+     6.06
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: the tallest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Here is the first secret. Gigi is very, very tall. Way up high, she munches the leaves!",
+   "t0": 6.875,
+   "t1": 14.0625,
+   "v0": 7.019916666666667,
+   "dur": 6.800375,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.34
+    ],
+    [
+     "is",
+     0.34,
+     0.48
+    ],
+    [
+     "the",
+     0.48,
+     0.56
+    ],
+    [
+     "first",
+     0.56,
+     0.95
+    ],
+    [
+     "secret.",
+     0.95,
+     1.58
+    ],
+    [
+     "Gigi",
+     2.06,
+     2.51
+    ],
+    [
+     "is",
+     2.51,
+     2.67
+    ],
+    [
+     "very,",
+     2.67,
+     3.12
+    ],
+    [
+     "very",
+     3.12,
+     3.54
+    ],
+    [
+     "tall.",
+     3.54,
+     4.07
+    ],
+    [
+     "Way",
+     4.49,
+     4.7
+    ],
+    [
+     "up",
+     4.7,
+     4.84
+    ],
+    [
+     "high,",
+     4.84,
+     5.42
+    ],
+    [
+     "she",
+     5.42,
+     5.58
+    ],
+    [
+     "munches",
+     5.58,
+     6.03
+    ],
+    [
+     "the",
+     6.03,
+     6.12
+    ],
+    [
+     "leaves!",
+     6.12,
+     6.8
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1: so tall",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Who is taller? Gigi the giraffe, or Tumble the elephant?",
+   "t0": 14.0625,
+   "t1": 21.875,
+   "v0": 14.360291666666665,
+   "dur": 3.913875,
+   "words": [
+    [
+     "Who",
+     0.02,
+     0.16
+    ],
+    [
+     "is",
+     0.16,
+     0.3
+    ],
+    [
+     "taller?",
+     0.3,
+     0.92
+    ],
+    [
+     "Gigi",
+     1.31,
+     1.65
+    ],
+    [
+     "the",
+     1.65,
+     1.74
+    ],
+    [
+     "giraffe,",
+     1.74,
+     2.44
+    ],
+    [
+     "or",
+     2.44,
+     2.62
+    ],
+    [
+     "Tumble",
+     2.62,
+     3.09
+    ],
+    [
+     "the",
+     3.09,
+     3.23
+    ],
+    [
+     "elephant?",
+     3.23,
+     3.91
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Gigi! Giraffes are the tallest animals on land!",
+   "t0": 21.875,
+   "t1": 25.625,
+   "v0": 22.014166666666668,
+   "dur": 3.3865833333333333,
+   "words": [
+    [
+     "Gigi!",
+     0.01,
+     0.61
+    ],
+    [
+     "Giraffes",
+     0.83,
+     1.46
+    ],
+    [
+     "are",
+     1.46,
+     1.52
+    ],
+    [
+     "the",
+     1.52,
+     1.63
+    ],
+    [
+     "tallest",
+     1.63,
+     2.24
+    ],
+    [
+     "animals",
+     2.24,
+     2.76
+    ],
+    [
+     "on",
+     2.76,
+     2.89
+    ],
+    [
+     "land!",
+     2.89,
+     3.387
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the tallest on land",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Her long neck reaches the leaves high up in the tree, where most animals can't reach.",
+   "t0": 25.625,
+   "t1": 31.875,
+   "v0": 25.940750000000005,
+   "dur": 5.676,
+   "words": [
+    [
+     "Her",
+     0.0,
+     0.15
+    ],
+    [
+     "long",
+     0.15,
+     0.63
+    ],
+    [
+     "neck",
+     0.63,
+     0.98
+    ],
+    [
+     "reaches",
+     0.98,
+     1.49
+    ],
+    [
+     "the",
+     1.49,
+     1.58
+    ],
+    [
+     "leaves",
+     1.58,
+     2.08
+    ],
+    [
+     "high",
+     2.08,
+     2.45
+    ],
+    [
+     "up",
+     2.45,
+     2.6
+    ],
+    [
+     "in",
+     2.6,
+     2.7
+    ],
+    [
+     "the",
+     2.7,
+     2.77
+    ],
+    [
+     "tree,",
+     2.77,
+     3.28
+    ],
+    [
+     "where",
+     3.7,
+     3.81
+    ],
+    [
+     "most",
+     3.81,
+     4.15
+    ],
+    [
+     "animals",
+     4.15,
+     4.8
+    ],
+    [
+     "can't",
+     4.8,
+     5.16
+    ],
+    [
+     "reach.",
+     5.16,
+     5.676
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the neck reaches high leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Hmm. Where are Gigi's favorite leaves? Up high, or down low?",
+   "t0": 31.875,
+   "t1": 39.6875,
+   "v0": 32.15675,
+   "dur": 4.1185833333333335,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.38
+    ],
+    [
+     "Where",
+     0.38,
+     0.6
+    ],
+    [
+     "are",
+     0.6,
+     0.63
+    ],
+    [
+     "Gigi's",
+     0.63,
+     1.14
+    ],
+    [
+     "favorite",
+     1.14,
+     1.55
+    ],
+    [
+     "leaves?",
+     1.55,
+     2.11
+    ],
+    [
+     "Up",
+     2.48,
+     2.69
+    ],
+    [
+     "high,",
+     2.69,
+     3.21
+    ],
+    [
+     "or",
+     3.21,
+     3.35
+    ],
+    [
+     "down",
+     3.35,
+     3.71
+    ],
+    [
+     "low?",
+     3.71,
+     4.119
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1x: up high or down low",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Up high! Way up at the top of the tree. Let's count her bites. One, two, three!",
+   "t0": 39.6875,
+   "t1": 45.9375,
+   "v0": 40.01533333333334,
+   "dur": 5.554583333333333,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.22
+    ],
+    [
+     "high!",
+     0.22,
+     0.7
+    ],
+    [
+     "Way",
+     0.7,
+     1.02
+    ],
+    [
+     "up",
+     1.02,
+     1.14
+    ],
+    [
+     "at",
+     1.14,
+     1.22
+    ],
+    [
+     "the",
+     1.22,
+     1.3
+    ],
+    [
+     "top",
+     1.3,
+     1.67
+    ],
+    [
+     "of",
+     1.67,
+     1.76
+    ],
+    [
+     "the",
+     1.76,
+     1.84
+    ],
+    [
+     "tree.",
+     1.84,
+     2.31
+    ],
+    [
+     "Let's",
+     2.65,
+     2.92
+    ],
+    [
+     "count",
+     2.92,
+     3.2
+    ],
+    [
+     "her",
+     3.2,
+     3.3
+    ],
+    [
+     "bites.",
+     3.3,
+     3.87
+    ],
+    [
+     "One,",
+     4.31,
+     4.64
+    ],
+    [
+     "two,",
+     4.64,
+     4.97
+    ],
+    [
+     "three!",
+     4.97,
+     5.55
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the bites",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Tumble looks up, up, up! Gigi is as tall as the tree!",
+   "t0": 45.9375,
+   "t1": 50.3125,
+   "v0": 46.10991666666667,
+   "dur": 3.863541666666667,
+   "words": [
+    [
+     "Tumble",
+     0.0,
+     0.41
+    ],
+    [
+     "looks",
+     0.41,
+     0.68
+    ],
+    [
+     "up,",
+     0.68,
+     0.98
+    ],
+    [
+     "up,",
+     0.98,
+     1.28
+    ],
+    [
+     "up!",
+     1.28,
+     1.58
+    ],
+    [
+     "Gigi",
+     1.97,
+     2.42
+    ],
+    [
+     "is",
+     2.42,
+     2.55
+    ],
+    [
+     "as",
+     2.55,
+     2.7
+    ],
+    [
+     "tall",
+     2.7,
+     3.08
+    ],
+    [
+     "as",
+     3.08,
+     3.24
+    ],
+    [
+     "the",
+     3.24,
+     3.33
+    ],
+    [
+     "tree!",
+     3.33,
+     3.86
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble looks up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Hmm. Can Tumble reach the high leaves? Yes, or no?",
+   "t0": 50.3125,
+   "t1": 57.8125,
+   "v0": 50.51345833333334,
+   "dur": 3.69225,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Can",
+     0.4,
+     0.65
+    ],
+    [
+     "Tumble",
+     0.65,
+     1.08
+    ],
+    [
+     "reach",
+     1.08,
+     1.35
+    ],
+    [
+     "the",
+     1.35,
+     1.42
+    ],
+    [
+     "high",
+     1.42,
+     1.71
+    ],
+    [
+     "leaves?",
+     1.71,
+     2.29
+    ],
+    [
+     "Yes,",
+     2.64,
+     3.11
+    ],
+    [
+     "or",
+     3.11,
+     3.29
+    ],
+    [
+     "no?",
+     3.29,
+     3.69
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "No! They are too high for Tumble. But Gigi can reach them. Munch, munch!",
+   "t0": 57.8125,
+   "t1": 63.4375,
+   "v0": 57.94570833333334,
+   "dur": 5.060583333333334,
+   "words": [
+    [
+     "No!",
+     0.01,
+     0.46
+    ],
+    [
+     "They",
+     0.46,
+     0.6
+    ],
+    [
+     "are",
+     0.6,
+     0.69
+    ],
+    [
+     "too",
+     0.69,
+     0.92
+    ],
+    [
+     "high",
+     0.92,
+     1.19
+    ],
+    [
+     "for",
+     1.19,
+     1.36
+    ],
+    [
+     "Tumble.",
+     1.36,
+     1.89
+    ],
+    [
+     "But",
+     2.08,
+     2.23
+    ],
+    [
+     "Gigi",
+     2.23,
+     2.66
+    ],
+    [
+     "can",
+     2.66,
+     2.84
+    ],
+    [
+     "reach",
+     2.84,
+     3.18
+    ],
+    [
+     "them.",
+     3.18,
+     3.45
+    ],
+    [
+     "Munch,",
+     3.92,
+     4.47
+    ],
+    [
+     "munch!",
+     4.47,
+     5.06
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "too high for Tumble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Stretch your neck up tall, like Gigi. Stretch, stretch!",
+   "t0": 63.4375,
+   "t1": 70.3125,
+   "v0": 63.546291666666676,
+   "dur": 3.6278333333333332,
+   "words": [
+    [
+     "Stretch",
+     0.03,
+     0.41
+    ],
+    [
+     "your",
+     0.41,
+     0.51
+    ],
+    [
+     "neck",
+     0.51,
+     0.74
+    ],
+    [
+     "up",
+     0.74,
+     0.89
+    ],
+    [
+     "tall,",
+     0.89,
+     1.32
+    ],
+    [
+     "like",
+     1.32,
+     1.53
+    ],
+    [
+     "Gigi.",
+     1.53,
+     2.14
+    ],
+    [
+     "Stretch,",
+     2.5,
+     2.98
+    ],
+    [
+     "stretch!",
+     2.98,
+     3.628
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "stretch up tall",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Her favorite leaves grow on the acacia tree. Yum, yum!",
+   "t0": 70.3125,
+   "t1": 75.3125,
+   "v0": 70.514125,
+   "dur": 4.3145,
+   "words": [
+    [
+     "Her",
+     0.0,
+     0.14
+    ],
+    [
+     "favorite",
+     0.14,
+     0.6
+    ],
+    [
+     "leaves",
+     0.6,
+     1.06
+    ],
+    [
+     "grow",
+     1.06,
+     1.47
+    ],
+    [
+     "on",
+     1.47,
+     1.62
+    ],
+    [
+     "the",
+     1.62,
+     1.76
+    ],
+    [
+     "acacia",
+     1.76,
+     2.26
+    ],
+    [
+     "tree.",
+     2.26,
+     2.71
+    ],
+    [
+     "Yum,",
+     3.19,
+     3.63
+    ],
+    [
+     "yum!",
+     3.85,
+     4.31
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "acacia leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Say it with me. A long neck reaches the high leaves!",
+   "t0": 75.3125,
+   "t1": 79.375,
+   "v0": 75.36862500000001,
+   "dur": 3.6504583333333334,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.59
+    ],
+    [
+     "me.",
+     0.59,
+     0.92
+    ],
+    [
+     "A",
+     1.3,
+     1.35
+    ],
+    [
+     "long",
+     1.35,
+     1.86
+    ],
+    [
+     "neck",
+     1.86,
+     2.19
+    ],
+    [
+     "reaches",
+     2.19,
+     2.59
+    ],
+    [
+     "the",
+     2.59,
+     2.66
+    ],
+    [
+     "high",
+     2.66,
+     2.98
+    ],
+    [
+     "leaves!",
+     2.98,
+     3.65
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: high leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Quick check! Who is the tallest animal on land? The giraffe, or the zebra?",
+   "t0": 79.375,
+   "t1": 88.4375,
+   "v0": 79.55908333333335,
+   "dur": 5.195041666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.74
+    ],
+    [
+     "Who",
+     0.74,
+     0.89
+    ],
+    [
+     "is",
+     0.89,
+     1.04
+    ],
+    [
+     "the",
+     1.04,
+     1.13
+    ],
+    [
+     "tallest",
+     1.13,
+     1.72
+    ],
+    [
+     "animal",
+     1.72,
+     2.13
+    ],
+    [
+     "on",
+     2.13,
+     2.27
+    ],
+    [
+     "land?",
+     2.27,
+     2.77
+    ],
+    [
+     "The",
+     3.3,
+     3.38
+    ],
+    [
+     "giraffe,",
+     3.38,
+     4.24
+    ],
+    [
+     "or",
+     4.24,
+     4.44
+    ],
+    [
+     "the",
+     4.44,
+     4.54
+    ],
+    [
+     "zebra?",
+     4.54,
+     5.19
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "The giraffe! Great job, friends!",
+   "t0": 88.4375,
+   "t1": 91.26500000000003,
+   "v0": 88.49412500000003,
+   "dur": 2.350875,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.13
+    ],
+    [
+     "giraffe!",
+     0.13,
+     0.87
+    ],
+    [
+     "Great",
+     1.04,
+     1.31
+    ],
+    [
+     "job,",
+     1.31,
+     1.7
+    ],
+    [
+     "friends!",
+     1.7,
+     2.35
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

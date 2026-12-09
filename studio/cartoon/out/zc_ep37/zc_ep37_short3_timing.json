@@ -1,0 +1,1789 @@
+{
+ "id": "zc_ep37_short3",
+ "total": 88.53004166666669,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.5,
+  "shots": 15,
+  "visual_changes": 93,
+  "mean_gap": 0.95,
+  "longest_gap": 3.95,
+  "longest_gap_at": 67.2,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "acacia",
+   "zoo_eve",
+   "zoo"
+  ],
+  "picture_boards": [],
+  "questions": 9,
+  "longest_without_question": 23.8,
+  "first_words_at": 0.42,
+  "shot_mean": 5.9,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "179/179",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 24.7,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny savanna hook: the tongue"
+  ],
+  [
+   0.2,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   1.8,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   4.43,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "the sunny savanna secret 3: the tongue"
+  ],
+  [
+   8.66,
+   "action",
+   "gigi munches"
+  ],
+  [
+   10.71,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   10.71,
+   "picture",
+   "tv"
+  ],
+  [
+   10.71,
+   "word",
+   "TONGUE!"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the sunny savanna question 3a"
+  ],
+  [
+   11.76,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   13.71,
+   "sign",
+   "PINK"
+  ],
+  [
+   14.06,
+   "sign",
+   "DARK BLUE"
+  ],
+  [
+   15.78,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.45,
+   "thinking dot",
+   "2"
+  ],
+  [
+   17.13,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.61,
+   "answer",
+   "DARK BLUE"
+  ],
+  [
+   18.75,
+   "new shot",
+   "the sunny savanna grab and pull the leaves"
+  ],
+  [
+   19.04,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.04,
+   "word",
+   "DARK BLUE!"
+  ],
+  [
+   20.93,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   22.47,
+   "action",
+   "she pulls the leaves"
+  ],
+  [
+   23.81,
+   "action",
+   "gigi munches"
+  ],
+  [
+   23.81,
+   "action",
+   "the tongue goes in"
+  ],
+  [
+   24.69,
+   "new place",
+   "the tall acacia tree count the leaves"
+  ],
+  [
+   27.14,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.14,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   27.14,
+   "word",
+   "1"
+  ],
+  [
+   27.48,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.48,
+   "word",
+   "2"
+  ],
+  [
+   27.71,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.71,
+   "word",
+   "3"
+  ],
+  [
+   28.55,
+   "action",
+   "gigi munches"
+  ],
+  [
+   28.55,
+   "action",
+   "the tongue goes in"
+  ],
+  [
+   30.31,
+   "new shot",
+   "the tall acacia tree Tumble watches"
+  ],
+  [
+   30.51,
+   "action",
+   "gigi munches"
+  ],
+  [
+   30.61,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   32.69,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   32.69,
+   "word",
+   "WOW!"
+  ],
+  [
+   33.59,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.02,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   35.31,
+   "new place",
+   "the zoo at sunset stick out your tongue"
+  ],
+  [
+   35.73,
+   "action",
+   "milo hops"
+  ],
+  [
+   37.8,
+   "action",
+   "milo hops"
+  ],
+  [
+   37.8,
+   "word",
+   "AHH!"
+  ],
+  [
+   39.81,
+   "action",
+   "milo hops"
+  ],
+  [
+   41.56,
+   "new place",
+   "the sunny savanna question 3b"
+  ],
+  [
+   42.61,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   45.02,
+   "sign",
+   "YES"
+  ],
+  [
+   45.37,
+   "sign",
+   "NO"
+  ],
+  [
+   46.55,
+   "thinking dot",
+   "1"
+  ],
+  [
+   47.22,
+   "thinking dot",
+   "2"
+  ],
+  [
+   47.89,
+   "thinking dot",
+   "3"
+  ],
+  [
+   48.38,
+   "answer",
+   "YES"
+  ],
+  [
+   49.69,
+   "new shot",
+   "the sunny savanna she can see far"
+  ],
+  [
+   51.27,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   53.89,
+   "action",
+   "she looks far away"
+  ],
+  [
+   53.89,
+   "word",
+   "FAR, FAR!"
+  ],
+  [
+   54.9,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   56.88,
+   "new shot",
+   "the sunny savanna the far zebras"
+  ],
+  [
+   56.98,
+   "action",
+   "it drifts"
+  ],
+  [
+   57.92,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   57.92,
+   "word",
+   "ZEBRAS!"
+  ],
+  [
+   60.02,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   61.56,
+   "new shot",
+   "the sunny savanna she looks this way and that"
+  ],
+  [
+   61.61,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   62.57,
+   "action",
+   "Gigi looks up and far"
+  ],
+  [
+   63.28,
+   "action",
+   "and the other way"
+  ],
+  [
+   64.27,
+   "word",
+   "LOOK!"
+  ],
+  [
+   65.31,
+   "new place",
+   "the zoo gate look far away"
+  ],
+  [
+   65.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.18,
+   "action",
+   "Milo looks far away"
+  ],
+  [
+   67.18,
+   "word",
+   "LOOK!"
+  ],
+  [
+   71.13,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.81,
+   "new place",
+   "the sunny savanna say it: see far"
+  ],
+  [
+   72.86,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   72.96,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.34,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   76.25,
+   "new place",
+   "the tall acacia tree question 3c"
+  ],
+  [
+   76.45,
+   "action",
+   "gigi munches"
+  ],
+  [
+   76.55,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   79.25,
+   "sign",
+   "TONGUE"
+  ],
+  [
+   79.6,
+   "sign",
+   "TAIL"
+  ],
+  [
+   81.32,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.0,
+   "thinking dot",
+   "2"
+  ],
+  [
+   82.67,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.16,
+   "answer",
+   "TONGUE"
+  ],
+  [
+   84.38,
+   "new shot",
+   "the tall acacia tree you remembered"
+  ],
+  [
+   84.39,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   84.76,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   84.76,
+   "picture",
+   "tg"
+  ],
+  [
+   85.44,
+   "word",
+   "YES!"
+  ],
+  [
+   86.48,
+   "action",
+   "gigi nods"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "savanna",
+   "say": "Look! A long, long tongue grabs the leaves! What color is it?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.305416666666667,
+   "words": [
+    [
+     "Look!",
+     0.0,
+     0.36
+    ],
+    [
+     "A",
+     0.36,
+     0.48
+    ],
+    [
+     "long,",
+     0.48,
+     1.01
+    ],
+    [
+     "long",
+     1.01,
+     1.38
+    ],
+    [
+     "tongue",
+     1.38,
+     1.72
+    ],
+    [
+     "grabs",
+     1.72,
+     2.17
+    ],
+    [
+     "the",
+     2.17,
+     2.26
+    ],
+    [
+     "leaves!",
+     2.26,
+     2.88
+    ],
+    [
+     "What",
+     3.25,
+     3.46
+    ],
+    [
+     "color",
+     3.46,
+     3.82
+    ],
+    [
+     "is",
+     3.82,
+     4.01
+    ],
+    [
+     "it?",
+     4.01,
+     4.3
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: the tongue",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the third secret. Look what comes out of Gigi's mouth. A long, long tongue!",
+   "t0": 5.0,
+   "t1": 11.5625,
+   "v0": 5.265416666666667,
+   "dur": 5.952208333333333,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.38
+    ],
+    [
+     "is",
+     0.38,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.63
+    ],
+    [
+     "third",
+     0.63,
+     1.08
+    ],
+    [
+     "secret.",
+     1.08,
+     1.76
+    ],
+    [
+     "Look",
+     2.17,
+     2.38
+    ],
+    [
+     "what",
+     2.38,
+     2.55
+    ],
+    [
+     "comes",
+     2.55,
+     2.83
+    ],
+    [
+     "out",
+     2.83,
+     2.93
+    ],
+    [
+     "of",
+     2.93,
+     2.99
+    ],
+    [
+     "Gigi's",
+     2.99,
+     3.39
+    ],
+    [
+     "mouth.",
+     3.39,
+     3.95
+    ],
+    [
+     "A",
+     4.24,
+     4.3
+    ],
+    [
+     "long,",
+     4.3,
+     4.99
+    ],
+    [
+     "long",
+     4.99,
+     5.44
+    ],
+    [
+     "tongue!",
+     5.44,
+     5.95
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3: the tongue",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. What color is her tongue? Pink, or dark blue?",
+   "t0": 11.5625,
+   "t1": 18.75,
+   "v0": 11.757624999999999,
+   "dur": 3.534875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.36
+    ],
+    [
+     "What",
+     0.36,
+     0.59
+    ],
+    [
+     "color",
+     0.59,
+     0.92
+    ],
+    [
+     "is",
+     0.92,
+     1.05
+    ],
+    [
+     "her",
+     1.05,
+     1.15
+    ],
+    [
+     "tongue?",
+     1.15,
+     1.61
+    ],
+    [
+     "Pink,",
+     1.95,
+     2.43
+    ],
+    [
+     "or",
+     2.43,
+     2.62
+    ],
+    [
+     "dark",
+     2.62,
+     3.0
+    ],
+    [
+     "blue?",
+     3.0,
+     3.53
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Dark blue and purple! She grabs the leaves with it, and pulls them off. Munch!",
+   "t0": 18.75,
+   "t1": 24.6875,
+   "v0": 19.0325,
+   "dur": 5.402166666666667,
+   "words": [
+    [
+     "Dark",
+     0.01,
+     0.45
+    ],
+    [
+     "blue",
+     0.45,
+     0.74
+    ],
+    [
+     "and",
+     0.74,
+     0.87
+    ],
+    [
+     "purple!",
+     0.87,
+     1.43
+    ],
+    [
+     "She",
+     1.74,
+     1.9
+    ],
+    [
+     "grabs",
+     1.9,
+     2.35
+    ],
+    [
+     "the",
+     2.35,
+     2.44
+    ],
+    [
+     "leaves",
+     2.44,
+     2.92
+    ],
+    [
+     "with",
+     2.92,
+     3.14
+    ],
+    [
+     "it,",
+     3.14,
+     3.31
+    ],
+    [
+     "and",
+     3.31,
+     3.44
+    ],
+    [
+     "pulls",
+     3.44,
+     3.79
+    ],
+    [
+     "them",
+     3.79,
+     3.93
+    ],
+    [
+     "off.",
+     3.93,
+     4.37
+    ],
+    [
+     "Munch!",
+     4.78,
+     5.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "grab and pull the leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Let's count the leaves she grabs. One, two, three! Munch, munch, munch!",
+   "t0": 24.6875,
+   "t1": 30.3125,
+   "v0": 24.974666666666668,
+   "dur": 5.025041666666667,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.32
+    ],
+    [
+     "count",
+     0.32,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.68
+    ],
+    [
+     "leaves",
+     0.68,
+     1.06
+    ],
+    [
+     "she",
+     1.06,
+     1.17
+    ],
+    [
+     "grabs.",
+     1.17,
+     1.83
+    ],
+    [
+     "One,",
+     2.17,
+     2.51
+    ],
+    [
+     "two,",
+     2.51,
+     2.74
+    ],
+    [
+     "three!",
+     2.74,
+     3.22
+    ],
+    [
+     "Munch,",
+     3.58,
+     4.03
+    ],
+    [
+     "munch,",
+     4.03,
+     4.51
+    ],
+    [
+     "munch!",
+     4.51,
+     5.02
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Tumble watches Gigi munch. Wow! What a long tongue, Gigi!",
+   "t0": 30.3125,
+   "t1": 35.3125,
+   "v0": 30.539708333333337,
+   "dur": 4.351625,
+   "words": [
+    [
+     "Tumble",
+     0.0,
+     0.39
+    ],
+    [
+     "watches",
+     0.39,
+     0.93
+    ],
+    [
+     "Gigi",
+     0.93,
+     1.2
+    ],
+    [
+     "munch.",
+     1.2,
+     1.73
+    ],
+    [
+     "Wow!",
+     2.15,
+     2.63
+    ],
+    [
+     "What",
+     2.9,
+     3.01
+    ],
+    [
+     "a",
+     3.01,
+     3.05
+    ],
+    [
+     "long",
+     3.05,
+     3.48
+    ],
+    [
+     "tongue,",
+     3.48,
+     3.85
+    ],
+    [
+     "Gigi!",
+     3.85,
+     4.35
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tumble watches",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Can you stick out your tongue, like Gigi? Ahh!",
+   "t0": 35.3125,
+   "t1": 41.5625,
+   "v0": 35.431333333333335,
+   "dur": 2.8567916666666666,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.21
+    ],
+    [
+     "you",
+     0.21,
+     0.3
+    ],
+    [
+     "stick",
+     0.3,
+     0.57
+    ],
+    [
+     "out",
+     0.57,
+     0.71
+    ],
+    [
+     "your",
+     0.71,
+     0.82
+    ],
+    [
+     "tongue,",
+     0.82,
+     1.21
+    ],
+    [
+     "like",
+     1.21,
+     1.42
+    ],
+    [
+     "Gigi?",
+     1.42,
+     1.97
+    ],
+    [
+     "Ahh!",
+     2.37,
+     2.857
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "stick out your tongue",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. From way up high, can Gigi see far away? Yes, or no?",
+   "t0": 41.5625,
+   "t1": 49.6875,
+   "v0": 41.628125,
+   "dur": 4.431291666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.41
+    ],
+    [
+     "From",
+     0.41,
+     0.67
+    ],
+    [
+     "way",
+     0.67,
+     0.86
+    ],
+    [
+     "up",
+     0.86,
+     0.98
+    ],
+    [
+     "high,",
+     0.98,
+     1.35
+    ],
+    [
+     "can",
+     1.35,
+     1.57
+    ],
+    [
+     "Gigi",
+     1.57,
+     1.9
+    ],
+    [
+     "see",
+     1.9,
+     2.13
+    ],
+    [
+     "far",
+     2.13,
+     2.49
+    ],
+    [
+     "away?",
+     2.49,
+     2.93
+    ],
+    [
+     "Yes,",
+     3.39,
+     3.85
+    ],
+    [
+     "or",
+     3.85,
+     4.02
+    ],
+    [
+     "no?",
+     4.02,
+     4.43
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Her long neck lifts her eyes up high, so she can see far, far away, across the savanna!",
+   "t0": 49.6875,
+   "t1": 56.875,
+   "v0": 49.799416666666666,
+   "dur": 6.886333333333333,
+   "words": [
+    [
+     "Yes!",
+     0.02,
+     0.68
+    ],
+    [
+     "Her",
+     0.68,
+     0.79
+    ],
+    [
+     "long",
+     0.79,
+     1.2
+    ],
+    [
+     "neck",
+     1.2,
+     1.47
+    ],
+    [
+     "lifts",
+     1.47,
+     1.79
+    ],
+    [
+     "her",
+     1.79,
+     1.96
+    ],
+    [
+     "eyes",
+     1.96,
+     2.28
+    ],
+    [
+     "up",
+     2.28,
+     2.43
+    ],
+    [
+     "high,",
+     2.43,
+     2.91
+    ],
+    [
+     "so",
+     3.41,
+     3.51
+    ],
+    [
+     "she",
+     3.51,
+     3.67
+    ],
+    [
+     "can",
+     3.67,
+     3.83
+    ],
+    [
+     "see",
+     3.83,
+     4.09
+    ],
+    [
+     "far,",
+     4.09,
+     4.73
+    ],
+    [
+     "far",
+     4.73,
+     5.1
+    ],
+    [
+     "away,",
+     5.1,
+     5.66
+    ],
+    [
+     "across",
+     5.66,
+     6.09
+    ],
+    [
+     "the",
+     6.09,
+     6.18
+    ],
+    [
+     "savanna!",
+     6.18,
+     6.886
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "she can see far",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "She can see the zebras, way over there. Hello, zebras!",
+   "t0": 56.875,
+   "t1": 61.5625,
+   "v0": 57.22575,
+   "dur": 4.107666666666667,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.19
+    ],
+    [
+     "can",
+     0.19,
+     0.36
+    ],
+    [
+     "see",
+     0.36,
+     0.59
+    ],
+    [
+     "the",
+     0.59,
+     0.69
+    ],
+    [
+     "zebras,",
+     0.69,
+     1.41
+    ],
+    [
+     "way",
+     1.41,
+     1.76
+    ],
+    [
+     "over",
+     1.76,
+     1.96
+    ],
+    [
+     "there.",
+     1.96,
+     2.37
+    ],
+    [
+     "Hello,",
+     2.79,
+     3.3
+    ],
+    [
+     "zebras!",
+     3.3,
+     4.108
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the far zebras",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Gigi looks this way, and that way. Look, look!",
+   "t0": 61.5625,
+   "t1": 65.3125,
+   "v0": 61.873416666666664,
+   "dur": 3.13925,
+   "words": [
+    [
+     "Gigi",
+     0.02,
+     0.38
+    ],
+    [
+     "looks",
+     0.38,
+     0.7
+    ],
+    [
+     "this",
+     0.7,
+     0.94
+    ],
+    [
+     "way,",
+     0.94,
+     1.25
+    ],
+    [
+     "and",
+     1.25,
+     1.41
+    ],
+    [
+     "that",
+     1.41,
+     1.6
+    ],
+    [
+     "way.",
+     1.6,
+     2.0
+    ],
+    [
+     "Look,",
+     2.4,
+     2.68
+    ],
+    [
+     "look!",
+     2.68,
+     3.139
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "she looks this way and that",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Put your hand over your eyes, and look far away. What can you see?",
+   "t0": 65.3125,
+   "t1": 72.8125,
+   "v0": 65.55266666666667,
+   "dur": 4.0616666666666665,
+   "words": [
+    [
+     "Put",
+     0.0,
+     0.14
+    ],
+    [
+     "your",
+     0.14,
+     0.23
+    ],
+    [
+     "hand",
+     0.23,
+     0.56
+    ],
+    [
+     "over",
+     0.56,
+     0.72
+    ],
+    [
+     "your",
+     0.72,
+     0.93
+    ],
+    [
+     "eyes,",
+     0.93,
+     1.48
+    ],
+    [
+     "and",
+     1.48,
+     1.63
+    ],
+    [
+     "look",
+     1.63,
+     1.84
+    ],
+    [
+     "far",
+     1.84,
+     2.18
+    ],
+    [
+     "away.",
+     2.18,
+     2.67
+    ],
+    [
+     "What",
+     3.15,
+     3.3
+    ],
+    [
+     "can",
+     3.3,
+     3.45
+    ],
+    [
+     "you",
+     3.45,
+     3.56
+    ],
+    [
+     "see?",
+     3.56,
+     4.06
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "look far away",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Say it with me. Up high, I can see far!",
+   "t0": 72.8125,
+   "t1": 76.25,
+   "v0": 72.95433333333334,
+   "dur": 2.866875,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.55
+    ],
+    [
+     "me.",
+     0.55,
+     0.87
+    ],
+    [
+     "Up",
+     1.2,
+     1.39
+    ],
+    [
+     "high,",
+     1.39,
+     1.76
+    ],
+    [
+     "I",
+     1.76,
+     1.89
+    ],
+    [
+     "can",
+     1.89,
+     2.06
+    ],
+    [
+     "see",
+     2.06,
+     2.3
+    ],
+    [
+     "far!",
+     2.3,
+     2.867
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: see far",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Quick check! What does Gigi grab leaves with? Her tongue, or her tail?",
+   "t0": 76.25,
+   "t1": 84.375,
+   "v0": 76.36120833333334,
+   "dur": 4.474708333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.23
+    ],
+    [
+     "check!",
+     0.23,
+     0.69
+    ],
+    [
+     "What",
+     0.69,
+     0.83
+    ],
+    [
+     "does",
+     0.83,
+     1.0
+    ],
+    [
+     "Gigi",
+     1.0,
+     1.28
+    ],
+    [
+     "grab",
+     1.28,
+     1.64
+    ],
+    [
+     "leaves",
+     1.64,
+     2.01
+    ],
+    [
+     "with?",
+     2.01,
+     2.36
+    ],
+    [
+     "Her",
+     2.75,
+     2.89
+    ],
+    [
+     "tongue,",
+     2.89,
+     3.58
+    ],
+    [
+     "or",
+     3.58,
+     3.75
+    ],
+    [
+     "her",
+     3.75,
+     3.91
+    ],
+    [
+     "tail?",
+     3.91,
+     4.47
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Her tongue! You remembered! Hooray for Gigi!",
+   "t0": 84.375,
+   "t1": 88.13004166666668,
+   "v0": 84.57591666666669,
+   "dur": 3.134125,
+   "words": [
+    [
+     "Her",
+     0.01,
+     0.18
+    ],
+    [
+     "tongue!",
+     0.18,
+     0.76
+    ],
+    [
+     "You",
+     0.76,
+     0.86
+    ],
+    [
+     "remembered!",
+     0.86,
+     1.53
+    ],
+    [
+     "Hooray",
+     1.9,
+     2.32
+    ],
+    [
+     "for",
+     2.32,
+     2.49
+    ],
+    [
+     "Gigi!",
+     2.49,
+     3.13
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

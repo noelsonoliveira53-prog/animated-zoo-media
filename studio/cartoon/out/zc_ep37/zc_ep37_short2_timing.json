@@ -1,0 +1,1852 @@
+{
+ "id": "zc_ep37_short2",
+ "total": 89.28945833333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.3,
+  "shots": 15,
+  "visual_changes": 112,
+  "mean_gap": 0.8,
+  "longest_gap": 3.43,
+  "longest_gap_at": 30.4,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 13.1,
+  "first_words_at": 0.42,
+  "shot_mean": 5.95,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "172/172",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 22.9,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (pink) hook: how many bones"
+  ],
+  [
+   0.77,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.0,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.0,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.0,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.0,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.0,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.0,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.0,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   4.06,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new place",
+   "the sunny savanna secret 2: bones"
+  ],
+  [
+   5.05,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   7.51,
+   "word",
+   "HOW MANY?"
+  ],
+  [
+   7.74,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   10.0,
+   "new place",
+   "the picture board (pink) question 2a"
+  ],
+  [
+   10.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   10.31,
+   "sign",
+   "LOTS"
+  ],
+  [
+   10.66,
+   "sign",
+   "SEVEN"
+  ],
+  [
+   14.04,
+   "thinking dot",
+   "1"
+  ],
+  [
+   14.71,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.39,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.87,
+   "answer",
+   "SEVEN"
+  ],
+  [
+   17.19,
+   "new shot",
+   "the picture board (pink) count seven bones"
+  ],
+  [
+   19.52,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.52,
+   "word",
+   "1"
+  ],
+  [
+   19.75,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.75,
+   "word",
+   "2"
+  ],
+  [
+   20.03,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.03,
+   "word",
+   "3"
+  ],
+  [
+   20.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.31,
+   "word",
+   "4"
+  ],
+  [
+   20.67,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.67,
+   "word",
+   "5"
+  ],
+  [
+   21.08,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.08,
+   "word",
+   "6"
+  ],
+  [
+   21.48,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.48,
+   "word",
+   "7"
+  ],
+  [
+   22.5,
+   "new shot",
+   "the picture board (pink) the same as yours"
+  ],
+  [
+   23.75,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.15,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.15,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.15,
+   "word",
+   "SAME!"
+  ],
+  [
+   27.81,
+   "new place",
+   "the zoo gate touch your neck"
+  ],
+  [
+   28.03,
+   "action",
+   "milo hops"
+  ],
+  [
+   30.4,
+   "action",
+   "Milo nods"
+  ],
+  [
+   30.4,
+   "word",
+   "7!"
+  ],
+  [
+   33.83,
+   "action",
+   "milo hops"
+  ],
+  [
+   35.31,
+   "new place",
+   "the picture board (pink) question 2b"
+  ],
+  [
+   38.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.05,
+   "sign",
+   "GIRAFFE"
+  ],
+  [
+   38.4,
+   "sign",
+   "MINE"
+  ],
+  [
+   38.98,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   40.13,
+   "thinking dot",
+   "1"
+  ],
+  [
+   40.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   41.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   41.96,
+   "answer",
+   "GIRAFFE"
+  ],
+  [
+   43.12,
+   "new shot",
+   "the picture board (pink) long bones, long neck"
+  ],
+  [
+   45.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   45.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   45.31,
+   "word",
+   "LONG!"
+  ],
+  [
+   45.71,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   46.98,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   48.44,
+   "new place",
+   "the zoo at sunset count on your fingers"
+  ],
+  [
+   51.23,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.57,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.37,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.37,
+   "word",
+   "7!"
+  ],
+  [
+   55.94,
+   "new place",
+   "the sunny savanna short neck, long neck"
+  ],
+  [
+   55.99,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   55.99,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   57.01,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   57.01,
+   "word",
+   "SHORT!"
+  ],
+  [
+   58.87,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   58.87,
+   "word",
+   "LONG!"
+  ],
+  [
+   60.62,
+   "new shot",
+   "the sunny savanna question 2x: bend"
+  ],
+  [
+   61.72,
+   "action",
+   "gigi moves her long neck"
+  ],
+  [
+   63.21,
+   "sign",
+   "YES"
+  ],
+  [
+   63.56,
+   "sign",
+   "NO"
+  ],
+  [
+   64.73,
+   "thinking dot",
+   "1"
+  ],
+  [
+   65.41,
+   "thinking dot",
+   "2"
+  ],
+  [
+   66.08,
+   "thinking dot",
+   "3"
+  ],
+  [
+   66.57,
+   "answer",
+   "YES"
+  ],
+  [
+   67.81,
+   "new shot",
+   "the sunny savanna bend down and up"
+  ],
+  [
+   67.86,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   68.88,
+   "action",
+   "Gigi bends her neck down"
+  ],
+  [
+   70.51,
+   "action",
+   "and up"
+  ],
+  [
+   71.27,
+   "action",
+   "gigi nods"
+  ],
+  [
+   71.27,
+   "word",
+   "HELLO!"
+  ],
+  [
+   72.5,
+   "new shot",
+   "the sunny savanna say it: seven bones"
+  ],
+  [
+   72.55,
+   "action",
+   "gigi looks happy"
+  ],
+  [
+   72.81,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.02,
+   "action",
+   "gigi nods"
+  ],
+  [
+   76.25,
+   "new place",
+   "the picture board question 2c"
+  ],
+  [
+   77.44,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   79.7,
+   "sign",
+   "SEVEN"
+  ],
+  [
+   80.05,
+   "sign",
+   "100"
+  ],
+  [
+   81.98,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.65,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.32,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.81,
+   "answer",
+   "SEVEN"
+  ],
+  [
+   85.0,
+   "new shot",
+   "the picture board super 2"
+  ],
+  [
+   85.25,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   85.98,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   85.98,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_pink",
+   "say": "How many bones are in a giraffe's long, long neck? Can you guess?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.195583333333333,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.13
+    ],
+    [
+     "many",
+     0.13,
+     0.35
+    ],
+    [
+     "bones",
+     0.35,
+     0.88
+    ],
+    [
+     "are",
+     0.88,
+     0.98
+    ],
+    [
+     "in",
+     0.98,
+     1.07
+    ],
+    [
+     "a",
+     1.07,
+     1.12
+    ],
+    [
+     "giraffe's",
+     1.12,
+     1.82
+    ],
+    [
+     "long,",
+     1.82,
+     2.26
+    ],
+    [
+     "long",
+     2.26,
+     2.58
+    ],
+    [
+     "neck?",
+     2.58,
+     2.97
+    ],
+    [
+     "Can",
+     3.34,
+     3.53
+    ],
+    [
+     "you",
+     3.53,
+     3.64
+    ],
+    [
+     "guess?",
+     3.64,
+     4.19
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how many bones",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the second secret. How many bones are in Gigi's long neck?",
+   "t0": 5.0,
+   "t1": 10.0,
+   "v0": 5.155583333333333,
+   "dur": 4.609291666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.39
+    ],
+    [
+     "is",
+     0.39,
+     0.58
+    ],
+    [
+     "the",
+     0.58,
+     0.66
+    ],
+    [
+     "second",
+     0.66,
+     1.17
+    ],
+    [
+     "secret.",
+     1.17,
+     1.8
+    ],
+    [
+     "How",
+     2.19,
+     2.35
+    ],
+    [
+     "many",
+     2.35,
+     2.58
+    ],
+    [
+     "bones",
+     2.58,
+     3.14
+    ],
+    [
+     "are",
+     3.14,
+     3.26
+    ],
+    [
+     "in",
+     3.26,
+     3.39
+    ],
+    [
+     "Gigi's",
+     3.39,
+     3.87
+    ],
+    [
+     "long",
+     3.87,
+     4.2
+    ],
+    [
+     "neck?",
+     4.2,
+     4.609
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2: bones",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Lots and lots, or just seven? What do you think?",
+   "t0": 10.0,
+   "t1": 17.1875,
+   "v0": 10.304875,
+   "dur": 3.2489166666666667,
+   "words": [
+    [
+     "Lots",
+     0.01,
+     0.51
+    ],
+    [
+     "and",
+     0.51,
+     0.61
+    ],
+    [
+     "lots,",
+     0.61,
+     1.18
+    ],
+    [
+     "or",
+     1.18,
+     1.3
+    ],
+    [
+     "just",
+     1.3,
+     1.51
+    ],
+    [
+     "seven?",
+     1.51,
+     2.09
+    ],
+    [
+     "What",
+     2.45,
+     2.57
+    ],
+    [
+     "do",
+     2.57,
+     2.63
+    ],
+    [
+     "you",
+     2.63,
+     2.77
+    ],
+    [
+     "think?",
+     2.77,
+     3.249
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Just seven! Let's count them. One, two, three, four, five, six, seven!",
+   "t0": 17.1875,
+   "t1": 22.5,
+   "v0": 17.293791666666667,
+   "dur": 4.802666666666667,
+   "words": [
+    [
+     "Just",
+     0.02,
+     0.32
+    ],
+    [
+     "seven!",
+     0.32,
+     0.88
+    ],
+    [
+     "Let's",
+     0.88,
+     1.1
+    ],
+    [
+     "count",
+     1.1,
+     1.45
+    ],
+    [
+     "them.",
+     1.45,
+     1.74
+    ],
+    [
+     "One,",
+     2.23,
+     2.46
+    ],
+    [
+     "two,",
+     2.46,
+     2.74
+    ],
+    [
+     "three,",
+     2.74,
+     3.02
+    ],
+    [
+     "four,",
+     3.02,
+     3.38
+    ],
+    [
+     "five,",
+     3.38,
+     3.79
+    ],
+    [
+     "six,",
+     3.79,
+     4.19
+    ],
+    [
+     "seven!",
+     4.19,
+     4.8
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count seven bones",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And guess what? Your neck has seven bones too! The same as a giraffe!",
+   "t0": 22.5,
+   "t1": 27.8125,
+   "v0": 22.636458333333337,
+   "dur": 4.849208333333333,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.19
+    ],
+    [
+     "guess",
+     0.19,
+     0.47
+    ],
+    [
+     "what?",
+     0.47,
+     0.88
+    ],
+    [
+     "Your",
+     1.11,
+     1.28
+    ],
+    [
+     "neck",
+     1.28,
+     1.62
+    ],
+    [
+     "has",
+     1.62,
+     1.77
+    ],
+    [
+     "seven",
+     1.77,
+     2.23
+    ],
+    [
+     "bones",
+     2.23,
+     2.7
+    ],
+    [
+     "too!",
+     2.7,
+     3.15
+    ],
+    [
+     "The",
+     3.42,
+     3.51
+    ],
+    [
+     "same",
+     3.51,
+     3.92
+    ],
+    [
+     "as",
+     3.92,
+     4.05
+    ],
+    [
+     "a",
+     4.05,
+     4.09
+    ],
+    [
+     "giraffe!",
+     4.09,
+     4.849
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the same as yours",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Touch your neck, gently, like this. Seven little bones are in there!",
+   "t0": 27.8125,
+   "t1": 35.3125,
+   "v0": 28.025666666666673,
+   "dur": 4.283541666666666,
+   "words": [
+    [
+     "Touch",
+     0.0,
+     0.25
+    ],
+    [
+     "your",
+     0.25,
+     0.35
+    ],
+    [
+     "neck,",
+     0.35,
+     0.73
+    ],
+    [
+     "gently,",
+     0.73,
+     1.31
+    ],
+    [
+     "like",
+     1.31,
+     1.54
+    ],
+    [
+     "this.",
+     1.54,
+     1.93
+    ],
+    [
+     "Seven",
+     2.37,
+     2.77
+    ],
+    [
+     "little",
+     2.77,
+     2.99
+    ],
+    [
+     "bones",
+     2.99,
+     3.52
+    ],
+    [
+     "are",
+     3.52,
+     3.65
+    ],
+    [
+     "in",
+     3.65,
+     3.9
+    ],
+    [
+     "there!",
+     3.9,
+     4.28
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "touch your neck",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Hmm. Whose neck bones are longer? The giraffe's, or yours?",
+   "t0": 35.3125,
+   "t1": 43.125,
+   "v0": 35.649208333333334,
+   "dur": 3.9895833333333335,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.39
+    ],
+    [
+     "Whose",
+     0.39,
+     0.66
+    ],
+    [
+     "neck",
+     0.66,
+     0.88
+    ],
+    [
+     "bones",
+     0.88,
+     1.28
+    ],
+    [
+     "are",
+     1.28,
+     1.35
+    ],
+    [
+     "longer?",
+     1.35,
+     1.94
+    ],
+    [
+     "The",
+     2.32,
+     2.4
+    ],
+    [
+     "giraffe's,",
+     2.4,
+     3.18
+    ],
+    [
+     "or",
+     3.18,
+     3.33
+    ],
+    [
+     "yours?",
+     3.33,
+     3.99
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "The giraffe's! Each bone is long, long, long. That makes a long neck!",
+   "t0": 43.125,
+   "t1": 48.4375,
+   "v0": 43.37879166666667,
+   "dur": 4.670333333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "giraffe's!",
+     0.1,
+     0.95
+    ],
+    [
+     "Each",
+     1.2,
+     1.46
+    ],
+    [
+     "bone",
+     1.46,
+     1.76
+    ],
+    [
+     "is",
+     1.76,
+     1.93
+    ],
+    [
+     "long,",
+     1.93,
+     2.33
+    ],
+    [
+     "long,",
+     2.33,
+     2.66
+    ],
+    [
+     "long.",
+     2.66,
+     3.04
+    ],
+    [
+     "That",
+     3.39,
+     3.6
+    ],
+    [
+     "makes",
+     3.6,
+     3.84
+    ],
+    [
+     "a",
+     3.84,
+     3.87
+    ],
+    [
+     "long",
+     3.87,
+     4.26
+    ],
+    [
+     "neck!",
+     4.26,
+     4.67
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "long bones, long neck",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Let's count to seven, with your fingers! One, two, three, four, five, six, seven!",
+   "t0": 48.4375,
+   "t1": 55.9375,
+   "v0": 48.589125,
+   "dur": 5.415375,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.28
+    ],
+    [
+     "count",
+     0.28,
+     0.54
+    ],
+    [
+     "to",
+     0.54,
+     0.6
+    ],
+    [
+     "seven,",
+     0.6,
+     1.17
+    ],
+    [
+     "with",
+     1.17,
+     1.34
+    ],
+    [
+     "your",
+     1.34,
+     1.45
+    ],
+    [
+     "fingers!",
+     1.45,
+     2.15
+    ],
+    [
+     "One,",
+     2.64,
+     2.99
+    ],
+    [
+     "two,",
+     2.99,
+     3.32
+    ],
+    [
+     "three,",
+     3.32,
+     3.6
+    ],
+    [
+     "four,",
+     3.6,
+     3.98
+    ],
+    [
+     "five,",
+     3.98,
+     4.42
+    ],
+    [
+     "six,",
+     4.42,
+     4.78
+    ],
+    [
+     "seven!",
+     4.78,
+     5.41
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count on your fingers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Tumble's neck is short. Gigi's neck is long, long, long!",
+   "t0": 55.9375,
+   "t1": 60.625,
+   "v0": 56.1445,
+   "dur": 4.0674166666666665,
+   "words": [
+    [
+     "Tumble's",
+     0.0,
+     0.48
+    ],
+    [
+     "neck",
+     0.48,
+     0.76
+    ],
+    [
+     "is",
+     0.76,
+     0.87
+    ],
+    [
+     "short.",
+     0.87,
+     1.49
+    ],
+    [
+     "Gigi's",
+     1.86,
+     2.28
+    ],
+    [
+     "neck",
+     2.28,
+     2.57
+    ],
+    [
+     "is",
+     2.57,
+     2.73
+    ],
+    [
+     "long,",
+     2.73,
+     3.2
+    ],
+    [
+     "long,",
+     3.2,
+     3.6
+    ],
+    [
+     "long!",
+     3.6,
+     4.067
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "short neck, long neck",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Can Gigi bend her long neck? Yes, or no?",
+   "t0": 60.625,
+   "t1": 67.8125,
+   "v0": 60.751916666666666,
+   "dur": 3.493916666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.44
+    ],
+    [
+     "Can",
+     0.44,
+     0.66
+    ],
+    [
+     "Gigi",
+     0.66,
+     0.97
+    ],
+    [
+     "bend",
+     0.97,
+     1.26
+    ],
+    [
+     "her",
+     1.26,
+     1.36
+    ],
+    [
+     "long",
+     1.36,
+     1.71
+    ],
+    [
+     "neck?",
+     1.71,
+     2.11
+    ],
+    [
+     "Yes,",
+     2.46,
+     2.91
+    ],
+    [
+     "or",
+     2.91,
+     3.09
+    ],
+    [
+     "no?",
+     3.09,
+     3.49
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2x: bend",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Gigi bends her long neck down, and up. Hello, Gigi!",
+   "t0": 67.8125,
+   "t1": 72.5,
+   "v0": 67.98583333333335,
+   "dur": 4.272125,
+   "words": [
+    [
+     "Yes!",
+     0.02,
+     0.56
+    ],
+    [
+     "Gigi",
+     0.56,
+     0.89
+    ],
+    [
+     "bends",
+     0.89,
+     1.22
+    ],
+    [
+     "her",
+     1.22,
+     1.32
+    ],
+    [
+     "long",
+     1.32,
+     1.7
+    ],
+    [
+     "neck",
+     1.7,
+     1.98
+    ],
+    [
+     "down,",
+     1.98,
+     2.37
+    ],
+    [
+     "and",
+     2.37,
+     2.52
+    ],
+    [
+     "up.",
+     2.52,
+     2.84
+    ],
+    [
+     "Hello,",
+     3.28,
+     3.73
+    ],
+    [
+     "Gigi!",
+     3.73,
+     4.27
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "bend down and up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Say it with me. Seven bones, just like me!",
+   "t0": 72.5,
+   "t1": 76.25,
+   "v0": 72.79795833333336,
+   "dur": 3.0335,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.9
+    ],
+    [
+     "Seven",
+     1.22,
+     1.68
+    ],
+    [
+     "bones,",
+     1.68,
+     2.25
+    ],
+    [
+     "just",
+     2.25,
+     2.46
+    ],
+    [
+     "like",
+     2.46,
+     2.66
+    ],
+    [
+     "me!",
+     2.66,
+     3.03
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: seven bones",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Quick check! How many bones are in a giraffe's neck? Seven, or one hundred?",
+   "t0": 76.25,
+   "t1": 85.0,
+   "v0": 76.37145833333336,
+   "dur": 5.117583333333333,
+   "words": [
+    [
+     "Quick",
+     0.01,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.67
+    ],
+    [
+     "How",
+     0.67,
+     0.84
+    ],
+    [
+     "many",
+     0.84,
+     1.07
+    ],
+    [
+     "bones",
+     1.07,
+     1.56
+    ],
+    [
+     "are",
+     1.56,
+     1.66
+    ],
+    [
+     "in",
+     1.66,
+     1.75
+    ],
+    [
+     "a",
+     1.75,
+     1.81
+    ],
+    [
+     "giraffe's",
+     1.81,
+     2.47
+    ],
+    [
+     "neck?",
+     2.47,
+     2.86
+    ],
+    [
+     "Seven,",
+     3.33,
+     4.04
+    ],
+    [
+     "or",
+     4.15,
+     4.33
+    ],
+    [
+     "one",
+     4.33,
+     4.56
+    ],
+    [
+     "hundred?",
+     4.56,
+     5.118
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Seven! Super, friends! You counted them all!",
+   "t0": 85.0,
+   "t1": 88.88945833333337,
+   "v0": 85.2290416666667,
+   "dur": 3.2404166666666665,
+   "words": [
+    [
+     "Seven!",
+     0.02,
+     0.75
+    ],
+    [
+     "Super,",
+     0.75,
+     1.22
+    ],
+    [
+     "friends!",
+     1.22,
+     1.84
+    ],
+    [
+     "You",
+     2.1,
+     2.22
+    ],
+    [
+     "counted",
+     2.22,
+     2.7
+    ],
+    [
+     "them",
+     2.7,
+     2.86
+    ],
+    [
+     "all!",
+     2.86,
+     3.24
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

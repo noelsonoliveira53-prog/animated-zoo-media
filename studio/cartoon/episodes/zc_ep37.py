@@ -255,15 +255,15 @@ SHOTS = [
       words=[("w:Hello,", "HELLO!", .72, .26, 1.0, "sun", (.66, .3), .9)]),
     S("savanna", W(VH, 1.06), "Say it with me. Seven bones, just like me!", part=2, q=True, tag="say it: seven bones", pcam=W(VHP, 1.04), cam2=W(VH, .98), pcam2=W(VHP, .98),
       hide=["tumble"], fx=[NOD("w:Seven", "gigi"), ("face", 0.05, "gigi", "happy")], words=[("w:Say", "SAY IT!", .3, .62, 1.1, "sun", (.5, .3), .9)]),
-    S("paper", Q20(BRD), "Quick check! How many bones are in a giraffe's neck? Seven, or one hundred?", part=2, q=True, tag="question 2c", pause=3.2, pcam=BRDP, cam2=W(Q20(BRD), 1.15), pcam2=W(BRDP, 1.1),
+    S("paper", Q20(BRD), "Quick check! How many bones are in a giraffe's neck? Seven, or one hundred?", part=2, q=True, tag="question 2c", pause=3.2, pcam=(960, 820, 1600), cam2=W(Q20(BRD), 1.15), pcam2=W(BRDP, 1.12),
       props=[prop("nb", A.neckbones, *NB, p=NBP)], fx=[PULSE("w:bones", "#{p}nb", 1.04), ("signs", "w:Seven,", ["SEVEN", "100"], 0, "wait:2.0")]),
-    S("paper", BRD, "Seven! Super, friends! You counted them all!", part=2, tag="super 2", pcam=BRDP, cam2=W(BRD, .96), pcam2=W(BRDP, .97),
+    S("paper", BRD, "Seven! Super, friends! You counted them all!", part=2, tag="super 2", pcam=BRDP, cam2=W(BRD, .96), pcam2=(960, 820, 1600),      # 9:16: a clear push-in (zc_ep37 Short 2 render 1 lost pace_check: 11.2 s on one cream board)
       props=[prop("nb", A.neckbones, *NB, p=NBP)], fx=[PULSE("w:Seven!", "#{p}nb", 1.06), PULSE("w:Super,", "#{p}nb-b6", 1.3)],
-      words=[("w:Super,", "SUPER!", .75, .55, 1.2, "sun", (.3, .4), .9)]),
+      words=[("w:Super,", "SUPER!", .75, .55, 1.2, "sun", (.3, .45), .9)]),
     # ---------------------------------------------------------------- PART 3: the tongue and seeing far
-    S("savanna", VH, "Here is the third secret. Look what comes out of Gigi's mouth. A long, long tongue!", part=3, q=True, tag="secret 3: the tongue", pcam=VHP, cam2=W(VH, .9), pcam2=W(VHP, .92),
+    S("savanna", VH, "Here is the third secret. Look what comes out of Gigi's mouth. A long, long tongue!", part=3, q=True, tag="secret 3: the tongue", pcam=VHP, cam2=W(VH, .9), pcam2=W(VHP, .8),      # 9:16: a clear push-in (Short 3 render 1 lost pace_check: 10.2 s)
       hide=["tumble"], props=[LEAVES_V(), TONGUE_V()], fx=[("show", "w:tongue!", "tv"), MUNCH("w:mouth.", n=3), SHAKE("w:tongue!", "#{p}lw", 5)],
-      words=[("w:tongue!", "TONGUE!", .3, .62, 1.0, "sun", (.5, .3), .85)]),
+      words=[("w:tongue!", "TONGUE!", .3, .62, 1.0, "sun", (.7, .6), .6)]),
     S("savanna", Q20(VH), "Hmm. What color is her tongue? Pink, or dark blue?", part=3, q=True, tag="question 3a", pause=3.2, pcam=VHP, cam2=W(Q20(VH), 1.15), pcam2=W(VHP, 1.1),
       hide=["tumble"], props=[LEAVES_V(), TONGUE_V(hid=False)], fx=[SHAKE(0.2, "#{p}lw", 8), ("signs", "w:Pink,", ["PINK", "DARK BLUE"], 1, "wait:2.0")]),
     S("savanna", W(VH, .92), "Dark blue and purple! She grabs the leaves with it, and pulls them off. Munch!", part=3, tag="grab and pull the leaves", pcam=W(VHP, .94), cam2=W(VH, .86), pcam2=W(VHP, .9),
@@ -362,7 +362,7 @@ SHORTS = [
 THUMBS = {
     "zc_ep37": {"place": "acacia", "cam": (1180, 540, 1300), "props": [(A21.leaves, 820, 352, .6)],
                 "actors": [("giraffe", GX, GND, GS, True, ""), ("milo", 700, 560, .6, False, "")], "words": [("SO TALL!", 500, 760, 200, "sun")]},
-    "zc_ep37_short1": {"place": "acacia", "cam": (1250, 560, 1300), "props": [(A21.leaves, 820, 352, .6)], "actors": [("giraffe", GX, GND, GS, True, "")],
+    "zc_ep37_short1": {"place": "acacia", "cam": (1300, 580, 1400), "props": [(A21.leaves, 820, 352, .6)], "actors": [("giraffe", GX, GND, GS, True, "")],
                        "words": [("WAY UP!", 540, 1640, 190, "sun")]},
     "zc_ep37_short2": {"place": "paper_pink", "cam": (960, 860, 1500), "props": [(A.neckbones, *NBP)], "words": [("SEVEN!", 540, 1640, 190, "sun")]},
     "zc_ep37_short3": {"place": "savanna", "cam": (_VM[0] + 60, _VM[1] + 120, 1100), "props": [(lambda q: f'<g id="{q}"><g transform="scale(-1 1)">{A21.leaves(q + "-in")}</g></g>', 1500, 355, .6), (A.tongue_r, _VM[0] + 4, _VM[1] - 2, 1.0)],

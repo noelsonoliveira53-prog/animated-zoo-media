@@ -6256,12 +6256,44 @@
   "date": "2026-12-15",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Rolling in the Mud on the Farm?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 9 2026 about 3:20 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfWEbEpQZ4Hn3StD9nt): Farm week, Clover the lamb and a pig in the mud. In production."
+  "note": "Claimed Dec 9 2026 about 3:20 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfWEbEpQZ4Hn3StD9nt): Farm week, Clover the lamb and a pig in the mud. Built and checked the same day (run note docs/cartoon/runs/za_ep45.md): plan check, listen.py --episode, stills of every shot (3 rounds: end, start and middle of every shot), 4K render (1 of 1), pace 0 over 8 s, watermark and corner sheets, bookends, frames of the render and of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes.",
+  "description": "Who is rolling in the mud on the farm? It is a hot, hot day, and happy splashing comes from behind the red barn. Clover the lamb wants to know who is having so much fun. Is it the ducks on the pond? Rain in a puddle? The garden hose? And the fence is far too tall to see over... Then Clover has her very own idea. A gentle farm adventure for ages 2-6 about finding another way, with questions to answer, moves to copy and a little tune.\nKids see that pigs roll in mud to keep cool on a hot day, that a pig cannot sweat much to cool down, and that mud covers a pig's skin and keeps the sun off, like sunscreen.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nUniversity of Missouri Extension (Pigs can't sweat to cool off; Sweating like a pig?); RSPCA Australia Knowledgebase (Why is wallowing important for pig welfare?); Wonderopolis (Why do pigs like mud?); Live Science (Do pigs sweat?); Farm Sanctuary (No, Pigs Aren't Dirty); NADIS (Sunburn and Heatstroke).\n\n#TheAnimatedZoo #Pig #FarmAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "pig for kids",
+   "pig cartoon",
+   "why do pigs roll in mud",
+   "pigs in mud",
+   "farm animals for kids",
+   "farm story for kids",
+   "lamb for kids",
+   "lamb cartoon",
+   "ducks for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep45.jpg",
+  "thumb_text": "SPLOOSH!",
+  "seconds": 374.1,
+  "hashtags_topic": [
+   "#Pig",
+   "#FarmAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Pig",
+   "#FarmAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

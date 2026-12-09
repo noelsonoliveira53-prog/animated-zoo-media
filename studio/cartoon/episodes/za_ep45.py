@@ -371,8 +371,8 @@ for _s in SHOTS:
 
 # thumbnail (thumb.py): the promise's answer picture: one happy muddy pig rolling in the brown mud; 1 word, none of the title's words, no watermark
 THUMBS = {
-    "za_ep45": {"place": "wallow", "cam": (1290, 760, 1150),
+    "za_ep45": {"place": "wallow", "cam": (1290, 700, 1250),
                 "actors": [],
                 "props": [(A.pig_roll, 1290, 930, 1.15)],
-                "words": [("SPLOOSH!", 1290, 520, 150, "sun", -4)]},
+                "words": [("SPLOOSH!", 960, 170, 190, "sun", -4)]},
 }

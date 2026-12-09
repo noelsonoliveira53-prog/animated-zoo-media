@@ -155,7 +155,7 @@ TH = (1110, 200, 800); THP = (1140, 250, 960)                                   
 WV_ = (900, 330, 2300)
 TAQ = (1150, 190, 1420); TTQ = (1010, 220, 1450); THQ = (1140, 180, 1050)          # 9:16 for questions: the head below the answer signs                                                           # 9:16: Mango and Tiko on the branch
 BRD = (960, 600, 1800); BRDP = (960, 640, 1900)                                  # a picture board
-JM = C("jungle", "mango", "body", 1100, 0, -60); JMP = WV("jungle", ["mango"], floor=.72, top=.42, pad=.12)   # Mango on the jungle floor
+JM = C("jungle", "mango", "body", 1100, 0, -60); JMP = WV("jungle", ["mango"], floor=.64, top=.36, pad=.12)   # Mango on the jungle floor
 
 
 SHOTS = [
@@ -170,7 +170,7 @@ SHOTS = [
       words=[("w:why!", "WHY?", .8, .2, 1.0, "sun", (.5, .33), .9)], **MILO("zoo_eve", 900)),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # IMPROVE Dec 7: both intros enter on a cut
     S("paper_blue", BRD, "Meet Tiko the toucan! His big beak has three big secrets. Let's find them!", q=True, tag="meet Tiko", pcam=BRDP,
-      props=[TC("tb", 1060, 780, 1.8, p=(1080, 1150, 1.5))], fx=[THOP("w:Meet", 2, "tb"), TNOD("w:secrets.", 2, "tb"), TWING("w:find", 3, "tb")],
+      props=[TC("tb", 1060, 780, 1.8, p=(1080, 980, 1.35))], fx=[THOP("w:Meet", 2, "tb"), TNOD("w:secrets.", 2, "tb"), TWING("w:find", 3, "tb")],
       words=[("w:three", "1, 2, 3!", .32, .3, 1.0, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- PART 1: big but light
     S("canopy", TA, "Here is the first secret. Tiko's beak is very, very big. Look how big it is!", part=1, q=True, tag="secret 1: so big", pcam=TAP, cam2=W(TA, .94), pcam2=W(TAP, .96),
@@ -212,9 +212,9 @@ SHOTS = [
       hide=["mango"], props=[TC()], fx=[TNOD("w:big", 2), THOP("w:light!", 2)],
       words=[("w:Say", "SAY IT!", .34, .52, 1.1, "sun", (.3, .64), .9)]),
     S("paper", Q20(BRD), "Quick check! Is a toucan's big beak heavy, or light?", part=1, q=True, tag="question 1c", pause=3.2, pcam=BRDP, cam2=W(Q20(BRD), 1.15), pcam2=W(BRDP, 1.1),
-      props=[TC("tb", 1060, 860, 1.8, p=(1080, 1150, 1.5))], fx=[TNOD(0.3, 3, "tb"), ("signs", "w:heavy,", ["HEAVY", "LIGHT"], 1, "wait:2.0")]),
+      props=[TC("tb", 1060, 860, 1.8, p=(1080, 980, 1.35))], fx=[TNOD(0.3, 3, "tb"), ("signs", "w:heavy,", ["HEAVY", "LIGHT"], 1, "wait:2.0")]),
     S("paper", BRD, "Light! Great job, friends!", part=1, tag="great job 1", pcam=BRDP, cam2=W(BRD, .94), pcam2=W(BRDP, .96),
-      props=[TC("tb", 1060, 860, 1.8, p=(1080, 1150, 1.5))], fx=[THOP("w:Light!", 2, "tb"), TWING("w:Great", 3, "tb")],
+      props=[TC("tb", 1060, 860, 1.8, p=(1080, 980, 1.35))], fx=[THOP("w:Light!", 2, "tb"), TWING("w:Great", 3, "tb")],
       words=[("w:Great", "GREAT!", .32, .2, 1.0, "sun", (.5, .3), 1.0)]),
     # ---------------------------------------------------------------- PART 2: the long reach
     S("canopy", TT, "Here is the second secret. Tiko eats mostly fruit. Look at those red berries!", part=2, q=True, tag="secret 2: fruit", pcam=TTP, cam2=W(TT, .92), pcam2=W(TTP, .94),
@@ -318,9 +318,10 @@ SHOTS = [
       words=[("w:back!", "BACK!", .36, .24, 1.1, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- RECAP + GOODBYE + LIKE AND SUBSCRIBE
     S("paper", (960, 600, 1900), "A light beak full of air, a long beak to reach the fruit, and a beak that helps him cool down. Now you know why!", part=4, tag="recap",
-      pcam=(960, 700, 2500), cam2=(960, 610, 1980),
-      props=[prop("r1", A.billcut, 520, 560, .5, p=(960, 160, .6)), prop("r2", A.twig, 1130, 760, 1.0, p=(1090, 840, 1.0)), prop("r3", art3.hot_sun, 1500, 520, .8, p=(960, 1260, .7))],
-      fx=[PULSE("w:air,", "#{p}r1", 1.1), PULSE("w:fruit,", "#{p}r2-fr", 1.25), PULSE("w:cool", "#{p}r3", 1.1)],
+      pcam=(960, 700, 2500), cam2=(960, 620, 1700),
+      props=[prop("r1", A.billcut, 520, 560, .5, True, p=(960, 160, .6)), prop("r2", A.twig, 1130, 760, 1.0, True, p=(1090, 840, 1.0)), prop("r3", art3.hot_sun, 1500, 520, .8, True, p=(960, 1260, .7))],
+      fx=[SHOW("w:light", "#{p}r1_w", "the light beak comes in"), PULSE("w:air,", "#{p}r1", 1.1), SHOW("w:long", "#{p}r2_w", "the twig comes in"), PULSE("w:fruit,", "#{p}r2-fr", 1.25),
+          SHOW("w:helps", "#{p}r3_w", "the sun comes in"), PULSE("w:cool", "#{p}r3", 1.1)],      # render 1 lost pace_check here (8.8 s: three small pulses on one board): the pictures come in one by one
       words=[("w:air,", "1", .27, .74, 1.0, "sun", (.18, .2), .9), ("w:fruit,", "2", .52, .74, 1.0, "sun", (.18, .5), .9), ("w:cool", "3", .78, .74, 1.0, "sun", (.18, .78), .9)]),
     S("canopy", WIDE, "Thank you, Tiko and Mango! See you next time in the jungle!", part=4, tag="goodbye friends", pcam=WV_, cam2=W(WIDE, .96),
       props=[TC()], fx=[THOP("w:Tiko", 2), ("arm", "w:Mango!", "mango", "r", -110), ("arm", "w:next", "mango", "r", 0), ("face", 0.02, "mango", "happy"), TWING("w:See", 3)],
@@ -355,9 +356,9 @@ SHORTS = [
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "zc_ep38": {"place": "canopy", "cam": (1000, 240, 1000), "props": [(A.twig, TWX, TWY, 1.0), (A37.toucan, TX, TY, TS)],
-                "actors": [("milo", 470, 420, .5, False, "")], "words": [("SO LIGHT?!", 1300, 860, 190, "sun")]},
+                "words": [("SO LIGHT?!", 560, 960, 190, "sun")]},
     "zc_ep38_short1": {"place": "paper_pink", "cam": (960, 760, 1500), "props": [(A.billcut, 960, 700, 1.0)], "words": [("AIR INSIDE!", 540, 1640, 170, "sun")]},
-    "zc_ep38_short2": {"place": "canopy", "cam": (900, 300, 1000), "props": [(A.twig, TWX, TWY, 1.0), (A37.toucan, TX, TY, TS)], "words": [("SO FAR!", 540, 1640, 190, "sun")]},
-    "zc_ep38_short3": {"place": "canopy", "cam": (1080, 250, 900), "props": [(art3.hot_sun, 1640, 190, .7), (A37.toucan, TX, TY, TS), (art3.heat, *T(-150, -230), .5)],
+    "zc_ep38_short2": {"place": "canopy", "cam": (1010, 260, 1150), "props": [(A.twig, TWX, TWY, 1.0), (A37.toucan, TX, TY, TS)], "words": [("SO FAR!", 540, 1640, 190, "sun")]},
+    "zc_ep38_short3": {"place": "canopy", "cam": (1110, 230, 980), "props": [(art3.hot_sun, 1640, 190, .7), (A37.toucan, TX, TY, TS), (art3.heat, *T(-150, -230), .5)],
                        "words": [("PHEW!", 540, 1640, 190, "sun")]},
 }

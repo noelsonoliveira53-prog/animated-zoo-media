@@ -1,0 +1,1877 @@
+{
+ "id": "zc_ep38_short3",
+ "total": 92.33600000000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875
+ ],
+ "plan": {
+  "length": 92.3,
+  "shots": 15,
+  "visual_changes": 98,
+  "mean_gap": 0.94,
+  "longest_gap": 4.83,
+  "longest_gap_at": 35.7,
+  "over_6s": [],
+  "places": [
+   "canopy",
+   "zoo",
+   "jungle",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 10,
+  "longest_without_question": 14.7,
+  "first_words_at": 0.42,
+  "shot_mean": 6.16,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "190/190",
+  "sync": {
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 89.5,
+   "onset_err_max_ms": 820.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the treetops hook: cool down"
+  ],
+  [
+   1.38,
+   "action",
+   "heat floats up and away"
+  ],
+  [
+   1.38,
+   "action",
+   "heat rises from the beak"
+  ],
+  [
+   2.25,
+   "action",
+   "heat floats up and away"
+  ],
+  [
+   2.25,
+   "action",
+   "heat rises from the beak"
+  ],
+  [
+   3.0,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "action",
+   "heat floats up and away"
+  ],
+  [
+   4.38,
+   "action",
+   "heat rises from the beak"
+  ],
+  [
+   4.8,
+   "action",
+   "Tiko nods his beak"
+  ],
+  [
+   5.62,
+   "new shot",
+   "the treetops secret 3: a hot day"
+  ],
+  [
+   5.72,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   8.02,
+   "word",
+   "HOT!"
+  ],
+  [
+   10.39,
+   "action",
+   "Tiko flaps his wing"
+  ],
+  [
+   11.25,
+   "new shot",
+   "the treetops question 3a: cool down"
+  ],
+  [
+   11.45,
+   "action",
+   "Tiko nods his beak"
+  ],
+  [
+   14.74,
+   "sign",
+   "YES"
+  ],
+  [
+   15.09,
+   "sign",
+   "NO"
+  ],
+  [
+   16.29,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.97,
+   "thinking dot",
+   "2"
+  ],
+  [
+   17.64,
+   "thinking dot",
+   "3"
+  ],
+  [
+   18.13,
+   "answer",
+   "YES"
+  ],
+  [
+   19.38,
+   "new shot",
+   "the treetops the beak lets heat out"
+  ],
+  [
+   19.58,
+   "action",
+   "Tiko nods his beak"
+  ],
+  [
+   21.35,
+   "action",
+   "heat floats up and away"
+  ],
+  [
+   21.35,
+   "action",
+   "heat rises from the beak"
+  ],
+  [
+   21.99,
+   "action",
+   "heat floats up and away"
+  ],
+  [
+   21.99,
+   "action",
+   "heat rises from the beak"
+  ],
+  [
+   23.31,
+   "action",
+   "heat floats up and away"
+  ],
+  [
+   23.31,
+   "action",
+   "heat rises from the beak"
+  ],
+  [
+   23.31,
+   "word",
+   "COOL!"
+  ],
+  [
+   24.38,
+   "new place",
+   "the zoo gate fan yourself"
+  ],
+  [
+   24.74,
+   "action",
+   "milo hops"
+  ],
+  [
+   25.57,
+   "action",
+   "Milo fans himself"
+  ],
+  [
+   26.47,
+   "word",
+   "PHEW!"
+  ],
+  [
+   29.63,
+   "action",
+   "milo hops"
+  ],
+  [
+   31.25,
+   "new place",
+   "the treetops Mango fans herself"
+  ],
+  [
+   31.3,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   31.88,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   32.27,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   32.7,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   33.55,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   33.55,
+   "word",
+   "AHH!"
+  ],
+  [
+   34.37,
+   "action",
+   "Tiko flaps his wing"
+  ],
+  [
+   35.31,
+   "new place",
+   "the picture board (pink) bedtime: beak on his back"
+  ],
+  [
+   35.72,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   35.72,
+   "word",
+   "BEDTIME!"
+  ],
+  [
+   40.55,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   41.25,
+   "new shot",
+   "the picture board (pink) question 3b: where to sleep"
+  ],
+  [
+   43.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   45.01,
+   "sign",
+   "BACK"
+  ],
+  [
+   45.36,
+   "sign",
+   "WATER"
+  ],
+  [
+   46.95,
+   "thinking dot",
+   "1"
+  ],
+  [
+   47.62,
+   "thinking dot",
+   "2"
+  ],
+  [
+   48.3,
+   "thinking dot",
+   "3"
+  ],
+  [
+   48.78,
+   "answer",
+   "BACK"
+  ],
+  [
+   50.0,
+   "new shot",
+   "the picture board (pink) tucked in, tail over"
+  ],
+  [
+   51.78,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   53.39,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   54.87,
+   "action",
+   "sleepy z's"
+  ],
+  [
+   54.87,
+   "word",
+   "NIGHT NIGHT!"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the picture board (pink) count the z's"
+  ],
+  [
+   58.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   58.7,
+   "word",
+   "1"
+  ],
+  [
+   59.03,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   59.03,
+   "word",
+   "2"
+  ],
+  [
+   59.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   59.31,
+   "word",
+   "3"
+  ],
+  [
+   60.31,
+   "new place",
+   "the green jungle Mango is sleepy"
+  ],
+  [
+   60.36,
+   "action",
+   "mango looks sleepy"
+  ],
+  [
+   62.33,
+   "action",
+   "Mango swishes her tail"
+  ],
+  [
+   63.0,
+   "action",
+   "Mango rests her head"
+  ],
+  [
+   65.12,
+   "word",
+   "SHH!"
+  ],
+  [
+   65.62,
+   "new place",
+   "the zoo at sunset lay your head down"
+  ],
+  [
+   65.88,
+   "action",
+   "milo hops"
+  ],
+  [
+   66.49,
+   "action",
+   "Milo lays his head down"
+  ],
+  [
+   68.54,
+   "word",
+   "SHH!"
+  ],
+  [
+   71.45,
+   "action",
+   "milo hops"
+  ],
+  [
+   73.12,
+   "new place",
+   "the treetops say it: cool down"
+  ],
+  [
+   73.49,
+   "action",
+   "Tiko hops"
+  ],
+  [
+   74.88,
+   "action",
+   "Tiko flaps his wing"
+  ],
+  [
+   74.88,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   77.4,
+   "action",
+   "Tiko nods his beak"
+  ],
+  [
+   78.75,
+   "new shot",
+   "the treetops question 3c"
+  ],
+  [
+   78.95,
+   "action",
+   "Tiko nods his beak"
+  ],
+  [
+   82.92,
+   "sign",
+   "BEAK"
+  ],
+  [
+   83.27,
+   "sign",
+   "FEET"
+  ],
+  [
+   84.77,
+   "thinking dot",
+   "1"
+  ],
+  [
+   85.44,
+   "thinking dot",
+   "2"
+  ],
+  [
+   86.11,
+   "thinking dot",
+   "3"
+  ],
+  [
+   86.6,
+   "answer",
+   "BEAK"
+  ],
+  [
+   87.81,
+   "new shot",
+   "the treetops you remembered"
+  ],
+  [
+   88.61,
+   "action",
+   "heat floats up and away"
+  ],
+  [
+   88.61,
+   "action",
+   "heat floats up and away"
+  ],
+  [
+   88.61,
+   "action",
+   "heat rises from the beak"
+  ],
+  [
+   88.61,
+   "action",
+   "heat rises from the beak"
+  ],
+  [
+   89.26,
+   "word",
+   "YES!"
+  ],
+  [
+   90.29,
+   "action",
+   "Tiko flaps his wing"
+  ],
+  [
+   90.29,
+   "action",
+   "Tiko hops"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "canopy",
+   "say": "How does a toucan cool down on a hot, hot day? His big beak can help!",
+   "t0": 0.0,
+   "t1": 5.625,
+   "v0": 0.42,
+   "dur": 4.833,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.19
+    ],
+    [
+     "does",
+     0.19,
+     0.35
+    ],
+    [
+     "a",
+     0.35,
+     0.41
+    ],
+    [
+     "toucan",
+     0.41,
+     0.96
+    ],
+    [
+     "cool",
+     0.96,
+     1.31
+    ],
+    [
+     "down",
+     1.31,
+     1.68
+    ],
+    [
+     "on",
+     1.68,
+     1.79
+    ],
+    [
+     "a",
+     1.79,
+     1.83
+    ],
+    [
+     "hot,",
+     1.83,
+     2.26
+    ],
+    [
+     "hot",
+     2.26,
+     2.58
+    ],
+    [
+     "day?",
+     2.58,
+     2.95
+    ],
+    [
+     "His",
+     3.42,
+     3.66
+    ],
+    [
+     "big",
+     3.66,
+     3.96
+    ],
+    [
+     "beak",
+     3.96,
+     4.23
+    ],
+    [
+     "can",
+     4.23,
+     4.38
+    ],
+    [
+     "help!",
+     4.38,
+     4.83
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: cool down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Here is the third secret. It is a hot, sunny day in the jungle. Phew!",
+   "t0": 5.625,
+   "t1": 11.25,
+   "v0": 5.793,
+   "dur": 5.136166666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "third",
+     0.58,
+     1.04
+    ],
+    [
+     "secret.",
+     1.04,
+     1.67
+    ],
+    [
+     "It",
+     1.98,
+     2.09
+    ],
+    [
+     "is",
+     2.09,
+     2.2
+    ],
+    [
+     "a",
+     2.2,
+     2.23
+    ],
+    [
+     "hot,",
+     2.23,
+     2.68
+    ],
+    [
+     "sunny",
+     2.68,
+     3.04
+    ],
+    [
+     "day",
+     3.04,
+     3.32
+    ],
+    [
+     "in",
+     3.32,
+     3.43
+    ],
+    [
+     "the",
+     3.43,
+     3.51
+    ],
+    [
+     "jungle.",
+     3.51,
+     4.17
+    ],
+    [
+     "Phew!",
+     4.6,
+     5.136
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3: a hot day",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Hmm. Can his big beak help Tiko cool down? Yes, or no?",
+   "t0": 11.25,
+   "t1": 19.375,
+   "v0": 11.469166666666666,
+   "dur": 4.33625,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Can",
+     0.45,
+     0.68
+    ],
+    [
+     "his",
+     0.68,
+     0.85
+    ],
+    [
+     "big",
+     0.85,
+     1.09
+    ],
+    [
+     "beak",
+     1.09,
+     1.37
+    ],
+    [
+     "help",
+     1.37,
+     1.61
+    ],
+    [
+     "Tiko",
+     1.61,
+     2.03
+    ],
+    [
+     "cool",
+     2.03,
+     2.38
+    ],
+    [
+     "down?",
+     2.38,
+     2.85
+    ],
+    [
+     "Yes,",
+     3.27,
+     3.76
+    ],
+    [
+     "or",
+     3.76,
+     3.93
+    ],
+    [
+     "no?",
+     3.93,
+     4.336
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a: cool down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Yes! His big beak lets heat out of his body, so he can cool down.",
+   "t0": 19.375,
+   "t1": 24.375,
+   "v0": 19.545416666666668,
+   "dur": 4.635041666666667,
+   "words": [
+    [
+     "Yes!",
+     0.03,
+     0.63
+    ],
+    [
+     "His",
+     0.76,
+     0.97
+    ],
+    [
+     "big",
+     0.97,
+     1.27
+    ],
+    [
+     "beak",
+     1.27,
+     1.54
+    ],
+    [
+     "lets",
+     1.54,
+     1.8
+    ],
+    [
+     "heat",
+     1.8,
+     2.08
+    ],
+    [
+     "out",
+     2.08,
+     2.19
+    ],
+    [
+     "of",
+     2.19,
+     2.27
+    ],
+    [
+     "his",
+     2.27,
+     2.44
+    ],
+    [
+     "body,",
+     2.44,
+     2.99
+    ],
+    [
+     "so",
+     3.28,
+     3.43
+    ],
+    [
+     "he",
+     3.43,
+     3.57
+    ],
+    [
+     "can",
+     3.57,
+     3.76
+    ],
+    [
+     "cool",
+     3.76,
+     4.14
+    ],
+    [
+     "down.",
+     4.14,
+     4.63
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the beak lets heat out",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Fan yourself, like this. Phew! Nice and cool!",
+   "t0": 24.375,
+   "t1": 31.25,
+   "v0": 24.720458333333337,
+   "dur": 3.384541666666667,
+   "words": [
+    [
+     "Fan",
+     0.02,
+     0.34
+    ],
+    [
+     "yourself,",
+     0.34,
+     0.85
+    ],
+    [
+     "like",
+     0.85,
+     1.06
+    ],
+    [
+     "this.",
+     1.06,
+     1.46
+    ],
+    [
+     "Phew!",
+     1.75,
+     2.27
+    ],
+    [
+     "Nice",
+     2.27,
+     2.73
+    ],
+    [
+     "and",
+     2.73,
+     2.85
+    ],
+    [
+     "cool!",
+     2.85,
+     3.38
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "fan yourself",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Mango fans herself too. Ahh, nice and cool!",
+   "t0": 31.25,
+   "t1": 35.3125,
+   "v0": 31.445000000000007,
+   "dur": 3.423208333333333,
+   "words": [
+    [
+     "Mango",
+     0.0,
+     0.43
+    ],
+    [
+     "fans",
+     0.43,
+     0.82
+    ],
+    [
+     "herself",
+     0.82,
+     1.25
+    ],
+    [
+     "too.",
+     1.25,
+     1.7
+    ],
+    [
+     "Ahh,",
+     2.1,
+     2.35
+    ],
+    [
+     "nice",
+     2.35,
+     2.8
+    ],
+    [
+     "and",
+     2.8,
+     2.92
+    ],
+    [
+     "cool!",
+     2.92,
+     3.42
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango fans herself",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And at bedtime, Tiko turns his head around, and lays his big beak on his back.",
+   "t0": 35.3125,
+   "t1": 41.25,
+   "v0": 35.40820833333334,
+   "dur": 5.637833333333333,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.19
+    ],
+    [
+     "at",
+     0.19,
+     0.31
+    ],
+    [
+     "bedtime,",
+     0.31,
+     1.11
+    ],
+    [
+     "Tiko",
+     1.43,
+     1.87
+    ],
+    [
+     "turns",
+     1.87,
+     2.26
+    ],
+    [
+     "his",
+     2.26,
+     2.41
+    ],
+    [
+     "head",
+     2.41,
+     2.61
+    ],
+    [
+     "around,",
+     2.61,
+     3.23
+    ],
+    [
+     "and",
+     3.52,
+     3.66
+    ],
+    [
+     "lays",
+     3.66,
+     4.01
+    ],
+    [
+     "his",
+     4.01,
+     4.2
+    ],
+    [
+     "big",
+     4.2,
+     4.54
+    ],
+    [
+     "beak",
+     4.54,
+     4.86
+    ],
+    [
+     "on",
+     4.86,
+     4.96
+    ],
+    [
+     "his",
+     4.96,
+     5.14
+    ],
+    [
+     "back.",
+     5.14,
+     5.638
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "bedtime: beak on his back",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Hmm. Where does Tiko put his beak to sleep? On his back, or in the water?",
+   "t0": 41.25,
+   "t1": 50.0,
+   "v0": 41.586041666666674,
+   "dur": 4.875875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Where",
+     0.45,
+     0.64
+    ],
+    [
+     "does",
+     0.64,
+     0.88
+    ],
+    [
+     "Tiko",
+     0.88,
+     1.31
+    ],
+    [
+     "put",
+     1.31,
+     1.49
+    ],
+    [
+     "his",
+     1.49,
+     1.65
+    ],
+    [
+     "beak",
+     1.65,
+     1.93
+    ],
+    [
+     "to",
+     1.93,
+     2.03
+    ],
+    [
+     "sleep?",
+     2.03,
+     2.56
+    ],
+    [
+     "On",
+     3.01,
+     3.16
+    ],
+    [
+     "his",
+     3.16,
+     3.42
+    ],
+    [
+     "back,",
+     3.42,
+     3.89
+    ],
+    [
+     "or",
+     3.89,
+     4.14
+    ],
+    [
+     "in",
+     4.14,
+     4.23
+    ],
+    [
+     "the",
+     4.23,
+     4.31
+    ],
+    [
+     "water?",
+     4.31,
+     4.876
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b: where to sleep",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "On his back, tucked under his wing! Then he flips his tail up over it. Night night!",
+   "t0": 50.0,
+   "t1": 55.9375,
+   "v0": 50.201916666666676,
+   "dur": 5.458833333333334,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.22
+    ],
+    [
+     "his",
+     0.22,
+     0.36
+    ],
+    [
+     "back,",
+     0.36,
+     0.8
+    ],
+    [
+     "tucked",
+     0.8,
+     1.22
+    ],
+    [
+     "under",
+     1.22,
+     1.41
+    ],
+    [
+     "his",
+     1.41,
+     1.58
+    ],
+    [
+     "wing!",
+     1.58,
+     2.0
+    ],
+    [
+     "Then",
+     2.37,
+     2.57
+    ],
+    [
+     "he",
+     2.57,
+     2.72
+    ],
+    [
+     "flips",
+     2.72,
+     3.04
+    ],
+    [
+     "his",
+     3.04,
+     3.19
+    ],
+    [
+     "tail",
+     3.19,
+     3.6
+    ],
+    [
+     "up",
+     3.6,
+     3.77
+    ],
+    [
+     "over",
+     3.77,
+     4.1
+    ],
+    [
+     "it.",
+     4.1,
+     4.37
+    ],
+    [
+     "Night",
+     4.67,
+     5.0
+    ],
+    [
+     "night!",
+     5.0,
+     5.459
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "tucked in, tail over",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Let's count Tiko's sleepy z's. One, two, three!",
+   "t0": 55.9375,
+   "t1": 60.3125,
+   "v0": 56.200750000000006,
+   "dur": 3.648375,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.35
+    ],
+    [
+     "count",
+     0.35,
+     0.66
+    ],
+    [
+     "Tiko's",
+     0.66,
+     1.15
+    ],
+    [
+     "sleepy",
+     1.15,
+     1.59
+    ],
+    [
+     "z's.",
+     1.59,
+     2.15
+    ],
+    [
+     "One,",
+     2.5,
+     2.83
+    ],
+    [
+     "two,",
+     2.83,
+     3.11
+    ],
+    [
+     "three!",
+     3.11,
+     3.648
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the z's",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "jungle",
+   "say": "Mango is sleepy too. She yawns, and rests her head. Shh!",
+   "t0": 60.3125,
+   "t1": 65.625,
+   "v0": 60.38912500000001,
+   "dur": 4.92825,
+   "words": [
+    [
+     "Mango",
+     0.0,
+     0.46
+    ],
+    [
+     "is",
+     0.46,
+     0.57
+    ],
+    [
+     "sleepy",
+     0.57,
+     1.03
+    ],
+    [
+     "too.",
+     1.03,
+     1.53
+    ],
+    [
+     "She",
+     1.75,
+     1.94
+    ],
+    [
+     "yawns,",
+     1.94,
+     2.48
+    ],
+    [
+     "and",
+     2.48,
+     2.61
+    ],
+    [
+     "rests",
+     2.61,
+     2.96
+    ],
+    [
+     "her",
+     2.96,
+     3.05
+    ],
+    [
+     "head.",
+     3.05,
+     3.43
+    ],
+    [
+     "Shh!",
+     4.73,
+     4.928
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango is sleepy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Lay your head down, like Tiko. Shh. Night night!",
+   "t0": 65.625,
+   "t1": 73.125,
+   "v0": 65.85737500000002,
+   "dur": 4.070708333333333,
+   "words": [
+    [
+     "Lay",
+     0.02,
+     0.29
+    ],
+    [
+     "your",
+     0.29,
+     0.4
+    ],
+    [
+     "head",
+     0.4,
+     0.63
+    ],
+    [
+     "down,",
+     0.63,
+     1.03
+    ],
+    [
+     "like",
+     1.03,
+     1.26
+    ],
+    [
+     "Tiko.",
+     1.26,
+     1.85
+    ],
+    [
+     "Shh.",
+     2.68,
+     2.83
+    ],
+    [
+     "Night",
+     2.83,
+     3.32
+    ],
+    [
+     "night!",
+     3.32,
+     4.07
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "lay your head down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Good morning, Tiko! Say it with me. A big beak helps me cool down!",
+   "t0": 73.125,
+   "t1": 78.75,
+   "v0": 73.26808333333335,
+   "dur": 5.002625,
+   "words": [
+    [
+     "Good",
+     0.02,
+     0.22
+    ],
+    [
+     "morning,",
+     0.22,
+     0.78
+    ],
+    [
+     "Tiko!",
+     0.78,
+     1.39
+    ],
+    [
+     "Say",
+     1.61,
+     1.89
+    ],
+    [
+     "it",
+     1.89,
+     1.99
+    ],
+    [
+     "with",
+     1.99,
+     2.15
+    ],
+    [
+     "me.",
+     2.15,
+     2.49
+    ],
+    [
+     "A",
+     2.93,
+     3.0
+    ],
+    [
+     "big",
+     3.0,
+     3.35
+    ],
+    [
+     "beak",
+     3.35,
+     3.68
+    ],
+    [
+     "helps",
+     3.68,
+     4.01
+    ],
+    [
+     "me",
+     4.01,
+     4.13
+    ],
+    [
+     "cool",
+     4.13,
+     4.48
+    ],
+    [
+     "down!",
+     4.48,
+     5.0
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: cool down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Quick check! What helps Tiko cool down on a hot day? His big beak, or his feet?",
+   "t0": 78.75,
+   "t1": 87.8125,
+   "v0": 78.81070833333335,
+   "dur": 5.470458333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.29
+    ],
+    [
+     "check!",
+     0.29,
+     0.74
+    ],
+    [
+     "What",
+     0.74,
+     0.96
+    ],
+    [
+     "helps",
+     0.96,
+     1.23
+    ],
+    [
+     "Tiko",
+     1.23,
+     1.68
+    ],
+    [
+     "cool",
+     1.68,
+     2.03
+    ],
+    [
+     "down",
+     2.03,
+     2.31
+    ],
+    [
+     "on",
+     2.31,
+     2.41
+    ],
+    [
+     "a",
+     2.41,
+     2.45
+    ],
+    [
+     "hot",
+     2.45,
+     2.73
+    ],
+    [
+     "day?",
+     2.73,
+     3.1
+    ],
+    [
+     "His",
+     3.58,
+     3.81
+    ],
+    [
+     "big",
+     3.81,
+     4.11
+    ],
+    [
+     "beak,",
+     4.11,
+     4.53
+    ],
+    [
+     "or",
+     4.53,
+     4.75
+    ],
+    [
+     "his",
+     4.75,
+     5.01
+    ],
+    [
+     "feet?",
+     5.01,
+     5.47
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "His big beak! You remembered! Hooray for Tiko!",
+   "t0": 87.8125,
+   "t1": 91.93600000000002,
+   "v0": 88.02116666666669,
+   "dur": 3.4948333333333332,
+   "words": [
+    [
+     "His",
+     0.01,
+     0.25
+    ],
+    [
+     "big",
+     0.25,
+     0.59
+    ],
+    [
+     "beak!",
+     0.59,
+     1.08
+    ],
+    [
+     "You",
+     1.08,
+     1.24
+    ],
+    [
+     "remembered!",
+     1.24,
+     1.92
+    ],
+    [
+     "Hooray",
+     2.27,
+     2.68
+    ],
+    [
+     "for",
+     2.68,
+     2.85
+    ],
+    [
+     "Tiko!",
+     2.85,
+     3.49
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

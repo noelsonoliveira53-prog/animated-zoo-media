@@ -1,8 +1,8 @@
 # gc_ep16 "How Do Plants Drink Water? Gizmo Explains" (Gizmo daily run, Dec 8 9:40 PM to Dec 9 ET, session_014CFVfZKH774sKQbcgS3ZFg)
 
 ## Result in one line
-A new 2D explainer on how plants drink water (Gizmo's main intro at both ends) and its three Shorts were built and checked; all four are "to_upload"
-(explainer Dec 11 2:10 PM; Shorts Dec 12 7:10 PM, Dec 13 12:10 PM, Dec 14 8:10 AM). Upload: see the section at the end.
+A new 2D explainer on how plants drink water (Gizmo's main intro at both ends) and its three Shorts were built, checked and scheduled on Gizmo Explains:
+explainer BaKkxdsvykM Dec 11 2:10 PM; Shorts qhyxUVovFR0 Dec 12 7:10 PM, e9SDyMKhJNo Dec 13 12:10 PM, 1oRebfB9hKM Dec 14 8:10 AM.
 
 `upload_guard.py --audit --channel gizmo` at the start: 60 live, 0 failures. `--next explainer --channel gizmo` printed nothing unfinished, no Shorts missing,
 nothing waiting, and "How Do Plants Drink Water?" (angle "roots take in water; it moves up the stem to the leaves"), id gc_ep16; claimed in f7f081b.
@@ -44,6 +44,15 @@ and waving; "look at a plant with a grown-up"; no dye experiment to copy, nothin
 - Shorts: --check4k 2160x3840, pace longest 5.5 / 5.5 / 6.5 s (Short 3 first render failed with 8.5 s, defect 4, rendered again), MARK yes and corner
   sheets looked at, frames of every shot end and question middle looked at, listen.py on each (no click, no silence, about -16 LUFS; pictures looked at).
 - AV1: --check4k, MARK yes, BOOKENDS yes, two frames looked at. review.py PASS on the four files (contact sheets looked at). upload_guard OK TO UPLOAD x4.
+
+- Upload (Dec 9 ~12:20-12:45 AM ET): no Zoo upload commit in the hour before; upload_guard counted 11 of 20 in the last 24 hours (after git fetch --deepen=60);
+  Studio showed no limit message. Studio was on The Animated Zoo and was switched with avatar menu > Switch account > Gizmo Explains; drawer name "Gizmo Explains" and URL id
+  UCJaMYOrKCEA54kaOMyYNiKQ read before arming (zup refuses any other) and in zread before every Schedule; window.__SHA = 43adb2a (the to_upload commit), __PLAN =
+  upload_plan_gizmo_v3.json (helpers pasted from studio-upload2.js with zmeta reading __PLAN and zup checking Gizmo); zlive live = [] for all four titles (Videos list
+  24 rows, Shorts list 30 rows with gc_ep15's Short found live as a control); each armed file's size matched the local file; made for kids, custom thumbnail (data: image
+  in the dialog); date by real typing in the open calendar, time by ztime + typing + Return (no blank click); each "still checking your content" notice acknowledged
+  with Got it; each confirmation read; ids committed one by one; the lists then showed the four rows "Scheduled" Dec 11/12/13/14. Studio switched back to The Animated
+  Zoo and its name and id (UC1YuY8nqnViTtm85qxE_M1w) read.
 
 ## Defects (also in docs/IMPROVE.md)
 1. Stills r1 16:9: plant's top leaf cut by the frame top (window, soil); board props cut by the push-in or under the caption; PLANT FOOD! cut at the edge. FIXED.

@@ -94,28 +94,28 @@ def FULL(sel): return [("fromto", 0, f"{sel}-rw,{sel}-lw", {"opacity": 1}, {"opa
 
 # ------------------------------------------------------------------ cameras, props
 # the window: a plant in a see-through pot on the sill (soil top at y 509, pot bottom on the sill at 740)
-PX, PY, PS = 1180, 509, .7
+PX, PY, PS = 1180, 542, .6
 def wplant(name="wp", wet=0): return prop(name, lambda p: A.plant(p, wet), PX, PY, PS, p=(PX, PY, PS))
-WINC = (PX, 440, 1300); WINCP = (PX, 330, 1400)
-WIN = (930, 520, 1700); WINP = (900, 520, 1600)
+WINC = (PX, 470, 1300); WINCP = (PX, 315, 1930)
+WIN = (930, 500, 1700); WINP = (900, 520, 1600)
 # under the ground: the same plant without a pot, its roots in the soil
 RX, RY, RS = 1150, 380, .62
 def splant(name="sp", wet=0): return prop(name, lambda p: A.plant(p, wet, pot=False), RX, RY, RS, p=(RX, RY, RS))
-SOILC = (RX, 260, 1300); SOILCP = (RX, 200, 1700)
+SOILC = (RX, 230, 1300); SOILCP = (RX, 200, 1700)
 # the garden: a plant in the bed, roots under the ground
 HX, HY, HS = 1260, 960, .72
 def gplant(name="gp"): return prop(name, lambda p: A.plant(p, 1, pot=False, roots=False), HX, HY, HS, p=(HX, HY, HS))
-GARD = (980, 600, 1700); GARDP = (1000, 560, 1650)
+GARD = (980, 600, 1700); GARDP = (877, 469, 1960)
 
 # the picture board: props between the signs and the caption
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 QBIG = (960, 560, 1800); PQBIG = (960, 470, 1980)        # a question's 20% pull-out
-def b_plant(name="bp", wet=0): return prop(name, lambda p: A.plant(p, wet), 960, 720, .66, p=(960, 760, .62))
-def b_root(): return prop("rz", A.rootzoom, 960, 580, .85, p=(960, 700, .95))
-def b_straw(): return prop("ss", A.strawstem, 960, 620, .85, p=(960, 700, .72))
-def b_celery(): return prop("ce", A.celery, 960, 680, .7, p=(960, 740, .8))
+def b_plant(name="bp", wet=0): return prop(name, lambda p: A.plant(p, wet), 960, 610, .56, p=(960, 640, .56))
+def b_root(): return prop("rz", A.rootzoom, 960, 560, .7, p=(960, 620, .7))
+def b_straw(): return prop("ss", A.strawstem, 960, 620, .7, p=(960, 640, .62))
+def b_celery(): return prop("ce", A.celery, 960, 720, .6, p=(960, 700, .7))
 def b_sunleaf(): return prop("sl", A15.sunleaf, 960, 580, .85, p=(960, 660, .72))
-def b_holes(): return prop("lh", A.leafholes, 960, 560, .7, p=(960, 680, .8))
+def b_holes(): return prop("lh", A.leafholes, 960, 590, .58, p=(960, 620, .56))
 def b_pair(): return prop("tp", A.tallpair, 960, 600, .95, p=(960, 680, .75))
 
 
@@ -155,7 +155,7 @@ SHOTS = [
     S("glab", (GX, 640, 1400), "Wiggle your fingers, like tiny root hairs. Wiggle, wiggle!", part=1, q=True, tag="wiggle copy", pause=2.2, pcam=GP("glab"),
       fx=[WAVE("w:Wiggle:1", 4), *DOWN("w:hairs.", 1.0), HOP("w:wiggle!")], words=[("w:Wiggle,", "WIGGLE!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "The water brings tiny bits of plant food from the soil, called nutrients.", part=1, tag="nutrients", pcam=PBOARD, props=[b_root()], cam2=W(BOARD, .9),
-      fx=[*SOAK("w:brings", "#{p}rz", "drops of water carry plant food into the root"), ON("w:food", "#{p}rz-in", "")], words=[("w:food", "PLANT FOOD!", .82, .14, .9, "sun", (.5, .3), .75)]),
+      fx=[*SOAK("w:brings", "#{p}rz", "drops of water carry plant food into the root"), ON("w:food", "#{p}rz-in", "")], words=[("w:food", "PLANT FOOD!", .76, .14, .8, "sun", (.5, .3), .75)]),
     S("paper_gz", QBIG, "What comes in with the water? Plant food, or toys?", part=1, q=True, tag="question 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_root()],
       fx=[ON(0.4, "#{p}rz-in", ""), ("signs", "w:Plant", ["FOOD", "TOYS"], 0, "wait:2.0")]),
     S("ggarden", GCAM("ggarden", 1200), "Plant food! The roots take in water and nutrients together.", part=1, tag="food answer", pcam=GP("ggarden"),
@@ -186,10 +186,10 @@ SHOTS = [
     S("glab", (GX, 640, 1400), "Be a straw! Stand up tall and sip. Slurp, slurp!", part=2, q=True, tag="straw copy", pause=2.2, pcam=GP("glab"),
       fx=[*UP("w:Stand", 1.6), HOP("w:Slurp,"), HOP("w:slurp!")], words=[("w:Slurp,", "SLURP!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
     S("gmeadow", GCAM("gmeadow", 1300), "These flowers drink the same way. Water goes in the roots and up the stem.", part=2, tag="meadow", pcam=GP("gmeadow"),
-      fx=[WIDEARMS("w:flowers", 1.2)[0], WIDEARMS("w:flowers", 1.2)[1], HOP("w:up")], words=[("w:roots", "ROOTS!", .72, .22, .95, "sun", (.5, .34), .8), ("w:stem.", "STEM!", .72, .36, .95, "sun", (.5, .34), .8)]),
+      fx=[WIDEARMS("w:flowers", 1.2)[0], WIDEARMS("w:flowers", 1.2)[1], HOP("w:up")], words=[("w:roots", "ROOTS!", .72, .22, .95, "sun", (.28, .34), .7), ("w:stem.", "STEM!", .72, .36, .95, "sun", (.72, .34), .7)]),
     S("paper_gz", QBIG, "The tubes in a stem are like what? Straws, or spoons?", part=2, q=True, tag="question 6", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_straw()],
       fx=[("signs", "w:Straws,", ["STRAWS", "SPOONS"], 0, "wait:2.0")]),
-    S("gwindow", WIN, "Straws! Tiny straws inside the stem carry water up.", part=2, tag="straws answer", pcam=WINP, props=[wplant()], cam2=W(WIN, 1.03),
+    S("gwindow", WIN, "Straws! Tiny straws inside the stem carry water up.", part=2, tag="straws answer", pcam=WINCP, move={"gizmo": (400, 900, .66)}, props=[wplant()], cam2=W(WIN, 1.03),
       fx=[HOP("w:Straws!"), ON(0, "#{p}wp-rw", ""), *RISE("w:carry", "#{p}wp-rise", 2.0)], words=[("w:Straws!", "STRAWS!", .3, .2, 1.0, "sun", (.5, .3), .85)]),
     S("paper_gz", QBIG, "Where does the stem take the water? To the leaves, or back to the soil?", part=2, q=True, tag="question 6b", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_plant()],
       fx=[ON(0.3, "#{p}bp-tube", ""), ("signs", "w:leaves,", ["LEAVES", "SOIL"], 0, "wait:2.0")]),

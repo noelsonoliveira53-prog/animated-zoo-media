@@ -385,7 +385,7 @@ for _s in SHOTS:
 # thumbnail (thumb.py): the promise: a small squirrel gliding with its skin spread wide under a big moon; 1 word, none of the title's words, no watermark
 THUMBS = {
     "za_ep44": {"place": "glidewood", "cam": (960, 420, 1300),
-                "actors": [("hedgehog", 520, 925, .8, False, "")],
-                "props": [(A.glider, 1040, 380, 1.2)],
-                "words": [("WHEEE!", 1360, 860, 150, "sun", -4)]},
+                "actors": [],
+                "props": [(A.glider, 1080, 400, 1.25)],
+                "words": [("WHEEE!", 470, 820, 150, "sun", -4)]},
 }

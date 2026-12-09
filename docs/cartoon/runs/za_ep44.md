@@ -1,0 +1,66 @@
+# za_ep44 "Who Is Gliding Between the Night Trees?" (cartoon adventure, Night forest week: Hazel the hedgehog and a flying squirrel) - run note
+
+Built Dec 9 2026, about 8:47 AM - 10:50 AM ET by the session's clock, by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfWevTY4Kfqvp24cyb5).
+Slot: Dec 14 2026, 1:30 PM ET (from `upload_guard.py --next adventure`; unfinished_first was empty). Claim commit b80f810.
+Not uploaded (the 6:31 AM daily run does that). No browser, nothing on the PC.
+
+Setup note: the session started with a full (not sparse) checkout already in /home/claude/animated-zoo-media (13 GB .git, detached, clean). It was not cloned again: `git checkout main`, pull to origin/main. About 35 GB free. setup.sh: setup ok; Python modules there; hyperframes@0.8.231 installed with npm. `upload_guard.py --audit` was NOT run at the start (this build uploads nothing; the daily run runs it).
+
+## Story and facts
+Hazel (art2 "hedgehog", voice af_sky pitched as in za_ep40), Milo, Puff the little bat (art_za_ep06 "bat" rig, no voice) and a flying squirrel (NEW drawing, props only, no voice). Hook at 0 s between two tall night trees: a small dark shape sails from one tree to the other twice while Hazel looks up: "Who is gliding between the night trees? Look! Something small sails from one tree, all the way to another!"; question "Did it sail from tree to tree?" (the shape sails back during it). Goal: Hazel wants to find out who it is. Obstacle 1 (leafy path): a leaf? A leaf twirls and falls down to the ground; it does not sail to a tree. Obstacle 2 (pond): Puff the little bat? Puff flaps her wings; the shadow did not flap, it sailed. Obstacle 3 (clearing): Milo? Milo is right here, and Milo flaps too. Each time the children can see the little shadow sail in the background. Low moment: Hazel a little sad ("Maybe I will never find out who it is."), Milo stays ("I'm right here with you. Let's think, together."). Solution (Hazel's own idea): every time, it lands on a tree, so she waits under the big old tree, very quietly, and watches; down glides the flying squirrel, lifts its tail to slow down and lands on the big tree's branch; it spreads its furry skin "like a kite". Three fact boards with questions; warm ending (it glides again and lands on the big tree); rhyme said by Hazel, tune on instruments, recap questions, closing rhyme, end tune, goodbye (no "Bye-bye"), Milo's like-and-subscribe line, closing intro. Copy-me moves on the spot: arms out wide and say wheee; flap like Puff; hands in your lap and wait quietly. Nobody is hurt, lost, crying or trapped; nobody chases or touches the squirrel.
+Changed from the premise: "not a bat" became Puff the little bat (a known story character); "not Milo's echo" became "not Milo" (Milo flaps), as in za_ep40.
+
+Facts read at the source today, about 8:55-9:00 AM ET (pages fetched by the session's page reader, quoted verbatim; quotes in the episode docstring):
+- National Geographic, Flying squirrels (the reader's stored copy of Dec 9 2026, loaded fully): "they actually glide rather than fly"; "a furry membrane called the patagium that connects at their wrists down to their ankles"; "Their eyes are large, helping these nocturnal mammals navigate the dark"; "flipping those tails up helps them put on the brakes"; "like a bird or bat" (they have their own propulsion, the squirrel does not).
+- National Wildlife Federation, Flying Squirrels (loaded fully, live): "Flying squirrels glide."; "a special membrane between their front and back legs"; "nocturnal"; "the tail acts as a brake"; "lands on a tree trunk"; "gray-brown", southern's belly "all white".
+- National Park Service, Species Spotlight: Flying Squirrels (stored copy of Dec 6 2026, loaded fully): "technically not flying"; "from wrists to ankles"; "They Only Come Out at Night"; "Their large eyes ... gather available moon and starlight."
+- Missouri Department of Conservation, Southern Flying Squirrel (stored copy of Nov 27 2026, loaded fully): "stretches out like a kite"; "nocturnal"; "mostly gray on top and white on the bottom."
+- North Carolina Wildlife Resources Commission, Southern Flying Squirrel (stored copy of Dec 9 2026, loaded fully): "loose skin that stretches from its wrists to its ankles"; "nocturnal"; "big saucer-like eyes"; "light brown ... belly is a creamy white."
+- NOT read: Minnesota DNR (the reader's fetch of its redirect was not allowed); nothing is taken from it.
+Said on screen: a flying squirrel does not fly like a bird, it does not flap, it glides from tree to tree; to glide it spreads a furry skin that stretches from its front legs to its back legs, like a kite; flying squirrels come out at night and their big eyes help them see in the dark. In the story: it lifts its tail to slow down and lands on a tree; Puff flaps her wings.
+NOT said: glide distances, food, predators, kinds, how it climbs back up (only an MDC page description says it; the ending shows it gliding again without saying how it got up).
+Drawn from the sources: gray-brown back, white belly, big dark eyes, the skin from wrists to ankles, a long flat fluffy tail. Cartoon choices, not read: cheeks, smile, ear shape, the exact shade.
+
+## New files
+`studio/cartoon/episodes/za_ep44.py`, `studio/cartoon/art_za_ep44.py` (place "glidewood": two tall trees with branches and the moon between them; props glider (the squirrel gliding, and a dark shadow version), squirrel (sitting), glidepath (board), leaffall), `studio/cartoon/score_za_ep44.py` (hook music: a copy of score_za_ep43 with seed 44, the same checked tune notes as SING_PLAY). Places reused as they are: art2 nightforest, art_za_ep17 leafwood / logglade, art_za_ep29 moonpond, art_za_ep40 owlwood, paper boards, zoo_eve; art_za_ep40 windgust, art_za_ep13 think_bulb, art_za_ep17 skycard. No existing character, place or prop changed. No engine change. Thumbnail `brand/zoo/thumb_za_ep44.jpg` (WHEEE!: the squirrel gliding, skin spread, under the moon between the two trees; none of the title's words).
+Episode rule added in the file (IMPROVE Dec 9): on the night places, wherever Hazel is in the picture, each camera's middle is set low enough that her feet end at 78% of the frame height or higher, so no caption sits on her feet.
+
+## Checks done (and what they showed)
+- Plan check: pass. 371.0 s (two intros 30.7 s), 708/708 words placed (first run: 705/706: a lone "Wheee!" at the end of a line could not be placed; the line became "... and say, wheee!"), 55/55 cuts on the half-beat, 8/8 songs on a beat, no suspect word, no stretch over 6 s (longest 4.48 s), 16 questions, places glidewood, nightforest, leafwood, moonpond, logglade, owlwood, zoo_eve + 3 boards; main intro at 15.0 s and 354.4 s, both entering on a cut.
+- Phonemize check (kokoro tokenizer): Wheee wˈiː, squirrel skwˈɜːl, squirrels skwˈɜːlz, Puff pˈʌf, twirls twˈɜːlz, glides ɡlˈaɪdz, gliding ɡlˈaɪdɪŋ. How they sound was not heard.
+- `listen.py --episode` before the render: key C (fit .95), no click, no silence, tempo heard 95.4; CLASH lines only the bed's E4 over F2 (57.4, 77.4, 267.4 s); none in the hook (0-15 s) or the tune shots (289.4-299.4, 333.8-338.8 s). Picture looked at (studio/listen/out/za_ep44_music_stem_listen.png): the one-frame dip where the closing intro enters on a cut (about 354.4 s), as in za_ep38-43.
+- Stills (16:9; no Short is made from an adventure): r1 and r2 at +0.08 s, +1 s, middle and end -0.3 s of every non-intro shot (193 frames each); r3-r6 the changed shots the same way. Sheets in studio/cartoon/out/za_ep44/look/ (s1_* - s6_*), plus art1.png / art2.png (the new art alone) and places.jpg.
+- Render 1 of 1 (4K, tmux, about 9:17-9:55 AM): --check4k 3840x2160; pace_check 0 stretches over 8 s (longest 6.8 s); MARK yes; BOOKENDS yes (beginning and end).
+- Corner sheet of the render (look/corner_render.jpg) looked at: sky, moon, branches, board grids and the corners of answer signs pass under the mark; no word and no face.
+- 193 frames of the render looked at (look/fin1_sheet00-06.jpg: first frame, 0.4 s in, middle and end of every shot, 1 s before the end of every question and tune shot): every answer reveal shows the check on the right sign (YES, TREES, FALL, YES, NO, SAD, TREE, SQUIRREL, GLIDE, SKIN, NIGHT, QUIET, GLIDES); the glide down onto the branch, the spread skin, the rhyme shot and both tune shots as planned; both intros enter on a cut; the film ends on the logo with the whole cast. Extra frames 106.0-107.8 s (look/g6_sheet.jpg) to see the background glide in "did you see it" (it was between the sheet's times).
+- listen.py on the render: -15.4 LUFS, true peak -1.3 dB, no clicks, no silences, key C (fit .95); picture looked at (out/za_ep44/za_ep44_listen.png): the short level dip at about 354.4 s before the closing intro (the OPEN engine defect of zc_ep35/gc_ep15/zc_ep37). With a speaking voice in the file it judges level, silences, tempo and balance only. listen.py measures, it does not hear.
+- Thumbnail looked at full size and at 168x94 (look/thumb_960.jpg, look/thumb_168.png). First version had Hazel cut at the bottom edge (only spines and ears) and the word on the tail: Hazel taken out, word moved left, squirrel bigger.
+- AV1 encode (tmux, about 10:00-10:23 AM): cartoon/za_ep44.mp4, 371.0 s, about 86 MB: --check4k 3840x2160, pace_check 0 stretches over 8 s (longest 6.8 s), MARK yes, BOOKENDS yes (beginning and end); corner sheet (look/corner.jpg) the same as the render's. 137 frames of the AV1 file looked at (look/fin2_sheet00-04.jpg: first frame, middle and end of every shot, 1 s before the end of every question and tune shot): as in the render, every reveal on the right sign, nothing new.
+- review.py PASS (contact sheet studio/zoo3d/finished/review_za_ep44.png looked at). Hashtags `#TheAnimatedZoo #FlyingSquirrel #Hedgehog #KidsCartoon #KidsLearning` (hashtags.py --check OK). `upload_guard.py cartoon/za_ep44.mp4`: OK TO UPLOAD (11 of 20 uploads in the last 24 hours by the commit log).
+- After the render: out/za_ep44/za_ep44_silent.mp4, the HyperFrames artifacts and the work folder deleted; 33 GB free.
+
+## Defects found and fixed (stills, before the render)
+- r1: the far glides hidden behind words (LOOK! over the shadow's path in the goal shot) or too small and high; Hazel's feet under the caption in almost every wide and medium shot (the camera rule above); Hazel standing beside, not under, the big old tree in owlwood (moved from x 600 to 880, Milo to 460+); the glider's tail flip (180 degrees) would have put the tail over its face (now a small lift); TWIRL!/DOWN, DOWN over the wind gust (moved left); Puff's ears cut at the frame top; the night board's squirrel feet in the caption band; FLAP, FLAP! on Milo's wing.
+- r2 (after the camera rule moved cameras down): Puff and FLAP, FLAP! cut at the top of the Puff shots (camera wider, Puff lower); THE POND / PUFF? over Puff; the glide down onto the branch starting above the frame and WHEEE! at the top edge (camera wider and lower, glide lower); NO sign over Puff; Milo's crest at the top edge when he flaps; VERY QUIET... near the watermark; words on Milo in the closing rhyme and the goodbye (Milo lower, his hops there taken out).
+- r3-r5: the tune's WHAT A SIGHT! touching the squirrel, then Milo's crest (smaller, moved); Puff's ears at the top in "Puff flaps" (lower). r6 clear.
+
+## Seen in the finished file and left
+- In "did you see it" the background shadow starts its sail just under the watermark at the top left for about 0.3 s (106.0 s), then crosses the sky.
+- The dark shadow in the trees looks a little like a bat (wing-shaped skin): it fits the story ("maybe it was Puff"), but it is a resemblance, noted.
+- In Hazel's close-ups at the big tree the squirrel is out of the picture (she looks up at it off-frame), as in za_ep40's owl close-ups.
+- pace_check's SAME SHOT line (cuts and camera moves only) reads 14 stretches over 8 s (178 s); the gate (any visual change) passes, longest 6.8 s.
+- The short level dip before the closing intro (354.4 s): OPEN engine defect, not fixed here.
+
+## Not checked / open
+- Nobody has heard the voices, the hook score, the two tunes or the pronunciation (listen.py measures only; the phonemize check reads symbols).
+- Three of the five fact pages were the reader's stored copies (Dec 6, Nov 27 and Dec 9 2026); each fact said on screen stands on at least two pages, one of them loaded live (NWF) or stored today (NatGeo, NCWRC).
+- The squirrel's colours and face are drawn from the sources' words (gray-brown, white belly, big dark eyes) plus cartoon choices.
+- review.py's own notes for cartoons ("no song/lesson spec found", "no --job given") as for every cartoon.
+- No Short is made from an adventure. The first-30-seconds retention test of the main intro is not part of this run.
+- The session's clock is the source of every time here.
+
+## Final file
+- cartoon/za_ep44.mp4: AV1 4K (3840x2160), 371.0 s; review.py PASS.
+- Plan entry studio/upload_plan_3d.json: status to_upload, Dec 14 2026 1:30 PM, title, description (no '<' '>', no AI, no "subscribe", the channel boilerplate, where the facts come from, the hashtag line last), tags, thumb brand/zoo/thumb_za_ep44.jpg (WHEEE!), seconds 371.0.
+
+STATUS: to_upload (finished and checked in this session).

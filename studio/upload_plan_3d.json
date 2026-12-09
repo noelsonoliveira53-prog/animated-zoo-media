@@ -6169,12 +6169,44 @@
   "date": "2026-12-14",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Gliding Between the Night Trees?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 9 2026 about 8:50 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfWevTY4Kfqvp24cyb5): Night forest week, Hazel the hedgehog and a flying squirrel."
+  "note": "Claimed Dec 9 2026 about 8:50 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfWevTY4Kfqvp24cyb5): Night forest week, Hazel the hedgehog and a flying squirrel. Built and checked the same day (run note docs/cartoon/runs/za_ep44.md): plan check, listen.py --episode, stills of every shot (6 rounds), 4K render (1 of 1), pace 0 over 8 s, watermark and corner sheets, bookends, frames of the render and of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes.",
+  "description": "Who is gliding between the night trees? Something small sails from one tree to another in the moonlight, and Hazel the hedgehog wants to find out who it is. Is it a leaf blowing in the wind? Puff the little bat? Milo? Every time Hazel looks up, it has landed on another tree... Then Hazel has her very own idea. A gentle night forest adventure for ages 2-6 about waiting and watching, with questions to answer, moves to copy and a little tune.\nKids see that a flying squirrel does not fly like a bird but glides from tree to tree, that it spreads a furry skin between its front and back legs to glide, like a kite, and that flying squirrels come out at night and have big eyes that help them see in the dark.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic (Flying squirrels); National Wildlife Federation (Flying Squirrels); National Park Service (Species Spotlight: Flying Squirrels); Missouri Department of Conservation (Southern Flying Squirrel); North Carolina Wildlife Resources Commission (Southern Flying Squirrel).\n\n#TheAnimatedZoo #FlyingSquirrel #Hedgehog #KidsCartoon #KidsLearning",
+  "tags": [
+   "flying squirrel",
+   "flying squirrel for kids",
+   "flying squirrel cartoon",
+   "how do flying squirrels glide",
+   "night animals for kids",
+   "nocturnal animals for kids",
+   "hedgehog for kids",
+   "hedgehog cartoon",
+   "forest animals for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep44.jpg",
+  "thumb_text": "WHEEE!",
+  "seconds": 371.0,
+  "hashtags_topic": [
+   "#FlyingSquirrel",
+   "#Hedgehog"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#FlyingSquirrel",
+   "#Hedgehog",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

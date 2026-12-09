@@ -10,7 +10,7 @@ ear shape, the round snout with two nostrils, the smile, the exact shades.
                      back, the tummy, the legs and one cheek. Feet on y = 0; about 560 wide and 330 tall at scale 1.
   pig_roll(p)        the pig on its back in the mud: tummy up, four short legs in the air (-legs), the head at the right, a big smile, the
                      curly tail (-tail) at the left; the whole pig is in -pig (rock it on "0 -70"); a lip of mud in front of it (the pig lies
-                     IN the mud). Anchored on the mud's surface (0, 0) at the pig's middle; about 600 wide and 300 tall at scale 1.
+                     IN the mud). pig_board(p) = the same with its own round pool of mud (for the picture boards). Anchored on the mud's surface (0, 0) at the pig's middle; about 600 wide and 300 tall at scale 1.
   flymud(p)          five drops of mud flying up (each -d0..-d4): the splashes seen above the fence. Anchored where they start.
   duck(p)            a white duck floating, side view, facing right: body, wing, an orange bill, eye with lids (-lids: asleep), two ripples.
                      Anchored on the water line at its middle; about 230 wide and 170 tall. (White with an orange bill is a cartoon choice,
@@ -77,20 +77,24 @@ def pig(p, mud=True, c=PIG):
             f'<g id="{p}-head">{_head(p, c, 190, -220)}{hm}</g></g>')
 
 
-def pig_roll(p, c=PIG):
+def pig_roll(p, c=PIG, pool=False):
     ln = c["line"]
     legs = "".join(f'<g transform="translate({x} -196) rotate({a})"><rect x="-24" y="-96" width="48" height="100" rx="20" fill="{c["fill"]}" stroke="{ln}" stroke-width="8"/>'
                    f'<path d="M-24 -78 v-10 q0 -12 12 -12 h24 q12 0 12 12 v10Z" fill="{c["hoof"]}" stroke="{ln}" stroke-width="6" stroke-linejoin="round"/>'
-                   f'<rect x="-20" y="-70" width="40" height="26" fill="{MUD[0]}"/></g>' for x, a in ((-130, -16), (-60, -4), (40, 6), (110, 18)))
+                   f'</g>' for x, a in ((-130, -16), (-60, -4), (40, 6), (110, 18)))
     body = (f'<ellipse cx="-10" cy="-120" rx="215" ry="118" fill="{c["fill"]}" stroke="{ln}" stroke-width="9"/>'
             f'<ellipse cx="-20" cy="-170" rx="140" ry="56" fill="{c["light"]}" opacity=".8"/>'
             f'<clipPath id="{p}-bc"><ellipse cx="-10" cy="-120" rx="210" ry="113"/></clipPath><g clip-path="url(#{p}-bc)">'
             f'<ellipse cx="-120" cy="-150" rx="50" ry="26" fill="{MUD[0]}"/><ellipse cx="60" cy="-190" rx="38" ry="18" fill="{MUD[0]}"/>'
             f'<path d="M-240 -70 q60 -34 120 -6 q60 28 120 -4 q60 -26 130 8 L140 20 L-240 20Z" fill="{MUD[0]}"/></g>')
     head = f'<g id="{p}-head" transform="rotate(-14 200 -130)">{_head(p, c, 200, -130)}<ellipse cx="176" cy="-56" rx="30" ry="16" fill="{MUD[0]}"/><circle cx="150" cy="-200" r="12" fill="{MUD[0]}"/></g>'
-    lip = (f'<path d="M-360 4 q40 -34 90 -22 q50 -30 110 -10 q60 -26 120 -6 q60 -24 120 -4 q50 -16 90 14 q20 30 -40 40 L-320 46 q-60 -10 -40 -42Z" fill="{MUD[0]}"/>'
+    lip = (f'<path d="M-330 14 q30 -40 90 -30 q50 -26 110 -8 q60 -24 120 -4 q60 -22 120 -2 q50 -18 110 8 q50 -6 110 36 q20 34 -60 40 L-290 54 q-80 -6 -40 -40Z" fill="{MUD[0]}"/>'
            f'<path d="M-250 -12 q40 -12 70 0 M-60 -18 q40 -12 80 0 M150 -14 q40 -10 70 2" stroke="{MUD[2]}" stroke-width="8" fill="none" stroke-linecap="round" opacity=".8"/>')
-    return f'<g id="{p}"><g id="{p}-pig">{_tail(p, c, -214, -130)}<g id="{p}-legs">{legs}</g>{body}{head}</g>{lip}</g>'
+    pool = (f'<ellipse cx="0" cy="14" rx="420" ry="62" fill="{MUD[1]}"/><ellipse cx="0" cy="10" rx="408" ry="54" fill="{MUD[0]}"/>') if pool else ""
+    return f'<g id="{p}">{pool}<g id="{p}-pig">{_tail(p, c, -214, -130)}<g id="{p}-legs">{legs}</g>{body}{head}</g>{lip}</g>'
+
+
+def pig_board(p): return pig_roll(p, pool=True)      # for the picture boards: the pig in its own round pool of mud
 
 
 def flymud(p):

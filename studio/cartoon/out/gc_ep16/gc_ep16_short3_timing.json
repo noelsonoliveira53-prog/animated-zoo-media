@@ -1,0 +1,1755 @@
+{
+ "id": "gc_ep16_short3",
+ "total": 90.61029166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.6,
+  "shots": 15,
+  "visual_changes": 71,
+  "mean_gap": 1.28,
+  "longest_gap": 5.14,
+  "longest_gap_at": 47.4,
+  "over_6s": [],
+  "places": [
+   "gmeadow",
+   "gwindow",
+   "glab",
+   "ggarden",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 21.6,
+  "first_words_at": 0.42,
+  "shot_mean": 6.04,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "193/193",
+  "sync": {
+   "pauses_checked": 12,
+   "onset_err_mean_ms": 23.3,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: leaves"
+  ],
+  [
+   0.3,
+   "action",
+   "water vapor floats up into the air"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the picture board (blueprint) sugar"
+  ],
+  [
+   6.29,
+   "action",
+   "sunbeams reach the leaf"
+  ],
+  [
+   7.17,
+   "action",
+   "sparkles of sugar in the leaf"
+  ],
+  [
+   7.17,
+   "word",
+   "SUGAR!"
+  ],
+  [
+   8.77,
+   "action",
+   "a part lights up"
+  ],
+  [
+   9.69,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   10.19,
+   "action",
+   "sunbeams reach the leaf"
+  ],
+  [
+   12.71,
+   "sign",
+   "SUGAR"
+  ],
+  [
+   13.06,
+   "sign",
+   "SNOW"
+  ],
+  [
+   14.82,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.49,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.16,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.65,
+   "answer",
+   "SUGAR"
+  ],
+  [
+   17.81,
+   "new place",
+   "the flower meadow sugar answer"
+  ],
+  [
+   18.07,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   18.07,
+   "word",
+   "SWEET!"
+  ],
+  [
+   20.31,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   21.25,
+   "new place",
+   "the picture board (blueprint) holes"
+  ],
+  [
+   23.84,
+   "action",
+   "a part lights up"
+  ],
+  [
+   23.84,
+   "action",
+   "tiny holes show on the leaf"
+  ],
+  [
+   23.84,
+   "word",
+   "HOLES!"
+  ],
+  [
+   25.0,
+   "new shot",
+   "the picture board (blueprint) vapor"
+  ],
+  [
+   25.93,
+   "action",
+   "water vapor floats up into the air"
+  ],
+  [
+   30.4,
+   "word",
+   "VAPOR!"
+  ],
+  [
+   31.25,
+   "new shot",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   33.67,
+   "sign",
+   "AIR"
+  ],
+  [
+   34.02,
+   "sign",
+   "ROCK"
+  ],
+  [
+   35.8,
+   "thinking dot",
+   "1"
+  ],
+  [
+   36.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   37.15,
+   "thinking dot",
+   "3"
+  ],
+  [
+   37.63,
+   "answer",
+   "AIR"
+  ],
+  [
+   38.75,
+   "new place",
+   "the sunny lab window air answer"
+  ],
+  [
+   39.52,
+   "action",
+   "water vapor floats up from the leaves"
+  ],
+  [
+   43.66,
+   "action",
+   "more water rises up the stem"
+  ],
+  [
+   43.66,
+   "word",
+   "PULL!"
+  ],
+  [
+   45.31,
+   "new place",
+   "Gizmo's lab leaves copy"
+  ],
+  [
+   45.58,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   47.36,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   47.36,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   47.36,
+   "word",
+   "WAVE!"
+  ],
+  [
+   52.5,
+   "new place",
+   "the picture board (blueprint) droop"
+  ],
+  [
+   54.17,
+   "action",
+   "the plant droops"
+  ],
+  [
+   55.23,
+   "action",
+   "with water it stands tall again"
+  ],
+  [
+   55.23,
+   "word",
+   "DROOPY!"
+  ],
+  [
+   56.25,
+   "new shot",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   58.29,
+   "sign",
+   "TALL"
+  ],
+  [
+   58.64,
+   "sign",
+   "DROOPY"
+  ],
+  [
+   60.84,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.52,
+   "thinking dot",
+   "2"
+  ],
+  [
+   62.19,
+   "thinking dot",
+   "3"
+  ],
+  [
+   62.68,
+   "answer",
+   "DROOPY"
+  ],
+  [
+   63.75,
+   "new place",
+   "Gizmo's garden droopy answer"
+  ],
+  [
+   64.19,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   64.19,
+   "word",
+   "DRINK!"
+  ],
+  [
+   66.2,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   68.44,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   70.0,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   71.06,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   71.06,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   71.06,
+   "word",
+   "OUT!"
+  ],
+  [
+   71.88,
+   "new place",
+   "Gizmo's lab look around"
+  ],
+  [
+   75.04,
+   "action",
+   "Gizmo looks around"
+  ],
+  [
+   76.58,
+   "word",
+   "THINK!"
+  ],
+  [
+   77.04,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   81.88,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   83.18,
+   "action",
+   "the water rises up the stem"
+  ],
+  [
+   86.85,
+   "action",
+   "water vapor floats up"
+  ],
+  [
+   87.8,
+   "word",
+   "THAT'S IT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "What do leaves do with water? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.9214583333333333,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.24
+    ],
+    [
+     "do",
+     0.24,
+     0.45
+    ],
+    [
+     "leaves",
+     0.45,
+     0.79
+    ],
+    [
+     "do",
+     0.79,
+     0.92
+    ],
+    [
+     "with",
+     0.92,
+     1.08
+    ],
+    [
+     "water?",
+     1.08,
+     1.63
+    ],
+    [
+     "Let's",
+     1.92,
+     2.17
+    ],
+    [
+     "find",
+     2.17,
+     2.52
+    ],
+    [
+     "out!",
+     2.52,
+     2.92
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: leaves",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In the leaves, the plant uses water and sunlight to make sugar. That is its food!",
+   "t0": 3.75,
+   "t1": 9.6875,
+   "v0": 3.8814583333333332,
+   "dur": 5.503333333333333,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.18
+    ],
+    [
+     "leaves,",
+     0.18,
+     0.82
+    ],
+    [
+     "the",
+     0.82,
+     0.94
+    ],
+    [
+     "plant",
+     0.94,
+     1.37
+    ],
+    [
+     "uses",
+     1.37,
+     1.73
+    ],
+    [
+     "water",
+     1.73,
+     2.29
+    ],
+    [
+     "and",
+     2.29,
+     2.41
+    ],
+    [
+     "sunlight",
+     2.41,
+     2.96
+    ],
+    [
+     "to",
+     2.96,
+     3.06
+    ],
+    [
+     "make",
+     3.06,
+     3.29
+    ],
+    [
+     "sugar.",
+     3.29,
+     3.88
+    ],
+    [
+     "That",
+     4.39,
+     4.57
+    ],
+    [
+     "is",
+     4.57,
+     4.73
+    ],
+    [
+     "its",
+     4.73,
+     4.89
+    ],
+    [
+     "food!",
+     4.89,
+     5.5
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sugar",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What does a leaf make with water and sunlight? Sugar, or snow?",
+   "t0": 9.6875,
+   "t1": 17.8125,
+   "v0": 9.924791666666666,
+   "dur": 4.404833333333333,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.18
+    ],
+    [
+     "does",
+     0.18,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.39
+    ],
+    [
+     "leaf",
+     0.39,
+     0.71
+    ],
+    [
+     "make",
+     0.71,
+     1.02
+    ],
+    [
+     "with",
+     1.02,
+     1.17
+    ],
+    [
+     "water",
+     1.17,
+     1.62
+    ],
+    [
+     "and",
+     1.62,
+     1.74
+    ],
+    [
+     "sunlight?",
+     1.74,
+     2.35
+    ],
+    [
+     "Sugar,",
+     2.79,
+     3.53
+    ],
+    [
+     "or",
+     3.53,
+     3.71
+    ],
+    [
+     "snow?",
+     3.71,
+     4.4
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Sugar! Sweet food, so the plant can grow.",
+   "t0": 17.8125,
+   "t1": 21.25,
+   "v0": 18.069625000000002,
+   "dur": 2.7647916666666665,
+   "words": [
+    [
+     "Sugar!",
+     0.0,
+     0.56
+    ],
+    [
+     "Sweet",
+     0.56,
+     0.88
+    ],
+    [
+     "food,",
+     0.88,
+     1.43
+    ],
+    [
+     "so",
+     1.43,
+     1.58
+    ],
+    [
+     "the",
+     1.58,
+     1.66
+    ],
+    [
+     "plant",
+     1.66,
+     2.02
+    ],
+    [
+     "can",
+     2.02,
+     2.24
+    ],
+    [
+     "grow.",
+     2.24,
+     2.76
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sugar answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Look closer at a leaf. It has tiny holes!",
+   "t0": 21.25,
+   "t1": 25.0,
+   "v0": 21.374416666666672,
+   "dur": 3.17625,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.22
+    ],
+    [
+     "closer",
+     0.22,
+     0.74
+    ],
+    [
+     "at",
+     0.74,
+     0.83
+    ],
+    [
+     "a",
+     0.83,
+     0.88
+    ],
+    [
+     "leaf.",
+     0.88,
+     1.37
+    ],
+    [
+     "It",
+     1.7,
+     1.78
+    ],
+    [
+     "has",
+     1.78,
+     2.04
+    ],
+    [
+     "tiny",
+     2.04,
+     2.47
+    ],
+    [
+     "holes!",
+     2.47,
+     3.176
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "holes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Some water goes out of the holes, into the air. It floats away as water vapor.",
+   "t0": 25.0,
+   "t1": 31.25,
+   "v0": 25.090666666666674,
+   "dur": 5.83,
+   "words": [
+    [
+     "Some",
+     0.01,
+     0.43
+    ],
+    [
+     "water",
+     0.43,
+     0.84
+    ],
+    [
+     "goes",
+     0.84,
+     1.22
+    ],
+    [
+     "out",
+     1.22,
+     1.38
+    ],
+    [
+     "of",
+     1.38,
+     1.49
+    ],
+    [
+     "the",
+     1.49,
+     1.55
+    ],
+    [
+     "holes,",
+     1.55,
+     2.24
+    ],
+    [
+     "into",
+     2.24,
+     2.49
+    ],
+    [
+     "the",
+     2.49,
+     2.71
+    ],
+    [
+     "air.",
+     2.71,
+     3.17
+    ],
+    [
+     "It",
+     3.67,
+     3.78
+    ],
+    [
+     "floats",
+     3.78,
+     4.23
+    ],
+    [
+     "away",
+     4.23,
+     4.7
+    ],
+    [
+     "as",
+     4.7,
+     4.88
+    ],
+    [
+     "water",
+     4.88,
+     5.31
+    ],
+    [
+     "vapor.",
+     5.31,
+     5.83
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "vapor",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does that water go? Into the air, or into a rock?",
+   "t0": 31.25,
+   "t1": 38.75,
+   "v0": 31.46066666666668,
+   "dur": 3.8512916666666666,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.12
+    ],
+    [
+     "does",
+     0.12,
+     0.32
+    ],
+    [
+     "that",
+     0.32,
+     0.51
+    ],
+    [
+     "water",
+     0.51,
+     0.87
+    ],
+    [
+     "go?",
+     0.87,
+     1.36
+    ],
+    [
+     "Into",
+     1.75,
+     1.98
+    ],
+    [
+     "the",
+     1.98,
+     2.21
+    ],
+    [
+     "air,",
+     2.21,
+     2.69
+    ],
+    [
+     "or",
+     2.69,
+     2.88
+    ],
+    [
+     "into",
+     2.88,
+     3.18
+    ],
+    [
+     "a",
+     3.18,
+     3.21
+    ],
+    [
+     "rock?",
+     3.21,
+     3.85
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Into the air! And as water goes out the top, more water is pulled up from the roots.",
+   "t0": 38.75,
+   "t1": 45.3125,
+   "v0": 39.051958333333346,
+   "dur": 5.980291666666667,
+   "words": [
+    [
+     "Into",
+     0.0,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.47
+    ],
+    [
+     "air!",
+     0.47,
+     1.0
+    ],
+    [
+     "And",
+     1.52,
+     1.65
+    ],
+    [
+     "as",
+     1.65,
+     1.84
+    ],
+    [
+     "water",
+     1.84,
+     2.27
+    ],
+    [
+     "goes",
+     2.27,
+     2.56
+    ],
+    [
+     "out",
+     2.56,
+     2.76
+    ],
+    [
+     "the",
+     2.76,
+     2.87
+    ],
+    [
+     "top,",
+     2.87,
+     3.61
+    ],
+    [
+     "more",
+     3.61,
+     3.93
+    ],
+    [
+     "water",
+     3.93,
+     4.49
+    ],
+    [
+     "is",
+     4.49,
+     4.61
+    ],
+    [
+     "pulled",
+     4.61,
+     4.95
+    ],
+    [
+     "up",
+     4.95,
+     5.08
+    ],
+    [
+     "from",
+     5.08,
+     5.27
+    ],
+    [
+     "the",
+     5.27,
+     5.34
+    ],
+    [
+     "roots.",
+     5.34,
+     5.98
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "air answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Stretch up tall like a plant, and wave your leaves. Wave, wave!",
+   "t0": 45.3125,
+   "t1": 52.5,
+   "v0": 45.57225000000001,
+   "dur": 4.453083333333334,
+   "words": [
+    [
+     "Stretch",
+     0.01,
+     0.38
+    ],
+    [
+     "up",
+     0.38,
+     0.55
+    ],
+    [
+     "tall",
+     0.55,
+     0.91
+    ],
+    [
+     "like",
+     0.91,
+     1.08
+    ],
+    [
+     "a",
+     1.08,
+     1.13
+    ],
+    [
+     "plant,",
+     1.13,
+     1.64
+    ],
+    [
+     "and",
+     1.64,
+     1.79
+    ],
+    [
+     "wave",
+     1.79,
+     2.06
+    ],
+    [
+     "your",
+     2.06,
+     2.19
+    ],
+    [
+     "leaves.",
+     2.19,
+     2.86
+    ],
+    [
+     "Wave,",
+     3.29,
+     3.77
+    ],
+    [
+     "wave!",
+     3.77,
+     4.45
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "leaves copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Water keeps a plant from drying out and drooping.",
+   "t0": 52.5,
+   "t1": 56.25,
+   "v0": 52.765333333333345,
+   "dur": 2.984916666666667,
+   "words": [
+    [
+     "Water",
+     0.01,
+     0.37
+    ],
+    [
+     "keeps",
+     0.37,
+     0.69
+    ],
+    [
+     "a",
+     0.69,
+     0.74
+    ],
+    [
+     "plant",
+     0.74,
+     1.2
+    ],
+    [
+     "from",
+     1.2,
+     1.4
+    ],
+    [
+     "drying",
+     1.4,
+     1.96
+    ],
+    [
+     "out",
+     1.96,
+     2.29
+    ],
+    [
+     "and",
+     2.29,
+     2.46
+    ],
+    [
+     "drooping.",
+     2.46,
+     2.98
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "droop",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Which plant needs a drink? The tall one, or the droopy one?",
+   "t0": 56.25,
+   "t1": 63.75,
+   "v0": 56.29025000000001,
+   "dur": 4.066125,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.24
+    ],
+    [
+     "plant",
+     0.24,
+     0.62
+    ],
+    [
+     "needs",
+     0.62,
+     0.91
+    ],
+    [
+     "a",
+     0.91,
+     0.97
+    ],
+    [
+     "drink?",
+     0.97,
+     1.54
+    ],
+    [
+     "The",
+     1.91,
+     2.0
+    ],
+    [
+     "tall",
+     2.0,
+     2.42
+    ],
+    [
+     "one,",
+     2.42,
+     2.75
+    ],
+    [
+     "or",
+     2.75,
+     3.04
+    ],
+    [
+     "the",
+     3.04,
+     3.17
+    ],
+    [
+     "droopy",
+     3.17,
+     3.65
+    ],
+    [
+     "one?",
+     3.65,
+     4.066
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ggarden",
+   "say": "The droopy one! Plants need water, so they do not dry out.",
+   "t0": 63.75,
+   "t1": 68.4375,
+   "v0": 64.09637500000001,
+   "dur": 4.121958333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "droopy",
+     0.09,
+     0.55
+    ],
+    [
+     "one!",
+     0.55,
+     0.97
+    ],
+    [
+     "Plants",
+     1.38,
+     1.83
+    ],
+    [
+     "need",
+     1.83,
+     2.1
+    ],
+    [
+     "water,",
+     2.1,
+     2.62
+    ],
+    [
+     "so",
+     2.62,
+     2.8
+    ],
+    [
+     "they",
+     2.8,
+     2.91
+    ],
+    [
+     "do",
+     2.91,
+     3.04
+    ],
+    [
+     "not",
+     3.04,
+     3.33
+    ],
+    [
+     "dry",
+     3.33,
+     3.74
+    ],
+    [
+     "out.",
+     3.74,
+     4.12
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "droopy answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Leaves let water out!",
+   "t0": 68.4375,
+   "t1": 71.875,
+   "v0": 68.75833333333335,
+   "dur": 2.7512083333333335,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.61
+    ],
+    [
+     "me.",
+     0.61,
+     0.9
+    ],
+    [
+     "Leaves",
+     1.24,
+     1.66
+    ],
+    [
+     "let",
+     1.66,
+     1.85
+    ],
+    [
+     "water",
+     1.85,
+     2.3
+    ],
+    [
+     "out!",
+     2.3,
+     2.75
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Next time you are outside with a grown-up, look at a plant. Think of the water going up inside!",
+   "t0": 71.875,
+   "t1": 81.875,
+   "v0": 72.0495416666667,
+   "dur": 6.867708333333334,
+   "words": [
+    [
+     "Next",
+     0.01,
+     0.31
+    ],
+    [
+     "time",
+     0.31,
+     0.63
+    ],
+    [
+     "you",
+     0.63,
+     0.81
+    ],
+    [
+     "are",
+     0.81,
+     0.99
+    ],
+    [
+     "outside",
+     0.99,
+     1.69
+    ],
+    [
+     "with",
+     1.69,
+     1.88
+    ],
+    [
+     "a",
+     1.88,
+     1.91
+    ],
+    [
+     "grown-up,",
+     1.91,
+     2.69
+    ],
+    [
+     "look",
+     2.99,
+     3.22
+    ],
+    [
+     "at",
+     3.22,
+     3.34
+    ],
+    [
+     "a",
+     3.34,
+     3.39
+    ],
+    [
+     "plant.",
+     3.39,
+     4.05
+    ],
+    [
+     "Think",
+     4.53,
+     4.79
+    ],
+    [
+     "of",
+     4.79,
+     4.93
+    ],
+    [
+     "the",
+     4.93,
+     4.99
+    ],
+    [
+     "water",
+     4.99,
+     5.5
+    ],
+    [
+     "going",
+     5.5,
+     5.9
+    ],
+    [
+     "up",
+     5.9,
+     6.07
+    ],
+    [
+     "inside!",
+     6.07,
+     6.868
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "look around",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Roots drink, the stem carries water up, and leaves use it and let some out. That is how plants drink water!",
+   "t0": 81.875,
+   "t1": 90.2102916666667,
+   "v0": 82.05725000000004,
+   "dur": 7.733041666666667,
+   "words": [
+    [
+     "Roots",
+     0.01,
+     0.4
+    ],
+    [
+     "drink,",
+     0.4,
+     0.92
+    ],
+    [
+     "the",
+     0.92,
+     1.12
+    ],
+    [
+     "stem",
+     1.12,
+     1.59
+    ],
+    [
+     "carries",
+     1.59,
+     2.0
+    ],
+    [
+     "water",
+     2.0,
+     2.46
+    ],
+    [
+     "up,",
+     2.46,
+     2.95
+    ],
+    [
+     "and",
+     2.95,
+     3.12
+    ],
+    [
+     "leaves",
+     3.12,
+     3.65
+    ],
+    [
+     "use",
+     3.65,
+     4.03
+    ],
+    [
+     "it",
+     4.03,
+     4.2
+    ],
+    [
+     "and",
+     4.2,
+     4.31
+    ],
+    [
+     "let",
+     4.31,
+     4.51
+    ],
+    [
+     "some",
+     4.51,
+     4.79
+    ],
+    [
+     "out.",
+     4.79,
+     5.19
+    ],
+    [
+     "That",
+     5.74,
+     5.94
+    ],
+    [
+     "is",
+     5.94,
+     6.07
+    ],
+    [
+     "how",
+     6.07,
+     6.31
+    ],
+    [
+     "plants",
+     6.31,
+     6.89
+    ],
+    [
+     "drink",
+     6.89,
+     7.24
+    ],
+    [
+     "water!",
+     7.24,
+     7.73
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

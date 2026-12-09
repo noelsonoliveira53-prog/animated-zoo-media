@@ -1,0 +1,1807 @@
+{
+ "id": "gc_ep16_short2",
+ "total": 89.37270833333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.4,
+  "shots": 15,
+  "visual_changes": 77,
+  "mean_gap": 1.16,
+  "longest_gap": 3.7,
+  "longest_gap_at": 47.2,
+  "over_6s": [],
+  "places": [
+   "gwindow",
+   "glab",
+   "gmeadow",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 15.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.96,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "198/198",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 26.7,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: stem"
+  ],
+  [
+   0.4,
+   "action",
+   "the blue rises up the celery"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the picture board (blueprint) tubes"
+  ],
+  [
+   6.1,
+   "action",
+   "a ring around the stem"
+  ],
+  [
+   6.1,
+   "action",
+   "tiny tubes show inside the stem"
+  ],
+  [
+   6.1,
+   "word",
+   "TUBES!"
+  ],
+  [
+   9.69,
+   "new shot",
+   "the picture board (blueprint) like a straw"
+  ],
+  [
+   10.94,
+   "action",
+   "a ring around the straw"
+  ],
+  [
+   10.94,
+   "action",
+   "water goes up the straw"
+  ],
+  [
+   10.94,
+   "word",
+   "STRAW!"
+  ],
+  [
+   12.25,
+   "action",
+   "a ring around the stem"
+  ],
+  [
+   12.25,
+   "action",
+   "water goes up the stem's tubes"
+  ],
+  [
+   15.31,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   18.17,
+   "sign",
+   "UP"
+  ],
+  [
+   18.52,
+   "sign",
+   "DOWN"
+  ],
+  [
+   19.82,
+   "thinking dot",
+   "1"
+  ],
+  [
+   20.5,
+   "thinking dot",
+   "2"
+  ],
+  [
+   21.17,
+   "thinking dot",
+   "3"
+  ],
+  [
+   21.66,
+   "answer",
+   "UP"
+  ],
+  [
+   22.81,
+   "new place",
+   "the sunny lab window up answer"
+  ],
+  [
+   23.09,
+   "action",
+   "the water rises up the stem"
+  ],
+  [
+   23.09,
+   "word",
+   "UP!"
+  ],
+  [
+   25.79,
+   "action",
+   "the water reaches the leaves"
+  ],
+  [
+   26.88,
+   "new place",
+   "the picture board (blueprint) celery"
+  ],
+  [
+   27.4,
+   "action",
+   "a part lights up"
+  ],
+  [
+   29.83,
+   "action",
+   "the blue starts to rise"
+  ],
+  [
+   29.83,
+   "word",
+   "WATCH!"
+  ],
+  [
+   31.25,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   33.54,
+   "sign",
+   "UP"
+  ],
+  [
+   33.89,
+   "sign",
+   "STAY"
+  ],
+  [
+   36.27,
+   "thinking dot",
+   "1"
+  ],
+  [
+   36.94,
+   "thinking dot",
+   "2"
+  ],
+  [
+   37.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   38.1,
+   "answer",
+   "UP"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the picture board (blueprint) celery answer"
+  ],
+  [
+   39.66,
+   "action",
+   "the blue climbs up the celery"
+  ],
+  [
+   40.05,
+   "word",
+   "UP IT GOES!"
+  ],
+  [
+   43.47,
+   "action",
+   "the leaves turn a little blue"
+  ],
+  [
+   44.69,
+   "new place",
+   "Gizmo's lab straw copy"
+  ],
+  [
+   45.49,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   47.24,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   47.24,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   47.24,
+   "word",
+   "SLURP!"
+  ],
+  [
+   50.94,
+   "new place",
+   "the flower meadow meadow"
+  ],
+  [
+   51.31,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   54.68,
+   "word",
+   "ROOTS!"
+  ],
+  [
+   55.37,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   55.67,
+   "word",
+   "STEM!"
+  ],
+  [
+   56.56,
+   "new place",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   58.99,
+   "sign",
+   "STRAWS"
+  ],
+  [
+   59.34,
+   "sign",
+   "SPOONS"
+  ],
+  [
+   61.19,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.87,
+   "thinking dot",
+   "2"
+  ],
+  [
+   62.54,
+   "thinking dot",
+   "3"
+  ],
+  [
+   63.03,
+   "answer",
+   "STRAWS"
+  ],
+  [
+   64.38,
+   "new place",
+   "the sunny lab window straws answer"
+  ],
+  [
+   64.46,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   64.46,
+   "word",
+   "STRAWS!"
+  ],
+  [
+   67.1,
+   "action",
+   "the water rises up the stem"
+  ],
+  [
+   68.44,
+   "new place",
+   "the picture board (blueprint) question 6b"
+  ],
+  [
+   71.25,
+   "sign",
+   "LEAVES"
+  ],
+  [
+   71.6,
+   "sign",
+   "SOIL"
+  ],
+  [
+   73.73,
+   "thinking dot",
+   "1"
+  ],
+  [
+   74.4,
+   "thinking dot",
+   "2"
+  ],
+  [
+   75.07,
+   "thinking dot",
+   "3"
+  ],
+  [
+   75.56,
+   "answer",
+   "LEAVES"
+  ],
+  [
+   76.88,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   77.19,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   79.02,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   79.28,
+   "word",
+   "UP!"
+  ],
+  [
+   80.43,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   80.96,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   82.19,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   85.0,
+   "action",
+   "the water rises up the stem"
+  ],
+  [
+   87.78,
+   "action",
+   "a ring around the leaves"
+  ],
+  [
+   87.78,
+   "word",
+   "LEAVES?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How does water get up a stem? Let's find out!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.2255416666666665,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.3
+    ],
+    [
+     "does",
+     0.3,
+     0.52
+    ],
+    [
+     "water",
+     0.52,
+     1.0
+    ],
+    [
+     "get",
+     1.0,
+     1.17
+    ],
+    [
+     "up",
+     1.17,
+     1.29
+    ],
+    [
+     "a",
+     1.29,
+     1.32
+    ],
+    [
+     "stem?",
+     1.32,
+     1.89
+    ],
+    [
+     "Let's",
+     2.22,
+     2.47
+    ],
+    [
+     "find",
+     2.47,
+     2.85
+    ],
+    [
+     "out!",
+     2.85,
+     3.22
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: stem",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Inside the stem, there are tiny tubes. They run all the way up the plant.",
+   "t0": 4.0625,
+   "t1": 9.6875,
+   "v0": 4.1855416666666665,
+   "dur": 5.053416666666666,
+   "words": [
+    [
+     "Inside",
+     0.0,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.62
+    ],
+    [
+     "stem,",
+     0.62,
+     1.17
+    ],
+    [
+     "there",
+     1.17,
+     1.33
+    ],
+    [
+     "are",
+     1.33,
+     1.42
+    ],
+    [
+     "tiny",
+     1.42,
+     1.91
+    ],
+    [
+     "tubes.",
+     1.91,
+     2.59
+    ],
+    [
+     "They",
+     3.07,
+     3.22
+    ],
+    [
+     "run",
+     3.22,
+     3.5
+    ],
+    [
+     "all",
+     3.5,
+     3.91
+    ],
+    [
+     "the",
+     3.91,
+     3.97
+    ],
+    [
+     "way",
+     3.97,
+     4.23
+    ],
+    [
+     "up",
+     4.23,
+     4.39
+    ],
+    [
+     "the",
+     4.39,
+     4.48
+    ],
+    [
+     "plant.",
+     4.48,
+     5.05
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "tubes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The tubes work like a straw! They move water up, from the roots to the leaves.",
+   "t0": 9.6875,
+   "t1": 15.3125,
+   "v0": 9.778958333333332,
+   "dur": 5.231458333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "tubes",
+     0.1,
+     0.66
+    ],
+    [
+     "work",
+     0.66,
+     0.94
+    ],
+    [
+     "like",
+     0.94,
+     1.12
+    ],
+    [
+     "a",
+     1.12,
+     1.16
+    ],
+    [
+     "straw!",
+     1.16,
+     1.86
+    ],
+    [
+     "They",
+     2.34,
+     2.47
+    ],
+    [
+     "move",
+     2.47,
+     2.77
+    ],
+    [
+     "water",
+     2.77,
+     3.26
+    ],
+    [
+     "up,",
+     3.26,
+     3.57
+    ],
+    [
+     "from",
+     3.57,
+     3.77
+    ],
+    [
+     "the",
+     3.77,
+     3.84
+    ],
+    [
+     "roots",
+     3.84,
+     4.26
+    ],
+    [
+     "to",
+     4.26,
+     4.37
+    ],
+    [
+     "the",
+     4.37,
+     4.49
+    ],
+    [
+     "leaves.",
+     4.49,
+     5.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "like a straw",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Which way does the water go in the stem? Up, or down?",
+   "t0": 15.3125,
+   "t1": 22.8125,
+   "v0": 15.550416666666663,
+   "dur": 3.786375,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.23
+    ],
+    [
+     "way",
+     0.23,
+     0.46
+    ],
+    [
+     "does",
+     0.46,
+     0.7
+    ],
+    [
+     "the",
+     0.7,
+     0.76
+    ],
+    [
+     "water",
+     0.76,
+     1.17
+    ],
+    [
+     "go",
+     1.17,
+     1.43
+    ],
+    [
+     "in",
+     1.43,
+     1.53
+    ],
+    [
+     "the",
+     1.53,
+     1.6
+    ],
+    [
+     "stem?",
+     1.6,
+     2.19
+    ],
+    [
+     "Up,",
+     2.62,
+     2.92
+    ],
+    [
+     "or",
+     2.92,
+     3.19
+    ],
+    [
+     "down?",
+     3.19,
+     3.786
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Up! Up the tiny tubes, all the way to the leaves.",
+   "t0": 22.8125,
+   "t1": 26.875,
+   "v0": 23.076791666666665,
+   "dur": 3.430083333333333,
+   "words": [
+    [
+     "Up!",
+     0.01,
+     0.4
+    ],
+    [
+     "Up",
+     0.4,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.66
+    ],
+    [
+     "tiny",
+     0.66,
+     1.1
+    ],
+    [
+     "tubes,",
+     1.1,
+     1.67
+    ],
+    [
+     "all",
+     1.92,
+     2.17
+    ],
+    [
+     "the",
+     2.17,
+     2.24
+    ],
+    [
+     "way",
+     2.24,
+     2.5
+    ],
+    [
+     "to",
+     2.5,
+     2.61
+    ],
+    [
+     "the",
+     2.61,
+     2.71
+    ],
+    [
+     "leaves.",
+     2.71,
+     3.43
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "up answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here is celery, standing in blue water. Watch the blue!",
+   "t0": 26.875,
+   "t1": 31.25,
+   "v0": 27.046875,
+   "dur": 3.7554583333333333,
+   "words": [
+    [
+     "Here",
+     0.0,
+     0.27
+    ],
+    [
+     "is",
+     0.27,
+     0.35
+    ],
+    [
+     "celery,",
+     0.35,
+     0.9
+    ],
+    [
+     "standing",
+     0.9,
+     1.43
+    ],
+    [
+     "in",
+     1.43,
+     1.57
+    ],
+    [
+     "blue",
+     1.57,
+     1.8
+    ],
+    [
+     "water.",
+     1.8,
+     2.36
+    ],
+    [
+     "Watch",
+     2.78,
+     3.12
+    ],
+    [
+     "the",
+     3.12,
+     3.22
+    ],
+    [
+     "blue!",
+     3.22,
+     3.75
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "celery",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What will the blue water do? Go up the celery, or stay in the glass?",
+   "t0": 31.25,
+   "t1": 39.375,
+   "v0": 31.342333333333336,
+   "dur": 4.439041666666666,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.18
+    ],
+    [
+     "will",
+     0.18,
+     0.38
+    ],
+    [
+     "the",
+     0.38,
+     0.48
+    ],
+    [
+     "blue",
+     0.48,
+     0.8
+    ],
+    [
+     "water",
+     0.8,
+     1.23
+    ],
+    [
+     "do?",
+     1.23,
+     1.65
+    ],
+    [
+     "Go",
+     2.05,
+     2.2
+    ],
+    [
+     "up",
+     2.2,
+     2.32
+    ],
+    [
+     "the",
+     2.32,
+     2.43
+    ],
+    [
+     "celery,",
+     2.43,
+     3.06
+    ],
+    [
+     "or",
+     3.06,
+     3.21
+    ],
+    [
+     "stay",
+     3.21,
+     3.57
+    ],
+    [
+     "in",
+     3.57,
+     3.7
+    ],
+    [
+     "the",
+     3.7,
+     3.77
+    ],
+    [
+     "glass?",
+     3.77,
+     4.439
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "It goes up! The blue climbs up the stalk, all the way to the leaves.",
+   "t0": 39.375,
+   "t1": 44.6875,
+   "v0": 39.521375000000006,
+   "dur": 4.701083333333333,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.14
+    ],
+    [
+     "goes",
+     0.14,
+     0.53
+    ],
+    [
+     "up!",
+     0.53,
+     0.85
+    ],
+    [
+     "The",
+     1.3,
+     1.41
+    ],
+    [
+     "blue",
+     1.41,
+     1.72
+    ],
+    [
+     "climbs",
+     1.72,
+     2.18
+    ],
+    [
+     "up",
+     2.18,
+     2.3
+    ],
+    [
+     "the",
+     2.3,
+     2.4
+    ],
+    [
+     "stalk,",
+     2.4,
+     2.98
+    ],
+    [
+     "all",
+     2.98,
+     3.36
+    ],
+    [
+     "the",
+     3.36,
+     3.44
+    ],
+    [
+     "way",
+     3.44,
+     3.72
+    ],
+    [
+     "to",
+     3.72,
+     3.84
+    ],
+    [
+     "the",
+     3.84,
+     3.95
+    ],
+    [
+     "leaves.",
+     3.95,
+     4.7
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "celery answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Be a straw! Stand up tall and sip. Slurp, slurp!",
+   "t0": 44.6875,
+   "t1": 50.9375,
+   "v0": 44.762458333333335,
+   "dur": 3.5315,
+   "words": [
+    [
+     "Be",
+     0.0,
+     0.16
+    ],
+    [
+     "a",
+     0.16,
+     0.21
+    ],
+    [
+     "straw!",
+     0.21,
+     0.73
+    ],
+    [
+     "Stand",
+     0.73,
+     1.06
+    ],
+    [
+     "up",
+     1.06,
+     1.2
+    ],
+    [
+     "tall",
+     1.2,
+     1.56
+    ],
+    [
+     "and",
+     1.56,
+     1.67
+    ],
+    [
+     "sip.",
+     1.67,
+     2.12
+    ],
+    [
+     "Slurp,",
+     2.48,
+     2.94
+    ],
+    [
+     "slurp!",
+     2.94,
+     3.53
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "straw copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "These flowers drink the same way. Water goes in the roots and up the stem.",
+   "t0": 50.9375,
+   "t1": 56.5625,
+   "v0": 51.03395833333334,
+   "dur": 5.180791666666667,
+   "words": [
+    [
+     "These",
+     0.0,
+     0.28
+    ],
+    [
+     "flowers",
+     0.28,
+     0.92
+    ],
+    [
+     "drink",
+     0.92,
+     1.24
+    ],
+    [
+     "the",
+     1.24,
+     1.34
+    ],
+    [
+     "same",
+     1.34,
+     1.77
+    ],
+    [
+     "way.",
+     1.77,
+     2.14
+    ],
+    [
+     "Water",
+     2.62,
+     2.96
+    ],
+    [
+     "goes",
+     2.96,
+     3.48
+    ],
+    [
+     "in",
+     3.48,
+     3.59
+    ],
+    [
+     "the",
+     3.59,
+     3.65
+    ],
+    [
+     "roots",
+     3.65,
+     4.21
+    ],
+    [
+     "and",
+     4.21,
+     4.34
+    ],
+    [
+     "up",
+     4.34,
+     4.53
+    ],
+    [
+     "the",
+     4.53,
+     4.64
+    ],
+    [
+     "stem.",
+     4.64,
+     5.18
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "meadow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The tubes in a stem are like what? Straws, or spoons?",
+   "t0": 56.5625,
+   "t1": 64.375,
+   "v0": 56.75475,
+   "dur": 3.9514583333333335,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "tubes",
+     0.11,
+     0.57
+    ],
+    [
+     "in",
+     0.57,
+     0.65
+    ],
+    [
+     "a",
+     0.65,
+     0.69
+    ],
+    [
+     "stem",
+     0.69,
+     1.08
+    ],
+    [
+     "are",
+     1.08,
+     1.17
+    ],
+    [
+     "like",
+     1.17,
+     1.42
+    ],
+    [
+     "what?",
+     1.42,
+     1.87
+    ],
+    [
+     "Straws,",
+     2.24,
+     2.96
+    ],
+    [
+     "or",
+     2.96,
+     3.11
+    ],
+    [
+     "spoons?",
+     3.11,
+     3.95
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Straws! Tiny straws inside the stem carry water up.",
+   "t0": 64.375,
+   "t1": 68.4375,
+   "v0": 64.44620833333335,
+   "dur": 3.7471666666666668,
+   "words": [
+    [
+     "Straws!",
+     0.01,
+     0.53
+    ],
+    [
+     "Tiny",
+     0.86,
+     1.21
+    ],
+    [
+     "straws",
+     1.21,
+     1.73
+    ],
+    [
+     "inside",
+     1.73,
+     2.21
+    ],
+    [
+     "the",
+     2.21,
+     2.27
+    ],
+    [
+     "stem",
+     2.27,
+     2.65
+    ],
+    [
+     "carry",
+     2.65,
+     3.0
+    ],
+    [
+     "water",
+     3.0,
+     3.45
+    ],
+    [
+     "up.",
+     3.45,
+     3.747
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "straws answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does the stem take the water? To the leaves, or back to the soil?",
+   "t0": 68.4375,
+   "t1": 76.875,
+   "v0": 68.73337500000002,
+   "dur": 4.506541666666666,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.13
+    ],
+    [
+     "does",
+     0.13,
+     0.37
+    ],
+    [
+     "the",
+     0.37,
+     0.46
+    ],
+    [
+     "stem",
+     0.46,
+     0.91
+    ],
+    [
+     "take",
+     0.91,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.27
+    ],
+    [
+     "water?",
+     1.27,
+     1.88
+    ],
+    [
+     "To",
+     2.31,
+     2.42
+    ],
+    [
+     "the",
+     2.42,
+     2.52
+    ],
+    [
+     "leaves,",
+     2.52,
+     3.19
+    ],
+    [
+     "or",
+     3.19,
+     3.34
+    ],
+    [
+     "back",
+     3.34,
+     3.65
+    ],
+    [
+     "to",
+     3.65,
+     3.78
+    ],
+    [
+     "the",
+     3.78,
+     3.86
+    ],
+    [
+     "soil?",
+     3.86,
+     4.507
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6b",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "To the leaves! Say it with me. Up the stem! One more time. Up the stem!",
+   "t0": 76.875,
+   "t1": 82.1875,
+   "v0": 76.9799166666667,
+   "dur": 4.790666666666667,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.21
+    ],
+    [
+     "leaves!",
+     0.21,
+     0.89
+    ],
+    [
+     "Say",
+     0.89,
+     1.22
+    ],
+    [
+     "it",
+     1.22,
+     1.31
+    ],
+    [
+     "with",
+     1.31,
+     1.55
+    ],
+    [
+     "me.",
+     1.55,
+     1.8
+    ],
+    [
+     "Up",
+     2.04,
+     2.19
+    ],
+    [
+     "the",
+     2.19,
+     2.3
+    ],
+    [
+     "stem!",
+     2.3,
+     3.02
+    ],
+    [
+     "One",
+     3.02,
+     3.18
+    ],
+    [
+     "more",
+     3.18,
+     3.45
+    ],
+    [
+     "time.",
+     3.45,
+     3.98
+    ],
+    [
+     "Up",
+     3.98,
+     4.16
+    ],
+    [
+     "the",
+     4.16,
+     4.26
+    ],
+    [
+     "stem!",
+     4.26,
+     4.79
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Roots take in water, and tiny tubes carry it up the stem. But what happens in the leaves?",
+   "t0": 82.1875,
+   "t1": 88.97270833333337,
+   "v0": 82.31058333333337,
+   "dur": 6.242125,
+   "words": [
+    [
+     "Roots",
+     0.01,
+     0.36
+    ],
+    [
+     "take",
+     0.36,
+     0.66
+    ],
+    [
+     "in",
+     0.66,
+     0.77
+    ],
+    [
+     "water,",
+     0.77,
+     1.56
+    ],
+    [
+     "and",
+     1.56,
+     1.72
+    ],
+    [
+     "tiny",
+     1.72,
+     2.18
+    ],
+    [
+     "tubes",
+     2.18,
+     2.69
+    ],
+    [
+     "carry",
+     2.69,
+     3.06
+    ],
+    [
+     "it",
+     3.06,
+     3.15
+    ],
+    [
+     "up",
+     3.15,
+     3.29
+    ],
+    [
+     "the",
+     3.29,
+     3.4
+    ],
+    [
+     "stem.",
+     3.4,
+     3.95
+    ],
+    [
+     "But",
+     4.46,
+     4.56
+    ],
+    [
+     "what",
+     4.56,
+     4.76
+    ],
+    [
+     "happens",
+     4.76,
+     5.3
+    ],
+    [
+     "in",
+     5.3,
+     5.41
+    ],
+    [
+     "the",
+     5.41,
+     5.47
+    ],
+    [
+     "leaves?",
+     5.47,
+     6.24
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

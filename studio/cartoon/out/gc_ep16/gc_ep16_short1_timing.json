@@ -1,0 +1,1665 @@
+{
+ "id": "gc_ep16_short1",
+ "total": 88.28883333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.3,
+  "shots": 14,
+  "visual_changes": 72,
+  "mean_gap": 1.23,
+  "longest_gap": 5.0,
+  "longest_gap_at": 80.6,
+  "over_6s": [],
+  "places": [
+   "gsoil",
+   "gbench",
+   "glab",
+   "ggarden"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 15.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.31,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "178/178",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 29.4,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: roots"
+  ],
+  [
+   0.3,
+   "action",
+   "drops of water move from the soil into the root hairs"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the picture board (blueprint) roots drink"
+  ],
+  [
+   7.35,
+   "action",
+   "a ring around the roots"
+  ],
+  [
+   7.35,
+   "word",
+   "ROOTS!"
+  ],
+  [
+   8.59,
+   "action",
+   "water fills the roots"
+  ],
+  [
+   9.69,
+   "new shot",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   10.19,
+   "action",
+   "a part lights up"
+  ],
+  [
+   11.61,
+   "sign",
+   "MOUTH"
+  ],
+  [
+   11.96,
+   "sign",
+   "ROOTS"
+  ],
+  [
+   13.72,
+   "thinking dot",
+   "1"
+  ],
+  [
+   14.39,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.06,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.55,
+   "answer",
+   "ROOTS"
+  ],
+  [
+   16.88,
+   "new place",
+   "under the ground (cutaway) roots answer"
+  ],
+  [
+   17.14,
+   "action",
+   "a part lights up"
+  ],
+  [
+   17.14,
+   "word",
+   "ROOTS!"
+  ],
+  [
+   19.0,
+   "action",
+   "water fills the roots"
+  ],
+  [
+   20.62,
+   "new place",
+   "the picture board (blueprint) question 1b"
+  ],
+  [
+   21.02,
+   "action",
+   "a ring around the roots"
+  ],
+  [
+   23.08,
+   "sign",
+   "SOIL"
+  ],
+  [
+   23.43,
+   "sign",
+   "SKY"
+  ],
+  [
+   25.24,
+   "thinking dot",
+   "1"
+  ],
+  [
+   25.91,
+   "thinking dot",
+   "2"
+  ],
+  [
+   26.59,
+   "thinking dot",
+   "3"
+  ],
+  [
+   27.07,
+   "answer",
+   "SOIL"
+  ],
+  [
+   28.44,
+   "new shot",
+   "the picture board (blueprint) root hairs"
+  ],
+  [
+   31.95,
+   "action",
+   "a part lights up"
+  ],
+  [
+   31.95,
+   "word",
+   "HAIRS!"
+  ],
+  [
+   33.48,
+   "action",
+   "drops of water move from the soil into the root hairs"
+  ],
+  [
+   35.1,
+   "action",
+   "the root fills with water"
+  ],
+  [
+   36.56,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   37.06,
+   "action",
+   "a part lights up"
+  ],
+  [
+   39.19,
+   "sign",
+   "HAIRS"
+  ],
+  [
+   39.54,
+   "sign",
+   "FEET"
+  ],
+  [
+   41.39,
+   "thinking dot",
+   "1"
+  ],
+  [
+   42.06,
+   "thinking dot",
+   "2"
+  ],
+  [
+   42.73,
+   "thinking dot",
+   "3"
+  ],
+  [
+   43.22,
+   "answer",
+   "HAIRS"
+  ],
+  [
+   44.38,
+   "new place",
+   "Gizmo's work bench hairs answer"
+  ],
+  [
+   44.96,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   44.96,
+   "word",
+   "SIP, SIP!"
+  ],
+  [
+   47.57,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   49.06,
+   "new place",
+   "Gizmo's lab wiggle copy"
+  ],
+  [
+   49.19,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   49.19,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   49.19,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   51.33,
+   "action",
+   "Gizmo points down"
+  ],
+  [
+   55.94,
+   "new place",
+   "the picture board (blueprint) nutrients"
+  ],
+  [
+   56.65,
+   "action",
+   "drops of water carry plant food into the root"
+  ],
+  [
+   58.31,
+   "word",
+   "PLANT FOOD!"
+  ],
+  [
+   61.56,
+   "new shot",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   63.42,
+   "sign",
+   "FOOD"
+  ],
+  [
+   63.77,
+   "sign",
+   "TOYS"
+  ],
+  [
+   65.69,
+   "thinking dot",
+   "1"
+  ],
+  [
+   66.37,
+   "thinking dot",
+   "2"
+  ],
+  [
+   67.04,
+   "thinking dot",
+   "3"
+  ],
+  [
+   67.53,
+   "answer",
+   "FOOD"
+  ],
+  [
+   68.75,
+   "new place",
+   "Gizmo's garden food answer"
+  ],
+  [
+   69.29,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   69.29,
+   "word",
+   "YUM!"
+  ],
+  [
+   72.5,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   73.44,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   75.58,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.24,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.24,
+   "word",
+   "ROOTS!"
+  ],
+  [
+   77.74,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   79.65,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.62,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   85.62,
+   "action",
+   "a part lights up"
+  ],
+  [
+   85.62,
+   "word",
+   "HOW?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How do roots drink water? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.8861666666666665,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.28
+    ],
+    [
+     "do",
+     0.28,
+     0.53
+    ],
+    [
+     "roots",
+     0.53,
+     0.78
+    ],
+    [
+     "drink",
+     0.78,
+     1.09
+    ],
+    [
+     "water?",
+     1.09,
+     1.63
+    ],
+    [
+     "Let's",
+     1.9,
+     2.15
+    ],
+    [
+     "find",
+     2.15,
+     2.51
+    ],
+    [
+     "out!",
+     2.51,
+     2.886
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: roots",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Plants do not have mouths. A plant drinks with its roots, down in the soil.",
+   "t0": 3.75,
+   "t1": 9.6875,
+   "v0": 3.8461666666666665,
+   "dur": 5.367166666666667,
+   "words": [
+    [
+     "Plants",
+     0.0,
+     0.4
+    ],
+    [
+     "do",
+     0.4,
+     0.53
+    ],
+    [
+     "not",
+     0.53,
+     0.77
+    ],
+    [
+     "have",
+     0.77,
+     0.98
+    ],
+    [
+     "mouths.",
+     0.98,
+     1.77
+    ],
+    [
+     "A",
+     2.26,
+     2.32
+    ],
+    [
+     "plant",
+     2.32,
+     2.79
+    ],
+    [
+     "drinks",
+     2.79,
+     3.18
+    ],
+    [
+     "with",
+     3.18,
+     3.35
+    ],
+    [
+     "its",
+     3.35,
+     3.5
+    ],
+    [
+     "roots,",
+     3.5,
+     4.01
+    ],
+    [
+     "down",
+     4.01,
+     4.55
+    ],
+    [
+     "in",
+     4.55,
+     4.67
+    ],
+    [
+     "the",
+     4.67,
+     4.74
+    ],
+    [
+     "soil.",
+     4.74,
+     5.367
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "roots drink",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What does a plant drink with? A mouth, or its roots?",
+   "t0": 9.6875,
+   "t1": 16.875,
+   "v0": 9.753333333333332,
+   "dur": 3.475416666666667,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.18
+    ],
+    [
+     "does",
+     0.18,
+     0.32
+    ],
+    [
+     "a",
+     0.32,
+     0.37
+    ],
+    [
+     "plant",
+     0.37,
+     0.81
+    ],
+    [
+     "drink",
+     0.81,
+     1.18
+    ],
+    [
+     "with?",
+     1.18,
+     1.44
+    ],
+    [
+     "A",
+     1.79,
+     1.86
+    ],
+    [
+     "mouth,",
+     1.86,
+     2.44
+    ],
+    [
+     "or",
+     2.44,
+     2.67
+    ],
+    [
+     "its",
+     2.67,
+     2.81
+    ],
+    [
+     "roots?",
+     2.81,
+     3.47
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsoil",
+   "say": "Its roots! The roots take in water from the soil.",
+   "t0": 16.875,
+   "t1": 20.625,
+   "v0": 16.96875,
+   "dur": 3.3955,
+   "words": [
+    [
+     "Its",
+     0.0,
+     0.17
+    ],
+    [
+     "roots!",
+     0.17,
+     0.79
+    ],
+    [
+     "The",
+     1.08,
+     1.22
+    ],
+    [
+     "roots",
+     1.22,
+     1.62
+    ],
+    [
+     "take",
+     1.62,
+     1.92
+    ],
+    [
+     "in",
+     1.92,
+     2.03
+    ],
+    [
+     "water",
+     2.03,
+     2.47
+    ],
+    [
+     "from",
+     2.47,
+     2.68
+    ],
+    [
+     "the",
+     2.68,
+     2.75
+    ],
+    [
+     "soil.",
+     2.75,
+     3.39
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "roots answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where do roots find water? In the soil, or in the sky?",
+   "t0": 20.625,
+   "t1": 28.4375,
+   "v0": 20.90425,
+   "dur": 3.8484166666666666,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.13
+    ],
+    [
+     "do",
+     0.13,
+     0.39
+    ],
+    [
+     "roots",
+     0.39,
+     0.68
+    ],
+    [
+     "find",
+     0.68,
+     1.07
+    ],
+    [
+     "water?",
+     1.07,
+     1.61
+    ],
+    [
+     "In",
+     1.99,
+     2.1
+    ],
+    [
+     "the",
+     2.1,
+     2.18
+    ],
+    [
+     "soil,",
+     2.18,
+     2.82
+    ],
+    [
+     "or",
+     2.82,
+     3.03
+    ],
+    [
+     "in",
+     3.03,
+     3.16
+    ],
+    [
+     "the",
+     3.16,
+     3.23
+    ],
+    [
+     "sky?",
+     3.23,
+     3.848
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In the soil! Look closer. Roots have very fine hairs. Water moves from the soil into the tiny hairs.",
+   "t0": 28.4375,
+   "t1": 36.5625,
+   "v0": 28.49266666666667,
+   "dur": 7.752416666666667,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.18
+    ],
+    [
+     "soil!",
+     0.18,
+     0.78
+    ],
+    [
+     "Look",
+     0.78,
+     0.98
+    ],
+    [
+     "closer.",
+     0.98,
+     1.6
+    ],
+    [
+     "Roots",
+     2.07,
+     2.39
+    ],
+    [
+     "have",
+     2.39,
+     2.64
+    ],
+    [
+     "very",
+     2.64,
+     2.95
+    ],
+    [
+     "fine",
+     2.95,
+     3.46
+    ],
+    [
+     "hairs.",
+     3.46,
+     4.15
+    ],
+    [
+     "Water",
+     4.6,
+     4.99
+    ],
+    [
+     "moves",
+     4.99,
+     5.54
+    ],
+    [
+     "from",
+     5.54,
+     5.71
+    ],
+    [
+     "the",
+     5.71,
+     5.78
+    ],
+    [
+     "soil",
+     5.78,
+     6.32
+    ],
+    [
+     "into",
+     6.32,
+     6.49
+    ],
+    [
+     "the",
+     6.49,
+     6.61
+    ],
+    [
+     "tiny",
+     6.61,
+     7.09
+    ],
+    [
+     "hairs.",
+     7.09,
+     7.75
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "root hairs",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What soaks up the water? Tiny root hairs, or tiny feet?",
+   "t0": 36.5625,
+   "t1": 44.375,
+   "v0": 36.78508333333333,
+   "dur": 4.115833333333334,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.22
+    ],
+    [
+     "soaks",
+     0.22,
+     0.59
+    ],
+    [
+     "up",
+     0.59,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.81
+    ],
+    [
+     "water?",
+     0.81,
+     1.41
+    ],
+    [
+     "Tiny",
+     1.8,
+     2.15
+    ],
+    [
+     "root",
+     2.15,
+     2.4
+    ],
+    [
+     "hairs,",
+     2.4,
+     2.93
+    ],
+    [
+     "or",
+     2.93,
+     3.09
+    ],
+    [
+     "tiny",
+     3.09,
+     3.56
+    ],
+    [
+     "feet?",
+     3.56,
+     4.116
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Root hairs! They take in water from the soil, sip by sip.",
+   "t0": 44.375,
+   "t1": 49.0625,
+   "v0": 44.64091666666667,
+   "dur": 3.9754583333333335,
+   "words": [
+    [
+     "Root",
+     0.01,
+     0.32
+    ],
+    [
+     "hairs!",
+     0.32,
+     0.93
+    ],
+    [
+     "They",
+     1.24,
+     1.36
+    ],
+    [
+     "take",
+     1.36,
+     1.65
+    ],
+    [
+     "in",
+     1.65,
+     1.74
+    ],
+    [
+     "water",
+     1.74,
+     2.09
+    ],
+    [
+     "from",
+     2.09,
+     2.29
+    ],
+    [
+     "the",
+     2.29,
+     2.36
+    ],
+    [
+     "soil,",
+     2.36,
+     2.93
+    ],
+    [
+     "sip",
+     2.93,
+     3.29
+    ],
+    [
+     "by",
+     3.29,
+     3.51
+    ],
+    [
+     "sip.",
+     3.51,
+     3.97
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "hairs answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Wiggle your fingers, like tiny root hairs. Wiggle, wiggle!",
+   "t0": 49.0625,
+   "t1": 55.9375,
+   "v0": 49.156375000000004,
+   "dur": 4.184083333333334,
+   "words": [
+    [
+     "Wiggle",
+     0.03,
+     0.37
+    ],
+    [
+     "your",
+     0.37,
+     0.55
+    ],
+    [
+     "fingers,",
+     0.55,
+     1.21
+    ],
+    [
+     "like",
+     1.21,
+     1.47
+    ],
+    [
+     "tiny",
+     1.47,
+     1.94
+    ],
+    [
+     "root",
+     1.94,
+     2.17
+    ],
+    [
+     "hairs.",
+     2.17,
+     2.79
+    ],
+    [
+     "Wiggle,",
+     3.17,
+     3.66
+    ],
+    [
+     "wiggle!",
+     3.66,
+     4.18
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "wiggle copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The water brings tiny bits of plant food from the soil, called nutrients.",
+   "t0": 55.9375,
+   "t1": 61.5625,
+   "v0": 56.08045833333334,
+   "dur": 5.034375,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "water",
+     0.09,
+     0.57
+    ],
+    [
+     "brings",
+     0.57,
+     0.98
+    ],
+    [
+     "tiny",
+     0.98,
+     1.46
+    ],
+    [
+     "bits",
+     1.46,
+     1.72
+    ],
+    [
+     "of",
+     1.72,
+     1.82
+    ],
+    [
+     "plant",
+     1.82,
+     2.23
+    ],
+    [
+     "food",
+     2.23,
+     2.58
+    ],
+    [
+     "from",
+     2.58,
+     2.78
+    ],
+    [
+     "the",
+     2.78,
+     2.85
+    ],
+    [
+     "soil,",
+     2.85,
+     3.52
+    ],
+    [
+     "called",
+     3.88,
+     4.17
+    ],
+    [
+     "nutrients.",
+     4.17,
+     5.03
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "nutrients",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What comes in with the water? Plant food, or toys?",
+   "t0": 61.5625,
+   "t1": 68.75,
+   "v0": 61.654833333333336,
+   "dur": 3.5517916666666665,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.15
+    ],
+    [
+     "comes",
+     0.15,
+     0.5
+    ],
+    [
+     "in",
+     0.5,
+     0.6
+    ],
+    [
+     "with",
+     0.6,
+     0.78
+    ],
+    [
+     "the",
+     0.78,
+     0.85
+    ],
+    [
+     "water?",
+     0.85,
+     1.45
+    ],
+    [
+     "Plant",
+     1.77,
+     2.13
+    ],
+    [
+     "food,",
+     2.13,
+     2.66
+    ],
+    [
+     "or",
+     2.66,
+     2.79
+    ],
+    [
+     "toys?",
+     2.79,
+     3.55
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ggarden",
+   "say": "Plant food! The roots take in water and nutrients together.",
+   "t0": 68.75,
+   "t1": 73.4375,
+   "v0": 68.94662500000001,
+   "dur": 4.073291666666667,
+   "words": [
+    [
+     "Plant",
+     0.0,
+     0.34
+    ],
+    [
+     "food!",
+     0.34,
+     0.94
+    ],
+    [
+     "The",
+     1.37,
+     1.45
+    ],
+    [
+     "roots",
+     1.45,
+     1.82
+    ],
+    [
+     "take",
+     1.82,
+     2.12
+    ],
+    [
+     "in",
+     2.12,
+     2.23
+    ],
+    [
+     "water",
+     2.23,
+     2.82
+    ],
+    [
+     "and",
+     2.82,
+     2.96
+    ],
+    [
+     "nutrients",
+     2.96,
+     3.55
+    ],
+    [
+     "together.",
+     3.55,
+     4.07
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "food answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. Plants drink with their roots! One more time. Plants drink with their roots!",
+   "t0": 73.4375,
+   "t1": 80.625,
+   "v0": 73.55991666666668,
+   "dur": 6.739458333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.34
+    ],
+    [
+     "with",
+     0.34,
+     0.51
+    ],
+    [
+     "me,",
+     0.51,
+     0.73
+    ],
+    [
+     "friends.",
+     0.73,
+     1.38
+    ],
+    [
+     "Plants",
+     1.56,
+     2.02
+    ],
+    [
+     "drink",
+     2.02,
+     2.38
+    ],
+    [
+     "with",
+     2.38,
+     2.52
+    ],
+    [
+     "their",
+     2.52,
+     2.68
+    ],
+    [
+     "roots!",
+     2.68,
+     3.3
+    ],
+    [
+     "One",
+     3.76,
+     3.92
+    ],
+    [
+     "more",
+     3.92,
+     4.18
+    ],
+    [
+     "time.",
+     4.18,
+     4.79
+    ],
+    [
+     "Plants",
+     4.79,
+     5.35
+    ],
+    [
+     "drink",
+     5.35,
+     5.77
+    ],
+    [
+     "with",
+     5.77,
+     5.9
+    ],
+    [
+     "their",
+     5.9,
+     6.09
+    ],
+    [
+     "roots!",
+     6.09,
+     6.739
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Roots and their fine hairs take in water. But how does the water get up to the leaves? Let's see!",
+   "t0": 80.625,
+   "t1": 87.88883333333335,
+   "v0": 80.83937500000002,
+   "dur": 6.629458333333333,
+   "words": [
+    [
+     "Roots",
+     0.01,
+     0.5
+    ],
+    [
+     "and",
+     0.5,
+     0.62
+    ],
+    [
+     "their",
+     0.62,
+     0.75
+    ],
+    [
+     "fine",
+     0.75,
+     1.21
+    ],
+    [
+     "hairs",
+     1.21,
+     1.71
+    ],
+    [
+     "take",
+     1.71,
+     1.99
+    ],
+    [
+     "in",
+     1.99,
+     2.09
+    ],
+    [
+     "water.",
+     2.09,
+     2.68
+    ],
+    [
+     "But",
+     3.09,
+     3.21
+    ],
+    [
+     "how",
+     3.21,
+     3.5
+    ],
+    [
+     "does",
+     3.5,
+     3.72
+    ],
+    [
+     "the",
+     3.72,
+     3.79
+    ],
+    [
+     "water",
+     3.79,
+     4.25
+    ],
+    [
+     "get",
+     4.25,
+     4.43
+    ],
+    [
+     "up",
+     4.43,
+     4.57
+    ],
+    [
+     "to",
+     4.57,
+     4.68
+    ],
+    [
+     "the",
+     4.68,
+     4.78
+    ],
+    [
+     "leaves?",
+     4.78,
+     5.51
+    ],
+    [
+     "Let's",
+     5.9,
+     6.23
+    ],
+    [
+     "see!",
+     6.23,
+     6.629
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

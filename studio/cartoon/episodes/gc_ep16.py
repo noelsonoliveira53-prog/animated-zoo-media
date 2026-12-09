@@ -208,7 +208,8 @@ SHOTS = [
       fx=[HOP("w:Sugar!"), *UP("w:grow.", 1.4)], words=[("w:Sugar!", "SWEET!", .72, .22, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "Look closer at a leaf. It has tiny holes!", part=3, tag="holes", pcam=PBOARD, props=[b_holes()], cam2=W(BOARD, .9),
       fx=[ON("w:holes!", "#{p}lh-holes", "tiny holes show on the leaf"), PULSE("w:holes!", "#{p}lh-holes", 2, 1.02)], words=[("w:holes!", "HOLES!", .8, .14, 1.0, "sun", (.5, .3), .85)]),
-    S("paper_gz", BOARD, "Some water goes out of the holes, into the air. It floats away as water vapor.", part=3, tag="vapor", pcam=PBOARD, props=[b_holes()], cam2=W(BOARD, .9),
+    S("paper_gz", BOARD, "Some water goes out of the holes, into the air. It floats away as water vapor.", part=3, tag="vapor", pcam=(960, 620, 1350), pcam2=(960, 620, 1404), props=[prop("lh", A.leafholes, 960, 590, .58, p=(960, 700, .5))],      # its own 9:16 view: "holes" and "vapor" on one camera read as no change (pace_check, Short 3)
+      cam2=W(BOARD, .9),
       fx=[SETON("#{p}lh-holes"), VAPOR("w:goes", "#{p}lh-vap")], words=[("w:vapor.", "VAPOR!", .8, .14, 1.0, "sun", (.5, .3), .85)]),
     S("paper_gz", QBIG, "Where does that water go? Into the air, or into a rock?", part=3, q=True, tag="question 8", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08), props=[b_holes()],
       fx=[SETON("#{p}lh-holes"), ("signs", "w:air,", ["AIR", "ROCK"], 0, "wait:2.0")]),

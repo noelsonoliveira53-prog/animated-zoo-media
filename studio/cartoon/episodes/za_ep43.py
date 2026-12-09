@@ -380,8 +380,8 @@ for _s in SHOTS:
 
 # thumbnail (thumb.py): the promise: one seahorse with a big round tummy curled on green seagrass, Tula peeking; 1 word, none of the title's words, no watermark
 THUMBS = {
-    "za_ep43": {"place": "seagrass", "cam": (DADX - 60, 640, 1100),
-                "actors": [("turtle", 640, 700, .55, False, "")],
-                "props": [(A.seahorse, DADX, SAND, .62)],
-                "words": [("DADDY?!", 1420, 200, 170, "sun", -4)]},
+    "za_ep43": {"place": "seagrass", "cam": (DADX - 60, 560, 1100),
+                "actors": [("turtle", 620, 720, .5, False, "")],
+                "props": [(A.seahorse, DADX + 60, SAND + 60, .78)],
+                "words": [("DADDY?!", 560, 200, 170, "sun", -4)]},
 }

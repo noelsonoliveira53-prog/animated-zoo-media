@@ -6043,12 +6043,45 @@
   "date": "2026-12-14",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Carrying the Baby Seahorses?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 8 2026 about 7:30 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVbb1zNSjxHLehvNBK): Ocean week, Tula the sea turtle and a daddy seahorse."
+  "note": "Claimed Dec 8 2026 about 7:30 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVbb1zNSjxHLehvNBK): Ocean week, Tula the sea turtle and a daddy seahorse. Built and checked the same day (run note docs/cartoon/runs/za_ep43.md): plan check, listen.py --episode, stills of every shot (3 rounds), 4K render (1 of 1), pace 0 over 8 s, watermark and corner sheets, bookends, frames of the render and of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes.",
+  "description": "Who is carrying the baby seahorses? A little seahorse with a big, round tummy is holding on to the seagrass, and Tula the sea turtle wants to know what is inside. Is it a ball? A big snack? A bubble? Every guess is wrong... Then Tula has her very own idea. A gentle ocean adventure for ages 2-6 about waiting and watching, with questions to answer, babies to count, moves to copy and a little tune.\nKids see that a daddy seahorse carries the eggs in a pouch on his tummy, that a seahorse holds on to seagrass with its curly tail, and that a seahorse is a fish that swims standing up.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic (Seahorses); National Geographic Kids (Seahorse; Seahorse facts); IFAW (Seahorses); EBSCO Research Starters (Seahorses).\n\n#TheAnimatedZoo #Seahorse #SeaTurtle #KidsCartoon #KidsLearning",
+  "tags": [
+   "seahorse",
+   "seahorse for kids",
+   "baby seahorses",
+   "daddy seahorse",
+   "seahorse cartoon",
+   "sea turtle for kids",
+   "ocean animals for kids",
+   "sea animals for kids",
+   "under the sea",
+   "ocean story for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep43.jpg",
+  "thumb_text": "DADDY?!",
+  "seconds": 350.4,
+  "hashtags_topic": [
+   "#Seahorse",
+   "#SeaTurtle"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Seahorse",
+   "#SeaTurtle",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

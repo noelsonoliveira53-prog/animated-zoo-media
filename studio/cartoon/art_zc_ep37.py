@@ -7,7 +7,8 @@ and the zebra herd are art_za_ep21's, used as they are.
   kidneck    a board card: a child's head and shoulders (front view, a friendly face) with the neck shown open: SEVEN small bones stacked
              (-k0 at the bottom .. -k6 at the top); (0, 0) the middle of the shoulders' bottom; about 420 wide and 520 tall
   lookline   a dotted line that curves from (0, 0) out to the right and down to (dx, dy) and ends in a small arrow head (where she looks)
-  tongue_l   art_za_ep21.tongue mirrored (for a giraffe facing LEFT): anchored at its root (put it at the mouth)
+  tongue_r   art_za_ep21.tongue turned 50 degrees forward (for a giraffe facing RIGHT): anchored at its root (put it at the mouth)
+  tongue_l   tongue_r mirrored (for a giraffe facing LEFT)
 """
 import math
 import art, art2
@@ -51,7 +52,7 @@ def neckbones(pid, c=GIR):
             f'<path d="M{x1 - 30} {y1 - 70} q-70 -30 -90 -6 q36 30 90 28Z" fill="{c["fill"]}" stroke="{ln}" stroke-width="8"/>'
             + art.eye(f"{pid}-eye", x1 + 64, y1 - 64, 30, lashes=1, lid=c["fill"])
             + f'<path d="M{x1 + 140} {y1 + 40} q22 12 44 -4" stroke="{ln}" stroke-width="8" fill="none" stroke-linecap="round"/>')
-    inner = f'<path d="{neck_d}" fill="none" stroke="#f9dc8c" stroke-width="112" stroke-linecap="round" opacity=".9"/>'
+    inner = f'<path d="{neck_d}" fill="none" stroke="#d98f45" stroke-width="112" stroke-linecap="round" opacity=".95"/>'
     step = L / n; bl = step * .74
     bones = "".join(_bone(f"{pid}-b{k}", x0 + (x1 - x0) * (k + .5) / n, y0 + (y1 - y0) * (k + .5) / n, bl, 40, ang) for k in range(n))
     return (f'<g id="{pid}"><ellipse cx="0" cy="6" rx="200" ry="20" fill="#000" opacity=".1"/>' + _ol(shape, ln) + mane
@@ -87,6 +88,11 @@ def lookline(pid, dx=900, dy=160):
     return f'<g id="{pid}">{"".join(pts)}{head}</g>'
 
 
+def tongue_r(pid):
+    """art_za_ep21.tongue turned 50 degrees forward, so it reaches out from the mouth towards the leaves (not up over the snout: stills r1)."""
+    return f'<g id="{pid}"><g transform="rotate(50)">{A21.tongue(pid + "-in")}</g></g>'
+
+
 def tongue_l(pid):
-    """art_za_ep21.tongue mirrored, for a giraffe facing left."""
-    return f'<g id="{pid}"><g transform="scale(-1 1)">{A21.tongue(pid + "-in")}</g></g>'
+    """tongue_r mirrored, for a giraffe facing left."""
+    return f'<g id="{pid}"><g transform="scale(-1 1) rotate(50)">{A21.tongue(pid + "-in")}</g></g>'

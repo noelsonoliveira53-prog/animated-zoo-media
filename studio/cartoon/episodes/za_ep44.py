@@ -111,7 +111,7 @@ STAGES = {
     "leafwood": [HZ(420, GL), MI(1000, 600)],
     "moonpond": [HZ(360, GP), MI(1100, 560), PF()],
     "logglade": [HZ(560, GG), MI(1060, 600)],
-    "owlwood": [HZ(600, GO), MI(300, 620)],
+    "owlwood": [HZ(880, GO), MI(460, 620)],
     "zoo_eve": [MI(1180, 440)],
     **INTRO_STAGES,
 }
@@ -161,26 +161,26 @@ TB = lambda b: round(0.12 + b * 60 / 96, 2)      # seconds into a tune shot of b
 RHYME = "Wheee, wheee, from tree to tree, a little squirrel, sailing free! Arms out wide, it glides at night. A flying squirrel, what a sight!"
 
 HOOK = [HZ(880, GW)]
-TREE = [HZ(600, GO), MI(300, 620)]
-MEET = [HZ(600, GO), MI(300, 640)]
+TREE = [HZ(880, GO), MI(460, 620)]
+MEET = [HZ(880, GO), MI(460, 640)]
 GLADE = [HZ(560, GG), MI(1060, 600)]
 
 SHOTS = [
     # ------------------------------------------------------------ HOOK: the promise in the first seconds: something small sails from one tree to another
-    S("glidewood", (960, 520, 1800), "Who is gliding between the night trees? Look! Something small sails from one tree, all the way to another!", beat="hook", tag="hook: something sails between the trees",
-      cam2=(980, 480, 1560), actors=HOOK, hide=["milo"], props=[GL_("g1", 640, 330, .55, True), GL_("g2", 640, 330, .55, True)],
-      fx=[("face", 0.02, "hazel", "wow"), SCURRY(0.1, -60, 1.0), UPLOOK("w:Look!", -14), ("face", "w:another!", "hazel", "happy")] + GLIDE(0.3, "g1", 860, 160, 2.6) + GLIDE("w:sails", "g2", 860, 160, 2.6),
+    S("glidewood", (960, 700, 1560), "Who is gliding between the night trees? Look! Something small sails from one tree, all the way to another!", beat="hook", tag="hook: something sails between the trees",
+      cam2=(980, 690, 1400), actors=HOOK, hide=["milo"], props=[GL_("g1", 600, 400, .7, True), GL_("g2", 600, 400, .7, True)],
+      fx=[("face", 0.02, "hazel", "wow"), SCURRY(0.1, -60, 1.0), UPLOOK("w:Look!", -14), ("face", "w:another!", "hazel", "happy")] + GLIDE(0.2, "g1", 900, 150, 2.8) + GLIDE("w:sails", "g2", 900, 150, 2.8),
       words=[("w:gliding", "WHO?", .5, .5, .8, "sun"), ("w:another!", "TREE TO TREE!", .5, .62, .6, "pill")]),
-    S("glidewood", (960, 540, 1500), "Did it sail from tree to tree? Yes, or no?", q=True, beat="hook", tag="question: tree to tree", pause=3.2,
-      cam2=(960, 540, 1840), actors=HOOK, hide=["milo"], props=[GL_("g3", 1500, 470, .55, True)],
-      fx=[("face", 0.02, "hazel", "wow"), UPLOOK(0.1, -14), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:1.8")] + GLIDE("wait:0.4", "g3", -860, -140, 2.6)),
+    S("glidewood", (960, 700, 1500), "Did it sail from tree to tree? Yes, or no?", q=True, beat="hook", tag="question: tree to tree", pause=3.2,
+      cam2=(960, 680, 1840), actors=HOOK, hide=["milo"], props=[GL_("g3", 1480, 520, .7, True)],
+      fx=[("face", 0.02, "hazel", "wow"), UPLOOK(0.1, -14), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:1.8")] + GLIDE("w:sail", "g3", -860, 100, 2.6)),
     *intro_shots(),      # the main intro, right after the hook
     # ------------------------------------------------------------ GOAL: Hazel wants to find out who it is
     S("nightforest", WIDE, "Hello, I'm Milo! This is Hazel, the hedgehog. Hazel is awake at night. And look! Something sails by!", trans="cut", beat="goal", tag="Milo and Hazel in the night forest",
-      cam2=(960, 580, 1760), actors=[HZ(420, GN), MI(1000, 620)], props=[GL_("g4", 200, 330, .4, True)],
+      cam2=(960, 580, 1760), actors=[HZ(420, GN), MI(1000, 620)], props=[GL_("g4", 300, 260, .5, True)],
       fx=[("hop", "w:Milo!", "milo"), ("face", 0.02, "hazel", "happy"), SCURRY("w:Hazel,", 160, 1.4), ("fly", "w:awake", "milo", 1100, 600, 1.6), UPLOOK("w:Something", -14)]
-         + GLIDE("w:Something", "g4", 1500, 160, 2.4),
-      words=[("w:Hazel,", "HAZEL", .3, .5, .6, "pill"), ("w:sails", "LOOK!", .56, .3, .7, "sun")]),
+         + GLIDE("w:look!", "g4", 1400, 140, 2.6),
+      words=[("w:Hazel,", "HAZEL", .3, .5, .6, "pill"), ("w:sails", "LOOK!", .34, .3, .7, "sun")]),
     S("nightforest", CH("nightforest", stage=[HZ(580, GN)]), "Something small sailed from tree to tree! Who is it? I want to find out!", who="hazel", beat="goal", tag="Hazel: I want to find out",
       actors=[HZ(580, GN)], hide=["milo"], fx=[("face", 0.02, "hazel", "wow"), UPLOOK("w:sailed", -14), ("lookat", "w:want", "hazel", 0), ("face", "w:want", "hazel", "happy"), ("nod", "w:find", "hazel")],
       words=[("w:Who", "WHO?", .74, .22, .9, "sun"), ("w:find", "LET'S FIND OUT!", .72, .4, .52, "pill")]),
@@ -198,9 +198,9 @@ SHOTS = [
       fx=[("face", 0.02, "hazel", "happy"), SCURRY(0.3, 340, 3.0), ("fly", "w:Maybe", "milo", 1200, 620, 1.6), UPLOOK("w:leaf,", -10)],
       words=[("w:path.", "THE LEAFY PATH", .44, .24, .52, "pill"), ("w:leaf,", "A LEAF?", .44, .36, .62, "sun")]),
     S("leafwood", (1100, 640, 1500), "The wind blows. A leaf twirls, and twirls, and falls down to the ground. It does not sail to a tree.", beat="obstacle1", tag="a leaf falls down",
-      cam2=(1140, 640, 1340), actors=[HZ(700, GL), MI(1200, 620)], hide=["milo"], props=[WIND(1260, 560), prop("lf", A.leaffall, 1240, 420, 1.0, True), GL_("g5", 600, 330, .3, True)],
+      cam2=(1140, 640, 1340), actors=[HZ(700, GL), MI(1200, 620)], hide=["milo"], props=[WIND(1260, 560), prop("lf", A.leaffall, 1240, 420, 1.0, True), GL_("g5", 560, 290, .36, True)],
       fx=[("face", 0.02, "hazel", "wow")] + GUST(0.1) + LEAF("w:twirls,:1") + [UPLOOK("w:leaf", -10), ("lookat", "w:ground.", "hazel", 6), ("face", "w:not", "hazel", "happy")] + GLIDE("w:not", "g5", 1100, 100, 2.2),
-      words=[("w:twirls,:1", "TWIRL!", .7, .24, .8, "sun"), ("w:down", "DOWN, DOWN", .7, .36, .5, "pill")]),
+      words=[("w:twirls,:1", "TWIRL!", .42, .24, .8, "sun"), ("w:down", "DOWN, DOWN", .42, .36, .5, "pill")]),
     S("leafwood", (960, 640, 1400), "What does a leaf do? Fall down, or sail to a tree?", q=True, beat="obstacle1", tag="question: fall or sail", pause=3.2,
       cam2=(960, 640, 1720), actors=[HZ(600, GL)], hide=["milo"], props=[prop("lf", A.leaffall, 1250, 470, .9)],
       fx=[("face", 0.02, "hazel", "happy"), ("signs", "w:Fall", ["FALL", "SAIL"], 0, "wait:1.8"), UPLOOK("wait:0.6", -8)] + LEAF("w:leaf")[1:]),
@@ -212,23 +212,23 @@ SHOTS = [
       cam2=(760, 620, 1600), actors=[HZ(200, GP), MI(1100, 560), PF(760, 520)],
       fx=[("face", 0.02, "hazel", "happy"), SCURRY(0.3, 160, 2.0), ("fly", "w:Puff,:1", "milo", 1180, 600, 1.6), ("face", "w:Puff,:1", "hazel", "wow"), ("fly", "w:Puff,:1", "puff", 820, 480, 1.4)]
          + FLAP("w:Puff,:1", 13),
-      words=[("w:pond.", "THE POND", .44, .24, .6, "pill"), ("w:Puff!", "PUFF?", .44, .36, .7, "sun")]),
-    S("moonpond", (700, 640, 1100), "Puff flaps her wings. Flap, flap, flap! But the little shadow did not flap. It sailed!", beat="obstacle2", tag="Puff flaps",
-      cam2=(720, 640, 980), actors=[HZ(420, GP), PF(820, 480)], hide=["milo"],
-      fx=[("face", 0.02, "hazel", "happy"), ("fly", 0.2, "puff", 900, 460, 2.0)] + FLAP("w:flaps", 15) + FLAP("w:flap!", 7) + [("nod", "w:not", "hazel"), UPLOOK("w:not", -12)],
-      words=[("w:Flap,:1", "FLAP, FLAP!", .66, .24, .7, "sun"), ("w:not", "NO FLAPPING", .66, .36, .5, "pill")]),
-    S("moonpond", (780, 720, 1300), "Can you flap, like Puff? Flap, flap, flap!", q=True, beat="obstacle2", tag="copy me: flap like Puff", pause=3.0,
-      cam2=(780, 720, 1600), actors=[HZ(360, GP), PF(760, 540), MI(1180, 640)],
+      words=[("w:pond.", "THE POND", .34, .3, .6, "pill"), ("w:Puff!", "PUFF?", .34, .42, .7, "sun")]),
+    S("moonpond", (700, 700, 1400), "Puff flaps her wings. Flap, flap, flap! But the little shadow did not flap. It sailed!", beat="obstacle2", tag="Puff flaps",
+      cam2=(720, 700, 1250), actors=[HZ(420, GP), PF(820, 660)], hide=["milo"],
+      fx=[("face", 0.02, "hazel", "happy"), ("fly", 0.2, "puff", 900, 650, 2.0)] + FLAP("w:flaps", 15) + FLAP("w:flap!", 7) + [("nod", "w:not", "hazel"), UPLOOK("w:not", -12)],
+      words=[("w:Flap,:1", "FLAP, FLAP!", .32, .3, .7, "sun"), ("w:not", "NO FLAPPING", .32, .42, .5, "pill")]),
+    S("moonpond", (780, 780, 1300), "Can you flap, like Puff? Flap, flap, flap!", q=True, beat="obstacle2", tag="copy me: flap like Puff", pause=3.0,
+      cam2=(780, 770, 1600), actors=[HZ(360, GP), PF(880, 640), MI(1240, 740)],
       fx=[("face", 0.02, "hazel", "happy")] + FLAP("w:flap,:1", 9) + MFLAP("w:Flap,:1") + FLAP("wait:0.4", 15) + [("hop", "wait:0.6", "hazel"), ("hop", "wait:1.8", "milo")],
-      words=[("w:Flap,:1", "FLAP, FLAP!", .52, .22, .8, "sun"), ("wait:0.4", "YOUR TURN!", .52, .38, .62, "pill")]),
+      words=[("w:Flap,:1", "FLAP, FLAP!", .32, .26, .7, "sun"), ("wait:0.4", "YOUR TURN!", .32, .38, .6, "pill")]),
     S("moonpond", (760, 640, 1500), "Did you see the little shadow, up in the trees? Yes, or no?", q=True, beat="obstacle2", tag="question: did you see it", pause=3.2,
-      cam2=(760, 640, 1830), actors=[HZ(360, GP), PF(1000, 560)], props=[GL_("g6", 120, 320, .32, True)],
+      cam2=(760, 640, 1830), actors=[HZ(360, GP), PF(1000, 700)], props=[GL_("g6", 120, 380, .4, True)],
       fx=[("face", 0.02, "hazel", "happy"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:1.8")] + FLAP(0.2, 5) + GLIDE("w:shadow,", "g6", 1100, 90, 2.4)),
     # ------------------------------------------------------------ OBSTACLE 3: the clearing: is it Milo? No: Milo is right here, and Milo flaps too
     S("logglade", (900, 600, 1600), "Then Hazel looks at Milo. Maybe it was Milo! But Milo is right here. And Milo flaps his wings, too.", trans="cut", beat="obstacle3", tag="is it Milo?",
       cam2=(940, 620, 1400), actors=GLADE,
-      fx=[("face", 0.02, "hazel", "happy"), ("fly", "w:Milo!", "milo", 1060, 560, 1.0), UPLOOK("w:Milo!", -8), ("hop", "w:here.", "milo")] + MFLAP("w:flaps", 7) + [("face", "w:too.", "hazel", "wow")],
-      words=[("w:Milo!", "MILO?", .36, .24, .7, "sun"), ("w:flaps", "FLAP, FLAP!", .36, .38, .6, "pill")]),
+      fx=[("face", 0.02, "hazel", "happy"), ("fly", "w:Milo!", "milo", 1060, 640, 1.0), UPLOOK("w:Milo!", -8), ("hop", "w:here.", "milo")] + MFLAP("w:flaps", 7) + [("face", "w:too.", "hazel", "wow")],
+      words=[("w:Milo!", "MILO?", .36, .24, .7, "sun"), ("w:flaps", "FLAP, FLAP!", .3, .38, .6, "pill")]),
     S("logglade", CH("logglade", stage=GLADE), "It's not you, Milo. You flap. The little shadow keeps its arms out wide, and sails!", who="hazel", beat="obstacle3", tag="Hazel: not you, Milo",
       actors=GLADE, hide=["milo"], fx=[("face", 0.02, "hazel", "happy"), ("nod", "w:Milo.", "hazel"), UPLOOK("w:shadow", -12), ("lookat", "w:sails!", "hazel", 0)],
       words=[("w:Milo.", "NOT MILO!", .72, .22, .6, "pill"), ("w:wide,", "ARMS OUT WIDE", .72, .38, .5, "sun")]),
@@ -255,17 +255,17 @@ SHOTS = [
       fx=[("face", 0.02, "hazel", "wow"), ("show", "w:know!", "bulb"), UPLOOK("w:lands", -14), ("face", "w:wait", "hazel", "happy"), ("lookat", "w:wait", "hazel", 0), ("nod", "w:quietly,", "hazel"), UPLOOK("w:watch!", -10)],
       words=[("w:lands", "IT LANDS!", .74, .22, .6, "sun"), ("w:quietly,", "WAIT AND WATCH", .74, .36, .48, "pill")]),
     S("owlwood", WIDE, "So Hazel waits under the big old tree. She is very, very quiet. She watches, and waits.", trans="cut", beat="solution", tag="Hazel under the big old tree",
-      cam2=(1000, 560, 1640), actors=TREE,
-      fx=[("face", 0.02, "hazel", "happy"), SCURRY(0.2, 120, 1.6), ("fly", "w:quiet.", "milo", 360, 680, 1.6), UPLOOK("w:watches,", -12), UPLOOK("w:waits.", -16)],
-      words=[("w:quiet.", "VERY QUIET...", .36, .26, .6, "pill"), ("w:watches,", "WATCH...", .62, .45, .6, "sun")]),
+      cam2=(1000, 560, 1640), actors=[HZ(780, GO), MI(460, 620)],
+      fx=[("face", 0.02, "hazel", "happy"), SCURRY(0.2, 100, 1.6), ("fly", "w:quiet.", "milo", 470, 680, 1.6), UPLOOK("w:watches,", -12), UPLOOK("w:waits.", -16)],
+      words=[("w:quiet.", "VERY QUIET...", .46, .32, .6, "pill"), ("w:watches,", "WATCH...", .62, .45, .6, "sun")]),
     S("owlwood", (760, 700, 1300), "Can you wait quietly, like Hazel? Hands in your lap. Very, very quiet. Now watch the tree!", q=True, beat="solution", tag="copy me: wait quietly", pause=3.0,
-      cam2=(760, 690, 1600), actors=[HZ(600, GO), MI(400, 730)],
+      cam2=(760, 690, 1600), actors=[HZ(880, GO), MI(500, 730)],
       fx=[("face", 0.02, "hazel", "happy"), UPLOOK("w:watch", -14), ("face", "w:Very,", "milo", "wow"), ("hop", "wait:2.0", "milo")],
       words=[("w:lap.", "HANDS IN YOUR LAP", .58, .2, .48, "sun"), ("wait:0.4", "YOUR TURN!", .58, .32, .62, "pill")]),
-    S("owlwood", (900, 480, 1600), "And down it comes! Wheee! It glides, with its arms out wide. It lifts its tail to slow down, and lands on the big tree!", beat="solution", tag="down it glides onto the branch",
-      cam2=(980, 520, 1400), actors=TREE, hide=["milo"], props=[GL_("g", -160, 140, .62), SQ(hidden=True)],
-      fx=[("face", 0.02, "hazel", "wow"), UPLOOK("w:comes!", -16)] + GLIDE("w:comes!", "g", 1220, 420, 4.0, fade=False)
-         + [("to", "w:tail", "#{p}g-tail", {"rotation": 180, "svgOrigin": "0 90", "duration": .5}, "it lifts its tail to slow down"),
+    S("owlwood", (900, 600, 1800), "And down it comes! Wheee! It glides, with its arms out wide. It lifts its tail to slow down, and lands on the big tree!", beat="solution", tag="down it glides onto the branch",
+      cam2=(960, 600, 1600), actors=TREE, hide=["milo"], props=[GL_("g", -250, 330, .62), SQ(hidden=True)],
+      fx=[("face", 0.02, "hazel", "wow"), UPLOOK("w:comes!", -16)] + GLIDE("w:comes!", "g", 1310, 230, 4.0, fade=False)
+         + [("to", "w:tail", "#{p}g-tail", {"scaleY": .55, "rotation": 20, "svgOrigin": "0 90", "duration": .5}, "it lifts its tail to slow down"),
             ("to", "w:lands", "#{p}g_w", {"opacity": 0, "duration": .2}, "")] + SQ_IN("w:lands") + [("face", "w:lands", "hazel", "happy")],
       words=[("w:Wheee!", "WHEEE!", .3, .3, .8, "sun"), ("w:lands", "LANDS!", .3, .44, .7, "pill")]),
     S("owlwood", (1000, 600, 1500), "Where did it land? On the tree, or in the pond?", q=True, beat="solution", tag="question: tree or pond", pause=3.2,
@@ -282,7 +282,7 @@ SHOTS = [
       actors=MEET, hide=["milo"], fx=[("face", 0.02, "hazel", "wow"), UPLOOK(0.1, -16), ("face", "w:awake", "hazel", "happy"), ("nod", "w:me!", "hazel")],
       words=[("w:Big,", "BIG EYES!", .72, .22, .66, "sun"), ("w:awake", "AWAKE AT NIGHT", .72, .38, .48, "pill")]),
     S("owlwood", (1060, 480, 1100), "The flying squirrel spreads its arms and legs. Look! A furry skin stretches out, like a kite!", beat="solution", tag="it spreads its furry skin",
-      cam2=(1060, 470, 960), actors=TREE, hide=["milo", "hazel"], props=[SQ(), prop("g", A.glider, 1060, 470, .62, True)],
+      cam2=(1060, 470, 960), actors=TREE, hide=["milo", "hazel"], props=[SQ(), prop("g", A.glider, 1060, 525, .62, True)],
       fx=[("to", "w:spreads", "#{p}sq_w", {"opacity": 0, "duration": .25}, "the squirrel spreads out"), ("to", "w:spreads", "#{p}g_w", {"opacity": 1, "duration": .25}, "")] + SKIN("w:skin"),
       words=[("w:skin", "FURRY SKIN!", .26, .36, .5, "sun"), ("w:kite!", "LIKE A KITE!", .26, .5, .5, "pill")]),
     S("owlwood", (960, 560, 1500), "Who was gliding between the night trees? A flying squirrel, or a fish?", q=True, beat="solution", tag="question: squirrel or fish", pause=3.2,
@@ -290,7 +290,7 @@ SHOTS = [
       fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("signs", "w:squirrel,", ["SQUIRREL", "FISH"], 0, "wait:1.8")] + BLINK("wait:0.8")),
     # ------------------------------------------------------------ the three facts, each with its question
     S("paper_blue", (960, 540, 1560), "A flying squirrel does not fly like a bird. It does not flap. It glides, from tree to tree!", beat="fact", tag="fact: it glides, it does not fly",
-      cam2=(960, 550, 1440), props=[prop("gp", A.glidepath, 640, 640, .9), prop("gf", A.glider, 1420, 470, .7)],
+      cam2=(960, 550, 1440), props=[prop("gp", A.glidepath, 640, 640, .9), prop("gf", A.glider, 1420, 520, .9)],
       fx=[("to", "w:flap.", "#{p}gf_w", {"rotation": -4, "duration": .3, "yoyo": True, "repeat": 3}, "the glider tips"),
           ("to", "w:glides,", "#{p}gp-arc", {"strokeDashoffset": -88, "duration": 2.0, "ease": "none"}, "the dashed path runs from tree to tree"),
           ("to", "w:glides,", "#{p}gf_w", {"x": "+=40", "y": "+=24", "duration": 1.0, "yoyo": True, "repeat": 1, "ease": "sine.inOut"}, "")],
@@ -306,17 +306,17 @@ SHOTS = [
       cam2=(960, 610, 1600), props=[prop("gf", A.glider, 960, 660, .8)],
       fx=[("signs", "w:skin,", ["SKIN", "NOSE"], 0, "wait:1.8")] + SKIN("w:glide?", "gf", 5)),
     S("paper_pink", (960, 540, 1560), "Flying squirrels come out at night. And their big eyes help them see in the dark!", beat="fact", tag="fact: out at night, big eyes",
-      cam2=(960, 550, 1440), props=[prop("sf", A.squirrel, 620, 860, 1.5), prop("skn", lambda q: A17.skycard(q, True), 1400, 470, .85)],
+      cam2=(960, 550, 1440), props=[prop("sf", A.squirrel, 620, 790, 1.4), prop("skn", lambda q: A17.skycard(q, True), 1400, 470, .85)],
       fx=[("to", "w:night.", "#{p}skn", {"scale": 1.08, "transformOrigin": "50% 50%", "duration": .3, "yoyo": True, "repeat": 3}, "the night card pulses"),
           ("to", "w:eyes", "#{p}sf-eyeL,#{p}sf-eyeR", {"scale": 1.15, "transformOrigin": "50% 50%", "duration": .3, "yoyo": True, "repeat": 3}, "its big eyes pulse")],
       words=[("w:night.", "OUT AT NIGHT", .74, .7, .44, "sun"), ("w:eyes", "BIG EYES!", .36, .26, .6, "pill")]),
     S("paper_pink", (960, 600, 1300), "When do flying squirrels come out? In the day, or at night?", q=True, beat="fact", tag="question: day or night", pause=3.2,
-      cam2=(960, 610, 1600), props=[prop("sf", A.squirrel, 960, 860, 1.1)],
+      cam2=(960, 610, 1600), props=[prop("sf", A.squirrel, 960, 800, 1.1)],
       fx=[("signs", "w:day,", ["DAY", "NIGHT"], 1, "wait:1.8")] + BLINK("w:come", "sf") + BLINK("wait:1.0", "sf")),
     # ------------------------------------------------------------ WARM ENDING: friends in the moonlight; the rhyme and the tune
     S("owlwood", WIDE, "All night long, Hazel and the flying squirrel are friends. It glides again, wheee, and lands on the big tree!", trans="cut", beat="ending", tag="friends all night",
       cam2=(980, 560, 1700), actors=MEET, props=[GL_("g7", -160, 160, .55), SQ(hidden=True)],
-      fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("fly", 0.3, "milo", 380, 660, 1.6), ("hop", "w:friends.", "hazel")]
+      fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("fly", 0.3, "milo", 470, 660, 1.6), ("hop", "w:friends.", "hazel")]
          + GLIDE("w:glides", "g7", 1220, 400, 2.4, fade=False) + [("to", "w:lands", "#{p}g7_w", {"opacity": 0, "duration": .2}, "")] + SQ_IN("w:lands") + [("hop", "w:lands", "hazel")],
       words=[("w:friends.", "FRIENDS!", .36, .24, .7, "sun"), ("w:wheee,", "WHEEE!", .36, .38, .6, "pill")]),
     S("owlwood", CH("owlwood", stage=MEET), "Hooray! I have a new friend! Waiting quietly, and watching, was the best way!", who="hazel", beat="ending", tag="Hazel: a new friend",
@@ -327,13 +327,13 @@ SHOTS = [
       words=[("w:Wheee,:1", "WHEEE!", .74, .22, .7, "sun"), ("w:Arms", "ARMS OUT WIDE!", .74, .34, .46, "pill"), ("w:sight!", "WHAT A SIGHT!", .74, .46, .48, "sun")]),
     S("owlwood", (960, 600, 1820), who="", sing=SING_PLAY, beat="song", tag="song: the squirrel tune", cam2=(900, 640, 1500),
       actors=MEET, props=[SQ()],
-      fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("fly", TB(1), "milo", 420, 600, 2.4), ("nod", TB(4), "hazel"), ("fly", TB(7.5), "milo", 520, 680, 2.2),
-          ("hop", TB(10), "hazel"), ("fly", TB(11), "milo", 400, 640, 1.6), ("hop", TB(14), "hazel")]
+      fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("fly", TB(1), "milo", 470, 600, 2.4), ("nod", TB(4), "hazel"), ("fly", TB(7.5), "milo", 520, 680, 2.2),
+          ("hop", TB(10), "hazel"), ("fly", TB(11), "milo", 470, 640, 1.6), ("hop", TB(14), "hazel")]
          + BLINK(TB(2)) + BLINK(TB(9))
          + [("to", TB(6), "#{p}sq-tail", {"rotation": -8, "svgOrigin": "-40 -20", "duration": .3, "yoyo": True, "repeat": 3}, "its tail wiggles"),
-            ("word", TB(0), "WHEEE!", {"x": 760, "y": 360, "size": 70, "cls": "sun", "hold": 4.4}),
-            ("word", TB(7.5), "ARMS OUT WIDE!", {"x": 760, "y": 360, "size": 56, "cls": "sun", "hold": 2.4}),
-            ("word", TB(13), "WHAT A SIGHT!", {"x": 760, "y": 360, "size": 56, "cls": "pill", "hold": 1.9})]),
+            ("word", TB(0), "WHEEE!", {"x": 830, "y": 330, "size": 70, "cls": "sun", "hold": 4.4}),
+            ("word", TB(7.5), "ARMS OUT WIDE!", {"x": 830, "y": 330, "size": 56, "cls": "sun", "hold": 2.4}),
+            ("word", TB(13), "WHAT A SIGHT!", {"x": 780, "y": 350, "size": 50, "cls": "pill", "hold": 1.9})]),
     S("owlwood", MC("owlwood", 820, stage=MEET), "Hazel, you waited, and you watched. That was your own idea!", beat="ending", tag="Milo: your own idea",
       actors=MEET, hide=["hazel"], fx=[("face", 0.02, "milo", "happy"), ("hop", "w:waited,", "milo"), ("hop", "w:idea!", "milo")],
       words=[("w:idea!", "YOUR IDEA!", .7, .24, .7, "sun")]),
@@ -343,16 +343,16 @@ SHOTS = [
       cam2=(960, 610, 1600), props=[prop("gf", A.glider, 960, 660, .8)],
       fx=[("signs", "w:glides,", ["GLIDES", "SWIMS"], 0, "wait:1.8"), ("to", "w:tree?", "#{p}gf_w", {"y": "-=24", "duration": .5, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "it glides gently")]),
     S("owlwood", WIDE, RHYME, trans="cut", beat="ending", tag="the closing rhyme", cam2=(980, 560, 1700),
-      actors=MEET, props=[SQ()],
-      fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("fly", "w:from", "milo", 380, 620, 1.6), ("nod", "w:Arms", "hazel"), ("hop", "w:flying", "hazel")] + BLINK("w:night."),
+      actors=[HZ(880, GO), MI(500, 780)], props=[SQ()],
+      fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("hop", "w:from", "milo"), ("nod", "w:Arms", "hazel"), ("hop", "w:flying", "hazel")] + BLINK("w:night."),
       words=[("w:Wheee,:1", "WHEEE!", .36, .26, .5, "sun"), ("w:Arms", "ARMS OUT WIDE!", .36, .36, .42, "pill"), ("w:sight!", "WHAT A SIGHT!", .36, .46, .44, "sun")]),
     S("owlwood", (980, 580, 1700), who="", sing=SING_END, beat="song", tag="song: the end", cam2=(980, 580, 1400),
       actors=MEET, props=[SQ()],
-      fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("hop", 0.6, "hazel"), ("fly", 1.0, "milo", 420, 640, 1.8), ("hop", 3.2, "hazel")] + BLINK(1.4),
+      fx=[("face", 0.02, "hazel", "happy"), UPLOOK(0.1, -16), ("hop", 0.6, "hazel"), ("fly", 1.0, "milo", 470, 640, 1.8), ("hop", 3.2, "hazel")] + BLINK(1.4),
       words=[(TB(3), "FRIENDS!", .3, .34, .8, "sun")]),
     S("owlwood", (900, 580, 1600), "What a quiet, starry night, with a new friend! See you on the next adventure, friends!", beat="ending", tag="goodbye: next adventure",
-      cam2=(920, 580, 1800), actors=[HZ(600, GO), MI(380, 640)], props=[SQ()],
-      fx=[("face", 0.02, "hazel", "happy"), ("hop", "w:starry", "milo"), ("hop", "w:See", "hazel"), ("hop", "w:new", "milo")] + BLINK("w:adventure,"),
+      cam2=(920, 580, 1800), actors=[HZ(880, GO), MI(500, 780)], props=[SQ()],
+      fx=[("face", 0.02, "hazel", "happy"), ("face", "w:starry", "milo", "happy"), ("hop", "w:See", "hazel"), ("face", "w:new", "milo", "wow")] + BLINK("w:adventure,"),
       words=[("w:friend!", "A NEW FRIEND!", .38, .26, .56, "sun"), ("w:See", "SEE YOU SOON!", .38, .38, .5, "pill")]),
     # the goodbye asks to like and subscribe (owner, Nov 27 2026 7:29 PM): Milo alone, the last shot before the closing intro; the zoo gate behind him
     S("zoo_eve", MC("zoo_eve", w=760), SUBSCRIBE_LINE, trans="cut", beat="ending", tag="goodbye: like and subscribe", actors=[MI(1180, 440, .68)], cam2=MC("zoo_eve", w=1150),
@@ -369,6 +369,18 @@ SHOTS[-4] = dict(SHOTS[-4], trans="cut")      # the closing intro enters on a cu
 for _s in SHOTS:
     if _s["q"] and _s["cam2"] and not isinstance(_s["cam"], str):
         _c, _c2 = _s["cam"], _s["cam2"]; _s["cam2"] = (_c2[0], _c2[1], max(_c2[2], round(_c[2] * 1.22)))
+
+# feet above the caption band (IMPROVE Dec 9: a two-line caption never sits on legs or feet): on the night places, wherever Hazel is in the
+# picture, each camera's middle is low enough that her feet end at 78% of the frame height or higher
+NIGHT = {"glidewood", "nightforest", "leafwood", "moonpond", "logglade", "owlwood"}
+for _s in SHOTS:
+    if _s["place"] not in NIGHT or "hazel" in _s["hide"]: continue
+    _hz = [a for a in (_s["actors"] if _s["actors"] is not None else STAGES[_s["place"]]) if a[0] == "hazel"]
+    if not _hz: continue
+    _fy = _hz[0][3]
+    for _k in ("cam", "cam2"):
+        _c = _s[_k]
+        if isinstance(_c, tuple): _s[_k] = (_c[0], max(_c[1], round(_fy - .1575 * _c[2])), _c[2])
 
 # thumbnail (thumb.py): the promise: a small squirrel gliding with its skin spread wide under a big moon; 1 word, none of the title's words, no watermark
 THUMBS = {

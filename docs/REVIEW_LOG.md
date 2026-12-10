@@ -532,3 +532,11 @@
 | 2026-12-09 | cartoon/zc_ep38.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2026-12-09 | cartoon/za_ep45.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2026-12-09 | cartoon/za_ep46.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-09 | cartoon/gc_ep17.mp4 | cartoon_lesson | FAIL | banned word in title/description: blood | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-09 | cartoon/gc_ep17_short1.mp4 | cartoon_short_90 | FAIL | banned word in title/description: blood | - | - |
+| 2026-12-09 | cartoon/gc_ep17_short2.mp4 | cartoon_short_90 | FAIL | banned word in title/description: blood | - | - |
+| 2026-12-09 | cartoon/gc_ep17_short3.mp4 | cartoon_short_90 | FAIL | banned word in title/description: blood | - | - |
+| 2026-12-10 | cartoon/gc_ep17.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-10 | cartoon/gc_ep17_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-10 | cartoon/gc_ep17_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-10 | cartoon/gc_ep17_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

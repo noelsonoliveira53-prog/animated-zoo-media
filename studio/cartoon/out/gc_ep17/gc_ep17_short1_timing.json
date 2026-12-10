@@ -1,0 +1,1696 @@
+{
+ "id": "gc_ep17_short1",
+ "total": 88.99000000000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.0,
+  "shots": 14,
+  "visual_changes": 74,
+  "mean_gap": 1.2,
+  "longest_gap": 5.27,
+  "longest_gap_at": 80.9,
+  "over_6s": [],
+  "places": [
+   "gtrack",
+   "glab",
+   "gpark",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 14.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.36,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "182/182",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 28.2,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: air in"
+  ],
+  [
+   0.3,
+   "action",
+   "air arrows go into the nose and the mouth"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   1.0,
+   "action",
+   "a part lights up"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the picture board (blueprint) nose and mouth"
+  ],
+  [
+   5.91,
+   "action",
+   "air arrows go into the nose and the mouth"
+  ],
+  [
+   5.91,
+   "word",
+   "NOSE!"
+  ],
+  [
+   7.68,
+   "action",
+   "a part lights up"
+  ],
+  [
+   7.68,
+   "word",
+   "MOUTH!"
+  ],
+  [
+   8.75,
+   "new shot",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   9.25,
+   "action",
+   "a part lights up"
+  ],
+  [
+   10.97,
+   "sign",
+   "NOSE"
+  ],
+  [
+   11.32,
+   "sign",
+   "EARS"
+  ],
+  [
+   13.93,
+   "thinking dot",
+   "1"
+  ],
+  [
+   14.61,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.28,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.77,
+   "answer",
+   "NOSE"
+  ],
+  [
+   16.88,
+   "new shot",
+   "the picture board (blueprint) nose hairs"
+  ],
+  [
+   20.47,
+   "action",
+   "a part lights up"
+  ],
+  [
+   20.47,
+   "word",
+   "HAIRS!"
+  ],
+  [
+   21.91,
+   "action",
+   "specks of dust float up and stop at the tiny hairs"
+  ],
+  [
+   23.12,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   23.62,
+   "action",
+   "a part lights up"
+  ],
+  [
+   26.12,
+   "sign",
+   "DUST"
+  ],
+  [
+   26.47,
+   "sign",
+   "APPLES"
+  ],
+  [
+   28.18,
+   "thinking dot",
+   "1"
+  ],
+  [
+   28.85,
+   "thinking dot",
+   "2"
+  ],
+  [
+   29.52,
+   "thinking dot",
+   "3"
+  ],
+  [
+   30.01,
+   "answer",
+   "DUST"
+  ],
+  [
+   31.25,
+   "new shot",
+   "the picture board (blueprint) dust answer"
+  ],
+  [
+   31.45,
+   "action",
+   "specks of dust float up and stop at the tiny hairs"
+  ],
+  [
+   34.05,
+   "action",
+   "the inside of the nose glows warm"
+  ],
+  [
+   34.05,
+   "word",
+   "WARM!"
+  ],
+  [
+   35.31,
+   "new shot",
+   "the picture board (blueprint) question 2b"
+  ],
+  [
+   35.71,
+   "action",
+   "the inside of the nose glows warm"
+  ],
+  [
+   38.82,
+   "sign",
+   "WARMER"
+  ],
+  [
+   39.17,
+   "sign",
+   "COLDER"
+  ],
+  [
+   40.84,
+   "thinking dot",
+   "1"
+  ],
+  [
+   41.51,
+   "thinking dot",
+   "2"
+  ],
+  [
+   42.19,
+   "thinking dot",
+   "3"
+  ],
+  [
+   42.67,
+   "answer",
+   "WARMER"
+  ],
+  [
+   43.75,
+   "new place",
+   "the bike path in the park warm answer"
+  ],
+  [
+   44.09,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   44.09,
+   "word",
+   "WARMER!"
+  ],
+  [
+   45.47,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   48.75,
+   "new place",
+   "Gizmo's lab sniff copy"
+  ],
+  [
+   50.14,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   50.14,
+   "word",
+   "SLOWLY!"
+  ],
+  [
+   52.67,
+   "action",
+   "Gizmo points down"
+  ],
+  [
+   53.29,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   56.25,
+   "new place",
+   "the picture board (blueprint) windpipe"
+  ],
+  [
+   56.93,
+   "action",
+   "air arrows go down the tube"
+  ],
+  [
+   60.37,
+   "action",
+   "a ring around the windpipe"
+  ],
+  [
+   60.37,
+   "word",
+   "WINDPIPE!"
+  ],
+  [
+   61.56,
+   "new shot",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   63.79,
+   "sign",
+   "STRAW"
+  ],
+  [
+   64.14,
+   "sign",
+   "WINDPIPE"
+  ],
+  [
+   66.05,
+   "thinking dot",
+   "1"
+  ],
+  [
+   66.72,
+   "thinking dot",
+   "2"
+  ],
+  [
+   67.39,
+   "thinking dot",
+   "3"
+  ],
+  [
+   67.88,
+   "answer",
+   "WINDPIPE"
+  ],
+  [
+   69.06,
+   "new place",
+   "the sunny park after the rain windpipe answer"
+  ],
+  [
+   69.37,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   69.37,
+   "word",
+   "DOWN!"
+  ],
+  [
+   71.36,
+   "action",
+   "Gizmo points down"
+  ],
+  [
+   74.06,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   75.96,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   77.08,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   77.08,
+   "word",
+   "LUNGS!"
+  ],
+  [
+   78.09,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   79.94,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.94,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   86.21,
+   "action",
+   "a part lights up"
+  ],
+  [
+   86.21,
+   "word",
+   "LUNGS?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How does air get into your body? Let's find out!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.2931666666666666,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.26
+    ],
+    [
+     "does",
+     0.26,
+     0.56
+    ],
+    [
+     "air",
+     0.56,
+     0.86
+    ],
+    [
+     "get",
+     0.86,
+     1.04
+    ],
+    [
+     "into",
+     1.04,
+     1.23
+    ],
+    [
+     "your",
+     1.23,
+     1.34
+    ],
+    [
+     "body?",
+     1.34,
+     1.94
+    ],
+    [
+     "Let's",
+     2.27,
+     2.53
+    ],
+    [
+     "find",
+     2.53,
+     2.88
+    ],
+    [
+     "out!",
+     2.88,
+     3.29
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: air in",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Air comes into your body through your nose, or through your mouth.",
+   "t0": 4.0625,
+   "t1": 8.75,
+   "v0": 4.253166666666667,
+   "dur": 4.052333333333333,
+   "words": [
+    [
+     "Air",
+     0.01,
+     0.24
+    ],
+    [
+     "comes",
+     0.24,
+     0.55
+    ],
+    [
+     "into",
+     0.55,
+     0.73
+    ],
+    [
+     "your",
+     0.73,
+     0.86
+    ],
+    [
+     "body",
+     0.86,
+     1.27
+    ],
+    [
+     "through",
+     1.27,
+     1.53
+    ],
+    [
+     "your",
+     1.53,
+     1.66
+    ],
+    [
+     "nose,",
+     1.66,
+     2.32
+    ],
+    [
+     "or",
+     2.67,
+     2.89
+    ],
+    [
+     "through",
+     2.89,
+     3.27
+    ],
+    [
+     "your",
+     3.27,
+     3.43
+    ],
+    [
+     "mouth.",
+     3.43,
+     4.05
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "nose and mouth",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How does air come in? Through your nose and mouth, or through your ears?",
+   "t0": 8.75,
+   "t1": 16.875,
+   "v0": 8.8455,
+   "dur": 4.601875,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.25
+    ],
+    [
+     "does",
+     0.25,
+     0.52
+    ],
+    [
+     "air",
+     0.52,
+     0.73
+    ],
+    [
+     "come",
+     0.73,
+     1.01
+    ],
+    [
+     "in?",
+     1.01,
+     1.31
+    ],
+    [
+     "Through",
+     1.73,
+     1.95
+    ],
+    [
+     "your",
+     1.95,
+     2.12
+    ],
+    [
+     "nose",
+     2.12,
+     2.61
+    ],
+    [
+     "and",
+     2.61,
+     2.71
+    ],
+    [
+     "mouth,",
+     2.71,
+     3.22
+    ],
+    [
+     "or",
+     3.22,
+     3.41
+    ],
+    [
+     "through",
+     3.41,
+     3.77
+    ],
+    [
+     "your",
+     3.77,
+     3.94
+    ],
+    [
+     "ears?",
+     3.94,
+     4.6
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Your nose and mouth! Look closer. Tiny hairs in your nose help stop dust.",
+   "t0": 16.875,
+   "t1": 23.125,
+   "v0": 17.187375,
+   "dur": 5.65425,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.18
+    ],
+    [
+     "nose",
+     0.18,
+     0.72
+    ],
+    [
+     "and",
+     0.72,
+     0.84
+    ],
+    [
+     "mouth!",
+     0.84,
+     1.41
+    ],
+    [
+     "Look",
+     1.68,
+     1.87
+    ],
+    [
+     "closer.",
+     1.87,
+     2.51
+    ],
+    [
+     "Tiny",
+     2.92,
+     3.28
+    ],
+    [
+     "hairs",
+     3.28,
+     3.78
+    ],
+    [
+     "in",
+     3.78,
+     3.86
+    ],
+    [
+     "your",
+     3.86,
+     3.98
+    ],
+    [
+     "nose",
+     3.98,
+     4.46
+    ],
+    [
+     "help",
+     4.46,
+     4.72
+    ],
+    [
+     "stop",
+     4.72,
+     5.11
+    ],
+    [
+     "dust.",
+     5.11,
+     5.65
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "nose hairs",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What do the tiny hairs in your nose stop? Dust, or apples?",
+   "t0": 23.125,
+   "t1": 31.25,
+   "v0": 23.381625000000003,
+   "dur": 4.309041666666666,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.35
+    ],
+    [
+     "tiny",
+     0.35,
+     0.8
+    ],
+    [
+     "hairs",
+     0.8,
+     1.29
+    ],
+    [
+     "in",
+     1.29,
+     1.36
+    ],
+    [
+     "your",
+     1.36,
+     1.46
+    ],
+    [
+     "nose",
+     1.46,
+     1.8
+    ],
+    [
+     "stop?",
+     1.8,
+     2.36
+    ],
+    [
+     "Dust,",
+     2.74,
+     3.29
+    ],
+    [
+     "or",
+     3.29,
+     3.56
+    ],
+    [
+     "apples?",
+     3.56,
+     4.309
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Dust! And inside your nose, the air gets warmer, too.",
+   "t0": 31.25,
+   "t1": 35.3125,
+   "v0": 31.43066666666667,
+   "dur": 3.5710416666666664,
+   "words": [
+    [
+     "Dust!",
+     0.02,
+     0.61
+    ],
+    [
+     "And",
+     0.61,
+     0.75
+    ],
+    [
+     "inside",
+     0.75,
+     1.23
+    ],
+    [
+     "your",
+     1.23,
+     1.34
+    ],
+    [
+     "nose,",
+     1.34,
+     1.91
+    ],
+    [
+     "the",
+     1.91,
+     2.1
+    ],
+    [
+     "air",
+     2.1,
+     2.35
+    ],
+    [
+     "gets",
+     2.35,
+     2.62
+    ],
+    [
+     "warmer,",
+     2.62,
+     3.08
+    ],
+    [
+     "too.",
+     3.08,
+     3.57
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "dust answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What happens to the air inside your nose? It gets warmer, or colder?",
+   "t0": 35.3125,
+   "t1": 43.75,
+   "v0": 35.54170833333334,
+   "dur": 4.81225,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.16
+    ],
+    [
+     "happens",
+     0.16,
+     0.64
+    ],
+    [
+     "to",
+     0.64,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.92
+    ],
+    [
+     "air",
+     0.92,
+     1.22
+    ],
+    [
+     "inside",
+     1.22,
+     1.66
+    ],
+    [
+     "your",
+     1.66,
+     1.76
+    ],
+    [
+     "nose?",
+     1.76,
+     2.41
+    ],
+    [
+     "It",
+     2.85,
+     2.96
+    ],
+    [
+     "gets",
+     2.96,
+     3.28
+    ],
+    [
+     "warmer,",
+     3.28,
+     4.0
+    ],
+    [
+     "or",
+     4.0,
+     4.19
+    ],
+    [
+     "colder?",
+     4.19,
+     4.81
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2b",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "Warmer! Your nose warms up the air, before it goes inside.",
+   "t0": 43.75,
+   "t1": 48.75,
+   "v0": 44.09395833333334,
+   "dur": 4.261666666666667,
+   "words": [
+    [
+     "Warmer!",
+     0.0,
+     0.59
+    ],
+    [
+     "Your",
+     0.77,
+     0.93
+    ],
+    [
+     "nose",
+     0.93,
+     1.38
+    ],
+    [
+     "warms",
+     1.38,
+     1.81
+    ],
+    [
+     "up",
+     1.81,
+     1.9
+    ],
+    [
+     "the",
+     1.9,
+     2.15
+    ],
+    [
+     "air,",
+     2.15,
+     2.48
+    ],
+    [
+     "before",
+     2.76,
+     3.12
+    ],
+    [
+     "it",
+     3.12,
+     3.18
+    ],
+    [
+     "goes",
+     3.18,
+     3.53
+    ],
+    [
+     "inside.",
+     3.53,
+     4.26
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "warm answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Let's try it. Breathe in slowly through your nose. Now breathe out. Ahh!",
+   "t0": 48.75,
+   "t1": 56.25,
+   "v0": 48.895625,
+   "dur": 4.878208333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.28
+    ],
+    [
+     "try",
+     0.28,
+     0.68
+    ],
+    [
+     "it.",
+     0.68,
+     0.88
+    ],
+    [
+     "Breathe",
+     1.24,
+     1.57
+    ],
+    [
+     "in",
+     1.57,
+     1.69
+    ],
+    [
+     "slowly",
+     1.69,
+     2.21
+    ],
+    [
+     "through",
+     2.21,
+     2.48
+    ],
+    [
+     "your",
+     2.48,
+     2.58
+    ],
+    [
+     "nose.",
+     2.58,
+     3.19
+    ],
+    [
+     "Now",
+     3.19,
+     3.43
+    ],
+    [
+     "breathe",
+     3.43,
+     3.77
+    ],
+    [
+     "out.",
+     3.77,
+     4.13
+    ],
+    [
+     "Ahh!",
+     4.39,
+     4.878
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "sniff copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Then the air goes down a tube in your chest. It is called the windpipe.",
+   "t0": 56.25,
+   "t1": 61.5625,
+   "v0": 56.51383333333334,
+   "dur": 4.7019166666666665,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.24
+    ],
+    [
+     "the",
+     0.24,
+     0.42
+    ],
+    [
+     "air",
+     0.42,
+     0.76
+    ],
+    [
+     "goes",
+     0.76,
+     1.09
+    ],
+    [
+     "down",
+     1.09,
+     1.34
+    ],
+    [
+     "a",
+     1.34,
+     1.4
+    ],
+    [
+     "tube",
+     1.4,
+     1.85
+    ],
+    [
+     "in",
+     1.85,
+     1.93
+    ],
+    [
+     "your",
+     1.93,
+     2.04
+    ],
+    [
+     "chest.",
+     2.04,
+     2.7
+    ],
+    [
+     "It",
+     3.14,
+     3.27
+    ],
+    [
+     "is",
+     3.27,
+     3.41
+    ],
+    [
+     "called",
+     3.41,
+     3.8
+    ],
+    [
+     "the",
+     3.8,
+     3.86
+    ],
+    [
+     "windpipe.",
+     3.86,
+     4.7
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "windpipe",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is the air tube called? A straw, or the windpipe?",
+   "t0": 61.5625,
+   "t1": 69.0625,
+   "v0": 61.755750000000006,
+   "dur": 3.8040833333333333,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.24
+    ],
+    [
+     "is",
+     0.24,
+     0.4
+    ],
+    [
+     "the",
+     0.4,
+     0.57
+    ],
+    [
+     "air",
+     0.57,
+     0.79
+    ],
+    [
+     "tube",
+     0.79,
+     1.12
+    ],
+    [
+     "called?",
+     1.12,
+     1.59
+    ],
+    [
+     "A",
+     1.98,
+     2.03
+    ],
+    [
+     "straw,",
+     2.03,
+     2.74
+    ],
+    [
+     "or",
+     2.74,
+     2.9
+    ],
+    [
+     "the",
+     2.9,
+     3.0
+    ],
+    [
+     "windpipe?",
+     3.0,
+     3.8
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "The windpipe! It takes the air down, down, down to your lungs.",
+   "t0": 69.0625,
+   "t1": 74.0625,
+   "v0": 69.29983333333335,
+   "dur": 4.2980833333333335,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.07
+    ],
+    [
+     "windpipe!",
+     0.07,
+     0.87
+    ],
+    [
+     "It",
+     1.27,
+     1.39
+    ],
+    [
+     "takes",
+     1.39,
+     1.71
+    ],
+    [
+     "the",
+     1.71,
+     1.89
+    ],
+    [
+     "air",
+     1.89,
+     2.06
+    ],
+    [
+     "down,",
+     2.06,
+     2.55
+    ],
+    [
+     "down,",
+     2.55,
+     3.08
+    ],
+    [
+     "down",
+     3.08,
+     3.38
+    ],
+    [
+     "to",
+     3.38,
+     3.49
+    ],
+    [
+     "your",
+     3.49,
+     3.63
+    ],
+    [
+     "lungs.",
+     3.63,
+     4.298
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "windpipe answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. Nose, windpipe, lungs! One more time. Nose, windpipe, lungs!",
+   "t0": 74.0625,
+   "t1": 80.9375,
+   "v0": 74.1379166666667,
+   "dur": 6.461541666666666,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.34
+    ],
+    [
+     "with",
+     0.34,
+     0.5
+    ],
+    [
+     "me,",
+     0.5,
+     0.7
+    ],
+    [
+     "friends.",
+     0.7,
+     1.38
+    ],
+    [
+     "Nose,",
+     1.82,
+     2.34
+    ],
+    [
+     "windpipe,",
+     2.34,
+     2.94
+    ],
+    [
+     "lungs!",
+     2.94,
+     3.45
+    ],
+    [
+     "One",
+     3.45,
+     3.69
+    ],
+    [
+     "more",
+     3.69,
+     3.95
+    ],
+    [
+     "time.",
+     3.95,
+     4.67
+    ],
+    [
+     "Nose,",
+     4.67,
+     5.19
+    ],
+    [
+     "windpipe,",
+     5.19,
+     5.8
+    ],
+    [
+     "lungs!",
+     5.8,
+     6.46
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Air comes in through your nose or mouth, and goes down the windpipe. But what do your lungs do? Let's see!",
+   "t0": 80.9375,
+   "t1": 88.59000000000003,
+   "v0": 81.13945833333337,
+   "dur": 7.030541666666666,
+   "words": [
+    [
+     "Air",
+     0.01,
+     0.26
+    ],
+    [
+     "comes",
+     0.26,
+     0.69
+    ],
+    [
+     "in",
+     0.69,
+     0.85
+    ],
+    [
+     "through",
+     0.85,
+     1.09
+    ],
+    [
+     "your",
+     1.09,
+     1.24
+    ],
+    [
+     "nose",
+     1.24,
+     1.78
+    ],
+    [
+     "or",
+     1.78,
+     1.89
+    ],
+    [
+     "mouth,",
+     1.89,
+     2.53
+    ],
+    [
+     "and",
+     2.53,
+     2.68
+    ],
+    [
+     "goes",
+     2.68,
+     3.03
+    ],
+    [
+     "down",
+     3.03,
+     3.27
+    ],
+    [
+     "the",
+     3.27,
+     3.33
+    ],
+    [
+     "windpipe.",
+     3.33,
+     4.0
+    ],
+    [
+     "But",
+     4.0,
+     4.15
+    ],
+    [
+     "what",
+     4.62,
+     4.85
+    ],
+    [
+     "do",
+     4.85,
+     4.93
+    ],
+    [
+     "your",
+     4.93,
+     5.07
+    ],
+    [
+     "lungs",
+     5.07,
+     5.61
+    ],
+    [
+     "do?",
+     5.61,
+     5.98
+    ],
+    [
+     "Let's",
+     6.32,
+     6.66
+    ],
+    [
+     "see!",
+     6.66,
+     7.03
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

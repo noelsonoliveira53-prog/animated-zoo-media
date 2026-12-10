@@ -55,7 +55,7 @@ from episodes.gc_ep01 import WAVE, IDEA, ARMS, UP, DOWN, WIDEARMS, CURL, HOP, PU
 
 BOILER = ("Gizmo Explains makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 4-8. "
           "Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.")
-SRC = ("Where the facts come from: KidsHealth from Nemours (Your Lungs & Respiratory System), NIH National Heart, Lung, and Blood Institute "
+SRC = ("Where the facts come from: KidsHealth from Nemours (Your Lungs & Respiratory System), NIH, National Institutes of Health "
        "(How the Lungs Work), Ask Dr. Universe, Washington State University (How do lungs work?), American Lung Association (How Lungs Work), "
        "Lung Health Foundation (Breathing).")
 EP = {"id": "gc_ep17", "nest": True, "beat": True, "voice": "am_michael", "speed": 0.85, "gap": 0.42, "music": 0.5, "lead_in": 0.3, "tail": 1.0, "wm": "brand/gizmo",      # Gizmo's OWN main intro (intro_gizmo.py): after the hook and as the last four shots
@@ -66,7 +66,7 @@ EP = {"id": "gc_ep17", "nest": True, "beat": True, "voice": "am_michael", "speed
                       "Kids learn that air comes in through the nose or the mouth, that tiny hairs in the nose help stop dust and the nose warms the air, that "
                       "the air goes down the windpipe, that we have two soft, spongy lungs in the chest, one on each side of the heart, that the lungs fill "
                       "with air a bit like balloons, that the diaphragm under the lungs moves down and the ribs move up and out when we breathe in, that the "
-                      "air has oxygen and tiny air sacs pass it into the blood, which carries it around the body, that breathing out lets out a waste gas "
+                      "air has oxygen and tiny air sacs in the lungs pass it on, so it can travel all around the body, that breathing out lets out a waste gas "
                       "called carbon dioxide, and that we breathe faster when we run and play.\n\n"
                       + BOILER + "\n\n" + SRC),
       "tags": ["how do lungs work", "lungs for kids", "how we breathe", "breathing for kids", "human body for kids", "respiratory system for kids",
@@ -284,7 +284,7 @@ for _sp in SHORTS:
 THUMBS = {
     "gc_ep17": {"place": "paper_gz", "cam": (960, 470, 1300), "actors": [],
                 "props": [(lambda p: A.chest(p, 1).replace(f'id="{p}-in" opacity="0"', f'id="{p}-in" opacity="1"'), 960, 560, .62)],
-                "words": [("WHOOSH!", 1450, 260, 170, "sun")]},
+                "words": [("WHOOSH!", 1510, 300, 150, "sun")]},
     "gc_ep17_short1": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
                        "props": [(lambda p: A.nose(p, 1), 960, 540, .75)],
                        "words": [("SNIFF!", 540, 1680, 240, "sun")]},

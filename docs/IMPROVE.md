@@ -408,3 +408,15 @@ Every review and every views check adds one concrete thing to do better. Before 
 - (gc_ep17) a 9-letter RIGHT sign (DIAPHRAGM, USED AIR) touches the thinking dots too, not only a long left sign (gc_ep15). FIXED with short signs (UP/DOWN, AIR).
 - (gc_ep17) word sync: "When you breathe in, which way does the diaphragm move? Down, or up?" and two rewordings with "Down, or up?" at the end left one word unplaced (12/13); "does your diaphragm move up, or down?" and "...move? Up, or down?" aligned. Test a question line with wordsync.align before the plan check when it fails.
 - (gc_ep17) OPEN, fifth build in a row: the short level dip right before the closing intro (about 344 s). In toon.mix_parts; not fixed.
+
+## 2026-12-10 (daily run): defects folded from the build run notes za_ep44, za_ep45, za_ep46, zc_ep38 (full lists in docs/cartoon/runs/<id>.md)
+- (za_ep44, za_ep45, za_ep46, zc_ep38) words on Milo or on a character, and characters cut at the frame edge: again the most common first-still defect (five to eight shots per build), all fixed before the renders. Two or three words of one shot written on the same spot (a word stays until the shot ends) in za_ep45 r1.
+- (za_ep44) the feet-above-the-caption camera rule (IMPROVE Dec 9) moved cameras DOWN after the words were placed: characters and words then cut at the frame top in r2. Place words after the camera rule, not before (za_ep46 moved the rule into S()).
+- (za_ep44) left: the background shadow starts its glide just under the watermark for about 0.3 s (106 s); the dark wing-shaped shadow reads a little like a bat.
+- (za_ep45) mud drawn on a pig's legs read as striped socks (taken off); left: TIP, TOE... close beside the flying mud drops at 177 s.
+- (za_ep46) left: Zuzu has the red throat the Smithsonian page gives the males while the story calls her "she"; her bill crosses another flower in the backward shot (231 s).
+- (zc_ep38) a build_plan.py premise ("a toucan tosses its food up and catches it") was not on any page read that day and came out: premises are facts to read like any other.
+- (zc_ep38) a fromto on a prop's wrapper (#{p}<prop>_w) moves the prop to y 0 of the place: tween the drawing inside the wrapper and show the wrapper by opacity. A recap of three small pulses on one board failed pace_check (8.8 s): bring its pictures in one by one with a push-in. In 9:16 the answer signs sit at 30-37% of the height: a bird's head at 40% goes under them; question 9:16 cameras put the head at 45-50%.
+- (zc_ep38) left: in the 9:16 "like fingernails?" and "reaching far?" questions the NO sign's thinking dots touch the beak card / beak tip; Short 3's quick-check caption sits over Tiko's tail for about 3 s.
+- (za_ep44, za_ep45, za_ep46, zc_ep38) OPEN, now in every build: the short level dip where an intro joins (before the closing intro in za_ep44 354 s and za_ep46 371 s; before the FIRST intro in za_ep45 16 s, za_ep46 16 s, zc_ep38 18 s). In toon.mix_parts; not fixed.
+- (za_ep44, za_ep45, za_ep46) pace_check's SAME SHOT line (cuts and camera moves only) reads 3-14 stretches over 8 s while the gate (any visual change) passes at 6.8-7.8 s.

@@ -56,6 +56,7 @@ def S(place, cam, say="", **kw):
     watermark corner, the frame top and the caption band (IMPROVE Dec 6-7: no word left of fx .3 above fy .2; words between fy .2 and .78,
     placed from the LAST camera of a push-in). As in za_ep38-za_ep45."""
     ws = kw.pop("words", ())
+    cam, kw = _feet(place, cam, kw)
     c2 = kw.get("cam2")
     ref = cam
     if isinstance(cam, tuple) and isinstance(c2, tuple) and c2[2] < cam[2]: ref = c2
@@ -73,6 +74,27 @@ def S(place, cam, say="", **kw):
         out.append(tuple(w))
     return _kit.S(place, cam, say, words=out, **kw)
 from intro import INTRO_STAGES, intro_shots, SUBSCRIBE_LINE      # the main intro, right after the hook and as the last shots (owner, Nov 20 4:50 PM)
+
+
+def _feet(place, cam, kw):
+    """feet above the caption band (IMPROVE Dec 9: a two-line caption never sits on legs or feet): on the jungle places, wherever Mango's feet
+    would be inside the frame but under 78% of its height, the camera's middle moves down until they end at 78%. Done BEFORE the words are
+    placed (za_ep46 stills r1: moving the cameras afterwards pushed the words to the frame top)."""
+    if place not in JUNGLE or "mango" in kw.get("hide", ()): return cam, kw
+    ma = [a for a in (kw.get("actors") if kw.get("actors") is not None else STAGES[place]) if a[0] == "mango"]
+    if not ma: return cam, kw
+    fy = ma[0][3]
+
+    def fix(c):
+        if not isinstance(c, tuple): return c
+        fr = .5 + (fy - c[1]) / (c[2] * 9 / 16)
+        return (c[0], round(fy - .1575 * c[2]), c[2]) if .78 < fr < 1.08 else c
+    kw = dict(kw)
+    if "cam2" in kw: kw["cam2"] = fix(kw["cam2"])
+    return fix(cam), kw
+
+
+JUNGLE = {"humflowers", "jungle_path", "jungle", "mangotree", "jungle_picnic"}
 
 EP = {"id": "za_ep46", "kind": "story", "nest": True, "beat": True, "voice": "af_heart", "speed": 0.8, "gap": 0.4, "music": 0.5, "lead_in": 0.3, "tail": 1.2,
       "cast": {"milo": {"voice": "af_heart", "speed": .8},
@@ -114,7 +136,7 @@ MC = lambda place="humflowers", w=780, dx=0, dy=30, stage=None: C(place, "mango"
 MB = lambda place="humflowers", w=820, dx=0, dy=-40, stage=None: C(place, "milo", "body", w, dx, dy, stage=stage)      # Milo
 
 # the hummingbird at a flower: she faces RIGHT (humr) with her bill tip in the mouth of a flower of the bush (A.FLOWERS: mouths face left)
-HS = .55
+HS = .8
 FX, FY = A.FLOWERS[1]
 BX, BY = round(FX - 175 * HS), round(FY + 26 * HS)          # her middle when her bill is in that flower
 HB = lambda x=BX, y=BY, s=HS, hidden=False: prop("hb", A.humr, x, y, s, hidden)
@@ -131,7 +153,7 @@ def ZIP(at, d=.7, dx=900): return [("show", at, "zp"), ("fromto", at, "#{p}zp-bl
 def HUMS(at, n=5): return [("show", at, "hw"), ("to", at, "#{p}hw", {"scale": 1.12, "transformOrigin": "0% 50%", "duration": .3, "yoyo": True, "repeat": n}, "the hum lines pulse")]
 def TAIL(at, n=5): return ("to", at, "#{p}mango-tail", {"rotation": 12, "svgOrigin": "40 -80", "duration": .25, "yoyo": True, "repeat": n}, "Mango swishes her tail")
 def MFLAP(at, n=5): return [("to", at, "#{p}milo-wl,#{p}milo-wr", {"y": -30, "duration": .16, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, "Milo flaps his wings")]
-def EARS(at): return [("arm", at, "mango", "l", 150), ("arm", at, "mango", "r", -150)]
+def EARS(at): return [("arm", at, "mango", "l", 118), ("arm", at, "mango", "r", -118)]
 def DOWN(at): return [("arm", at, "mango", "l", 0), ("arm", at, "mango", "r", 0)]
 
 # Owner, Nov 17 8:25 PM: no voice is synthesized onto notes. The rhyme is SAID in a spoken shot, then the tune is played by the bells and the soft band.
@@ -143,8 +165,8 @@ SING_END = dict(REFRAIN, chords="G C", lines=[{"text": "~ ~ ~ ~ ~", "notes": "D5
 TB = lambda b: round(0.12 + b * 60 / 96, 2)      # seconds into a tune shot of beat b of its tune
 RHYME = "Hum, hum, hum, by the flowers red, a tiny bird with a shiny head! Wings so fast, she hums all day. Forward, backward, zip away!"
 
-STILL = [MA(820), MI(560, 700)]               # waiting by the flowers
-MEET = [MA(760), MI(520, 560)]
+STILL = [MA(820), MI(590, 840)]               # waiting by the flowers
+MEET = [MA(760), MI(520, 700)]
 
 SHOTS = [
     # ------------------------------------------------------------ HOOK: the promise from the first frame: a hum by the red flowers, something green zips away
@@ -158,23 +180,23 @@ SHOTS = [
     *intro_shots(),      # the main intro, right after the hook
     # ------------------------------------------------------------ GOAL: Mango wants to meet the hummer
     S("jungle_path", WIDE, "Hello, I'm Milo! This is Mango, the spider monkey. Mango loves the red flowers, by her tree. And listen! Hum, hum, hum!", trans="cut", beat="goal", tag="Milo and Mango in the jungle",
-      cam2=(960, 600, 1700), actors=[MA(380), MI(300, 420)],
-      fx=[("hop", "w:Milo!", "milo"), ("face", 0.02, "mango", "happy"), ("walk", "w:Mango,:1", "mango", 380, 2.6), ("fly", "w:spider", "milo", 1100, 560, 2.0), TAIL("w:flowers,", 5),
+      cam2=(960, 600, 1700), actors=[MA(380), MI(220, 700)],
+      fx=[("hop", "w:Milo!", "milo"), ("face", 0.02, "mango", "happy"), ("walk", "w:Mango,:1", "mango", 380, 2.6), ("fly", "w:spider", "milo", 1580, 680, 2.0), TAIL("w:flowers,", 5),
           ("face", "w:listen!", "mango", "wow"), ("hop", "w:Hum,:3", "mango")],
-      words=[("w:Mango,:1", "MANGO", .62, .26, .6, "pill"), ("w:Hum,:1", "HUM, HUM!", .62, .4, .6, "sun")]),
+      words=[("w:Mango,:1", "MANGO", .56, .3, .6, "pill"), ("w:Hum,:1", "HUM, HUM!", .56, .44, .6, "sun")]),
     S("humflowers", MC("humflowers", 820, 130), "Somebody is humming by my flowers! Who is it? I want to meet them!", who="mango", beat="goal", tag="Mango: I want to meet them",
       hide=["milo"], fx=[("face", 0.02, "mango", "wow"), ("lookat", "w:Somebody", "mango", 10), ("face", "w:want", "mango", "happy"), ("arm", "w:meet", "mango", "r", -110), ("hop", "w:them!", "mango")],
       words=[("w:Who", "WHO?", .74, .24, .9, "sun"), ("w:meet", "LET'S MEET THEM!", .72, .4, .5, "pill")]),
     S("jungle_path", (900, 660, 1300), "Can you put your hands by your ears, and listen, like Mango? Listen, listen!", q=True, beat="goal", tag="copy me: hands by your ears", pause=3.0,
-      cam2=(920, 650, 1600), actors=[MA(760), MI(1180, 600)],
-      fx=[("face", 0.02, "mango", "happy")] + EARS("w:hands") + [("lookat", "w:listen,", "mango", 10), ("fly", "wait:0.4", "milo", 1260, 560, 1.2), ("lookat", "wait:1.2", "mango", -10), ("hop", "wait:2.0", "milo")],
-      words=[("w:hands", "LISTEN!", .3, .24, .7, "sun"), ("wait:0.4", "YOUR TURN!", .3, .38, .62, "pill")]),
+      cam2=(920, 650, 1600), actors=[MA(760), MI(1180, 860)],
+      fx=[("face", 0.02, "mango", "happy")] + EARS("w:hands") + [("lookat", "w:listen,", "mango", 10), ("fly", "wait:0.4", "milo", 1240, 820, 1.2), ("lookat", "wait:1.2", "mango", -10), ("hop", "wait:2.0", "milo")],
+      words=[("w:hands", "LISTEN!", .6, .2, .66, "sun"), ("wait:0.4", "YOUR TURN!", .6, .31, .6, "pill")]),
     S("humflowers", (1100, 620, 1400), "Where is the humming coming from? The flowers, or the sky?", q=True, beat="goal", tag="question: flowers or sky", pause=3.2,
-      cam2=(1100, 620, 1720), actors=[MA(640), MI(860, 520)], props=[HW(1150, 600)],
+      cam2=(1100, 620, 1720), actors=[MA(640)], hide=["milo"], props=[HW(1150, 600)],
       fx=[("face", 0.02, "mango", "happy"), ("signs", "w:flowers,", ["FLOWERS", "SKY"], 0, "wait:1.8"), ("lookat", "w:flowers,", "mango", 10)] + HUMS("w:humming", 13)),
     # ------------------------------------------------------------ OBSTACLE 1: a bee? Mango peeks inside the flowers: no bee; zip!
     S("humflowers", MC("humflowers", 820, 130), "Is it a bee? A little bee, with yellow stripes?", who="mango", beat="obstacle1", tag="Mango: is it a bee",
-      hide=["milo"], props=[prop("tb", A.tbee, 880, 500, .55, True)],
+      hide=["milo"], props=[prop("tb", A.tbee, 900, 640, .5, True)],
       fx=[("face", 0.02, "mango", "happy"), ("show", "w:bee?", "tb"), TAIL("w:little", 5), ("nod", "w:stripes?", "mango")],
       words=[("w:bee?", "A BEE?", .76, .62, .62, "pill")]),
     S("humflowers", (1080, 620, 1500), "Mango tiptoes to the flowers, and peeks inside. No bee! But... zip! Something green zooms away, behind her!", beat="obstacle1", tag="peek: no bee, zip",
@@ -185,81 +207,81 @@ SHOTS = [
       cam2=(1100, 620, 1720), actors=[MA(1040)], hide=["milo"],
       fx=[("face", 0.02, "mango", "happy"), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:1.8"), TAIL("wait:0.6", 5)]),
     S("jungle_path", (900, 660, 1300), "Can you peek, like Mango? Hands over your eyes, and peek, peek, peek!", q=True, beat="obstacle1", tag="copy me: peek", pause=3.0,
-      cam2=(920, 650, 1600), actors=[MA(760), MI(1180, 600)],
+      cam2=(920, 650, 1600), actors=[MA(760), MI(1180, 860)],
       fx=[("face", 0.02, "mango", "happy"), ("arm", "w:Hands", "mango", "r", -160), ("arm", "w:peek,:1", "mango", "r", -120), ("arm", "w:peek,:2", "mango", "r", -160),
-          ("fly", "wait:0.4", "milo", 1260, 560, 1.2), ("arm", "wait:1.2", "mango", "r", -120), ("hop", "wait:2.0", "milo")],
-      words=[("w:peek,:1", "PEEK!", .3, .24, .7, "sun"), ("wait:0.4", "YOUR TURN!", .3, .38, .62, "pill")]),
+          ("fly", "wait:0.4", "milo", 1240, 820, 1.2), ("arm", "wait:1.2", "mango", "r", -120), ("hop", "wait:2.0", "milo")],
+      words=[("w:peek,:1", "PEEK!", .6, .2, .66, "sun"), ("wait:0.4", "YOUR TURN!", .6, .31, .6, "pill")]),
     # ------------------------------------------------------------ OBSTACLE 2: the wind? The leaves hang very still
     S("jungle", WIDE, "Next, Mango looks up at the big leaves. Maybe it is the wind, humming in the trees!", trans="cut", beat="obstacle2", tag="is it the wind?",
-      cam2=(960, 560, 1700), actors=[MA(400), MI(1300, 520)], props=[prop("tw", A.twind, 900, 360, .55, True)],
-      fx=[("face", 0.02, "mango", "happy"), ("walk", 0.3, "mango", 300, 2.4), ("lookat", "w:up", "mango", -16), ("show", "w:wind,", "tw"), ("face", "w:wind,", "mango", "wow"), ("fly", "w:trees!", "milo", 1240, 480, 1.4)],
-      words=[("w:leaves.", "BIG LEAVES", .7, .3, .56, "pill"), ("w:wind,", "THE WIND?", .7, .44, .62, "sun")]),
+      cam2=(960, 560, 1700), actors=[MA(400), MI(1500, 640)], props=[prop("tw", A.twind, 600, 430, .5, True)],
+      fx=[("face", 0.02, "mango", "happy"), ("walk", 0.3, "mango", 300, 2.4), ("lookat", "w:up", "mango", -16), ("show", "w:wind,", "tw"), ("face", "w:wind,", "mango", "wow"), ("fly", "w:trees!", "milo", 1560, 600, 1.4)],
+      words=[("w:leaves.", "BIG LEAVES", .55, .3, .56, "pill"), ("w:wind,", "THE WIND?", .55, .44, .62, "sun")]),
     S("jungle", (960, 300, 1300), "But the leaves hang very, very still. There is no wind at all!", beat="obstacle2", tag="still leaves, no wind",
       cam2=(960, 320, 1150), actors=[],
       fx=[],
       words=[("w:still.", "VERY STILL", .5, .4, .62, "sun"), ("w:wind", "NO WIND!", .5, .54, .62, "pill")]),
     S("jungle", (900, 660, 1300), "Can you blow, like the wind? Take a big breath, and blow, blow, blow!", q=True, beat="obstacle2", tag="copy me: blow like the wind", pause=3.0,
-      cam2=(920, 650, 1600), actors=[MA(700), MI(1160, 600)],
-      fx=[("face", 0.02, "mango", "happy"), ("hop", "w:breath,", "mango"), ("face", "w:blow,:1", "mango", "wow"), ("fly", "wait:0.4", "milo", 1240, 560, 1.2), ("hop", "wait:1.6", "mango"), ("face", "wait:2.4", "mango", "happy")],
-      words=[("w:blow,:1", "BLOW!", .3, .24, .7, "sun"), ("wait:0.4", "YOUR TURN!", .3, .38, .62, "pill")]),
+      cam2=(920, 650, 1600), actors=[MA(700), MI(1160, 860)],
+      fx=[("face", 0.02, "mango", "happy"), ("hop", "w:breath,", "mango"), ("face", "w:blow,:1", "mango", "wow"), ("fly", "wait:0.4", "milo", 1220, 820, 1.2), ("hop", "wait:1.6", "mango"), ("face", "wait:2.4", "mango", "happy")],
+      words=[("w:blow,:1", "BLOW!", .6, .2, .66, "sun"), ("wait:0.4", "YOUR TURN!", .6, .31, .6, "pill")]),
     S("jungle", (900, 640, 1400), "Is it windy in the jungle? Yes, or no?", q=True, beat="obstacle2", tag="question: is it windy", pause=3.2,
-      cam2=(900, 640, 1720), actors=[MA(700), MI(1160, 600)],
+      cam2=(900, 640, 1720), actors=[MA(700), MI(1160, 860)],
       fx=[("face", 0.02, "mango", "happy"), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:1.8"), ("lookat", "wait:0.6", "mango", -14), ("hop", "wait:2.0", "milo")]),
     # ------------------------------------------------------------ OBSTACLE 3: Milo's own wings? His flap goes swish, not hum
     S("jungle_path", MB("jungle_path", 820, stage=[MI(1100, 520)]), "Maybe it is my wings! Birds flap their wings. Let me try!", beat="obstacle3", tag="Milo: maybe my wings",
       actors=[MI(1100, 520)], hide=["mango"], props=[prop("tg", A.twing, 1340, 380, .5, True)],
       fx=[("face", 0.02, "milo", "wow"), ("show", "w:wings!", "tg"), ("hop", "w:flap", "milo"), ("face", "w:try!", "milo", "happy")] + MFLAP("w:try!", 3),
-      words=[("w:wings!", "MY WINGS?", .28 + .02, .62, .56, "pill")]),
+      words=[("w:wings!", "MY WINGS?", .2, .66, .5, "pill")]),
     S("jungle_path", (960, 600, 1500), "Milo flaps, and flaps. Flap, flap, flap! But his wings go swish, swish. Not hum!", beat="obstacle3", tag="Milo flaps: swish",
-      cam2=(960, 600, 1350), actors=[MA(640), MI(1100, 560)],
-      fx=[("face", 0.02, "mango", "happy")] + MFLAP("w:flaps,", 11) + [("fly", "w:Flap,:1", "milo", 1140, 480, 1.4), ("fly", "w:swish,:1", "milo", 1100, 560, 1.2), ("face", "w:Not", "mango", "wow"), ("nod", "w:hum!", "mango")],
-      words=[("w:swish,:1", "SWISH!", .3, .24, .7, "sun"), ("w:Not", "NOT A HUM", .3, .38, .56, "pill")]),
+      cam2=(960, 600, 1350), actors=[MA(640), MI(1100, 720)],
+      fx=[("face", 0.02, "mango", "happy")] + MFLAP("w:flaps,", 11) + [("fly", "w:Flap,:1", "milo", 1140, 660, 1.4), ("fly", "w:swish,:1", "milo", 1100, 720, 1.2), ("face", "w:Not", "mango", "wow"), ("nod", "w:hum!", "mango")],
+      words=[("w:swish,:1", "SWISH!", .32, .2, .66, "sun"), ("w:Not", "NOT A HUM", .32, .31, .54, "pill")]),
     S("jungle_path", MC("jungle_path", 820, 130, stage=[MA(760)]), "It's not Milo's wings. But listen! Hum, hum! It's back at the flowers!", who="mango", beat="obstacle3", tag="Mango: not Milo's wings",
       actors=[MA(760)], hide=["milo"], fx=[("face", 0.02, "mango", "happy"), ("nod", "w:wings.", "mango"), ("face", "w:listen!", "mango", "wow"), ("lookat", "w:listen!", "mango", 10), ("hop", "w:flowers!", "mango")],
       words=[("w:wings.", "NOT MILO!", .74, .24, .6, "pill"), ("w:Hum,:1", "HUM, HUM!", .74, .38, .6, "sun")]),
     S("jungle_path", (920, 640, 1400), "Do Milo's wings go hum, or swish?", q=True, beat="obstacle3", tag="question: hum or swish", pause=3.2,
-      cam2=(920, 640, 1720), actors=[MA(640), MI(1100, 600)],
+      cam2=(920, 640, 1720), actors=[MA(640), MI(1100, 860)],
       fx=[("face", 0.02, "mango", "happy"), ("signs", "w:hum,", ["HUM", "SWISH"], 1, "wait:1.8")] + MFLAP("wait:0.4", 9)),
     # ------------------------------------------------------------ LOW MOMENT: gone again; a little sad (gentle: nobody cries, Milo stays)
     S("humflowers", WIDE, "Mango and Milo hurry back to the flowers. But zip! The hummer zooms away again. Every time they look, it is gone.", trans="cut", beat="low", tag="gone again",
-      cam2=(1040, 600, 1700), actors=[MA(240), MI(200, 480)], props=[ZP(1180, 470)],
-      fx=[("face", 0.02, "mango", "happy"), ("walk", 0.2, "mango", 560, 2.4), ("fly", 0.3, "milo", 880, 520, 2.4)] + ZIP("w:zip!", .7) + [("face", "w:zip!", "mango", "wow"), ("face", "w:gone.", "mango", "sad")],
-      words=[("w:zip!", "ZIP!", .3 + .1, .24, .8, "sun"), ("w:gone.", "GONE AGAIN", .4, .38, .56, "pill")]),
+      cam2=(1040, 600, 1700), actors=[MA(240), MI(90, 600)], props=[ZP(1180, 470)],
+      fx=[("face", 0.02, "mango", "happy"), ("walk", 0.2, "mango", 560, 2.4), ("fly", 0.3, "milo", 560, 760, 2.4)] + ZIP("w:zip!", .7) + [("face", "w:zip!", "mango", "wow"), ("face", "w:gone.", "mango", "sad")],
+      words=[("w:zip!", "ZIP!", .5, .26, .8, "sun"), ("w:gone.", "GONE AGAIN", .5, .4, .56, "pill")]),
     S("mangotree", (960, 640, 1400), "Mango sits under her tree. Not a bee. Not the wind. Not Milo's wings. Mango feels a little sad.", trans="cut", beat="low", tag="Mango a little sad",
-      cam2=(980, 660, 1200), actors=[MA(1000), MI(760, 640)],
-      fx=[("face", 0.02, "mango", "sad"), ("lookat", "w:sad.", "mango", 10), ("fly", "w:wind.", "milo", 780, 680, 1.4)],
+      cam2=(980, 660, 1200), actors=[MA(1000), MI(700, 900)],
+      fx=[("face", 0.02, "mango", "sad"), ("lookat", "w:sad.", "mango", 10), ("fly", "w:wind.", "milo", 740, 920, 1.4)],
       words=[("w:sad.", "A LITTLE SAD", .3 + .06, .24, .56, "pill")]),
     S("mangotree", MC("mangotree", 820, -120, stage=[MA(1000)]), "Every time we look, it zips away. Maybe we will never meet the hummer.", who="mango", beat="low", tag="Mango: maybe never",
       actors=[MA(1000)], hide=["milo"], fx=[("face", 0.02, "mango", "sad"), ("lookat", "w:Maybe", "mango", 12), ("arm", "w:never", "mango", "l", 30)],
       words=[("w:never", "MAYBE NOT...", .3, .26, .6, "pill")]),
     S("mangotree", (900, 700, 1200), "It's okay, Mango. I'm right here with you. Let's think, together.", beat="low", tag="Milo: let's think together",
-      cam2=(900, 710, 1100), actors=[MA(1000), MI(760, 740)],
-      fx=[("face", 0.02, "mango", "sad"), ("fly", 0.2, "milo", 780, 760, 1.2), ("hop", "w:right", "milo"), ("face", "w:together.", "mango", "happy"), ("hop", "w:think,", "milo")],
-      words=[("w:right", "RIGHT HERE", .36, .24, .56, "sun"), ("w:think,", "LET'S THINK!", .36, .35, .52, "pill")]),
+      cam2=(900, 710, 1100), actors=[MA(1000), MI(760, 880)],
+      fx=[("face", 0.02, "mango", "sad"), ("fly", 0.2, "milo", 780, 900, 1.2), ("hop", "w:right", "milo"), ("face", "w:together.", "mango", "happy"), ("hop", "w:think,", "milo")],
+      words=[("w:right", "RIGHT HERE", .34, .2, .5, "sun"), ("w:think,", "LET'S THINK!", .34, .31, .48, "pill")]),
     S("mangotree", (960, 660, 1300), "How does Mango feel now? Happy, or a little sad?", q=True, beat="low", tag="question: happy or sad", pause=3.2,
       cam2=(960, 660, 1600), actors=[MA(1000), MI(760, 740)],
       fx=[("face", 0.02, "mango", "sad"), ("signs", "w:Happy,", ["HAPPY", "SAD"], 1, "wait:1.8"), ("lookat", "wait:1.0", "mango", 10)]),
     # ------------------------------------------------------------ SOLUTION: Mango's own idea: sit very still by the flowers and wait
     S("mangotree", MC("mangotree", 820, -120, stage=[MA(1000)]), "I know! We ran, and we hurried, and we looked everywhere. I will sit very, very still, right by the flowers, and wait.", who="mango", beat="solution", tag="Mango's idea: sit still and wait",
-      actors=[MA(1000)], hide=["milo"], props=[BULB(1180, 560)],
+      actors=[MA(1000)], hide=["milo"], props=[BULB(1170, 700)],
       fx=[("face", 0.02, "mango", "wow"), ("show", "w:know!", "bulb"), ("face", "w:still,", "mango", "happy"), ("arm", "w:flowers,", "mango", "r", -100), ("arm", "w:wait.", "mango", "r", 0), ("nod", "w:wait.", "mango")],
       words=[("w:hurried,", "SO FAST...", .3, .24, .56, "pill"), ("w:still,", "SIT STILL!", .3, .38, .62, "sun")]),
     S("humflowers", (1000, 640, 1500), "So Mango sits by the red flowers, as still as a stone. Milo sits very still, too. Quiet, quiet...", trans="cut", beat="solution", tag="they sit still",
       cam2=(1000, 650, 1350), actors=STILL,
       fx=[("face", 0.02, "mango", "happy"), ("face", "w:Milo", "milo", "happy"), ("arm", "w:Quiet,", "mango", "r", -150)],
-      words=[("w:still:1", "STILL...", .66, .24, .6, "pill"), ("w:Quiet,", "QUIET...", .66, .38, .7, "sun")]),
+      words=[("w:still:1", "STILL...", .56, .21, .6, "pill"), ("w:Quiet,", "QUIET...", .56, .33, .62, "sun")]),
     S("humflowers", (1000, 660, 1300), "Can you sit very still, like Mango? Still, still, still.", q=True, beat="solution", tag="copy me: sit still", pause=3.0,
       cam2=(1000, 660, 1600), actors=STILL,
       fx=[("face", 0.02, "mango", "happy"), ("arm", "w:still,:1", "mango", "r", -150), ("arm", "wait:1.4", "mango", "r", 0)],
-      words=[("w:still,:1", "STILL!", .4, .24, .7, "sun"), ("wait:0.4", "YOUR TURN!", .4, .38, .62, "pill")]),
+      words=[("w:still,:1", "STILL!", .56, .21, .66, "sun"), ("wait:0.4", "YOUR TURN!", .56, .33, .6, "pill")]),
     S("humflowers", (1060, 620, 1400), "Hum, hum, hum... Look! A tiny bird zooms in, and stops in the air, right in front of the flowers!", beat="solution", tag="the tiny bird zooms in",
-      cam2=(1080, 630, 1200), actors=STILL, props=[HB(hidden=True), HW(BX + 110, BY - 120, .7)],
+      cam2=(1020, 630, 1240), actors=STILL, props=[HB(hidden=True), HW(BX + 110, BY - 120, .7)],
       fx=[("face", 0.02, "mango", "happy")] + HUMS(0.1, 7) + [("show", "w:zooms", "hb"), ("fromto", "w:zooms", "#{p}hb-bird", {"x": -700, "y": -260}, {"x": 0, "y": 0, "duration": .8, "ease": "power2.out"}, "the tiny bird zooms in")]
          + FLUT("w:zooms", n=140) + HOVER("w:stops", n=9) + [("face", "w:Look!", "mango", "wow"), ("face", "w:Look!", "milo", "wow")] + HBLINK("w:front"),
-      words=[("w:bird", "A TINY BIRD!", .34, .24, .56, "sun"), ("w:stops", "STOP!", .34, .38, .6, "pill")]),
-    S("humflowers", (1060, 640, 1400), "Who is it? A bee, or a hummingbird?", q=True, beat="solution", tag="question: bee or hummingbird", pause=3.2,
+      words=[("w:bird", "A TINY BIRD!", .42, .2, .56, "sun"), ("w:stops", "STOP!", .66, .64, .6, "pill")]),
+    S("humflowers", (1060, 640, 1400), "Who is it? A bee, or a little bird?", q=True, beat="solution", tag="question: bee or bird", pause=3.2,
       cam2=(1060, 640, 1720), actors=STILL, props=[HB()],
-      fx=[("face", 0.02, "mango", "wow"), ("signs", "w:bee,", ["BEE", "HUMMINGBIRD"], 1, "wait:1.8")] + FLUT(0.05, n=160) + HOVER(0.1, n=13) + HBLINK("wait:1.0")),
+      fx=[("face", 0.02, "mango", "wow"), ("signs", "w:bee,", ["BEE", "BIRD"], 1, "wait:1.8")] + FLUT(0.05, n=160) + HOVER(0.1, n=13) + HBLINK("wait:1.0")),
     S("humflowers", (BX + 40, BY - 40, 900), "It's a hummingbird! Hello, little hummingbird! Her name is Zuzu.", beat="solution", tag="reveal: Zuzu the hummingbird",
       cam2=(BX + 40, BY - 40, 800), actors=[], props=[HB()],
       fx=FLUT(0.05, n=140) + HOVER(0.1, n=9) + HBLINK("w:Hello,") + HBLINK("w:Zuzu."),
@@ -276,10 +298,10 @@ SHOTS = [
       cam2=(BX - 80, BY - 40, 1300), actors=[], props=[HB()],
       fx=FLUT(0.05, n=140) + [("to", "w:backward,", "#{p}hb-bird", {"x": -320, "duration": 2.2, "ease": "sine.inOut"}, "she flies backward out of the flower")] + HBLINK("w:Back,:1"),
       words=[("w:backward,", "BACKWARD!", .5, .24, .66, "sun"), ("w:Back,:1", "BACK, BACK!", .5, .38, .56, "pill")]),
-    S("humflowers", MC("humflowers", 820, -60, stage=[MA(820)]), "Hello, Zuzu! It was you! You were humming by my flowers!", who="mango", beat="solution", tag="Mango: hello, Zuzu",
+    S("humflowers", (1000, 700, 1000), "Hello, Zuzu! It was you! You were humming by my flowers!", who="mango", beat="solution", tag="Mango: hello, Zuzu",
       actors=[MA(820)], hide=["milo"], props=[HB(BX + 20, BY - 10)],
       fx=[("face", 0.02, "mango", "happy"), ("arm", "w:Hello,", "mango", "r", -120), ("hop", "w:you!", "mango"), ("arm", "w:flowers!", "mango", "r", 0)] + FLUT(0.05, n=140) + HOVER(0.1, n=9),
-      words=[("w:Hello,", "HELLO!", .3, .24, .7, "sun"), ("w:you!", "IT WAS YOU!", .3, .38, .56, "pill")]),
+      words=[("w:Hello,", "HELLO!", .76, .56, .62, "sun"), ("w:you!", "IT WAS YOU!", .76, .68, .5, "pill")]),
     S("humflowers", (1040, 640, 1400), "Who was humming near the jungle flowers? Zuzu, or a frog?", q=True, beat="solution", tag="question: Zuzu or frog", pause=3.2,
       cam2=(1040, 640, 1720), actors=STILL, props=[HB()],
       fx=[("face", 0.02, "mango", "happy"), ("signs", "w:Zuzu,", ["ZUZU", "FROG"], 0, "wait:1.8")] + FLUT(0.05, n=160) + HOVER(0.1, n=13) + HBLINK("wait:0.8")),
@@ -307,7 +329,7 @@ SHOTS = [
           ("to", 0.05, "#{p}bbb-wing", {"scaleY": .2, "svgOrigin": "10 -18", "duration": .05, "yoyo": True, "repeat": 140, "ease": "none"}, "the wings beat fast"),
           ("to", "w:backward!", "#{p}bb-bird", {"x": 120, "duration": 1.2, "ease": "sine.inOut"}, "the bird flies backward"),
           ("to", "w:only", "#{p}bb-arrow", {"scale": 1.08, "transformOrigin": "50% 50%", "duration": .3, "yoyo": True, "repeat": 3}, "the arrow pulses")],
-      words=[("w:still", "STAY STILL!", .76, .3, .5, "pill"), ("w:backward!", "BACKWARD!", .76, .46, .56, "sun")]),
+      words=[("w:still", "STAY STILL!", .76, .64, .5, "pill"), ("w:backward!", "BACKWARD!", .76, .78, .56, "sun")]),
     S("paper_pink", (960, 600, 1300), "Can a hummingbird fly backward? Yes, or no?", q=True, beat="fact", tag="question: fly backward", pause=3.2,
       cam2=(960, 610, 1600), props=[prop("bb", A.backboard, 860, 720, .8)],
       fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:1.8"), ("to", 0.05, "#{p}bbb-wing", {"scaleY": .2, "svgOrigin": "10 -18", "duration": .05, "yoyo": True, "repeat": 160, "ease": "none"}, "the wings beat fast")]),
@@ -321,11 +343,11 @@ SHOTS = [
       words=[("w:Hooray!", "HOORAY!", .74, .24, .8, "sun"), ("w:best", "THE BEST WAY!", .74, .4, .56, "pill")]),
     S("humflowers", MC("humflowers", 900, 160, 0, stage=MEET), RHYME, who="mango", beat="ending", tag="the hum rhyme",
       actors=MEET, hide=["milo"], fx=[("face", 0.02, "mango", "happy"), ("nod", "w:Hum,:1", "mango"), ("arm", "w:tiny", "mango", "r", -120), ("arm", "w:Wings", "mango", "r", 0), TAIL("w:Wings", 5), ("hop", "w:Forward,", "mango"), ("hop", "w:away!", "mango")],
-      words=[("w:Hum,:1", "HUM, HUM!", .74, .24, .62, "sun"), ("w:Wings", "WINGS SO FAST!", .74, .38, .46, "pill"), ("w:Forward,", "ZIP AWAY!", .74, .52, .56, "sun")]),
+      words=[("w:Hum,:1", "HUM, HUM!", .64, .24, .6, "sun"), ("w:Wings", "WINGS SO FAST!", .64, .38, .44, "pill"), ("w:Forward,", "ZIP AWAY!", .64, .52, .54, "sun")]),
     S("humflowers", (1000, 640, 1800), who="", sing=SING_PLAY, beat="song", tag="song: the hum tune", cam2=(1040, 640, 1560),
       actors=MEET, props=[HB()],
-      fx=[("face", 0.02, "mango", "happy"), ("fly", TB(1), "milo", 620, 480, 2.4), ("hop", TB(4), "mango"), ("fly", TB(7.5), "milo", 460, 540, 2.2), ("hop", TB(10), "mango"),
-          ("fly", TB(11), "milo", 560, 500, 1.6), ("hop", TB(14), "mango"), TAIL(TB(6), 7)]
+      fx=[("face", 0.02, "mango", "happy"), ("fly", TB(1), "milo", 620, 640, 2.4), ("hop", TB(4), "mango"), ("fly", TB(7.5), "milo", 460, 700, 2.2), ("hop", TB(10), "mango"),
+          ("fly", TB(11), "milo", 560, 660, 1.6), ("hop", TB(14), "mango"), TAIL(TB(6), 7)]
          + FLUT(0.05, n=220) + HOVER(TB(0), n=7) + SIP(TB(5), 5) + [("to", TB(8.5), "#{p}hb-bird", {"x": -160, "duration": 1.6, "yoyo": True, "repeat": 1, "ease": "sine.inOut"}, "she flies backward and back")] + HBLINK(TB(2)) + HBLINK(TB(12))
          + [("word", TB(0), "HUM, HUM!", {"x": 900, "y": 380, "size": 64, "cls": "sun", "hold": 4.4}),
             ("word", TB(7.5), "WINGS SO FAST!", {"x": 900, "y": 380, "size": 52, "cls": "sun", "hold": 2.4}),
@@ -368,23 +390,12 @@ SHOTS[-4] = dict(SHOTS[-4], trans="cut")      # the closing intro enters on a cu
 for _s in SHOTS:
     if _s["q"] and _s["cam2"] and not isinstance(_s["cam"], str):
         _c, _c2 = _s["cam"], _s["cam2"]; _s["cam2"] = (_c2[0], _c2[1], max(_c2[2], round(_c[2] * 1.22)))
-
-# feet above the caption band (IMPROVE Dec 9: a two-line caption never sits on legs or feet): on the jungle places, wherever Mango is in the
-# picture, each camera's middle is low enough that her feet end at 78% of the frame height or higher
-JUNGLE = {"humflowers", "jungle_path", "jungle", "mangotree", "jungle_picnic"}
-for _s in SHOTS:
-    if _s["place"] not in JUNGLE or "mango" in _s["hide"]: continue
-    _ma = [a for a in (_s["actors"] if _s["actors"] is not None else STAGES[_s["place"]]) if a[0] == "mango"]
-    if not _ma: continue
-    _fy = _ma[0][3]
-    for _k in ("cam", "cam2"):
-        _c = _s[_k]
-        if isinstance(_c, tuple): _s[_k] = (_c[0], max(_c[1], round(_fy - .1575 * _c[2])), _c[2])
+        _s["cam2"] = _feet(_s["place"], _s["cam"], dict(cam2=_s["cam2"], actors=_s["actors"], hide=_s["hide"]))[1]["cam2"]      # the wider end keeps her feet above the band too
 
 # thumbnail (thumb.py): the promise's answer picture: one tiny green hummingbird hovering at a red flower, Mango peeking; 1 word, none of the title's words, no watermark
 THUMBS = {
     "za_ep46": {"place": "humflowers", "cam": (BX + 20, BY - 40, 820),
-                "actors": [],
+                "actors": [("monkey", 800, 930, .62, False, "")],
                 "props": [(A.humr, BX, BY, HS * 1.0)],
                 "words": [("ZOOM!", 960, 170, 190, "sun", -4)]},
 }

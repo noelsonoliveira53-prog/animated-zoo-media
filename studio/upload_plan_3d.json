@@ -6377,12 +6377,43 @@
   "date": "2026-12-11",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Whose Stripes Are in the Tall Grass?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 10 2026 about 9:10 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfUv3zYGG3aA8iEZwce): Savanna week, Tumble the baby elephant and the zebras."
+  "note": "Claimed Dec 10 2026 about 9:10 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfUv3zYGG3aA8iEZwce): Savanna week, Tumble the baby elephant and a zebra herd. Built and checked the same day (run note docs/cartoon/runs/za_ep47.md): plan check, listen.py --episode (hook score moved to seed 46 after a clash), stills of every shot (end r1-r7, start and middle), 4K render 2 of 2 (render 1's frames showed defects), pace 0 over 8 s (longest 5.0 s), watermark and corner sheets, bookends, frames of render 2 (168) and of the AV1 file (74), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes.",
+  "description": "Whose stripes are in the tall grass? Black and white stripes are moving in the grass on the way to the water hole, and Tumble the baby elephant wants to know whose they are. Is it a shadow? A striped blanket? The reeds by the water? Every time Tumble comes close, the stripes trot away. Then Tumble has his very own idea. A gentle savanna adventure for ages 2-6 about being patient and still, with questions to answer, moves to copy and a little tune.\nKids see that every zebra has its very own stripes and no two zebras are the same, that zebras live together in a group called a herd, and that zebras eat grass.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance Library (Plains zebra: Physical Characteristics; Behavior); National Geographic Kids (Zebra); National Geographic (Plains zebra); Live Science (Zebra facts).\n\n#TheAnimatedZoo #Zebra #SavannaAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "zebra for kids",
+   "zebra cartoon",
+   "zebra stripes",
+   "why do zebras have stripes",
+   "zebra herd",
+   "savanna animals for kids",
+   "baby elephant",
+   "elephant cartoon",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep47.jpg",
+  "thumb_text": "PEEK-A-BOO!",
+  "seconds": 352.9,
+  "hashtags_topic": [
+   "#Zebra",
+   "#SavannaAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Zebra",
+   "#SavannaAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

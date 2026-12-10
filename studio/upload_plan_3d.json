@@ -6302,12 +6302,44 @@
   "date": "2026-12-10",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Humming Near the Jungle Flowers?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 9 2026 about 7:35 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfXFZ41HhWTBdNqpPdP): Jungle week, Mango the spider monkey and a hummingbird."
+  "note": "Claimed Dec 9 2026 about 7:35 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfXFZ41HhWTBdNqpPdP): Jungle week, Mango the spider monkey and Zuzu the hummingbird. Built and checked the same day (run note docs/cartoon/runs/za_ep46.md): plan check, listen.py --episode, stills of every shot (end r1-r5, start and middle), 4K render (1 of 1), pace 0 over 8 s (longest 7.8 s), watermark and corner sheets, bookends, frames of the render (178) and of the AV1 file (71), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes.",
+  "description": "Who is humming near the jungle flowers? A soft hum comes from the red flowers by Mango's tree, and something tiny and green zips away every time she looks. Mango the spider monkey wants to meet the hummer. Is it a bee? The wind? Milo's own wings? Then Mango has her very own idea. A gentle jungle adventure for ages 2-6 about being patient and still, with questions to answer, moves to copy and a little tune.\nKids see that a hummingbird's name comes from the humming sound of its tiny, fast wings, that hummingbirds drink sweet nectar from flowers with a long tongue, and that a hummingbird can stay still in the air and is the only bird that can fly backward.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance (Hummingbird; Zoonooz: Flights of Fancy); UC Davis Hummingbird Health and Conservation Program (Interesting Facts on Hummingbirds); Smithsonian's National Zoo (Hummingbirds; Ruby-throated hummingbird); Britannica Kids (Hummingbird).\n\n#TheAnimatedZoo #Hummingbird #RainforestAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "hummingbird for kids",
+   "hummingbird cartoon",
+   "why do hummingbirds hum",
+   "hummingbird flies backward",
+   "birds for kids",
+   "rainforest animals for kids",
+   "jungle animals for kids",
+   "spider monkey",
+   "monkey cartoon",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep46.jpg",
+  "thumb_text": "ZOOM!",
+  "seconds": 387.2,
+  "hashtags_topic": [
+   "#Hummingbird",
+   "#RainforestAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Hummingbird",
+   "#RainforestAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

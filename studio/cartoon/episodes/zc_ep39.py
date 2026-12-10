@@ -88,7 +88,7 @@ BR = lambda x, y, s=.52, f=False: ("bramble", "sheep_bramble", x, y, s, f)
 FLOCK = ["woolly", "daisy", "bramble", "mama"]
 STAGES = {
     # the meadow: Clover at the left looking right, the flock beside her looking left at her (nobody inside another)
-    "meadow": [CL(330, 945), WO(720, 930, f=True), DA(1060, 940, f=True), BR(1390, 935, f=True), MA(1730, 935, f=True)],
+    "meadow": [CL(330, 945), WO(720, 930, f=True), DA(1060, 940, f=True), BR(1430, 935, f=True), MA(1775, 935, f=True)],
     # the farm: the flock walks in a line to the right, Mama in front
     "farm": [CL(230, 945), BR(560, 940), DA(890, 940), WO(1220, 935), MA(1580, 935)],
     "zoo": [("milo", "milo", 960, 940, 1.1)], "zoo_eve": [("milo", "milo", 960, 940, 1.0)],
@@ -119,24 +119,28 @@ def TROT(at, dx, d, whos): return [("walk", at, w, dx, d) for w in whos]
 
 # ------------------------------------------------------------------ cameras (16:9: (x, y, width); 9:16: (x, y, height))
 HOOK = (760, 720, 1500); HOOKP = V("meadow", "clover", "body", 1250, 120, -40)          # Clover in the big field; the flock trots in from the right
-FL = (1030, 700, 1920); FLP = WV("meadow", ["clover", "woolly", "daisy"], floor=.72, top=.46, pad=.06)   # the meadow flock
-FLR = WV("meadow", ["daisy", "bramble", "mama"], floor=.72, top=.46, pad=.06)
-FLQ = (1030, 660, 2050); FLQP = WV("meadow", ["clover", "woolly", "daisy"], floor=.72, top=.5, pad=.06)  # questions: room for the signs on top
+FL = (1030, 700, 1920); FLP = WV("meadow", ["clover", "woolly", "daisy"], floor=.72, top=.46, pad=.02)   # the meadow flock
+FLR = WV("meadow", ["woolly", "daisy", "bramble", "mama"], floor=.72, top=.46, pad=.05)
+FL5P = WV("meadow", ["clover", "woolly", "daisy", "bramble", "mama"], floor=.72, top=.46, pad=.02)     # 9:16: the whole flock, small, nobody cut
+FLQ = (1030, 660, 2050); FLQP = WV("meadow", ["clover", "woolly", "daisy"], floor=.72, top=.5, pad=.02)  # questions: room for the signs on top
 CW = C("meadow", "clover", "head", 900, 160, 30); CWP = V("meadow", "clover", "head", 1200, 60, 60)      # Clover and Woolly close
-FA = (900, 700, 1920); FAP = WV("farm", ["daisy", "woolly", "mama"], floor=.72, top=.46, pad=.06)       # the farm line
-FAL = WV("farm", ["clover", "bramble", "daisy"], floor=.72, top=.46, pad=.06)
-FAQ = (900, 660, 2050); FAQP = WV("farm", ["daisy", "woolly", "mama"], floor=.72, top=.5, pad=.06)
-FM = C("farm", "mama", "head", 900, -80, 40); FMP = V("farm", "mama", "head", 1200, -60, 60)             # Mama at the front of the line
+FIVE = ["clover", "bramble", "daisy", "woolly", "mama"]
+FA = (900, 700, 1920); FAP = WV("farm", FIVE, floor=.72, top=.46, pad=.02)       # the farm line (9:16: the whole line, small, nobody cut)
+START = [CL(130, 945), BR(430, 940), DA(740, 940), WO(1050, 935), MA(1380, 935)]; FAS = WV("farm", FIVE, stage=START, floor=.72, top=.46, pad=.02)
+LAST = [CL(170, 945), BR(470, 940), DA(790, 940), WO(1110, 935), MA(1460, 935)]; FAE = WV("farm", FIVE, stage=[CL(290, 945), BR(590, 940), DA(910, 940), WO(1230, 935), MA(1580, 935)], floor=.72, top=.46, pad=.02)
+FAQ = (900, 660, 2050); FAQP = WV("farm", FIVE, floor=.72, top=.5, pad=.02)
+FM = (1660, 800, 1000); FMP = (1640, 840, 1150)             # Mama at the front of the line
 BRD = (960, 600, 1800); BRDP = (960, 640, 1900)                                                          # a picture board
 
 # part 3: Clover a little way off at the left, the flock bunched on the right
-AWAY = {"clover": (260, 945, .46), "woolly": (1040, 930, .52), "daisy": (1330, 940, .52), "bramble": (1610, 935, .52), "mama": (1890, 935, .6)}
-AW = (1060, 690, 2100); AWP = V("meadow", "clover", "body", 1250, 80, -40, stage=[CL(260, 945)])
+AWAY = {"clover": (260, 945, .46), "woolly": (990, 930, .52), "daisy": (1305, 940, .52), "bramble": (1625, 935, .52), "mama": (1960, 935, .6)}
+AW = (1080, 690, 2160); AWP = V("meadow", "clover", "body", 1250, 80, -40, stage=[CL(260, 945)])
 TU = lambda x=520, y=950, s=.8, hid=False: prop("tu", A16.tuft, x, y, s, hid, p=(x, y, s))
 ARR = lambda x, y, s=1.0, hid=True, nm="ar": prop(nm, A16.arrow, x, y, s, hid, p=(x, y, s))
 # the faces board: four friends on paper (actors on a board, as zc_ep21's recap)
-FACES = [("woolly", "sheep_woolly", 420, 860, .55, False), ("daisy", "sheep_daisy", 800, 870, .55, False),
-         ("bramble", "sheep_bramble", 1180, 860, .55, True), ("mama", "sheep_mama", 1560, 860, .62, True)]
+FACES = [("woolly", "sheep_woolly", 760, 620, .5, False), ("daisy", "sheep_daisy", 760, 900, .5, False),
+         ("bramble", "sheep_bramble", 1160, 620, .5, True), ("mama", "sheep_mama", 1160, 900, .55, True)]
+FCP = (960, 600, 1450); FCQ = (960, 520, 2000)       # Short 3 render 1: the NO sign sat on the two top heads at h 1650                                                                                    # 9:16 on the faces grid
 
 
 SHOTS = [
@@ -157,22 +161,22 @@ SHOTS = [
           BOUNCE("w:three", n=3)],
       words=[("w:three", "1, 2, 3!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- PART 1: safe together
-    S("meadow", FL, "Here is the first reason. Sheep are flock animals. They feel safe when they are together.", part=1, q=True, tag="reason 1: safe together", pcam=FLP, cam2=W(FL, .94), pcam2=W(FLP, .96),
+    S("meadow", FL, "Here is the first reason. Sheep are flock animals. They feel safe when they are together.", part=1, q=True, tag="reason 1: safe together", pcam=FLP, cam2=W(FL, .94), pcam2=FL5P,      # 9:16: from three out to the whole flock (Short 1 render 1 lost pace_check here: 13.2 s)
       fx=[*NODS("w:flock", ["woolly", "daisy", "bramble"]), ("face", "w:safe", "clover", "happy"), BOUNCE("w:together.", n=2)],
       words=[("w:safe", "SAFE!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
     S("meadow", Q20(FLQ), "Hmm. Does a sheep feel safe with its friends, or all by itself? What do you think?", part=1, q=True, tag="question 1a: friends or by itself", pause=3.2,
       pcam=FLQP, cam2=W(Q20(FLQ), 1.1), pcam2=W(FLQP, 1.06), fx=[EARS(0.3), ("nod", 0.8, "woolly"), ("signs", "w:friends,", ["FRIENDS", "ALONE"], 0, "wait:2.0")]),
-    S("meadow", CW, "With its friends! There is safety in numbers. Together, the flock feels safe and happy.", part=1, tag="safety in numbers", pcam=CWP, cam2=W(CW, .92), pcam2=W(CWP, .94),
+    S("meadow", CW, "With its friends! There is safety in numbers. Together, the flock feels safe and happy.", hide=["daisy", "bramble", "mama"], part=1, tag="safety in numbers", pcam=CWP, cam2=W(CW, .92), pcam2=W(CWP, .94),
       fx=[("face", 0.05, "clover", "happy"), ("nod", "w:friends!", "woolly"), BOUNCE("w:happy.", n=2), ("nod", "w:safe", "clover")],
       words=[("w:happy.", "HAPPY!", .5, .22, 1.0, "sun", (.5, .3), .9)]),
-    S("meadow", W(FL, .96), "Let's count the sheep in Clover's flock. One, two, three, four, five!", part=1, q=True, tag="count the flock", pcam=FLP, cam2=W(FL, .92), pcam2=FLR,
+    S("meadow", W(FL, .96), "Let's count the sheep in Clover's flock. One, two, three, four, five!", part=1, q=True, tag="count the flock", pcam=FL5P, cam2=W(FL, .92), pcam2=W(FL5P, 1.02),
       fx=[("nod", "w:One,", "clover"), ("nod", "w:two,", "woolly"), ("nod", "w:three,", "daisy"), ("nod", "w:four,", "bramble"), ("nod", "w:five!", "mama")],
-      words=[("w:One,", "1", .2, .4, .9, "sun", (.2, .36), .8), ("w:two,", "2", .37, .4, .9, "sun", (.4, .36), .8), ("w:three,", "3", .53, .4, .9, "sun", (.6, .36), .8),
-             ("w:four,", "4", .7, .4, .9, "sun", (.4, .36), .8), ("w:five!", "5", .86, .4, .9, "sun", (.75, .36), .8)]),
-    S("meadow", CW, "Munch, munch! When Clover eats grass, she likes to see her friends nearby.", part=1, tag="munching near friends", pcam=CWP, cam2=W(CW, .94), pcam2=W(CWP, .95),
+      words=[("w:One,", "1", .2, .4, .9, "sun", (.14, .58), .7), ("w:two,", "2", .37, .4, .9, "sun", (.32, .58), .7), ("w:three,", "3", .53, .4, .9, "sun", (.5, .58), .7),
+             ("w:four,", "4", .7, .4, .9, "sun", (.68, .58), .7), ("w:five!", "5", .86, .4, .9, "sun", (.86, .52), .7)]),
+    S("meadow", CW, "Munch, munch! When Clover eats grass, she likes to see her friends nearby.", hide=["daisy", "bramble", "mama"], part=1, tag="munching near friends", pcam=CWP, cam2=W(CW, .94), pcam2=W(CWP, .95),
       props=[TU(560, 955, .7)], fx=[MUNCH(0.2, d=1.2), MUNCH("w:eats", d=.8), LIFT("w:see"), ("nod", "w:friends", "woolly")],
       words=[("w:Munch,:1", "MUNCH!", .62, .24, 1.0, "sun", (.5, .3), .9)]),
-    S("meadow", Q20(CW), "Hmm. When sheep eat grass, do they like to see other sheep? Yes, or no?", part=1, q=True, tag="question 1b: see other sheep", pause=3.2,
+    S("meadow", Q20(CW), "Hmm. When sheep eat grass, do they like to see other sheep? Yes, or no?", hide=["daisy", "bramble", "mama"], part=1, q=True, tag="question 1b: see other sheep", pause=3.2,
       pcam=W(CWP, 1.08), cam2=W(Q20(CW), 1.1), pcam2=W(CWP, 1.14), props=[TU(560, 955, .7)], fx=[MUNCH(0.2, d=.8), EARS(1.6), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("meadow", W(FL, .96), "Yes! Clover looks up, and there they are. Her flock is right beside her!", part=1, tag="there they are", pcam=FLP, cam2=W(FL, .92), pcam2=W(FLP, .95),
       props=[TU(560, 955, .7)], fx=[LIFT("w:looks"), *NODS("w:there", ["woolly", "daisy", "bramble", "mama"]), BOUNCE("w:beside", n=2)],
@@ -180,14 +184,14 @@ SHOTS = [
     S("zoo", say="Give yourself a big hug, like a cozy flock all together. Hug!", part=1, q=True, tag="give yourself a hug", pause=2.8,
       fx=[("hop", "w:Give", "milo"), ("to", "w:hug,", "#{p}milo", {"scaleX": 1.1, "scaleY": .92, "svgOrigin": "0 0", "duration": .3, "yoyo": True, "repeat": 3}, "Milo hugs himself"), ("hop", "wait:1.2", "milo")],
       words=[("w:Hug!", "HUG!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo", 940)),
-    S("meadow", CW, "Clover and Woolly snuggle up close. Snug as can be!", part=1, tag="Clover and Woolly snuggle", pcam=CWP, cam2=W(CW, .94), pcam2=W(CWP, .95),
-      move={"clover": (430, 945, .46)}, fx=[("walk", "w:snuggle", "clover", 90, .8), ("face", "w:Snug", "clover", "happy"), ("nod", "w:Snug", "woolly"), BOUNCE("w:be!", n=2)],
+    S("meadow", CW, "Clover and Woolly snuggle up close. Snug as can be!", hide=["daisy", "bramble", "mama"], part=1, tag="Clover and Woolly snuggle", pcam=CWP, cam2=W(CW, .94), pcam2=W(CWP, .95),
+      move={"clover": (430, 945, .46)}, fx=[("walk", "w:snuggle", "clover", 55, .8), ("face", "w:Snug", "clover", "happy"), ("nod", "w:Snug", "woolly"), BOUNCE("w:be!", n=2)],
       words=[("w:Snug", "SNUG!", .5, .22, 1.0, "sun", (.5, .3), .9)]),
-    S("meadow", FL, "Brr! On a chilly day, sheep huddle close together, to stay warm.", part=1, tag="huddle to stay warm", pcam=FLR, cam2=W(FL, .94), pcam2=W(FLR, .96),
-      move={"woolly": (800, 930, .52), "daisy": (1100, 940, .52), "bramble": (1400, 935, .52), "mama": (1710, 935, .6)},
+    S("meadow", FL, "Brr! On a chilly day, sheep huddle close together, to stay warm.", part=1, tag="huddle to stay warm", pcam=FLR, pcam2=W(FLR, 1.03), cam2=W(FL, .94),
+      move={"woolly": (800, 930, .52), "daisy": (1100, 940, .52), "bramble": (1420, 935, .52), "mama": (1740, 935, .6)},
       fx=[*TROT("w:huddle", -40, .8, ["daisy", "bramble", "mama"]), ("walk", "w:huddle", "woolly", -30, .8), BOUNCE("w:warm.", "daisy", 2), ("nod", "w:warm.", "bramble")],
       words=[("w:warm.", "WARM!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
-    S("meadow", W(FL, .96), "Daisy and Bramble munch the grass, side by side. Munch, munch!", part=1, tag="Daisy and Bramble munch", pcam=FLR, cam2=W(FL, .92), pcam2=W(FLR, .96),
+    S("meadow", W(FL, .96), "Daisy and Bramble munch the grass, side by side. Munch, munch!", part=1, tag="Daisy and Bramble munch", pcam=FLR, cam2=W(FL, .92), pcam2=W(FLR, 1.02),
       fx=[MUNCH("w:munch:1", "daisy", 1.0), MUNCH("w:side", "bramble", 1.0), MUNCH("w:munch:3", "daisy", .6)],
       words=[("w:munch:2", "MUNCH!", .62, .24, 1.0, "sun", (.5, .3), .9)]),
     S("meadow", FL, "Say it with me. Together is safe!", part=1, q=True, tag="say it: together is safe", pcam=FLP, cam2=W(FL, .96), pcam2=W(FLP, .97),
@@ -199,19 +203,19 @@ SHOTS = [
       fx=[BOUNCE("w:flock!", n=2), *NODS("w:Great", ["woolly", "daisy", "bramble", "mama"])],
       words=[("w:Great", "GREAT!", .5, .24, 1.0, "sun", (.5, .3), 1.0)]),
     # ---------------------------------------------------------------- PART 2: follow the leader
-    S("farm", FA, "Here is the second reason. Sheep follow each other. When one sheep walks, the others follow!", part=2, q=True, tag="reason 2: they follow", pcam=FAP, cam2=W(FA, .94), pcam2=W(FAP, .96),
+    S("farm", FA, "Here is the second reason. Sheep follow each other. When one sheep walks, the others follow!", part=2, q=True, tag="reason 2: they follow", pcam=FAS, cam2=W(FA, .94), pcam2=FAP,
       move={"mama": (1380, 935, .6), "woolly": (1050, 935, .52), "daisy": (740, 940, .52), "bramble": (430, 940, .52), "clover": (130, 945, .46)},
       fx=[("walk", "w:walks,", "mama", 200, 1.6), *TROT("w:others", 170, 1.6, ["woolly", "daisy", "bramble", "clover"])],
       words=[("w:follow!", "FOLLOW!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
     S("farm", Q20(FAQ), "Hmm. Mama walks to the barn. What will the flock do? Follow her, or stay?", part=2, q=True, tag="question 2a: follow or stay", pause=3.2,
       pcam=FAQP, cam2=W(Q20(FAQ), 1.1), pcam2=W(FAQP, 1.06), fx=[("nod", 0.3, "mama"), EARS(1.0, "woolly"), ("signs", "w:Follow", ["FOLLOW", "STAY"], 0, "wait:2.0")]),
     S("farm", FA, "Follow her! Mama walks, and Woolly follows, and Daisy follows, and Bramble follows, and Clover follows too!", part=2, tag="the flock follows Mama",
-      pcam=FAP, cam2=W(FA, .96), pcam2=FAL,
+      pcam=FAS, cam2=W(FA, .96), pcam2=FAP,
       move={"mama": (1380, 935, .6), "woolly": (1050, 935, .52), "daisy": (740, 940, .52), "bramble": (430, 940, .52), "clover": (130, 945, .46)},
       fx=[("walk", "w:walks,", "mama", 200, 1.4), ("walk", "w:Woolly", "woolly", 170, 1.4), ("walk", "w:Daisy", "daisy", 170, 1.4), ("walk", "w:Bramble", "bramble", 170, 1.4),
           ("walk", "w:Clover", "clover", 160, 1.4)],
       words=[("w:too!", "TROT, TROT!", .5, .24, .9, "sun", (.5, .3), .8)]),
-    S("farm", FM, "Often one sheep leads the way. Here, Mama is the leader, and the flock follows the leader!", part=2, tag="Mama leads the way", pcam=FMP, cam2=W(FM, .92), pcam2=W(FMP, .94),
+    S("farm", FM, "Often one sheep leads the way. Here, Mama is the leader, and the flock follows the leader!", hide=["daisy", "bramble", "clover", "woolly"], part=2, tag="Mama leads the way", pcam=FMP, cam2=W(FM, .92), pcam2=W(FMP, .94),
       props=[ARR(1840, 760, .8)], fx=[("nod", "w:leads", "mama"), SHOW("w:way.", "#{p}ar_w", "an arrow shows the way"), PULSE("w:leader,", "#{p}ar", 1.15, 2), BOUNCE("w:follows", "mama")],
       words=[("w:leader,", "LEADER!", .5, .22, 1.0, "sun", (.5, .3), .9)]),
     S("zoo_eve", say="Let's play follow the leader! Milo is the leader. Flap your wings, like me. Flap, flap!", part=2, q=True, tag="follow Milo: flap", pause=2.4,
@@ -224,13 +228,13 @@ SHOTS = [
       fx=[("hop", "w:Now", "milo"), ("to", "w:Turn,:1", "#{p}milo", {"scaleX": -1, "svgOrigin": "0 0", "duration": .3, "yoyo": True, "repeat": 3}, "Milo turns around"), ("hop", "wait:1.0", "milo")],
       words=[("w:Turn,:1", "TURN!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
     S("farm", (520, 740, 1300), "Clover plays follow the leader too. She follows Bramble. Step, step, step!", part=2, tag="Clover follows Bramble",
-      pcam=WV("farm", ["clover", "bramble"], floor=.72, top=.46, pad=.1), cam2=(560, 740, 1240), pcam2=W(WV("farm", ["clover", "bramble"], floor=.72, top=.46, pad=.1), .96), hide=["mama", "woolly", "daisy"],
+      pcam=WV("farm", ["clover", "bramble"], floor=.72, top=.46, pad=.1), cam2=(560, 740, 1240), pcam2=WV("farm", ["clover", "bramble"], stage=[CL(320, 945), BR(640, 940)], floor=.72, top=.46, pad=.1), hide=["mama", "woolly", "daisy"],
       move={"bramble": (520, 940, .52), "clover": (200, 945, .46)},
       fx=[("walk", "w:follows", "bramble", 120, 1.0), ("walk", "w:Step,:1", "clover", 120, 1.6), ("face", 0.05, "clover", "happy")],
       words=[("w:Step,:1", "STEP!", .62, .26, 1.0, "sun", (.5, .3), .9)]),
     S("farm", Q20(FAQ), "Hmm. Who is in front, leading the line? Mama, or Clover?", part=2, q=True, tag="question 2b: who leads", pause=3.2,
-      pcam=WV("farm", ["woolly", "mama"], floor=.72, top=.5, pad=.06), cam2=W(Q20(FAQ), 1.1), fx=[("nod", 0.3, "mama"), BOUNCE(1.0), ("signs", "w:Mama,", ["MAMA", "CLOVER"], 0, "wait:2.0")]),
-    S("farm", FM, "Mama! She is in front, and the flock follows her.", part=2, tag="Mama is in front", pcam=FMP, cam2=W(FM, .94), pcam2=W(FMP, .95),
+      pcam=FAQP, cam2=W(Q20(FAQ), 1.1), fx=[("nod", 0.3, "mama"), BOUNCE(1.0), ("signs", "w:Mama,", ["MAMA", "CLOVER"], 0, "wait:2.0")]),
+    S("farm", FM, "Mama! She is in front, and the flock follows her.", hide=["daisy", "bramble", "clover", "woolly"], part=2, tag="Mama is in front", pcam=FMP, cam2=W(FM, .94), pcam2=W(FMP, .95),
       fx=[("nod", "w:Mama!", "mama"), BOUNCE("w:front,", "mama"), ("nod", "w:follows", "woolly")],
       words=[("w:Mama!", "MAMA!", .5, .22, 1.0, "sun", (.5, .3), .9)]),
     S("farm", FA, "Say it with me. Sheep follow the leader!", part=2, q=True, tag="say it: follow the leader", pcam=FAP, cam2=W(FA, .96), pcam2=W(FAP, .97),
@@ -238,7 +242,7 @@ SHOTS = [
       words=[("w:Say", "SAY IT!", .5, .24, 1.1, "sun", (.5, .3), .9)]),
     S("farm", Q20(FAQ), "Quick check! When one sheep walks away, what do the others do? Follow, or sleep?", part=2, q=True, tag="question 2c", pause=3.2,
       pcam=FAQP, cam2=W(Q20(FAQ), 1.1), pcam2=W(FAQP, 1.06), fx=[("nod", 0.3, "woolly"), EARS(1.0, "daisy"), ("signs", "w:Follow,", ["FOLLOW", "SLEEP"], 0, "wait:2.0")]),
-    S("farm", FA, "They follow! Super, friends!", part=2, tag="super 2", pcam=FAP, cam2=W(FA, .94), pcam2=W(FAP, .96),
+    S("farm", FA, "They follow! Super, friends!", part=2, tag="super 2", pcam=WV("farm", FIVE, stage=LAST, floor=.72, top=.46, pad=.02), cam2=W(FA, .94), pcam2=FAE,
       move={"mama": (1460, 935, .6), "woolly": (1110, 935, .52), "daisy": (790, 940, .52), "bramble": (470, 940, .52), "clover": (170, 945, .46)},
       fx=[*TROT("w:follow!", 120, 1.0, ["mama", "woolly", "daisy", "bramble", "clover"]), BOUNCE("w:Super,", "clover", 2)],
       words=[("w:Super,", "SUPER!", .5, .24, 1.2, "sun", (.5, .3), .9)]),
@@ -253,27 +257,28 @@ SHOTS = [
       words=[("w:Baa!", "BAA!", .3, .3, 1.2, "sun", (.5, .3), 1.0)]),
     S("meadow", Q20(AW), "Hmm. What does Clover do now? Go back to her flock, or stay far away?", part=3, q=True, tag="question 3a: back or away", pause=3.2,
       pcam=W(AWP, 1.06), cam2=W(Q20(AW), 1.06), pcam2=W(AWP, 1.12), move=AWAY, props=[TU(170, 955, .8)], fx=[EARS(0.3), ("nod", 1.0, "woolly"), ("signs", "w:back", ["BACK", "AWAY"], 0, "wait:2.0")]),
-    S("meadow", AW, "Back to her flock! Trot, trot, trot. Now Clover is happy again, with all her friends.", part=3, tag="Clover trots back", pcam=FLP, cam2=W(AW, .96), pcam2=W(FLP, .97),
-      move=AWAY, props=[TU(170, 955, .8)], fx=[("walk", "w:Trot,:1", "clover", 520, 2.2), ("face", "w:happy", "clover", "happy"), *NODS("w:happy", ["woolly", "daisy"]), BOUNCE("w:again.", n=2)],
-      words=[("w:happy", "HAPPY!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
+    S("meadow", AW, "Back to her flock! Trot, trot, trot. Now Clover is happy again, with all her friends.", part=3, tag="Clover trots back", pcam=WV("meadow", ["clover", "woolly", "daisy", "bramble", "mama"], stage=[CL(450, 945), WO(990, 930, f=True), DA(1305, 940, f=True), BR(1625, 935, f=True), MA(1960, 935, .6, f=True)], floor=.72, top=.46, pad=.02), cam2=W(AW, .96),
+      pcam2=WV("meadow", ["clover", "woolly", "daisy", "bramble", "mama"], stage=[CL(650, 945), WO(990, 930, f=True), DA(1305, 940, f=True), BR(1625, 935, f=True), MA(1960, 935, .6, f=True)], floor=.72, top=.46, pad=.02),
+      move=AWAY, props=[TU(170, 955, .8)], fx=[("walk", "w:Trot,:1", "clover", 390, 2.2), ("face", "w:happy", "clover", "happy"), *NODS("w:happy", ["woolly", "daisy"]), BOUNCE("w:again.", n=2)],
+      words=[("w:happy", "HAPPY!", .5, .24, 1.0, "sun", (.5, .42), .9)]),
     S("zoo", say="Say a high little baa, like Clover. Baa!", part=3, q=True, tag="say a high baa", pause=2.6,
       fx=[("hop", "w:Say", "milo"), ("hop", "w:Baa!", "milo"), ("hop", "wait:1.0", "milo")],
       words=[("w:Baa!", "BAA!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo", 940)),
-    S("paper_blue", BRD, "And here is a surprise. Sheep can remember the faces of their friends!", part=3, q=True, tag="they remember faces", pcam=BRDP, cam2=W(BRD, .96), pcam2=W(BRDP, .97),
+    S("paper_blue", BRD, "And here is a surprise. Sheep can remember the faces of their friends!", part=3, q=True, tag="they remember faces", pcam=FCP, cam2=W(BRD, .96), pcam2=W(FCP, 1.03),
       actors=FACES, fx=[("nod", "w:surprise.", "woolly"), ("nod", "w:remember", "daisy"), ("nod", "w:faces", "bramble"), ("nod", "w:friends!", "mama")],
-      words=[("w:faces", "FACES!", .5, .26, 1.0, "sun", (.5, .3), .9)]),
-    S("paper_blue", Q20(BRD), "Hmm. Can a sheep remember its friends' faces? Yes, or no?", part=3, q=True, tag="question 3b: remember faces", pause=3.2, pcam=W(BRDP, 1.08), cam2=W(Q20(BRD), 1.1),
+      words=[("w:faces", "FACES!", .5, .2, 1.0, "sun", (.5, .3), .9)]),
+    S("paper_blue", Q20(BRD), "Hmm. Can a sheep remember its friends' faces? Yes, or no?", part=3, q=True, tag="question 3b: remember faces", pause=3.2, pcam=FCQ, pcam2=W(FCQ, 1.04), cam2=W(Q20(BRD), 1.1),
       actors=FACES, fx=[("nod", 0.4, "daisy"), ("nod", 1.4, "bramble"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
-    S("paper_blue", BRD, "Yes! Sheep remember lots of friends' faces, for a long, long time.", part=3, tag="for a long time", pcam=BRDP, cam2=W(BRD, .94), pcam2=W(BRDP, .96),
+    S("paper_blue", BRD, "Yes! Sheep remember lots of friends' faces, for a long, long time.", part=3, tag="for a long time", pcam=FCP, cam2=W(BRD, .94), pcam2=W(FCP, 1.03),
       actors=FACES, fx=[*NODS("w:remember", ["woolly", "daisy", "bramble", "mama"]), BOUNCE("w:long,", "daisy"), BOUNCE("w:time.", "woolly")],
-      words=[("w:Yes!", "YES!", .5, .26, 1.1, "sun", (.5, .3), .9)]),
+      words=[("w:Yes!", "YES!", .5, .2, 1.1, "sun", (.5, .3), .9)]),
     S("meadow", W(FL, .96), "Point to Daisy! She has a flower in her wool. Can you find her?", part=3, q=True, tag="point to Daisy", pause=2.6, pcam=FLP, cam2=W(FL, .92), pcam2=W(FLP, .95),
       fx=[("nod", "wait:0.8", "daisy"), BOUNCE("wait:1.2", "daisy", 2)],
       words=[("w:Daisy!", "DAISY?", .5, .24, 1.0, "sun", (.5, .3), .9)]),
     S("zoo_eve", say="Wave hello to a friend, like this. Hello, friend!", part=3, q=True, tag="wave to a friend", pause=2.6,
       fx=[("hop", "w:Wave", "milo"), ("to", "w:like", "#{p}milo", {"rotation": 8, "svgOrigin": "0 0", "duration": .25, "yoyo": True, "repeat": 5}, "Milo waves"), ("hop", "wait:1.0", "milo")],
       words=[("w:Hello,", "HELLO!", .8, .3, 1.0, "sun", (.5, .33), .85)], **MILO("zoo_eve", 940)),
-    S("meadow", CW, "Say it with me. I know my friends!", part=3, q=True, tag="say it: I know my friends", pcam=CWP, cam2=W(CW, .96), pcam2=W(CWP, .97),
+    S("meadow", CW, "Say it with me. I know my friends!", hide=["daisy", "bramble", "mama"], part=3, q=True, tag="say it: I know my friends", pcam=CWP, cam2=W(CW, .96), pcam2=W(CWP, .97),
       fx=[("nod", "w:know", "clover"), ("nod", "w:friends!", "woolly"), BOUNCE("w:friends!", n=2)],
       words=[("w:Say", "SAY IT!", .5, .22, 1.1, "sun", (.5, .3), .9)]),
     S("meadow", Q20(AW), "Quick check! When a sheep is away from its flock, what does it say? Baa, or moo?", part=3, q=True, tag="question 3c", pause=3.2,
@@ -290,23 +295,23 @@ SHOTS = [
       fx=[*NODS("w:flock!", ["woolly", "daisy", "bramble", "mama"]), BOUNCE("w:Safe", n=2)], words=[("w:flock!", "FLOCK!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
     S("farm", Q20(FAQ), "When Mama walks, what does the flock do? Follow her, or run away?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=FAQP, cam2=W(Q20(FAQ), 1.1),
       fx=[("nod", 0.3, "mama"), ("signs", "w:Follow", ["FOLLOW", "RUN"], 0, "wait:2.0")]),
-    S("farm", FA, "They follow her! Trot, trot!", part=4, tag="quiz 2: follow", pcam=FAP, cam2=W(FA, .96),
+    S("farm", FA, "They follow her! Trot, trot!", part=4, tag="quiz 2: follow", pcam=WV("farm", FIVE, stage=LAST, floor=.72, top=.46, pad=.02), cam2=W(FA, .96), pcam2=FAE,
       move={"mama": (1460, 935, .6), "woolly": (1110, 935, .52), "daisy": (790, 940, .52), "bramble": (470, 940, .52), "clover": (170, 945, .46)},
       fx=[*TROT("w:follow", 120, 1.2, ["mama", "woolly", "daisy", "bramble", "clover"])], words=[("w:follow", "FOLLOW!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
-    S("paper_blue", Q20(BRD), "Can sheep remember their friends' faces? Yes, or no?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=W(BRDP, 1.08), cam2=W(Q20(BRD), 1.1),
+    S("paper_blue", Q20(BRD), "Can sheep remember their friends' faces? Yes, or no?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=FCQ, pcam2=W(FCQ, 1.04), cam2=W(Q20(BRD), 1.1),
       actors=FACES, fx=[("nod", 0.4, "mama"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
-    S("paper_blue", BRD, "Yes! For a long, long time!", part=4, tag="quiz 3: yes", pcam=BRDP, cam2=W(BRD, .96),
-      actors=FACES, fx=[*NODS("w:Yes!", ["woolly", "daisy", "bramble", "mama"])], words=[("w:Yes!", "YES!", .5, .26, 1.1, "sun", (.5, .3), .9)]),
+    S("paper_blue", BRD, "Yes! For a long, long time!", part=4, tag="quiz 3: yes", pcam=FCP, cam2=W(BRD, .96),
+      actors=FACES, fx=[*NODS("w:Yes!", ["woolly", "daisy", "bramble", "mama"])], words=[("w:Yes!", "YES!", .5, .2, 1.1, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- RECAP + GOODBYE + LIKE AND SUBSCRIBE
     S("paper", (960, 600, 1900), "Sheep feel safe together, they follow the leader, and they call baa to their flock. Now you know why!", part=4, tag="recap",
       pcam=(960, 700, 2500), cam2=(960, 620, 1700),
-      actors=[("woolly", "sheep_woolly", 470, 700, .45, False), ("clover", "lamb", 650, 720, .38, True),
-              ("mama", "sheep_mama", 1010, 780, .5, False), ("daisy", "sheep_daisy", 780, 790, .42, False),
-              ("bramble", "sheep_bramble", 1460, 800, .45, True)],
-      props=[ARR(1180, 640, .7, nm="r2")],
+      actors=[("woolly", "sheep_woolly", 380, 780, .4, False), ("clover", "lamb", 640, 790, .34, True),
+              ("daisy", "sheep_daisy", 860, 790, .38, False), ("mama", "sheep_mama", 1100, 790, .42, False),
+              ("bramble", "sheep_bramble", 1600, 790, .42, True)],
+      props=[ARR(1310, 700, .5, nm="r2")],
       fx=[*NODS("w:safe", ["woolly", "clover"]), SHOW("w:follow", "#{p}r2_w", "the arrow comes in"), ("nod", "w:leader,", "mama"), ("nod", "w:leader,", "daisy"),
           ("nod", "w:baa", "bramble"), BAA("w:baa", "bramble")],
-      words=[("w:safe", "1", .27, .3, 1.0, "sun", (.18, .2), .9), ("w:leader,", "2", .52, .3, 1.0, "sun", (.18, .5), .9), ("w:baa", "3", .78, .3, 1.0, "sun", (.18, .78), .9)]),
+      words=[("w:safe", "1", .26, .3, 1.0, "sun", (.18, .2), .9), ("w:leader,", "2", .557, .3, 1.0, "sun", (.18, .5), .9), ("w:baa", "3", .83, .3, 1.0, "sun", (.18, .78), .9)]),
     S("meadow", FL, "Thank you, Clover, and thank you, flock! See you next time on the farm!", part=4, tag="goodbye friends", pcam=FLP, cam2=W(FL, .96),
       fx=[("nod", "w:Clover,", "clover"), *NODS("w:flock!", ["woolly", "daisy", "bramble", "mama"]), BOUNCE("w:See", n=2), ("face", 0.02, "clover", "happy")],
       words=[("w:See", "SEE YOU!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
@@ -321,15 +326,15 @@ for _s in SHOTS:        # a picture board never drifts closer: it only pulls out
 # Shorts: the first frame shows the part's mystery, large, with the question band; a close camera, then a plain cut into the part's first shot
 SHORTS = [
     {"id": "zc_ep39_short1", "title": "Why Do Sheep Like Their Flock?", "band": ("DO SHEEP FEEL", "SAFE?"), "thumb_text": "BEST FRIENDS!", "part": 1,
-     "extra_first": [S("meadow", CW, "Why do sheep like to be in a flock? Look how close they stay!", part=1, q=True, tag="hook: why a flock?",
+     "extra_first": [S("meadow", CW, "Why do sheep like to be in a flock? Look how close they stay!", hide=["daisy", "bramble", "mama"], part=1, q=True, tag="hook: why a flock?",
                        pcam=CWP, pcam2=W(CWP, .94), cam2=W(CW, .92), fx=[("face", 0.05, "clover", "happy"), ("nod", "w:flock?", "woolly"), BOUNCE("w:close", n=2)],
                        words=[("w:flock?", "?", .5, .24, 1.8, "sun", (.5, .3), 1.5)])]},
     {"id": "zc_ep39_short2", "title": "Do Sheep Follow the Leader?", "band": ("DO SHEEP", "FOLLOW?"), "thumb_text": "THIS WAY!", "part": 2,
-     "extra_first": [S("farm", FM, "Do sheep follow the leader? Watch Mama walk!", part=2, q=True, tag="hook: follow?",
+     "extra_first": [S("farm", FM, "Do sheep follow the leader? Watch Mama walk!", hide=["daisy", "bramble", "clover", "woolly"], part=2, q=True, tag="hook: follow?",
                        pcam=FMP, pcam2=W(FMP, .94), cam2=W(FM, .9), fx=[("nod", "w:leader?", "mama"), ("walk", "w:walk!", "mama", 80, .8)],
                        words=[("w:leader?", "?", .5, .22, 1.8, "sun", (.5, .3), 1.5)])]},
     {"id": "zc_ep39_short3", "title": "Can Sheep Remember Faces?", "band": ("CAN SHEEP", "REMEMBER?"), "thumb_text": "I KNOW YOU!", "part": 3,
-     "extra_first": [S("meadow", CW, "Can a sheep remember its friends? Listen to Clover call!", part=3, q=True, tag="hook: remember?",
+     "extra_first": [S("meadow", CW, "Can a sheep remember its friends? Listen to Clover call!", hide=["daisy", "bramble", "mama"], part=3, q=True, tag="hook: remember?",
                        pcam=CWP, pcam2=W(CWP, .94), cam2=W(CW, .92), fx=[LIFT("w:Listen"), BAA("w:call!"), ("nod", "w:friends?", "woolly")],
                        words=[("w:friends?", "?", .5, .22, 1.8, "sun", (.5, .3), 1.5)])]},
 ]
@@ -337,9 +342,12 @@ SHORTS = [
 TA = lambda acts: [(a[1], a[2], a[3], a[4], a[5] if len(a) > 5 else False) for a in acts]      # thumb.py wants (kind, x, y, scale, flip)
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep39": {"place": "meadow", "cam": (1000, 740, 1500), "actors": TA(STAGES["meadow"]), "props": [],
-                "words": [("SAFE HERE!", 960, 230, 170, "sun")]},
-    "zc_ep39_short1": {"place": "meadow", "cam": (560, 800, 1400), "actors": TA(STAGES["meadow"]), "props": [], "words": [("BEST FRIENDS!", 540, 1640, 150, "sun")]},
-    "zc_ep39_short2": {"place": "farm", "cam": (1100, 780, 1400), "actors": TA(STAGES["farm"]), "props": [(A16.arrow, 1800, 760, .8)], "words": [("THIS WAY!", 540, 1640, 180, "sun")]},
-    "zc_ep39_short3": {"place": "paper_blue", "cam": (990, 760, 1500), "actors": TA(FACES), "props": [], "words": [("I KNOW YOU!", 540, 1640, 170, "sun")]},
+    "zc_ep39": {"place": "meadow", "cam": (960, 700, 1500),       # the flock bunched around little Clover (back row first, Clover in front)
+                "actors": [("sheep_mama", 960, 860, .72, False), ("sheep_woolly", 600, 900, .66, False), ("sheep_bramble", 1330, 900, .66, True),
+                           ("sheep_daisy", 760, 990, .62, False), ("lamb", 1110, 1010, .58, True)], "props": [],
+                "words": [("SAFE HERE!", 960, 170, 170, "sun")]},
+    "zc_ep39_short1": {"place": "meadow", "cam": (915, 740, 1400),
+                       "actors": [("sheep_woolly", 1120, 920, .62, True), ("lamb", 700, 960, .56, False)], "props": [], "words": [("BEST FRIENDS!", 540, 1640, 150, "sun")]},
+    "zc_ep39_short2": {"place": "farm", "cam": (1480, 800, 1300), "actors": [("sheep_mama", 1400, 935, .62, False)], "props": [(A16.arrow, 1700, 760, .5)], "words": [("THIS WAY!", 540, 1640, 180, "sun")]},
+    "zc_ep39_short3": {"place": "paper_blue", "cam": (960, 760, 1300), "actors": TA(FACES), "props": [], "words": [("I KNOW YOU!", 540, 1640, 170, "sun")]},
 }

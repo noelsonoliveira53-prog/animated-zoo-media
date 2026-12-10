@@ -50,18 +50,18 @@ def chest(pid, full=0):
             f'<circle cx="-12" cy="-448" r="6" fill="{NAVY}"/><circle cx="12" cy="-448" r="6" fill="{NAVY}"/>'
             f'<path d="M-40 -400 Q0 -372 40 -400" stroke="{INK}" stroke-width="10" fill="none" stroke-linecap="round"/>'
             f'<ellipse cx="-96" cy="-430" rx="22" ry="12" fill="{PINK}"/><ellipse cx="96" cy="-430" rx="22" ry="12" fill="{PINK}"/>')
-    ribs = f'<g id="{pid}-ribs" opacity=".55">' + "".join(f'<path d="M{s * 40} {y} C{s * 120} {y - 30} {s * 200} {y - 10} {s * 225} {y + 40}" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"/>'
+    ribs = f'<g id="{pid}-ribs" opacity=".55">' + "".join(f'<path d="M{s * 40} {y} C{s * 120} {y - 30} {s * 200} {y - 10} {s * 225} {y + 40}" stroke="#7fa3d6" stroke-width="16" fill="none" stroke-linecap="round"/>'
                                                            for s in (-1, 1) for y in (-200, -120, -40, 40)) + '</g>'
     pipe = (f'<path d="M0 -420 V-160 M0 -170 C-20 -140 -60 -130 -90 -110 M0 -170 C20 -140 60 -130 90 -110" stroke="{NAVY}" stroke-width="44" fill="none" stroke-linecap="round"/>'
             f'<path d="M0 -420 V-160 M0 -170 C-20 -140 -60 -130 -90 -110 M0 -170 C20 -140 60 -130 90 -110" stroke="{PINKL}" stroke-width="26" fill="none" stroke-linecap="round"/>'
             + "".join(f'<path d="M-13 {y} H13" stroke="{PINKD}" stroke-width="6" stroke-linecap="round"/>' for y in range(-320, -170, 30)))
     lungs = f'<g id="{pid}-lungs"><g transform="translate(0 50) scale({.72 * sc:.3f})">{_lobe(-1)}{_lobe(1)}</g></g>'
     dome = "M-230 250 Q0 120 230 250"
-    dia = (f'<g id="{pid}-dia"><path d="{dome}" stroke="{NAVY}" stroke-width="40" fill="none" stroke-linecap="round"/><path d="{dome}" stroke="{MUSCLE}" stroke-width="24" fill="none" stroke-linecap="round"/>'
-           f'<g id="{pid}-dglow" opacity="0"><path d="{dome}" stroke="{ACC}" stroke-width="12" fill="none" stroke-linecap="round"/></g></g>')
-    arin = _arrows(pid + "-in", [(-250, -600, -60, -470), (0, -360, 0, -200), (-60, -110, -150, -10), (60, -110, 150, -10)], AIRIN)
-    arout = _arrows(pid + "-out", [(-150, -20, -60, -120), (150, -20, 60, -120), (0, -200, 0, -360), (60, -450, 260, -570)], AIROUT)
-    rings = (f'<g transform="translate(0 -450)">{ring(pid + "-g0", 85)}</g><g transform="translate(0 -270)">{ring(pid + "-g1", 95)}</g>'
+    dia = (f'<g id="{pid}-dia"><path d="{dome}" stroke="{NAVY}" stroke-width="56" fill="none" stroke-linecap="round"/><path d="{dome}" stroke="{MUSCLE}" stroke-width="38" fill="none" stroke-linecap="round"/>'
+           f'<g id="{pid}-dglow" opacity="0"><path d="{dome}" stroke="{ACC}" stroke-width="16" fill="none" stroke-linecap="round"/></g></g>')
+    arin = _arrows(pid + "-in", [(-360, -590, -170, -490), (0, -360, 0, -200), (-60, -110, -150, -10), (60, -110, 150, -10)], AIRIN)
+    arout = _arrows(pid + "-out", [(-150, -20, -60, -120), (150, -20, 60, -120), (0, -200, 0, -360), (170, -490, 360, -590)], AIROUT)
+    rings = (f'<g transform="translate(0 -445)">{ring(pid + "-g0", 42, w=10)}</g><g transform="translate(0 -270)">{ring(pid + "-g1", 95)}</g>'
              f'<g transform="translate(0 40)">{ring(pid + "-g2", 250)}</g><g transform="translate(0 200)">{ring(pid + "-g3", 120)}</g>')
     return f'<g id="{pid}">{torso}{ribs}{lungs}{dia}{pipe}{head}{arin}{arout}{rings}</g>'
 
@@ -70,7 +70,7 @@ def chest(pid, full=0):
 def balloons(pid, full=0):
     """Two pink balloons on a Y-shaped tube, like the windpipe and the lungs (tube bottom at y 330, balloons up to about y -330). -bl / -br: each
     balloon (the engine scales it from its neck: it fills up; drawn small unless full); -air: cyan arrows up the tube (opacity 0)."""
-    s = 1 if full else .55
+    s = 1 if full else .7
     tube = (f'<path d="M0 330 V60 M0 70 C-30 30 -80 10 -130 -10 M0 70 C30 30 80 10 130 -10" stroke="{NAVY}" stroke-width="46" fill="none" stroke-linecap="round"/>'
             f'<path d="M0 330 V60 M0 70 C-30 30 -80 10 -130 -10 M0 70 C30 30 80 10 130 -10" stroke="{SILVER}" stroke-width="28" fill="none" stroke-linecap="round"/>')
 
@@ -92,18 +92,18 @@ def nose(pid, show=0):
     """A round close-up (r 430) of a smiling face's nose and mouth. -in: cyan arrows, air going in at the nostrils and the mouth (opacity show);
     -hairs: tiny hairs at the nostrils (always drawn, pulsed by the engine); dust specks -d0..-d3 (each its own group, no transform: the engine moves
     each up to the nostril hairs, where it stops); -warm: a warm glow inside the nose (opacity 0)."""
-    hairs = "".join(f'<path d="M{s * x} {y} l{s * dx} {dy}" stroke="{HAIR}" stroke-width="8" stroke-linecap="round"/>'
-                    for s in (-1, 1) for x, y, dx, dy in ((40, 70, 6, -26), (60, 82, 2, -30), (82, 80, -6, -28), (100, 66, -10, -22)))
-    dust = "".join(f'<g id="{pid}-d{k}"><g transform="translate({x} {y})"><circle r="16" fill="{DUST}" stroke="#5e554c" stroke-width="5"/><circle cx="-5" cy="-5" r="4" fill="#c9bfb5"/></g></g>'
+    hairs = "".join(f'<path d="M{s * x} {y} l{s * dx} {dy}" stroke="#2b1a10" stroke-width="9" stroke-linecap="round"/>'
+                    for s in (-1, 1) for x, y, dx, dy in ((42, 92, 4, -34), (58, 98, 0, -38), (74, 98, -2, -38), (90, 94, -4, -36), (104, 84, -8, -28)))
+    dust = "".join(f'<g id="{pid}-d{k}"><g transform="translate({x} {y})"><circle r="27" fill="{DUST}" stroke="#4a423a" stroke-width="7"/><circle cx="-8" cy="-8" r="7" fill="#d8cfc5"/></g></g>'
                    for k, (x, y) in enumerate(_DUST))
     arin = _arrows(pid + "-in", [(-340, 170, -110, 80), (340, 170, 110, 80), (-330, 330, -120, 270)], AIRIN, show)
     return (f'<g id="{pid}"><defs><clipPath id="{pid}-c"><circle r="430"/></clipPath></defs><circle r="452" fill="{SILVER}" stroke="{NAVY}" stroke-width="12"/>'
             f'<g clip-path="url(#{pid}-c)"><rect x="-460" y="-460" width="920" height="920" fill="{KID}"/>'
             f'<circle cx="-190" cy="-300" r="34" fill="{INK}"/><circle cx="190" cy="-300" r="34" fill="{INK}"/><circle cx="-178" cy="-312" r="10" fill="#fff"/><circle cx="202" cy="-312" r="10" fill="#fff"/>'
             f'<ellipse cx="-280" cy="80" rx="60" ry="34" fill="{PINK}"/><ellipse cx="280" cy="80" rx="60" ry="34" fill="{PINK}"/>'
-            f'<g id="{pid}-warm" opacity="0"><ellipse cx="0" cy="20" rx="150" ry="120" fill="{WARM}" opacity=".45"/></g>'
+            f'<g id="{pid}-warm" opacity="0"><ellipse cx="0" cy="20" rx="150" ry="120" fill="{WARM}" opacity=".7"/></g>'
             f'<path d="M-30 -220 C-40 -120 -150 -20 -140 50 C-130 110 -60 110 -30 96 Q0 110 30 96 C60 110 130 110 140 50 C150 -20 40 -120 30 -220" fill="#ffd0a8" stroke="{NAVY}" stroke-width="10" stroke-linejoin="round"/>'
-            f'<ellipse cx="-70" cy="74" rx="34" ry="20" fill="#5a2f22"/><ellipse cx="70" cy="74" rx="34" ry="20" fill="#5a2f22"/>'
+            f'<ellipse cx="-70" cy="74" rx="38" ry="22" fill="#a2584a"/><ellipse cx="70" cy="74" rx="38" ry="22" fill="#a2584a"/>'
             f'<g id="{pid}-hairs">{hairs}</g>'
             f'<path d="M-170 230 Q0 370 170 230 Q0 300 -170 230Z" fill="#8a2d3c" stroke="{NAVY}" stroke-width="10" stroke-linejoin="round"/>'
             f'{dust}{arin}</g><circle r="430" fill="none" stroke="{NAVY}" stroke-width="12"/></g>')
@@ -121,7 +121,7 @@ def sacs(pid):
     offsets in _O2), used-air dots -c0..-c2 (lilac, from the blood into the sacs, offsets in _CO2), all opacity 1; -glow: cyan ring on the sacs."""
     vessel = "M-420 -160 C-300 -300 -200 60 -260 180 C-320 300 -60 380 40 300 C140 220 340 330 300 120 C260 -80 420 -180 300 -300 C200 -400 60 -260 60 -200"
     sac = "".join(f'<circle cx="{x}" cy="{y}" r="62" fill="{PINKL}" stroke="{PINKD}" stroke-width="9"/><circle cx="{x - 18}" cy="{y - 18}" r="13" fill="#fff" opacity=".8"/>' for x, y in _SACS)
-    dots = lambda lst, col, tag: "".join(f'<g id="{pid}-{tag}{k}"><g transform="translate({a[0]} {a[1]})"><circle r="22" fill="{col}" stroke="{NAVY}" stroke-width="6"/></g></g>'
+    dots = lambda lst, col, tag: "".join(f'<g id="{pid}-{tag}{k}"><g transform="translate({a[0]} {a[1]})"><circle r="30" fill="{col}" stroke="{NAVY}" stroke-width="7"/></g></g>'
                                          for k, (a, b) in enumerate(lst))
     return (f'<g id="{pid}"><defs><clipPath id="{pid}-c"><circle r="430"/></clipPath></defs><circle r="452" fill="{SILVER}" stroke="{NAVY}" stroke-width="12"/>'
             f'<g clip-path="url(#{pid}-c)"><rect x="-460" y="-460" width="920" height="920" fill="#fff0f3"/>'
@@ -152,5 +152,5 @@ def pair(pid, show=0):
     return (f'<g id="{pid}"><g transform="translate(0 220)">{_kid(-320)}{_kid(320, True)}'
             f'<g id="{pid}-p0" opacity="{show}">{puff(-250, -240, 0)}</g>'
             f'<g id="{pid}-p1" opacity="{show}">{puff(390, -210, -1)}{puff(390, -210, 0)}{puff(390, -210, 1)}</g>'
-            f'<g id="{pid}-lines" opacity="{show}"><path d="M110 -330 H40 M120 -270 H20 M110 -210 H40" stroke="{ACC}" stroke-width="14" stroke-linecap="round"/></g></g>'
+            f'<g id="{pid}-lines" opacity="{show}"><path d="M560 -330 H640 M570 -270 H660 M560 -210 H640" stroke="{ACC}" stroke-width="14" stroke-linecap="round"/></g></g>'
             f'<g transform="translate(-320 -60)">{ring(pid + "-g0", 270)}</g><g transform="translate(320 -60)">{ring(pid + "-g1", 270)}</g></g>')

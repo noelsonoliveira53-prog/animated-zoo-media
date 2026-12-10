@@ -1,7 +1,7 @@
 # gc_ep17 "How Do Our Lungs Help Us Breathe? Gizmo Explains" (Gizmo daily run, Dec 9 9:40 PM to Dec 10 ET, session_014CFVfWkhUEajPad5m1aKLj)
 
 ## Result in one line
-A new 2D explainer on how our lungs help us breathe (Gizmo's main intro at both ends) and its three Shorts were built and checked (review.py PASS x4, upload_guard OK TO UPLOAD x4; the explainer with --same-topic-ok: the title check matched gc_ep12 "How Do Our Teeth Help Us?" on the word "help" only). Upload: see "Upload" below.
+A new 2D explainer on how our lungs help us breathe (Gizmo's main intro at both ends) and its three Shorts were built, checked and scheduled on Gizmo Explains: explainer AnVoINPe2rQ Dec 12 2:10 PM; Shorts ceYNpUda0ic Dec 13 7:10 PM, -UxZyDvah2I Dec 14 12:10 PM, LhibpUPrBaU Dec 15 8:10 AM (review.py PASS x4, upload_guard OK TO UPLOAD x4; the explainer with --same-topic-ok: the title check matched gc_ep12 "How Do Our Teeth Help Us?" on the word "help" only). Upload: see "Upload" below.
 
 `upload_guard.py --audit --channel gizmo` at the start: 64 live, 0 failures. `--next explainer --channel gizmo` printed nothing unfinished, no Shorts missing, nothing waiting,
 and "How Do Our Lungs Help Us Breathe?" (angle "air in through nose and mouth; lungs fill like balloons; breathe out"), id gc_ep17, explainer Dec 12 2:10 PM, Shorts
@@ -62,3 +62,11 @@ from the air sacs to travel all around the body. The video itself still says "bl
 review.py contact sheets looked at: Short 2's first tile catches the iris disc mid-wipe (known, gc_ep14 defect 4).
 
 ## Upload
+Dec 10 ~12:25-12:50 AM ET: no Zoo upload commit in the hours before (last Zoo commit 21:43, a to_upload, not an upload); upload_guard counted 11 of 20 in the last 24 hours;
+Studio showed no limit message. Studio was on The Animated Zoo (a direct Gizmo URL gave "Oops" 403) and was switched with avatar menu > Switch account > Gizmo Explains;
+drawer name "Gizmo Explains" and URL id UCJaMYOrKCEA54kaOMyYNiKQ read before arming (zup refuses any other) and in zread before every Schedule; window.__SHA = e2e9c54
+(the to_upload commit), __PLAN = upload_plan_gizmo_v3.json (helpers pasted from studio-upload2.js with zmeta reading __PLAN and zup checking Gizmo); zlive live = [] for all four
+titles (Videos list 25 rows with gc_ep16 as control, Shorts list 30 rows with gc_ep16's Short 1 found live as a control); each armed file's size matched the local file; made for
+kids, custom thumbnail (data: image in the dialog); date by typing in the open calendar, time by ztime + typing + Return (no blank click); the "still checking your content"
+notice (explainer, Short 2) acknowledged with Got it; each confirmation read; ids committed one by one; the lists then showed the four rows "Scheduled" Dec 12/13/14/15.
+Studio switched back to The Animated Zoo and its name and id (UC1YuY8nqnViTtm85qxE_M1w) read.

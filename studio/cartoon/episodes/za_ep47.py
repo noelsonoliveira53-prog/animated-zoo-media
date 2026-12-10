@@ -110,19 +110,19 @@ EP = {"id": "za_ep47", "kind": "story", "nest": True, "beat": True, "voice": "af
 
 GND = 930
 TU = lambda x, y=GND, s=.62, f=False: ("tumble", "tumble", x, y, s, f)
-Z1 = lambda x, y=GND, s=.5, f=True: ("zip", "zebra", x, y, s, f)
-Z2 = lambda x, y=GND, s=.5, f=True: ("zara", "zebra2", x, y, s, f)
-Z3 = lambda x, y=GND, s=.5, f=True: ("zed", "zebra3", x, y, s, f)
+Z1 = lambda x, y=GND, s=.42, f=True: ("zip", "zebra", x, y, s, f)
+Z2 = lambda x, y=GND, s=.42, f=True: ("zara", "zebra2", x, y, s, f)
+Z3 = lambda x, y=GND, s=.42, f=True: ("zed", "zebra3", x, y, s, f)
 MI = lambda x, y, s=.62: ("milo", "milo", x, y, s, False, True)
-GW = (1360, 950)                                # the tall grass clump on "tallgrass" (its foot middle)
-ZG = lambda x=1360, f=False: ("zip", "zebra", x, 935, .62, f)       # the zebra behind the grass (only its stripes show over it)
+GW = (1470, 950)                                # the tall grass clump on "tallgrass" (its foot middle)
+ZG = lambda x=1420, f=False: ("zip", "zebra", x, 935, .62, f)       # the zebra behind the grass (only its stripes show over it)
 WH = 925                                        # feet at the water hole
-HERD = [Z1(1000, WH), Z2(1350, WH), Z3(1700, WH)]
+HERD = [Z1(1110, WH), Z2(1420, WH), Z3(1730, WH)]
 STAGES = {
-    "tallgrass": [TU(420), ZG(), MI(760, 520)],
+    "tallgrass": [TU(680), ZG(), MI(760, 520)],
     "savanna": [TU(620), MI(1200, 470)],
     "sandtrail": [TU(500), MI(1200, 500)],
-    "waterhole": [TU(420, WH), MI(760, 480)] + HERD,
+    "waterhole": [TU(540, WH), MI(900, 480)] + HERD,
     "acacia": [TU(480), MI(1100, 600)],
     "zoo_eve": [MI(1180, 440)],
     "paper": [], "paper_blue": [], "paper_pink": [],
@@ -139,11 +139,12 @@ WAG = lambda at, n=7: ("to", at, "#{p}tumble-tail", {"rotation": 22, "svgOrigin"
 TIPTOE = lambda at, n=3, d=.4: ("to", at, "#{p}tumble", {"y": "-=18", "duration": d, "yoyo": True, "repeat": n}, "Tumble tiptoes")
 ZTAIL = lambda at, who="zip", n=5: ("to", at, "#{p}%s-tail" % who, {"rotation": 18, "svgOrigin": "-208 -390", "duration": .25, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, "%s swishes its tail" % who)
 SWAY = lambda at, pid="gw", n=9: ("to", at, "#{p}%s-sway" % pid, {"skewX": 4, "transformOrigin": "50% 100%", "duration": .5, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, "the tall grass sways")
-GRAZE = lambda at, who="zip", deg=48: ("lookat", at, who, deg)
+GRAZE = lambda at, who="zip", deg=85: ("lookat", at, who, deg)
+GRAZED = lambda who="zip", deg=85: ("fromto", 0.0, "#{p}%s-neck" % who, {"rotation": deg, "svgOrigin": "160 -400"}, {"rotation": deg, "svgOrigin": "160 -400", "duration": .05}, "")      # head already down in the grass at the first frame
 UP = lambda at, who="zip": ("lookat", at, who, 0)
 BULB = lambda x, y: prop("bulb", A13.think_bulb, x, y, .55, True)
-GRASS = lambda pid="gw", x=GW[0], y=GW[1], s=.5: prop(pid, A.grasswall, x, y, s)
-def DRINKALL(at, d=3.0): return [("drink", at, z, d, 52) for z in ("zip", "zara", "zed")]
+GRASS = lambda pid="gw", x=GW[0], y=GW[1], s=.58: prop(pid, lambda q: A.grasswall(q, 1150), x, y, s)
+def DRINKALL(at): return [("lookat", at, z, 80) for z in ("zip", "zara", "zed")]      # heads down to the water, and they stay down
 
 # Owner, Nov 17 8:25 PM: no voice is synthesized onto notes. The rhyme is SAID in a spoken shot, then the tune is played by the bells and the soft band.
 # The tune's notes are za_ep37's (checked by listen.py there and in za_ep38-46; score_za_ep47 plays them under the hook): chord tones or a whole step from them over C G F C.
@@ -154,20 +155,20 @@ SING_END = dict(REFRAIN, chords="G C", lines=[{"text": "~ ~ ~ ~ ~", "notes": "D5
 TB = lambda b: round(0.12 + b * 60 / 96, 2)      # seconds into a tune shot of beat b of its tune
 RHYME = "Stripes, stripes, in the grass so tall! Black and white, the best of all! Stand so still, and you will see, a zebra herd, for you and me!"
 
-AT = [TU(420), ZG()]                              # at the tall grass
-WAIT = [TU(420, WH), MI(260, 700)]                # waiting by the water hole
-MEET = [TU(420, WH), MI(260, 700)] + HERD         # the herd has come to drink
-ARRIVE = [TU(420, WH), MI(260, 700), Z1(2300, WH), Z2(2650, WH), Z3(3000, WH)]     # the herd, still off to the right, walks in
+AT = [TU(720), ZG()]                              # at the tall grass
+WAIT = [TU(540, WH), MI(250, 700)]                # waiting by the water hole
+MEET = [TU(540, WH), MI(250, 700)] + HERD         # the herd has come to drink
+ARRIVE = [TU(540, WH), MI(250, 700), Z1(2410, WH), Z2(2720, WH), Z3(3030, WH)]     # the herd, still off to the right, walks in
 
 SHOTS = [
     # ------------------------------------------------------------ HOOK: the promise from the first frame: stripes peeking over the tall grass, Tumble looking
-    S("tallgrass", (1100, 640, 1500), "Whose stripes are in the tall grass? Look! Black and white stripes, moving in the grass!", beat="hook", tag="hook: stripes in the tall grass",
-      cam2=(1200, 660, 1300), actors=AT, hide=["milo"], props=[GRASS()],
-      fx=[("face", 0.02, "tumble", "wow"), GRAZE(0.02, "zip", 48), SWAY(0.1, "gw", 13), ("walk", "w:moving", "zip", 120, 2.4), ZTAIL("w:Look!", "zip", 7), FLAP("w:Black", 5), ("trunk", "w:stripes,", "tumble", -60, .6)],
-      words=[("w:stripes:1", "WHOSE?", .4, .22, .8, "sun"), ("w:Black", "STRIPES!", .4, .36, .62, "pill")]),
-    S("tallgrass", (1180, 660, 1300), "Are the stripes black and white? Yes, or no?", q=True, beat="hook", tag="question: black and white", pause=3.2,
-      cam2=(1180, 660, 1600), actors=[TU(420), ZG(1480)], hide=["milo"], props=[GRASS()],
-      fx=[("face", 0.02, "tumble", "wow"), GRAZE(0.02, "zip", 48), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:1.8"), SWAY(0.1, "gw", 13), ZTAIL("wait:0.4", "zip", 7)]),
+    S("tallgrass", (1100, 640, 1600), "Whose stripes are in the tall grass? Look! Black and white stripes, moving in the grass!", beat="hook", tag="hook: stripes in the tall grass",
+      cam2=(1180, 650, 1400), actors=AT, hide=["milo"], props=[GRASS()],
+      fx=[("face", 0.02, "tumble", "wow"), GRAZED(), SWAY(0.1, "gw", 13), ("walk", "w:moving", "zip", 40, 1.6), ZTAIL("w:Look!", "zip", 7), FLAP("w:Black", 5), ("trunk", "w:stripes,", "tumble", -60, .6)],
+      words=[("w:stripes:1", "WHOSE?", .58, .2, .8, "sun"), ("w:Black", "STRIPES!", .58, .33, .62, "pill")]),
+    S("tallgrass", (1160, 660, 1500), "Are the stripes black and white? Yes, or no?", q=True, beat="hook", tag="question: black and white", pause=3.2,
+      cam2=(1160, 660, 1600), actors=[TU(680), ZG(1460)], hide=["milo"], props=[GRASS()],
+      fx=[("face", 0.02, "tumble", "wow"), GRAZED(), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:1.8"), SWAY(0.1, "gw", 13), ZTAIL("wait:0.4", "zip", 7)]),
     *intro_shots(),      # the main intro, right after the hook
     # ------------------------------------------------------------ GOAL: Tumble wants to know whose stripes they are
     S("savanna", WIDE, "Hello, I'm Milo! This is Tumble, the baby elephant. Every morning, Tumble walks to the water hole.", trans="cut", beat="goal", tag="Milo and Tumble on the savanna",
@@ -175,25 +176,25 @@ SHOTS = [
       fx=[("hop", "w:Milo!", "milo"), ("face", 0.02, "tumble", "happy"), ("walk", "w:Tumble,", "tumble", 360, 3.4), ("fly", "w:morning,", "milo", 1300, 520, 1.6), WAG("w:walks", 7)],
       words=[("w:Tumble,", "TUMBLE", .36, .4, .6, "pill"), ("w:water", "TO THE WATER HOLE", .56, .26, .48, "sun")]),
     S("tallgrass", TH("tallgrass", stage=AT), "Look, Milo! Stripes, in the tall grass! Whose stripes are they? I want to find out!", who="tumble", beat="goal", tag="Tumble: I want to find out",
-      actors=AT, hide=["milo"], props=[GRASS()],
-      fx=[("face", 0.02, "tumble", "wow"), GRAZE(0.02, "zip", 48), FLAP("w:Look,", 5), ("trunk", "w:Stripes,", "tumble", -60, .5), ("face", "w:want", "tumble", "happy"), ("trunk", "w:find", "tumble", 0, .5), ("nod", "w:out!", "tumble")],
-      words=[("w:Whose", "WHOSE STRIPES?", .72, .24, .5, "sun"), ("w:find", "LET'S FIND OUT!", .72, .38, .5, "pill")]),
+      actors=AT, hide=["milo", "zip"], props=[GRASS()],
+      fx=[("face", 0.02, "tumble", "wow"), GRAZED(), FLAP("w:Look,", 5), ("trunk", "w:Stripes,", "tumble", -20, .5), ("face", "w:want", "tumble", "happy"), ("trunk", "w:find", "tumble", 0, .5), ("nod", "w:out!", "tumble")],
+      words=[("w:Whose", "WHOSE STRIPES?", .7, .22, .5, "sun"), ("w:find", "LET'S FIND OUT!", .7, .34, .5, "pill")]),
     S("tallgrass", (760, 680, 1300), "Can you flap your ears, like Tumble? Hands by your ears, and flap, flap, flap!", q=True, beat="goal", tag="copy me: flap your ears", pause=3.0,
-      cam2=(760, 680, 1600), actors=[TU(420), MI(1060, 760)], hide=["zip"],
-      fx=[("face", 0.02, "tumble", "happy"), FLAP("w:flap", 13), ("hop", "w:Tumble?", "milo"), ("trunk", "w:Hands", "tumble", -40, .5), ("hop", "w:flap,:2", "milo"), ("trunk", "w:flap!", "tumble", 0, .4), ("fly", "wait:0.4", "milo", 1120, 720, 1.2), ("trunk", "wait:0.8", "tumble", -50, .5), FLAP("wait:0.6", 9), ("hop", "wait:1.8", "milo"), ("trunk", "wait:2.2", "tumble", 0, .5)],
+      cam2=(760, 680, 1600), actors=[TU(420), MI(1150, 860)], hide=["zip"],
+      fx=[("face", 0.02, "tumble", "happy"), FLAP("w:flap", 13), ("hop", "w:Tumble?", "milo"), ("trunk", "w:Hands", "tumble", -40, .5), ("hop", "w:flap,:2", "milo"), ("trunk", "w:flap!", "tumble", 0, .4), ("fly", "wait:0.4", "milo", 1200, 860, 1.2), ("trunk", "wait:0.8", "tumble", -50, .5), FLAP("wait:0.6", 9), ("hop", "wait:1.8", "milo"), ("trunk", "wait:2.2", "tumble", 0, .5)],
       words=[("w:flap,:1", "FLAP, FLAP!", .66, .2, .66, "sun"), ("wait:0.4", "YOUR TURN!", .66, .31, .6, "pill")]),
-    S("tallgrass", (1180, 660, 1300), "Where are the stripes? In the tall grass, or up in the sky?", q=True, beat="goal", tag="question: grass or sky", pause=3.2,
-      cam2=(1180, 660, 1600), actors=[TU(420), ZG(1300)], hide=["milo"], props=[GRASS()],
-      fx=[("face", 0.02, "tumble", "happy"), GRAZE(0.02, "zip", 48), ("signs", "w:grass,", ["GRASS", "SKY"], 0, "wait:1.8"), SWAY(0.1, "gw", 13), ZTAIL("wait:0.6", "zip", 5)]),
+    S("tallgrass", (1160, 660, 1500), "Where are the stripes? In the tall grass, or up in the sky?", q=True, beat="goal", tag="question: grass or sky", pause=3.2,
+      cam2=(1160, 660, 1600), actors=[TU(680), ZG(1440)], hide=["milo"], props=[GRASS()],
+      fx=[("face", 0.02, "tumble", "happy"), GRAZED(), ("signs", "w:grass,", ["GRASS", "SKY"], 0, "wait:1.8"), SWAY(0.1, "gw", 13), ZTAIL("wait:0.6", "zip", 5)]),
     # ------------------------------------------------------------ OBSTACLE 1: a shadow? Tumble's own shadow is dark all over
     S("tallgrass", TH("tallgrass", stage=AT), "Maybe it is a shadow! Shadows can move, too.", who="tumble", beat="obstacle1", tag="Tumble: is it a shadow",
-      actors=AT, hide=["milo"], props=[GRASS(), prop("ts", A.tshadow, 760, 330, .5, True)],
-      fx=[("face", 0.02, "tumble", "happy"), GRAZE(0.02, "zip", 48), ("show", "w:shadow!", "ts"), ("trunk", "w:move,", "tumble", -40, .5), ("nod", "w:too.", "tumble")],
-      words=[("w:shadow!", "A SHADOW?", .74, .62, .56, "pill")]),
+      actors=AT, hide=["milo", "zip"], props=[GRASS(), prop("ts", A.tshadow, 1150, 680, .5, True)],
+      fx=[("face", 0.02, "tumble", "happy"), GRAZED(), ("show", "w:shadow!", "ts"), ("trunk", "w:move,", "tumble", -40, .5), ("nod", "w:too.", "tumble")],
+      words=[("w:shadow!", "A SHADOW?", .74, .74, .56, "pill")]),
     S("sandtrail", WIDE, "Tumble walks out, onto the sand. He looks at his own shadow. It is dark, all over. No white stripes!", trans="cut", beat="obstacle1", tag="his own shadow: dark all over",
       cam2=(1000, 600, 1600), actors=[TU(300), MI(1300, 500)], props=[prop("es", A.eshadow, 300, 935, 1.0)],
       fx=[("face", 0.02, "tumble", "happy"), ("walk", 0.2, "tumble", 360, 2.6), ("to", 0.2, "#{p}es", {"x": "+=360", "duration": 2.6, "ease": "none"}, "his shadow comes along"),
-          ("lookat", "w:shadow.", "tumble", 20), ("face", "w:dark,", "tumble", "wow"), ("fly", "w:all", "milo", 1240, 560, 1.4), ("lookat", "w:stripes!", "tumble", 0)],
+          ("lookat", "w:shadow.", "tumble", 20), ("face", "w:dark,", "tumble", "wow"), ("fly", "w:all", "milo", 1660, 560, 1.4), ("lookat", "w:stripes!", "tumble", 0)],
       words=[("w:dark,", "DARK!", .66, .26, .7, "sun"), ("w:stripes!", "NO STRIPES", .66, .4, .56, "pill")]),
     S("sandtrail", (900, 680, 1300), "Does a shadow have white stripes? Yes, or no?", q=True, beat="obstacle1", tag="question: a shadow with stripes", pause=3.2,
       cam2=(900, 680, 1600), actors=[TU(660)], hide=["milo"], props=[prop("es", A.eshadow, 660, 935, 1.0)],
@@ -202,18 +203,18 @@ SHOTS = [
     S("tallgrass", MB("tallgrass", 820, stage=[MI(760, 520)]), "Maybe it is a blanket! A black and white blanket, in the grass!", beat="obstacle2", tag="Milo: a striped blanket",
       actors=[MI(760, 520)], hide=["tumble", "zip"], props=[prop("tb", A.tblanket, 1000, 360, .5, True)],
       fx=[("face", 0.02, "milo", "wow"), ("show", "w:blanket!:1", "tb"), ("hop", "w:blanket,", "milo"), ("face", "w:grass!", "milo", "happy")],
-      words=[("w:blanket!:1", "A BLANKET?", .3, .66, .56, "pill")]),
+      words=[("w:blanket!:1", "A BLANKET?", .18, .72, .56, "pill")]),
     S("tallgrass", (1000, 640, 1700), "Tumble tiptoes closer, and closer... But trot, trot! The stripes trot away, through the grass!", trans="cut", beat="obstacle2", tag="tiptoe closer: the stripes trot away",
-      cam2=(1100, 650, 1500), actors=[TU(300), ZG(1300), MI(200, 560)], props=[GRASS()],
-      fx=[("face", 0.02, "tumble", "happy"), GRAZE(0.02, "zip", 48), ("walk", 0.2, "tumble", 260, 3.0), TIPTOE("w:closer,", 5), SWAY("w:trot,:1", "gw", 9), ("face", "w:trot,:1", "tumble", "wow"),
+      cam2=(1100, 650, 1500), actors=[TU(300), ZG(1440)], hide=["milo"], props=[GRASS()],
+      fx=[("face", 0.02, "tumble", "happy"), GRAZED(), ("walk", 0.2, "tumble", 260, 3.0), TIPTOE("w:closer,", 5), SWAY("w:trot,:1", "gw", 9), ("face", "w:trot,:1", "tumble", "wow"),
           ("walk", "w:trot,:1", "zip", 900, 3.0), ZTAIL("w:trot,:1", "zip", 9)],
-      words=[("w:closer,", "CLOSER...", .36, .24, .6, "pill"), ("w:trot,:1", "TROT, TROT!", .36, .38, .62, "sun")]),
+      words=[("w:closer,", "CLOSER...", .62, .2, .6, "pill"), ("w:trot,:1", "TROT, TROT!", .62, .32, .62, "sun")]),
     S("tallgrass", TH("tallgrass", stage=[TU(560)]), "A blanket cannot trot! It's not a blanket.", who="tumble", beat="obstacle2", tag="Tumble: a blanket cannot trot",
       actors=[TU(560)], hide=["milo", "zip"], props=[GRASS()],
       fx=[("face", 0.02, "tumble", "wow"), FLAP("w:cannot", 5), ("face", "w:not", "tumble", "happy"), ("nod", "w:blanket.", "tumble")],
       words=[("w:trot!", "NO BLANKET!", .74, .24, .5, "pill")]),
     S("tallgrass", (760, 680, 1300), "Can you trot on the spot, like the stripes? Trot, trot, trot!", q=True, beat="obstacle2", tag="copy me: trot on the spot", pause=3.0,
-      cam2=(760, 680, 1600), actors=[TU(420), MI(1060, 760)], hide=["zip"],
+      cam2=(760, 680, 1600), actors=[TU(420), MI(1150, 860)], hide=["zip"],
       fx=[("face", 0.02, "tumble", "happy"), ("hop", "w:Trot,:1", "tumble"), ("hop", "w:trot!", "milo"), ("hop", "wait:0.8", "tumble"), ("hop", "wait:1.6", "milo"), WAG("wait:1.0", 7)],
       words=[("w:Trot,:1", "TROT, TROT!", .66, .2, .66, "sun"), ("wait:0.4", "YOUR TURN!", .66, .31, .6, "pill")]),
     S("tallgrass", (900, 660, 1400), "Can a blanket trot away? Yes, or no?", q=True, beat="obstacle2", tag="question: can a blanket trot", pause=3.2,
@@ -223,7 +224,7 @@ SHOTS = [
     S("waterhole", WIDE, "Next, Tumble and Milo go to the water hole. Look! Something sways by the water. Is it the reeds?", trans="cut", beat="obstacle3", tag="the reeds by the water",
       cam2=(1100, 580, 1600), actors=[TU(300, WH), MI(160, 500)], props=[prop("rd", A.reeds, 1500, 940, 1.1)],
       fx=[("face", 0.02, "tumble", "happy"), ("walk", 0.2, "tumble", 260, 2.4), ("fly", 0.3, "milo", 620, 520, 2.0), SWAY("w:Look!", "rd", 11), ("face", "w:sways", "tumble", "wow"), ("trunk", "w:reeds?", "tumble", -50, .5)],
-      words=[("w:sways", "SWAY, SWAY", .62, .26, .56, "pill"), ("w:reeds?", "THE REEDS?", .62, .4, .6, "sun")]),
+      words=[("w:sways", "SWAY, SWAY", .66, .26, .56, "pill"), ("w:reeds?", "THE REEDS?", .66, .4, .6, "sun")]),
     S("waterhole", (1460, 680, 1000), "But the reeds are green. They just sway, in the wind. Sway, sway. No black and white stripes!", beat="obstacle3", tag="green reeds, no stripes",
       cam2=(1480, 690, 860), actors=[TU(560, WH)], hide=["tumble", "milo"], props=[prop("rd", A.reeds, 1500, 940, 1.1)],
       fx=[SWAY(0.1, "rd", 15)],
@@ -234,61 +235,61 @@ SHOTS = [
     # ------------------------------------------------------------ LOW MOMENT: every time he comes close, the stripes trot away (gentle: nobody cries, Milo stays)
     S("acacia", (900, 640, 1500), "Not a shadow. Not a blanket. Not the reeds. Every time Tumble comes close, the stripes trot away. Tumble feels a little sad.", trans="cut", beat="low", tag="Tumble a little sad",
       cam2=(900, 650, 1300), actors=[TU(340), MI(1100, 600)],
-      fx=[("face", 0.02, "tumble", "sad"), ("walk", 0.2, "tumble", 140, 2.4), ("fly", "w:reeds.", "milo", 1060, 640, 1.4), ("trunk", "w:close,", "tumble", 10, .8), ("lookat", "w:away.", "tumble", 12), ("trunk", "w:sad.", "tumble", 20, .8)],
-      words=[("w:sad.", "A LITTLE SAD", .3 + .06, .22, .56, "pill")]),
+      fx=[("face", 0.02, "tumble", "sad"), ("walk", 0.2, "tumble", 140, 2.4), ("fly", "w:reeds.", "milo", 1330, 600, 1.4), ("trunk", "w:close,", "tumble", 10, .8), ("lookat", "w:away.", "tumble", 12), ("trunk", "w:sad.", "tumble", 20, .8)],
+      words=[("w:sad.", "A LITTLE SAD", .7, .66, .56, "pill")]),
     S("acacia", TH("acacia", stage=[TU(480)]), "I came close, and the stripes went away. Maybe I will never see who it is.", who="tumble", beat="low", tag="Tumble: maybe never",
       actors=[TU(480)], hide=["milo"], fx=[("face", 0.02, "tumble", "sad"), ("trunk", "w:Maybe", "tumble", 20, .8)],
       words=[("w:never", "MAYBE NOT...", .72, .26, .6, "pill")]),
     S("acacia", (840, 660, 1300), "It's okay, Tumble. I'm right here with you. Let's think, together.", beat="low", tag="Milo: let's think together",
       cam2=(840, 670, 1150), actors=[TU(480), MI(1100, 600)],
-      fx=[("face", 0.02, "tumble", "sad"), ("fly", 0.2, "milo", 1080, 780, 1.2), ("hop", "w:right", "milo"), ("face", "w:together.", "tumble", "happy"), ("hop", "w:think,", "milo")],
-      words=[("w:right", "RIGHT HERE", .36, .2, .58, "sun"), ("w:think,", "LET'S THINK!", .7, .2, .54, "pill")]),
+      fx=[("face", 0.02, "tumble", "sad"), ("fly", 0.2, "milo", 1150, 950, 1.2), ("hop", "w:right", "milo"), ("face", "w:together.", "tumble", "happy"), ("hop", "w:think,", "milo")],
+      words=[("w:right", "RIGHT HERE", .75, .2, .54, "sun"), ("w:think,", "LET'S THINK!", .75, .29, .54, "pill")]),
     S("acacia", (800, 660, 1300), "How does Tumble feel now? Happy, or a little sad?", q=True, beat="low", tag="question: happy or sad", pause=3.2,
       cam2=(800, 660, 1600), actors=[TU(480)], hide=["milo"], fx=[("face", 0.02, "tumble", "sad"), ("signs", "w:Happy,", ["HAPPY", "SAD"], 1, "wait:1.8"), ("trunk", "wait:1.0", "tumble", 20, .8)]),
     # ------------------------------------------------------------ SOLUTION: Tumble's own idea: everyone comes to the water hole: stand very still and wait
     S("acacia", TH("acacia", 960, 100, 30, stage=[TU(480)]), "I know! Everyone comes to the water hole, to drink. I will stand very, very still, by the water, and wait.", who="tumble", beat="solution", tag="Tumble's idea: still at the water hole",
-      actors=[TU(480)], hide=["milo"], props=[BULB(780, 400)],
+      actors=[TU(480)], hide=["milo"], props=[BULB(1190, 640)],
       fx=[("face", 0.02, "tumble", "wow"), ("show", "w:know!", "bulb"), ("face", "w:drink.", "tumble", "happy"), FLAP("w:Everyone", 5), ("nod", "w:still,", "tumble"), ("trunk", "w:wait.", "tumble", 20, .6)],
-      words=[("w:drink.", "THE WATER HOLE!", .74, .26, .46, "sun"), ("w:still,", "STAND STILL", .74, .4, .5, "pill")]),
+      words=[("w:drink.", "THE WATER HOLE!", .74, .5, .46, "sun"), ("w:still,", "STAND STILL", .74, .62, .5, "pill")]),
     S("waterhole", WIDE, "So Tumble stands by the water hole, as still as a rock. Milo sits very still, too. Quiet, quiet...", trans="cut", beat="solution", tag="Tumble stands still",
-      cam2=(900, 600, 1500), actors=[TU(260, WH), MI(160, 560)],
-      fx=[("face", 0.02, "tumble", "happy"), ("walk", 0.2, "tumble", 160, 1.6), ("fly", 0.4, "milo", 260, 700, 1.8), ("face", "w:Quiet,", "milo", "happy")],
+      cam2=(900, 600, 1500), actors=[TU(380, WH), MI(160, 520)],
+      fx=[("face", 0.02, "tumble", "happy"), ("walk", 0.2, "tumble", 180, 1.8), ("fly", 0.4, "milo", 250, 700, 1.8), ("face", "w:Quiet,", "milo", "happy")],
       words=[("w:rock.", "STILL...", .56, .24, .62, "pill"), ("w:Quiet,", "QUIET...", .56, .36, .62, "sun")]),
     S("waterhole", (700, 680, 1300), "Can you stand very still, like Tumble? Still, still, still.", q=True, beat="solution", tag="copy me: stand still", pause=3.0,
       cam2=(700, 680, 1600), actors=WAIT,
       fx=[("face", 0.02, "tumble", "happy"), ("face", "w:still,:1", "milo", "happy")],
-      words=[("w:still,:1", "STILL!", .62, .22, .7, "sun"), ("wait:0.4", "YOUR TURN!", .62, .33, .6, "pill")]),
+      words=[("w:still,:1", "STILL!", .78, .22, .7, "sun"), ("wait:0.4", "YOUR TURN!", .78, .33, .6, "pill")]),
     S("waterhole", WIDE, "Look! Out of the tall grass come stripes. One, two, three... a herd of zebras!", beat="solution", tag="the herd walks in",
       cam2=(1000, 560, 1800), actors=ARRIVE,
       fx=[("face", 0.02, "tumble", "happy"), ("walk", "w:Look!", "zip", -1300, 3.4), ("walk", "w:Look!", "zara", -1300, 3.4), ("walk", "w:Look!", "zed", -1300, 3.4),
           ("face", "w:stripes.", "tumble", "wow"), ("face", "w:stripes.", "milo", "wow"), FLAP("w:herd", 5)],
-      words=[("w:One,", "1, 2, 3!", .5, .24, .62, "pill"), ("w:herd", "ZEBRAS!", .5, .38, .8, "sun")]),
+      words=[("w:One,", "1, 2, 3!", .56, .2, .62, "pill"), ("w:herd", "ZEBRAS!", .56, .32, .8, "sun")]),
     S("waterhole", (1200, 640, 1500), "Whose stripes were in the tall grass? Zebras, or lions?", q=True, beat="solution", tag="question: zebras or lions", pause=3.2,
       cam2=(1200, 640, 1840), actors=MEET, hide=["milo"],
       fx=[("face", 0.02, "tumble", "wow"), ("signs", "w:Zebras,", ["ZEBRAS", "LIONS"], 0, "wait:1.8"), ZTAIL("wait:0.4", "zara", 5), ZTAIL("wait:1.0", "zed", 5)]),
-    S("waterhole", (1350, 660, 1300), "The zebras bend down, and drink the cool water. Slurp, slurp!", beat="solution", tag="the zebras drink",
-      cam2=(1350, 680, 1150), actors=MEET, hide=["milo", "tumble"],
-      fx=DRINKALL("w:bend", 3.2) + [ZTAIL("w:Slurp,:1", "zip", 5), ZTAIL("w:Slurp,:2", "zed", 5)],
+    S("waterhole", (1450, 660, 1400), "The zebras bend down, and drink the cool water. Slurp, slurp!", beat="solution", tag="the zebras drink",
+      cam2=(1450, 680, 1250), actors=MEET, hide=["milo", "tumble"],
+      fx=DRINKALL("w:bend") + [ZTAIL("w:Slurp,:1", "zip", 5), ZTAIL("w:Slurp,:2", "zed", 5)],
       words=[("w:drink", "A DRINK!", .5, .22, .62, "sun"), ("w:Slurp,:1", "SLURP!", .5, .34, .66, "pill")]),
-    S("waterhole", TH("waterhole", stage=[TU(420, WH)]), "Hello, zebras! So it was you, in the tall grass!", who="tumble", beat="solution", tag="Tumble: hello, zebras",
-      actors=MEET, hide=["milo"], fx=[("face", 0.02, "tumble", "happy"), ("trunk", "w:Hello,", "tumble", -80, .5), FLAP("w:you,", 5), ("trunk", "w:grass!", "tumble", 0, .5)],
+    S("waterhole", TH("waterhole", stage=[TU(540, WH)]), "Hello, zebras! So it was you, in the tall grass!", who="tumble", beat="solution", tag="Tumble: hello, zebras",
+      actors=MEET, hide=["milo", "zip", "zara", "zed"], fx=[("face", 0.02, "tumble", "happy"), ("trunk", "w:Hello,", "tumble", -25, .5), FLAP("w:you,", 5), ("trunk", "w:grass!", "tumble", 0, .5)],
       words=[("w:Hello,", "HELLO!", .74, .24, .7, "sun"), ("w:you,", "IT WAS YOU!", .74, .38, .5, "pill")]),
-    S("waterhole", (1350, 640, 1200), "And look closely! Their stripes are not the same. Each zebra has its very own stripes!", beat="solution", tag="look closely: each its own stripes",
-      cam2=(1350, 650, 1050), actors=MEET, hide=["milo", "tumble"],
+    S("waterhole", (1450, 620, 1300), "And look closely! Their stripes are not the same. Each zebra has its very own stripes!", beat="solution", tag="look closely: each its own stripes",
+      cam2=(1450, 630, 1240), actors=MEET, hide=["milo", "tumble"],
       fx=[("nod", "w:closely!", "zip"), ("nod", "w:same.", "zara"), ("nod", "w:own", "zed"), ZTAIL("w:Each", "zara", 5)],
-      words=[("w:same.", "NOT THE SAME!", .5, .22, .5, "pill"), ("w:own", "ITS OWN STRIPES", .5, .34, .46, "sun")]),
-    S("waterhole", (1350, 640, 1300), "Do all the zebras have the same stripes? Yes, or no?", q=True, beat="solution", tag="question: the same stripes", pause=3.2,
-      cam2=(1350, 640, 1600), actors=MEET, hide=["milo", "tumble"],
+      words=[("w:same.", "NOT THE SAME!", .5, .2, .48, "pill"), ("w:own", "ITS OWN STRIPES", .5, .29, .44, "sun")]),
+    S("waterhole", (1450, 640, 1300), "Do all the zebras have the same stripes? Yes, or no?", q=True, beat="solution", tag="question: the same stripes", pause=3.2,
+      cam2=(1450, 640, 1600), actors=MEET, hide=["milo", "tumble"],
       fx=[("signs", "w:Yes,", ["YES", "NO"], 1, "wait:1.8"), ZTAIL("wait:0.4", "zip", 5), ZTAIL("wait:1.2", "zed", 5)]),
     # ------------------------------------------------------------ the three facts, each with its question
     S("paper", (960, 540, 1560), "Every zebra has its very own pattern of stripes. No two zebras are the same!", beat="fact", tag="fact: every zebra its own stripes",
-      cam2=(960, 550, 1440), props=[prop("sb", A.stripeboard, 960, 860, .9)],
+      cam2=(960, 550, 1440), props=[prop("sb", A.stripeboard, 960, 780, .78)],
       fx=[("to", "w:own", "#{p}sb-a", {"y": -16, "duration": .25, "yoyo": True, "repeat": 3}, "the first zebra bounces"),
           ("to", "w:pattern", "#{p}sb-b", {"y": -16, "duration": .25, "yoyo": True, "repeat": 3}, "the second zebra bounces"),
           ("to", "w:same!", "#{p}sb-ne", {"scale": 1.15, "transformOrigin": "50% 50%", "duration": .3, "yoyo": True, "repeat": 3}, "the not-the-same sign pulses")],
-      words=[("w:own", "ITS OWN STRIPES", .5, .2, .44, "sun"), ("w:same!", "NOT THE SAME!", .5, .31, .44, "pill")]),
+      words=[("w:own", "ITS OWN STRIPES", .5, .2, .4, "sun")]),
     S("paper", (960, 600, 1300), "Does every zebra have its own stripes? Yes, or no?", q=True, beat="fact", tag="question: its own stripes", pause=3.2,
-      cam2=(960, 610, 1600), props=[prop("sb", A.stripeboard, 960, 940, .7)],
+      cam2=(960, 610, 1600), props=[prop("sb", A.stripeboard, 960, 860, .66)],
       fx=[("signs", "w:Yes,", ["YES", "NO"], 0, "wait:1.8"), ("to", "w:stripes?", "#{p}sb-ne", {"scale": 1.15, "transformOrigin": "50% 50%", "duration": .3, "yoyo": True, "repeat": 7}, "the sign pulses")]),
     S("paper_blue", (960, 540, 1560), "Zebras live together, in a big group. A group of zebras is called a herd!", beat="fact", tag="fact: a herd",
       cam2=(960, 550, 1440), props=[prop("hl", A21.herdline, 960, 720, 1.2)],
@@ -299,37 +300,37 @@ SHOTS = [
       cam2=(960, 610, 1600), props=[prop("hl", A21.herdline, 960, 760, .9)],
       fx=[("signs", "w:herd,", ["HERD", "NEST"], 0, "wait:1.8"), ("to", "w:called?", "#{p}hl", {"y": -10, "duration": .2, "yoyo": True, "repeat": 9}, "the zebras bounce")]),
     S("paper_pink", (960, 540, 1560), "And zebras eat grass. Munch, munch, munch!", beat="fact", tag="fact: zebras eat grass",
-      cam2=(960, 550, 1440), props=[prop("gb", A.grazeboard, 920, 880, 1.0)],
+      cam2=(960, 550, 1440), props=[prop("gb", A.grazeboard, 840, 790, .8)],
       fx=[("to", "w:eat", "#{p}gbz-neck", {"rotation": 46, "svgOrigin": "160 -400", "duration": .6, "ease": "power2.inOut"}, "the zebra bends down to the grass"),
           ("to", "w:Munch,:1", "#{p}gbz-neck", {"rotation": 40, "svgOrigin": "160 -400", "duration": .2, "yoyo": True, "repeat": 5}, "the zebra munches"),
           ("to", "w:grass.", "#{p}gb-g", {"scale": 1.08, "transformOrigin": "50% 100%", "duration": .3, "yoyo": True, "repeat": 3}, "the grass pulses")],
-      words=[("w:grass.", "GRASS!", .74, .24, .7, "sun"), ("w:Munch,:1", "MUNCH, MUNCH!", .74, .38, .5, "pill")]),
+      words=[("w:grass.", "GRASS!", .76, .3, .7, "sun"), ("w:Munch,:1", "MUNCH, MUNCH!", .76, .41, .5, "pill")]),
     S("paper_pink", (960, 600, 1300), "What do zebras eat? Grass, or fish?", q=True, beat="fact", tag="question: grass or fish", pause=3.2,
-      cam2=(960, 610, 1600), props=[prop("gb", A.grazeboard, 920, 940, .8)],
+      cam2=(960, 610, 1600), props=[prop("gb", A.grazeboard, 900, 860, .7)],
       fx=[("signs", "w:Grass,", ["GRASS", "FISH"], 0, "wait:1.8"), ("to", 0.1, "#{p}gbz-neck", {"rotation": 46, "svgOrigin": "160 -400", "duration": .6, "ease": "power2.inOut"}, "the zebra bends down to the grass")]),
     # ------------------------------------------------------------ WARM ENDING: friends at the water hole; the rhyme and the tune
     S("waterhole", WIDE, "All afternoon, Tumble and the zebras are friends, by the water hole. Tumble waves his trunk, and the zebras swish their tails!", trans="cut", beat="ending", tag="friends all afternoon",
-      cam2=(1040, 580, 1700), actors=MEET,
-      fx=[("face", 0.02, "tumble", "happy"), ("fly", 0.3, "milo", 300, 560, 1.6), ("trunk", "w:waves", "tumble", -90, .5), ("trunk", "w:trunk,", "tumble", -50, .4), ("trunk", "w:zebras:2", "tumble", 0, .4),
+      cam2=(1060, 580, 1720), actors=MEET,
+      fx=[("face", 0.02, "tumble", "happy"), ("fly", 0.3, "milo", 380, 560, 1.6), ("trunk", "w:waves", "tumble", -30, .5), ("trunk", "w:trunk,", "tumble", -10, .4), ("trunk", "w:zebras:2", "tumble", 0, .4),
           ZTAIL("w:swish", "zip", 7), ZTAIL("w:swish", "zara", 7), ZTAIL("w:swish", "zed", 7)],
       words=[("w:friends,", "FRIENDS!", .5, .24, .66, "sun"), ("w:swish", "SWISH, SWISH!", .5, .38, .54, "pill")]),
-    S("waterhole", TH("waterhole", stage=[TU(420, WH)]), "Hooray! I met the zebras! Standing still was the best way!", who="tumble", beat="ending", tag="Tumble: I met the zebras",
-      actors=MEET, hide=["milo"], fx=[("face", 0.02, "tumble", "happy"), ("hop", "w:Hooray!", "tumble"), ("trunk", "w:met", "tumble", -90, .5), ("trunk", "w:best", "tumble", 0, .5), FLAP("w:best", 5)],
+    S("waterhole", TH("waterhole", stage=[TU(540, WH)]), "Hooray! I met the zebras! Standing still was the best way!", who="tumble", beat="ending", tag="Tumble: I met the zebras",
+      actors=MEET, hide=["milo", "zip", "zara", "zed"], fx=[("face", 0.02, "tumble", "happy"), ("hop", "w:Hooray!", "tumble"), ("trunk", "w:met", "tumble", -25, .5), ("trunk", "w:best", "tumble", 0, .5), FLAP("w:best", 5)],
       words=[("w:Hooray!", "HOORAY!", .74, .24, .8, "sun"), ("w:best", "THE BEST WAY!", .74, .4, .5, "pill")]),
     S("tallgrass", TH("tallgrass", 960, 100, 30, stage=[TU(420)]), RHYME, who="tumble", trans="cut", beat="ending", tag="the stripes rhyme",
       actors=[TU(420)], hide=["milo", "zip"], props=[GRASS()],
-      fx=[("face", 0.02, "tumble", "happy"), ("nod", "w:Stripes,:1", "tumble"), ("trunk", "w:Black", "tumble", -60, .5), ("trunk", "w:Stand", "tumble", 0, .5), FLAP("w:see,", 5), ("nod", "w:herd,", "tumble")],
+      fx=[("face", 0.02, "tumble", "happy"), ("nod", "w:Stripes,:1", "tumble"), ("nod", "w:Black", "tumble"), ("hop", "w:Stand", "tumble"), FLAP("w:see,", 5), ("nod", "w:herd,", "tumble")],
       words=[("w:Stripes,:1", "STRIPES, STRIPES!", .74, .24, .46, "sun"), ("w:Black", "BLACK AND WHITE!", .74, .36, .44, "pill"), ("w:Stand", "STAND SO STILL!", .74, .48, .46, "sun")]),
-    S("waterhole", (1000, 600, 1820), who="", sing=SING_PLAY, beat="song", tag="song: the stripes tune", cam2=(1100, 620, 1500),
+    S("waterhole", (1000, 600, 1820), who="", sing=SING_PLAY, beat="song", tag="song: the stripes tune", cam2=(1160, 620, 1560),
       actors=MEET,
-      fx=[("face", 0.02, "tumble", "happy"), ("fly", TB(1), "milo", 700, 560, 2.4), ("trunk", TB(2), "tumble", -80, .5), FLAP(TB(4), 5), ("trunk", TB(6), "tumble", 0, .5), ("fly", TB(6), "milo", 300, 620, 2.4),
+      fx=[("face", 0.02, "tumble", "happy"), ("fly", TB(1), "milo", 760, 470, 2.4), ("trunk", TB(2), "tumble", -30, .5), FLAP(TB(4), 5), ("trunk", TB(6), "tumble", 0, .5), ("fly", TB(6), "milo", 400, 470, 2.4),
           ("hop", TB(8), "tumble"), ZTAIL(TB(3), "zip", 7), ZTAIL(TB(7), "zara", 7), ZTAIL(TB(11), "zed", 7), ("nod", TB(9), "zip"), ("nod", TB(10), "zara"), ("nod", TB(11), "zed"),
-          ("fly", TB(11), "milo", 640, 600, 2.0), ("hop", TB(14), "tumble")]
+          ("fly", TB(11), "milo", 700, 480, 2.0), ("hop", TB(14), "tumble")]
          + [("word", TB(0), "STRIPES!", {"x": 1060, "y": 360, "size": 70, "cls": "sun", "hold": 4.4}),
             ("word", TB(7.5), "BLACK AND WHITE!", {"x": 1060, "y": 360, "size": 54, "cls": "sun", "hold": 2.4}),
             ("word", TB(13), "SO STILL!", {"x": 1060, "y": 360, "size": 62, "cls": "pill", "hold": 1.9})]),
     S("waterhole", MB("waterhole", 820, stage=[MI(560, 600)]), "Tumble, you stood so still. That was your own idea!", beat="ending", tag="Milo: your own idea",
-      actors=[TU(420, WH), MI(560, 600)] + HERD, hide=["tumble", "zip", "zara", "zed"], fx=[("face", 0.02, "milo", "happy"), ("hop", "w:still.", "milo"), ("hop", "w:idea!", "milo")],
+      actors=[TU(540, WH), MI(560, 600)] + HERD, hide=["tumble", "zip", "zara", "zed"], fx=[("face", 0.02, "milo", "happy"), ("hop", "w:still.", "milo"), ("hop", "w:idea!", "milo")],
       words=[("w:idea!", "YOUR IDEA!", .74, .3, .7, "sun")]),
     S("waterhole", (800, 660, 1400), "Do you remember? How did Tumble meet the zebras? By standing still, or by running fast?", q=True, beat="ending", tag="question: still or run", pause=3.2,
       cam2=(800, 660, 1720), actors=WAIT, hide=["milo"], fx=[("face", 0.02, "tumble", "happy"), ("signs", "w:standing", ["STILL", "RUN"], 0, "wait:1.8"), FLAP("wait:1.0", 5)]),
@@ -338,12 +339,12 @@ SHOTS = [
       fx=[("signs", "w:herd,", ["HERD", "FLOCK"], 0, "wait:1.8"), ("to", "w:called?", "#{p}hl", {"y": -10, "duration": .2, "yoyo": True, "repeat": 9}, "the zebras bounce")]),
     S("waterhole", WIDE, RHYME, trans="cut", beat="ending", tag="the closing rhyme", cam2=(1080, 600, 1700),
       actors=MEET,
-      fx=[("face", 0.02, "tumble", "happy"), ("nod", "w:Stripes,:1", "tumble"), ("fly", "w:Black", "milo", 360, 600, 1.6), ("trunk", "w:Stand", "tumble", -80, .5), ("trunk", "w:me!", "tumble", 0, .5),
+      fx=[("face", 0.02, "tumble", "happy"), ("nod", "w:Stripes,:1", "tumble"), ("fly", "w:Black", "milo", 330, 470, 1.6), ("trunk", "w:Stand", "tumble", -30, .5), ("trunk", "w:me!", "tumble", 0, .5),
           ZTAIL("w:Black", "zip", 5), ZTAIL("w:Stand", "zara", 5), ZTAIL("w:herd,", "zed", 5)],
       words=[("w:Stripes,:1", "STRIPES, STRIPES!", .5, .2, .46, "sun"), ("w:Black", "BLACK AND WHITE!", .5, .29, .42, "pill"), ("w:Stand", "STAND SO STILL!", .5, .38, .44, "sun")]),
-    S("waterhole", (1080, 600, 1700), who="", sing=SING_END, beat="song", tag="song: the end", cam2=(1040, 600, 1500),
+    S("waterhole", (1060, 600, 1840), who="", sing=SING_END, beat="song", tag="song: the end", cam2=(1060, 600, 1760),
       actors=MEET,
-      fx=[("face", 0.02, "tumble", "happy"), ("hop", 0.6, "tumble"), ("fly", 1.0, "milo", 320, 620, 1.8), ("trunk", 1.4, "tumble", -90, .5), ("trunk", 2.6, "tumble", 0, .5), ("hop", 3.2, "tumble"),
+      fx=[("face", 0.02, "tumble", "happy"), ("hop", 0.6, "tumble"), ("fly", 1.0, "milo", 340, 470, 1.8), ("trunk", 1.4, "tumble", -30, .5), ("trunk", 2.6, "tumble", 0, .5), ("hop", 3.2, "tumble"),
           ZTAIL(0.4, "zip", 5), ZTAIL(1.2, "zara", 5), ZTAIL(2.0, "zed", 5)],
       words=[(TB(3), "FRIENDS!", .5, .22, .8, "sun")]),
     S("savanna", (900, 620, 1600), "What a happy day, with a whole herd of new friends! See you on the next adventure, friends!", trans="cut", beat="ending", tag="goodbye: next adventure",

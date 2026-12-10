@@ -13,7 +13,8 @@ TRI = {"C": [48, 52, 55], "G": [43, 47, 50], "F": [41, 45, 48]}
 
 
 def compose(dur):
-    s = Score(seed=47); bars = max(1, int(dur / (4 * B) + .2))
+    # seed 47 put an F3 under an E4 at 6.27 s of the hook (listen.py --episode, Dec 10); seed 46 (za_ep46's) has none
+    s = Score(seed=46); bars = max(1, int(dur / (4 * B) + .2))
     s.chord(0, 4 * B, "harp", [60, 64, 67, 72, 76], 52, strum=.05)
     for k in range(bars):
         t = k * 4 * B; ch, notes = TUNE[k % 4]; tri = TRI[ch]

@@ -75,14 +75,18 @@ def think(p, inner=""): return A37.think(p, inner)
 
 
 def tshadow(p):
-    return think(p, '<ellipse cx="0" cy="20" rx="96" ry="34" fill="#4a4258" opacity=".85"/><ellipse cx="-10" cy="-10" rx="60" ry="30" fill="#4a4258" opacity=".85"/>')
+    sil = ('<g transform="translate(-95 30) scale(.34)" fill="#4a4258"><ellipse cx="200" cy="-200" rx="200" ry="150"/><circle cx="440" cy="-280" r="110"/>'
+           '<path d="M500 -230 q60 80 30 190" stroke="#4a4258" stroke-width="50" fill="none" stroke-linecap="round"/>'
+           + "".join(f'<rect x="{x}" y="-110" width="70" height="110" rx="20"/>' for x in (40, 150, 260, 340)) + '</g>')
+    return think(p, sil)
 
 
 def tblanket(p):
     st = "".join(f'<rect x="{x}" y="-52" width="18" height="110" fill="{INK}"/>' for x in (-82, -46, -10, 26, 62))
     return think(p, f'<g transform="rotate(-6)"><clipPath id="{p}-bc"><path d="M-100 -52 Q-50 -66 0 -52 T100 -52 L100 58 Q50 44 0 58 T-100 58Z"/></clipPath>'
                     f'<path d="M-100 -52 Q-50 -66 0 -52 T100 -52 L100 58 Q50 44 0 58 T-100 58Z" fill="#fff" stroke="{INK}" stroke-width="7"/>'
-                    f'<g clip-path="url(#{p}-bc)">{st}</g><path d="M-100 -52 Q-50 -66 0 -52 T100 -52 L100 58 Q50 44 0 58 T-100 58Z" fill="none" stroke="{INK}" stroke-width="7"/></g>')
+                    f'<g clip-path="url(#{p}-bc)">{st}</g><path d="M-100 -52 Q-50 -66 0 -52 T100 -52 L100 58 Q50 44 0 58 T-100 58Z" fill="none" stroke="#ff8fb1" stroke-width="12"/>'
+                    + "".join(f'<path d="M{x} {58 + (6 if (x // 20) % 2 else 0)} v22" stroke="#ff8fb1" stroke-width="7" stroke-linecap="round"/>' for x in range(-90, 100, 20)) + '</g>')
 
 
 def eshadow(p):
@@ -101,9 +105,9 @@ def reeds(p):
 def stripeboard(p):
     ne = (f'<g id="{p}-ne"><circle cx="0" cy="-260" r="62" fill="#ff8fb1" stroke="{INK}" stroke-width="8"/>'
           f'<path d="M-26 -276 h52 M-26 -244 h52" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><path d="M22 -300 L-22 -220" stroke="{INK}" stroke-width="10" stroke-linecap="round"/></g>')
-    return (f'<g id="{p}"><ellipse cx="0" cy="10" rx="640" ry="40" fill="#e6cd72"/>'
-            f'<g transform="translate(-330 0) scale(.85)">{Z.zebra(p + "-a", seed=3)}</g>'
-            f'<g transform="translate(330 0) scale(-.85 .85)">{Z.zebra(p + "-b", seed=23)}</g>{ne}</g>')
+    return (f'<g id="{p}"><ellipse cx="0" cy="10" rx="840" ry="40" fill="#e6cd72"/>'
+            f'<g transform="translate(-560 0) scale(.8)">{Z.zebra(p + "-a", seed=3)}</g>'
+            f'<g transform="translate(560 0) scale(-.8 .8)">{Z.zebra(p + "-b", seed=23)}</g><g transform="translate(0 110)">{ne}</g></g>')
 
 
 def grazeboard(p):

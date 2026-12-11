@@ -415,5 +415,5 @@ THUMBS = {
     "za_ep48": {"place": "hotdunes", "cam": (960, 540, 1920),
                 "actors": [("meerkat_up", 1080, 560, 1.25, False, ""), ("calf", 250, 1120, .95, False, "")],
                 "props": [(lambda q: A.guardhill(q), 1080, 1180, 2.0)],
-                "words": [("LOOK OUT!", 1560, 250, 150, "sun", 5)]},
+                "words": [("LOOK OUT!", 1530, 400, 125, "sun", 5)]},      # lower and smaller: render-day look found it cut at the right edge and on the nose
 }

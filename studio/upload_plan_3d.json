@@ -6463,12 +6463,45 @@
   "date": "2026-12-11",
   "time": "3:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Standing Guard on the Sand Hill?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 10 2026 about 3:40 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfY1iPZioXsbuaxtUxh): Desert week, Sandy the baby camel and the meerkat family. Taken over Dec 10 about 7:50 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfWXPXabZP93pR91MTe) to finish it (no commit for 3 h 40 min after the stills; no render in the repo)."
+  "note": "Claimed Dec 10 2026 about 3:40 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfY1iPZioXsbuaxtUxh): Desert week, Sandy the baby camel and the meerkat family. Taken over Dec 10 about 7:50 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfWXPXabZP93pR91MTe) to finish it (no commit for 3 h 40 min after the stills; no render in the repo). Finished Dec 10 by the 7:23 PM build (run note docs/cartoon/runs/za_ep48.md): plan check, listen.py --episode, stills of every shot (start, middle, end; r6-r7 fixes), 4K render 2 of 2 (render 1's frames showed YOUR TURN! on Milo's crest), pace 0 over 8 s, watermark and corner sheets, bookends, frames of render 2 (127) and of the AV1 file (43), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py. Nobody has heard the voices or the tunes.",
+  "description": "Who is standing guard on the sand hill? A little furry friend stands up so tall and straight near Sandy's camp, and Sandy the baby camel wants to know who it is. Is it a stick? A little cactus? A tall rock? Every time Sandy and Milo come close, pop! It goes down a hole. Then Sandy has her very own idea. A gentle desert adventure for ages 2-6 about being patient and giving a new friend room, with questions to answer, moves to copy and a little tune.\nKids see that meerkats live together in a big group called a mob, that one meerkat stands guard up high and watches while the others look for food, and they take turns, and that meerkats live in burrows under the ground, where it is safe and cool.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance (meerkat); National Geographic Kids (meerkat); National Geographic (meerkat); PBS Nature (meerkat fact sheet); Los Angeles Zoo (meerkat); Live Science (meerkat facts).\n\n#TheAnimatedZoo #Meerkat #DesertAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "meerkat",
+   "meerkats for kids",
+   "meerkat cartoon",
+   "meerkat family",
+   "meerkat standing guard",
+   "baby camel",
+   "camel for kids",
+   "desert animals for kids",
+   "desert for kids",
+   "animal families for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep48.jpg",
+  "thumb_text": "LOOK OUT!",
+  "seconds": 376.6,
+  "hashtags_topic": [
+   "#Meerkat",
+   "#DesertAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Meerkat",
+   "#DesertAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

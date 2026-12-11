@@ -6579,12 +6579,44 @@
   "date": "2026-12-12",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Climbs Out of the Sea with Long Tusks?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 11 2026 about 9:05 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfV3sYMvhwmKZDbm8AF): Arctic week, Poppy the polar bear cub and a walrus."
+  "note": "Claimed Dec 11 2026 about 9:05 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfV3sYMvhwmKZDbm8AF): Arctic week, Poppy the polar bear cub and a walrus. Built and checked the same day (run note docs/cartoon/runs/za_ep49.md): plan check, listen.py --episode, stills of every shot (end r1-r3, middle, start, fix rounds r1-r4), 4K render 1 of 1, pace 0 over 8 s (longest 6.8 s), watermark and corner sheets, bookends, frames of the render (123) and of the AV1 file (49), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes.",
+  "description": "Who climbs out of the sea with long tusks? Two long, white tusks hook over the edge of the ice near Poppy, and Poppy the polar bear cub wants to know whose they are. Are they icicles? Two sticks? Two white feathers? Every time Poppy and Milo come close, the tusks slide back down into the water! Then Poppy has her very own idea. A gentle Arctic adventure for ages 2-6 about keeping still and waiting, with questions to answer, moves to copy and a little tune.\nKids see that a walrus uses its long tusks to pull itself out of the water onto the ice, that a walrus finds its food with its whiskers, and that girl walruses and boy walruses both have tusks.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nPBS Nature (walrus fact sheet); National Geographic (walrus); National Geographic Kids (walrus); SeaWorld (walrus facts); WWF-Canada (ten facts about walrus); Ocean Conservancy (10 things to know about the walrus).\n\n#TheAnimatedZoo #Walrus #ArcticAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "walrus",
+   "walrus for kids",
+   "walrus cartoon",
+   "walrus tusks",
+   "walrus whiskers",
+   "polar bear cub",
+   "polar bear for kids",
+   "arctic animals for kids",
+   "sea animals for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep49.jpg",
+  "thumb_text": "HEAVE-HO!",
+  "seconds": 366.6,
+  "hashtags_topic": [
+   "#Walrus",
+   "#ArcticAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Walrus",
+   "#ArcticAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

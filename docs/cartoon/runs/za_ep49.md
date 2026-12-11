@@ -1,0 +1,36 @@
+# za_ep49 "Who Climbs Out of the Sea with Long Tusks?" (cartoon adventure, Arctic week: Poppy the polar bear cub and a walrus) - run note
+
+Built Dec 11 2026 by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfV3sYMvhwmKZDbm8AF; the task started about 18 minutes late). `upload_guard.py --next adventure` listed nothing in unfinished_first and gave za_ep49 / Dec 12 2026 1:30 PM ET; claim commit aec74b9 (about 9:05 AM ET).
+Slot: Dec 12 2026, 1:30 PM ET. Not uploaded (the 6:31 AM daily run does that). No browser, nothing on the PC.
+
+Setup: the session started with a full (not sparse) checkout already in /home/claude/animated-zoo-media (clean, up to date with main), as za_ep45-48 did; it was used as it was, not re-cloned. setup.sh run; hyperframes present.
+
+## Story and facts
+Model: za_ep42 (the narwhal adventure, same places) with za_ep48's S() (feet above the caption band, words placed from the tighter camera). Two long white tusks hook over the raised edge of the ice near Poppy and slide back into the water whenever Poppy and Milo come close. Guesses: icicles (Poppy: they hang from the ice wall and stay in one place; the tusks move), two sticks (Milo: brown and flat; the tusks are white), two white feathers (soft and light, the wind blows them away; the tusks are hard and strong). Low moment: Poppy a little sad, Milo stays. Poppy's own idea: stay far from the edge, very still, and wait. The tusks hook on again, a whiskery head comes up, and the walrus pulls itself over the edge onto the ice ("heave-ho"). Three fact boards with questions, evening scene (the walrus rests on the ice near Poppy), rhyme said by Poppy, tune on instruments (za_ep48's notes), two recap questions, closing rhyme, end tune, goodbye (no "Bye-bye"), Milo's like-and-subscribe line, closing intro. Copy-me moves on the spot (hook your fingers and pull, wiggle your fingers like whiskers, keep still). Nobody is hurt, lost, crying or trapped; nobody chases or touches the walrus.
+Changed from the build plan's premise: the third guess is two white feathers, not fish bones.
+Facts read at the source today, about 9:20-9:25 AM ET, by the session's page reader (verbatim quotes in the episode docstring): PBS Nature walrus fact sheet, National Geographic (stored copy of Dec 11), National Geographic Kids (stored copy of Dec 1), SeaWorld, WWF-Canada, Ocean Conservancy, Oceana (stored copy). The Alaska Dept. of Fish and Game page came back only as a summary and is not used. Said on screen: a walrus uses its long tusks to pull itself out of the water onto the ice; a walrus finds its food with its whiskers; girl walruses and boy walruses both have tusks. All three are on at least four of the pages read.
+
+## Checks done (and what they showed)
+- Plan check: pass. 366.6 s (two intros 30.0 s; own content 336.6 s), 705/705 words placed (two lines ending in "Heave-ho!" did not align at first and were reworded), 55/55 cuts on the half-beat, 8/8 songs on a beat, no suspect word, longest gap 5.3 s, 14 questions; places iceedge, icewall, arctic, iceedge_eve, zoo_eve + 3 boards; main intro at 14.1 s and 350.9 s.
+- `listen.py --episode za_ep49` before the render: key C (fit .96), no click, no silence, tempo heard 95.4. CLASH lines only the bed's known E4 over F2 (37.4, 107.4, 147.4, 157.4, 227.4, 307.4 s), E4 + F4 at 227.4 s (same bed moment), B4 + C6 at 134.4 and 263.3 s (known bed chord change) and E4 + F4 at 28.67 s (the first intro's last chord against the bed, as in za_ep43/48); none in the hook (0-14.1 s) or the tune shots (286.9-296.9, 329.4-334.4 s). Picture looked at (studio/listen/out/za_ep49_music_stem_listen.png). Later fixes moved words, props and cameras only (timing unchanged, 366.6 s); not re-run.
+- Stills (16:9; no Short is made from an adventure), all looked at: end of every non-intro shot (look/end_r1, r2, r3), middle (mid_r1), start (start_r1), then fix rounds on the changed shots (fix_r1-r4).
+- Render 1 (4K, tmux, about 9:28-10:05 AM ET): --check4k 3840x2160; pace_check 0 stretches over 8 s (longest 6.8 s; SAME SHOT line 11 stretches over 8 s, cuts and camera moves only); MARK yes; BOOKENDS yes. Corner sheet (look/corner_render1.jpg) looked at: sky, clouds, sun, sign corners, Milo's crest far right of the mark at 0:45-0:50; no word or face under the mark.
+- 123 frames of render 1 looked at (look/fin1_00-07.jpg: middle and end of every non-intro shot, 1 s before the end of every question, copy-me, rhyme and tune shot, one frame per intro shot, the last frame): every reveal on the right sign (LONG, STAY, BROWN, SOFT, SAD, WALRUS, TUSKS, WHISKERS, YES, STILL, WHISKERS); rhyme and both tune shots as planned; the film ends on the logo with the whole cast.
+- listen.py on render 1: -15.4 LUFS, true peak -1.3 dB, no clicks, no silences, key C (fit .94). Picture looked at (out/za_ep49/za_ep49_listen.png). listen.py measures, it does not hear.
+- Thumbnail (thumb.py; HEAVE-HO!, none of the title's words) looked at full size and at 168x94 (look/thumb_168.png): the two tusks hooked over the ice edge as in the first shot, Poppy peeking. First version: tusks hung past the bottom of the lip, then the lip covered Poppy's nose: both fixed.
+
+## Defects found and fixed before the render
+- Stills r1: the walrus head drawn with a straight, square back edge (read as a box): the head is now drawn under the body with a rounded back. The hooked tusks were thin hooks pointing up: redrawn wider, hanging down the front of the ice lip. The walrus out on the ice stood inside Poppy in five shots: moved right. Milo cut at the left frame edge (173 s, evening 274 s), under or touching the watermark (114 s, 334 s, 95 s start, 112 s start) and cut at the frame top (37 s, 88 s, tune 297 s, end tune 334 s, goodbye 337 s): moved. Words on Poppy's ear or body (144, 147, 152 s), on Milo (88, 274, 334 s), THANK YOU! on Milo's crest, WHOOSH! on HARD AND STRONG!: moved. Poppy walked behind the ice lip (48, 130 s): shorter walks. Feathers landed on the lip's front face: they land on top of the lip now. The hook's first frame cut Poppy at the left edge: Poppy moved right.
+- Stills r2-r3, fix rounds: the question boards sat under the caption at the start of the pull-out (girl walrus question 258 s, caption on the walruses) and under the answer signs: boards smaller and higher. The rising walrus's head was cut at the frame top in the heave shot: it rises less.
+
+## Seen and left
+- Milo's crest tip close to the frame top at about 101.9 s (end of "Milo flies close").
+- Poppy and Milo blink (eyes shut in some frames), idle blink.
+- The first word of a caption half under its left edge in frames taken at a caption change, as in earlier episodes.
+- The rising walrus at the cut into the heave shot starts a little lower than at the end of the shot before (a small jump).
+- The Dec 10 IMPROVE idea (name the next friend of the same week in the last 15 s) was not applied: every Arctic-week adventure title in build_plan.py has a plan entry, so there is no next one to name.
+
+## Not checked / open
+- Nobody has heard the voices, the hook score, the two tunes or the pronunciation (listen.py measures only).
+- listen.py --episode not re-run after the picture-only fixes.
+- review.py's cartoon notes ("no song/lesson spec found", "no --job given") as for every cartoon.

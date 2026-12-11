@@ -408,6 +408,6 @@ for _s in SHOTS:
 THUMBS = {
     "za_ep49": {"place": "iceedge", "cam": (900, 560, 1500),
                 "actors": [("bear", 330, 858, .9, False, "")],
-                "props": [(C13.water_front, 2580, IS, 1.0), (A.hooks_thumb, 1020, 868, 1.0)],
+                "props": [(C13.water_front, 2580, IS, 1.0), (A.hooks_thumb, 1170, 868, 1.0)],
                 "words": [("HEAVE-HO!", 1150, 200, 160, "sun", -4)]},
 }

@@ -155,4 +155,4 @@ def twoboard(p):
 
 def hooks_thumb(p):
     bub = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ffffff" stroke="#7cc4ff" stroke-width="6"/>' for x, y, r in ((-250, -60, 16), (-210, -120, 10), (240, -90, 14), (200, -150, 9)))
-    return f'<g id="{p}">{icelip(p + "l", 760)}<g transform="translate(0 {-LIP_H}) scale(1.5)">{hooks(p + "h")}</g>{bub}</g>'
+    return f'<g id="{p}"><g transform="scale(1.35)">{icelip(p + "l", 640)}<g transform="translate(0 {-LIP_H})">{hooks(p + "h")}</g></g>{bub}</g>'

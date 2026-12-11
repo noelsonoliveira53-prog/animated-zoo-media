@@ -212,7 +212,7 @@ SHOTS = [
     S("hotdunes", (840, 640, 1300), "Can you stand up tall, like the little friend? Arms down, and stand up tall!", q=True, beat="goal", tag="copy me: stand up tall", pause=3.0,
       cam2=(840, 650, 1500), actors=[SA(640), MI(1100, 840)],
       fx=[("face", 0.02, "sandy", "happy"), LOOK("w:Arms", -14), ("fly", "w:Arms", "milo", 1100, 870, .8), ("hop", "w:tall!", "milo"), LOOK("wait:0.4", 0), ("hop", "wait:0.8", "sandy"), LOOK("wait:1.4", -14), ("hop", "wait:2.0", "milo")],
-      words=[("w:tall,", "STAND UP TALL!", .74, .2, .54, "sun"), ("wait:0.4", "YOUR TURN!", .74, .31, .6, "pill")]),
+      words=[("w:tall,", "STAND UP TALL!", .74, .2, .54, "sun")]),
     # ------------------------------------------------------------ OBSTACLE 1 (Milo's guess): a stick standing in the sand?
     S("sandflat", WIDE, "Maybe it is a stick, standing in the sand! Look, here is a stick.", trans="cut", beat="obstacle1", tag="Milo: a stick",
       cam2=(900, 600, 1600), actors=[SA(160), GHID(H2), MI(560, 560)], props=[prop("st", A.stick, 960, GND, 1.0), HILL(H2)],
@@ -248,7 +248,7 @@ SHOTS = [
       fx=[("face", 0.02, "sandy", "happy"), ("to", "w:down!", "#{p}milo_w", {"y": "+=60", "duration": .3}, "Milo pops down"), ("to", "w:up!", "#{p}milo_w", {"y": "-=60", "duration": .3}, "and up"),
           LOOK("w:down!", 14), LOOK("w:up!", -10), ("to", "wait:0.6", "#{p}milo_w", {"y": "+=60", "duration": .3, "yoyo": True, "repeat": 1, "repeatDelay": .4}, "Milo pops down and up"),
           LOOK("wait:0.6", 14), LOOK("wait:1.3", -10), ("hop", "wait:2.0", "sandy"), LOOK("wait:2.2", 0)],
-      words=[("w:down!", "DOWN!", .66, .2, .7, "sun"), ("w:up!", "UP!", .84, .2, .8, "sun"), ("wait:0.4", "YOUR TURN!", .75, .32, .6, "pill")]),
+      words=[("w:down!", "DOWN!", .66, .2, .7, "sun"), ("w:up!", "UP!", .84, .2, .8, "sun")]),
     S("cactusspot", (900, 720, 1100), "What color is the cactus? Green, or brown?", q=True, beat="obstacle2", tag="question: green or brown", pause=3.2,
       cam2=(900, 720, 1400), actors=[], props=[prop("cx", A.cactus, 900, GND, 1.0)],
       fx=[("signs", "w:Green,", ["GREEN", "BROWN"], 0, "wait:1.8"), ("to", "w:cactus?", "#{p}cx", {"scale": 1.06, "transformOrigin": "50% 100%", "duration": .3, "yoyo": True, "repeat": 7}, "the cactus pulses")]),
@@ -294,7 +294,7 @@ SHOTS = [
     S("rocky", (500, 660, 1200), "Can you be very still, like Sandy? Still, still, still.", q=True, beat="solution", tag="copy me: be still", pause=3.0,
       cam2=(500, 670, 1460), actors=[SA(240), MI(560, GND)],
       fx=[("face", 0.02, "sandy", "happy"), ("face", "w:Still,", "milo", "happy")],
-      words=[("w:Still,", "STILL!", .72, .24, .7, "sun"), ("wait:0.4", "YOUR TURN!", .72, .38, .6, "pill")]),
+      words=[("w:Still,", "STILL!", .82, .24, .7, "sun"), ("wait:0.4", "YOUR TURN!", .82, .36, .6, "pill")]),
     S("rocky", TOP(H4, 1000, 40), "And then, up from the hole, comes a little face. Up, up, up... It is a meerkat!", beat="solution", tag="up comes a meerkat",
       cam2=TOP(H4, 860, 10), actors=[GHID(H4)], props=[HILL(H4)],
       fx=[NOFLICK, RISE("w:up", 3.4), BOB("w:meerkat!", "guard", 2)],
@@ -403,6 +403,7 @@ _i = next(k for k, x in enumerate(SHOTS) if (x.get("tag") or "").startswith("INT
 SHOTS[0]["score"] = "score_za_ep48:score"; SHOTS[0]["score_shots"] = 2      # the episode's tune on recorded instruments from the first frame of the hook (IMPROVE Dec 6)
 SHOTS[-4] = dict(SHOTS[-4], trans="cut")      # the closing intro enters on a cut, not the iris (IMPROVE Dec 6, zc_ep31: no blue disc)
 
+# YOUR TURN! touched Milo's crest in the three copy-me shots: out of the stand-up and pop shots, moved right in the be-still shot (render-1 frames, Dec 10 7:23 PM build)
 # every question and copy-me shot ends on a real pull-out of at least 20% (IMPROVE Dec 4, gc_ep11: 10% pull-outs failed pace_check)
 for _s in SHOTS:
     if _s["q"] and _s["cam2"] and not isinstance(_s["cam"], str):

@@ -44,10 +44,9 @@ def eyeshapes(p):
     ball = (f'<g id="{p}-ball"><circle cx="-300" cy="40" r="150" fill="#fff" stroke="{LINE}" stroke-width="10"/>'
             f'<path d="M-160 -30 Q-120 40 -160 110" stroke="{LINE}" stroke-width="8" fill="#bfe3ff"/>'
             f'<ellipse cx="-168" cy="40" rx="20" ry="60" fill="#3a6fb0"/><ellipse cx="-160" cy="40" rx="8" ry="30" fill="#1a1428"/></g>')
-    tube = (f'<g id="{p}-tube"><path d="M120 -70 C160 -120 300 -130 420 -110 C500 -96 520 -60 520 40 C520 140 500 176 420 190 C300 210 160 200 120 150 '
-            f'C160 120 170 -40 120 -70Z" fill="#fff" stroke="{LINE}" stroke-width="10" stroke-linejoin="round"/>'
-            f'<path d="M520 -70 Q580 40 520 150" stroke="{LINE}" stroke-width="8" fill="#ffe08a"/>'
-            f'<ellipse cx="530" cy="40" rx="22" ry="82" fill="{OWL["iris"]}"/><ellipse cx="540" cy="40" rx="10" ry="44" fill="#1a1428"/></g>')
+    tube = (f'<g id="{p}-tube"><rect x="110" y="-50" width="420" height="180" rx="80" fill="#fff" stroke="{LINE}" stroke-width="10"/>'
+            f'<path d="M520 -40 Q590 40 520 120" stroke="{LINE}" stroke-width="8" fill="#ffe08a"/>'
+            f'<ellipse cx="532" cy="40" rx="22" ry="70" fill="{OWL["iris"]}"/><ellipse cx="542" cy="40" rx="10" ry="38" fill="#1a1428"/></g>')
     roll = (f'<g id="{p}-roll" opacity="0"><path d="M-430 -170 Q-300 -260 -170 -170" stroke="#ff8a3d" stroke-width="18" fill="none" stroke-linecap="round"/>'
             f'<path d="M-450 -200 L-436 -150 L-396 -182Z" fill="#ff8a3d"/><path d="M-150 -200 L-164 -150 L-204 -182Z" fill="#ff8a3d"/></g>')
     ahead = (f'<g id="{p}-ahead" opacity="0"><path d="M590 40 L700 40" stroke="#ff8a3d" stroke-width="20" stroke-linecap="round"/>'
@@ -72,7 +71,7 @@ def turnclock(p):
             f'<path id="{p}-gap" opacity="0" d="M{x1:.0f} {y1:.0f} A{r} {r} 0 0 1 {x0:.0f} {y0:.0f}" stroke="#9aa3bf" stroke-width="40" fill="none" stroke-linecap="round"/>'
             f'<path d="M{x0:.0f} {y0:.0f} A{r} {r} 0 1 1 {x1:.0f} {y1:.0f}" stroke="#ff8a3d" stroke-width="26" fill="none" stroke-linecap="round"/>'
             f'<path d="M{x1 - 44:.0f} {y1 + 40:.0f} L{x1:.0f} {y1 - 30:.0f} L{x1 + 44:.0f} {y1 + 40:.0f}Z" fill="#ff8a3d" stroke="#c45a1c" stroke-width="6" stroke-linejoin="round"/>'
-            f'<g id="{p}-hand">{_minihead(0, -r, .8)}</g></g>')
+            f'<g id="{p}-hand"><g id="{p}-head">{_minihead(0, -r, .8)}</g></g></g>')
 
 
 def owlface(p):

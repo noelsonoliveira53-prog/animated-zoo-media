@@ -86,6 +86,7 @@ def S(place, cam, say="", **kw):
             pf = (round(.5 + (X - pc[0]) / pw, 3), round(.5 + (Y - pc[1]) / pc[2], 3))
             while len(w) < 8: w.append({4: 1.0, 5: "", 6: (.5, .34), 7: 1.0}[len(w)])
             w[6], w[7] = pf, pk * pw2 / pw
+        if len(w) > 6 and w[6][1] < .3: w[6] = (w[6][0], .3)       # 9:16: never under the two-line title band (stills P r1: words at .2-.26 sat on it)
         out.append(tuple(w))
     return _kit.S(place, cam, say, words=out, **kw)
 
@@ -112,10 +113,10 @@ EP = {"id": "zc_ep41", "nest": True, "beat": True, "voice": "af_heart", "speed":
 BR = 600
 OWX, OWS = 1060, .9
 OW = ("owl", "owl", OWX, BR, OWS, False)
-HZ = ("hazel", "hedgehog", 560, 945, .72, False)
+HZ = ("hazel", "hedgehog", 700, 945, .72, False)
 STAGES = {
     "owlwood": [OW, HZ],
-    "moonpond": [("hazel", "hedgehog", 980, 948, .72, True)],
+    "moonpond": [("hazel", "hedgehog", 760, 948, .72, True)],
     "zoo": [("milo", "milo", 960, 940, 1.1)], "zoo_eve": [("milo", "milo", 960, 940, 1.0)],
     "paper": [], "paper_blue": [], "paper_pink": [],
     **INTRO_STAGES,
@@ -150,21 +151,22 @@ def OWL_IN(at): return [("fromto", 0.02, "#{p}owl", {"opacity": 0}, {"opacity": 
                         ("to", at, "#{p}owl", {"opacity": 1, "duration": .4}, "the owl comes out onto her branch")]
 def PUPILS(at, dx, n=1):            # Milo moves his eyes this way and that way
     return ("to", at, "#{p}milo-eyeL-pupil,#{p}milo-eyeR-pupil", {"x": dx, "duration": .3, "yoyo": True, "repeat": 2 * n - 1, "repeatDelay": .3}, "Milo moves his eyes")
-def DIAL(at, d=3.0, to=270): return ("to", at, "#{p}tc-hand", {"rotation": to, "svgOrigin": "0 0", "duration": d, "ease": "sine.inOut"}, "the little owl head goes round the circle")
+def DIAL(at, d=3.0, to=270, nm="tc"): return [("to", at, f"#{{p}}{nm}-hand", {"rotation": to, "svgOrigin": "0 0", "duration": d, "ease": "sine.inOut"}, "the little owl head goes round the circle"),
+                                              ("to", at, f"#{{p}}{nm}-head", {"rotation": -to, "svgOrigin": "0 -230", "duration": d, "ease": "sine.inOut"}, "")]      # the little head stays upright
 
 
 # ------------------------------------------------------------------ props and cameras (16:9: (x, y, width); 9:16: (x, y, height))
 OB = C("owlwood", "owl", "all", 1150, 0, 40); OBP = WV("owlwood", ["owl"], floor=.68, top=.46, pad=.3)          # the owl on her branch
-OQ = C("owlwood", "owl", "all", 1450, 0, -70); OQP = WV("owlwood", ["owl"], floor=.72, top=.52, pad=.3)         # questions: room for the signs on top
+OQ = C("owlwood", "owl", "all", 1450, 0, -70); OQP = (1060, 200, 2000)         # questions: room for the signs on top
 OH = C("owlwood", "owl", "head", 720, 0, 40); OHP = V("owlwood", "owl", "head", 1150, 0, 60)                    # her face
-OWIDE = (900, 560, 1600); OWIDEP = WV("owlwood", ["owl", "hazel"], floor=.74, top=.44, pad=.06)                 # the owl up on her branch, Hazel below
-HOOKC = (HOLE[0] - 80, HOLE[1] + 20, 1000); HOOKP = (HOLE[0], HOLE[1] + 140, 1300)                               # the tree hole
+OWIDE = (960, 640, 1900); OWIDEP = (880, 440, 2300)                 # the owl up on her branch, Hazel below (9:16 set by hand: a WV view reached above the sky's top at y -900, stills P r3)
+HOOKC = (HOLE[0] - 60, HOLE[1] + 10, 800); HOOKP = (HOLE[0], HOLE[1] + 140, 1300)                               # the tree hole
 BRD = (960, 560, 1700); BRDP = (960, 560, 1600)                                                                  # a picture board, filling the picture
 LIGHT = lambda s=1.0, nm="lc", x=960, y=560, px=960, py=560, ps=.74, hid=False: prop(nm, A.lightcard, x, y, s, hid, p=(px, py, ps))
 SHAPE = lambda s=1.0, nm="es", x=880, y=560, px=920, py=560, ps=.6, hid=False: prop(nm, A.eyeshapes, x, y, s, hid, p=(px, py, ps))
 CLOCK = lambda s=1.0, nm="tc", x=960, y=600, px=960, py=640, ps=.9, hid=False: prop(nm, A.turnclock, x, y, s, hid, p=(px, py, ps))
-DEYES = lambda x=240, y=600, s=.8: prop("de", A40.darkeyes, x, y, s, p=(x, y, s))
-PONDC = (760, 640, 1500); PONDP = (560, 640, 1500)                                                               # the pond: Hazel, and two big eyes up in the far tree
+DEYES = lambda x=200, y=620, s=1.0: prop("de", A40.darkeyes, x, y, s, p=(x, y, s))
+PONDC = (760, 600, 1600); PONDP = (520, 700, 1700)                                                               # the pond: Hazel, and two big eyes up in the far tree
 DIALC = (960, 560, 1500); DIALP = (960, 620, 1400)
 
 
@@ -173,7 +175,7 @@ SHOTS = [
     S("owlwood", HOOKC, "Why do owls have such big eyes? Look! Two big, round eyes, in the dark tree!", q=True, tag="hook: two big eyes",
       pcam=HOOKP, cam2=W(HOOKC, .9), pcam2=W(HOOKP, .94), hide=["owl", "hazel"], props=[HEYES()],
       fx=[EYES_ON(0.15), HBLINK("w:Look!", 1), PULSE("w:round,", "#{p}he-eyes", 1.1, 2)],
-      words=[("w:eyes?", "?", .3, .26, 1.6, "sun", (.5, .26), 1.3)]),
+      words=[("w:eyes?", "?", .78, .3, 1.6, "sun", (.5, .26), 1.3)]),
     S("owlwood", Q20(HOOKC), "Are these eyes big, or little? What do you think?", q=True, tag="hook: big or little?", pause=3.2,
       pcam=HOOKP, cam2=W(Q20(HOOKC), 1.06), pcam2=W(HOOKP, 1.06), hide=["owl", "hazel"], props=[HEYES()],
       fx=[EYES_SHOWN(), HBLINK(0.6, 1), ("signs", "w:big,", ["BIG", "LITTLE"], 0, "wait:2.0"), HBLINK("wait:0.8", 1)]),
@@ -181,10 +183,10 @@ SHOTS = [
       words=[("w:why!", "WHY?", .8, .2, 1.0, "sun", (.5, .33), .9)], **MILO("zoo_eve", 900)),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # both intros enter on a cut (IMPROVE Dec 7)
     S("owlwood", OWIDE, "Out comes an owl, onto her branch! Hazel the hedgehog says hello. The owl has three eye secrets. Let's find them!", q=True,
-      tag="meet the owl", pcam=OWIDEP, cam2=W(OWIDE, .94), pcam2=W(OWIDEP, .96), props=[HEYES()],
+      tag="meet the owl", pcam=OWIDEP, cam2=W(OWIDE, 1.04), pcam2=W(OWIDEP, .96), props=[HEYES()],
       fx=[EYES_SHOWN(), *OWL_IN("w:Out"), ("to", "w:Out", "#{p}he-eyes", {"opacity": 0, "duration": .3}, ""), ("face", 0.02, "hazel", "happy"),
           ("lookat", 0.1, "hazel", -14), ("nod", "w:hello.", "hazel"), WINGS("w:three", 2)],
-      words=[("w:three", "1, 2, 3!", .62, .24, .9, "sun", (.5, .3), .9)]),
+      words=[("w:three", "1, 2, 3!", .32, .3, .9, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- PART 1: big eyes catch the light
     S("owlwood", OB, "Here is the first secret. Look at the owl's eyes. They are so big, for her head!", part=1, q=True, tag="secret 1: big eyes",
       pcam=OBP, cam2=W(OB, .88), pcam2=W(OBP, .9), hide=NOHZ, fx=[BLINK(0.4), BIGEYES("w:big,", 2)],
@@ -192,9 +194,9 @@ SHOTS = [
     S("owlwood", Q20(OQ), "Hmm. When are most owls awake? In the sunny day, or at night?", part=1, q=True, tag="question 1a: day or night", pause=3.2,
       pcam=OQP, cam2=W(Q20(OQ), 1.08), pcam2=W(OQP, 1.06), hide=NOHZ, fx=[BLINK(0.4), WINGS(1.4, 1), ("signs", "w:day,", ["DAY", "NIGHT"], 1, "wait:2.0")]),
     S("owlwood", OWIDE, "At night! Most owls are awake at night, when it is dark. Hazel is awake at night, too!", part=1, tag="awake at night",
-      pcam=OWIDEP, cam2=W(OWIDE, .92), pcam2=W(OWIDEP, .94),
+      pcam=OWIDEP, cam2=W(OWIDE, 1.04), pcam2=W(OWIDEP, .94),
       fx=[BLINK("w:night!", 1), ("face", 0.02, "hazel", "happy"), ("lookat", 0.1, "hazel", -14), ("hop", "w:Hazel", "hazel"), BIGEYES("w:dark.", 1)],
-      words=[("w:night!", "NIGHT!", .66, .26, 1.0, "sun", (.5, .3), .9)]),
+      words=[("w:night!", "NIGHT!", .32, .3, 1.0, "sun", (.5, .3), .9)]),
     S("paper_blue", BRD, "Big eyes let in lots of light. Look! Moonlight goes into the big eye, and into the little eye.", part=1, tag="board: moonlight into the eyes",
       pcam=BRDP, cam2=W(BRD, 1.04), pcam2=W(BRDP, 1.04), props=[LIGHT()],
       fx=[PULSE("w:light.", "#{p}lc-moon", 1.15, 2), SHOW("w:big:2", "#{p}lc-rb", "moonlight into the big eye"), PULSE("w:big:2", "#{p}lc-big", 1.06, 1),
@@ -229,9 +231,9 @@ SHOTS = [
       words=[("w:Say", "SAY IT!", .78, .3, 1.0, "sun", (.5, .3), .9)]),
     S("owlwood", Q20(OQ), "Quick check! Why are an owl's eyes so big? To see in the dark, or to smell?", part=1, q=True, tag="question 1d", pause=3.2,
       pcam=OQP, cam2=W(Q20(OQ), 1.08), pcam2=W(OQP, 1.06), hide=NOHZ, fx=[BLINK(0.4), ("signs", "w:see", ["SEE", "SMELL"], 0, "wait:2.0")]),
-    S("owlwood", OWIDE, "To see in the dark! Great job, friends!", part=1, tag="great job 1", pcam=OWIDEP, cam2=W(OWIDE, .94), pcam2=W(OWIDEP, .96),
+    S("owlwood", OWIDE, "To see in the dark! Great job, friends!", part=1, tag="great job 1", pcam=OWIDEP, cam2=W(OWIDE, 1.04), pcam2=W(OWIDEP, .96),
       fx=[BIGEYES("w:see", 1), ("face", 0.02, "hazel", "happy"), ("lookat", 0.1, "hazel", -14), ("hop", "w:Great", "hazel"), WINGS("w:Great", 2)],
-      words=[("w:Great", "GREAT!", .66, .26, 1.0, "sun", (.5, .3), 1.0)]),
+      words=[("w:Great", "GREAT!", .32, .3, 1.0, "sun", (.5, .3), 1.0)]),
     # ---------------------------------------------------------------- PART 2: the eyes stay still
     S("zoo_eve", say="Here is the second secret. But first, can you move your eyes? Look this way, and that way!", part=2, q=True, tag="secret 2: move your eyes", pause=2.6,
       fx=[("hop", "w:second", "milo"), PUPILS("w:this", -14), PUPILS("w:that", 14), PUPILS("wait:0.4", -14), ("hop", "wait:1.6", "milo")],
@@ -267,9 +269,9 @@ SHOTS = [
           ("hop", "wait:0.8", "milo"), ("hop", "wait:1.8", "milo")],
       words=[("w:Turn,", "TURN!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo", 940)),
     S("owlwood", OWIDE, "Hazel says hello, down below. The owl turns her head, and looks down at Hazel!", part=2, tag="she looks down at Hazel",
-      pcam=OWIDEP, cam2=W(OWIDE, .94), pcam2=W(OWIDEP, .95),
+      pcam=OWIDEP, cam2=W(OWIDE, 1.04), pcam2=W(OWIDEP, .95),
       fx=[("face", 0.02, "hazel", "happy"), ("lookat", 0.1, "hazel", -14), ("hop", "w:hello,", "hazel"), TILTH("w:turns", -14, hold=1.6), UPDOWN("w:down:2", 12, hold=1.0)],
-      words=[("w:Hazel!", "HELLO!", .62, .26, .9, "sun", (.5, .3), .8)]),
+      words=[("w:Hazel!", "HELLO!", .32, .3, .9, "sun", (.5, .3), .8)]),
     S("owlwood", OB, "Say it with me. Owl eyes stay still!", part=2, q=True, tag="say it: owl eyes stay still", pcam=OBP, cam2=W(OB, .94), pcam2=W(OBP, .95), hide=NOHZ,
       fx=[BLINK("w:Owl"), BIGEYES("w:still!", 1)],
       words=[("w:Say", "SAY IT!", .78, .3, 1.0, "sun", (.5, .3), .9)]),
@@ -284,14 +286,14 @@ SHOTS = [
       words=[("w:far", "SO FAR!", .78, .3, 1.0, "sun", (.5, .3), .9)]),
     S("paper_pink", DIALC, "Look at the circle. Her head goes round, and round, this far! Most of the way round.", part=3, tag="board: the dial",
       pcam=DIALP, cam2=W(DIALC, .94), pcam2=W(DIALP, .95), props=[CLOCK()],
-      fx=[DIAL("w:round,:1", 3.2), PULSE("w:far!", "#{p}tc-hand", 1.15, 2)],
+      fx=[*DIAL("w:round,:1", 3.2), PULSE("w:far!", "#{p}tc-hand", 1.15, 2)],
       words=[("w:far!", "THIS FAR!", .78, .3, .9, "sun", (.5, .2), .8)]),
     S("paper_pink", Q20(DIALC), "Hmm. Can an owl turn her head all the way round? Yes, or no?", part=3, q=True, tag="question 3a: all the way?", pause=3.2,
       pcam=W(DIALP, 1.12), cam2=W(Q20(DIALC), 1.04), pcam2=W(DIALP, 1.16), props=[CLOCK(.85, py=760, ps=.72)],
-      fx=[("fromto", 0.02, "#{p}tc-hand", {"rotation": 270, "svgOrigin": "0 0"}, {"rotation": 270, "svgOrigin": "0 0", "duration": .05}, ""), PULSE(0.6, "#{p}tc-hand", 1.15, 2),
+      fx=[("fromto", 0.02, "#{p}tc-hand", {"rotation": 270, "svgOrigin": "0 0"}, {"rotation": 270, "svgOrigin": "0 0", "duration": .05}, ""), ("fromto", 0.02, "#{p}tc-head", {"rotation": -270, "svgOrigin": "0 -230"}, {"rotation": -270, "svgOrigin": "0 -230", "duration": .05}, ""), PULSE(0.6, "#{p}tc-hand", 1.15, 2),
           ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0")]),
     S("paper_pink", DIALC, "No! Not all the way round. Very far, but not all the way.", part=3, tag="not all the way round", pcam=DIALP, cam2=W(DIALC, .96), pcam2=W(DIALP, .97),
-      props=[CLOCK()], fx=[("fromto", 0.02, "#{p}tc-hand", {"rotation": 270, "svgOrigin": "0 0"}, {"rotation": 270, "svgOrigin": "0 0", "duration": .05}, ""),
+      props=[CLOCK()], fx=[("fromto", 0.02, "#{p}tc-hand", {"rotation": 270, "svgOrigin": "0 0"}, {"rotation": 270, "svgOrigin": "0 0", "duration": .05}, ""), ("fromto", 0.02, "#{p}tc-head", {"rotation": -270, "svgOrigin": "0 -230"}, {"rotation": -270, "svgOrigin": "0 -230", "duration": .05}, ""),
                            SHOW("w:Not", "#{p}tc-gap", "the part she does not reach"), PULSE("w:but", "#{p}tc-gap", 1.04, 2)],
       words=[("w:No!", "NOT ALL THE WAY", .78, .3, .6, "sun", (.5, .2), .55)]),
     S("owlwood", W(OB, 1.04), "She can turn her head this way, very far. And that way, very far!", part=3, tag="this way and that way", pcam=OBP, cam2=W(OB, .92), pcam2=W(OBP, .93), hide=NOHZ,
@@ -301,14 +303,14 @@ SHOTS = [
       fx=[("hop", "w:Turn", "milo"), ("to", "w:this", "#{p}milo", {"rotation": -8, "svgOrigin": "0 0", "duration": .5, "yoyo": True, "repeat": 1}, "Milo turns this way"),
           ("to", "w:that", "#{p}milo", {"rotation": 8, "svgOrigin": "0 0", "duration": .5, "yoyo": True, "repeat": 1}, "Milo turns that way"), ("hop", "wait:1.2", "milo")],
       words=[("w:slowly,", "SLOWLY!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
-    S("owlwood", OWIDE, "She can look up, at the moon, and down, at Hazel!", part=3, tag="up and down", pcam=OWIDEP, cam2=W(OWIDE, .94), pcam2=W(OWIDEP, .95),
+    S("owlwood", OWIDE, "She can look up, at the moon, and down, at Hazel!", part=3, tag="up and down", pcam=OWIDEP, cam2=W(OWIDE, 1.04), pcam2=W(OWIDEP, .95),
       fx=[("face", 0.02, "hazel", "happy"), ("lookat", 0.1, "hazel", -14), UPDOWN("w:up,", -16, hold=.8), UPDOWN("w:down,", 14, hold=.8), ("hop", "w:Hazel!", "hazel")],
-      words=[("w:up,", "UP!", .5, .26, .9, "sun", (.4, .26), .8), ("w:down,", "DOWN!", .72, .26, .9, "sun", (.6, .26), .8)]),
+      words=[("w:up,", "UP!", .32, .26, .9, "sun", (.3, .32), .8), ("w:down,", "DOWN!", .32, .42, .9, "sun", (.7, .32), .8)]),
     S("owlwood", W(OWIDE, 1.02), "The moon is behind her. She keeps her body still, and turns her head right round, to see the moon!", part=3, tag="she turns to see the moon",
-      pcam=OWIDEP, cam2=W(OWIDE, .9), pcam2=W(OWIDEP, .92), fx=[BLINK(0.4), *HEADTURN("w:turns", hold=1.8), ("face", 0.02, "hazel", "happy"), ("lookat", 0.1, "hazel", -14)],
-      words=[("w:moon!", "THE MOON!", .62, .26, .9, "sun", (.5, .3), .8)]),
+      pcam=OWIDEP, cam2=W(OWIDE, 1.04), pcam2=W(OWIDEP, .92), fx=[BLINK(0.4), *HEADTURN("w:turns", hold=1.8), ("face", 0.02, "hazel", "happy"), ("lookat", 0.1, "hazel", -14)],
+      words=[("w:moon!", "THE MOON!", .32, .3, .9, "sun", (.5, .3), .8)]),
     S("moonpond", PONDC, "Down by the pond, Hazel looks up. Two big eyes, high in the tree! The owl turns her head, to see Hazel.", part=3, tag="the pond: two eyes in the tree",
-      pcam=PONDP, cam2=W(PONDC, .92), pcam2=W(PONDP, .94), props=[DEYES()],
+      pcam=PONDP, cam2=W(PONDC, .92), pcam2=W(PONDP, 1.04), props=[DEYES()],
       fx=[("face", 0.02, "hazel", "happy"), ("lookat", "w:up.", "hazel", -16), ("to", "w:Two", "#{p}de-eyes", {"opacity": 1, "duration": .25}, "two big eyes in the far tree"),
           ("to", "w:turns", "#{p}de-eyes", {"x": 30, "duration": .4, "yoyo": True, "repeat": 1, "repeatDelay": .6}, "the eyes turn to Hazel"), ("hop", "w:Hazel.", "hazel")],
       words=[("w:Two", "BIG EYES!", .62, .26, .9, "sun", (.5, .3), .8)]),
@@ -325,9 +327,9 @@ SHOTS = [
       words=[("w:Say", "SAY IT!", .78, .3, 1.0, "sun", (.5, .3), .9)]),
     S("owlwood", Q20(OQ), "Quick check! Does an owl turn her head a little bit, or very far?", part=3, q=True, tag="question 3c", pause=3.2,
       pcam=OQP, cam2=W(Q20(OQ), 1.08), pcam2=W(OQP, 1.06), hide=NOHZ, fx=[BLINK(0.4), ("signs", "w:little", ["A LITTLE", "VERY FAR"], 1, "wait:2.0")]),
-    S("owlwood", OWIDE, "Very far! Hooray for the owl, with the big, round eyes!", part=3, tag="hooray for the owl", pcam=OWIDEP, cam2=W(OWIDE, .94), pcam2=W(OWIDEP, .96),
+    S("owlwood", OWIDE, "Very far! Hooray for the owl, with the big, round eyes!", part=3, tag="hooray for the owl", pcam=OWIDEP, cam2=W(OWIDE, 1.04), pcam2=W(OWIDEP, .96),
       fx=[*HEADTURN("w:Very", hold=.6), ("face", 0.02, "hazel", "happy"), ("lookat", 0.1, "hazel", -14), ("hop", "w:Hooray", "hazel"), WINGS("w:Hooray", 2), BIGEYES("w:round", 1)],
-      words=[("w:Hooray", "HOORAY!", .62, .26, 1.1, "sun", (.5, .3), 1.0)]),
+      words=[("w:Hooray", "HOORAY!", .32, .3, 1.1, "sun", (.5, .3), 1.0)]),
     # ---------------------------------------------------------------- QUIZ
     S("zoo_eve", (960, 560, 1860), "Big eyes catch the light, the eyes stay still, and the head turns far! Now it is quiz time!", part=4, tag="quiz time", pcam=(960, 560, 1800),
       words=[("w:quiz", "QUIZ TIME!", .5, .3, 1.3, "sun", (.5, .33))], fx=[("hop", "w:quiz", "milo", 2)]),
@@ -342,7 +344,7 @@ SHOTS = [
     S("paper_pink", Q20(DIALC), "How far can an owl turn her head? A little bit, or very far?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=W(DIALP, 1.12), cam2=W(Q20(DIALC), 1.04),
       props=[CLOCK(.85, py=760, ps=.72)], fx=[PULSE(0.6, "#{p}tc-hand", 1.15, 2), ("signs", "w:little", ["A LITTLE", "VERY FAR"], 1, "wait:2.0")]),
     S("paper_pink", DIALC, "Very far! Round, and round, this far!", part=4, tag="quiz 3: very far", pcam=DIALP, cam2=W(DIALC, .96), props=[CLOCK()],
-      fx=[DIAL("w:Very", 2.4)], words=[("w:far!:2", "VERY FAR!", .78, .3, .9, "sun", (.5, .2), .8)]),
+      fx=[*DIAL("w:Very", 2.4)], words=[("w:far!:2", "VERY FAR!", .78, .3, .9, "sun", (.5, .2), .8)]),
     # ---------------------------------------------------------------- RECAP + GOODBYE + LIKE AND SUBSCRIBE
     S("paper", (960, 600, 2000), "Big eyes catch the light, owl eyes stay still, and owls turn their heads far. Now you know why!", part=4, tag="recap",
       pcam=(960, 640, 2600), cam2=(960, 600, 1800),
@@ -350,9 +352,9 @@ SHOTS = [
              CLOCK(.6, nm="r3", x=1540, y=600, px=960, py=1120, ps=.6)],
       fx=[PULSE("w:Big", "#{p}r1", 1.08, 2), PULSE("w:still,", "#{p}r2", 1.08, 2), PULSE("w:far.", "#{p}r3", 1.08, 2)],
       words=[("w:Big", "1", .2, .24, 1.0, "sun", (.18, .2), .9), ("w:still,", "2", .5, .24, 1.0, "sun", (.18, .5), .9), ("w:far.", "3", .8, .24, 1.0, "sun", (.18, .78), .9)]),
-    S("owlwood", OWIDE, "Thank you, owl! Good night, Hazel! See you next time, in the night forest!", part=4, tag="goodbye friends", pcam=OWIDEP, cam2=W(OWIDE, .94),
+    S("owlwood", OWIDE, "Thank you, owl! Good night, Hazel! See you next time, in the night forest!", part=4, tag="goodbye friends", pcam=OWIDEP, cam2=W(OWIDE, 1.04),
       fx=[BLINK("w:owl!"), ("face", 0.02, "hazel", "happy"), ("lookat", 0.1, "hazel", -14), ("hop", "w:Hazel!", "hazel"), WINGS("w:See", 2)],
-      words=[("w:See", "SEE YOU!", .62, .26, 1.0, "sun", (.5, .3), .9)]),
+      words=[("w:See", "SEE YOU!", .32, .3, 1.0, "sun", (.5, .3), .9)]),
     S("zoo_eve", say=SUBSCRIBE_LINE, part=4, tag="goodbye: like and subscribe", fx=[("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo")],
       words=[("w:Thank", "THANK YOU!", .8, .2, .72, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # the main intro again as the last shots, entering on a cut
@@ -366,15 +368,15 @@ SHORTS = [
     {"id": "zc_ep41_short1", "title": "Why Are an Owl's Eyes So Big?", "band": ("WHY ARE THEY", "SO BIG?"), "thumb_text": "MOONLIGHT!", "part": 1,
      "extra_first": [S("owlwood", OH, "Why are an owl's eyes so big? Look at them!", part=1, q=True, tag="hook: so big?", hide=NOHZ,
                        pcam=OHP, pcam2=W(OHP, .92), cam2=W(OH, .9), fx=[BLINK(0.3), BIGEYES("w:big?", 2), BLINK("w:Look")],
-                       words=[("w:big?", "?", .82, .26, 1.4, "sun", (.5, .24), 1.5)])]},
+                       words=[("w:big?", "?", .82, .26, 1.4, "sun", (.8, .34), 1.5)])]},
     {"id": "zc_ep41_short2", "title": "Can an Owl Move Its Eyes?", "band": ("CAN IT MOVE", "ITS EYES?"), "thumb_text": "STAY STILL!", "part": 2,
      "extra_first": [S("owlwood", OH, "Can an owl move its eyes? Watch closely!", part=2, q=True, tag="hook: move its eyes?", hide=NOHZ,
                        pcam=OHP, pcam2=W(OHP, .92), cam2=W(OH, .9), fx=[BLINK(0.3), BLINK("w:Watch")],
-                       words=[("w:eyes?", "?", .82, .26, 1.4, "sun", (.5, .24), 1.5)])]},
+                       words=[("w:eyes?", "?", .82, .26, 1.4, "sun", (.8, .34), 1.5)])]},
     {"id": "zc_ep41_short3", "title": "How Far Can an Owl Turn Its Head?", "band": ("HOW FAR CAN", "IT TURN?"), "thumb_text": "LOOK BEHIND!", "part": 3,
      "extra_first": [S("owlwood", OH, "How far can an owl turn its head? Watch this!", part=3, q=True, tag="hook: how far?", hide=NOHZ,
                        pcam=OHP, pcam2=W(OHP, .92), cam2=W(OH, .9), fx=[BLINK(0.3), *HEADTURN("w:Watch", hold=.8)],
-                       words=[("w:head?", "?", .82, .26, 1.4, "sun", (.5, .24), 1.5)])]},
+                       words=[("w:head?", "?", .82, .26, 1.4, "sun", (.8, .34), 1.5)])]},
 ]
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark

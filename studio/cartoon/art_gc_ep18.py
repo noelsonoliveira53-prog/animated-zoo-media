@@ -164,7 +164,7 @@ def towers(pid, show=1):
     adult = bust(-230, 40, 110, shirt=GREEN, hair="#3a2a20")
     child = bust(230, -230, 84, shirt=SHIRT)
     return (f'<g id="{pid}">{tower(pid + "-ta", -230, 40, 3)}{tower(pid + "-tk", 230, -230, 7)}{adult}{child}'
-            f'<g transform="translate(-230 -100)">{ring(pid + "-g0", 240)}</g><g transform="translate(230 -280)">{ring(pid + "-g1", 200)}</g></g>')
+            f'<g transform="translate(-230 -100)">{ring(pid + "-g0", 240)}</g><g transform="translate(230 -377)">{ring(pid + "-g1", 185)}</g></g>')
 
 
 # ================================================================== tired and rested

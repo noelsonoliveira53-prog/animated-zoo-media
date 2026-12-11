@@ -112,14 +112,14 @@ def REST(at, hold=2.4): return ARMS(at, -60, 60, hold, "Gizmo rests his hands to
 # ------------------------------------------------------------------ the picture board: props between the signs and the caption
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 QBIG = (960, 560, 1800); PQBIG = (960, 470, 1980)        # a question's 20% pull-out
-def b_sleep(name="sl", z=0, q=False): return prop(name, lambda p: A.sleeper(p, z), 960, *((640, .6) if q else (580, .7)), p=(960, 760, .58) if q else (960, 650, .66))
-def b_grow(tall=0, q=False): return prop("gw", lambda p: A.grow(p, tall), 960, *((610, .5) if q else (545, .56)), p=(960, 760, .44) if q else (960, 640, .52))
-def b_brain(show=0, inside=0, q=False): return prop("br", lambda p: A.brain(p, show, inside), 960, *((610, .62) if q else (545, .7)), p=(960, 740, .55) if q else (960, 620, .66))
-def b_dream(show=0, q=False): return prop("dr", lambda p: A.dream(p, show), 960, *((610, .6) if q else (540, .7)), p=(960, 740, .55) if q else (960, 620, .64))
-def b_towers(show=1, q=False): return prop("tw", lambda p: A.towers(p, show), 960, *((620, .52) if q else (545, .6)), p=(960, 760, .48) if q else (960, 640, .56))
-def b_pair(show=0, q=False): return prop("pr", lambda p: A.pair(p, show), 960, *((640, .55) if q else (560, .64)), p=(960, 760, .5) if q else (960, 640, .6))
-def b_routine(show=1, q=False): return prop("rt", lambda p: A.routine(p, show), 960, *((620, .7) if q else (540, .8)), p=(960, 730, .6) if q else (960, 620, .66))
-def b_bed(on=1, q=False): return prop("bt", lambda p: A.bedtime(p, on), 960, *((620, .7) if q else (540, .8)), p=(960, 730, .6) if q else (960, 620, .66))
+def b_sleep(name="sl", z=0, q=False): return prop(name, lambda p: A.sleeper(p, z), 960, *((660, 1.05) if q else (580, .85)), p=(960, 900, 1.1) if q else (960, 680, .8))
+def b_grow(tall=0, q=False): return prop("gw", lambda p: A.grow(p, tall), 960, *((630, .9) if q else (550, .7)), p=(960, 900, .9) if q else (960, 640, .62))
+def b_brain(show=0, inside=0, q=False): return prop("br", lambda p: A.brain(p, show, inside), 960, *((640, 1.05) if q else (550, .85)), p=(960, 880, 1.1) if q else (960, 660, .8))
+def b_dream(show=0, q=False): return prop("dr", lambda p: A.dream(p, show), 960, *((630, 1.0) if q else (545, .85)), p=(960, 900, 1.0) if q else (960, 640, .72))
+def b_towers(show=1, q=False): return prop("tw", lambda p: A.towers(p, show), 960, *((700, .8) if q else (610, .66)), p=(960, 900, .95) if q else (960, 680, .7))
+def b_pair(show=0, q=False): return prop("pr", lambda p: A.pair(p, show), 960, *((660, 1.0) if q else (570, .8)), p=(960, 900, .85) if q else (960, 660, .62))
+def b_routine(show=1, q=False): return prop("rt", lambda p: A.routine(p, show), 960, *((640, 1.2) if q else (545, 1.0)), p=(960, 880, 1.0) if q else (960, 640, .72))
+def b_bed(on=1, q=False): return prop("bt", lambda p: A.bedtime(p, on), 960, *((640, 1.15) if q else (545, 1.0)), p=(960, 880, .9) if q else (960, 640, .72))
 def night(): return prop("nt", A4.night, 960, 350, 1.0, p=(960, 350, 1.0))
 
 
@@ -138,7 +138,7 @@ SHOTS = [
       words=[("w:lab,", "HELLO!", .74, .5, 1.2, "pill", (.5, .36), 1.0)]),
     S("paper_gz", W(BOARD, .94), "Today, we find out what your body, and your brain, do while you sleep!", tag="today", pcam=PBOARD, props=[b_sleep(z=1)], cam2=W(BOARD, .86),
       fx=[ON("w:body,", "#{p}sl-g0", ""), ON("w:brain,", "#{p}sl-g1", ""), PULSE("w:sleep!", "#{p}sl-z", 2, 1.06)],
-      words=[("w:Today,", "LET'S GO!", .22, .3, 1.0, "sun", (.5, .3), .85)]),
+      words=[("w:Today,", "LET'S GO!", .78, .14, 1.0, "sun", (.5, .3), .85)]),
     # ---------------------------------------------------------------- PART 1: the body rests and grows
     S("paper_gz", BOARD, "Just like food, sleep is something your body needs. Sleep gives your body a rest.", part=1, trans="iris", tag="body needs sleep", pcam=PBOARD,
       props=[b_sleep(z=1)], cam2=W(BOARD, .9), fx=[PULSE("w:needs.", "#{p}sl-z", 2, 1.06), BREATH("w:rest.", "#{p}sl-breath", 1)],
@@ -160,15 +160,15 @@ SHOTS = [
       fx=[BREATH("w:Both", "#{p}sl-breath", 2), SLOWBEAT("w:calm.", "#{p}slx-h-sq", 1)], words=[("w:calm.", "CALM!", .2, .3, 1.1, "sun", (.5, .3), .9)]),
     S("paper_gz", BOARD, "In deep sleep, your body lets out special helpers it needs to grow.", part=1, tag="grow helpers", pcam=PBOARD, props=[b_grow()], cam2=W(BOARD, .9),
       fx=[ON("w:helpers", "#{p}gw-g0", "a ring around the child"), KIDGROW("w:grow.", "#{p}gw-kid"), ON("w:grow.", "#{p}gw-star", "")],
-      words=[("w:deep", "DEEP SLEEP!", .2, .3, .85, "sun", (.5, .3), .75)]),
+      words=[("w:deep", "DEEP SLEEP!", .27, .3, .85, "sun", (.5, .3), .75)]),
     S("paper_gz", QBIG, "What does deep sleep help your body do? Grow, or shrink?", part=1, q=True, tag="question 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_grow(q=True)], fx=[ON(0.4, "#{p}gw-g0", ""), ("signs", "w:Grow,", ["GROW", "SHRINK"], 0, "wait:2.0")]),
     S("gpark", GCAM("gpark", 1150), "Grow! Sleep helps your body grow, a little bit at a time.", part=1, tag="grow answer", pcam=GP("gpark"),
       fx=[HOP("w:Grow!"), *UP("w:grow,", 1.4)], words=[("w:Grow!", "GROW!", .8, .4, 1.0, "sun", (.5, .34), .85)]),
     S("glab", (GX, 640, 1400), "Let's try it. Stretch up high. Now give a big, sleepy yawn. Ahh!", part=1, q=True, tag="stretch copy", pause=2.2, pcam=GP("glab"),
       fx=[*STRETCH("w:Stretch", 1.6), *DOWN("w:yawn.", 1.0), HOP("w:Ahh!")], words=[("w:Stretch", "STRETCH!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
-    S("gbench", (900, 560, 1500), "Say it with me, friends. Sleep helps me grow! One more time. Sleep helps me grow!", part=1, q=True, tag="say it", pcam=GPL("gbench"),
-      fx=[HOP("w:Sleep:1"), HOP("w:grow!:1"), *IDEA("w:time."), HOP("w:grow!:2")], words=[("w:grow!:1", "GROW!", .78, .62, .9, "sun", (.5, .36), .75)]),
+    S("gbench", (880, 600, 1550), "Say it with me, friends. Sleep helps me grow! One more time. Sleep helps me grow!", part=1, q=True, tag="say it", pcam=GPL("gbench"),
+      fx=[HOP("w:Sleep:1"), HOP("w:grow!:1"), *IDEA("w:time."), HOP("w:grow!:2")], words=[("w:grow!:1", "GROW!", .78, .62, .9, "sun", (.32, .37), .75)]),
     S("paper_gz", BOARD, "Sleep gives your body a rest, and helps you grow. But what does your brain do at night? Let's see!", part=1, tag="part 1 recap", pcam=PBOARD,
       props=[b_sleep(z=1)], fx=[BREATH("w:rest,", "#{p}sl-breath", 1), ON("w:grow.", "#{p}sl-g0", ""), ON("w:brain", "#{p}sl-g1", ""), PULSE("w:brain", "#{p}sl-g1", 2, 1.05)],
       words=[("w:brain", "BRAIN?", .2, .3, 1.0, "sun", (.5, .3), .85)]),
@@ -186,7 +186,7 @@ SHOTS = [
     S("paper_gz", QBIG, "What does sleep make strong? Your shoes, or your memories?", part=2, q=True, tag="question 5", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_brain(1, 1, q=True)], fx=[ON(0.4, "#{p}br-glow", ""), ("signs", "w:shoes,", ["SHOES", "MEMORY"], 1, "wait:2.0")]),
     S("paper_gz", W(BOARD, .94), "Your memories! So the next day, you remember what you learned.", part=2, tag="memories answer", pcam=PBOARD, props=[b_brain(1)], cam2=W(BOARD, .86),
-      fx=[*CARDS("w:memories!", "#{p}br"), ON("w:remember", "#{p}br-sparks", "")], words=[("w:remember", "REMEMBER!", .2, .3, .85, "sun", (.5, .3), .75)]),
+      fx=[*CARDS("w:memories!", "#{p}br"), ON("w:remember", "#{p}br-sparks", "")], words=[("w:remember", "REMEMBER!", .27, .3, .85, "sun", (.5, .3), .75)]),
     S("paper_gz", BOARD, "And sometimes, while you are asleep, you have a dream!", part=2, tag="dream", pcam=PBOARD, props=[b_dream()], cam2=W(BOARD, .9),
       fx=[ON("w:asleep,", "#{p}dr-bub", "little bubbles rise from the sleeping child"), ON("w:dream!", "#{p}dr-cloud", "a dream cloud with a rainbow")],
       words=[("w:dream!", "DREAM!", .8, .14, 1.0, "sun", (.5, .3), .85)]),
@@ -203,14 +203,14 @@ SHOTS = [
       fx=[HOP("w:Rested!"), *IDEA("w:ready")], words=[("w:Rested!", "READY!", .8, .4, 1.0, "sun", (.5, .34), .85)]),
     S("glab", (GX, 640, 1400), "Let's try it. Point to your head. Hello, brain! Thank you for working all night!", part=2, q=True, tag="brain copy", pause=2.2, pcam=GP("glab"),
       fx=[*ARMS("w:Point", 0, -82, 1.6, "Gizmo points up to his head"), WAVE("w:Hello,", 3), HOP("w:night!")], words=[("w:Hello,", "HI, BRAIN!", .78, .3, .9, "sun", (.5, .36), .75)]),
-    S("gbench", (900, 560, 1500), "Say it with me. Sleep helps my brain! One more time. Sleep helps my brain!", part=2, q=True, tag="say it 2", pcam=GPL("gbench"),
-      fx=[HOP("w:Sleep:1"), HOP("w:brain!:1"), *IDEA("w:time."), HOP("w:brain!:2")], words=[("w:brain!:1", "BRAIN!", .78, .62, .9, "sun", (.5, .36), .75)]),
+    S("gbench", (880, 600, 1550), "Say it with me. Sleep helps my brain! One more time. Sleep helps my brain!", part=2, q=True, tag="say it 2", pcam=GPL("gbench"),
+      fx=[HOP("w:Sleep:1"), HOP("w:brain!:1"), *IDEA("w:time."), HOP("w:brain!:2")], words=[("w:brain!:1", "BRAIN!", .78, .62, .9, "sun", (.32, .37), .75)]),
     S("paper_gz", BOARD, "Your brain sorts things out, and keeps your memories, while you sleep. But how can you get a good sleep? Let's find out!", part=2, tag="part 2 recap",
       pcam=PBOARD, props=[b_brain(1)], fx=[*CARDS("w:sorts", "#{p}br"), ON("w:memories,", "#{p}br-glow", ""), ON("w:good", "#{p}br-sparks", "")],
       words=[("w:good", "HOW?", .2, .3, 1.1, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- PART 3: a good sleep
-    S("paper_gz", BOARD, "Kids need more sleep than grown-ups. You need lots of sleep, every night!", part=3, trans="iris", tag="kids need more", pcam=PBOARD, props=[b_towers(0)],
-      cam2=W(BOARD, .9), fx=[TOWER("w:grown-ups.", "#{p}tw-ta"), TOWER("w:Kids", "#{p}tw-tk", 1.8), ON("w:lots", "#{p}tw-g1", "a ring around the child's tall tower")],
+    S("paper_gz", BOARD, "Kids need more sleep than grown-ups. You need lots of sleep, every night!", part=3, trans="iris", tag="kids need more", pcam=PBOARD, props=[b_towers()],
+      cam2=W(BOARD, .9), fx=[PULSE("w:Kids", "#{p}tw-tk", 1, 1.04), PULSE("w:grown-ups.", "#{p}tw-ta", 1, 1.04), ON("w:lots", "#{p}tw-g1", "a ring around the child's tall tower")],
       words=[("w:lots", "LOTS!", .2, .3, 1.1, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "Who needs more sleep? You, or a grown-up?", part=3, q=True, tag="question 7", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_towers(q=True)], fx=[PULSE(0.5, "#{p}tw-tk", 1, 1.03), ("signs", "w:You,", ["YOU", "GROWN-UP"], 0, "wait:2.0")]),
@@ -226,30 +226,30 @@ SHOTS = [
       words=[("w:best.", "HOORAY!", .8, .14, 1.0, "sun", (.5, .3), .85)]),
     S("paper_gz", BOARD, "A bedtime routine helps. Wash up, brush your teeth, and read a book, or listen to quiet music.", part=3, tag="routine", pcam=PBOARD, props=[b_routine(0)],
       cam2=W(BOARD, .9), fx=[ON("w:brush", "#{p}rt-k0", "the toothbrush card"), ON("w:book,", "#{p}rt-k1", "the book card"), ON("w:music.", "#{p}rt-k2", "the music card")],
-      words=[("w:routine", "BEDTIME!", .2, .3, .95, "sun", (.5, .3), .8)]),
+      words=[("w:routine", "BEDTIME!", .27, .3, .95, "sun", (.5, .3), .8)]),
     S("paper_gz", QBIG, "What is good to do before bed? Brush your teeth, or brush a rock?", part=3, q=True, tag="question 9", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_routine(q=True)], fx=[PULSE(0.5, "#{p}rt-k0", 1, 1.05), ("signs", "w:teeth,", ["TEETH", "ROCK"], 0, "wait:2.0")]),
-    S("gbench", (900, 560, 1500), "Your teeth! Then a story, and into bed.", part=3, tag="teeth answer", pcam=GPL("gbench"),
-      fx=[HOP("w:teeth!"), *WIDEARMS("w:story,", 1.2)], words=[("w:teeth!", "STORY!", .78, .62, .9, "sun", (.5, .36), .75)]),
+    S("gbench", (880, 600, 1550), "Your teeth! Then a story, and into bed.", part=3, tag="teeth answer", pcam=GPL("gbench"),
+      fx=[HOP("w:teeth!"), *WIDEARMS("w:story,", 1.2)], words=[("w:teeth!", "STORY!", .78, .62, .9, "sun", (.32, .37), .75)]),
     S("paper_gz", BOARD, "Go to bed at the same time each night. And turn off screens, one hour before bed.", part=3, tag="screens off", pcam=PBOARD, props=[b_bed(1)], cam2=W(BOARD, .9),
       fx=[ON("w:same", "#{p}bt-g0", "a ring around the bedtime clock"), *SCREENOFF("w:off", "#{p}bt"), ON("w:screens,", "#{p}bt-g1", "")],
       words=[("w:off", "OFF!", .8, .14, 1.1, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "What do we turn off before bed? Screens, or the moon?", part=3, q=True, tag="question 10", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_bed(1, q=True)], fx=[PULSE(0.5, "#{p}bt-on", 1, 1.03), ("signs", "w:Screens,", ["SCREENS", "MOON"], 0, "wait:2.0")]),
-    S("gwindow", WIN, "Screens off! Now it is calm and quiet. Time to sleep.", part=3, tag="night window", pcam=(1080, 430, 1150), hide=["gizmo"], cam2=W(WIN, 1.0), props=[night()],
-      fx=[PULSE("w:sleep.", "#{p}nt", 1, 1.01)], words=[("w:calm", "SLEEP TIGHT!", .3, .14, .85, "sun", (.5, .36), .75)]),
+    S("gwindow", WIN, "Screens off! Now it is calm and quiet. Time to sleep.", part=3, tag="night window", pcam=(1180, 250, 1150), hide=["gizmo"], cam2=W(WIN, 1.0), props=[night()],
+      fx=[PULSE("w:sleep.", "#{p}nt", 1, 1.01)], words=[("w:calm", "SLEEP TIGHT!", .3, .14, .85, "sun", (.4, .56), .75)]),
     S("glab", (GX, 640, 1400), "Let's practice. Close your eyes. Rest your head on your hands. Shh. Good night!", part=3, q=True, tag="rest copy", pause=2.2, pcam=GP("glab"),
       fx=[*REST("w:Rest", 2.4), CURL("w:Shh.", 1.0)], words=[("w:Shh.", "SHH!", .78, .3, 1.0, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "Sleep gives your body a rest, helps you grow, and helps your brain keep what you learned. That is why we need to sleep!", part=3, tag="part 3 recap",
       pcam=PBOARD, props=[b_sleep(z=1)], fx=[BREATH("w:rest,", "#{p}sl-breath", 1), ON("w:grow,", "#{p}sl-g0", ""), ON("w:brain", "#{p}sl-g1", ""), PULSE("w:That", "#{p}sl-z", 2, 1.06)],
-      words=[("w:That", "THAT'S WHY!", .2, .3, .85, "sun", (.5, .3), .75)]),
+      words=[("w:That", "THAT'S WHY!", .78, .14, .85, "sun", (.5, .3), .75)]),
     # ---------------------------------------------------------------- QUIZ + GOODBYE
     S("glab", WIDE, "Quiz time! Let's remember what we learned.", part=4, trans="iris", tag="quiz time", cam2=W(WIDE, 1.0), pcam=(GX + 60, 640, 1500), fx=IDEA("w:Quiz"),
       words=[("w:Quiz", "QUIZ TIME!", .45, .16, 1.3, "sun", (.5, .36), 1.0)]),
     S("paper_gz", QBIG, "Who needs more sleep? A grown-up, or a kid like you?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_towers(q=True)], fx=[ON(0.4, "#{p}tw-g1", ""), ("signs", "w:grown-up,", ["GROWN-UP", "KID"], 1, "wait:2.0")]),
-    S("paper_gz", BOARD, "A kid like you! Growing kids need lots of sleep.", part=4, tag="quiz 1 answer", pcam=PBOARD, props=[b_towers(0)], cam2=W(BOARD, .9),
-      fx=[TOWER("w:kid", "#{p}tw-tk", 1.6), TOWER("w:Growing", "#{p}tw-ta", 1.0)], words=[("w:kid", "YES!", .2, .3, 1.1, "sun", (.5, .3), .9)]),
+    S("paper_gz", BOARD, "A kid like you! Growing kids need lots of sleep.", part=4, tag="quiz 1 answer", pcam=PBOARD, props=[b_towers()], cam2=W(BOARD, .9),
+      fx=[ON("w:kid", "#{p}tw-g1", "a ring around the child's tall tower"), PULSE("w:Growing", "#{p}tw-tk", 2, 1.04)], words=[("w:kid", "YES!", .2, .3, 1.1, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "What does your brain do while you sleep? Go on a trip, or sort things out?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       trans="iris", props=[b_brain(1, 1, q=True)], fx=[ON(0.4, "#{p}br-glow", ""), ("signs", "w:trip,", ["TRIP", "SORT"], 1, "wait:2.0")]),
     S("paper_gz", W(BOARD, .94), "It sorts things out, and keeps your memories!", part=4, tag="quiz 2 answer", pcam=PBOARD, props=[b_brain(1)], cam2=W(BOARD, .86),

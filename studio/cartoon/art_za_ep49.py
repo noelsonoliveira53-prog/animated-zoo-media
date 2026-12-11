@@ -50,12 +50,12 @@ def _curve(p0, p1, p2, n=14):
 
 
 def _tusk(p0, p1, p2, w0=34, lw=7):
-    return f'<path d="{_tapered(_curve(p0, p1, p2), w0)}" fill="{TUSK}" stroke="{TUSK_L}" stroke-width="{lw}" stroke-linejoin="round"/>'
+    return f'<path d="{_tapered(_curve(p0, p1, p2), w0, max(4, w0 * .22))}" fill="{TUSK}" stroke="{TUSK_L}" stroke-width="{lw}" stroke-linejoin="round"/>'
 
 
 def _head(p, lw=10, tusks=True):
     """the head facing left; the neck at (0, 0); the whisker pad round (-150, 20); the tusks hang down from under the pad."""
-    head = f'<path d="M40 -120 C-40 -170 -170 -150 -210 -60 C-240 0 -230 70 -180 96 C-120 120 -40 110 30 80 Z" fill="{SKIN}" stroke="{INK}" stroke-width="{lw}" stroke-linejoin="round"/>'
+    head = f'<path d="M70 -60 C60 -150 -60 -175 -170 -130 C-230 -90 -245 10 -200 80 C-150 130 -20 120 60 60 C80 30 80 -20 70 -60Z" fill="{SKIN}" stroke="{INK}" stroke-width="{lw}" stroke-linejoin="round"/>'
     tk = (f'<g id="{p}-tusks">{_tusk((-176, 70), (-190, 160), (-170, 250), 36)}{_tusk((-112, 76), (-122, 166), (-100, 256), 36)}</g>') if tusks else ""
     pad = (f'<ellipse cx="-180" cy="30" rx="62" ry="52" fill="{PAD}" stroke="{INK}" stroke-width="{lw - 2}"/>'
            f'<ellipse cx="-112" cy="36" rx="62" ry="52" fill="{PAD}" stroke="{INK}" stroke-width="{lw - 2}"/>'
@@ -70,14 +70,19 @@ def _head(p, lw=10, tusks=True):
     return f'<g id="{p}-head">{tk}{head}{eye}{pad}{dots}<g id="{p}-whisk">{wh}</g></g>'
 
 
+def _face(p, lw=10):
+    """the parts of the head that sit over the body's front edge (drawn again on top so the body's outline does not cut them): the face only"""
+    return ""
+
+
 def _walrus(p, lw=10):
     body = ("M-250 -250 C-150 -330 60 -330 200 -250 C300 -190 360 -110 372 -30 C376 -6 364 0 340 0 L-230 0 C-300 0 -320 -60 -300 -140 C-290 -190 -276 -230 -250 -250Z")
     wr = "".join(f'<path d="M{x} {y} q30 -14 60 0" stroke="{SHADE}" stroke-width="7" fill="none" stroke-linecap="round"/>' for x, y in
                  ((-120, -220), (0, -250), (120, -210), (-40, -150), (90, -120), (200, -150), (-150, -100)))
     flip = f'<path id="{p}-flip" d="M-150 -40 C-200 -20 -240 0 -250 6 C-190 14 -120 10 -90 -6 Z" fill="{SHADE}" stroke="{INK}" stroke-width="{lw - 2}" stroke-linejoin="round"/>'
     back = f'<path d="M330 -20 C380 -40 430 -36 452 -10 C420 6 380 8 340 4Z" fill="{SHADE}" stroke="{INK}" stroke-width="{lw - 2}" stroke-linejoin="round"/>'
-    return (f'{back}<path d="{body}" fill="{SKIN}" stroke="{INK}" stroke-width="{lw}" stroke-linejoin="round"/>{wr}{flip}'
-            f'<g transform="translate(-220 -250)">{_head(p, lw)}</g>')
+    return (f'{back}<g transform="translate(-220 -250)">{_head(p, lw)}</g><path d="{body}" fill="{SKIN}" stroke="{INK}" stroke-width="{lw}" stroke-linejoin="round"/>{wr}{flip}'
+            f'<g transform="translate(-220 -250)">{_face(p, lw)}</g>')
 
 
 def walrus(p, look=0):
@@ -101,7 +106,7 @@ def icelip(p, w=560):
 
 def hooks(p, s=1.0):
     """two tusks whose roots are behind the lip top (y 0): they come up out of sight, curve over the top and point down the front."""
-    t = (_tusk((-40, 30), (-70, -70), (-150, 120), 40, 8) + _tusk((90, 30), (60, -76), (-14, 130), 40, 8))
+    t = (_tusk((-60, -6), (-100, -8), (-104, 210), 64, 9) + _tusk((80, -8), (40, -10), (38, 216), 64, 9))
     return f'<g id="{p}"><g id="{p}-in">{t}</g></g>'
 
 
@@ -127,7 +132,7 @@ def pullboard(p):
     sea = '<rect x="-520" y="40" width="1040" height="320" fill="#4aa0d8"/><rect x="-520" y="40" width="1040" height="40" fill="#6fbfe8"/>'
     ice = '<path d="M60 -20 L520 -20 L520 360 L80 360 Z" fill="#ffffff" stroke="#9cc9ea" stroke-width="10"/><path d="M60 -20 L520 -20 L520 10 L70 10Z" fill="#eef8ff"/>'
     wal = f'<g id="{p}-wal"><g transform="translate(-80 230) rotate(-24) scale(.62) scale(-1 1)">{_walrus(p + "w")}</g></g>'
-    front = '<path d="M-520 120 q60 -18 120 0 q60 18 120 0 q60 -18 120 0 q60 18 120 0 L-40 360 L-520 360Z" fill="#3f94cf" opacity=".9"/>'
+    front = '<path d="M-520 120 q60 -18 120 0 q60 18 120 0 q60 -18 120 0 q60 18 120 0 q60 -18 100 0 L60 360 L-520 360Z" fill="#3f94cf" opacity=".85"/>'
     return _card(p, sky + sea + ice + wal + front + _arrow(p + "-arrow", -330, -130, 220))
 
 

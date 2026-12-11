@@ -1,9 +1,9 @@
 # gc_ep18 "Why Do We Need to Sleep? Gizmo Explains" (Gizmo daily run, Dec 10 9:57 PM to Dec 11 ET, session_014CFVfxHFV7ygXzGcBFRJwd)
 
 ## Result in one line
-A new 2D explainer on why we need to sleep (Gizmo's main intro at both ends) and its three Shorts were built and checked, and left "to_upload" for the
-slots --next printed: explainer Dec 13 2:10 PM; Shorts Dec 14 7:10 PM, Dec 15 12:10 PM, Dec 16 8:10 AM (review.py PASS x4, upload_guard OK TO UPLOAD x4).
-Upload: see "Upload" below.
+A new 2D explainer on why we need to sleep (Gizmo's main intro at both ends) and its three Shorts were built and checked, and scheduled on Gizmo Explains:
+explainer FFMHOkcNo9Q Dec 13 2:10 PM; Shorts wAsFqyzvVM4 Dec 14 7:10 PM, z5ipZ0b31UY Dec 15 12:10 PM, z6SSEqXvkEA Dec 16 8:10 AM (review.py PASS x4,
+upload_guard OK TO UPLOAD x4).
 
 `upload_guard.py --audit --channel gizmo` at the start: 68 live, 0 failures. `--next explainer --channel gizmo`: nothing unfinished, no Shorts missing,
 nothing waiting; "Why Do We Need to Sleep?" (angle "the body and brain rest and grow; kids need lots of sleep"), id gc_ep18; claimed in 9defba5.
@@ -66,4 +66,12 @@ a pretend yawn, pointing to your head, closing your eyes with your head on your 
 - review.py: no lesson spec for the word check, no --job for the scene plan (as for gc_ep01-17). No dub tracks (the 3-language rule waits for Noelson's yes).
 
 ## Upload
-(filled in below by this run)
+Dec 11 about 12:20-12:40 AM ET: no Zoo upload commit in the hours before (last Zoo commit 21:57, a to_upload); upload_guard printed OK TO UPLOAD for each;
+Studio showed no limit message. Studio was on The Animated Zoo and was switched with avatar menu > Switch account > Gizmo Explains; drawer name "Gizmo Explains"
+and URL id UCJaMYOrKCEA54kaOMyYNiKQ read before arming (zup refuses any other) and in zread before every Schedule; window.__SHA = e9484ba (the to_upload commit),
+__PLAN = upload_plan_gizmo_v3.json (helpers pasted from studio-upload2.js with zmeta reading __PLAN and zup checking Gizmo's name and id); zlive live = [] for all
+four titles (Videos list 26 rows with gc_ep17 as control, Shorts list 30 rows with gc_ep17's Short 1 as control); each armed file's size matched the local file;
+made for kids, custom thumbnail (data: image in the dialog); date by clicking the day in the open calendar, time by ztime + typing + Return; the "still checking
+your content" notice (explainer, Shorts 1 and 2) acknowledged with Got it; each confirmation read; ids committed one by one (de2e1bd, 096108e, 43ef87a, a2116c8);
+the Videos and Shorts lists then showed the four rows "Scheduled" Dec 13/14/15/16. Studio switched back to The Animated Zoo and its name and id
+(UC1YuY8nqnViTtm85qxE_M1w) read.

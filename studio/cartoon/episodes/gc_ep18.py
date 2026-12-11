@@ -112,14 +112,14 @@ def REST(at, hold=2.4): return ARMS(at, -60, 60, hold, "Gizmo rests his hands to
 # ------------------------------------------------------------------ the picture board: props between the signs and the caption
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 QBIG = (960, 560, 1800); PQBIG = (960, 470, 1980)        # a question's 20% pull-out
-def b_sleep(name="sl", z=0, q=False): return prop(name, lambda p: A.sleeper(p, z), 960, *((660, 1.05) if q else (580, .85)), p=(960, 900, 1.1) if q else (960, 680, .8))
-def b_grow(tall=0, q=False): return prop("gw", lambda p: A.grow(p, tall), 960, *((630, .9) if q else (550, .7)), p=(960, 900, .9) if q else (960, 640, .62))
-def b_brain(show=0, inside=0, q=False): return prop("br", lambda p: A.brain(p, show, inside), 960, *((640, 1.05) if q else (550, .85)), p=(960, 880, 1.1) if q else (960, 660, .8))
-def b_dream(show=0, q=False): return prop("dr", lambda p: A.dream(p, show), 960, *((630, 1.0) if q else (545, .85)), p=(960, 900, 1.0) if q else (960, 640, .72))
-def b_towers(show=1, q=False): return prop("tw", lambda p: A.towers(p, show), 960, *((700, .8) if q else (610, .66)), p=(960, 900, .95) if q else (960, 680, .7))
-def b_pair(show=0, q=False): return prop("pr", lambda p: A.pair(p, show), 960, *((660, 1.0) if q else (570, .8)), p=(960, 900, .85) if q else (960, 660, .62))
-def b_routine(show=1, q=False): return prop("rt", lambda p: A.routine(p, show), 960, *((640, 1.2) if q else (545, 1.0)), p=(960, 880, 1.0) if q else (960, 640, .72))
-def b_bed(on=1, q=False): return prop("bt", lambda p: A.bedtime(p, on), 960, *((640, 1.15) if q else (545, 1.0)), p=(960, 880, .9) if q else (960, 640, .72))
+def b_sleep(name="sl", z=0, q=False): return prop(name, lambda p: A.sleeper(p, z), 960, *((660, 1.05) if q else (580, .85)), p=(960, 690, .95) if q else (960, 680, .8))
+def b_grow(tall=0, q=False): return prop("gw", lambda p: A.grow(p, tall), 960, *((630, .9) if q else (550, .7)), p=(960, 700, .8) if q else (960, 640, .62))
+def b_brain(show=0, inside=0, q=False): return prop("br", lambda p: A.brain(p, show, inside), 960, *((640, 1.05) if q else (550, .85)), p=(960, 690, .82) if q else (960, 660, .8))
+def b_dream(show=0, q=False): return prop("dr", lambda p: A.dream(p, show), 960, *((630, 1.0) if q else (545, .85)), p=(960, 700, .85) if q else (960, 640, .72))
+def b_towers(show=1, q=False): return prop("tw", lambda p: A.towers(p, show), 960, *((700, .8) if q else (610, .66)), p=(960, 770, .65) if q else (960, 680, .7))
+def b_pair(show=0, q=False): return prop("pr", lambda p: A.pair(p, show), 960, *((660, 1.0) if q else (570, .8)), p=(960, 730, .85) if q else (960, 660, .62))
+def b_routine(show=1, q=False): return prop("rt", lambda p: A.routine(p, show), 960, *((640, 1.2) if q else (545, 1.0)), p=(960, 700, 1.0) if q else (960, 640, .72))
+def b_bed(on=1, q=False): return prop("bt", lambda p: A.bedtime(p, on), 960, *((640, 1.15) if q else (545, 1.0)), p=(960, 700, .9) if q else (960, 640, .72))
 def night(): return prop("nt", A4.night, 960, 350, 1.0, p=(960, 350, 1.0))
 
 
@@ -292,7 +292,7 @@ for _sp in SHORTS:
 # thumbnails (thumb.py): the example in the picture, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "gc_ep18": {"place": "paper_gz", "cam": (960, 470, 1300), "actors": [],
-                "props": [(lambda p: A.sleeper(p, 1), 960, 600, .85)],
+                "props": [(lambda p: A.sleeper(p, 1), 900, 500, .78)],
                 "words": [("ZZZ!", 1500, 300, 170, "sun")]},
     "gc_ep18_short1": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
                        "props": [(lambda p: A.grow(p, 1), 960, 520, .75)],
@@ -301,6 +301,6 @@ THUMBS = {
                        "props": [(lambda p: A.dream(p, 1), 960, 540, .85)],
                        "words": [("DREAMS!", 540, 1680, 220, "sun")]},
     "gc_ep18_short3": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
-                       "props": [(lambda p: A.routine(p, 1), 960, 560, .85)],
+                       "props": [(lambda p: A.routine(p, 1), 960, 560, .68)],
                        "words": [("BEDTIME!", 540, 1680, 200, "sun")]},
 }

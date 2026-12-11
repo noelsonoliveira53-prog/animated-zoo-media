@@ -159,13 +159,13 @@ def DIAL(at, d=3.0, to=270, nm="tc"): return [("to", at, f"#{{p}}{nm}-hand", {"r
 OB = C("owlwood", "owl", "all", 1150, 0, 40); OBP = WV("owlwood", ["owl"], floor=.68, top=.46, pad=.3)          # the owl on her branch
 OQ = C("owlwood", "owl", "all", 1450, 0, -70); OQP = (1060, 200, 2000)         # questions: room for the signs on top
 OH = C("owlwood", "owl", "head", 720, 0, 40); OHP = V("owlwood", "owl", "head", 1150, 0, 60)                    # her face
-OWIDE = (960, 640, 1900); OWIDEP = (880, 440, 2300)                 # the owl up on her branch, Hazel below (9:16 set by hand: a WV view reached above the sky's top at y -900, stills P r3)
+OWIDE = (960, 640, 1900); OWIDEP = (880, 520, 2400)                 # the owl up on her branch, Hazel below (9:16 set by hand: a WV view reached above the sky's top at y -900, stills P r3)
 HOOKC = (HOLE[0] - 60, HOLE[1] + 10, 800); HOOKP = (HOLE[0], HOLE[1] + 140, 1300)                               # the tree hole
 BRD = (960, 560, 1700); BRDP = (960, 560, 1600)                                                                  # a picture board, filling the picture
 LIGHT = lambda s=1.0, nm="lc", x=960, y=560, px=960, py=560, ps=.74, hid=False: prop(nm, A.lightcard, x, y, s, hid, p=(px, py, ps))
 SHAPE = lambda s=1.0, nm="es", x=880, y=560, px=920, py=560, ps=.6, hid=False: prop(nm, A.eyeshapes, x, y, s, hid, p=(px, py, ps))
 CLOCK = lambda s=1.0, nm="tc", x=960, y=600, px=960, py=640, ps=.9, hid=False: prop(nm, A.turnclock, x, y, s, hid, p=(px, py, ps))
-DEYES = lambda x=200, y=620, s=1.0: prop("de", A40.darkeyes, x, y, s, p=(x, y, s))
+DEYES = lambda x=200, y=620, s=1.5: prop("de", A40.darkeyes, x, y, s, p=(x, y, s))
 PONDC = (760, 600, 1600); PONDP = (520, 700, 1700)                                                               # the pond: Hazel, and two big eyes up in the far tree
 DIALC = (960, 560, 1500); DIALP = (960, 620, 1400)
 
@@ -249,12 +249,12 @@ SHOTS = [
     S("paper", BRD, "Why? Your eye is round, like a ball. And an owl's eye is long, like a tube!", part=2, tag="board: a ball and a tube",
       pcam=BRDP, cam2=W(BRD, 1.04), pcam2=W(BRDP, 1.04), props=[SHAPE()],
       fx=[PULSE("w:ball.", "#{p}es-ball", 1.08, 2), PULSE("w:tube!", "#{p}es-tube", 1.08, 2)],
-      words=[("w:ball.", "BALL", .26, .72, .8, "sun", (.3, .7), .7), ("w:tube!", "TUBE", .62, .72, .8, "sun", (.7, .7), .7)]),
-    S("paper", W(BRD, .96), "A round ball can roll around. But a long tube stays still, pointing straight ahead.", part=2, tag="board: the ball rolls, the tube points ahead",
-      pcam=BRDP, cam2=W(BRD, 1.02), pcam2=W(BRDP, 1.03), props=[SHAPE()],
+      words=[("w:ball.", "BALL", .26, .78, .8, "sun", (.3, .7), .7), ("w:tube!", "TUBE", .64, .78, .8, "sun", (.7, .7), .7)]),
+    S("paper", (760, 560, 1250), "A round ball can roll around. But a long tube stays still, pointing straight ahead.", part=2, tag="board: the ball rolls, the tube points ahead",
+      pcam=(700, 560, 1250), cam2=(1160, 560, 1250), pcam2=(1240, 560, 1250), props=[SHAPE()],      # a pan from the ball to the tube (render 1: 13.5 s with no visual change on one board view)
       fx=[SHOW("w:roll", "#{p}es-roll", "an arrow: a ball can roll"), ("to", "w:roll", "#{p}es-ball", {"rotation": 12, "svgOrigin": "-300 40", "duration": .3, "yoyo": True, "repeat": 3}, "the ball eye rolls"),
           SHOW("w:straight", "#{p}es-ahead", "an arrow: straight ahead"), PULSE("w:still,", "#{p}es-tube", 1.05, 1)],
-      words=[("w:ahead.", "STRAIGHT AHEAD!", .62, .2, .7, "sun", (.5, .24), .6)]),
+      words=[("w:ahead.", "STRAIGHT AHEAD!", .92, .26, .7, "sun", (.6, .3), .6)]),
     S("paper", Q20(BRD), "Hmm. Which eye is long, like a tube? Your eye, or the owl's eye?", part=2, q=True, tag="question 2b: which is a tube", pause=3.2,
       pcam=W(BRDP, 1.1), cam2=W(Q20(BRD), 1.04), pcam2=W(BRDP, 1.14), props=[SHAPE(.9, py=720, ps=.52)],
       fx=[PULSE(0.6, "#{p}es-tube", 1.05, 2), ("signs", "w:Your", ["YOURS", "OWL'S"], 1, "wait:2.0")]),
@@ -346,10 +346,10 @@ SHOTS = [
     S("paper_pink", DIALC, "Very far! Round, and round, this far!", part=4, tag="quiz 3: very far", pcam=DIALP, cam2=W(DIALC, .96), props=[CLOCK()],
       fx=[*DIAL("w:Very", 2.4)], words=[("w:far!:2", "VERY FAR!", .78, .3, .9, "sun", (.5, .2), .8)]),
     # ---------------------------------------------------------------- RECAP + GOODBYE + LIKE AND SUBSCRIBE
-    S("paper", (960, 600, 2000), "Big eyes catch the light, owl eyes stay still, and owls turn their heads far. Now you know why!", part=4, tag="recap",
+    S("paper", (960, 600, 1900), "Big eyes catch the light, owl eyes stay still, and owls turn their heads far. Now you know why!", part=4, tag="recap",
       pcam=(960, 640, 2600), cam2=(960, 600, 1800),
-      props=[LIGHT(.42, nm="r1", x=420, y=600, px=960, py=180, ps=.34), SHAPE(.36, nm="r2", x=1000, y=600, px=960, py=640, ps=.34),
-             CLOCK(.6, nm="r3", x=1540, y=600, px=960, py=1120, ps=.6)],
+      props=[LIGHT(.55, nm="r1", x=400, y=620, px=960, py=180, ps=.34), SHAPE(.45, nm="r2", x=1010, y=620, px=960, py=640, ps=.34),
+             CLOCK(.8, nm="r3", x=1580, y=620, px=960, py=1120, ps=.6)],
       fx=[PULSE("w:Big", "#{p}r1", 1.08, 2), PULSE("w:still,", "#{p}r2", 1.08, 2), PULSE("w:far.", "#{p}r3", 1.08, 2)],
       words=[("w:Big", "1", .2, .24, 1.0, "sun", (.18, .2), .9), ("w:still,", "2", .5, .24, 1.0, "sun", (.18, .5), .9), ("w:far.", "3", .8, .24, 1.0, "sun", (.18, .78), .9)]),
     S("owlwood", OWIDE, "Thank you, owl! Good night, Hazel! See you next time, in the night forest!", part=4, tag="goodbye friends", pcam=OWIDEP, cam2=W(OWIDE, 1.04),
@@ -382,8 +382,8 @@ SHORTS = [
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "zc_ep41": {"place": "owlwood", "cam": (1200, 420, 1300), "actors": [], "props": [(A.owlface, 1000, 470, .78)],
-                "words": [("WHO'S THERE?", 1450, 930, 150, "sun", -4)]},
-    "zc_ep41_short1": {"place": "paper_blue", "cam": (960, 560, 1100), "actors": [], "props": [(A.lightcard, 960, 470, .8)], "words": [("MOONLIGHT!", 540, 1640, 190, "sun")]},
-    "zc_ep41_short2": {"place": "owlwood", "cam": (1060, 380, 1200), "actors": [("owl", 1060, 900, 1.6, False, "")], "props": [], "words": [("STAY STILL!", 540, 1640, 180, "sun")]},
-    "zc_ep41_short3": {"place": "paper_pink", "cam": (960, 600, 1100), "actors": [], "props": [(A.turnclock, 960, 520, 1.3)], "words": [("LOOK BEHIND!", 540, 1640, 160, "sun")]},
+                "words": [("WHO'S THERE?", 1330, 940, 135, "sun", -4)]},
+    "zc_ep41_short1": {"place": "paper_blue", "cam": (960, 560, 1400), "actors": [], "props": [(A.lightcard, 960, 470, .62)], "words": [("MOONLIGHT!", 540, 1640, 150, "sun")]},
+    "zc_ep41_short2": {"place": "owlwood", "cam": (1060, 380, 1200), "actors": [("owl", 1060, 760, 1.25, False, "")], "props": [], "words": [("STAY STILL!", 540, 1730, 170, "sun")]},
+    "zc_ep41_short3": {"place": "paper_pink", "cam": (960, 600, 1100), "actors": [], "props": [(A.turnclock, 960, 560, 1.0)], "words": [("LOOK BEHIND!", 540, 1640, 135, "sun")]},
 }

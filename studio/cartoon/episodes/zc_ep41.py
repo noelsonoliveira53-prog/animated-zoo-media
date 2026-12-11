@@ -251,7 +251,7 @@ SHOTS = [
       fx=[PULSE("w:ball.", "#{p}es-ball", 1.08, 2), PULSE("w:tube!", "#{p}es-tube", 1.08, 2)],
       words=[("w:ball.", "BALL", .26, .78, .8, "sun", (.3, .7), .7), ("w:tube!", "TUBE", .64, .78, .8, "sun", (.7, .7), .7)]),
     S("paper", (760, 560, 1250), "A round ball can roll around. But a long tube stays still, pointing straight ahead.", part=2, tag="board: the ball rolls, the tube points ahead",
-      pcam=(700, 560, 1250), cam2=(1160, 560, 1250), pcam2=(1240, 560, 1250), props=[SHAPE()],      # a pan from the ball to the tube (render 1: 13.5 s with no visual change on one board view)
+      pcam=(780, 560, 520), cam2=(1160, 560, 1250), pcam2=(1170, 570, 800), props=[SHAPE()],      # a pan from the ball to the tube (render 1: 13.5 s with no visual change on one board view; Short 2 renders 1-2: 8.2 s: the pale board reads as no change to pace_check, so 9:16 starts very close on the ball's blue iris and pulls back to the tube)
       fx=[SHOW("w:roll", "#{p}es-roll", "an arrow: a ball can roll"), ("to", "w:roll", "#{p}es-ball", {"rotation": 12, "svgOrigin": "-300 40", "duration": .3, "yoyo": True, "repeat": 3}, "the ball eye rolls"),
           SHOW("w:straight", "#{p}es-ahead", "an arrow: straight ahead"), PULSE("w:still,", "#{p}es-tube", 1.05, 1)],
       words=[("w:ahead.", "STRAIGHT AHEAD!", .92, .26, .7, "sun", (.6, .3), .6)]),
@@ -289,7 +289,7 @@ SHOTS = [
       fx=[*DIAL("w:round,:1", 3.2), PULSE("w:far!", "#{p}tc-hand", 1.15, 2)],
       words=[("w:far!", "THIS FAR!", .78, .3, .9, "sun", (.5, .2), .8)]),
     S("paper_pink", Q20(DIALC), "Hmm. Can an owl turn her head all the way round? Yes, or no?", part=3, q=True, tag="question 3a: all the way?", pause=3.2,
-      pcam=W(DIALP, 1.12), cam2=W(Q20(DIALC), 1.04), pcam2=W(DIALP, 1.16), props=[CLOCK(.85, py=760, ps=.72)],
+      pcam=W(DIALP, .9), cam2=W(Q20(DIALC), 1.04), pcam2=W(DIALP, 1.3), props=[CLOCK(.85, py=760, ps=.72)],      # 9:16: a closer start and a long pull-out (Short 3 render 1: 8.5 s with no visual change)
       fx=[("fromto", 0.02, "#{p}tc-hand", {"rotation": 270, "svgOrigin": "0 0"}, {"rotation": 270, "svgOrigin": "0 0", "duration": .05}, ""), ("fromto", 0.02, "#{p}tc-head", {"rotation": -270, "svgOrigin": "0 -230"}, {"rotation": -270, "svgOrigin": "0 -230", "duration": .05}, ""), PULSE(0.6, "#{p}tc-hand", 1.15, 2),
           ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0")]),
     S("paper_pink", DIALC, "No! Not all the way round. Very far, but not all the way.", part=3, tag="not all the way round", pcam=DIALP, cam2=W(DIALC, .96), pcam2=W(DIALP, .97),
@@ -322,7 +322,7 @@ SHOTS = [
     S("owlwood", W(OB, .96), "Let's count the owl's turns. One, two, three!", part=3, q=True, tag="count the turns", pcam=OBP, cam2=W(OB, .9), pcam2=W(OBP, .92), hide=NOHZ,
       fx=[*HEADTURN("w:One,", hold=.3, deg=-14), *HEADTURN("w:two,", hold=.3, deg=14), *HEADTURN("w:three!", hold=.3, deg=-14)],
       words=[("w:One,", "1", .7, .3, .8, "sun", (.3, .26), .7), ("w:two,", "2", .8, .3, .8, "sun", (.5, .26), .7), ("w:three!", "3", .9, .3, .8, "sun", (.7, .26), .7)]),
-    S("owlwood", OB, "Say it with me. Owls turn their heads far!", part=3, q=True, tag="say it: owls turn their heads far", pcam=OBP, cam2=W(OB, .94), pcam2=W(OBP, .95), hide=NOHZ,
+    S("owlwood", OB, "Say it with me. Owls turn their heads far!", part=3, q=True, tag="say it: owls turn their heads far", pcam=OHP, cam2=W(OB, .94), pcam2=W(OHP, .94), hide=NOHZ,      # 9:16 on her face: the count before it has the same body view (Short 3 render 1: 8.2 s)
       fx=[TILTH("w:turn", -12), BLINK("w:far!")],
       words=[("w:Say", "SAY IT!", .78, .3, 1.0, "sun", (.5, .3), .9)]),
     S("owlwood", Q20(OQ), "Quick check! Does an owl turn her head a little bit, or very far?", part=3, q=True, tag="question 3c", pause=3.2,

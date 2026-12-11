@@ -1,0 +1,7 @@
+  judged: level, silences, tempo, balance, and long loud pure tones only; NOT judged because a voice is speaking: short tones, clashes, clicks (use --episode, or --music-only for a file without speech)
+93.16 s   key heard: {'key': 'C major', 'fit': 0.88}   expected: C   held tones judged: 85   voice-like tones left out: 430
+  beat: {'heard_bpm': np.float64(104.7), 'expected_bpm': 96.0, 'attacks_on_the_half_beat_grid': 0.36, 'by_chance': 0.29, 'heard_against_expected': np.float64(1.091)}
+  clicks at: []  silences: []
+  level: {'lufs': -15.3, 'range_lu': 2.6, 'true_peak_db': -1.4, 'clipped_samples': 0, 'quietest_second_db': np.float64(-20.8), 'loudest_second_db': np.float64(-12.5)}
+  balance: {'share_a_phone_speaker_plays_above_300hz': 0.52, 'share_below_120hz': 0.01, 'share_above_4khz': 0.06}
+  picture: /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep41/zc_ep41_short3_listen.png

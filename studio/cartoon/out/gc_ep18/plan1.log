@@ -1,0 +1,48 @@
+song 2.5s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_04c9c04426ee
+song 2.5s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_49397f960022
+song 5.0s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_6c8534c95688
+{
+ "length": 338.3,
+ "shots": 60,
+ "visual_changes": 338,
+ "mean_gap": 1.0,
+ "longest_gap": 5.08,
+ "longest_gap_at": 271.7,
+ "over_6s": [],
+ "places": [
+  "glab",
+  "gz_intro",
+  "gz_logo",
+  "gmeadow",
+  "gpark",
+  "gbench",
+  "gtrack",
+  "gwindow"
+ ],
+ "picture_boards": [
+  "paper_gz"
+ ],
+ "questions": 19,
+ "longest_without_question": 48.4,
+ "first_words_at": 0.42,
+ "shot_mean": 5.64,
+ "main_intro": {
+  "at": [
+   18.4,
+   322.8
+  ],
+  "seconds": 29.9
+ },
+ "fails": [],
+ "words_placed": "659/659",
+ "sync": {
+  "pauses_checked": 55,
+  "onset_err_mean_ms": 35.1,
+  "onset_err_max_ms": 400.0,
+  "suspect_words": [],
+  "cuts": 59,
+  "cuts_on_the_half_beat": 59,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

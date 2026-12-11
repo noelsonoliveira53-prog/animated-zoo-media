@@ -1,0 +1,1782 @@
+{
+ "id": "gc_ep18_short3",
+ "total": 92.24083333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875
+ ],
+ "plan": {
+  "length": 92.2,
+  "shots": 15,
+  "visual_changes": 74,
+  "mean_gap": 1.25,
+  "longest_gap": 5.08,
+  "longest_gap_at": 84.6,
+  "over_6s": [],
+  "places": [
+   "gtrack",
+   "gbench",
+   "gwindow",
+   "glab"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 6,
+  "longest_without_question": 19.4,
+  "first_words_at": 0.42,
+  "shot_mean": 6.15,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "195/195",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 70.0,
+   "onset_err_max_ms": 400.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: good sleep"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the picture board (blueprint) kids need more"
+  ],
+  [
+   3.77,
+   "action",
+   "a part lights up"
+  ],
+  [
+   5.28,
+   "action",
+   "a part lights up"
+  ],
+  [
+   6.85,
+   "action",
+   "a ring around the child's tall tower"
+  ],
+  [
+   6.85,
+   "word",
+   "LOTS!"
+  ],
+  [
+   9.06,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   9.56,
+   "action",
+   "a part lights up"
+  ],
+  [
+   10.73,
+   "sign",
+   "YOU"
+  ],
+  [
+   11.08,
+   "sign",
+   "GROWN-UP"
+  ],
+  [
+   12.65,
+   "thinking dot",
+   "1"
+  ],
+  [
+   13.33,
+   "thinking dot",
+   "2"
+  ],
+  [
+   14.0,
+   "thinking dot",
+   "3"
+  ],
+  [
+   14.49,
+   "answer",
+   "YOU"
+  ],
+  [
+   15.62,
+   "new place",
+   "the bike path in the park you answer"
+  ],
+  [
+   15.91,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   15.91,
+   "word",
+   "YOU!"
+  ],
+  [
+   17.73,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   19.69,
+   "new place",
+   "the picture board (blueprint) cranky"
+  ],
+  [
+   21.87,
+   "action",
+   "a little grey cloud over the tired child"
+  ],
+  [
+   21.87,
+   "action",
+   "a ring around the tired child"
+  ],
+  [
+   21.87,
+   "word",
+   "TIRED..."
+  ],
+  [
+   25.31,
+   "new shot",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   27.64,
+   "sign",
+   "READY"
+  ],
+  [
+   27.99,
+   "sign",
+   "CRANKY"
+  ],
+  [
+   29.83,
+   "thinking dot",
+   "1"
+  ],
+  [
+   30.5,
+   "thinking dot",
+   "2"
+  ],
+  [
+   31.18,
+   "thinking dot",
+   "3"
+  ],
+  [
+   31.66,
+   "answer",
+   "READY"
+  ],
+  [
+   32.81,
+   "new shot",
+   "the picture board (blueprint) ready answer"
+  ],
+  [
+   33.09,
+   "action",
+   "a ring around the rested child"
+  ],
+  [
+   33.09,
+   "action",
+   "sparkles by the rested child"
+  ],
+  [
+   36.09,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   36.88,
+   "new shot",
+   "the picture board (blueprint) routine"
+  ],
+  [
+   38.0,
+   "word",
+   "BEDTIME!"
+  ],
+  [
+   40.34,
+   "action",
+   "the toothbrush card"
+  ],
+  [
+   41.85,
+   "action",
+   "the book card"
+  ],
+  [
+   43.82,
+   "action",
+   "the music card"
+  ],
+  [
+   44.69,
+   "new shot",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   45.19,
+   "action",
+   "a part lights up"
+  ],
+  [
+   47.6,
+   "sign",
+   "TEETH"
+  ],
+  [
+   47.95,
+   "sign",
+   "ROCK"
+  ],
+  [
+   49.96,
+   "thinking dot",
+   "1"
+  ],
+  [
+   50.63,
+   "thinking dot",
+   "2"
+  ],
+  [
+   51.3,
+   "thinking dot",
+   "3"
+  ],
+  [
+   51.79,
+   "answer",
+   "TEETH"
+  ],
+  [
+   53.12,
+   "new place",
+   "Gizmo's work bench teeth answer"
+  ],
+  [
+   53.42,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   53.42,
+   "word",
+   "STORY!"
+  ],
+  [
+   54.36,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   56.25,
+   "new place",
+   "the picture board (blueprint) screens off"
+  ],
+  [
+   57.15,
+   "action",
+   "a ring around the bedtime clock"
+  ],
+  [
+   59.43,
+   "action",
+   "the tablet's screen goes dark"
+  ],
+  [
+   59.43,
+   "word",
+   "OFF!"
+  ],
+  [
+   62.5,
+   "new shot",
+   "the picture board (blueprint) question 10"
+  ],
+  [
+   63.0,
+   "action",
+   "a part lights up"
+  ],
+  [
+   64.8,
+   "sign",
+   "SCREENS"
+  ],
+  [
+   65.15,
+   "sign",
+   "MOON"
+  ],
+  [
+   66.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   67.53,
+   "thinking dot",
+   "2"
+  ],
+  [
+   68.21,
+   "thinking dot",
+   "3"
+  ],
+  [
+   68.69,
+   "answer",
+   "SCREENS"
+  ],
+  [
+   70.0,
+   "new place",
+   "the sunny lab window night window"
+  ],
+  [
+   71.72,
+   "word",
+   "SLEEP TIGHT!"
+  ],
+  [
+   73.44,
+   "action",
+   "a part lights up"
+  ],
+  [
+   74.38,
+   "new place",
+   "Gizmo's lab rest copy"
+  ],
+  [
+   76.8,
+   "action",
+   "Gizmo rests his hands together"
+  ],
+  [
+   78.98,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   78.98,
+   "word",
+   "SHH!"
+  ],
+  [
+   83.12,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   84.58,
+   "action",
+   "a slow, soft breath"
+  ],
+  [
+   89.66,
+   "action",
+   "a part lights up"
+  ],
+  [
+   89.66,
+   "word",
+   "THAT'S WHY!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How can you get a good sleep? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.8077083333333333,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.27
+    ],
+    [
+     "can",
+     0.27,
+     0.42
+    ],
+    [
+     "you",
+     0.42,
+     0.51
+    ],
+    [
+     "get",
+     0.51,
+     0.68
+    ],
+    [
+     "a",
+     0.68,
+     0.72
+    ],
+    [
+     "good",
+     0.72,
+     0.95
+    ],
+    [
+     "sleep?",
+     0.95,
+     1.54
+    ],
+    [
+     "Let's",
+     1.81,
+     2.07
+    ],
+    [
+     "find",
+     2.07,
+     2.43
+    ],
+    [
+     "out!",
+     2.43,
+     2.808
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: good sleep",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Kids need more sleep than grown-ups. You need lots of sleep, every night!",
+   "t0": 3.4375,
+   "t1": 9.0625,
+   "v0": 3.767708333333333,
+   "dur": 4.898291666666666,
+   "words": [
+    [
+     "Kids",
+     0.0,
+     0.36
+    ],
+    [
+     "need",
+     0.36,
+     0.6
+    ],
+    [
+     "more",
+     0.6,
+     0.86
+    ],
+    [
+     "sleep",
+     0.86,
+     1.31
+    ],
+    [
+     "than",
+     1.31,
+     1.51
+    ],
+    [
+     "grown-ups.",
+     1.51,
+     2.27
+    ],
+    [
+     "You",
+     2.71,
+     2.82
+    ],
+    [
+     "need",
+     2.82,
+     3.08
+    ],
+    [
+     "lots",
+     3.08,
+     3.48
+    ],
+    [
+     "of",
+     3.48,
+     3.58
+    ],
+    [
+     "sleep,",
+     3.58,
+     4.08
+    ],
+    [
+     "every",
+     4.08,
+     4.43
+    ],
+    [
+     "night!",
+     4.43,
+     4.898
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "kids need more",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Who needs more sleep? You, or a grown-up?",
+   "t0": 9.0625,
+   "t1": 15.625,
+   "v0": 9.206,
+   "dur": 2.96025,
+   "words": [
+    [
+     "Who",
+     0.0,
+     0.14
+    ],
+    [
+     "needs",
+     0.14,
+     0.43
+    ],
+    [
+     "more",
+     0.43,
+     0.66
+    ],
+    [
+     "sleep?",
+     0.66,
+     1.25
+    ],
+    [
+     "You,",
+     1.52,
+     1.93
+    ],
+    [
+     "or",
+     1.93,
+     2.17
+    ],
+    [
+     "a",
+     2.17,
+     2.21
+    ],
+    [
+     "grown-up?",
+     2.21,
+     2.96
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "You do! Growing kids need lots and lots of sleep.",
+   "t0": 15.625,
+   "t1": 19.6875,
+   "v0": 15.906249999999998,
+   "dur": 3.4890416666666666,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.2
+    ],
+    [
+     "do!",
+     0.2,
+     0.76
+    ],
+    [
+     "Growing",
+     0.76,
+     1.18
+    ],
+    [
+     "kids",
+     1.18,
+     1.56
+    ],
+    [
+     "need",
+     1.56,
+     1.82
+    ],
+    [
+     "lots",
+     1.82,
+     2.33
+    ],
+    [
+     "and",
+     2.33,
+     2.45
+    ],
+    [
+     "lots",
+     2.45,
+     2.82
+    ],
+    [
+     "of",
+     2.82,
+     2.91
+    ],
+    [
+     "sleep.",
+     2.91,
+     3.489
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Without enough sleep, you can feel cranky. And it is hard to pay attention.",
+   "t0": 19.6875,
+   "t1": 25.3125,
+   "v0": 19.935291666666668,
+   "dur": 5.059541666666667,
+   "words": [
+    [
+     "Without",
+     0.0,
+     0.34
+    ],
+    [
+     "enough",
+     0.34,
+     0.6
+    ],
+    [
+     "sleep,",
+     0.6,
+     1.26
+    ],
+    [
+     "you",
+     1.26,
+     1.4
+    ],
+    [
+     "can",
+     1.4,
+     1.57
+    ],
+    [
+     "feel",
+     1.57,
+     1.93
+    ],
+    [
+     "cranky.",
+     1.93,
+     2.64
+    ],
+    [
+     "And",
+     3.11,
+     3.23
+    ],
+    [
+     "it",
+     3.23,
+     3.34
+    ],
+    [
+     "is",
+     3.34,
+     3.48
+    ],
+    [
+     "hard",
+     3.48,
+     3.95
+    ],
+    [
+     "to",
+     3.95,
+     4.04
+    ],
+    [
+     "pay",
+     4.04,
+     4.37
+    ],
+    [
+     "attention.",
+     4.37,
+     5.06
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "cranky",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "After a good sleep, do you feel ready to play, or cranky?",
+   "t0": 25.3125,
+   "t1": 32.8125,
+   "v0": 25.53483333333334,
+   "dur": 3.8088333333333333,
+   "words": [
+    [
+     "After",
+     0.0,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.43
+    ],
+    [
+     "good",
+     0.43,
+     0.67
+    ],
+    [
+     "sleep,",
+     0.67,
+     1.25
+    ],
+    [
+     "do",
+     1.59,
+     1.68
+    ],
+    [
+     "you",
+     1.68,
+     1.8
+    ],
+    [
+     "feel",
+     1.8,
+     2.11
+    ],
+    [
+     "ready",
+     2.11,
+     2.38
+    ],
+    [
+     "to",
+     2.38,
+     2.48
+    ],
+    [
+     "play,",
+     2.48,
+     2.93
+    ],
+    [
+     "or",
+     2.93,
+     3.09
+    ],
+    [
+     "cranky?",
+     3.09,
+     3.809
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Ready to play! A good sleep helps you feel your best.",
+   "t0": 32.8125,
+   "t1": 36.875,
+   "v0": 33.08366666666667,
+   "dur": 3.591375,
+   "words": [
+    [
+     "Ready",
+     0.01,
+     0.34
+    ],
+    [
+     "to",
+     0.34,
+     0.44
+    ],
+    [
+     "play!",
+     0.44,
+     1.01
+    ],
+    [
+     "A",
+     1.37,
+     1.47
+    ],
+    [
+     "good",
+     1.47,
+     1.73
+    ],
+    [
+     "sleep",
+     1.73,
+     2.15
+    ],
+    [
+     "helps",
+     2.15,
+     2.45
+    ],
+    [
+     "you",
+     2.45,
+     2.56
+    ],
+    [
+     "feel",
+     2.56,
+     2.85
+    ],
+    [
+     "your",
+     2.85,
+     3.01
+    ],
+    [
+     "best.",
+     3.01,
+     3.59
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "ready answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A bedtime routine helps. Wash up, brush your teeth, and read a book, or listen to quiet music.",
+   "t0": 36.875,
+   "t1": 44.6875,
+   "v0": 37.21504166666667,
+   "dur": 7.169666666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "bedtime",
+     0.07,
+     0.78
+    ],
+    [
+     "routine",
+     0.78,
+     1.28
+    ],
+    [
+     "helps.",
+     1.28,
+     1.84
+    ],
+    [
+     "Wash",
+     2.35,
+     2.77
+    ],
+    [
+     "up,",
+     2.77,
+     3.12
+    ],
+    [
+     "brush",
+     3.12,
+     3.61
+    ],
+    [
+     "your",
+     3.61,
+     3.74
+    ],
+    [
+     "teeth,",
+     3.74,
+     4.27
+    ],
+    [
+     "and",
+     4.27,
+     4.38
+    ],
+    [
+     "read",
+     4.38,
+     4.58
+    ],
+    [
+     "a",
+     4.58,
+     4.63
+    ],
+    [
+     "book,",
+     4.63,
+     5.24
+    ],
+    [
+     "or",
+     5.24,
+     5.51
+    ],
+    [
+     "listen",
+     5.51,
+     5.99
+    ],
+    [
+     "to",
+     5.99,
+     6.09
+    ],
+    [
+     "quiet",
+     6.09,
+     6.6
+    ],
+    [
+     "music.",
+     6.6,
+     7.17
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "routine",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is good to do before bed? Brush your teeth, or brush a rock?",
+   "t0": 44.6875,
+   "t1": 53.125,
+   "v0": 44.924708333333335,
+   "dur": 4.546791666666667,
+   "words": [
+    [
+     "What",
+     0.03,
+     0.19
+    ],
+    [
+     "is",
+     0.19,
+     0.34
+    ],
+    [
+     "good",
+     0.34,
+     0.56
+    ],
+    [
+     "to",
+     0.56,
+     0.66
+    ],
+    [
+     "do",
+     0.66,
+     0.87
+    ],
+    [
+     "before",
+     0.87,
+     1.24
+    ],
+    [
+     "bed?",
+     1.24,
+     1.73
+    ],
+    [
+     "Brush",
+     2.18,
+     2.56
+    ],
+    [
+     "your",
+     2.56,
+     2.68
+    ],
+    [
+     "teeth,",
+     2.68,
+     3.24
+    ],
+    [
+     "or",
+     3.24,
+     3.46
+    ],
+    [
+     "brush",
+     3.46,
+     3.88
+    ],
+    [
+     "a",
+     3.88,
+     3.93
+    ],
+    [
+     "rock?",
+     3.93,
+     4.547
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Your teeth! Then a story, and into bed.",
+   "t0": 53.125,
+   "t1": 56.25,
+   "v0": 53.2115,
+   "dur": 2.6369166666666666,
+   "words": [
+    [
+     "Your",
+     0.01,
+     0.21
+    ],
+    [
+     "teeth!",
+     0.21,
+     0.81
+    ],
+    [
+     "Then",
+     0.96,
+     1.11
+    ],
+    [
+     "a",
+     1.11,
+     1.15
+    ],
+    [
+     "story,",
+     1.15,
+     1.79
+    ],
+    [
+     "and",
+     1.79,
+     1.91
+    ],
+    [
+     "into",
+     1.91,
+     2.1
+    ],
+    [
+     "bed.",
+     2.1,
+     2.637
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "teeth answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Go to bed at the same time each night. And turn off screens, one hour before bed.",
+   "t0": 56.25,
+   "t1": 62.5,
+   "v0": 56.388416666666664,
+   "dur": 5.82375,
+   "words": [
+    [
+     "Go",
+     0.02,
+     0.21
+    ],
+    [
+     "to",
+     0.21,
+     0.3
+    ],
+    [
+     "bed",
+     0.3,
+     0.6
+    ],
+    [
+     "at",
+     0.6,
+     0.68
+    ],
+    [
+     "the",
+     0.68,
+     0.76
+    ],
+    [
+     "same",
+     0.76,
+     1.13
+    ],
+    [
+     "time",
+     1.13,
+     1.52
+    ],
+    [
+     "each",
+     1.52,
+     1.73
+    ],
+    [
+     "night.",
+     1.73,
+     2.16
+    ],
+    [
+     "And",
+     2.64,
+     2.78
+    ],
+    [
+     "turn",
+     2.78,
+     3.04
+    ],
+    [
+     "off",
+     3.04,
+     3.27
+    ],
+    [
+     "screens,",
+     3.27,
+     4.04
+    ],
+    [
+     "one",
+     4.32,
+     4.57
+    ],
+    [
+     "hour",
+     4.57,
+     4.95
+    ],
+    [
+     "before",
+     4.95,
+     5.34
+    ],
+    [
+     "bed.",
+     5.34,
+     5.82
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "screens off",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What do we turn off before bed? Screens, or the moon?",
+   "t0": 62.5,
+   "t1": 70.0,
+   "v0": 62.75216666666666,
+   "dur": 3.620875,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.23
+    ],
+    [
+     "we",
+     0.23,
+     0.36
+    ],
+    [
+     "turn",
+     0.36,
+     0.63
+    ],
+    [
+     "off",
+     0.63,
+     0.82
+    ],
+    [
+     "before",
+     0.82,
+     1.22
+    ],
+    [
+     "bed?",
+     1.22,
+     1.69
+    ],
+    [
+     "Screens,",
+     2.05,
+     2.77
+    ],
+    [
+     "or",
+     2.77,
+     2.96
+    ],
+    [
+     "the",
+     2.96,
+     3.05
+    ],
+    [
+     "moon?",
+     3.05,
+     3.62
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 10",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Screens off! Now it is calm and quiet. Time to sleep.",
+   "t0": 70.0,
+   "t1": 74.375,
+   "v0": 70.11304166666667,
+   "dur": 3.9238333333333335,
+   "words": [
+    [
+     "Screens",
+     0.01,
+     0.52
+    ],
+    [
+     "off!",
+     0.52,
+     0.92
+    ],
+    [
+     "Now",
+     1.08,
+     1.41
+    ],
+    [
+     "it",
+     1.41,
+     1.48
+    ],
+    [
+     "is",
+     1.48,
+     1.61
+    ],
+    [
+     "calm",
+     1.61,
+     2.05
+    ],
+    [
+     "and",
+     2.05,
+     2.18
+    ],
+    [
+     "quiet.",
+     2.18,
+     2.72
+    ],
+    [
+     "Time",
+     2.88,
+     3.23
+    ],
+    [
+     "to",
+     3.23,
+     3.33
+    ],
+    [
+     "sleep.",
+     3.33,
+     3.92
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "night window",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Let's practice. Close your eyes. Rest your head on your hands. Shh. Good night!",
+   "t0": 74.375,
+   "t1": 83.125,
+   "v0": 74.57687500000002,
+   "dur": 5.966291666666667,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.29
+    ],
+    [
+     "practice.",
+     0.29,
+     0.99
+    ],
+    [
+     "Close",
+     1.12,
+     1.49
+    ],
+    [
+     "your",
+     1.49,
+     1.71
+    ],
+    [
+     "eyes.",
+     1.71,
+     2.22
+    ],
+    [
+     "Rest",
+     2.22,
+     2.51
+    ],
+    [
+     "your",
+     2.51,
+     2.62
+    ],
+    [
+     "head",
+     2.62,
+     2.81
+    ],
+    [
+     "on",
+     2.81,
+     2.94
+    ],
+    [
+     "your",
+     2.94,
+     3.04
+    ],
+    [
+     "hands.",
+     3.04,
+     3.65
+    ],
+    [
+     "Shh.",
+     4.4,
+     4.6
+    ],
+    [
+     "Good",
+     5.25,
+     5.47
+    ],
+    [
+     "night!",
+     5.47,
+     5.966
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "rest copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Sleep gives your body a rest, helps you grow, and helps your brain keep what you learned. That is why we need to sleep!",
+   "t0": 83.125,
+   "t1": 91.84083333333335,
+   "v0": 83.28316666666669,
+   "dur": 8.137666666666666,
+   "words": [
+    [
+     "Sleep",
+     0.01,
+     0.41
+    ],
+    [
+     "gives",
+     0.41,
+     0.68
+    ],
+    [
+     "your",
+     0.68,
+     0.8
+    ],
+    [
+     "body",
+     0.8,
+     1.25
+    ],
+    [
+     "a",
+     1.25,
+     1.3
+    ],
+    [
+     "rest,",
+     1.3,
+     2.02
+    ],
+    [
+     "helps",
+     2.02,
+     2.36
+    ],
+    [
+     "you",
+     2.36,
+     2.5
+    ],
+    [
+     "grow,",
+     2.5,
+     3.07
+    ],
+    [
+     "and",
+     3.37,
+     3.5
+    ],
+    [
+     "helps",
+     3.5,
+     3.84
+    ],
+    [
+     "your",
+     3.84,
+     3.98
+    ],
+    [
+     "brain",
+     3.98,
+     4.53
+    ],
+    [
+     "keep",
+     4.53,
+     4.83
+    ],
+    [
+     "what",
+     4.83,
+     5.01
+    ],
+    [
+     "you",
+     5.01,
+     5.18
+    ],
+    [
+     "learned.",
+     5.18,
+     5.8
+    ],
+    [
+     "That",
+     6.38,
+     6.6
+    ],
+    [
+     "is",
+     6.6,
+     6.74
+    ],
+    [
+     "why",
+     6.74,
+     7.03
+    ],
+    [
+     "we",
+     7.03,
+     7.19
+    ],
+    [
+     "need",
+     7.19,
+     7.42
+    ],
+    [
+     "to",
+     7.42,
+     7.52
+    ],
+    [
+     "sleep!",
+     7.52,
+     8.138
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

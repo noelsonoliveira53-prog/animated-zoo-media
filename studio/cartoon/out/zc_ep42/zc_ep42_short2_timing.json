@@ -1,0 +1,1860 @@
+{
+ "id": "zc_ep42_short2",
+ "total": 94.59829166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.6,
+  "shots": 15,
+  "visual_changes": 95,
+  "mean_gap": 1.0,
+  "longest_gap": 3.64,
+  "longest_gap_at": 82.3,
+  "over_6s": [],
+  "places": [
+   "cactusspot",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 8,
+  "longest_without_question": 20.0,
+  "first_words_at": 0.42,
+  "shot_mean": 6.31,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "189/189",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 23.7,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the tall cactus hook: dark patches?"
+  ],
+  [
+   0.05,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   0.3,
+   "action",
+   "solo blinks"
+  ],
+  [
+   3.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.13,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "the tall cactus secret 2: dark patches"
+  ],
+  [
+   5.05,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   5.4,
+   "action",
+   "solo blinks"
+  ],
+  [
+   8.29,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   10.86,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   10.86,
+   "word",
+   "DARK PATCHES!"
+  ],
+  [
+   12.81,
+   "new shot",
+   "the tall cactus question 2-: dark or pink"
+  ],
+  [
+   12.86,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   13.21,
+   "action",
+   "solo blinks"
+  ],
+  [
+   16.02,
+   "sign",
+   "DARK"
+  ],
+  [
+   16.37,
+   "sign",
+   "PINK"
+  ],
+  [
+   17.77,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.45,
+   "thinking dot",
+   "2"
+  ],
+  [
+   19.12,
+   "thinking dot",
+   "3"
+  ],
+  [
+   19.61,
+   "answer",
+   "DARK"
+  ],
+  [
+   20.94,
+   "new shot",
+   "the tall cactus dark patches round big eyes"
+  ],
+  [
+   20.99,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   21.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.05,
+   "word",
+   "DARK!"
+  ],
+  [
+   23.65,
+   "action",
+   "solo blinks"
+  ],
+  [
+   24.69,
+   "new shot",
+   "the tall cactus the bright sun"
+  ],
+  [
+   24.71,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   24.74,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   27.21,
+   "word",
+   "SO BRIGHT!"
+  ],
+  [
+   28.63,
+   "action",
+   "blink"
+  ],
+  [
+   29.33,
+   "action",
+   "blink"
+  ],
+  [
+   30.53,
+   "action",
+   "solo looks"
+  ],
+  [
+   30.83,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   32.5,
+   "new shot",
+   "the tall cactus question 2a: sun or rain"
+  ],
+  [
+   32.55,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   32.9,
+   "action",
+   "solo blinks"
+  ],
+  [
+   35.25,
+   "sign",
+   "SUN"
+  ],
+  [
+   35.6,
+   "sign",
+   "RAIN"
+  ],
+  [
+   37.36,
+   "thinking dot",
+   "1"
+  ],
+  [
+   38.03,
+   "thinking dot",
+   "2"
+  ],
+  [
+   38.7,
+   "thinking dot",
+   "3"
+  ],
+  [
+   39.19,
+   "answer",
+   "SUN"
+  ],
+  [
+   40.31,
+   "new place",
+   "the picture board (blue) board: the glare"
+  ],
+  [
+   41.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   42.58,
+   "action",
+   "a ring round the dark patch"
+  ],
+  [
+   44.24,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   44.24,
+   "word",
+   "LESS GLARE!"
+  ],
+  [
+   46.65,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   48.44,
+   "new shot",
+   "the picture board (blue) board: like sunglasses"
+  ],
+  [
+   49.19,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   51.07,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   51.07,
+   "word",
+   "SUNGLASSES!"
+  ],
+  [
+   52.5,
+   "new shot",
+   "the picture board (blue) question 2b: sunglasses or hat"
+  ],
+  [
+   53.1,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   55.05,
+   "sign",
+   "GLASSES"
+  ],
+  [
+   55.4,
+   "sign",
+   "HAT"
+  ],
+  [
+   57.23,
+   "thinking dot",
+   "1"
+  ],
+  [
+   57.91,
+   "thinking dot",
+   "2"
+  ],
+  [
+   58.58,
+   "thinking dot",
+   "3"
+  ],
+  [
+   59.07,
+   "answer",
+   "GLASSES"
+  ],
+  [
+   60.31,
+   "new shot",
+   "the picture board (blue) like sunglasses: look far in the sun"
+  ],
+  [
+   60.69,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.69,
+   "word",
+   "LIKE GLASSES!"
+  ],
+  [
+   63.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   65.31,
+   "new place",
+   "the zoo at sunset make sunglasses"
+  ],
+  [
+   65.63,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.84,
+   "word",
+   "SUNGLASSES!"
+  ],
+  [
+   66.87,
+   "action",
+   "milo flaps"
+  ],
+  [
+   68.62,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   71.72,
+   "action",
+   "milo hops"
+  ],
+  [
+   73.44,
+   "new place",
+   "the tall cactus one eye, one patch"
+  ],
+  [
+   73.49,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   75.44,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   76.4,
+   "word",
+   "AROUND THE EYE!"
+  ],
+  [
+   77.17,
+   "action",
+   "solo blinks"
+  ],
+  [
+   78.12,
+   "new shot",
+   "the tall cactus say it: dark patches help in the sun"
+  ],
+  [
+   78.17,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   78.38,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   79.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   81.04,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   81.88,
+   "new shot",
+   "the tall cactus question 2c"
+  ],
+  [
+   81.92,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   82.28,
+   "action",
+   "solo blinks"
+  ],
+  [
+   85.92,
+   "sign",
+   "EYES"
+  ],
+  [
+   86.27,
+   "sign",
+   "FEET"
+  ],
+  [
+   88.07,
+   "thinking dot",
+   "1"
+  ],
+  [
+   88.74,
+   "thinking dot",
+   "2"
+  ],
+  [
+   89.41,
+   "thinking dot",
+   "3"
+  ],
+  [
+   89.9,
+   "answer",
+   "EYES"
+  ],
+  [
+   91.25,
+   "new shot",
+   "the tall cactus super 2"
+  ],
+  [
+   91.27,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   91.3,
+   "action",
+   "solo looks happy"
+  ],
+  [
+   91.95,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   92.66,
+   "action",
+   "sandy hops"
+  ],
+  [
+   92.66,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "cactusspot",
+   "say": "Why does a meerkat have dark patches around its eyes? Look!",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.1265,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.26
+    ],
+    [
+     "does",
+     0.26,
+     0.41
+    ],
+    [
+     "a",
+     0.41,
+     0.44
+    ],
+    [
+     "meerkat",
+     0.44,
+     1.03
+    ],
+    [
+     "have",
+     1.03,
+     1.28
+    ],
+    [
+     "dark",
+     1.28,
+     1.67
+    ],
+    [
+     "patches",
+     1.67,
+     2.26
+    ],
+    [
+     "around",
+     2.26,
+     2.56
+    ],
+    [
+     "its",
+     2.56,
+     2.71
+    ],
+    [
+     "eyes?",
+     2.71,
+     3.24
+    ],
+    [
+     "Look!",
+     3.66,
+     4.127
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: dark patches?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Here is the second secret. Look at the meerkat's eyes. Big eyes, with dark patches all around them!",
+   "t0": 5.0,
+   "t1": 12.8125,
+   "v0": 5.0865,
+   "dur": 7.276541666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.61
+    ],
+    [
+     "second",
+     0.61,
+     1.12
+    ],
+    [
+     "secret.",
+     1.12,
+     1.78
+    ],
+    [
+     "Look",
+     2.2,
+     2.41
+    ],
+    [
+     "at",
+     2.41,
+     2.47
+    ],
+    [
+     "the",
+     2.47,
+     2.54
+    ],
+    [
+     "meerkat's",
+     2.54,
+     3.2
+    ],
+    [
+     "eyes.",
+     3.2,
+     3.81
+    ],
+    [
+     "Big",
+     4.21,
+     4.5
+    ],
+    [
+     "eyes,",
+     4.5,
+     5.14
+    ],
+    [
+     "with",
+     5.14,
+     5.36
+    ],
+    [
+     "dark",
+     5.36,
+     5.77
+    ],
+    [
+     "patches",
+     5.77,
+     6.36
+    ],
+    [
+     "all",
+     6.36,
+     6.68
+    ],
+    [
+     "around",
+     6.68,
+     7.03
+    ],
+    [
+     "them!",
+     7.03,
+     7.277
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2: dark patches",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Hmm. What color are the patches around its eyes? Dark, or pink?",
+   "t0": 12.8125,
+   "t1": 20.9375,
+   "v0": 12.903041666666667,
+   "dur": 4.384166666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.36
+    ],
+    [
+     "What",
+     0.36,
+     0.6
+    ],
+    [
+     "color",
+     0.6,
+     0.98
+    ],
+    [
+     "are",
+     0.98,
+     1.04
+    ],
+    [
+     "the",
+     1.04,
+     1.13
+    ],
+    [
+     "patches",
+     1.13,
+     1.76
+    ],
+    [
+     "around",
+     1.76,
+     2.06
+    ],
+    [
+     "its",
+     2.06,
+     2.21
+    ],
+    [
+     "eyes?",
+     2.21,
+     2.73
+    ],
+    [
+     "Dark,",
+     3.12,
+     3.65
+    ],
+    [
+     "or",
+     3.65,
+     3.85
+    ],
+    [
+     "pink?",
+     3.85,
+     4.38
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2-: dark or pink",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Dark! Dark patches, all around its big eyes.",
+   "t0": 20.9375,
+   "t1": 24.6875,
+   "v0": 21.027208333333334,
+   "dur": 3.441375,
+   "words": [
+    [
+     "Dark!",
+     0.02,
+     0.69
+    ],
+    [
+     "Dark",
+     0.69,
+     1.0
+    ],
+    [
+     "patches,",
+     1.0,
+     1.72
+    ],
+    [
+     "all",
+     1.95,
+     2.22
+    ],
+    [
+     "around",
+     2.22,
+     2.49
+    ],
+    [
+     "its",
+     2.49,
+     2.62
+    ],
+    [
+     "big",
+     2.62,
+     2.83
+    ],
+    [
+     "eyes.",
+     2.83,
+     3.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "dark patches round big eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "The desert sun is very, very bright! Sandy blinks. But the meerkat looks right out at the sand.",
+   "t0": 24.6875,
+   "t1": 32.5,
+   "v0": 25.008583333333338,
+   "dur": 7.075583333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "desert",
+     0.11,
+     0.62
+    ],
+    [
+     "sun",
+     0.62,
+     0.99
+    ],
+    [
+     "is",
+     0.99,
+     1.25
+    ],
+    [
+     "very,",
+     1.25,
+     1.76
+    ],
+    [
+     "very",
+     1.76,
+     2.2
+    ],
+    [
+     "bright!",
+     2.2,
+     2.74
+    ],
+    [
+     "Sandy",
+     3.09,
+     3.62
+    ],
+    [
+     "blinks.",
+     3.62,
+     4.26
+    ],
+    [
+     "But",
+     4.68,
+     4.81
+    ],
+    [
+     "the",
+     4.81,
+     4.88
+    ],
+    [
+     "meerkat",
+     4.88,
+     5.52
+    ],
+    [
+     "looks",
+     5.52,
+     5.82
+    ],
+    [
+     "right",
+     5.82,
+     6.16
+    ],
+    [
+     "out",
+     6.16,
+     6.37
+    ],
+    [
+     "at",
+     6.37,
+     6.45
+    ],
+    [
+     "the",
+     6.45,
+     6.52
+    ],
+    [
+     "sand.",
+     6.52,
+     7.07
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the bright sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Hmm. Do the dark patches help in the bright sun, or in the rain?",
+   "t0": 32.5,
+   "t1": 40.3125,
+   "v0": 32.62416666666667,
+   "dur": 4.244375,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Do",
+     0.67,
+     0.81
+    ],
+    [
+     "the",
+     0.81,
+     0.9
+    ],
+    [
+     "dark",
+     0.9,
+     1.31
+    ],
+    [
+     "patches",
+     1.31,
+     1.85
+    ],
+    [
+     "help",
+     1.85,
+     2.14
+    ],
+    [
+     "in",
+     2.14,
+     2.24
+    ],
+    [
+     "the",
+     2.24,
+     2.32
+    ],
+    [
+     "bright",
+     2.32,
+     2.63
+    ],
+    [
+     "sun,",
+     2.63,
+     3.09
+    ],
+    [
+     "or",
+     3.33,
+     3.52
+    ],
+    [
+     "in",
+     3.52,
+     3.62
+    ],
+    [
+     "the",
+     3.62,
+     3.7
+    ],
+    [
+     "rain?",
+     3.7,
+     4.24
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a: sun or rain",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "In the bright sun! The dark patches cut down the sun's glare. That is the bright light, shining in the eyes.",
+   "t0": 40.3125,
+   "t1": 48.4375,
+   "v0": 40.60854166666667,
+   "dur": 7.510791666666667,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.24
+    ],
+    [
+     "bright",
+     0.24,
+     0.6
+    ],
+    [
+     "sun!",
+     0.6,
+     1.08
+    ],
+    [
+     "The",
+     1.49,
+     1.57
+    ],
+    [
+     "dark",
+     1.57,
+     1.97
+    ],
+    [
+     "patches",
+     1.97,
+     2.55
+    ],
+    [
+     "cut",
+     2.55,
+     2.83
+    ],
+    [
+     "down",
+     2.83,
+     3.11
+    ],
+    [
+     "the",
+     3.11,
+     3.17
+    ],
+    [
+     "sun's",
+     3.17,
+     3.63
+    ],
+    [
+     "glare.",
+     3.63,
+     4.19
+    ],
+    [
+     "That",
+     4.66,
+     4.89
+    ],
+    [
+     "is",
+     4.89,
+     5.05
+    ],
+    [
+     "the",
+     5.05,
+     5.13
+    ],
+    [
+     "bright",
+     5.13,
+     5.5
+    ],
+    [
+     "light,",
+     5.5,
+     6.04
+    ],
+    [
+     "shining",
+     6.04,
+     6.65
+    ],
+    [
+     "in",
+     6.65,
+     6.76
+    ],
+    [
+     "the",
+     6.76,
+     6.91
+    ],
+    [
+     "eyes.",
+     6.91,
+     7.51
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the glare",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "The dark patches work a little bit like sunglasses!",
+   "t0": 48.4375,
+   "t1": 52.5,
+   "v0": 48.659333333333336,
+   "dur": 3.4113333333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "dark",
+     0.12,
+     0.53
+    ],
+    [
+     "patches",
+     0.53,
+     1.25
+    ],
+    [
+     "work",
+     1.45,
+     1.68
+    ],
+    [
+     "a",
+     1.68,
+     1.72
+    ],
+    [
+     "little",
+     1.72,
+     1.94
+    ],
+    [
+     "bit",
+     1.94,
+     2.17
+    ],
+    [
+     "like",
+     2.17,
+     2.41
+    ],
+    [
+     "sunglasses!",
+     2.41,
+     3.41
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: like sunglasses",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. What are the dark patches like? Sunglasses, or a hat?",
+   "t0": 52.5,
+   "t1": 60.3125,
+   "v0": 52.61066666666667,
+   "dur": 4.134791666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.36
+    ],
+    [
+     "What",
+     0.36,
+     0.57
+    ],
+    [
+     "are",
+     0.57,
+     0.63
+    ],
+    [
+     "the",
+     0.63,
+     0.73
+    ],
+    [
+     "dark",
+     0.73,
+     1.11
+    ],
+    [
+     "patches",
+     1.11,
+     1.69
+    ],
+    [
+     "like?",
+     1.69,
+     2.04
+    ],
+    [
+     "Sunglasses,",
+     2.44,
+     3.36
+    ],
+    [
+     "or",
+     3.36,
+     3.56
+    ],
+    [
+     "a",
+     3.56,
+     3.59
+    ],
+    [
+     "hat?",
+     3.59,
+     4.13
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b: sunglasses or hat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Like sunglasses! So the meerkat can look far, even in the bright sun.",
+   "t0": 60.3125,
+   "t1": 65.3125,
+   "v0": 60.485458333333334,
+   "dur": 4.5997916666666665,
+   "words": [
+    [
+     "Like",
+     0.01,
+     0.2
+    ],
+    [
+     "sunglasses!",
+     0.2,
+     1.17
+    ],
+    [
+     "So",
+     1.53,
+     1.68
+    ],
+    [
+     "the",
+     1.68,
+     1.76
+    ],
+    [
+     "meerkat",
+     1.76,
+     2.29
+    ],
+    [
+     "can",
+     2.29,
+     2.46
+    ],
+    [
+     "look",
+     2.46,
+     2.64
+    ],
+    [
+     "far,",
+     2.64,
+     3.17
+    ],
+    [
+     "even",
+     3.32,
+     3.61
+    ],
+    [
+     "in",
+     3.61,
+     3.71
+    ],
+    [
+     "the",
+     3.71,
+     3.78
+    ],
+    [
+     "bright",
+     3.78,
+     4.12
+    ],
+    [
+     "sun.",
+     4.12,
+     4.6
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "like sunglasses: look far in the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Make sunglasses with your hands, like this! Now look far, far away!",
+   "t0": 65.3125,
+   "t1": 73.4375,
+   "v0": 65.62525000000001,
+   "dur": 4.578041666666667,
+   "words": [
+    [
+     "Make",
+     0.0,
+     0.21
+    ],
+    [
+     "sunglasses",
+     0.21,
+     1.01
+    ],
+    [
+     "with",
+     1.01,
+     1.14
+    ],
+    [
+     "your",
+     1.14,
+     1.24
+    ],
+    [
+     "hands,",
+     1.24,
+     1.71
+    ],
+    [
+     "like",
+     1.71,
+     1.92
+    ],
+    [
+     "this!",
+     1.92,
+     2.32
+    ],
+    [
+     "Now",
+     2.77,
+     2.99
+    ],
+    [
+     "look",
+     2.99,
+     3.24
+    ],
+    [
+     "far,",
+     3.24,
+     3.7
+    ],
+    [
+     "far",
+     3.7,
+     4.09
+    ],
+    [
+     "away!",
+     4.09,
+     4.578
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "make sunglasses",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Look closely. One big eye, and a dark patch, all around it.",
+   "t0": 73.4375,
+   "t1": 78.125,
+   "v0": 73.54329166666668,
+   "dur": 4.287541666666667,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.27
+    ],
+    [
+     "closely.",
+     0.27,
+     0.99
+    ],
+    [
+     "One",
+     1.43,
+     1.68
+    ],
+    [
+     "big",
+     1.68,
+     1.9
+    ],
+    [
+     "eye,",
+     1.9,
+     2.3
+    ],
+    [
+     "and",
+     2.3,
+     2.43
+    ],
+    [
+     "a",
+     2.43,
+     2.48
+    ],
+    [
+     "dark",
+     2.48,
+     2.86
+    ],
+    [
+     "patch,",
+     2.86,
+     3.33
+    ],
+    [
+     "all",
+     3.33,
+     3.63
+    ],
+    [
+     "around",
+     3.63,
+     4.01
+    ],
+    [
+     "it.",
+     4.01,
+     4.27
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "one eye, one patch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Say it with me. Dark patches help in the sun!",
+   "t0": 78.125,
+   "t1": 81.875,
+   "v0": 78.37083333333335,
+   "dur": 3.2158333333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "Dark",
+     1.25,
+     1.63
+    ],
+    [
+     "patches",
+     1.63,
+     2.19
+    ],
+    [
+     "help",
+     2.19,
+     2.48
+    ],
+    [
+     "in",
+     2.48,
+     2.6
+    ],
+    [
+     "the",
+     2.6,
+     2.67
+    ],
+    [
+     "sun!",
+     2.67,
+     3.216
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: dark patches help in the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Quick check! Where are the meerkat's dark patches? Around its eyes, or on its feet?",
+   "t0": 81.875,
+   "t1": 91.25,
+   "v0": 82.1266666666667,
+   "dur": 5.453083333333334,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.67
+    ],
+    [
+     "Where",
+     0.67,
+     0.94
+    ],
+    [
+     "are",
+     0.94,
+     0.98
+    ],
+    [
+     "the",
+     0.98,
+     1.08
+    ],
+    [
+     "meerkat's",
+     1.08,
+     1.7
+    ],
+    [
+     "dark",
+     1.7,
+     1.98
+    ],
+    [
+     "patches?",
+     1.98,
+     2.74
+    ],
+    [
+     "Around",
+     3.24,
+     3.6
+    ],
+    [
+     "its",
+     3.6,
+     3.79
+    ],
+    [
+     "eyes,",
+     3.79,
+     4.39
+    ],
+    [
+     "or",
+     4.39,
+     4.6
+    ],
+    [
+     "on",
+     4.6,
+     4.81
+    ],
+    [
+     "its",
+     4.81,
+     5.01
+    ],
+    [
+     "feet?",
+     5.01,
+     5.45
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Around its eyes! Super, friends!",
+   "t0": 91.25,
+   "t1": 94.1982916666667,
+   "v0": 91.31975000000004,
+   "dur": 2.4585416666666666,
+   "words": [
+    [
+     "Around",
+     0.08,
+     0.44
+    ],
+    [
+     "its",
+     0.44,
+     0.63
+    ],
+    [
+     "eyes!",
+     0.63,
+     1.14
+    ],
+    [
+     "Super,",
+     1.34,
+     1.81
+    ],
+    [
+     "friends!",
+     1.81,
+     2.459
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

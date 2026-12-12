@@ -1,0 +1,1942 @@
+{
+ "id": "zc_ep42_short1",
+ "total": 89.40425000000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.4,
+  "shots": 14,
+  "visual_changes": 109,
+  "mean_gap": 0.82,
+  "longest_gap": 3.31,
+  "longest_gap_at": 35.2,
+  "over_6s": [],
+  "places": [
+   "sandflat",
+   "zoo",
+   "rocky"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 7,
+  "longest_without_question": 35.3,
+  "first_words_at": 0.42,
+  "shot_mean": 6.39,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "196/196",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 20.6,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sandy spot hook: why stand up?"
+  ],
+  [
+   0.05,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   0.3,
+   "action",
+   "guard looks"
+  ],
+  [
+   2.35,
+   "word",
+   "?"
+  ],
+  [
+   3.27,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the sandy spot secret 1: up high"
+  ],
+  [
+   4.42,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   7.37,
+   "action",
+   "the meerkat climbs up out of the hole"
+  ],
+  [
+   9.41,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   10.41,
+   "word",
+   "TWO LEGS!"
+  ],
+  [
+   10.6,
+   "action",
+   "guard looks"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the sandy spot question 1a: look or nap"
+  ],
+  [
+   11.93,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   12.28,
+   "action",
+   "guard looks"
+  ],
+  [
+   14.72,
+   "sign",
+   "LOOK"
+  ],
+  [
+   15.07,
+   "sign",
+   "NAP"
+  ],
+  [
+   17.21,
+   "thinking dot",
+   "1"
+  ],
+  [
+   17.45,
+   "action",
+   "guard looks"
+  ],
+  [
+   17.89,
+   "thinking dot",
+   "2"
+  ],
+  [
+   18.56,
+   "thinking dot",
+   "3"
+  ],
+  [
+   19.05,
+   "answer",
+   "LOOK"
+  ],
+  [
+   20.31,
+   "new shot",
+   "the sandy spot it looks at the sky and the sand"
+  ],
+  [
+   20.36,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   20.86,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   22.85,
+   "action",
+   "guard looks"
+  ],
+  [
+   22.85,
+   "word",
+   "THE SKY!"
+  ],
+  [
+   24.28,
+   "action",
+   "guard looks"
+  ],
+  [
+   24.28,
+   "word",
+   "THE SAND!"
+  ],
+  [
+   25.31,
+   "new shot",
+   "the sandy spot the guard watches, the others dig"
+  ],
+  [
+   25.36,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   26.59,
+   "action",
+   "guard looks"
+  ],
+  [
+   26.59,
+   "word",
+   "THE GUARD!"
+  ],
+  [
+   28.04,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   29.05,
+   "action",
+   "m1 looks"
+  ],
+  [
+   29.05,
+   "action",
+   "m3 looks"
+  ],
+  [
+   30.81,
+   "action",
+   "little paws dig"
+  ],
+  [
+   30.81,
+   "action",
+   "little paws dig"
+  ],
+  [
+   30.81,
+   "action",
+   "sand flies as a meerkat digs"
+  ],
+  [
+   30.81,
+   "action",
+   "sand flies as a meerkat digs"
+  ],
+  [
+   30.81,
+   "word",
+   "DIG, DIG!"
+  ],
+  [
+   31.28,
+   "action",
+   "little paws dig"
+  ],
+  [
+   31.28,
+   "action",
+   "sand flies as a meerkat digs"
+  ],
+  [
+   32.5,
+   "new shot",
+   "the sandy spot the guard keeps watch"
+  ],
+  [
+   32.55,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   33.5,
+   "action",
+   "guard looks"
+  ],
+  [
+   34.31,
+   "action",
+   "guard looks"
+  ],
+  [
+   35.21,
+   "action",
+   "guard looks"
+  ],
+  [
+   38.52,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   38.52,
+   "word",
+   "KEEP WATCH!"
+  ],
+  [
+   39.38,
+   "new place",
+   "the picture board board: up high, down low"
+  ],
+  [
+   40.35,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   41.97,
+   "action",
+   "a long line: it sees far away"
+  ],
+  [
+   43.11,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   43.11,
+   "word",
+   "SO FAR!"
+  ],
+  [
+   44.55,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   46.2,
+   "action",
+   "a short line: it sees only grass"
+  ],
+  [
+   47.19,
+   "new shot",
+   "the picture board question 1b: who sees farther"
+  ],
+  [
+   47.79,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   50.03,
+   "sign",
+   "UP HIGH"
+  ],
+  [
+   50.38,
+   "sign",
+   "DOWN LOW"
+  ],
+  [
+   52.65,
+   "thinking dot",
+   "1"
+  ],
+  [
+   53.32,
+   "thinking dot",
+   "2"
+  ],
+  [
+   53.99,
+   "thinking dot",
+   "3"
+  ],
+  [
+   54.48,
+   "answer",
+   "UP HIGH"
+  ],
+  [
+   55.62,
+   "new shot",
+   "the picture board up high sees far"
+  ],
+  [
+   56.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   56.13,
+   "word",
+   "UP HIGH!"
+  ],
+  [
+   59.36,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.31,
+   "new place",
+   "the zoo gate stand tall and look"
+  ],
+  [
+   60.44,
+   "action",
+   "milo hops"
+  ],
+  [
+   60.99,
+   "word",
+   "STAND TALL!"
+  ],
+  [
+   63.45,
+   "action",
+   "Milo looks this way"
+  ],
+  [
+   64.3,
+   "action",
+   "Milo looks that way"
+  ],
+  [
+   66.46,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.12,
+   "new place",
+   "the sandy spot the whistle: home to the burrow"
+  ],
+  [
+   68.17,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   68.42,
+   "action",
+   "guard looks"
+  ],
+  [
+   70.17,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   70.17,
+   "word",
+   "WHISTLE!"
+  ],
+  [
+   72.09,
+   "action",
+   "into the burrow"
+  ],
+  [
+   72.09,
+   "action",
+   "into the burrow"
+  ],
+  [
+   72.09,
+   "action",
+   "into the burrow"
+  ],
+  [
+   72.09,
+   "action",
+   "m1 walks"
+  ],
+  [
+   72.09,
+   "action",
+   "m2 walks"
+  ],
+  [
+   72.09,
+   "action",
+   "m3 walks"
+  ],
+  [
+   73.89,
+   "word",
+   "TAILS UP!"
+  ],
+  [
+   75.0,
+   "new shot",
+   "the sandy spot say it: the guard looks far"
+  ],
+  [
+   75.05,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   75.2,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   77.23,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   78.07,
+   "action",
+   "guard looks"
+  ],
+  [
+   79.06,
+   "new shot",
+   "the sandy spot question 1c"
+  ],
+  [
+   79.11,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   79.46,
+   "action",
+   "guard looks"
+  ],
+  [
+   81.65,
+   "sign",
+   "WATCH"
+  ],
+  [
+   82.0,
+   "sign",
+   "SLEEP"
+  ],
+  [
+   83.35,
+   "thinking dot",
+   "1"
+  ],
+  [
+   84.02,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.7,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.18,
+   "answer",
+   "WATCH"
+  ],
+  [
+   86.56,
+   "new place",
+   "the rocky spot great job 1"
+  ],
+  [
+   86.58,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   86.6,
+   "action",
+   "the meerkat stretches up taller"
+  ],
+  [
+   86.61,
+   "action",
+   "guard looks happy"
+  ],
+  [
+   86.61,
+   "action",
+   "m1 looks happy"
+  ],
+  [
+   86.61,
+   "action",
+   "m2 looks happy"
+  ],
+  [
+   87.22,
+   "action",
+   "m1 hops"
+  ],
+  [
+   87.22,
+   "action",
+   "sandy hops"
+  ],
+  [
+   87.22,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "sandflat",
+   "say": "Why does this meerkat stand up so tall? Watch!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.4709583333333334,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.27
+    ],
+    [
+     "does",
+     0.27,
+     0.46
+    ],
+    [
+     "this",
+     0.46,
+     0.69
+    ],
+    [
+     "meerkat",
+     0.69,
+     1.23
+    ],
+    [
+     "stand",
+     1.23,
+     1.6
+    ],
+    [
+     "up",
+     1.6,
+     1.72
+    ],
+    [
+     "so",
+     1.72,
+     1.93
+    ],
+    [
+     "tall?",
+     1.93,
+     2.44
+    ],
+    [
+     "Watch!",
+     2.85,
+     3.47
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why stand up?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Here is the first secret. One meerkat climbs up high, and stands up tall, on its two back legs.",
+   "t0": 4.375,
+   "t1": 11.875,
+   "v0": 4.430958333333334,
+   "dur": 7.049333333333333,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.61
+    ],
+    [
+     "first",
+     0.61,
+     0.97
+    ],
+    [
+     "secret.",
+     0.97,
+     1.61
+    ],
+    [
+     "One",
+     2.16,
+     2.43
+    ],
+    [
+     "meerkat",
+     2.43,
+     2.94
+    ],
+    [
+     "climbs",
+     2.94,
+     3.43
+    ],
+    [
+     "up",
+     3.43,
+     3.58
+    ],
+    [
+     "high,",
+     3.58,
+     4.06
+    ],
+    [
+     "and",
+     4.06,
+     4.43
+    ],
+    [
+     "stands",
+     4.43,
+     4.83
+    ],
+    [
+     "up",
+     4.83,
+     4.98
+    ],
+    [
+     "tall,",
+     4.98,
+     5.67
+    ],
+    [
+     "on",
+     5.67,
+     5.79
+    ],
+    [
+     "its",
+     5.79,
+     5.98
+    ],
+    [
+     "two",
+     5.98,
+     6.17
+    ],
+    [
+     "back",
+     6.17,
+     6.48
+    ],
+    [
+     "legs.",
+     6.48,
+     7.049
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1: up high",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Hmm. Why does it stand up so tall? To look far away, or to take a nap?",
+   "t0": 11.875,
+   "t1": 20.3125,
+   "v0": 12.020291666666665,
+   "dur": 4.707083333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Why",
+     0.45,
+     0.73
+    ],
+    [
+     "does",
+     0.73,
+     0.87
+    ],
+    [
+     "it",
+     0.87,
+     0.94
+    ],
+    [
+     "stand",
+     0.94,
+     1.3
+    ],
+    [
+     "up",
+     1.3,
+     1.41
+    ],
+    [
+     "so",
+     1.41,
+     1.61
+    ],
+    [
+     "tall?",
+     1.61,
+     2.14
+    ],
+    [
+     "To",
+     2.59,
+     2.7
+    ],
+    [
+     "look",
+     2.7,
+     2.9
+    ],
+    [
+     "far",
+     2.9,
+     3.24
+    ],
+    [
+     "away,",
+     3.24,
+     3.77
+    ],
+    [
+     "or",
+     3.77,
+     3.88
+    ],
+    [
+     "to",
+     3.88,
+     3.98
+    ],
+    [
+     "take",
+     3.98,
+     4.24
+    ],
+    [
+     "a",
+     4.24,
+     4.28
+    ],
+    [
+     "nap?",
+     4.28,
+     4.707
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a: look or nap",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "To look far away! It looks up at the sky, and out over the sand.",
+   "t0": 20.3125,
+   "t1": 25.3125,
+   "v0": 20.467375,
+   "dur": 4.386541666666667,
+   "words": [
+    [
+     "To",
+     0.02,
+     0.17
+    ],
+    [
+     "look",
+     0.17,
+     0.39
+    ],
+    [
+     "far",
+     0.39,
+     0.76
+    ],
+    [
+     "away!",
+     0.76,
+     1.27
+    ],
+    [
+     "It",
+     1.71,
+     1.83
+    ],
+    [
+     "looks",
+     1.83,
+     2.1
+    ],
+    [
+     "up",
+     2.1,
+     2.23
+    ],
+    [
+     "at",
+     2.23,
+     2.31
+    ],
+    [
+     "the",
+     2.31,
+     2.38
+    ],
+    [
+     "sky,",
+     2.38,
+     3.13
+    ],
+    [
+     "and",
+     3.13,
+     3.33
+    ],
+    [
+     "out",
+     3.33,
+     3.6
+    ],
+    [
+     "over",
+     3.6,
+     3.73
+    ],
+    [
+     "the",
+     3.73,
+     3.81
+    ],
+    [
+     "sand.",
+     3.81,
+     4.387
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "it looks at the sky and the sand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "This meerkat is the guard. The guard watches, while the others look for food. Dig, dig, dig!",
+   "t0": 25.3125,
+   "t1": 32.5,
+   "v0": 25.39391666666667,
+   "dur": 6.833,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.32
+    ],
+    [
+     "meerkat",
+     0.32,
+     0.93
+    ],
+    [
+     "is",
+     0.93,
+     1.12
+    ],
+    [
+     "the",
+     1.12,
+     1.2
+    ],
+    [
+     "guard.",
+     1.2,
+     1.78
+    ],
+    [
+     "The",
+     2.23,
+     2.31
+    ],
+    [
+     "guard",
+     2.31,
+     2.65
+    ],
+    [
+     "watches,",
+     2.65,
+     3.35
+    ],
+    [
+     "while",
+     3.35,
+     3.52
+    ],
+    [
+     "the",
+     3.52,
+     3.66
+    ],
+    [
+     "others",
+     3.66,
+     4.03
+    ],
+    [
+     "look",
+     4.03,
+     4.21
+    ],
+    [
+     "for",
+     4.21,
+     4.34
+    ],
+    [
+     "food.",
+     4.34,
+     4.89
+    ],
+    [
+     "Dig,",
+     5.42,
+     5.89
+    ],
+    [
+     "dig,",
+     5.89,
+     6.32
+    ],
+    [
+     "dig!",
+     6.32,
+     6.83
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the guard watches, the others dig",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "The guard looks this way, and that way, very carefully. It does not dig. It keeps watch!",
+   "t0": 32.5,
+   "t1": 39.375,
+   "v0": 32.76691666666667,
+   "dur": 6.361583333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "guard",
+     0.11,
+     0.46
+    ],
+    [
+     "looks",
+     0.46,
+     0.73
+    ],
+    [
+     "this",
+     0.73,
+     0.96
+    ],
+    [
+     "way,",
+     0.96,
+     1.36
+    ],
+    [
+     "and",
+     1.36,
+     1.54
+    ],
+    [
+     "that",
+     1.54,
+     1.71
+    ],
+    [
+     "way,",
+     1.71,
+     2.04
+    ],
+    [
+     "very",
+     2.04,
+     2.44
+    ],
+    [
+     "carefully.",
+     2.44,
+     3.25
+    ],
+    [
+     "It",
+     3.81,
+     3.95
+    ],
+    [
+     "does",
+     3.95,
+     4.16
+    ],
+    [
+     "not",
+     4.16,
+     4.45
+    ],
+    [
+     "dig.",
+     4.45,
+     4.94
+    ],
+    [
+     "It",
+     5.29,
+     5.41
+    ],
+    [
+     "keeps",
+     5.41,
+     5.75
+    ],
+    [
+     "watch!",
+     5.75,
+     6.36
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the guard keeps watch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Look! Up high, the tall meerkat can see far, far away. Down low, the little one sees only grass!",
+   "t0": 39.375,
+   "t1": 47.1875,
+   "v0": 39.6685,
+   "dur": 7.235,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.5
+    ],
+    [
+     "Up",
+     0.5,
+     0.68
+    ],
+    [
+     "high,",
+     0.68,
+     1.21
+    ],
+    [
+     "the",
+     1.21,
+     1.31
+    ],
+    [
+     "tall",
+     1.31,
+     1.63
+    ],
+    [
+     "meerkat",
+     1.63,
+     2.13
+    ],
+    [
+     "can",
+     2.13,
+     2.3
+    ],
+    [
+     "see",
+     2.3,
+     2.56
+    ],
+    [
+     "far,",
+     2.56,
+     3.04
+    ],
+    [
+     "far",
+     3.04,
+     3.44
+    ],
+    [
+     "away.",
+     3.44,
+     3.91
+    ],
+    [
+     "Down",
+     4.49,
+     4.88
+    ],
+    [
+     "low,",
+     4.88,
+     5.28
+    ],
+    [
+     "the",
+     5.42,
+     5.52
+    ],
+    [
+     "little",
+     5.52,
+     5.71
+    ],
+    [
+     "one",
+     5.71,
+     5.87
+    ],
+    [
+     "sees",
+     5.87,
+     6.26
+    ],
+    [
+     "only",
+     6.26,
+     6.53
+    ],
+    [
+     "grass!",
+     6.53,
+     7.23
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: up high, down low",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Who can see farther? The meerkat up high, or the meerkat down low?",
+   "t0": 47.1875,
+   "t1": 55.625,
+   "v0": 47.4435,
+   "dur": 4.717,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.31
+    ],
+    [
+     "Who",
+     0.31,
+     0.49
+    ],
+    [
+     "can",
+     0.49,
+     0.66
+    ],
+    [
+     "see",
+     0.66,
+     0.89
+    ],
+    [
+     "farther?",
+     0.89,
+     1.46
+    ],
+    [
+     "The",
+     1.9,
+     1.97
+    ],
+    [
+     "meerkat",
+     1.97,
+     2.43
+    ],
+    [
+     "up",
+     2.43,
+     2.59
+    ],
+    [
+     "high,",
+     2.59,
+     3.14
+    ],
+    [
+     "or",
+     3.14,
+     3.3
+    ],
+    [
+     "the",
+     3.3,
+     3.4
+    ],
+    [
+     "meerkat",
+     3.4,
+     3.96
+    ],
+    [
+     "down",
+     3.96,
+     4.29
+    ],
+    [
+     "low?",
+     4.29,
+     4.717
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b: who sees farther",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Up high! Standing tall on the hill, the guard can see far.",
+   "t0": 55.625,
+   "t1": 60.3125,
+   "v0": 55.9005,
+   "dur": 3.986666666666667,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.23
+    ],
+    [
+     "high!",
+     0.23,
+     0.73
+    ],
+    [
+     "Standing",
+     0.94,
+     1.36
+    ],
+    [
+     "tall",
+     1.36,
+     1.77
+    ],
+    [
+     "on",
+     1.77,
+     1.88
+    ],
+    [
+     "the",
+     1.88,
+     1.95
+    ],
+    [
+     "hill,",
+     1.95,
+     2.39
+    ],
+    [
+     "the",
+     2.6,
+     2.68
+    ],
+    [
+     "guard",
+     2.68,
+     3.05
+    ],
+    [
+     "can",
+     3.05,
+     3.22
+    ],
+    [
+     "see",
+     3.22,
+     3.46
+    ],
+    [
+     "far.",
+     3.46,
+     3.987
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "up high sees far",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Stand up tall, like a meerkat guard! Look this way, and that way!",
+   "t0": 60.3125,
+   "t1": 68.125,
+   "v0": 60.427166666666665,
+   "dur": 4.50825,
+   "words": [
+    [
+     "Stand",
+     0.01,
+     0.42
+    ],
+    [
+     "up",
+     0.42,
+     0.56
+    ],
+    [
+     "tall,",
+     0.56,
+     1.03
+    ],
+    [
+     "like",
+     1.03,
+     1.22
+    ],
+    [
+     "a",
+     1.22,
+     1.26
+    ],
+    [
+     "meerkat",
+     1.26,
+     1.8
+    ],
+    [
+     "guard!",
+     1.8,
+     2.3
+    ],
+    [
+     "Look",
+     2.78,
+     3.02
+    ],
+    [
+     "this",
+     3.02,
+     3.27
+    ],
+    [
+     "way,",
+     3.27,
+     3.69
+    ],
+    [
+     "and",
+     3.69,
+     3.87
+    ],
+    [
+     "that",
+     3.87,
+     4.08
+    ],
+    [
+     "way!",
+     4.08,
+     4.508
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "stand tall and look",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "If the guard sees something, it whistles! And the family hurries home to the burrow, tails up!",
+   "t0": 68.125,
+   "t1": 75.0,
+   "v0": 68.27541666666667,
+   "dur": 6.386,
+   "words": [
+    [
+     "If",
+     0.01,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.27
+    ],
+    [
+     "guard",
+     0.27,
+     0.69
+    ],
+    [
+     "sees",
+     0.69,
+     0.98
+    ],
+    [
+     "something,",
+     0.98,
+     1.64
+    ],
+    [
+     "it",
+     1.76,
+     1.89
+    ],
+    [
+     "whistles!",
+     1.89,
+     2.63
+    ],
+    [
+     "And",
+     3.16,
+     3.27
+    ],
+    [
+     "the",
+     3.27,
+     3.33
+    ],
+    [
+     "family",
+     3.33,
+     3.81
+    ],
+    [
+     "hurries",
+     3.81,
+     4.38
+    ],
+    [
+     "home",
+     4.38,
+     4.7
+    ],
+    [
+     "to",
+     4.7,
+     4.81
+    ],
+    [
+     "the",
+     4.81,
+     4.9
+    ],
+    [
+     "burrow,",
+     4.9,
+     5.5
+    ],
+    [
+     "tails",
+     5.61,
+     6.07
+    ],
+    [
+     "up!",
+     6.07,
+     6.386
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the whistle: home to the burrow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Say it with me. The guard stands tall, and looks far!",
+   "t0": 75.0,
+   "t1": 79.0625,
+   "v0": 75.20141666666667,
+   "dur": 3.371875,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.52
+    ],
+    [
+     "me.",
+     0.52,
+     0.85
+    ],
+    [
+     "The",
+     1.14,
+     1.22
+    ],
+    [
+     "guard",
+     1.22,
+     1.6
+    ],
+    [
+     "stands",
+     1.6,
+     2.03
+    ],
+    [
+     "tall,",
+     2.03,
+     2.5
+    ],
+    [
+     "and",
+     2.5,
+     2.61
+    ],
+    [
+     "looks",
+     2.61,
+     2.87
+    ],
+    [
+     "far!",
+     2.87,
+     3.37
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: the guard looks far",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Quick check! What does the guard do up high? Watch, or sleep?",
+   "t0": 79.0625,
+   "t1": 86.5625,
+   "v0": 79.11329166666668,
+   "dur": 3.74925,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.25
+    ],
+    [
+     "check!",
+     0.25,
+     0.69
+    ],
+    [
+     "What",
+     0.69,
+     0.83
+    ],
+    [
+     "does",
+     0.83,
+     0.98
+    ],
+    [
+     "the",
+     0.98,
+     1.04
+    ],
+    [
+     "guard",
+     1.04,
+     1.39
+    ],
+    [
+     "do",
+     1.39,
+     1.53
+    ],
+    [
+     "up",
+     1.53,
+     1.68
+    ],
+    [
+     "high?",
+     1.68,
+     2.15
+    ],
+    [
+     "Watch,",
+     2.54,
+     3.03
+    ],
+    [
+     "or",
+     3.03,
+     3.17
+    ],
+    [
+     "sleep?",
+     3.17,
+     3.749
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rocky",
+   "say": "Watch! Great job, friends!",
+   "t0": 86.5625,
+   "t1": 89.00425000000003,
+   "v0": 86.6025416666667,
+   "dur": 1.9817083333333334,
+   "words": [
+    [
+     "Watch!",
+     0.0,
+     0.62
+    ],
+    [
+     "Great",
+     0.62,
+     0.94
+    ],
+    [
+     "job,",
+     0.94,
+     1.33
+    ],
+    [
+     "friends!",
+     1.33,
+     1.98
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

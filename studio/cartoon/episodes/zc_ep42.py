@@ -185,7 +185,7 @@ BRD = (960, 560, 1700); BRDP = (960, 560, 1600)
 LOOKB = lambda s=1.0, nm="lb", x=960, y=820, px=960, py=820, ps=.62, hid=False: prop(nm, A.lookboard, x, y, s, hid, p=(px, py, ps))
 GLARE = lambda s=1.0, nm="gc", x=960, y=560, px=960, py=560, ps=.62, hid=False: prop(nm, A.glarecard, x, y, s, hid, p=(px, py, ps))
 BELLYC = lambda s=1.0, nm="bc", x=960, y=560, px=960, py=560, ps=.62, hid=False: prop(nm, A.bellycard, x, y, s, hid, p=(px, py, ps))
-LBC = (960, 560, 1700); LBP = (720, 560, 1500)
+LBC = (960, 560, 1700); LBP = (900, 600, 1600)
 
 
 SHOTS = [
@@ -227,10 +227,10 @@ SHOTS = [
       fx=[NOFLICK(), LOOK("w:this", -22), LOOK("w:that", 16), LOOK("w:carefully.", -6), BOB("w:watch!", "guard", 2)],
       words=[("w:watch!", "KEEP WATCH!", .3, .3, .8, "sun", (.5, .3), .7)]),
     S("paper", LBC, "Look! Up high, the tall meerkat can see far, far away. Down low, the little one sees only grass!", part=1, tag="board: up high, down low",
-      pcam=LBP, cam2=W(LBC, 1.04), pcam2=(1060, 600, 1700), props=[LOOKB()],
+      pcam=LBP, cam2=W(LBC, 1.04), pcam2=(1000, 600, 1750), props=[LOOKB()],
       fx=[PULSE("w:high,", "#{p}lb-hi", 1.06, 1), SHOW("w:see", "#{p}lb-lh", "a long line: it sees far away"), PULSE("w:away.", "#{p}lb-tree", 1.12, 2),
           PULSE("w:low,", "#{p}lb-lo", 1.08, 1), SHOW("w:grass!", "#{p}lb-ll", "a short line: it sees only grass")],
-      words=[("w:away.", "SO FAR!", .82, .3, .8, "sun", (.72, .3), .75)]),
+      words=[("w:away.", "SO FAR!", .82, .3, .8, "sun", (.55, .3), .75)]),
     S("paper", Q20(LBC), "Hmm. Who can see farther? The meerkat up high, or the meerkat down low?", part=1, q=True, tag="question 1b: who sees farther", pause=3.2,
       pcam=(960, 640, 1900), cam2=W(Q20(LBC), 1.04), pcam2=(960, 640, 2000), props=[LOOKB(.9, py=900, ps=.56)],
       fx=[SHOWN("#{p}lb-lh"), SHOWN("#{p}lb-ll"), PULSE(0.6, "#{p}lb-hi", 1.05, 2), ("signs", "w:high,", ["UP HIGH", "DOWN LOW"], 0, "wait:2.0")]),
@@ -258,7 +258,7 @@ SHOTS = [
       words=[("w:Great", "GREAT!", .62, .26, 1.0, "sun", (.5, .3), 1.0)]),
     # ---------------------------------------------------------------- PART 2: dark patches around the eyes
     S("cactusspot", FACE, "Here is the second secret. Look at the meerkat's eyes. Big eyes, with dark patches all around them!", part=2, q=True, tag="secret 2: dark patches",
-      pcam=FACEP, cam2=W(FACE, .9), pcam2=W(FACEP, .92), hide=["sandy"],
+      pcam=SOLOBP, cam2=W(FACE, .9), pcam2=FACEP,      # 9:16: from the whole meerkat to the face (Short 2 render 1: 9.8 s, the hook and this shot had one framing) hide=["sandy"],
       fx=[NOFLICK("solo"), BLINK(0.4), EYEPULSE("w:eyes.", "solo", 2), EYEPULSE("w:patches", "solo", 2)],
       words=[("w:patches", "DARK PATCHES!", .3, .3, .7, "sun", (.5, .3), .65)]),
     S("cactusspot", SOLOQ, "Hmm. What color are the patches around its eyes? Dark, or pink?", part=2, q=True, tag="question 2-: dark or pink", pause=3.2,
@@ -403,7 +403,7 @@ SHORTS = [
                        words=[("w:tall?", "?", .74, .3, 1.4, "sun", (.78, .34), 1.5)])]},
     {"id": "zc_ep42_short2", "title": "Why Do Meerkats Have Dark Eye Patches?", "band": ("WHY DARK", "PATCHES?"), "thumb_text": "SUNGLASSES!", "part": 2,
      "extra_first": [S("cactusspot", FACE, "Why does a meerkat have dark patches around its eyes? Look!", part=2, q=True, tag="hook: dark patches?",
-                       pcam=FACEP, pcam2=W(FACEP, .92), cam2=W(FACE, .9), hide=["sandy"], fx=[NOFLICK("solo"), BLINK(0.3), EYEPULSE("w:eyes?", "solo", 2)],
+                       pcam=V("cactusspot", "solo", "eye", 620, -10, 40), pcam2=V("cactusspot", "solo", "eye", 760, -10, 40), cam2=W(FACE, .9), hide=["sandy"], fx=[NOFLICK("solo"), BLINK(0.3), EYEPULSE("w:eyes?", "solo", 2)],
                        words=[("w:eyes?", "?", .3, .3, 1.4, "sun", (.78, .34), 1.5)])]},
     {"id": "zc_ep42_short3", "title": "Why Do Meerkats Stand in the Sun?", "band": ("WHY STAND IN", "THE SUN?"), "thumb_text": "SO WARM!", "part": 3,
      "extra_first": [S("hotdunes", SUNC, "Why do meerkats stand up in the sun? Watch them!", part=3, q=True, tag="hook: stand in the sun?",
@@ -414,9 +414,9 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep42": {"place": "sandflat", "cam": (1320, 560, 1150), "actors": [("meerkat_sun", 1300, 760, 1.05, False, "")], "props": [(A48.guardhill, 1300, 1020, 1.6)],
-                "words": [("LOOKOUT!", 600, 300, 150, "sun", -4)]},
-    "zc_ep42_short1": {"place": "paper", "cam": (960, 560, 1500), "actors": [], "props": [(A.lookboard, 960, 820, .9)], "words": [("SO FAR!", 540, 1640, 170, "sun")]},
+    "zc_ep42": {"place": "sandflat", "cam": (1250, 520, 1500), "actors": [("meerkat_sun", 1400, 575, 1.0, False, "")], "props": [(A48.guardhill, 1400, 1100, 1.8)],
+                "words": [("LOOKOUT!", 560, 330, 150, "sun", -4)]},
+    "zc_ep42_short1": {"place": "sandflat", "cam": (1420, 600, 1250), "actors": [("meerkat_sun", 1400, 575, 1.15, False, "")], "props": [(A48.guardhill, 1400, 1100, 1.8)], "words": [("SO FAR!", 540, 1640, 170, "sun")]},
     "zc_ep42_short2": {"place": "paper_blue", "cam": (960, 560, 1400), "actors": [], "props": [(A.glarecard, 960, 470, .62)], "words": [("SUNGLASSES!", 540, 1640, 130, "sun")]},
     "zc_ep42_short3": {"place": "paper_pink", "cam": (960, 560, 1400), "actors": [], "props": [(A.bellycard, 960, 470, .62)], "words": [("SO WARM!", 540, 1640, 160, "sun")]},
 }

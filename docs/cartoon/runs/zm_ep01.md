@@ -40,7 +40,8 @@ lengths move every cut; breaks over 6 s need a "~" shot), render in 4K, the chec
 - Stills, with the stand-in timing: every shot looked at in three rounds (sheets r1, r2, r3) and fixed: title words on Milo, captions on
   Hazel and on feet, half characters at the edge of the close chorus views, Milo cut at the top in two shots, pills on captions, "THANK
   YOU!" and "YOU!" cut by the camera's drift, Mango hanging with no branch (moved to the canopy), "MANGO!" on her head, camel ears in
-  Milo's close-ups. NOT looked at again after the last edit (the "BY HER TAIL" shot).
+  Milo's close-ups. The "BY HER TAIL" shot was looked at on its own afterwards (three stills): the top edge cut Milo under the
+  watermark, then his crest touched the mark; he now hovers under the branch, whole and clear of the mark and of the word.
 - Thumbnail (thumb.py, "YOUR TURN!", none of the title's words): looked at; Mango hanging by her tail in the canopy.
 - The sound path: tested with a test tone in place of the song (the tone laid at 18.92 s, 48 kHz stereo file written). Not a test of how
   the song sounds.

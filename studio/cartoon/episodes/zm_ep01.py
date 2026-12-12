@@ -140,8 +140,8 @@ SONG_SHOTS = [
     G("canopy", (1020, 400, 1400), "Mango swings up in the tree,", tag="Mango in the treetop", who="mango",
       words=[("w:swings", "MANGO!", .82, .13, 1.0, "sun")], fx=[*SWAY("mango", deg=6), ("arm", "w:swings", "mango", "l", -130), ("arm", "w:tree,", "mango", "r", -130), *FLAPW()]),
     G("canopy", (900, 600, 1150), "Hangs by her tail, look at me!", tag="Mango hangs by her tail", who="mango",
-      actors=[("mango", "monkey_hang", 1100, 440, .62), ("milo", "milo", 600, 330, .5, False, True)],
-      words=[("w:tail,", "BY HER TAIL!", .3, .62, .8, "pill")], fx=[("fromto", "b:0", "#{p}mango-swing", {"rotation": -13, "svgOrigin": "0 0"}, {"rotation": 13, "duration": 60 / 116, "yoyo": True, "repeat": 11, "ease": "sine.inOut"}, "Mango swings by her tail")]),
+      actors=[("mango", "monkey_hang", 1100, 440, .62), ("milo", "milo", 520, 590, .45, False, True)],      # Milo whole inside this lower view and clear of the watermark (at 330 the top edge cut him; at 480 his crest touched the mark)
+      words=[("w:tail,", "BY HER TAIL!", .3, .66, .8, "pill")], fx=[("fromto", "b:0", "#{p}mango-swing", {"rotation": -13, "svgOrigin": "0 0"}, {"rotation": 13, "duration": 60 / 116, "yoyo": True, "repeat": 11, "ease": "sine.inOut"}, "Mango swings by her tail")]),
     # ---------------- pre-chorus
     G("zoo", MC, "Who is next? Who is next?", who="milo", tag="who is next 1", hide=FRIENDS, words=[("w:Who:1", "WHO IS NEXT?", .5, .76, 1.0, "pill")], fx=FLAPW()),
     G("zoo", GW, "Clap your hands, who is next?", **LW, tag="clap your hands", cam2=kit.W(GW, 1.04),

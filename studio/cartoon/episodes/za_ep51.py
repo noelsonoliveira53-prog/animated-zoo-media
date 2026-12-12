@@ -409,8 +409,8 @@ for _s in SHOTS:
 
 # thumbnail (thumb.py): the promise: the white hare digging on the snow bank, snow flying up, Poppy peeking; 2 words, none of the title's words, no watermark
 THUMBS = {
-    "za_ep51": {"place": "arctic", "cam": (1100, 600, 1500),
-                "actors": [("bear", 520, 930, .9, False, "")],
-                "props": [(A.hare_thumb, 1300, 936, .9)],
-                "words": [("PUFF, PUFF!", 1150, 200, 150, "sun", -4)]},
+    "za_ep51": {"place": "arctic", "cam": (1080, 520, 1760),
+                "actors": [("bear", 470, 930, .9, False, "")],
+                "props": [(A.hare_thumb, 1320, 936, .8)],
+                "words": [("PUFF, PUFF!", 560, 190, 150, "sun", -4)]},
 }

@@ -23,7 +23,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 INTRO = os.path.join(REPO, "cartoon", "zintro.mp4")
 INTROS = {"zoo": INTRO, "gizmo": os.path.join(REPO, "cartoon", "gzintro.mp4")}      # Gizmo Explains has its own main intro (owner, Nov 21 2026 12:18 PM: "amazing emplement on every new video")
-LONG_ZOO = ("3d_singalong", "cartoon_lesson", "cartoon_adventure")      # the formats that carry it
+LONG_ZOO = ("3d_singalong", "cartoon_lesson", "cartoon_adventure", "cartoon_song")      # the formats that carry it
 W, H = 160, 90
 SAME = 14.0      # mean grey difference (0-255) under which two small frames show the same picture (the logo card against itself: 1-5; against another scene: 30+)
 

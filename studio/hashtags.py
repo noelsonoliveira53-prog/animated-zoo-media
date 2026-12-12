@@ -8,7 +8,7 @@ relates to the video; over-tagging can remove a video from search, and over 60 h
 4-8, in this order:
   1. the channel tag: #TheAnimatedZoo or #GizmoExplains
   2. 1-3 topic tags the builder writes for THIS episode, the animal or the science thing it is about (#Hedgehog #Hibernation)
-  3. the format tag: Zoo lesson / Guess With Milo #AnimalFacts, Zoo adventure #KidsCartoon, Gizmo #ScienceForKids
+  3. the format tag: Zoo lesson / Guess With Milo #AnimalFacts, Zoo adventure #KidsCartoon, Zoo sing-along #KidsSongs, Gizmo #ScienceForKids
   4. #KidsLearning
   5. #Shorts on every Short (and nothing else after it)
 The plan entry keeps the topic tags in "hashtags_topic" (a list); the full line is written into "description" and kept in "hashtags".
@@ -43,6 +43,7 @@ def fixed(e, gizmo):
     """(channel tag, format tag) for this entry."""
     if gizmo: return "#GizmoExplains", "#ScienceForKids"
     f = (e.get("format") or "") + " " + (e.get("file") or "")
+    if "cartoon_song" in f or "/zm_" in f: return "#TheAnimatedZoo", "#KidsSongs"      # the 2D sing-along series (Dec 11 2026)
     return "#TheAnimatedZoo", ("#KidsCartoon" if "adventure" in f or "/za_" in f else "#AnimalFacts")
 
 

@@ -4,6 +4,10 @@ Started by START_RENDER_WORKER.bat:  blender.exe -b --factory-startup --python z
 Loop: for every jobs\\<id>.json without out\\<id>\\DONE ->
   1) render 3D frames (separate Blender process, EEVEE on the GPU; resumes if stopped)
   2) assemble out\\<id>\\<id>_raw.mp4 with ffmpeg + jobs\\<id>_song.wav
+Songs (jobs\\<id>.song.json) are sung first by the song engine (ACE-Step) on the same graphics card.
+The song engine is started for a song and stopped when no song is waiting, so it does not keep the card's memory.
+When another program holds the card's memory the engine decodes on the processor (hours): the worker stops it,
+writes WAITING_GPU in status.txt and tries again every 10 minutes.
 Writes worker.log (everything) and status.txt (one line: what it's doing now).
 """
 import re, os, sys, time, glob, subprocess, datetime, traceback, shutil
@@ -79,6 +83,70 @@ def dig(o, key):
             if r is not None: return r
     return None
 
+ACELOG = os.path.join(ROOT, "acestep.log")
+_ace_used = False
+
+def _log_size():
+    try: return os.path.getsize(ACELOG)
+    except Exception: return 0
+
+def cpu_fallback(since):
+    """True when the song engine wrote, after byte `since` of its log, that it decodes on the processor:
+    the graphics card's memory is held by another program and the song would take hours."""
+    try:
+        with open(ACELOG, "rb") as f:
+            f.seek(since); return b"auto-enabling CPU VAE decode" in f.read()
+    except Exception: return False
+
+def gpu_report():
+    """What nvidia-smi says about the graphics card: free memory and the programs on it (one line, for the log)."""
+    try:
+        a = subprocess.run(["nvidia-smi", "--query-gpu=memory.free,memory.used,memory.total", "--format=csv,noheader"], capture_output=True, text=True, timeout=30).stdout.strip()
+        b = subprocess.run(["nvidia-smi"], capture_output=True, text=True, timeout=30).stdout
+        names = []
+        for ln in b.splitlines():
+            m = re.search(r"\|\s+\d+\s+\S+\s+\S+\s+(\d+)\s+(\S+)\s+(.+?)\s+(\S+)\s+\|\s*$", ln)
+            if m: names.append(os.path.basename(m.group(3).replace("\\", "/").strip(". ")) or m.group(3))
+        return f"graphics memory free/used/total: {a}; programs on the card: {', '.join(dict.fromkeys(names)) or 'not listed'}"
+    except Exception as e:
+        return f"nvidia-smi could not be read ({type(e).__name__})"
+
+def port_pids(text, port="8001"):
+    """Process ids listening on the song engine's port, from the output of `netstat -ano -p TCP`."""
+    pids = []
+    for ln in text.splitlines():
+        f = ln.split()
+        if len(f) >= 5 and f[0] == "TCP" and f[1].endswith(":" + port) and f[3] == "LISTENING" and f[4].isdigit() and int(f[4]) > 4:
+            pids.append(int(f[4]))
+    return pids
+
+def is_song_engine(pid):
+    """True only when that process is the song engine (its path or its command line names acestep), so nothing else
+    that happens to listen on the same port is ever stopped."""
+    try:
+        o = subprocess.run(["powershell", "-NoProfile", "-Command",
+                            f"$p = Get-CimInstance Win32_Process -Filter 'ProcessId={int(pid)}'; $p.ExecutablePath; $p.CommandLine"],
+                           capture_output=True, text=True, timeout=60).stdout
+        return "acestep" in o.lower()
+    except Exception: return False
+
+def ace_stop(why):
+    """Stop the song engine with everything it started, so a stuck song never blocks the next one and the
+    graphics card's memory is given back. It starts again by itself with the next song."""
+    global _ace_proc, _ace_used
+    pids = []
+    try:
+        if _ace_proc is not None and _ace_proc.poll() is None: pids.append(_ace_proc.pid)
+    except Exception: pass
+    try:
+        pids += [p for p in port_pids(subprocess.run(["netstat", "-ano", "-p", "TCP"], capture_output=True, text=True, timeout=30).stdout) if is_song_engine(p)]
+    except Exception: pass
+    for pid in dict.fromkeys(pids):
+        try: subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], capture_output=True, timeout=60)
+        except Exception: pass
+    _ace_proc = None; _ace_used = False
+    if pids: log(f"songs: song engine stopped ({why}); it starts again with the next song")
+
 def make_song(sid, sp):
     out = os.path.join(SONGS, sid); os.makedirs(out, exist_ok=True)
     spec = json.load(open(sp, encoding="utf-8"))
@@ -91,10 +159,12 @@ def make_song(sid, sp):
         body = {"prompt": spec["style"], "lyrics": spec["lyrics"], "audio_duration": spec.get("duration", 180), "bpm": spec.get("bpm"),
                 "key_scale": spec.get("key", "C Major"), "time_signature": "4/4", "vocal_language": "en", "audio_format": "mp3",
                 "inference_steps": spec.get("steps", 8), "seed": spec.get("seed", -1), "thinking": spec.get("thinking", True), "batch_size": 1}
+        global _ace_used
+        _ace_used = True; since = _log_size()
         r = json.loads(http("/release_task", body))
         tid = dig(r, "task_id") or dig(r, "id")
         log(f"{sid}: song task {tid}")
-        for _ in range(360):
+        for i in range(360):
             time.sleep(5)
             q = json.loads(http("/query_result", {"task_id_list": [tid]}))
             st = dig(q, "status")
@@ -105,8 +175,15 @@ def make_song(sid, sp):
                 open(mp3, "wb").write(http(f if f.startswith("/") else "/v1/audio?path=" + f, timeout=300))
                 open(os.path.join(out, "meta.json"), "w").write(json.dumps(res))
                 break
+            if i % 4 == 3 and cpu_fallback(since):
+                # zm_ep01, Dec 11 2026: 0.03 GB of the card was free, the engine decoded on the processor and three takes waited 30 minutes each behind it
+                log(f"{sid}: another program holds the graphics card's memory, the song engine fell back to the processor (hours) - stopping it, next try in 10 minutes. {gpu_report()}")
+                ace_stop("graphics memory held by another program")
+                status(f"WAITING_GPU {sid}")
+                time.sleep(600)
+                return False
         else:
-            log(f"{sid}: song timed out"); return False
+            log(f"{sid}: song timed out. {gpu_report()}"); ace_stop("song timed out"); return False
     lyr = os.path.join(out, "lyrics.txt"); open(lyr, "w", encoding="utf-8").write(spec["lyrics"])
     status(f"ALIGNING {sid}")
     p = subprocess.run([find_uv(), "run", "--with", "stable-ts", "python", os.path.join(ROOT, "zoo3d", "align.py"), mp3, lyr, os.path.join(out, "words.json")],
@@ -242,6 +319,7 @@ def main():
     log(f"ffmpeg: {ff}")
     if ff: open(os.path.join(ROOT, "ffmpeg_path.txt"), "w").write(ff)
     fails = {}
+    ace_stop("worker start: a song engine left running by an earlier worker")
     for dd in glob.glob(os.path.join(OUT, "*", "DONE")):   # free space from older finished jobs
         clean_frames(os.path.basename(os.path.dirname(dd)))
         split_big(os.path.basename(os.path.dirname(dd)), ff)   # and make big finished raws fetchable
@@ -272,6 +350,7 @@ def main():
                 fails[jid] = fails.get(jid, 0) + 1
                 log(f"{jid}: crashed: {traceback.format_exc()[-1500:]}")
         if not busy:
+            if _ace_used: ace_stop("no song is waiting: the graphics card's memory is given back")
             status("IDLE")
             time.sleep(60)
             fails = {k: v for k, v in fails.items() if v < 3}

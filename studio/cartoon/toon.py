@@ -35,13 +35,17 @@ def arg(k, d=None): return sys.argv[sys.argv.index(k) + 1] if k in sys.argv else
 
 
 def shot(place, cam, say="", fx=(), pcam=None, cam2=None, pcam2=None, trans="cut", pause=0.0, who="milo", props=(), part=0, actors=None, q=False, hide=(), fly=None, tag="", speak=None,
-         beat="", sing=None, move=None):
+         beat="", sing=None, move=None, song=None, also=None):
     """who: the one who speaks the line (their voice from EP["cast"], their mouth moves when they are in the picture).
     beat: the story beat this shot belongs to (hook, goal, obstacle1..3, low, solution, ending, fact, song) - the story gate counts them.
     sing: a sung line instead of a spoken one: {"lines": [{"text", "notes"}], "bpm", "chords", ...} (sing.py); the caption follows the sung words.
-    move: {actor: (x, y, scale[, flip])} - where an actor of the stage stands in this shot."""
+    move: {actor: (x, y, scale[, flip])} - where an actor of the stage stands in this shot.
+    song: a shot of a sing-along (EP["song"], the 2D song series of Dec 11 2026): the sung line it shows, exactly as in the lyrics (or a list of lines),
+          or "~" for a stretch with no singing (the song's breaks). The song's own timing lays these shots out: the cut sits on the song's half beat
+          before the line, the caption follows the sung words, the mouth of `who` (and of everyone in `also`) moves with them.
+    also: more actors whose mouths move with this line (a chorus)."""
     return dict(place=place, cam=cam, say=say, fx=list(fx), pcam=pcam, cam2=cam2, pcam2=pcam2, trans=trans, pause=pause, who=who, props=list(props), part=part,
-                actors=actors, q=q, hide=list(hide), fly=fly, tag=tag, speak=speak, beat=beat, sing=sing, move=move or {})
+                actors=actors, q=q, hide=list(hide), fly=fly, tag=tag, speak=speak, beat=beat, sing=sing, move=move or {}, song=song, also=list(also or ()))
 
 
 # ------------------------------------------------------------------ sound
@@ -109,11 +113,68 @@ def sung(ep, s):
     return mix.astype(np.float32), voc.astype(np.float32), [(w["w"], round(w["start"], 3), round(w["end"], 3)) for w in tm["words"]]
 
 
+SONG = {}
+
+
+def _nrm(t): return re.sub(r"[^a-z0-9' ]", "", t.lower().replace("-", " ")).split()
+
+
+def song_run(ep, shots, i0, t):
+    """A sing-along's song (EP["song"]: {"audio", "timing"}; the timing file is song_timing.py's: lines with their words, the mouth, the measured beat).
+    Lays the run of song shots that starts at shots[i0] on the song, which starts to play at film time t. Returns (the index after the run, the film time the song ends)."""
+    sg = ep["song"]
+    if not SONG.get("lines"): SONG.update(json.load(open(os.path.join(HERE, sg["timing"]))))
+    SONG.update(audio=os.path.join(HERE, sg["audio"]), T0=t, gain_db=sg.get("gain_db"))
+    B = 60 / SONG["bpm"]; g = B / 2; b0 = SONG["beat0"]; lines = SONG["lines"]; fps = SONG["fps"]; end = SONG["end"]; k = 0; run = []; i = i0
+    while i < len(shots) and shots[i].get("song"): run.append(shots[i]); i += 1
+    fl = lambda x: b0 + math.floor((x - b0) / g + 1e-6) * g; ce = lambda x: b0 + math.ceil((x - b0) / g - 1e-6) * g
+    for s in run:
+        want = list(s["song"]) if isinstance(s["song"], (list, tuple)) else [s["song"]]
+        s["sung"] = True; s["audio"] = None; s["bl"] = B; s["b0"] = t + b0; s["words"] = []; s["env"] = []; s["dur"] = 0; s["ls"] = None
+        if want == ["~"]: continue
+        ws = []
+        for txt in want:
+            if k >= len(lines): sys.exit(f"song shot '{txt}': the song has no more lines")
+            if _nrm(lines[k]["text"]) != _nrm(txt): sys.exit(f"song shot '{txt}' is not the next sung line: '{lines[k]['text']}'")
+            ws += lines[k]["words"]; k += 1
+        ls, le = ws[0]["start"], ws[-1]["end"]; s["ls"] = ls; s["le"] = le
+        s["v0"] = t + ls; s["dur"] = le - ls; s["words"] = [(w["w"], round(w["start"] - ls, 3), round(w["end"] - ls, 3)) for w in ws]; s["say"] = " ".join(w["w"] for w in ws)
+        s["env"] = SONG["mouth"][int(ls * fps):int(le * fps) + 2]; s["env_hz"] = fps
+    left = [l["text"] for l in lines[k:] if not l.get("extra")]
+    if left: sys.exit(f"{len(left)} sung lines have no shot; the next one: '{left[0]}'")
+    cuts = [None] * len(run); prev = 0.0
+    for q, s in enumerate(run):          # a sung line: the cut on the song's half beat before its first word (never before the line before it has ended)
+        if s["ls"] is not None:
+            c = fl(s["ls"] - 0.10)
+            if q == 0: c = 0.0
+            pe = max([r["le"] for r in run[:q] if r["ls"] is not None] or [0.0])
+            if c < pe - 0.05: c = ce(pe - 0.05) if ce(pe - 0.05) < s["ls"] else pe
+            cuts[q] = max(c, prev + g if q else 0.0); prev = cuts[q]
+    q = 0
+    while q < len(run):                  # the breaks: from a beat after the last sung word to the next line's cut, shared evenly on the beat by the "~" shots there
+        if cuts[q] is not None: q += 1; continue
+        r = q
+        while r < len(run) and cuts[r] is None: r += 1
+        pe = max([x["le"] for x in run[:q] if x["ls"] is not None] or [0.0]); a = 0.0 if q == 0 else max(cuts[q - 1] + g, ce(pe + 0.12)); b = cuts[r] if r < len(run) else end
+        for m in range(q, r): cuts[m] = a if m == q else fl(a + (b - a) * (m - q) / (r - q))
+        if q and cuts[q] >= b: sys.exit(f"song shot {i0 + q} ('~'): no room for a break here (the next line starts {b - pe:.1f} s after the last one ends)")
+        q = r
+    for q, s in enumerate(run):
+        s["t0"] = t + cuts[q]; s["t1"] = t + (cuts[q + 1] if q + 1 < len(run) else end)
+        if s["ls"] is None: s["v0"] = s["t0"]
+        if s["t1"] - s["t0"] < 0.3: sys.exit(f"song shot {i0 + q} would be {s['t1'] - s['t0']:.2f} s long: {s['song']}")
+    return i, t + end
+
+
 def voice_lines(ep, shots):
     import sing, wordsync
     v0_ = ep.get("voice", "af_heart"); sp0 = ep.get("speed", 0.9); t = ep.get("lead_in", 0.4); miss = 0; tot = 0; GAP_ = ep.get("gap", GAP); cast = ep.get("cast", {})
     beat = bool(ep.get("beat")); hz = FPS if beat else 12; SYNC.clear(); SYNC.update(onset=[], suspect=[], unaligned=[], sung_on_beat=[], cuts=0, cuts_on_grid=0)
-    for s in shots:
+    skip = 0
+    for si, s in enumerate(shots):
+        if si < skip: continue
+        if s.get("song"):       # the sing-along's song: the whole run of song shots is laid on the song's own timing
+            skip, t = song_run(ep, shots, si, t); t += ep["song"].get("after", 0.35); continue
         s["t0"] = t; s["sung"] = False
         if s.get("sing"):
             mix, voc, words = sung(ep, s); s["say"] = " ".join(w[0] for w in words); s["audio"] = mix * .9; s["dur"] = len(mix) / SR; s["words"] = words; s["sung"] = True
@@ -145,7 +206,9 @@ def voice_lines(ep, shots):
     if beat:        # 3D "cut_mode: beat": every cut sits on the music (its half-beat grid), inside the silence before the line; the voice does not move
         g = BEAT / 2
         for i in range(1, len(shots)):
-            s = shots[i]; p = shots[i - 1]; lo = max(s["t0"] - 0.24, p["v0"] + p["dur"] + 0.06); hi = (s["v0"] - 0.04) if s["dur"] else s["t0"] + 0.08
+            s = shots[i]; p = shots[i - 1]
+            if s.get("song") or p.get("song"): continue      # a song's cuts sit on the song's own beat, and the song starts and ends where it does
+            lo = max(s["t0"] - 0.24, p["v0"] + p["dur"] + 0.06); hi = (s["v0"] - 0.04) if s["dur"] else s["t0"] + 0.08
             c = [k * g for k in range(int(lo / g), int(hi / g) + 2) if lo <= k * g <= hi]; SYNC["cuts"] += 1
             if c: s["t0"] = min(c, key=lambda x: abs(x - s["t0"])); p["t1"] = s["t0"]; SYNC["cuts_on_grid"] += 1
     return t, miss, tot
@@ -162,6 +225,8 @@ def when(s, at):
                 k += 1
                 if k == nth: return s["v0"] + (a if at[0] == "w" else b)
         raise KeyError(f"word '{parts[1]}' is not in the line: {s['say']}")
+    if at.startswith("b:"):        # "b:2" the second beat after the shot's first beat (the song's beat in a song shot, the show's music elsewhere)
+        B = s.get("bl", BEAT); o = s.get("b0", 0.0); return o + (math.ceil((s["t0"] - o) / B - 1e-6) + float(at[2:])) * B
     if at.startswith("end"): return s["v0"] + s["dur"] + (float(at[3:]) if len(at) > 3 else 0)
     if at.startswith("wait:"): return s["v0"] + s["dur"] + GAP + float(at[5:])
     raise KeyError(at)
@@ -277,7 +342,8 @@ class Film:
 
     def idle_beat(self, i, a, s, fly, busy):
         """idle() in the music's tempo: one breath a beat, a tail swing a beat, a head sway every two beats, all starting on the music's half-beat grid."""
-        aid, kind = a[0], a[1]; p = f"s{i}_{aid}"; g = BEAT / 2; t0 = math.ceil(s["t0"] / g - 1e-6) * g; d = max(g, s["t1"] - t0); r = self.rnd; js = []
+        BEAT = s.get("bl", globals()["BEAT"]); o_ = s.get("b0", 0.0)      # a song shot moves in the song's tempo, on the song's beat
+        aid, kind = a[0], a[1]; p = f"s{i}_{aid}"; g = BEAT / 2; t0 = o_ + math.ceil((s["t0"] - o_) / g - 1e-6) * g; d = max(g, s["t1"] - t0); r = self.rnd; js = []
         R = lambda x: max(1, int(d / x) | 1)
         if kind == "milo":
             js.append(f'tl.to("#{p}-body",{{scaleY:1.035,scaleX:.98,svgOrigin:"0 0",duration:{g:.4f},yoyo:true,repeat:{R(g)},ease:"sine.inOut"}},{t0:.3f});')
@@ -455,6 +521,16 @@ class Film:
             t = when(s, f[1]); p = P(f[2])
             self.add(f'tl.set("#{p}-eye-lid",{{opacity:1}},{t - .9:.2f});tl.set("#{p}-eye-lid",{{opacity:0}},{t - .5:.2f});tl.set("#{p}-eye-lid",{{opacity:1}},{t:.2f});'
                      f'tl.to("#{p}-neck",{{rotation:9,svgOrigin:"190 -330",duration:1.2,ease:"sine.inOut"}},{t:.2f});'); self.ev(t - .9, "action", f"{f[2]} blinks slowly"); self.ev(t, "action", f"{f[2]} falls asleep")
+        elif k == "bounce":         # a dance bounce that lands on every beat, from `at` to the end of the shot (or n beats): ("bounce", at, who[, height, n]); no sound
+            t = when(s, f[1]); BT = s.get("bl", BEAT); amp = f[3] if len(f) > 3 and f[3] else 30; n = f[4] if len(f) > 4 and f[4] else max(1, int((s["t1"] - t) / BT + 0.2))
+            self.add(f'tl.to("#{P(f[2])}",{{y:"-={amp}",duration:{BT / 2:.4f},yoyo:true,repeat:{2 * n - 1},ease:"sine.inOut"}},{t:.3f});'); self.ev(t, "action", f"{f[2]} dances")
+        elif k == "sway":           # side to side, one beat each way: ("sway", at, who[, degrees, n beats]); it turns about the feet
+            t = when(s, f[1]); BT = s.get("bl", BEAT); dg = f[3] if len(f) > 3 and f[3] else 5; n = f[4] if len(f) > 4 and f[4] else max(2, int((s["t1"] - t) / BT + 0.2)); te = min(s["t1"] - .05, t + n * BT)
+            self.add(f'tl.fromTo("#{P(f[2])}",{{rotation:{-dg},svgOrigin:"0 0"}},{{rotation:{dg},duration:{BT:.4f},yoyo:true,repeat:{n - 1},ease:"sine.inOut"}},{t:.3f});tl.to("#{P(f[2])}",{{rotation:0,duration:.12}},{te - .12:.3f});'); self.ev(t, "action", f"{f[2]} sways")
+        elif k == "flap":           # Milo's wings on the beat: ("flap", at, who[, n beats])
+            t = when(s, f[1]); BT = s.get("bl", BEAT); n = f[3] if len(f) > 3 and f[3] else max(1, int((s["t1"] - t) / BT + 0.2)); p = P(f[2])
+            self.add(f'tl.fromTo("#{p}-wl",{{rotation:-6,svgOrigin:"-96 -182"}},{{rotation:44,duration:{BT / 2:.4f},yoyo:true,repeat:{2 * n - 1},ease:"sine.inOut"}},{t:.3f});'
+                     f'tl.fromTo("#{p}-wr",{{rotation:6,svgOrigin:"96 -182"}},{{rotation:-44,duration:{BT / 2:.4f},yoyo:true,repeat:{2 * n - 1},ease:"sine.inOut"}},{t:.3f});'); self.ev(t, "action", f"{f[2]} flaps")
         elif k == "snd": self.snd.append((when(s, f[1]), f[2]))
         else: raise KeyError(k)
 
@@ -500,6 +576,8 @@ class Film:
             self.ev(s["t0"], "new place" if (i == 0 or self.shots[i - 1]["place"] != s["place"]) else "new shot", f'{art.PLACE[s["place"]]} {s["tag"]}'.strip())
             for a in actors: self.add(self.idle(i, a, s, a[0] in fly))
             if s["who"] and any(a[0] == s["who"] for a in actors): self.add(self.talk(i, s, s["who"]))
+            for w_ in s.get("also") or ():
+                if w_ != s["who"] and any(a[0] == w_ for a in actors): self.add(self.talk(i, s, w_))
             if s["trans"] == "iris" and i:
                 t = s["t0"]; self.add(f'tl.fromTo("#iris",{{scale:0}},{{scale:1,duration:.34,ease:"power2.in"}},{t - .36:.2f});tl.to("#iris",{{scale:0,duration:.4,ease:"power2.out"}},{t + .02:.2f});'); self.snd.append((t - .3, "whoosh"))
             for f in s["fx"]:
@@ -569,12 +647,24 @@ def plan_gate(film, total, ep):
             if ix[1] != len(film.shots) - 4: fails.append("the second main intro must be the LAST four shots of the episode (after the goodbye)")
             # the goodbye asks to like and subscribe (owner, Nov 27 2026 7:29 PM): Milo's last shot before the closing intro says intro.SUBSCRIBE_LINE.
             # New Zoo long episodes only (za_ep17+, zc_ep17+); older episodes keep their goodbye. Never in a Short (no intro there), never on Gizmo.
-            _m = re.match(r"z[ac]_ep(\d+)$", str(ep.get("id", "")))
-            if not gz_ep and _m and int(_m.group(1)) >= 17 and len(film.shots) > 5:
+            _m = re.match(r"z[ac]_ep(\d+)$", str(ep.get("id", ""))); _sm = re.match(r"zm_ep(\d+)$", str(ep.get("id", "")))      # zm: the 2D song series (Dec 11 2026), from its first episode
+            if not gz_ep and ((_m and int(_m.group(1)) >= 17) or _sm) and len(film.shots) > 5:
                 _g = film.shots[len(film.shots) - 5]
                 if "like and subscribe" not in (_g.get("say") or "").lower() or _g.get("who") != "milo":
                     fails.append("the shot right before the closing main intro must be Milo saying intro.SUBSCRIBE_LINE (the goodbye asks to like and subscribe; CLAUDE.md, owner Nov 27 7:29 PM)")
-    if not film.portrait:
+    if not film.portrait and ep.get("kind") == "song":
+        # a sing-along (the 2D song series, owner Dec 11 2026): as long as the song needs (CLAUDE.md: songs have no minimum length), a new place with every part
+        # of the song, the hook question first, the song under way within the first 30 s, and something new to look at all through it
+        sg = [s for s in film.shots if s.get("song")]; res["song"] = {"starts": round(SONG.get("T0", 0), 1), "seconds": round(SONG.get("end", 0), 1), "bpm": SONG.get("bpm"), "lines": sum(1 for s in sg if s.get("ls") is not None),
+                                                                     "shots": len(sg), "singer": "the song engine's sung vocal (ACE-Step), not a voice synthesized onto notes"}
+        if not sg: fails.append("a song episode with no song shots")
+        if len(real) < 4: fails.append(f"only {len(real)} places (a sing-along needs 4)")
+        if total > 300: fails.append(f"{total:.0f} s long (a sing-along stays under 300 s)")
+        if sg and SONG.get("T0", 99) > 30: fails.append(f"the song starts at {SONG['T0']:.0f} s: it must be under way inside the first 30 s")
+        if film.shots[0]["v0"] > 1.0 or not film.shots[0]["q"]: fails.append("the first shot must be the hook question, spoken in the first 5 seconds")
+        if SONG.get("STAND_IN"): fails.append("the song's timing is a stand-in (STAND_IN in its timing file): no sung take is chosen yet, stills only")
+        if SONG.get("bad_lines"): fails.append("the singer did not sing these lines as written (song_timing.py): " + "; ".join(SONG["bad_lines"]))
+    elif not film.portrait:
         if len(real) < 6: fails.append(f"only {len(real)} places (need 6)")
         if total - t_intro < 300: fails.append(f"only {total - t_intro:.0f} s of its own content ({total:.0f} s with the main intro; need 300 without it)")
         if total > 390: fails.append(f"{total:.0f} s long (at most 390, the main intro included)")
@@ -616,6 +706,9 @@ def mix_parts(film, total, ep):
         env = np.convolve(env, np.ones(3600) / 3600, mode="same")
         mu = music(total + .5); fade = np.minimum(1, np.minimum(np.arange(len(mu)) / SR / 1.0, (len(mu) - np.arange(len(mu))) / SR / 2.0)); m = min(n, len(mu))
         bed[:m] += mu[:m] * env[:m] * fade[:m] * ep.get("music", 0.5)
+    if SONG.get("T0") is not None:      # a sing-along: the lesson bed is silent while the song plays (the song is laid over the film's sound in main(), at full quality)
+        a0 = int(SONG["T0"] * SR); a1 = min(n, int((SONG["T0"] + SONG["end"]) * SR)); fi = int(SR * .3); hold = np.ones(n, np.float32); hold[a0:a1] = 0
+        hold[max(0, a0 - fi):a0] = np.linspace(1, 0, a0 - max(0, a0 - fi)); hold[a1:min(n, a1 + fi)] = np.linspace(0, 1, min(n, a1 + fi) - a1); bed *= hold
     scores = []
     for i, s in enumerate(film.shots):      # a score played on recorded instruments across several shots (score_intro.py); the lesson bed steps aside, the score dips under the voice
         if not s.get("score"): continue
@@ -631,6 +724,7 @@ def mix_parts(film, total, ep):
         bed *= hold; m = min(len(sc), n - a0); scores.append((a0, sc[:m] * duck[a0:a0 + m] * s.get("score_gain", 1.0)))
     for a0, x in scores: bed[a0:a0 + len(x)] += x      # Dec 6 2026 (za_ep35): every score is added AFTER all the holds; before, the main intro's hold (and its 0.3 s ramp) also wiped the end of a score right before it (a hole in the sound at 14.4 s). Same result when the scores' hold ranges do not touch (every older episode)
     for t, name in film.snd:
+        if SONG.get("T0") is not None and SONG["T0"] - .1 <= t <= SONG["T0"] + SONG["end"] + .1: continue      # no pop, boing or ding on top of a song
         x = sfx(name) * (0.5 if name in ("pop", "tick") else 0.7); a0 = int(max(0, t) * SR); bed[a0:a0 + len(x)] += x[:n - a0]
     return voice, bed
 
@@ -638,6 +732,26 @@ def mix_parts(film, total, ep):
 def mix_audio(film, total, ep):
     voice, bed = mix_parts(film, total, ep)
     return np.clip(voice + bed, -1, 1)
+
+
+def lufs(path, a=None, b=None):
+    cmd = ["ffmpeg", "-hide_banner", "-nostats"] + (["-ss", f"{a:.2f}"] if a is not None else []) + (["-to", f"{b:.2f}"] if b is not None else []) + ["-i", path, "-af", "ebur128", "-f", "null", "-"]
+    m = re.findall(r"I:\s+(-?[0-9.]+) LUFS", subprocess.run(cmd, capture_output=True, text=True).stderr)
+    return float(m[-1]) if m else None
+
+
+def song_mix(wav, out, sid, total):
+    """The sing-along's song over the film's sound, at the song's own quality (48 kHz stereo; the film's voices and music are 24 kHz mono and are put in the middle).
+    The song is set a little louder than the spoken parts before it (gain_db in EP["song"] fixes it by hand)."""
+    T0, end = SONG["T0"], SONG["end"]; g = SONG.get("gain_db")
+    if g is None:
+        a = lufs(wav, 0, max(1.0, T0)); b = lufs(SONG["audio"], 0, end); g = max(-14.0, min(6.0, (a + 1.5) - b)) if a is not None and b is not None and a > -60 else 0.0
+    SONG["gain_used_db"] = round(g, 2); o = os.path.join(out, sid + "_song.wav")
+    fc = (f"[0:a]aresample=48000,aformat=channel_layouts=stereo[a];[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{end:.3f},afade=t=out:st={end - .35:.3f}:d=0.35,"
+          f"volume={g:.2f}dB,adelay={int(round(T0 * 1000))}:all=1[b];[a][b]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.97[m]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-i", SONG["audio"], "-filter_complex", fc, "-map", "[m]", "-c:a", "pcm_s16le", o], check=True)
+    print("SONG laid at", round(T0, 2), "s, gain", SONG["gain_used_db"], "dB ->", o)
+    return o
 
 
 def need_4k(path, portrait):
@@ -673,13 +787,15 @@ def main():
     if voiced and "--plan" not in sys.argv and not arg("--stills"): sys.exit("NOT RENDERED: " + res["fails"][-1])      # no render and no sound file with a sung or hummed voice
     on = SYNC.get("onset") or [0]; g = BEAT / 2; cuts = [s["t0"] for s in shots[1:]]
     res["sync"] = {"pauses_checked": len(SYNC.get("onset", [])), "onset_err_mean_ms": round(1000 * float(np.mean(on)), 1), "onset_err_max_ms": round(1000 * float(max(on)), 1),
-                   "suspect_words": SYNC.get("suspect", []), "cuts": len(cuts), "cuts_on_the_half_beat": sum(1 for c in cuts if abs(c / g - round(c / g)) * g < 0.021),
-                   "songs_entering_on_a_beat": f'{sum(1 for x in SYNC.get("sung_on_beat", []) if abs(x - round(x)) < 0.01)}/{sum(1 for s in shots if s.get("sung"))}', "process": "3D (beat)" if ep.get("beat") else "first cartoon process"}
+                   "suspect_words": SYNC.get("suspect", []), "cuts": len(cuts), "cuts_on_the_half_beat": sum(1 for s_ in shots[1:] if abs((s_["t0"] - s_.get("b0", 0.0)) / (s_.get("bl", BEAT) / 2) - round((s_["t0"] - s_.get("b0", 0.0)) / (s_.get("bl", BEAT) / 2))) * (s_.get("bl", BEAT) / 2) < 0.021),
+                   "songs_entering_on_a_beat": f'{sum(1 for x in SYNC.get("sung_on_beat", []) if abs(x - round(x)) < 0.01)}/{sum(1 for s in shots if s.get("sung") and s.get("sing"))}', "process": "3D (beat)" if ep.get("beat") else "first cartoon process"}
     if ep.get("beat") and SYNC.get("suspect"): res["fails"].append("check the pronunciation: " + "; ".join(SYNC["suspect"]))
     json.dump({"id": sid, "total": total, "bpm": BPM, "beats": [round(k * BEAT, 4) for k in range(int(total / BEAT) + 1)] if ep.get("beat") else [], "plan": res, "events": ev,
+               "song": ({"T0": SONG["T0"], "end": SONG["end"], "bpm": SONG["bpm"], "beat0": SONG["beat0"]} if SONG.get("T0") is not None else None),
                "shots": [{k: s.get(k) for k in ("place", "say", "t0", "t1", "v0", "dur", "words", "part", "q", "tag", "who", "beat", "sung")} for s in shots]}, open(os.path.join(out, sid + "_timing.json"), "w"), indent=1)
     print(json.dumps(res, indent=1))
     if "--plan" in sys.argv: sys.exit(1 if res["fails"] else 0)
+    if SONG.get("STAND_IN") and not arg("--stills"): sys.exit("NOT RENDERED: the song is a stand-in, no sung take is chosen yet (docs/SONG_RUN.md step 4)")
     for f, d in ((os.path.join(STUDIO, "vendor/package/dist/gsap.min.js"), "gsap.min.js"), (os.path.join(STUDIO, "vendor/f/package/files/baloo-2-latin-800-normal.woff2"), "baloo.woff2"),
                  (os.path.join(REPO, ep.get("wm", "brand/zoo") + "/watermark.png"), "watermark.png"), (os.path.join(REPO, ep.get("wm", "brand/zoo") + "/watermark_short.png"), "watermark_short.png")):      # EP["wm"]: another channel's mark (Gizmo: "brand/gizmo")
         shutil.copy(f, os.path.join(proj, "assets", d))
@@ -690,6 +806,7 @@ def main():
         r = subprocess.run(["hyperframes", "snapshot", "--at", arg("--stills"), "--json"], cwd=proj, env=env, capture_output=True, text=True)
         print(r.stdout[-1500:], r.stderr[-800:]); return
     wav = os.path.join(out, sid + ".wav"); sf.write(wav, mix_audio(film, total, ep), SR)
+    if SONG.get("T0") is not None: wav = song_mix(wav, out, sid, total)
     if "--wav" in sys.argv: print("WAV", wav, round(total, 2), "s"); return      # the sound alone (to put new sound on a finished file whose picture does not change)
     silent = os.path.join(out, sid + "_silent.mp4"); res_flag = "portrait-4k" if portrait else "landscape-4k"
     cmd = ["hyperframes", "render", "-f", str(FPS), "-q", "standard", "--crf", "17", "-o", silent, "--quiet"]

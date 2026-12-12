@@ -6668,13 +6668,46 @@
   "date": "2026-12-19",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Blows a Fountain Out of the Sea?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 11 2026 about 7:50 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVsoLppvrzQg52M6si): Ocean week, Tula the sea turtle and a whale."
+  "note": "Claimed Dec 11 2026 about 7:50 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVsoLppvrzQg52M6si): Ocean week, Tula the sea turtle and a whale. Built and checked the same day (run note docs/cartoon/runs/za_ep50.md): plan check, listen.py --episode, stills of every shot (end r1-r3, middle, start, fix rounds r1-r3), 4K render 1 of 1, pace 0 over 8 s (longest 6.8 s), watermark and corner sheets, bookends, frames of the render (117) and of the AV1 file (117), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py. Nobody has heard the voices or the tunes.",
+  "description": "Who blows a fountain out of the sea? A tall, white fountain shoots up far from Tula's reef, and Tula the sea turtle wants to know who is making it. Is it a big wave? A rain cloud? A jumping fish? Every time Tula swims closer, the fountain is gone! Then Tula has her very own idea. A gentle ocean adventure for ages 2-6 about keeping still and waiting, with questions to answer, moves to copy and a little tune.\nKids see that a whale breathes air through a blowhole on the top of its head, that the tall white spout is the whale breathing out (its warm breath, not water), and that a whale swims up to the top of the water to breathe.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic (whale myths debunked); Smithsonian Ocean (humpback whale spout); NOAA Stellwagen Bank National Marine Sanctuary (whale behaviors); CIMI (blowholes); Journey North (gray whales for kids).\n\n#TheAnimatedZoo #Whale #OceanAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "whale",
+   "whale for kids",
+   "whale cartoon",
+   "whale blowhole",
+   "whale spout",
+   "how do whales breathe",
+   "sea turtle for kids",
+   "ocean animals for kids",
+   "sea animals for kids",
+   "under the sea",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep50.jpg",
+  "thumb_text": "WHOOSH!",
+  "seconds": 361.0,
+  "hashtags_topic": [
+   "#Whale",
+   "#OceanAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Whale",
+   "#OceanAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  },
  {
   "file": "cartoon/zm_ep01.mp4",

@@ -1,8 +1,9 @@
 # gc_ep19 "How Do Snowflakes Form? Gizmo Explains" (Gizmo daily run, Dec 11 9:56 PM to Dec 12 ET, session_014CFVfWH25ftXXW1FSLzSat)
 
 ## Result in one line
-A new 2D explainer on how snowflakes form (Gizmo's main intro at both ends) and its three Shorts were built and checked and left "to_upload"
-(explainer Dec 14 2:10 PM; Shorts Dec 15 7:10 PM, Dec 16 12:10 PM, Dec 17 8:10 AM). Upload: see the section at the end.
+A new 2D explainer on how snowflakes form (Gizmo's main intro at both ends) and its three Shorts were built and checked,
+and scheduled on Gizmo Explains: explainer b_zV4MOuTSU Dec 14 2:10 PM; Shorts FBToaOttrtM Dec 15 7:10 PM, ly64R2pgKk4 Dec 16 12:10 PM,
+fW1TwweRbhY Dec 17 8:10 AM (review.py PASS x4, upload_guard OK TO UPLOAD x4).
 
 `upload_guard.py --audit --channel gizmo` at the start: 72 live, 0 failures. `--next explainer --channel gizmo`: nothing unfinished, no Shorts missing,
 nothing waiting; "How Do Snowflakes Form?" (angle "water vapor freezes on a tiny speck in a cloud; six sides"), id gc_ep19; claimed in d4ff316.
@@ -62,3 +63,18 @@ Safe: copy-me actions are wiggling fingers up high, arms out and a slow sway, dr
 - How Gizmo's voice and the music sound to a person (listen.py measures; it does not hear); how "vapor", "pollen" and "crystal" sound (not phonemize-checked).
 - Motion (vapor moving in, the crystal and arms growing, the flake falling, the crystals sticking) was looked at in still frames only, not at speed.
 - review.py: no lesson spec for the word check, no --job for the scene plan (as for gc_ep01-18). No dub tracks (the 3-language rule waits for Noelson's yes).
+
+## Upload
+Dec 12 about 12:45-1:10 AM ET: no Zoo upload commit in the hours before (last Zoo commit 21:47, za_ep50 listen files); upload_guard printed OK TO UPLOAD for each;
+Studio showed no limit message. Studio was on The Animated Zoo and was switched with avatar menu > Switch account > Gizmo Explains; drawer name "Gizmo Explains"
+and URL id UCJaMYOrKCEA54kaOMyYNiKQ read before arming (zup refuses any other) and in zread before every Schedule; window.__SHA = 4333436 (the to_upload commit),
+__PLAN = upload_plan_gizmo_v3.json (studio-upload2.js helpers pasted with zmeta reading __PLAN and zup checking Gizmo's name and id); zlive live = [] for all four
+titles (Videos list 27 rows with gc_ep18 as control, Shorts list 30 rows with gc_ep18's Short 1 as control); each armed file's size matched the local file (Short 2's
+first zup was refused for a size I had typed wrong, the silent file's; nothing was armed; re-run with the right size); made for kids, custom thumbnail (data: image in
+the dialog); date by clicking the day in the open calendar, time by ztime + typing + Return. On the explainer the "blank click" at (420, 320) landed on the
+"Save or publish" box and folded the Schedule section (no visibility was picked: all three radios read false); it was opened again by script and read Dec 14 2:10 PM
+before Schedule; for the Shorts the blank click went to the footer (620, 530). The "still checking your content" notice (explainer, Shorts 1 and 3) acknowledged with
+Got it; each confirmation read; ids committed one by one (2f1e75b, b346880, 6b1aab3, ab4c905):
+explainer b_zV4MOuTSU Dec 14 2:10 PM; Shorts FBToaOttrtM Dec 15 7:10 PM, ly64R2pgKk4 Dec 16 12:10 PM, fW1TwweRbhY Dec 17 8:10 AM. The Shorts list then showed
+the three rows "Scheduled" Dec 15/16/17; the Videos list showed the explainer row "Pending" (still processing 4K at the time; the confirmation read "will be set to
+public on December 14, 2026 at 2:10 PM"). Studio switched back to The Animated Zoo and its name and id (UC1YuY8nqnViTtm85qxE_M1w) read.

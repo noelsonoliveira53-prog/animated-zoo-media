@@ -151,7 +151,7 @@ def SHOWN(sel): return ("fromto", 0.02, sel, {"opacity": 1}, {"opacity": 1, "dur
 def BLINK(at, who="solo", n=1): return ("to", at, f"#{{p}}{who}-eye-lid", {"keyframes": [{"opacity": 1, "duration": .1}, {"opacity": 0, "duration": .1}, {"opacity": 0, "duration": .3}] * n}, f"{who} blinks")
 def EYEPULSE(at, who="solo", n=2): return PULSE(at, f"#{{p}}{who}-eye", 1.25, n)
 def BELLY(at, who, n=2): return PULSE(at, f"#{{p}}{who}-belly", 1.1, n)
-def STRETCH(at, who, n=1): return ("to", at, f"#{{p}}{who}", {"scaleY": 1.07, "svgOrigin": "0 0", "duration": .35, "yoyo": True, "repeat": 2 * n - 1, "repeatDelay": .5, "ease": "sine.inOut"}, f"{who} stretches up tall")
+def STRETCH(at, who, n=1): return ("to", at, f"#{{p}}{who}-all", {"scaleY": 1.07, "svgOrigin": "0 0", "duration": .35, "yoyo": True, "repeat": 2 * n - 1, "repeatDelay": .5, "ease": "sine.inOut"}, f"{who} stretches up tall")
 def DIG(at, who="m1", pid="puff", n=4):
     return [("fromto", 0.02, "#{p}%s" % pid, {"opacity": 0}, {"opacity": 0, "duration": .1}, ""),
             ("to", at, "#{p}%s" % pid, {"opacity": 1, "duration": .1}, ""),
@@ -170,21 +170,21 @@ def PATCHSIDE(at, who="m1"): return NOFLICK(who)
 # ------------------------------------------------------------------ props and cameras (16:9: (x, y, width); 9:16: (x, y, height))
 TOPC = (H1 - 40, GY - 150, 900); TOPP = (H1, GY - 120, 1250)                                 # the guard on top of the hill
 GQ = (H1 - 120, GY - 190, 1250); GQP = (H1, GY - 330, 1900)                                   # questions on the guard: room for the signs
-SFW = (960, 640, 1920); SFWP = (1000, 560, 2500)                                              # sandflat, wide: the guard and the family
+SFW = (960, 640, 1920); SFWP = (910, 560, 2800)                                              # sandflat, wide: the guard and the family
 FAM = (620, 790, 1250); FAMP = (520, 700, 1600)                                               # the family digging
 RW = (960, 600, 1920); RWP = (900, 560, 2500)                                                 # rocky, wide
 FACE = C("cactusspot", "solo", "head", 760, -40, 20); FACEP = V("cactusspot", "solo", "head", 1100, -20, 80)   # the big meerkat's face
 SOLOB = C("cactusspot", "solo", "all", 1300, -60, 0); SOLOBP = WV("cactusspot", ["solo"], floor=.74, top=.42, pad=.2)
 SOLOQ = C("cactusspot", "solo", "all", 1600, -80, -90); SOLOQP = (1180, 330, 1900)
 CW = (960, 600, 1920); CWP = (820, 560, 2400)                                                 # cactusspot wide: Sandy and the meerkat
-HW = (1000, 640, 1920); HWP = (840, 600, 2300)                                                # hotdunes: the sunbathers and Sandy
-SUNC = (840, 700, 1300); SUNP = (840, 640, 1700)                                              # the three sunbathers
+HW = (1000, 640, 1920); HWP = (1060, 600, 2600)                                                # hotdunes: the sunbathers and Sandy
+SUNC = (840, 700, 1300); SUNP = (840, 660, 1900)                                              # the three sunbathers
 SUNQ = (840, 640, 1600); SUNQP = (840, 520, 2100)
-TUM = C("hotdunes", "s2", "body", 700, 60, 0); TUMP = V("hotdunes", "s2", "body", 900, 20, 60)   # one tummy, close
+TUM = C("hotdunes", "s2", "all", 1050, 80, 10); TUMP = V("hotdunes", "s2", "all", 1500, 20, 60)   # one tummy, close
 BRD = (960, 560, 1700); BRDP = (960, 560, 1600)
 LOOKB = lambda s=1.0, nm="lb", x=960, y=820, px=960, py=820, ps=.62, hid=False: prop(nm, A.lookboard, x, y, s, hid, p=(px, py, ps))
-GLARE = lambda s=1.0, nm="gc", x=960, y=560, px=960, py=560, ps=.72, hid=False: prop(nm, A.glarecard, x, y, s, hid, p=(px, py, ps))
-BELLYC = lambda s=1.0, nm="bc", x=960, y=560, px=960, py=560, ps=.72, hid=False: prop(nm, A.bellycard, x, y, s, hid, p=(px, py, ps))
+GLARE = lambda s=1.0, nm="gc", x=960, y=560, px=960, py=560, ps=.62, hid=False: prop(nm, A.glarecard, x, y, s, hid, p=(px, py, ps))
+BELLYC = lambda s=1.0, nm="bc", x=960, y=560, px=960, py=560, ps=.62, hid=False: prop(nm, A.bellycard, x, y, s, hid, p=(px, py, ps))
 LBC = (960, 560, 1700); LBP = (720, 560, 1500)
 
 
@@ -207,7 +207,7 @@ SHOTS = [
     # ---------------------------------------------------------------- PART 1: the guard stands tall to look far
     S("sandflat", TOPC, "Here is the first secret. One meerkat climbs up high, and stands up tall, on its two back legs.", part=1, q=True, tag="secret 1: up high",
       pcam=TOPP, cam2=W(TOPC, .9), pcam2=W(TOPP, .92), actors=[GU()], props=[HILL()],
-      fx=[NOFLICK(), ("fromto", 0.02, "#{p}guard_w", {"y": 160}, {"y": 160, "duration": .05}, ""), ("to", "w:climbs", "#{p}guard_w", {"y": 0, "duration": 1.2, "ease": "sine.out"}, "the meerkat climbs up out of the hole"),
+      fx=[NOFLICK(), ("to", 0.02, "#{p}guard_w", {"y": "+=170", "duration": .05}, ""), ("to", "w:climbs", "#{p}guard_w", {"y": "-=170", "duration": 1.2, "ease": "sine.out"}, "the meerkat climbs up out of the hole"),
           BOB("w:tall,", "guard", 2), LOOK("w:back", -6)],
       words=[("w:two", "TWO LEGS!", .3, .32, .9, "sun", (.5, .3), .8)]),
     S("sandflat", GQ, "Hmm. Why does it stand up so tall? To look far away, or to take a nap?", part=1, q=True, tag="question 1a: look or nap", pause=3.2,
@@ -216,7 +216,7 @@ SHOTS = [
     S("sandflat", W(TOPC, .96), "To look far away! It looks up at the sky, and out over the sand.", part=1, tag="it looks at the sky and the sand",
       pcam=TOPP, cam2=W(TOPC, 1.06), pcam2=W(TOPP, 1.04), actors=[GU()], props=[HILL()],
       fx=[NOFLICK(), LOOK("w:sky,", -26), LOOK("w:sand.", 14), BOB("w:far", "guard", 2)],
-      words=[("w:sky,", "THE SKY!", .3, .3, .8, "sun", (.5, .3), .75), ("w:sand.", "THE SAND!", .3, .46, .8, "sun", (.5, .42), .75)]),
+      words=[("w:sky,", "THE SKY!", .3, .3, .8, "sun", (.5, .3), .75), ("w:sand.", "THE SAND!", .3, .46, .8, "sun", (.5, .68), .75)]),
     S("sandflat", SFW, "This meerkat is the guard. The guard watches, while the others look for food. Dig, dig, dig!", part=1, tag="the guard watches, the others dig",
       pcam=SFWP, cam2=W(SFW, 1.03), pcam2=W(SFWP, .95), props=[HILL(), PUFF("p1", 380), PUFF("p2", 600), PUFF("p3", 820)],
       fx=[NOFLICK(), LOOK("w:guard.", -16), BOB("w:watches,", "guard", 2), *DIG("w:Dig,:1", "m1", "p1"), *DIG("w:dig,:2", "m2", "p2"), *DIG("w:dig!", "m3", "p3", 3),
@@ -227,15 +227,15 @@ SHOTS = [
       fx=[NOFLICK(), LOOK("w:this", -22), LOOK("w:that", 16), LOOK("w:carefully.", -6), BOB("w:watch!", "guard", 2)],
       words=[("w:watch!", "KEEP WATCH!", .3, .3, .8, "sun", (.5, .3), .7)]),
     S("paper", LBC, "Look! Up high, the tall meerkat can see far, far away. Down low, the little one sees only grass!", part=1, tag="board: up high, down low",
-      pcam=LBP, cam2=W(LBC, 1.04), pcam2=(1180, 560, 1560), props=[LOOKB()],
+      pcam=LBP, cam2=W(LBC, 1.04), pcam2=(1060, 600, 1700), props=[LOOKB()],
       fx=[PULSE("w:high,", "#{p}lb-hi", 1.06, 1), SHOW("w:see", "#{p}lb-lh", "a long line: it sees far away"), PULSE("w:away.", "#{p}lb-tree", 1.12, 2),
           PULSE("w:low,", "#{p}lb-lo", 1.08, 1), SHOW("w:grass!", "#{p}lb-ll", "a short line: it sees only grass")],
       words=[("w:away.", "SO FAR!", .82, .3, .8, "sun", (.72, .3), .75)]),
     S("paper", Q20(LBC), "Hmm. Who can see farther? The meerkat up high, or the meerkat down low?", part=1, q=True, tag="question 1b: who sees farther", pause=3.2,
-      pcam=W(LBP, 1.12), cam2=W(Q20(LBC), 1.04), pcam2=W(LBP, 1.18), props=[LOOKB(.9, py=900, ps=.56)],
+      pcam=(960, 640, 1900), cam2=W(Q20(LBC), 1.04), pcam2=(960, 640, 2000), props=[LOOKB(.9, py=900, ps=.56)],
       fx=[SHOWN("#{p}lb-lh"), SHOWN("#{p}lb-ll"), PULSE(0.6, "#{p}lb-hi", 1.05, 2), ("signs", "w:high,", ["UP HIGH", "DOWN LOW"], 0, "wait:2.0")]),
     S("paper", LBC, "Up high! Standing tall on the hill, the guard can see far.", part=1, tag="up high sees far",
-      pcam=(1180, 560, 1560), cam2=W(LBC, 1.04), pcam2=W(LBP, 1.06), props=[LOOKB()],
+      pcam=(960, 600, 1800), cam2=W(LBC, 1.04), pcam2=(960, 600, 1880), props=[LOOKB()],
       fx=[SHOWN("#{p}lb-lh"), PULSE("w:high!", "#{p}lb-hi", 1.08, 2), PULSE("w:far.", "#{p}lb-tree", 1.12, 2)],
       words=[("w:high!", "UP HIGH!", .3, .3, .9, "sun", (.5, .3), .8)]),
     S("zoo", say="Stand up tall, like a meerkat guard! Look this way, and that way!", part=1, q=True, tag="stand tall and look", pause=2.8,
@@ -279,7 +279,7 @@ SHOTS = [
       fx=[PULSE("w:sun!", "#{p}gc-rays", 1.04, 2), SHOW("w:patches", "#{p}gc-ring", "a ring round the dark patch"), PULSE("w:glare.", "#{p}gc-ring", 1.08, 2), PULSE("w:shining", "#{p}gc-rays", 1.04, 1)],
       words=[("w:glare.", "LESS GLARE!", .7, .24, .8, "sun", (.62, .26), .7)]),
     S("paper_blue", (1160, 640, 1300), "The dark patches work a little bit like sunglasses!", part=2, tag="board: like sunglasses",
-      pcam=(1300, 740, 900), cam2=(1100, 600, 1500), pcam2=(1180, 660, 1300), props=[GLARE()],
+      pcam=(1240, 700, 1100), cam2=(1100, 600, 1500), pcam2=(1140, 640, 1500), props=[GLARE()],
       fx=[SHOWN("#{p}gc-ring"), PULSE("w:sunglasses!", "#{p}gc-glasses", 1.12, 2), PULSE("w:patches", "#{p}gc-ring", 1.06, 1)],
       words=[("w:sunglasses!", "SUNGLASSES!", .64, .26, .75, "sun", (.5, .3), .7)]),
     S("paper_blue", Q20(BRD), "Hmm. What are the dark patches like? Sunglasses, or a hat?", part=2, q=True, tag="question 2b: sunglasses or hat", pause=3.2,
@@ -317,9 +317,9 @@ SHOTS = [
       pcam=SUNQP, cam2=W(SUNQ, 1.06), pcam2=W(SUNQP, 1.04), hide=["sandy"],
       fx=[NOFLICK("s1"), NOFLICK("s2"), NOFLICK("s3"), ("signs", "w:warm", ["WARM UP", "COOL DOWN"], 0, "wait:2.0")]),
     S("hotdunes", TUM, "To warm up! The morning sun feels warm on their tummies.", part=3, tag="warm tummies",
-      pcam=TUMP, cam2=W(TUM, .92), pcam2=W(TUMP, .94), hide=["sandy"],
+      pcam=TUMP, cam2=W(TUM, 1.04), pcam2=W(TUMP, .94), hide=["sandy", "s1", "s3"],
       fx=[NOFLICK("s2"), BELLY("w:warm", "s2", 2), STRETCH("w:tummies.", "s2")],
-      words=[("w:warm:2", "SO WARM!", .3, .3, .8, "sun", (.5, .3), .75)]),
+      words=[("w:warm:2", "SO WARM!", .72, .3, .8, "sun", (.5, .3), .75)]),
     S("paper_pink", BRD, "Look at a meerkat's tummy. It has thin fur, and dark skin. The dark skin soaks up the sun's warm rays!", part=3, tag="board: thin fur, dark skin",
       pcam=BRDP, cam2=W(BRD, 1.04), pcam2=W(BRDP, 1.04), props=[BELLYC()],
       fx=[PULSE("w:tummy.", "#{p}bc-mk", 1.03, 1), SHOW("w:thin", "#{p}bc-ring", "a ring round the tummy"), PULSE("w:skin.", "#{p}bc-ring", 1.06, 2),
@@ -333,7 +333,7 @@ SHOTS = [
       fx=[SHOWN("#{p}bc-ring"), PULSE("w:Thin", "#{p}bc-ring", 1.08, 2), SHOW("w:soak", "#{p}bc-rays", "the warm rays"), SHOW("w:sun!", "#{p}bc-warm", "")],
       words=[("w:Thin", "THIN FUR!", .7, .3, .8, "sun", (.5, .3), .75)]),
     S("zoo", say="Stand up tall, and stretch your tummy to the sun! Ahh, so warm!", part=3, q=True, tag="stretch your tummy to the sun", pause=2.8,
-      fx=[("hop", "w:Stand", "milo"), ("to", "w:stretch", "#{p}milo", {"scaleY": 1.08, "svgOrigin": "0 0", "duration": .4, "yoyo": True, "repeat": 1, "repeatDelay": .8}, "Milo stretches up"),
+      fx=[("hop", "w:Stand", "milo"), ("to", "w:stretch", "#{p}milo-body", {"scaleY": 1.08, "svgOrigin": "0 0", "duration": .4, "yoyo": True, "repeat": 1, "repeatDelay": .8}, "Milo stretches up"),
           ("face", "w:Ahh,", "milo", "happy"), ("hop", "wait:1.2", "milo")],
       words=[("w:stretch", "STRETCH!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo", 940)),
     S("hotdunes", SUNC, "In the morning sun, the meerkats clean their fur, too. Brush, brush, brush!", part=3, tag="they groom in the sun",
@@ -345,16 +345,16 @@ SHOTS = [
       pcam=SUNQP, cam2=W(SUNQ, 1.06), pcam2=W(SUNQP, 1.04), hide=["sandy"],
       fx=[NOFLICK("s1"), NOFLICK("s2"), NOFLICK("s3"), ("signs", "w:Clean", ["CLEAN", "SWIM"], 0, "wait:2.0")]),
     S("hotdunes", TUM, "Clean their fur! A sunbath, and a brush. What a sunny morning!", part=3, tag="clean their fur",
-      pcam=TUMP, cam2=W(TUM, .92), pcam2=W(TUMP, .94), hide=["sandy"],
+      pcam=TUMP, cam2=W(TUM, 1.04), pcam2=W(TUMP, .94), hide=["sandy", "s1", "s3"],
       fx=[NOFLICK("s2"), ("to", "w:brush.", "#{p}s2-fl", {"rotation": -70, "svgOrigin": "30 -262", "duration": .25, "yoyo": True, "repeat": 5}, "she brushes her fur"), BELLY("w:sunny", "s2", 1)],
-      words=[("w:Clean", "CLEAN FUR!", .3, .3, .8, "sun", (.5, .3), .75)]),
+      words=[("w:Clean", "CLEAN FUR!", .72, .3, .8, "sun", (.5, .3), .75)]),
     S("hotdunes", SUNC, "Let's count the sunny meerkats. One, two, three!", part=3, q=True, tag="count the sunny meerkats",
       pcam=(840, 660, 1500), cam2=W(SUNC, .96), pcam2=W((840, 660, 1500), 1.1), hide=["sandy"],
       fx=[NOFLICK("s1"), NOFLICK("s2"), NOFLICK("s3"), ("hop", "w:One,", "s3"), ("hop", "w:two,", "s2"), ("hop", "w:three!", "s1")],
-      words=[("w:One,", "1", .74, .28, .8, "sun", (.75, .3), .7), ("w:two,", "2", .5, .28, .8, "sun", (.5, .3), .7), ("w:three!", "3", .3, .3, .8, "sun", (.3, .36), .7)]),
+      words=[("w:One,", "1", .74, .28, .8, "sun", (.75, .42), .7), ("w:two,", "2", .5, .28, .8, "sun", (.5, .42), .7), ("w:three!", "3", .3, .3, .8, "sun", (.25, .42), .7)]),
     S("hotdunes", TUM, "Say it with me. Meerkats warm up in the sun!", part=3, q=True, tag="say it: meerkats warm up in the sun",
-      pcam=TUMP, cam2=W(TUM, .94), pcam2=W(TUMP, .95), hide=["sandy"], fx=[NOFLICK("s2"), BELLY("w:warm", "s2", 2)],
-      words=[("w:Say", "SAY IT!", .3, .3, 1.0, "sun", (.5, .3), .9)]),
+      pcam=TUMP, cam2=W(TUM, 1.04), pcam2=W(TUMP, .95), hide=["sandy", "s1", "s3"], fx=[NOFLICK("s2"), BELLY("w:warm", "s2", 2)],
+      words=[("w:Say", "SAY IT!", .72, .3, 1.0, "sun", (.5, .3), .9)]),
     S("hotdunes", SUNQ, "Quick check! When do meerkats sunbathe? In the morning, or at night?", part=3, q=True, tag="question 3c", pause=3.2,
       pcam=SUNQP, cam2=W(SUNQ, 1.06), pcam2=W(SUNQP, 1.04), hide=["sandy"],
       fx=[NOFLICK("s1"), NOFLICK("s2"), NOFLICK("s3"), ("signs", "w:morning,", ["MORNING", "NIGHT"], 0, "wait:2.0")]),
@@ -364,9 +364,9 @@ SHOTS = [
     # ---------------------------------------------------------------- QUIZ
     S("zoo_eve", (960, 560, 1860), "Up high to look far, dark patches for the sun, and a warm tummy! Now it is quiz time!", part=4, tag="quiz time", pcam=(960, 560, 1800),
       words=[("w:quiz", "QUIZ TIME!", .5, .3, 1.3, "sun", (.5, .33))], fx=[("hop", "w:quiz", "milo", 2)]),
-    S("paper", Q20(LBC), "Why does the guard stand up tall? To look far, or to dig?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=W(LBP, 1.12), cam2=W(Q20(LBC), 1.04),
+    S("paper", Q20(LBC), "Why does the guard stand up tall? To look far, or to dig?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=(960, 640, 1900), cam2=W(Q20(LBC), 1.04),
       props=[LOOKB(.9, py=900, ps=.56)], fx=[PULSE(0.6, "#{p}lb-hi", 1.05, 2), ("signs", "w:look", ["LOOK", "DIG"], 0, "wait:2.0")]),
-    S("paper", LBC, "To look far! Up high, it sees far away.", part=4, tag="quiz 1: look far", pcam=(1180, 560, 1560), cam2=W(LBC, 1.04), props=[LOOKB()],
+    S("paper", LBC, "To look far! Up high, it sees far away.", part=4, tag="quiz 1: look far", pcam=(960, 600, 1800), cam2=W(LBC, 1.04), props=[LOOKB()],
       fx=[SHOW("w:look", "#{p}lb-lh", "the long line"), PULSE("w:far!", "#{p}lb-tree", 1.12, 2)], words=[("w:far!", "LOOK FAR!", .3, .3, .9, "sun", (.5, .3), .8)]),
     S("paper_blue", Q20(BRD), "What do the dark patches help with? The bright sun, or the cold snow?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=W(BRDP, 1.1), cam2=W(Q20(BRD), 1.04),
       props=[GLARE(.9, py=700, ps=.64)], fx=[PULSE(0.6, "#{p}gc-face", 1.03, 2), ("signs", "w:bright", ["SUN", "SNOW"], 0, "wait:2.0")]),
@@ -380,10 +380,10 @@ SHOTS = [
     # ---------------------------------------------------------------- RECAP + GOODBYE + LIKE AND SUBSCRIBE
     S("paper", (960, 600, 1900), "Stand up high to look far, dark patches for the sun, and a warm tummy in the morning. Now you know why!", part=4, tag="recap",
       pcam=(960, 640, 2600), cam2=(960, 600, 1800),
-      props=[LOOKB(.4, nm="r1", x=380, y=760, px=960, py=380, ps=.36), GLARE(.42, nm="r2", x=1000, y=600, px=960, py=720, ps=.42),
-             BELLYC(.42, nm="r3", x=1590, y=600, px=960, py=1100, ps=.42)],
+      props=[LOOKB(.36, nm="r1", x=390, y=740, px=960, py=380, ps=.36), GLARE(.42, nm="r2", x=930, y=600, px=960, py=720, ps=.42),
+             BELLYC(.42, nm="r3", x=1500, y=600, px=960, py=1100, ps=.42)],
       fx=[PULSE("w:high", "#{p}r1", 1.08, 2), PULSE("w:patches", "#{p}r2", 1.08, 2), PULSE("w:tummy", "#{p}r3", 1.08, 2)],
-      words=[("w:high", "1", .2, .24, 1.0, "sun", (.18, .2), .9), ("w:patches", "2", .5, .24, 1.0, "sun", (.18, .5), .9), ("w:tummy", "3", .8, .24, 1.0, "sun", (.18, .78), .9)]),
+      words=[("w:high", "1", .22, .3, 1.0, "sun", (.18, .2), .9), ("w:patches", "2", .49, .24, 1.0, "sun", (.18, .5), .9), ("w:tummy", "3", .79, .24, 1.0, "sun", (.18, .78), .9)]),
     S("rocky", RW, "Thank you, meerkats! See you soon, Sandy! See you next time, in the sunny desert!", part=4, tag="goodbye friends", pcam=RWP, cam2=W(RW, 1.04), props=[HILL()],
       fx=[NOFLICK(), NOFLICK("m1"), NOFLICK("m2"), ("face", 0.02, "sandy", "happy"), BOB("w:meerkats!", "guard", 2), ("nod", "w:Sandy!", "sandy"), ("hop", "w:next", "m2")],
       words=[("w:next", "SEE YOU!", .62, .26, 1.0, "sun", (.5, .3), .9)]),
@@ -407,7 +407,7 @@ SHORTS = [
                        words=[("w:eyes?", "?", .3, .3, 1.4, "sun", (.78, .34), 1.5)])]},
     {"id": "zc_ep42_short3", "title": "Why Do Meerkats Stand in the Sun?", "band": ("WHY STAND IN", "THE SUN?"), "thumb_text": "SO WARM!", "part": 3,
      "extra_first": [S("hotdunes", SUNC, "Why do meerkats stand up in the sun? Watch them!", part=3, q=True, tag="hook: stand in the sun?",
-                       pcam=SUNP, pcam2=W(SUNP, .92), cam2=W(SUNC, .92), hide=["sandy"],
+                       pcam=SUNP, pcam2=W(SUNP, 1.04), cam2=W(SUNC, .92), hide=["sandy"],
                        fx=[NOFLICK("s1"), NOFLICK("s2"), NOFLICK("s3"), STRETCH("w:Watch", "s1"), STRETCH("w:Watch", "s2"), STRETCH("w:Watch", "s3")],
                        words=[("w:sun?", "?", .5, .26, 1.4, "sun", (.78, .34), 1.5)])]},
 ]

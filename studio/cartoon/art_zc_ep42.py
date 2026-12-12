@@ -28,7 +28,7 @@ import art_za_ep48 as A48
 import art_za_ep33 as A33
 
 MK = A48.MK
-SKIN = "#9c6a3e"; SKIN_L = "#b07c4a"
+SKIN = "#a9774a"; SKIN_L = "#bf8b5a"
 
 
 def meerkat_sun(pid, c=MK):
@@ -38,8 +38,6 @@ def meerkat_sun(pid, c=MK):
     i = s.index(light) + len(light)
     patch = (f'<g id="{pid}-belly"><path d="M22 -200 C46 -196 56 -150 54 -100 C52 -70 46 -48 38 -38 C24 -44 16 -80 16 -120 C16 -160 16 -190 22 -200Z" fill="{SKIN}"/>'
              f'<path d="M28 -186 C40 -176 46 -150 46 -126" stroke="{SKIN_L}" stroke-width="5" fill="none" stroke-linecap="round"/>'
-             + "".join(f'<path d="M{x} {y} l6 -10" stroke="{c["light"]}" stroke-width="3" stroke-linecap="round" opacity=".8"/>'
-                       for x, y in ((24, -170), (36, -150), (28, -126), (42, -110), (30, -90), (40, -70)))
              + '</g>')
     return s[:i] + patch + s[i:]
 

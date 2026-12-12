@@ -5,7 +5,7 @@ and uploaded on the channel daily, treat this as a new automation, an increase o
 Session: https://claude.ai/code/session_014CFVfVuQKcnZwKkabBsmrF. Nothing was uploaded; no browser was used. On the PC: three song jobs copied
 into `ZooBlender\jobs\`, a new `ZooBlender\zoo3d\worker.py` (below), log files read.
 
-## STATE (Dec 11, 9:10 PM ET): NOT FINISHED. The cartoon is built; the song is not sung.
+## STATE (Dec 12, 7:30 AM ET): NOT FINISHED. The cartoon is built; the song is not sung.
 Plan entry `cartoon/zm_ep01.mp4`: "in_production", format `cartoon_song`. The series is not approved: when the file is finished it becomes
 "hold_review", and it is uploaded only after the owner has watched it and said yes (`studio/cartoon/SONG_SERIES_APPROVED`).
 
@@ -19,6 +19,14 @@ acestep.log, read at 8:47 PM:
 - Which program held the graphics card was not seen: this session had no command line on the PC, only files.
 The owner was told at 8:55 PM what to do: close what uses the graphics card, close the window "ZooBlender render worker", start
 START_RENDER_WORKER.bat again.
+
+**Checks after that (the same files read each time): nothing changed.**
+- 9:50 PM, 11:20 PM (Dec 11) and 7:30 AM (Dec 12): the song engine's log has no line after 19:49:58 except the tasks the worker keeps
+  queuing behind the stuck step (23 of them by 7:30 AM); the worker is still the one started on Nov 14 (no "worker started" since, so the
+  new worker.py has not run), cycling a, b, c with a 30-minute timeout each (status.txt at 7:30 AM: "SONG zm_ep01c 2026-12-12 07:18:20");
+  `songs_out\zm_ep01a|b|c` are empty. The step that fell back to the processor had not finished after 11 hours 40 minutes.
+- 7:30 AM was the last scheduled check. The next step starts when the owner says the worker window was started again (closing the window
+  also ends the stuck engine and its queue). Then read worker.log: the new worker writes what it does with the song engine.
 
 **To finish it (docs/SONG_RUN.md steps 3 to 8):** when `songs_out\zm_ep01a|b|c\SONG_DONE` exist, stage each take's song.mp3, words.json and
 words_tx.json, run song_timing.py with --report on each, choose the take, replace `studio/cartoon/songs/zm_ep01_timing.json` (now a

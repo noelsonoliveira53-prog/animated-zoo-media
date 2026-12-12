@@ -1,0 +1,46 @@
+{
+ "length": 380.2,
+ "shots": 67,
+ "visual_changes": 497,
+ "mean_gap": 0.76,
+ "longest_gap": 5.16,
+ "longest_gap_at": 354.5,
+ "over_6s": [],
+ "places": [
+  "sandflat",
+  "zoo_eve",
+  "intro_gate",
+  "intro_logo",
+  "zoo",
+  "shellbed",
+  "mossy"
+ ],
+ "picture_boards": [
+  "paper_blue",
+  "paper_pink",
+  "paper"
+ ],
+ "questions": 31,
+ "longest_without_question": 50.8,
+ "first_words_at": 0.42,
+ "shot_mean": 5.67,
+ "main_intro": {
+  "at": [
+   17.8,
+   364.7
+  ],
+  "seconds": 29.9
+ },
+ "fails": [],
+ "words_placed": "713/713",
+ "sync": {
+  "pauses_checked": 71,
+  "onset_err_mean_ms": 24.4,
+  "onset_err_max_ms": 70.0,
+  "suspect_words": [],
+  "cuts": 66,
+  "cuts_on_the_half_beat": 66,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

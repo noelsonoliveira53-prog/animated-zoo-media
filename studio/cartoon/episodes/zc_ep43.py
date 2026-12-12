@@ -280,7 +280,7 @@ SHOTS = [
       words=[("w:soft.", "SOFT!", .3, .28, 1.0, "sun", (.3, .3), .9), ("w:safe!", "SAFE!", .76, .28, 1.0, "pill", (.7, .3), .9)]),
     S("shellbed", Q20(CB), "Hmm. When the crab feels shy, what does it do? Hide inside, or fly away?", part=2, q=True, tag="question 2b", pause=3.2, pcam=CBP, cam2=W(Q20(CB), 1.2), pcam2=W(CBP, 1.15),
       fx=[CLAW("w:shy,", n=1), ("signs", "w:Hide", ["HIDE", "FLY"], 0, "wait:2.0")]),
-    S("shellbed", CB, "It hides inside! Whoosh, all the way in. Then, peek! Out come the eyes.", part=2, tag="hides inside", pcam=CBP, cam2=W(CB, .94), pcam2=W(CBP, .95),
+    S("shellbed", CB, "It hides inside! Whoosh, all the way in. Then, peek! Out come the eyes.", part=2, tag="hides inside", pcam=(860, 740, 1000), cam2=W(CB, .94), pcam2=(850, 745, 960),
       props=[PEEK(True)], fx=[CRABIN("w:Whoosh,"), SHOW("w:Whoosh,", "#{p}pk_w", "only the shell is left"), EYESIN("w:Whoosh,"), EYES("w:peek!"), PULSE("w:eyes.", "#{p}pk-eyes", 1.1)],
       words=[("w:hides", "HIDE!", .3, .28, 1.0, "sun", (.3, .3), .75), ("w:peek!", "PEEK!", .72, .28, 1.0, "pill", (.7, .36), .75)]),
     S("zoo_eve", say="Curl up small, like a hermit crab in its shell. Now peek out!", part=2, q=True, tag="curl up small", pause=2.8,
@@ -402,7 +402,7 @@ def _thumb_tt(p):        # the tortoise with its head only just peeking out of t
 THUMBS = {
     "zc_ep43": {"place": "sandflat", "cam": (960, 600, 1920), "props": [(_thumb_tt, 1080, 1010, 3.0)],
                 "actors": [("milo", 360, 640, .95, False, "")], "words": [("WHO?", 1500, 230, 220, "sun")]},
-    "zc_ep43_short1": {"place": "sandflat", "cam": (980, 760, 1000), "props": [(_thumb_tt, 980, 960, 1.9)], "words": [("WIGGLE!", 540, 1640, 190, "sun")]},
+    "zc_ep43_short1": {"place": "sandflat", "cam": (980, 790, 1000), "props": [(_thumb_tt, 980, 960, 1.3)], "words": [("WIGGLE!", 540, 1640, 190, "sun")]},
     "zc_ep43_short2": {"place": "shellbed", "cam": (820, 700, 900), "props": [(A.gold_peek, CX + 30 * CSC, CY + 40, 1.5)], "words": [("PEEK!", 540, 1640, 200, "sun")]},
-    "zc_ep43_short3": {"place": "mossy", "cam": (660, 760, 1000), "props": [(A.snail, NX, NY + 20, 1.3)], "words": [("HORNS!", 540, 1640, 190, "sun")]},
+    "zc_ep43_short3": {"place": "mossy", "cam": (632, 780, 1000), "props": [(A.snail, NX, NY + 20, .9)], "words": [("HORNS!", 540, 1640, 190, "sun")]},
 }

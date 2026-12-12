@@ -121,7 +121,7 @@ MI = lambda x, y, s=.66: ("milo", "milo", x, y, s, False, True)
 STAGES = {
     "arctic": [PB(560), MI(820, 520)],
     "icewall": [PB(840, IW), MI(1240, 560)],
-    "snowhill": [PB(420, TY, .5), MI(1000, 300)],
+    "snowhill": [PB(420, TY, .5), MI(1000, 420)],
     "arctic_eve": [PL(360), MI(220, 600)],
     "zoo_eve": [MI(1180, 440)],
     "paper": [], "paper_blue": [], "paper_pink": [],
@@ -136,7 +136,7 @@ BX = 1320                                  # the middle of the snow bank on "arc
 BT = GA + 6 - A.BANK_H                     # the top of the bank (726)
 BANK = lambda: prop("bk", A.bank, BX, GA + 6, 1.0)
 HUP = lambda: prop("hup", A.harup, BX - 30, BT + 6, .62)                      # the hare behind the bank (drawn BEFORE the bank)
-PUFF = lambda x=BX - 40, y=BT + 20, s=1.0: prop("pf", A.puffs, x, y, s, True)  # a burst of snow behind the bank (hidden until it puffs)
+PUFF = lambda x=BX - 40, y=BT + 20, s=1.4: prop("pf", A.puffs, x, y, s, True)  # a burst of snow behind the bank (hidden until it puffs)
 HOLE = lambda pid="ho", x=BX - 420, y=GA + 30, s=.8, h=False: prop(pid, A.hole, x, y, s, h)
 HARE = lambda x=BX - 60, y=BT + 14, s=.62, look=0, pid="hr": prop(pid, lambda q: A.hare(q, look), x, y, s)          # the hare on the bank top
 HAREG = lambda x=980, s=.62, look=0, pid="hr": prop(pid, lambda q: A.hare(q, look), x, GA + 6, s)                   # the hare on the snow
@@ -153,8 +153,8 @@ LOOK = lambda at, a, who="poppy": ("lookat", at, who, a)
 def PUFFS(at, n=2, what="snow puffs up behind the bank"):
     """a burst of snow: the hidden wrapper shows, each puff flies up and fades (the start state sits inside the hidden wrapper, CARTOON_RUN)"""
     return [("to", at, "#{p}pf_w", {"opacity": 1, "duration": .05}, ""),
-            ("fromto", at, "#{p}pf-a,#{p}pf-b,#{p}pf-c,#{p}pf-d,#{p}pf-e", {"y": 40, "scale": .3, "opacity": 1, "transformOrigin": "50% 50%"},
-             {"y": -170, "scale": 1.3, "opacity": 0, "duration": .9, "ease": "power1.out", "stagger": {"each": .08, "repeat": n - 1, "repeatDelay": .25}}, what)]
+            ("fromto", at, "#{p}pf-a,#{p}pf-b,#{p}pf-c,#{p}pf-d,#{p}pf-e", {"y": 20, "scale": .8, "opacity": 1, "transformOrigin": "50% 50%"},
+             {"y": -180, "scale": 1.4, "opacity": 0, "duration": 1.1, "ease": "power2.in", "stagger": {"each": .08, "repeat": n - 1, "repeatDelay": .25}}, what)]
 def HUP_AT(y): return [("fromto", 0.02, "#{p}hup-in", {"y": y}, {"y": y, "duration": .05}, "")]
 def HUP_TO(at, y, d=1.2, what="two long ears pop up over the snow bank"): return [("to", at, "#{p}hup-in", {"y": y, "duration": d, "ease": "back.out(1.6)"}, what)]
 def EARS(at, n=2, who="hup"): return [("to", at, "#{p}%s-ears" % who, {"rotation": 7, "transformOrigin": "50% 100%", "duration": .25, "yoyo": True, "repeat": 2 * n - 1, "ease": "sine.inOut"}, "the long ears wiggle")]
@@ -184,20 +184,20 @@ SING_END = dict(REFRAIN, chords="G C", lines=[{"text": "~ ~ ~ ~ ~", "notes": "G4
 TB = lambda b: round(0.12 + b * 60 / 96, 2)      # seconds into a tune shot of beat b of its tune
 RHYME = "Dig, dig, dig in the snow so deep! A little plant to find and eat! Hop, hop, hop on two big feet! An Arctic hare is oh, so sweet!"
 
-NEAR = [PB(560), MI(820, 520)]
+NEAR = [PB(560), MI(860, 600)]
 CLOSE = [PB(860), MI(700, 560)]
-SHORE = [PB(560), MI(900, 560)]
+SHORE = [PB(560), MI(900, 650)]
 WALL = [PB(840, IW), MI(1240, 600)]
-TOP = [PB(420, TY, .5), MI(1000, 300)]
-WAIT = [PL(420), MI(240, 600)]
+TOP = [PB(420, TY, .5), MI(1250, 540)]
+WAIT = [PL(520), MI(300, 660)]
 MEET = [PB(420), MI(220, 520)]
 EVE = [PL(360), MI(220, 600)]
 
 SHOTS = [
     # ------------------------------------------------------------ HOOK: the promise in the first seconds: snow puffs up behind a snow bank
     S("arctic", (1060, 640, 1300), "Who is digging in the snow? Look! Puff, puff! Little puffs of snow, flying up! Who is it?", beat="hook", tag="hook: snow puffs up",
-      cam2=(1000, 640, 1560), actors=[PB(640), MI(820, 520)], hide=["milo"], props=[BANK(), PUFF()],
-      fx=[("face", 0.02, "poppy", "wow"), LOOK(0.3, 6), ("hop", "w:Look!", "poppy"), LOOK("w:Who:2", 4)] + PUFFS(0.3, 2) + PUFFS("w:Puff,:1", 2) + PUFFS("w:flying", 2),
+      cam2=(1000, 640, 1560), actors=[PB(640), MI(820, 520)], hide=["milo"], props=[BANK(), HOLE("ho", BX - 40, BT + 40, .6), PUFF()],
+      fx=[("face", 0.02, "poppy", "wow"), LOOK(0.3, 6), ("hop", "w:Look!", "poppy"), LOOK("w:Who:2", 4)] + PUFFS(0.02, 2) + PUFFS("w:Puff,:1", 2) + PUFFS("w:flying", 2),
       words=[("w:digging", "WHO?", .72, .22, .9, "sun"), ("w:Puff,:1", "PUFF, PUFF!", .72, .36, .5, "pill")]),
     S("arctic", (1200, 620, 1100), "Is the snow flying up, or falling down?", q=True, beat="hook", tag="question: up or down", pause=3.2,
       cam2=(1180, 640, 1400), actors=NEAR, hide=["milo", "poppy"], props=[BANK(), PUFF()],
@@ -206,49 +206,49 @@ SHOTS = [
     # ------------------------------------------------------------ GOAL: Poppy wants to know who is digging
     S("arctic", (1000, 600, 1800), "Hello, I'm Milo! This is Poppy, the polar bear cub. And somebody is digging, behind that snow bank.", trans="cut", beat="goal", tag="Poppy and the snow bank",
       cam2=(1000, 620, 1640), actors=NEAR, props=[BANK(), PUFF()],
-      fx=[("hop", "w:Milo!", "milo"), ("nod", "w:Poppy,", "poppy"), ("fly", "w:This", "milo", 1000, 500, 1.8), LOOK("w:digging,", 6)] + PUFFS("w:somebody", 2) + PUFFS("w:bank.", 2),
+      fx=[("hop", "w:Milo!", "milo"), ("nod", "w:Poppy,", "poppy"), ("fly", "w:This", "milo", 1000, 580, 1.8), LOOK("w:digging,", 6)] + PUFFS("w:somebody", 2) + PUFFS("w:bank.", 2),
       words=[("w:Poppy,", "POPPY", .3, .4, .6, "pill"), ("w:digging,", "DIGGING!", .72, .26, .56, "sun")]),
     S("arctic", PC("arctic", 860, stage=NEAR), "Who is digging? What is it doing? I want to find out!", who="poppy", beat="goal", tag="Poppy: I want to find out",
       actors=NEAR, hide=["milo"], fx=[("face", 0.02, "poppy", "wow"), LOOK("w:doing?", 6), ("face", "w:want", "poppy", "happy"), ("hop", "w:find", "poppy")],
       words=[("w:digging?", "WHO?", .3, .22, .8, "sun"), ("w:find", "LET'S FIND OUT!", .3, .38, .5, "pill")]),
     S("arctic", (1100, 640, 1500), "Poppy and Milo tiptoe closer, and peek over the snow bank. But look! Only a little hole. Nobody is there!", beat="goal", tag="peek: only a hole",
-      cam2=(1150, 650, 1400), actors=NEAR, props=[HOLE("ho", BX + 60, BT + 70, .7), BANK()],
-      fx=[("face", 0.02, "poppy", "happy"), ("walk", 0.3, "poppy", 260, 2.4), ("fly", 0.3, "milo", 1300, 560, 2.6), ("face", "w:Only", "poppy", "wow"), ("face", "w:Nobody", "milo", "wow")],
+      cam2=(1150, 650, 1400), actors=NEAR, props=[BANK(), HOLE("ho", BX + 40, BT + 52, .6)],
+      fx=[("face", 0.02, "poppy", "happy"), ("walk", 0.3, "poppy", 260, 2.4), ("fly", 0.3, "milo", 1300, 650, 2.6), ("face", "w:Only", "poppy", "wow"), ("face", "w:Nobody", "milo", "wow")],
       words=[("w:closer,", "CLOSER...", .3, .24, .56, "pill"), ("w:hole.", "A HOLE!", .3, .36, .8, "sun")]),
     S("arctic", (760, 640, 1300), "Can you dig with your hands, like this? Dig, dig, dig, in the snow!", q=True, beat="goal", tag="copy me: dig", pause=3.0,
-      cam2=(760, 650, 1500), actors=[PB(560), MI(900, 560)], props=[HOLE("ho", 1000, GA + 30, .8)],
+      cam2=(760, 650, 1500), actors=[PB(560), MI(1150, 700)], props=[HOLE("ho", 1000, GA + 30, .8)],
       fx=[("face", 0.02, "poppy", "happy"), ("hop", "w:dig", "milo"), ("nod", "w:Dig,:1", "poppy"), ("hop", "w:Dig,:3", "poppy"), ("hop", "wait:0.6", "milo"), ("hop", "wait:1.6", "poppy")],
-      words=[("w:Dig,:1", "DIG, DIG!", .78, .24, .7, "sun"), ("wait:0.4", "YOUR TURN!", .78, .38, .56, "pill")]),
+      words=[("w:Dig,:1", "DIG, DIG!", .52, .2, .7, "sun"), ("wait:0.4", "YOUR TURN!", .52, .32, .56, "pill")]),
     # ------------------------------------------------------------ OBSTACLE 1 (Poppy's guess): the wind? It blows the snow along, flat
     S("icewall", (1000, 560, 1800), "Maybe it is the wind! Poppy knows the wind. Whoosh! It blows the snow, all along the ice.", trans="cut", beat="obstacle1", tag="the wind?",
-      cam2=(900, 560, 1560), actors=[PB(1180, IW), MI(1500, 640)], props=[ICI(), WIND(900, 640)],
+      cam2=(900, 560, 1560), actors=[PB(1180, IW), MI(1500, 640)], props=[ICI(), WIND(900, IW - 40, .6)],
       fx=[("face", 0.02, "poppy", "happy"), ("walk", 0.3, "poppy", -330, 3.2), ("fly", 0.4, "milo", 1500, 600, 2.4), LOOK("w:Whoosh!", -6)] + BLOW("w:Whoosh!", 3.0),
       words=[("w:wind!", "THE WIND?", .6, .24, .66, "sun"), ("w:Whoosh!", "WHOOSH!", .6, .38, .56, "pill")]),
     S("icewall", (700, 650, 1100), "But the wind blows the snow flat. Swish, swish! It does not dig a round hole.", beat="obstacle1", tag="the wind blows it flat",
-      cam2=(680, 640, 1000), actors=WALL, hide=["milo"], props=[ICI(), WIND(700, 700, .8)],
+      cam2=(680, 640, 1000), actors=WALL, hide=["milo"], props=[ICI(), WIND(700, IW - 10, .5)],
       fx=[("face", 0.02, "poppy", "happy"), LOOK(0.02, -8), ("nod", "w:flat.", "poppy")] + BLOW("w:wind", 2.6) + BLOW("w:Swish,:2", 2.4),
       words=[("w:flat.", "FLAT!", .72, .2, .66, "sun"), ("w:round", "NO HOLE!", .74, .32, .5, "pill")]),
     S("arctic", (1200, 620, 1200), "And look, by the snow bank! Puff, puff! Snow flies up again, and there is a new little hole.", beat="obstacle1", tag="puff again: a new hole",
-      cam2=(1180, 630, 1080), actors=NEAR, hide=["milo", "poppy"], props=[HOLE("ho", BX - 330, GA + 30, .7, True), BANK(), PUFF()],
+      cam2=(1180, 630, 1080), actors=NEAR, hide=["milo", "poppy"], props=[BANK(), HOLE("ho", BX - 100, BT + 56, .6, True), PUFF()],
       fx=PUFFS("w:Puff,:1", 2) + PUFFS("w:again,", 2) + [("show", "w:new", "ho")],
       words=[("w:Puff,:1", "PUFF, PUFF!", .26, .26, .6, "sun"), ("w:hole.", "A NEW HOLE!", .26, .4, .5, "pill")]),
     S("icewall", (780, 560, 1300), "Does the wind dig a round hole? Yes, or no?", q=True, beat="obstacle1", tag="question: does the wind dig", pause=3.2,
-      cam2=(780, 560, 1590), actors=WALL, hide=["milo"], props=[ICI(), WIND(760, 700, .8)],
+      cam2=(780, 560, 1590), actors=WALL, hide=["milo"], props=[ICI(), WIND(760, IW - 30, .55)],
       fx=[("face", 0.02, "poppy", "happy"), LOOK(0.02, -8), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:1.8")] + BLOW("w:wind", 3.0)),
     # ------------------------------------------------------------ OBSTACLE 2 (Milo's guess): a snowball? It rolls down the hill and leaves a long line
     S("snowhill", WIDE, "Maybe it is a snowball! Look, Poppy pushes one, down the big snowy hill. Roll, roll, roll!", trans="cut", beat="obstacle2", tag="a snowball?",
       cam2=(1060, 600, 1700), actors=TOP, props=[TRACK(), BALL()],
-      fx=[("face", 0.02, "poppy", "happy"), ("fly", 0.3, "milo", 1100, 340, 1.6), ("nod", "w:pushes", "poppy"), LOOK("w:Roll,:1", 14)] + ROLL("w:pushes", 3.4),
-      words=[("w:snowball!", "A SNOWBALL?", .62, .26, .62, "sun"), ("w:Roll,:1", "ROLL, ROLL!", .62, .4, .52, "pill")]),
+      fx=[("face", 0.02, "poppy", "happy"), ("fly", 0.3, "milo", 1400, 580, 1.6), ("nod", "w:pushes", "poppy"), LOOK("w:Roll,:1", 14)] + ROLL("w:pushes", 3.4),
+      words=[("w:snowball!", "A SNOWBALL?", .45, .26, .62, "sun"), ("w:Roll,:1", "ROLL, ROLL!", .45, .4, .52, "pill")]),
     S("snowhill", (1300, 760, 1100), "But a snowball rolls along. It leaves a long, long line in the snow. Not a round hole!", beat="obstacle2", tag="a long line",
       cam2=(1320, 750, 1000), actors=TOP, hide=["milo", "poppy"], props=[TRACK(), BALL(1600, A10.hill_y(1600))],
       fx=[("fromto", 0.02, "#{p}tk-in", {"scaleX": 1}, {"scaleX": 1, "duration": .05}, ""),
           ("to", "w:rolls", "#{p}sb", {"rotation": 40, "transformOrigin": "50% 50%", "duration": .3, "yoyo": True, "repeat": 3}, "the snowball rocks"),
           ("to", "w:long,", "#{p}tk-in", {"opacity": .4, "duration": .3, "yoyo": True, "repeat": 3}, "the long line shines")],
       words=[("w:line", "A LONG LINE", .3, .3, .5, "pill"), ("w:round", "NOT A HOLE!", .3, .44, .5, "sun")]),
-    S("arctic", (1100, 640, 1500), "Milo flies to the snow bank, to look. Puff! Snow flies up. But when he gets there, nobody is there.", beat="obstacle2", tag="Milo flies: nobody",
-      cam2=(1150, 650, 1400), actors=[PB(560), MI(700, 560)], props=[HOLE("ho", BX + 80, BT + 70, .7), BANK(), PUFF()],
-      fx=[("face", 0.02, "poppy", "happy"), ("fly", 0.3, "milo", 1100, 520, 2.4), ("fly", "w:gets", "milo", 1360, 560, 1.2), ("face", "w:nobody", "milo", "wow"), ("face", "w:nobody", "poppy", "wow")]
+    S("arctic", (1060, 640, 1500), "Milo flies to the snow bank, to look. Puff! Snow flies up. But when he gets there, nobody is there.", beat="obstacle2", tag="Milo flies: nobody",
+      cam2=(1080, 650, 1400), actors=[PB(660), MI(960, 580)], props=[BANK(), HOLE("ho", BX + 60, BT + 52, .6), PUFF()],
+      fx=[("face", 0.02, "poppy", "happy"), ("fly", 0.3, "milo", 1100, 620, 2.4), ("fly", "w:gets", "milo", 1380, 650, 1.2), ("face", "w:nobody", "milo", "wow"), ("face", "w:nobody", "poppy", "wow")]
          + PUFFS("w:Puff!", 2),
       words=[("w:Puff!", "PUFF!", .3, .24, .7, "sun"), ("w:nobody", "NOBODY!", .3, .38, .52, "pill")]),
     S("snowhill", (1300, 760, 1000), "What does a snowball do? Roll along, or dig a hole?", q=True, beat="obstacle2", tag="question: roll or dig", pause=3.2,
@@ -258,14 +258,14 @@ SHOTS = [
     # ------------------------------------------------------------ OBSTACLE 3: snowflakes? They float softly DOWN; this snow flies UP
     S("arctic", (760, 520, 1500), "Then, snowflakes begin to fall. Maybe the puffs are snowflakes!", trans="cut", beat="obstacle3", tag="snowflakes?",
       cam2=(760, 540, 1400), actors=SHORE, props=[FLAKES(800, 380, .9)],
-      fx=[("face", 0.02, "poppy", "happy"), LOOK("w:snowflakes", -14), ("face", "w:Maybe", "poppy", "wow"), ("fly", "w:Maybe", "milo", 1100, 480, 1.4)] + FALL(0.2, 3.6),
-      words=[("w:snowflakes!", "SNOWFLAKES?", .66, .24, .62, "sun")]),
+      fx=[("face", 0.02, "poppy", "happy"), LOOK("w:snowflakes", -14), ("face", "w:Maybe", "poppy", "wow"), ("fly", "w:Maybe", "milo", 1260, 660, 1.4)] + FALL(0.2, 3.6),
+      words=[("w:snowflakes!", "SNOWFLAKES?", .5, .24, .62, "sun")]),
     S("arctic", (900, 480, 1100), "Snowflakes float softly, down, down, down. But the puffs fly up!", beat="obstacle3", tag="flakes float down",
       cam2=(920, 470, 1000), actors=SHORE, hide=["milo", "poppy"], props=[FLAKES(900, 380, .8)],
       fx=FALL(0.2, 4.0),
       words=[("w:down,:1", "DOWN, DOWN!", .3, .3, .6, "pill"), ("w:up!", "PUFFS FLY UP!", .66, .62, .5, "sun")]),
     S("arctic", (1100, 640, 1500), "Puff, puff, by the snow bank again! Poppy hurries closer. Pat, pat, pat! Only a hole again.", beat="obstacle3", tag="Poppy hurries: only a hole",
-      cam2=(1150, 650, 1400), actors=NEAR, hide=["milo"], props=[HOLE("ho", BX + 60, BT + 70, .7), BANK(), PUFF()],
+      cam2=(1150, 650, 1400), actors=NEAR, hide=["milo"], props=[BANK(), HOLE("ho", BX + 40, BT + 52, .6), PUFF()],
       fx=PUFFS("w:Puff,:1", 2) + [("face", 0.02, "poppy", "happy"), ("walk", "w:hurries", "poppy", 240, 1.6), ("face", "w:Only", "poppy", "wow")],
       words=[("w:Pat,:1", "PAT, PAT, PAT!", .3, .22, .5, "pill"), ("w:Only", "ONLY A HOLE!", .3, .34, .56, "sun")]),
     S("arctic", (900, 480, 1000), "Do snowflakes fly up, or float down?", q=True, beat="obstacle3", tag="question: up or down flakes", pause=3.2,
@@ -292,31 +292,31 @@ SHOTS = [
       words=[("w:far", "FAR AWAY", .24, .2, .56, "pill"), ("w:still,", "VERY STILL!", .24, .34, .5, "sun")]),
     S("arctic", WIDE, "So Poppy lies down, far from the snow bank. She keeps very, very still. And she watches, and waits.", trans="cut", beat="solution", tag="Poppy lies still and watches",
       cam2=(900, 600, 1700), actors=WAIT, props=[BANK()],
-      fx=[("face", 0.02, "poppy", "happy"), ("fly", 0.3, "milo", 260, 640, 1.8), LOOK("w:watches,", 4), ("nod", "w:still.", "poppy")],
+      fx=[("face", 0.02, "poppy", "happy"), ("fly", 0.3, "milo", 320, 680, 1.8), LOOK("w:watches,", 4), ("nod", "w:still.", "poppy")],
       words=[("w:still.", "VERY STILL...", .5, .22, .6, "pill"), ("w:watches,", "WATCH...", .5, .36, .7, "sun")]),
-    S("arctic", (620, 680, 1200), "Can you keep still, and watch, like Poppy? Quiet as snow. Don't move!", q=True, beat="solution", tag="copy me: keep still and watch", pause=3.0,
-      cam2=(640, 670, 1480), actors=[PL(420), MI(640, 640)],
+    S("arctic", (700, 680, 1200), "Can you keep still, and watch, like Poppy? Quiet as snow. Don't move!", q=True, beat="solution", tag="copy me: keep still and watch", pause=3.0,
+      cam2=(720, 670, 1480), actors=[PL(520), MI(780, 700)],
       fx=[("face", 0.02, "poppy", "happy"), ("face", "w:Quiet", "milo", "wow"), ("nod", "w:Quiet", "poppy"), ("hop", "wait:2.0", "milo")],
-      words=[("w:Quiet", "QUIET...", .78, .26, .7, "sun"), ("wait:0.4", "YOUR TURN!", .78, .4, .6, "pill")]),
-    S("arctic", (1260, 620, 1300), "And there! Two long ears pop up, over the snow bank. White ears, with little black tips!", beat="solution", tag="two long ears pop up",
-      cam2=(1280, 600, 1200), actors=WAIT, hide=["milo", "poppy"], props=[HUP(), BANK()],
+      words=[("w:Quiet", "QUIET...", .86, .26, .7, "sun"), ("wait:0.4", "YOUR TURN!", .86, .4, .6, "pill")]),
+    S("arctic", (1300, 690, 1000), "And there! Two long ears pop up, over the snow bank. White ears, with little black tips!", beat="solution", tag="two long ears pop up",
+      cam2=(1290, 670, 1200), actors=WAIT, hide=["milo", "poppy"], props=[HUP(), BANK()],
       fx=HUP_AT(A.UP_GONE) + HUP_TO("w:there!", 200, 1.0) + EARS("w:ears", 3) + EARS("w:tips!", 2),
       words=[("w:there!", "THERE!", .26, .26, .8, "sun"), ("w:ears", "LONG EARS!", .26, .4, .6, "pill")]),
     S("arctic", (1100, 560, 1700), "Up it hops, on top of the snow bank. Dig, dig, dig, with its claws! It is an Arctic hare!", beat="solution", tag="hop: an Arctic hare",
       cam2=(1060, 600, 1600), actors=WAIT, hide=["milo"], props=[HUP(), BANK(), HARE(), PUFF(BX - 200, BT + 10, .8)],
       fx=HUP_AT(200) + HR_AT(0) + [("face", 0.02, "poppy", "happy"), ("face", "w:Arctic", "poppy", "wow")] + HOPOUT("w:Up") + DIG("w:Dig,:1", 6) + PUFFS("w:Dig,:1", 2) + NOSE("w:hare!", 3),
       words=[("w:Dig,:1", "DIG, DIG!", .3, .24, .62, "sun"), ("w:hare!", "AN ARCTIC HARE!", .3, .38, .5, "pill")]),
-    S("arctic", (760, 640, 1300), "Hello, Arctic hare! You were digging!", who="poppy", beat="solution", tag="Poppy: hello, hare",
-      cam2=(780, 650, 1200), actors=MEET, hide=["milo"], props=[BANK(), HARE()],
+    S("arctic", (900, 640, 1500), "Hello, Arctic hare! You were digging!", who="poppy", beat="solution", tag="Poppy: hello, hare",
+      cam2=(910, 650, 1420), actors=MEET, hide=["milo"], props=[BANK(), HARE()],
       fx=[("face", 0.02, "poppy", "happy"), ("hop", "w:Hello,", "poppy"), LOOK("w:digging!", 4), ("hop", "w:digging!", "poppy")] + EARS("w:Hello,", 2, "hr") + NOSE("w:digging!", 3),
-      words=[("w:Hello,", "HELLO!", .3, .22, .7, "sun"), ("w:digging!", "IT WAS YOU!", .3, .36, .56, "pill")]),
-    S("arctic", (860, 620, 1300), "Who was digging in the snow? A hare, or a fish?", q=True, beat="solution", tag="question: hare or fish", pause=3.2,
-      cam2=(860, 620, 1600), actors=MEET, hide=["milo"], props=[BANK(), HARE()],
+      words=[("w:Hello,", "HELLO!", .45, .2, .7, "sun"), ("w:digging!", "IT WAS YOU!", .45, .32, .56, "pill")]),
+    S("arctic", (920, 620, 1420), "Who was digging in the snow? A hare, or a fish?", q=True, beat="solution", tag="question: hare or fish", pause=3.2,
+      cam2=(920, 620, 1700), actors=MEET, hide=["milo"], props=[BANK(), HARE()],
       fx=[("face", 0.02, "poppy", "happy"), ("signs", "w:hare,", ["HARE", "FISH"], 0, "wait:1.8"), ("hop", "wait:1.4", "poppy")] + EARS("wait:0.6", 2, "hr") + NOSE(0.6, 2)),
-    S("arctic", MC("arctic", 860, stage=[PB(420), MI(980, 520)]), "Look, Poppy! It found a little green plant, under the snow. Munch, munch!", beat="solution", tag="Milo: it found a plant",
-      actors=[PB(420), MI(980, 520)], hide=["poppy"], props=[BANK(), HARE(), SPRIG(BX - 190, BT + 16, .6, h=True)],
+    S("arctic", (1180, 640, 1100), "Look, Poppy! It found a little green plant, under the snow. Munch, munch!", beat="solution", tag="Milo: it found a plant",
+      actors=[PB(420), MI(790, 800)], hide=["poppy"], props=[BANK(), HARE(), SPRIG(BX - 190, BT + 16, .6, h=True)],
       fx=[("face", 0.02, "milo", "happy"), ("hop", "w:found", "milo"), ("face", "w:Munch,", "milo", "wow"), ("show", "w:plant,", "sg")] + DIG(0.3, 4) + NOSE("w:Munch,", 4),
-      words=[("w:plant,", "A LITTLE PLANT!", .3, .26, .5, "pill"), ("w:Munch,", "MUNCH!", .3, .4, .66, "sun")]),
+      words=[("w:plant,", "A LITTLE PLANT!", .32, .2, .5, "pill"), ("w:Munch,", "MUNCH!", .32, .31, .66, "sun")]),
     # ------------------------------------------------------------ the three facts, each with its question
     S("paper_blue", (960, 540, 1700), "An Arctic hare digs in the snow, with its strong claws. It finds food, under the snow!", trans="cut", beat="fact", tag="fact: it digs for food",
       cam2=(960, 550, 1560), props=[prop("db", A.digboard, 960, 560, 1.15)],
@@ -324,7 +324,7 @@ SHOTS = [
           ("fromto", "w:claws.", "#{p}db-puff", {"y": 0, "opacity": 1}, {"y": -40, "opacity": .3, "duration": .4, "yoyo": True, "repeat": 3}, "snow puffs up"),
           ("to", "w:food,", "#{p}db-plant", {"scale": 1.15, "transformOrigin": "50% 100%", "duration": .3, "yoyo": True, "repeat": 3}, "the plant under the snow"),
           ("to", "w:under", "#{p}db-arrow", {"y": 24, "duration": .35, "yoyo": True, "repeat": 3}, "the arrow points down")],
-      words=[("w:claws.", "CLAWS!", .26, .22, .7, "sun"), ("w:food,", "FOOD!", .66, .2, .6, "pill")]),
+      words=[("w:claws.", "CLAWS!", .5, .22, .7, "sun"), ("w:food,", "FOOD!", .74, .3, .6, "pill")]),
     S("paper_blue", (960, 600, 1500), "What does an Arctic hare dig with? Its claws, or its tail?", q=True, beat="fact", tag="question: claws or tail", pause=3.2,
       cam2=(960, 590, 1850), props=[prop("db", A.digboard, 960, 660, .8)],
       fx=[("signs", "w:claws,", ["CLAWS", "TAIL"], 0, "wait:1.8"), ("to", "w:dig", "#{p}db-paw", {"rotation": -30, "svgOrigin": "-50 -150", "duration": .18, "yoyo": True, "repeat": 21}, "the hare digs")]),
@@ -344,9 +344,9 @@ SHOTS = [
           ("to", "w:legs.", "#{p}hb-prints", {"opacity": .4, "duration": .3, "yoyo": True, "repeat": 3}, "the prints in the snow")],
       words=[("w:legs.", "BACK LEGS", .3, .22, .56, "pill"), ("w:hop,:1", "HOP, HOP!", .7, .22, .66, "sun")]),
     S("paper_pink", (960, 560, 1300), "Can you hop, like an Arctic hare? Hop, hop, hop, on the spot!", q=True, beat="fact", tag="copy me: hop", pause=3.0,
-      cam2=(960, 560, 1600), props=[prop("hb", A.hopboard, 960, 600, .9)],
+      cam2=(960, 560, 1600), props=[prop("hb", A.hopboard, 960, 680, .75)],
       fx=[("to", "w:hop,:1", "#{p}hb-hare", {"y": "-=70", "duration": .3, "yoyo": True, "repeat": 15, "ease": "power1.out"}, "the hare hops")],
-      words=[("w:hop,:1", "HOP!", .3, .26, .7, "sun"), ("wait:0.4", "YOUR TURN!", .72, .26, .6, "pill")]),
+      words=[("w:hop,:1", "HOP!", .36, .22, .7, "sun"), ("wait:0.4", "YOUR TURN!", .66, .22, .6, "pill")]),
     S("paper_pink", (960, 600, 1500), "How does an Arctic hare move? Does it hop, or does it fly?", q=True, beat="fact", tag="question: hop or fly", pause=3.2,
       cam2=(960, 590, 1850), props=[prop("hb", A.hopboard, 960, 660, .8)],
       fx=[("signs", "w:hop,", ["HOP", "FLY"], 0, "wait:1.8"), ("to", "w:move?", "#{p}hb-hare", {"y": "-=60", "duration": .3, "yoyo": True, "repeat": 19, "ease": "power1.out"}, "the hare hops")]),
@@ -354,7 +354,7 @@ SHOTS = [
     S("arctic_eve", WIDE, "In the evening, the Arctic hare munches its plant, near Poppy. Poppy keeps still, and says hello. And the hare wiggles its ears!", trans="cut", beat="ending", tag="the evening: together",
       cam2=(900, 580, 1700), actors=EVE, props=[HAREG(820, .58), SPRIG(740, GA + 8, .5)],
       fx=[("face", 0.02, "poppy", "happy"), ("fly", 0.3, "milo", 300, 640, 1.8), LOOK("w:hello.", 4), ("nod", "w:hello.", "poppy")] + NOSE("w:munches", 4) + EARS("w:wiggles", 3, "hr"),
-      words=[("w:munches", "MUNCH, MUNCH", .62, .24, .56, "pill"), ("w:hello.", "HELLO!", .62, .36, .7, "sun")]),
+      words=[("w:munches", "MUNCH, MUNCH", .76, .24, .56, "pill"), ("w:hello.", "HELLO!", .76, .36, .7, "sun")]),
     S("arctic_eve", PC("arctic_eve", 900, stage=MEET), "Hooray! I have a new friend! Keeping still was the best way!", who="poppy", beat="ending", tag="Poppy: a new friend",
       actors=MEET, hide=["milo"], fx=[("face", 0.02, "poppy", "happy"), ("hop", "w:Hooray!", "poppy"), ("hop", "w:friend!", "poppy"), LOOK("w:best", 6)],
       words=[("w:Hooray!", "HOORAY!", .3, .22, .8, "sun"), ("w:best", "THE BEST WAY!", .3, .38, .56, "pill")]),
@@ -362,9 +362,9 @@ SHOTS = [
       actors=MEET, hide=["milo"], fx=[("face", 0.02, "poppy", "happy"), ("nod", "w:Dig,:1", "poppy"), LOOK("w:plant", 8), ("hop", "w:Hop,:1", "poppy"), ("nod", "w:feet!", "poppy"), ("hop", "w:sweet!", "poppy")],
       words=[("w:Dig,:1", "DIG, DIG, DIG!", .24, .22, .44, "pill"), ("w:Hop,:1", "HOP, HOP!", .24, .34, .5, "sun"), ("w:hare", "AN ARCTIC HARE!", .24, .46, .42, "pill")]),
     S("arctic_eve", (760, 600, 1820), who="", sing=SING_PLAY, beat="song", tag="song: the hare tune", cam2=(720, 600, 1600),
-      actors=[PB(420), MI(220, 500)], props=[HAREG(900, .58)],
-      fx=[("face", 0.02, "poppy", "happy"), ("fly", TB(1), "milo", 300, 470, 2.0), ("hop", TB(2), "poppy"), ("nod", TB(4), "poppy"), ("fly", TB(6), "milo", 220, 500, 2.0), LOOK(TB(6), 6),
-          ("hop", TB(8), "poppy"), ("fly", TB(11), "milo", 300, 470, 2.0), ("hop", TB(14), "poppy")]
+      actors=[PB(420), MI(700, 600)], props=[HAREG(900, .58)],
+      fx=[("face", 0.02, "poppy", "happy"), ("fly", TB(1), "milo", 760, 560, 2.0), ("hop", TB(2), "poppy"), ("nod", TB(4), "poppy"), ("fly", TB(6), "milo", 700, 600, 2.0), LOOK(TB(6), 6),
+          ("hop", TB(8), "poppy"), ("fly", TB(11), "milo", 760, 560, 2.0), ("hop", TB(14), "poppy")]
          + HHOP(TB(0), 1) + EARS(TB(3), 3, "hr") + HHOP(TB(7), 1) + NOSE(TB(10), 4) + HHOP(TB(13), 1)
          + [("word", TB(0), "DIG, DIG, DIG!", {"x": 1180, "y": 300, "size": 54, "cls": "sun", "hold": 4.4}),
             ("word", TB(8), "HOP, HOP!", {"x": 1180, "y": 300, "size": 60, "cls": "pill", "hold": 4.4})]),
@@ -378,18 +378,18 @@ SHOTS = [
       cam2=(960, 590, 1850), props=[prop("db", A.digboard, 960, 650, .8)],
       fx=[("signs", "w:plant,", ["PLANT", "BALL"], 0, "wait:1.8"), ("to", "w:dig", "#{p}db-plant", {"scale": 1.12, "transformOrigin": "50% 100%", "duration": .3, "yoyo": True, "repeat": 15}, "the plant under the snow")]),
     S("arctic_eve", WIDE, RHYME, trans="cut", beat="ending", tag="the closing rhyme", cam2=(840, 600, 1700),
-      actors=[PB(420), MI(220, 500)], props=[HAREG(900, .58)],
-      fx=[("face", 0.02, "poppy", "happy"), ("fly", "w:plant", "milo", 300, 470, 1.6), ("hop", "w:Hop,:1", "poppy"), ("fly", "w:hare", "milo", 220, 500, 1.6), ("hop", "w:sweet!", "poppy")]
+      actors=[PB(420), MI(700, 600)], props=[HAREG(900, .58)],
+      fx=[("face", 0.02, "poppy", "happy"), ("fly", "w:plant", "milo", 760, 560, 1.6), ("hop", "w:Hop,:1", "poppy"), ("fly", "w:hare", "milo", 700, 600, 1.6), ("hop", "w:sweet!", "poppy")]
          + EARS("w:Dig,:1", 2, "hr") + NOSE("w:eat!", 3) + HHOP("w:Hop,:2", 2) + EARS("w:sweet!", 2, "hr"),
-      words=[("w:Dig,:1", "DIG, DIG, DIG!", .62, .2, .46, "pill"), ("w:Hop,:1", "HOP, HOP!", .62, .3, .52, "sun"), ("w:hare", "AN ARCTIC HARE!", .62, .4, .44, "pill")]),
+      words=[("w:Dig,:1", "DIG, DIG, DIG!", .8, .2, .46, "pill"), ("w:Hop,:1", "HOP, HOP!", .8, .3, .52, "sun"), ("w:hare", "AN ARCTIC HARE!", .8, .4, .44, "pill")]),
     S("arctic_eve", (700, 600, 1700), who="", sing=SING_END, beat="song", tag="song: the end", cam2=(720, 580, 1560),
-      actors=[PB(420), MI(220, 500)], props=[HAREG(900, .58)],
-      fx=[("face", 0.02, "poppy", "happy"), ("hop", 0.6, "poppy"), ("fly", 1.0, "milo", 260, 520, 1.8), ("hop", 3.2, "poppy")] + HHOP(0.3, 1) + EARS(1.6, 3, "hr"),
-      words=[(TB(3), "FRIENDS!", .64, .22, .8, "sun")]),
+      actors=[PB(420), MI(700, 600)], props=[HAREG(900, .58)],
+      fx=[("face", 0.02, "poppy", "happy"), ("hop", 0.6, "poppy"), ("fly", 1.0, "milo", 740, 580, 1.8), ("hop", 3.2, "poppy")] + HHOP(0.3, 1) + EARS(1.6, 3, "hr"),
+      words=[(TB(3), "FRIENDS!", .8, .22, .8, "sun")]),
     S("arctic_eve", (720, 600, 1560), "What a snowy, happy day, with a new friend! See you on the next adventure, friends!", beat="ending", tag="goodbye: next adventure",
-      cam2=(740, 590, 1700), actors=[PB(420), MI(230, 520)], props=[HAREG(900, .58)],
+      cam2=(740, 590, 1700), actors=[PB(420), MI(700, 620)], props=[HAREG(900, .58)],
       fx=[("face", 0.02, "poppy", "happy"), ("hop", "w:snowy,", "milo"), ("hop", "w:See", "poppy"), ("hop", "w:new", "milo")] + HHOP("w:happy", 1) + EARS("w:adventure,", 3, "hr"),
-      words=[("w:friend!", "A NEW FRIEND!", .64, .2, .56, "sun")]),
+      words=[("w:friend!", "A NEW FRIEND!", .8, .2, .56, "sun")]),
     # the goodbye asks to like and subscribe (owner, Nov 27 2026 7:29 PM): Milo alone, the last shot before the closing intro; the zoo gate behind him
     S("zoo_eve", MC("zoo_eve", w=760), SUBSCRIBE_LINE, trans="cut", beat="ending", tag="goodbye: like and subscribe", actors=[MI(1180, 440, .68)], cam2=MC("zoo_eve", w=1150),
       fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Thank", "milo"), ("fly", "w:forget", "milo", 1100, 470, 1.2), ("hop", "w:subscribe,", "milo"), ("fly", "w:supporting", "milo", 1240, 430, 1.2), ("hop", "w:See", "milo")],

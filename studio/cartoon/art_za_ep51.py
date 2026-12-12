@@ -154,19 +154,19 @@ def _arrow(p, x, y, h=200, col="#ff8c2a", down=True):
 
 def digboard(p):
     sky = '<rect x="-520" y="-330" width="1040" height="700" fill="#d8f0ff"/>'
-    snow = '<path d="M-520 -40 C-200 -60 200 -50 520 -40 L520 360 L-520 360Z" fill="#ffffff" stroke="#9cc9ea" stroke-width="10"/>'
-    cut = '<path d="M-60 -44 C-20 40 120 60 200 -40 Z" fill="#cfe4f7" stroke="#9cc9ea" stroke-width="8"/>'          # the dug hole, cut open
+    snow = '<path d="M-520 20 C-200 0 200 10 520 20 L520 360 L-520 360Z" fill="#ffffff" stroke="#9cc9ea" stroke-width="10"/>'
+    cut = '<path d="M-40 16 C0 80 120 90 200 18 Z" fill="#cfe4f7" stroke="#9cc9ea" stroke-width="8"/>'          # the dug hole, cut open
     ground = '<rect x="-520" y="230" width="1040" height="140" fill="#a7835c"/><path d="M-520 230 L520 230" stroke="#7d5f40" stroke-width="10"/>'
     plant = f'<g id="{p}-plant"><g transform="translate(70 236)">{sprig(p + "s", 1.25)}</g></g>'
-    h = f'<g transform="translate(-200 -36) scale(.7)">{_hare(p)}</g>'
-    pf = f'<g id="{p}-puff"><g transform="translate(40 -60) scale(.8)">{puffs(p + "pf")}</g></g>'
+    h = f'<g transform="translate(-190 22) scale(.52)">{_hare(p)}</g>'
+    pf = f'<g id="{p}-puff"><g transform="translate(70 4) scale(.8)">{puffs(p + "pf")}</g></g>'
     return _card(p, sky + snow + ground + cut + plant + h + pf + _arrow(p + "-arrow", 330, 60, 240))
 
 
 def coatboard(p):
     sky = '<rect x="-520" y="-330" width="1040" height="700" fill="#cfe8fb"/>'
     hill = '<path d="M-520 120 C-240 20 160 30 520 110 L520 360 L-520 360Z" fill="#ffffff" stroke="#9cc9ea" stroke-width="10"/>'
-    h = f'<g id="{p}-hare"><g transform="translate(0 210) scale(.78)">{_hare(p)}</g></g>'
+    h = f'<g id="{p}-hare"><g transform="translate(0 250) scale(.66)">{_hare(p)}</g></g>'
     fl = f'<g id="{p}-f"><g transform="scale(.8)">{flakes(p + "fl")}</g></g>'
     return _card(p, sky + hill + fl + h)
 

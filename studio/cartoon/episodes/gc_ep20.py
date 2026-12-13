@@ -102,16 +102,16 @@ def HOPS(at, n=3): return ("hop", at, "gizmo", n)
 # ------------------------------------------------------------------ the picture board: props between the signs and the caption
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 QBIG = (960, 560, 1800); PQBIG = (960, 470, 1980)        # a question's 20% pull-out
-def b_skel(q=False): return prop("sk", A.skel, 960, *((470, .46) if q else (450, .38)), p=(960, 560, .5) if q else (960, 470, .48))
-def b_skull(helmet=0, q=False): return prop("su", lambda p: A.skullz(p, helmet), 900 if helmet else 960, *((600, .95) if q else (520, .8)), p=(900 if helmet else 960, 690, .8) if q else (900 if helmet else 960, 590, .8))
-def b_cage(q=False): return prop("cg", A.cage, 960, *((600, .95) if q else (520, .8)), p=(960, 690, .82) if q else (960, 590, .85))
-def b_arm(bend=0, q=False): return prop("ar", lambda p: A.armp(p, bend), 920, *((640, 1.25) if q else (580, 1.05)), p=(940, 720, .95) if q else (940, 640, .95))
-def b_leg(q=False): return prop("lg", A.legdoor, 1000, *((600, .9) if q else (520, .78)), p=(980, 680, .78) if q else (980, 590, .8))
-def b_grow(q=False): return prop("gw", A.growb, 960, *((600, .9) if q else (520, .78)), p=(960, 680, .78) if q else (960, 590, .8))
-def b_join(): return prop("jn", A.join, 960, 600, .95, p=(960, 600, .9))
-def b_bg(q=False): return prop("bb", A.babygrown, 960, *((600, .85) if q else (530, .72)), p=(960, 680, .75) if q else (960, 590, .78))
-def b_bs(q=False): return prop("bs", A.bigsmall, 960, *((600, .85) if q else (520, .72)), p=(960, 680, .72) if q else (960, 590, .75))
-def b_strong(show=1, q=False): return prop("sg", lambda p: A.strong(p, show), 960, *((620, 1.15) if q else (560, .95)), p=(960, 700, .8) if q else (960, 640, .75))
+def b_skel(q=False): return prop("sk", A.skel, 960, *((520, .58) if q else (510, .43)), p=(960, 610, .45) if q else (960, 570, .42))
+def b_skull(helmet=0, q=False): return prop("su", lambda p: A.skullz(p, helmet), 900 if helmet else 960, *((600, .95) if q else (525, .66)), p=(960, 690, .75) if q else ((830, 640, .62) if helmet else (960, 630, .7)))
+def b_cage(q=False): return prop("cg", A.cage, 960, *((600, .95) if q else (525, .66)), p=(960, 690, .75) if q else (960, 630, .7))
+def b_arm(bend=0, q=False): return prop("ar", lambda p: A.armp(p, bend), 1010, *((700, 1.1) if q else (660, .78)), p=(990, 760, .68) if q else (990, 700, .66))
+def b_leg(q=False): return prop("lg", A.legdoor, 1000, *((650, .8) if q else (620, .6)), p=(980, 600, .66) if q else (980, 650, .74))
+def b_grow(q=False): return prop("gw", A.growb, 960, *((660, 1.0) if q else (610, .62)), p=(960, 680, .8) if q else (960, 640, .68))
+def b_join(): return prop("jn", A.join, 960, 600, .95, p=(960, 680, .85))
+def b_bg(q=False): return prop("bb", A.babygrown, 960, *((630, .8) if q else (590, .62)), p=(960, 720, .64) if q else (960, 660, .62))
+def b_bs(q=False): return prop("bs", A.bigsmall, 960, *((650, .75) if q else (590, .6)), p=(960, 720, .55) if q else (960, 660, .6))
+def b_strong(show=1, q=False): return prop("sg", lambda p: A.strong(p, show), 960, *((620, 1.15) if q else (560, .95)), p=(960, 720, .7) if q else (960, 660, .66))
 
 
 SHOTS = [
@@ -128,7 +128,7 @@ SHOTS = [
     S("glab", WIDE, "Welcome to my lab, body explorers!", trans="cut", tag="lab wide", cam2=W(WIDE, 1.0), pcam=(GX + 60, 640, 1500), fx=[WAVE("w:Welcome", 4)],
       words=[("w:lab,", "HELLO!", .74, .5, 1.2, "pill", (.5, .36), 1.0)]),
     S("paper_gz", W(BOARD, .94), "I am a robot, so I have no bones. But you do! Let's look inside.", tag="today", pcam=PBOARD, props=[b_skel()], cam2=W(BOARD, .86),
-      fx=[PULSE("w:you", "#{p}sk-spine", 2, 1.04)], words=[("w:inside.", "LET'S LOOK!", .76, .2, .8, "sun", (.5, .3), .8)]),
+      fx=[PULSE("w:you", "#{p}sk-spine", 2, 1.04)], words=[("w:inside.", "LET'S LOOK!", .8, .2, .8, "sun", (.5, .3), .8)]),
     # ---------------------------------------------------------------- PART 1: bones hold us up and keep us safe
     S("paper_gz", BOARD, "Bones hold your body up. They give your body its shape!", part=1, trans="iris", tag="hold up", pcam=PBOARD,
       props=[b_skel()], cam2=W(BOARD, .9), fx=[PULSE("w:up.", "#{p}sk-legs", 1, 1.04), PULSE("w:shape!", "#{p}sk-spine", 2, 1.05)],
@@ -138,7 +138,7 @@ SHOTS = [
     S("gpark", GCAM("gpark", 1150), "Bones! They hold you up, strong and tall.", part=1, tag="bones answer", pcam=GP("gpark"),
       fx=[HOP("w:Bones!"), *UP("w:tall.", 1.2)], words=[("w:Bones!", "STRONG!", .8, .4, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "All your bones together are called your skeleton.", part=1, tag="skeleton", pcam=PBOARD, props=[b_skel()], cam2=W(BOARD, .88),
-      fx=[PULSE("w:bones", "#{p}sk-arms", 1, 1.04), PULSE("w:skeleton.", "#{p}sk", 1, 1.03)], words=[("w:skeleton.", "SKELETON!", .77, .25, .8, "sun", (.5, .3), .8)]),
+      fx=[PULSE("w:bones", "#{p}sk-arms", 1, 1.04), PULSE("w:skeleton.", "#{p}sk", 1, 1.03)], words=[("w:skeleton.", "SKELETON!", .8, .25, .8, "sun", (.5, .3), .8)]),
     S("gbench", (880, 600, 1550), "Let's find some bones. Point to your arm. Point to your leg. Now, point to your head!", part=1, q=True, tag="point copy", pause=2.2, pcam=GPL("gbench"),
       fx=[*ARMS("w:arm.", 60, -20, 1.0, "Gizmo points to his arm"), *DOWN("w:leg.", 1.0), *ARMS("w:head!", 75, -20, 1.2, "Gizmo points to his head")],
       words=[("w:Point:1", "POINT!", .78, .62, .9, "sun", (.32, .37), .8)]),
@@ -175,7 +175,7 @@ SHOTS = [
       fx=[HOP("w:joint!"), *ARMS("w:elbow", 60, -60, 1.4, "Gizmo bends his arms")], words=[("w:joint!", "ELBOW!", .8, .4, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "Your knees and elbows open and close, like a door on a hinge.", part=2, tag="hinge", pcam=PBOARD, props=[b_leg()], cam2=W(BOARD, .9),
       fx=[ON("w:knees", "#{p}lg-g0", "a ring around the knee"), KNEE("w:open", "#{p}lg", 2), ON("w:door", "#{p}lg-g1", "a ring around the hinge"), DOOR("w:hinge.", "#{p}lg", 1)],
-      words=[("w:hinge.", "HINGE!", .5, .12, .95, "sun", (.5, .3), .85)]),
+      words=[("w:hinge.", "HINGE!", .22, .3, .95, "sun", (.5, .3), .85)]),
     S("paper_gz", QBIG, "What lets your leg bend? Your knee, or your nose?", part=2, q=True, tag="question 5", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_leg(q=True)], fx=[KNEE(0.4, "#{p}lg", 1), ("signs", "w:knee,", ["KNEE", "NOSE"], 0, "wait:2.0")]),
     S("gpark", GCAM("gpark", 1150), "Your knee! It is a joint too.", part=2, tag="knee answer", pcam=GP("gpark"),
@@ -209,14 +209,14 @@ SHOTS = [
     S("gmeadow", GCAM("gmeadow", 1300), "Yes! Your bones grow bigger, just like you.", part=3, tag="grow answer", pcam=GP("gmeadow"),
       fx=[HOP("w:Yes!"), *UP("w:bigger,", 1.4)], words=[("w:bigger,", "BIGGER!", .72, .22, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "Babies have more bones than grown-ups! As they grow, some small bones join together.", part=3, tag="join", pcam=PBOARD, props=[b_join()],
-      cam2=W(BOARD, .9), fx=[PULSE("w:more", "#{p}jn-j0", 1, 1.08), PULSE("w:grown-ups!", "#{p}jn-j1", 1, 1.08), *JOIN("w:join", "#{p}jn"), ON("w:together.", "#{p}jn-g0", "a ring where they join")], words=[("w:join", "JOIN!", .8, .74, 1.0, "sun", (.5, .3), .9)]),
+      cam2=W(BOARD, .9), fx=[PULSE("w:more", "#{p}jn-j0", 1, 1.08), PULSE("w:grown-ups!", "#{p}jn-j1", 1, 1.08), *JOIN("w:join", "#{p}jn"), ON("w:together.", "#{p}jn-g0", "a ring where they join")], words=[("w:join", "JOIN!", .8, .3, 1.0, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "Who has more bones? A baby, or a grown-up?", part=3, q=True, tag="question 8", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_bg(q=True)], fx=[ON("w:baby,", "#{p}bb-g0", ""), ("signs", "w:baby,", ["BABY", "GROWN-UP"], 0, "wait:2.0")]),
     S("paper_gz", W(BOARD, .94), "A baby! Most grown-ups have two hundred and six bones.", part=3, tag="baby answer", pcam=PBOARD, props=[b_bg()], cam2=W(BOARD, .86),
-      fx=[ON("w:baby!", "#{p}bb-g0", ""), ON("w:grown-ups", "#{p}bb-g1", "")], words=[("w:hundred", "206", .5, .12, 1.1, "sun", (.5, .3), 1.0)]),
+      fx=[ON("w:baby!", "#{p}bb-g0", ""), ON("w:grown-ups", "#{p}bb-g1", "")], words=[("w:hundred", "206", .2, .25, 1.1, "sun", (.5, .3), 1.0)]),
     S("paper_gz", BOARD, "Your biggest bone is in your thigh. The smallest bones are in your ear!", part=3, tag="big and small", pcam=PBOARD, props=[b_bs()], cam2=W(BOARD, .9),
       fx=[ON("w:biggest", "#{p}bs-g0", "a ring around the thigh bone"), ON("w:smallest", "#{p}bs-g1", "a ring around the ear"), PULSE("w:ear!", "#{p}bs-dot", 2, 1.2)],
-      words=[("w:biggest", "BIGGEST!", .5, .12, .85, "sun", (.5, .3), .8)]),
+      words=[("w:biggest", "BIGGEST!", .8, .17, .85, "sun", (.5, .3), .8)]),
     S("paper_gz", QBIG, "Where is your biggest bone? In your thigh, or in your finger?", part=3, q=True, tag="question 9", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_bs(q=True)], fx=[ON(0.4, "#{p}bs-g0", ""), ("signs", "w:thigh,", ["THIGH", "FINGER"], 0, "wait:2.0")]),
     S("gtrack", GCAM("gtrack", 1150), "In your thigh! It is the longest, strongest bone.", part=3, tag="thigh answer", pcam=GP("gtrack"),
@@ -232,7 +232,7 @@ SHOTS = [
       fx=[HOPS("w:Hop,:2", 3), *IDEA("w:Great")], words=[("w:Hop,:2", "HOP!", .78, .3, 1.1, "sun", (.5, .36), .9)]),
     S("paper_gz", BOARD, "Bones are alive, they grow, and they get stronger when you play. That is why we have bones!", part=3, tag="part 3 recap",
       pcam=PBOARD, props=[b_skel()], fx=[PULSE("w:alive,", "#{p}sk", 1, 1.03), ON("w:That", "#{p}sk-g0", ""), ON("w:That", "#{p}sk-g1", "")],
-      words=[("w:That", "THAT'S WHY!", .77, .25, .8, "sun", (.5, .3), .75)]),
+      words=[("w:That", "THAT'S WHY!", .8, .25, .8, "sun", (.5, .3), .75)]),
     # ---------------------------------------------------------------- QUIZ + GOODBYE
     S("glab", WIDE, "Quiz time! Let's remember what we learned.", part=4, trans="iris", tag="quiz time", cam2=W(WIDE, 1.0), pcam=(GX + 60, 640, 1500), fx=IDEA("w:Quiz"),
       words=[("w:Quiz", "QUIZ TIME!", .74, .62, 1.0, "sun", (.5, .36), 1.0)]),
@@ -263,7 +263,7 @@ SHORTS = [
     {"id": "gc_ep20_short1", "title": "What Do Our Bones Do? Gizmo Explains", "band": ("WHAT DO OUR", "BONES DO?"), "thumb_text": "SKULL!", "part": 1,
      "extra_first": [S("paper_gz", BOARD, "What do our bones do? Let's find out!", part=1, q=True, tag="hook: bones do", pcam=PBOARD, who="gizmo", pcam2=W(PBOARD, 1.04),
                        cam2=W(BOARD, .9), props=[b_skel()], fx=[ON(0.3, "#{p}sk-g0", ""), ON(1.0, "#{p}sk-g1", "")],
-                       words=[(0.4, "?", .8, .2, 1.8, "sun", (.5, .36), 1.2)])]},
+                       words=[(0.4, "?", .8, .2, 1.8, "sun", (.25, .3), 1.2)])]},
     {"id": "gc_ep20_short2", "title": "How Do We Bend Our Arms? Gizmo Explains", "band": ("HOW DO WE", "BEND?"), "thumb_text": "ELBOW!", "part": 2,
      "extra_first": [S("paper_gz", BOARD, "How do we bend our arms? Let's find out!", part=2, q=True, tag="hook: arms", pcam=PBOARD, who="gizmo", pcam2=W(PBOARD, 1.04),
                        cam2=W(BOARD, .9), props=[b_arm()], fx=[BEND(0.4, "#{p}ar", 1), BULGE(0.4, "#{p}ar", 1)],
@@ -271,7 +271,7 @@ SHORTS = [
     {"id": "gc_ep20_short3", "title": "Do Our Bones Grow? Gizmo Explains", "band": ("DO OUR BONES", "GROW?"), "thumb_text": "TALLER!", "part": 3,
      "extra_first": [S("paper_gz", BOARD, "Do our bones grow? Let's find out!", part=3, q=True, tag="hook: grow", pcam=PBOARD, who="gizmo", pcam2=W(PBOARD, 1.04),
                        cam2=W(BOARD, .9), props=[b_grow()], fx=[SMALLK("#{p}gw"), GROWK(0.4, "#{p}gw", 2.0)],
-                       words=[(0.4, "?", .8, .2, 1.8, "sun", (.5, .36), 1.2)])]},
+                       words=[(0.4, "?", .8, .2, 1.8, "sun", (.3, .3), 1.2)])]},
 ]
 for _sp in SHORTS:
     for _s in _sp["extra_first"]:

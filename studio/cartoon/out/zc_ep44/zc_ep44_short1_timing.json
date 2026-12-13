@@ -1,0 +1,1894 @@
+{
+ "id": "zc_ep44_short1",
+ "total": 93.41379166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.4,
+  "shots": 15,
+  "visual_changes": 92,
+  "mean_gap": 1.02,
+  "longest_gap": 3.59,
+  "longest_gap_at": 68.9,
+  "over_6s": [],
+  "places": [
+   "snowbottom",
+   "arctic",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 9,
+  "longest_without_question": 19.7,
+  "first_words_at": 0.42,
+  "shot_mean": 6.23,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "199/199",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 20.6,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the bottom of the snowy hill hook: spot the fox?"
+  ],
+  [
+   0.6,
+   "action",
+   "two eyes and a nose blink in the snow"
+  ],
+  [
+   2.25,
+   "word",
+   "?"
+  ],
+  [
+   3.17,
+   "action",
+   "two eyes and a nose blink in the snow"
+  ],
+  [
+   3.36,
+   "action",
+   "the snow wiggles"
+  ],
+  [
+   4.38,
+   "new place",
+   "the snowy Arctic secret 1: a white coat"
+  ],
+  [
+   4.42,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   6.87,
+   "action",
+   "fox looks"
+  ],
+  [
+   8.81,
+   "action",
+   "fox swishes its bushy tail"
+  ],
+  [
+   10.97,
+   "action",
+   "fox looks"
+  ],
+  [
+   10.97,
+   "word",
+   "WHITE!"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the snowy Arctic question 1-: white or orange"
+  ],
+  [
+   11.93,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   12.28,
+   "action",
+   "fox looks"
+  ],
+  [
+   15.23,
+   "sign",
+   "WHITE"
+  ],
+  [
+   15.58,
+   "sign",
+   "ORANGE"
+  ],
+  [
+   17.35,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.02,
+   "thinking dot",
+   "2"
+  ],
+  [
+   18.7,
+   "thinking dot",
+   "3"
+  ],
+  [
+   19.18,
+   "answer",
+   "WHITE"
+  ],
+  [
+   20.31,
+   "new shot",
+   "the snowy Arctic a thick white coat"
+  ],
+  [
+   20.36,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   21.21,
+   "action",
+   "fox shakes its fur"
+  ],
+  [
+   21.71,
+   "word",
+   "SO THICK!"
+  ],
+  [
+   23.05,
+   "action",
+   "fox looks"
+  ],
+  [
+   23.75,
+   "new place",
+   "the bottom of the snowy hill it blends in with the snow"
+  ],
+  [
+   25.08,
+   "action",
+   "a white lump in the snow"
+  ],
+  [
+   25.08,
+   "action",
+   "the fox lies down"
+  ],
+  [
+   28.54,
+   "action",
+   "the snow wiggles"
+  ],
+  [
+   28.54,
+   "word",
+   "BLEND IN!"
+  ],
+  [
+   31.56,
+   "new shot",
+   "the bottom of the snowy hill question 1a: easy or hard"
+  ],
+  [
+   32.16,
+   "action",
+   "the snow wiggles"
+  ],
+  [
+   33.53,
+   "sign",
+   "EASY"
+  ],
+  [
+   33.88,
+   "sign",
+   "HARD"
+  ],
+  [
+   36.77,
+   "thinking dot",
+   "1"
+  ],
+  [
+   37.45,
+   "thinking dot",
+   "2"
+  ],
+  [
+   38.12,
+   "thinking dot",
+   "3"
+  ],
+  [
+   38.61,
+   "answer",
+   "HARD"
+  ],
+  [
+   39.69,
+   "new shot",
+   "the bottom of the snowy hill hard to see: peekaboo"
+  ],
+  [
+   40.04,
+   "action",
+   "the snow wiggles"
+  ],
+  [
+   42.13,
+   "word",
+   "SO HARD!"
+  ],
+  [
+   42.75,
+   "action",
+   "two eyes, a nose and two ears show in the snow"
+  ],
+  [
+   43.75,
+   "new place",
+   "the picture board board: snow and ground"
+  ],
+  [
+   45.07,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   46.79,
+   "action",
+   "a ring round the fox in the snow"
+  ],
+  [
+   46.79,
+   "word",
+   "HARD!"
+  ],
+  [
+   48.36,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   49.68,
+   "action",
+   "a ring round the fox on the ground"
+  ],
+  [
+   49.68,
+   "word",
+   "EASY!"
+  ],
+  [
+   50.94,
+   "new shot",
+   "the picture board question 1b: snow or ground"
+  ],
+  [
+   51.54,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   54.4,
+   "sign",
+   "SNOW"
+  ],
+  [
+   54.75,
+   "sign",
+   "GROUND"
+  ],
+  [
+   56.7,
+   "thinking dot",
+   "1"
+  ],
+  [
+   57.37,
+   "thinking dot",
+   "2"
+  ],
+  [
+   58.04,
+   "thinking dot",
+   "3"
+  ],
+  [
+   58.53,
+   "answer",
+   "SNOW"
+  ],
+  [
+   59.69,
+   "new shot",
+   "the picture board on the snow: it blends in"
+  ],
+  [
+   60.26,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   62.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   62.05,
+   "word",
+   "BLEND IN!"
+  ],
+  [
+   64.06,
+   "new place",
+   "the zoo gate curl up small"
+  ],
+  [
+   64.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.06,
+   "action",
+   "Milo curls up small"
+  ],
+  [
+   67.5,
+   "word",
+   "CURL UP!"
+  ],
+  [
+   68.91,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   72.5,
+   "new place",
+   "the bottom of the snowy hill white on white: walking"
+  ],
+  [
+   73.04,
+   "action",
+   "the fox pops up"
+  ],
+  [
+   74.46,
+   "action",
+   "fox walks"
+  ],
+  [
+   76.48,
+   "action",
+   "fox swishes its bushy tail"
+  ],
+  [
+   76.48,
+   "word",
+   "WHITE ON WHITE!"
+  ],
+  [
+   77.19,
+   "new place",
+   "the snowy Arctic say it: a white coat in the snow"
+  ],
+  [
+   77.24,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   77.54,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   79.25,
+   "action",
+   "fox swishes its bushy tail"
+  ],
+  [
+   80.11,
+   "action",
+   "fox looks"
+  ],
+  [
+   80.94,
+   "new shot",
+   "the snowy Arctic question 1c"
+  ],
+  [
+   80.99,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   81.34,
+   "action",
+   "fox looks"
+  ],
+  [
+   84.73,
+   "sign",
+   "COAT"
+  ],
+  [
+   85.08,
+   "sign",
+   "EARS"
+  ],
+  [
+   86.63,
+   "thinking dot",
+   "1"
+  ],
+  [
+   87.3,
+   "thinking dot",
+   "2"
+  ],
+  [
+   87.97,
+   "thinking dot",
+   "3"
+  ],
+  [
+   88.46,
+   "answer",
+   "COAT"
+  ],
+  [
+   89.69,
+   "new shot",
+   "the snowy Arctic great job 1"
+  ],
+  [
+   89.71,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   89.74,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   91.22,
+   "action",
+   "fox hops"
+  ],
+  [
+   91.22,
+   "action",
+   "poppy hops"
+  ],
+  [
+   91.22,
+   "word",
+   "GREAT!"
+  ],
+  [
+   91.93,
+   "action",
+   "fox swishes its bushy tail"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "snowbottom",
+   "say": "Can you spot the fox in the white snow? Look closely!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.6776666666666666,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.21
+    ],
+    [
+     "you",
+     0.21,
+     0.33
+    ],
+    [
+     "spot",
+     0.33,
+     0.7
+    ],
+    [
+     "the",
+     0.7,
+     0.79
+    ],
+    [
+     "fox",
+     0.79,
+     1.34
+    ],
+    [
+     "in",
+     1.34,
+     1.43
+    ],
+    [
+     "the",
+     1.43,
+     1.51
+    ],
+    [
+     "white",
+     1.51,
+     1.83
+    ],
+    [
+     "snow?",
+     1.83,
+     2.34
+    ],
+    [
+     "Look",
+     2.75,
+     2.94
+    ],
+    [
+     "closely!",
+     2.94,
+     3.678
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: spot the fox?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Here is the first secret. In winter, the Arctic fox has a white coat. White, like the snow!",
+   "t0": 4.375,
+   "t1": 11.875,
+   "v0": 4.637666666666667,
+   "dur": 7.001458333333333,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.39
+    ],
+    [
+     "is",
+     0.39,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.63
+    ],
+    [
+     "first",
+     0.63,
+     1.02
+    ],
+    [
+     "secret.",
+     1.02,
+     1.67
+    ],
+    [
+     "In",
+     2.09,
+     2.23
+    ],
+    [
+     "winter,",
+     2.23,
+     2.74
+    ],
+    [
+     "the",
+     2.74,
+     2.94
+    ],
+    [
+     "Arctic",
+     2.94,
+     3.42
+    ],
+    [
+     "fox",
+     3.42,
+     3.91
+    ],
+    [
+     "has",
+     3.91,
+     4.12
+    ],
+    [
+     "a",
+     4.12,
+     4.17
+    ],
+    [
+     "white",
+     4.17,
+     4.58
+    ],
+    [
+     "coat.",
+     4.58,
+     5.15
+    ],
+    [
+     "White,",
+     5.57,
+     6.06
+    ],
+    [
+     "like",
+     6.06,
+     6.25
+    ],
+    [
+     "the",
+     6.25,
+     6.33
+    ],
+    [
+     "snow!",
+     6.33,
+     7.0
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1: a white coat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Hmm. What color is the fox's winter coat? White, or orange?",
+   "t0": 11.875,
+   "t1": 20.3125,
+   "v0": 12.179124999999999,
+   "dur": 4.682666666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.36
+    ],
+    [
+     "What",
+     0.36,
+     0.62
+    ],
+    [
+     "color",
+     0.62,
+     0.96
+    ],
+    [
+     "is",
+     0.96,
+     1.12
+    ],
+    [
+     "the",
+     1.12,
+     1.19
+    ],
+    [
+     "fox's",
+     1.19,
+     1.78
+    ],
+    [
+     "winter",
+     1.78,
+     2.09
+    ],
+    [
+     "coat?",
+     2.09,
+     2.59
+    ],
+    [
+     "White,",
+     3.05,
+     3.71
+    ],
+    [
+     "or",
+     3.71,
+     3.97
+    ],
+    [
+     "orange?",
+     3.97,
+     4.68
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1-: white or orange",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "White! A thick, woolly, white coat, all over.",
+   "t0": 20.3125,
+   "t1": 23.75,
+   "v0": 20.601791666666667,
+   "dur": 2.879208333333333,
+   "words": [
+    [
+     "White!",
+     0.01,
+     0.56
+    ],
+    [
+     "A",
+     0.56,
+     0.61
+    ],
+    [
+     "thick,",
+     0.61,
+     1.11
+    ],
+    [
+     "woolly,",
+     1.11,
+     1.49
+    ],
+    [
+     "white",
+     1.49,
+     1.79
+    ],
+    [
+     "coat,",
+     1.79,
+     2.21
+    ],
+    [
+     "all",
+     2.21,
+     2.45
+    ],
+    [
+     "over.",
+     2.45,
+     2.879
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "a thick white coat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Now the fox lies down in the snow. The white coat helps it blend in with the snow. Where did it go?",
+   "t0": 23.75,
+   "t1": 31.5625,
+   "v0": 24.021000000000004,
+   "dur": 7.260166666666667,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.37
+    ],
+    [
+     "the",
+     0.37,
+     0.46
+    ],
+    [
+     "fox",
+     0.46,
+     1.06
+    ],
+    [
+     "lies",
+     1.06,
+     1.58
+    ],
+    [
+     "down",
+     1.58,
+     1.9
+    ],
+    [
+     "in",
+     1.9,
+     2.0
+    ],
+    [
+     "the",
+     2.0,
+     2.06
+    ],
+    [
+     "snow.",
+     2.06,
+     2.63
+    ],
+    [
+     "The",
+     3.2,
+     3.28
+    ],
+    [
+     "white",
+     3.28,
+     3.66
+    ],
+    [
+     "coat",
+     3.66,
+     4.05
+    ],
+    [
+     "helps",
+     4.05,
+     4.4
+    ],
+    [
+     "it",
+     4.4,
+     4.52
+    ],
+    [
+     "blend",
+     4.52,
+     4.98
+    ],
+    [
+     "in",
+     4.98,
+     5.17
+    ],
+    [
+     "with",
+     5.17,
+     5.32
+    ],
+    [
+     "the",
+     5.32,
+     5.43
+    ],
+    [
+     "snow.",
+     5.43,
+     6.01
+    ],
+    [
+     "Where",
+     6.47,
+     6.62
+    ],
+    [
+     "did",
+     6.62,
+     6.73
+    ],
+    [
+     "it",
+     6.73,
+     6.83
+    ],
+    [
+     "go?",
+     6.83,
+     7.26
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "it blends in with the snow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Hmm. Is the white fox easy to see in the snow, or hard to see?",
+   "t0": 31.5625,
+   "t1": 39.6875,
+   "v0": 31.821166666666674,
+   "dur": 4.466333333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.44
+    ],
+    [
+     "Is",
+     0.7,
+     0.85
+    ],
+    [
+     "the",
+     0.85,
+     0.93
+    ],
+    [
+     "white",
+     0.93,
+     1.26
+    ],
+    [
+     "fox",
+     1.26,
+     1.71
+    ],
+    [
+     "easy",
+     1.71,
+     2.09
+    ],
+    [
+     "to",
+     2.09,
+     2.19
+    ],
+    [
+     "see",
+     2.19,
+     2.43
+    ],
+    [
+     "in",
+     2.43,
+     2.52
+    ],
+    [
+     "the",
+     2.52,
+     2.59
+    ],
+    [
+     "snow,",
+     2.59,
+     3.22
+    ],
+    [
+     "or",
+     3.5,
+     3.62
+    ],
+    [
+     "hard",
+     3.62,
+     3.98
+    ],
+    [
+     "to",
+     3.98,
+     4.06
+    ],
+    [
+     "see?",
+     4.06,
+     4.466
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a: easy or hard",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Hard to see! White fox, white snow. Peekaboo!",
+   "t0": 39.6875,
+   "t1": 43.75,
+   "v0": 40.02750000000001,
+   "dur": 3.4793333333333334,
+   "words": [
+    [
+     "Hard",
+     0.01,
+     0.32
+    ],
+    [
+     "to",
+     0.32,
+     0.41
+    ],
+    [
+     "see!",
+     0.41,
+     0.84
+    ],
+    [
+     "White",
+     1.1,
+     1.34
+    ],
+    [
+     "fox,",
+     1.34,
+     1.84
+    ],
+    [
+     "white",
+     1.84,
+     2.1
+    ],
+    [
+     "snow.",
+     2.1,
+     2.72
+    ],
+    [
+     "Peekaboo!",
+     2.72,
+     3.479
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "hard to see: peekaboo",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Look! On white snow, the white fox is hard to see. On brown ground, it is easy to see!",
+   "t0": 43.75,
+   "t1": 50.9375,
+   "v0": 44.046833333333346,
+   "dur": 6.625041666666666,
+   "words": [
+    [
+     "Look!",
+     0.0,
+     0.52
+    ],
+    [
+     "On",
+     0.52,
+     0.71
+    ],
+    [
+     "white",
+     0.71,
+     1.02
+    ],
+    [
+     "snow,",
+     1.02,
+     1.62
+    ],
+    [
+     "the",
+     1.71,
+     1.8
+    ],
+    [
+     "white",
+     1.8,
+     2.12
+    ],
+    [
+     "fox",
+     2.12,
+     2.58
+    ],
+    [
+     "is",
+     2.58,
+     2.74
+    ],
+    [
+     "hard",
+     2.74,
+     3.07
+    ],
+    [
+     "to",
+     3.07,
+     3.16
+    ],
+    [
+     "see.",
+     3.16,
+     3.58
+    ],
+    [
+     "On",
+     4.16,
+     4.31
+    ],
+    [
+     "brown",
+     4.31,
+     4.74
+    ],
+    [
+     "ground,",
+     4.74,
+     5.3
+    ],
+    [
+     "it",
+     5.3,
+     5.38
+    ],
+    [
+     "is",
+     5.38,
+     5.63
+    ],
+    [
+     "easy",
+     5.63,
+     6.05
+    ],
+    [
+     "to",
+     6.05,
+     6.16
+    ],
+    [
+     "see!",
+     6.16,
+     6.62
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: snow and ground",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Where is the white fox hard to see? On the snow, or on the ground?",
+   "t0": 50.9375,
+   "t1": 59.6875,
+   "v0": 51.21187500000001,
+   "dur": 4.998916666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Where",
+     0.43,
+     0.7
+    ],
+    [
+     "is",
+     0.7,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.93
+    ],
+    [
+     "white",
+     0.93,
+     1.26
+    ],
+    [
+     "fox",
+     1.26,
+     1.68
+    ],
+    [
+     "hard",
+     1.68,
+     1.96
+    ],
+    [
+     "to",
+     1.96,
+     2.04
+    ],
+    [
+     "see?",
+     2.04,
+     2.47
+    ],
+    [
+     "On",
+     2.94,
+     3.12
+    ],
+    [
+     "the",
+     3.12,
+     3.19
+    ],
+    [
+     "snow,",
+     3.19,
+     3.94
+    ],
+    [
+     "or",
+     3.94,
+     4.16
+    ],
+    [
+     "on",
+     4.16,
+     4.3
+    ],
+    [
+     "the",
+     4.3,
+     4.37
+    ],
+    [
+     "ground?",
+     4.37,
+     4.999
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b: snow or ground",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "On the snow! The white coat blends in with the white snow.",
+   "t0": 59.6875,
+   "t1": 64.0625,
+   "v0": 59.95079166666668,
+   "dur": 3.8848333333333334,
+   "words": [
+    [
+     "On",
+     0.07,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.31
+    ],
+    [
+     "snow!",
+     0.31,
+     0.91
+    ],
+    [
+     "The",
+     1.29,
+     1.38
+    ],
+    [
+     "white",
+     1.38,
+     1.74
+    ],
+    [
+     "coat",
+     1.74,
+     2.1
+    ],
+    [
+     "blends",
+     2.1,
+     2.56
+    ],
+    [
+     "in",
+     2.56,
+     2.76
+    ],
+    [
+     "with",
+     2.76,
+     2.89
+    ],
+    [
+     "the",
+     2.89,
+     2.97
+    ],
+    [
+     "white",
+     2.97,
+     3.34
+    ],
+    [
+     "snow.",
+     3.34,
+     3.88
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "on the snow: it blends in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Let's hide like a fox in the snow! Curl up small, and keep very still!",
+   "t0": 64.0625,
+   "t1": 72.5,
+   "v0": 64.37562500000001,
+   "dur": 5.065958333333334,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.31
+    ],
+    [
+     "hide",
+     0.31,
+     0.71
+    ],
+    [
+     "like",
+     0.71,
+     0.88
+    ],
+    [
+     "a",
+     0.88,
+     0.91
+    ],
+    [
+     "fox",
+     0.91,
+     1.47
+    ],
+    [
+     "in",
+     1.47,
+     1.58
+    ],
+    [
+     "the",
+     1.58,
+     1.64
+    ],
+    [
+     "snow!",
+     1.64,
+     2.21
+    ],
+    [
+     "Curl",
+     2.68,
+     3.01
+    ],
+    [
+     "up",
+     3.01,
+     3.12
+    ],
+    [
+     "small,",
+     3.12,
+     3.79
+    ],
+    [
+     "and",
+     3.79,
+     3.95
+    ],
+    [
+     "keep",
+     3.95,
+     4.15
+    ],
+    [
+     "very",
+     4.15,
+     4.53
+    ],
+    [
+     "still!",
+     4.53,
+     5.066
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "curl up small",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Up it pops! Now the fox walks on the snow. White on white!",
+   "t0": 72.5,
+   "t1": 77.1875,
+   "v0": 72.78158333333334,
+   "dur": 4.208708333333333,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.14
+    ],
+    [
+     "it",
+     0.14,
+     0.26
+    ],
+    [
+     "pops!",
+     0.26,
+     0.82
+    ],
+    [
+     "Now",
+     0.82,
+     1.13
+    ],
+    [
+     "the",
+     1.13,
+     1.22
+    ],
+    [
+     "fox",
+     1.22,
+     1.68
+    ],
+    [
+     "walks",
+     1.68,
+     2.01
+    ],
+    [
+     "on",
+     2.01,
+     2.13
+    ],
+    [
+     "the",
+     2.13,
+     2.19
+    ],
+    [
+     "snow.",
+     2.19,
+     2.74
+    ],
+    [
+     "White",
+     3.19,
+     3.53
+    ],
+    [
+     "on",
+     3.53,
+     3.7
+    ],
+    [
+     "white!",
+     3.7,
+     4.209
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "white on white: walking",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Say it with me. A white coat, in the white snow!",
+   "t0": 77.1875,
+   "t1": 80.9375,
+   "v0": 77.53029166666668,
+   "dur": 3.173875,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.54
+    ],
+    [
+     "me.",
+     0.54,
+     0.91
+    ],
+    [
+     "A",
+     1.3,
+     1.35
+    ],
+    [
+     "white",
+     1.35,
+     1.72
+    ],
+    [
+     "coat,",
+     1.72,
+     2.12
+    ],
+    [
+     "in",
+     2.12,
+     2.22
+    ],
+    [
+     "the",
+     2.22,
+     2.3
+    ],
+    [
+     "white",
+     2.3,
+     2.58
+    ],
+    [
+     "snow!",
+     2.58,
+     3.17
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: a white coat in the snow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Quick check! What helps the fox blend in? Its white coat, or its ears?",
+   "t0": 80.9375,
+   "t1": 89.6875,
+   "v0": 81.24416666666669,
+   "dur": 4.896791666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.26
+    ],
+    [
+     "check!",
+     0.26,
+     0.69
+    ],
+    [
+     "What",
+     0.69,
+     0.92
+    ],
+    [
+     "helps",
+     0.92,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.26
+    ],
+    [
+     "fox",
+     1.26,
+     1.78
+    ],
+    [
+     "blend",
+     1.78,
+     2.18
+    ],
+    [
+     "in?",
+     2.18,
+     2.5
+    ],
+    [
+     "Its",
+     2.95,
+     3.11
+    ],
+    [
+     "white",
+     3.11,
+     3.49
+    ],
+    [
+     "coat,",
+     3.49,
+     3.95
+    ],
+    [
+     "or",
+     3.95,
+     4.14
+    ],
+    [
+     "its",
+     4.14,
+     4.29
+    ],
+    [
+     "ears?",
+     4.29,
+     4.897
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Its white coat! Great job, friends!",
+   "t0": 89.6875,
+   "t1": 93.0137916666667,
+   "v0": 89.88095833333337,
+   "dur": 2.712833333333333,
+   "words": [
+    [
+     "Its",
+     0.01,
+     0.22
+    ],
+    [
+     "white",
+     0.22,
+     0.58
+    ],
+    [
+     "coat!",
+     0.58,
+     1.09
+    ],
+    [
+     "Great",
+     1.34,
+     1.63
+    ],
+    [
+     "job,",
+     1.63,
+     2.05
+    ],
+    [
+     "friends!",
+     2.05,
+     2.71
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

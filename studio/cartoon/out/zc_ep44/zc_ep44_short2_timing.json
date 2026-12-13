@@ -1,0 +1,1858 @@
+{
+ "id": "zc_ep44_short2",
+ "total": 93.08187500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 93.1,
+  "shots": 16,
+  "visual_changes": 103,
+  "mean_gap": 0.9,
+  "longest_gap": 3.26,
+  "longest_gap_at": 7.1,
+  "over_6s": [],
+  "places": [
+   "tundra",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 19.7,
+  "first_words_at": 0.42,
+  "shot_mean": 5.82,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "178/178",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 17.6,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the Arctic in summer, with no snow hook: why brown?"
+  ],
+  [
+   0.05,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   0.4,
+   "action",
+   "fs looks"
+  ],
+  [
+   2.8,
+   "word",
+   "?"
+  ],
+  [
+   3.73,
+   "action",
+   "fs swishes its bushy tail"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the Arctic in summer, with no snow secret 2: summer comes"
+  ],
+  [
+   4.42,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   7.12,
+   "action",
+   "fs looks"
+  ],
+  [
+   7.12,
+   "word",
+   "SUMMER!"
+  ],
+  [
+   10.38,
+   "action",
+   "fs swishes its bushy tail"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the Arctic in summer, with no snow question 2-: brown or purple"
+  ],
+  [
+   11.61,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   11.96,
+   "action",
+   "fs looks"
+  ],
+  [
+   14.76,
+   "sign",
+   "BROWN"
+  ],
+  [
+   15.11,
+   "sign",
+   "PURPLE"
+  ],
+  [
+   16.7,
+   "thinking dot",
+   "1"
+  ],
+  [
+   17.38,
+   "thinking dot",
+   "2"
+  ],
+  [
+   18.05,
+   "thinking dot",
+   "3"
+  ],
+  [
+   18.54,
+   "answer",
+   "BROWN"
+  ],
+  [
+   19.69,
+   "new shot",
+   "the Arctic in summer, with no snow grey-brown in summer"
+  ],
+  [
+   19.74,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   20.69,
+   "action",
+   "fs looks"
+  ],
+  [
+   22.83,
+   "action",
+   "fs swishes its bushy tail"
+  ],
+  [
+   23.26,
+   "word",
+   "GREY-BROWN!"
+  ],
+  [
+   24.69,
+   "new shot",
+   "the Arctic in summer, with no snow it sheds its winter fur"
+  ],
+  [
+   24.74,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   24.74,
+   "action",
+   "fw looks happy"
+  ],
+  [
+   26.64,
+   "action",
+   "fs shakes its fur"
+  ],
+  [
+   26.64,
+   "action",
+   "fw shakes its fur"
+  ],
+  [
+   26.64,
+   "word",
+   "SHED!"
+  ],
+  [
+   28.58,
+   "action",
+   "little tufts of white fur"
+  ],
+  [
+   28.58,
+   "action",
+   "the white coat sheds: the summer coat shows"
+  ],
+  [
+   31.25,
+   "new shot",
+   "the Arctic in summer, with no snow question 2a: thick or thin"
+  ],
+  [
+   31.3,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   31.65,
+   "action",
+   "fs looks"
+  ],
+  [
+   32.88,
+   "sign",
+   "THICK"
+  ],
+  [
+   33.23,
+   "sign",
+   "THIN"
+  ],
+  [
+   34.48,
+   "thinking dot",
+   "1"
+  ],
+  [
+   35.16,
+   "thinking dot",
+   "2"
+  ],
+  [
+   35.83,
+   "thinking dot",
+   "3"
+  ],
+  [
+   36.32,
+   "answer",
+   "THIN"
+  ],
+  [
+   37.5,
+   "new shot",
+   "the Arctic in summer, with no snow thin summer fur"
+  ],
+  [
+   37.55,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   37.75,
+   "action",
+   "fs shakes its fur"
+  ],
+  [
+   37.75,
+   "word",
+   "THIN FUR!"
+  ],
+  [
+   40.06,
+   "action",
+   "fs looks"
+  ],
+  [
+   41.25,
+   "new place",
+   "the picture board (blue) board: winter and summer"
+  ],
+  [
+   42.3,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   44.2,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   45.7,
+   "action",
+   "an arrow: winter to summer"
+  ],
+  [
+   46.87,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   47.81,
+   "new shot",
+   "the picture board (blue) question 2b: winter or summer"
+  ],
+  [
+   48.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   50.75,
+   "sign",
+   "WINTER"
+  ],
+  [
+   51.1,
+   "sign",
+   "SUMMER"
+  ],
+  [
+   52.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   53.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   54.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   54.63,
+   "answer",
+   "WINTER"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the picture board (blue) white in winter"
+  ],
+  [
+   56.23,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   56.23,
+   "word",
+   "WINTER!"
+  ],
+  [
+   59.17,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.0,
+   "new place",
+   "the zoo at sunset shake off your winter coat"
+  ],
+  [
+   60.53,
+   "action",
+   "milo hops"
+  ],
+  [
+   62.27,
+   "action",
+   "Milo shakes"
+  ],
+  [
+   62.27,
+   "word",
+   "SHAKE, SHAKE!"
+  ],
+  [
+   64.2,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   66.23,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.81,
+   "new place",
+   "the Arctic in summer, with no snow it matches the rocks and plants"
+  ],
+  [
+   67.86,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   69.6,
+   "action",
+   "fs looks"
+  ],
+  [
+   69.6,
+   "word",
+   "ROCKS!"
+  ],
+  [
+   70.4,
+   "action",
+   "fs looks"
+  ],
+  [
+   70.4,
+   "word",
+   "PLANTS!"
+  ],
+  [
+   73.38,
+   "action",
+   "fs swishes its bushy tail"
+  ],
+  [
+   74.38,
+   "new shot",
+   "the Arctic in summer, with no snow count the tufts of fur"
+  ],
+  [
+   74.42,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   74.67,
+   "action",
+   "fs looks"
+  ],
+  [
+   76.92,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   76.92,
+   "word",
+   "1"
+  ],
+  [
+   77.24,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   77.24,
+   "word",
+   "2"
+  ],
+  [
+   77.52,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   77.52,
+   "word",
+   "3"
+  ],
+  [
+   78.44,
+   "new shot",
+   "the Arctic in summer, with no snow say it: grey-brown in summer"
+  ],
+  [
+   78.49,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   78.65,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   80.73,
+   "action",
+   "fs swishes its bushy tail"
+  ],
+  [
+   81.56,
+   "new shot",
+   "the Arctic in summer, with no snow question 2c"
+  ],
+  [
+   81.61,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   81.96,
+   "action",
+   "fs looks"
+  ],
+  [
+   84.79,
+   "sign",
+   "BROWN"
+  ],
+  [
+   85.14,
+   "sign",
+   "WHITE"
+  ],
+  [
+   86.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   87.54,
+   "thinking dot",
+   "2"
+  ],
+  [
+   88.21,
+   "thinking dot",
+   "3"
+  ],
+  [
+   88.7,
+   "answer",
+   "BROWN"
+  ],
+  [
+   90.0,
+   "new shot",
+   "the Arctic in summer, with no snow super 2"
+  ],
+  [
+   90.05,
+   "action",
+   "fs looks happy"
+  ],
+  [
+   91.16,
+   "action",
+   "fs hops"
+  ],
+  [
+   91.16,
+   "word",
+   "SUPER!"
+  ],
+  [
+   91.62,
+   "action",
+   "fs swishes its bushy tail"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "tundra",
+   "say": "Why does the Arctic fox turn brown in summer? Look!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.7557916666666666,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.26
+    ],
+    [
+     "does",
+     0.26,
+     0.43
+    ],
+    [
+     "the",
+     0.43,
+     0.57
+    ],
+    [
+     "Arctic",
+     0.57,
+     1.0
+    ],
+    [
+     "fox",
+     1.0,
+     1.46
+    ],
+    [
+     "turn",
+     1.46,
+     1.87
+    ],
+    [
+     "brown",
+     1.87,
+     2.27
+    ],
+    [
+     "in",
+     2.27,
+     2.38
+    ],
+    [
+     "summer?",
+     2.38,
+     2.85
+    ],
+    [
+     "Look!",
+     3.31,
+     3.756
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: why brown?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Here is the second secret. When summer comes, the snow melts away. And look at the fox!",
+   "t0": 4.375,
+   "t1": 11.5625,
+   "v0": 4.715791666666667,
+   "dur": 6.413375,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.39
+    ],
+    [
+     "is",
+     0.39,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.64
+    ],
+    [
+     "second",
+     0.64,
+     1.14
+    ],
+    [
+     "secret.",
+     1.14,
+     1.77
+    ],
+    [
+     "When",
+     2.23,
+     2.4
+    ],
+    [
+     "summer",
+     2.4,
+     2.77
+    ],
+    [
+     "comes,",
+     2.77,
+     3.3
+    ],
+    [
+     "the",
+     3.3,
+     3.44
+    ],
+    [
+     "snow",
+     3.44,
+     3.91
+    ],
+    [
+     "melts",
+     3.91,
+     4.35
+    ],
+    [
+     "away.",
+     4.35,
+     4.86
+    ],
+    [
+     "And",
+     5.17,
+     5.33
+    ],
+    [
+     "look",
+     5.33,
+     5.52
+    ],
+    [
+     "at",
+     5.52,
+     5.59
+    ],
+    [
+     "the",
+     5.59,
+     5.66
+    ],
+    [
+     "fox!",
+     5.66,
+     6.41
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2: summer comes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Hmm. What color is the fox's coat in summer? Brown, or purple?",
+   "t0": 11.5625,
+   "t1": 19.6875,
+   "v0": 11.669166666666666,
+   "dur": 4.546083333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.35
+    ],
+    [
+     "What",
+     0.35,
+     0.61
+    ],
+    [
+     "color",
+     0.61,
+     0.95
+    ],
+    [
+     "is",
+     0.95,
+     1.11
+    ],
+    [
+     "the",
+     1.11,
+     1.18
+    ],
+    [
+     "fox's",
+     1.18,
+     1.73
+    ],
+    [
+     "coat",
+     1.73,
+     2.05
+    ],
+    [
+     "in",
+     2.05,
+     2.17
+    ],
+    [
+     "summer?",
+     2.17,
+     2.62
+    ],
+    [
+     "Brown,",
+     3.09,
+     3.73
+    ],
+    [
+     "or",
+     3.73,
+     3.92
+    ],
+    [
+     "purple?",
+     3.92,
+     4.546
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2-: brown or purple",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Brown, or grey! In summer, its coat turns grey-brown.",
+   "t0": 19.6875,
+   "t1": 24.6875,
+   "v0": 19.95525,
+   "dur": 4.245416666666666,
+   "words": [
+    [
+     "Brown,",
+     0.0,
+     0.58
+    ],
+    [
+     "or",
+     0.58,
+     0.73
+    ],
+    [
+     "grey!",
+     0.73,
+     1.27
+    ],
+    [
+     "In",
+     1.68,
+     1.81
+    ],
+    [
+     "summer,",
+     1.81,
+     2.34
+    ],
+    [
+     "its",
+     2.34,
+     2.51
+    ],
+    [
+     "coat",
+     2.51,
+     2.87
+    ],
+    [
+     "turns",
+     2.87,
+     3.3
+    ],
+    [
+     "grey-brown.",
+     3.3,
+     4.24
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "grey-brown in summer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "How? In summer, the fox sheds some of its thick fur. Little tufts of white fur come off!",
+   "t0": 24.6875,
+   "t1": 31.25,
+   "v0": 24.74066666666667,
+   "dur": 6.069791666666666,
+   "words": [
+    [
+     "How?",
+     0.01,
+     0.47
+    ],
+    [
+     "In",
+     0.6,
+     0.74
+    ],
+    [
+     "summer,",
+     0.74,
+     1.17
+    ],
+    [
+     "the",
+     1.17,
+     1.32
+    ],
+    [
+     "fox",
+     1.32,
+     1.9
+    ],
+    [
+     "sheds",
+     1.9,
+     2.21
+    ],
+    [
+     "some",
+     2.21,
+     2.35
+    ],
+    [
+     "of",
+     2.35,
+     2.42
+    ],
+    [
+     "its",
+     2.42,
+     2.59
+    ],
+    [
+     "thick",
+     2.59,
+     2.89
+    ],
+    [
+     "fur.",
+     2.89,
+     3.35
+    ],
+    [
+     "Little",
+     3.84,
+     4.07
+    ],
+    [
+     "tufts",
+     4.07,
+     4.57
+    ],
+    [
+     "of",
+     4.57,
+     4.72
+    ],
+    [
+     "white",
+     4.72,
+     5.11
+    ],
+    [
+     "fur",
+     5.11,
+     5.38
+    ],
+    [
+     "come",
+     5.38,
+     5.66
+    ],
+    [
+     "off!",
+     5.66,
+     6.07
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it sheds its winter fur",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Hmm. Is the summer coat thick, or thin?",
+   "t0": 31.25,
+   "t1": 37.5,
+   "v0": 31.35045833333334,
+   "dur": 2.6473333333333335,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.44
+    ],
+    [
+     "Is",
+     0.63,
+     0.79
+    ],
+    [
+     "the",
+     0.79,
+     0.86
+    ],
+    [
+     "summer",
+     0.86,
+     1.22
+    ],
+    [
+     "coat",
+     1.22,
+     1.53
+    ],
+    [
+     "thick,",
+     1.53,
+     1.94
+    ],
+    [
+     "or",
+     1.94,
+     2.07
+    ],
+    [
+     "thin?",
+     2.07,
+     2.647
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a: thick or thin",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Thin! In summer, its fur is much less thick.",
+   "t0": 37.5,
+   "t1": 41.25,
+   "v0": 37.73779166666667,
+   "dur": 3.0454583333333334,
+   "words": [
+    [
+     "Thin!",
+     0.01,
+     0.52
+    ],
+    [
+     "In",
+     0.68,
+     0.83
+    ],
+    [
+     "summer,",
+     0.83,
+     1.41
+    ],
+    [
+     "its",
+     1.41,
+     1.59
+    ],
+    [
+     "fur",
+     1.59,
+     1.88
+    ],
+    [
+     "is",
+     1.88,
+     2.04
+    ],
+    [
+     "much",
+     2.04,
+     2.32
+    ],
+    [
+     "less",
+     2.32,
+     2.62
+    ],
+    [
+     "thick.",
+     2.62,
+     3.04
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "thin summer fur",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Look! White in winter. Grey-brown in summer. Its color depends on the time of year!",
+   "t0": 41.25,
+   "t1": 47.8125,
+   "v0": 41.32325000000001,
+   "dur": 6.013083333333333,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.44
+    ],
+    [
+     "White",
+     0.44,
+     0.84
+    ],
+    [
+     "in",
+     0.84,
+     0.98
+    ],
+    [
+     "winter.",
+     0.98,
+     1.52
+    ],
+    [
+     "Grey-brown",
+     1.91,
+     2.72
+    ],
+    [
+     "in",
+     2.72,
+     2.88
+    ],
+    [
+     "summer.",
+     2.88,
+     3.4
+    ],
+    [
+     "Its",
+     3.79,
+     3.95
+    ],
+    [
+     "color",
+     3.95,
+     4.38
+    ],
+    [
+     "depends",
+     4.38,
+     4.91
+    ],
+    [
+     "on",
+     4.91,
+     5.0
+    ],
+    [
+     "the",
+     5.0,
+     5.09
+    ],
+    [
+     "time",
+     5.09,
+     5.45
+    ],
+    [
+     "of",
+     5.45,
+     5.55
+    ],
+    [
+     "year!",
+     5.55,
+     6.01
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: winter and summer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. When is the fox's coat white? In winter, or in summer?",
+   "t0": 47.8125,
+   "t1": 55.9375,
+   "v0": 47.87633333333334,
+   "dur": 4.430166666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.44
+    ],
+    [
+     "When",
+     0.44,
+     0.7
+    ],
+    [
+     "is",
+     0.7,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.92
+    ],
+    [
+     "fox's",
+     0.92,
+     1.47
+    ],
+    [
+     "coat",
+     1.47,
+     1.78
+    ],
+    [
+     "white?",
+     1.78,
+     2.28
+    ],
+    [
+     "In",
+     2.72,
+     2.87
+    ],
+    [
+     "winter,",
+     2.87,
+     3.54
+    ],
+    [
+     "or",
+     3.54,
+     3.73
+    ],
+    [
+     "in",
+     3.73,
+     3.9
+    ],
+    [
+     "summer?",
+     3.9,
+     4.43
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b: winter or summer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "In winter! White in winter, and grey-brown in summer.",
+   "t0": 55.9375,
+   "t1": 60.0,
+   "v0": 56.04650000000001,
+   "dur": 3.6134166666666667,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.18
+    ],
+    [
+     "winter!",
+     0.18,
+     0.76
+    ],
+    [
+     "White",
+     1.09,
+     1.39
+    ],
+    [
+     "in",
+     1.39,
+     1.52
+    ],
+    [
+     "winter,",
+     1.52,
+     2.0
+    ],
+    [
+     "and",
+     2.0,
+     2.27
+    ],
+    [
+     "grey-brown",
+     2.27,
+     2.99
+    ],
+    [
+     "in",
+     2.99,
+     3.12
+    ],
+    [
+     "summer.",
+     3.12,
+     3.61
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "white in winter",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Let's change like a fox! Shake, shake, shake off your winter coat!",
+   "t0": 60.0,
+   "t1": 67.8125,
+   "v0": 60.199916666666674,
+   "dur": 4.512458333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "change",
+     0.33,
+     0.65
+    ],
+    [
+     "like",
+     0.65,
+     0.82
+    ],
+    [
+     "a",
+     0.82,
+     0.86
+    ],
+    [
+     "fox!",
+     0.86,
+     1.64
+    ],
+    [
+     "Shake,",
+     2.07,
+     2.44
+    ],
+    [
+     "shake,",
+     2.44,
+     2.93
+    ],
+    [
+     "shake",
+     2.93,
+     3.28
+    ],
+    [
+     "off",
+     3.28,
+     3.56
+    ],
+    [
+     "your",
+     3.56,
+     3.67
+    ],
+    [
+     "winter",
+     3.67,
+     4.0
+    ],
+    [
+     "coat!",
+     4.0,
+     4.51
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "shake off your winter coat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Now the fox matches the rocks and the plants around it. Grey-brown, like the ground!",
+   "t0": 67.8125,
+   "t1": 74.375,
+   "v0": 68.05237500000001,
+   "dur": 5.99775,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.34
+    ],
+    [
+     "the",
+     0.34,
+     0.43
+    ],
+    [
+     "fox",
+     0.43,
+     0.94
+    ],
+    [
+     "matches",
+     0.94,
+     1.45
+    ],
+    [
+     "the",
+     1.45,
+     1.55
+    ],
+    [
+     "rocks",
+     1.55,
+     2.16
+    ],
+    [
+     "and",
+     2.16,
+     2.29
+    ],
+    [
+     "the",
+     2.29,
+     2.35
+    ],
+    [
+     "plants",
+     2.35,
+     2.79
+    ],
+    [
+     "around",
+     2.79,
+     3.16
+    ],
+    [
+     "it.",
+     3.16,
+     3.42
+    ],
+    [
+     "Grey-brown,",
+     3.99,
+     5.04
+    ],
+    [
+     "like",
+     5.04,
+     5.24
+    ],
+    [
+     "the",
+     5.24,
+     5.33
+    ],
+    [
+     "ground!",
+     5.33,
+     5.998
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it matches the rocks and plants",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Let's count the white tufts of fur. One, two, three!",
+   "t0": 74.375,
+   "t1": 78.4375,
+   "v0": 74.59012500000001,
+   "dur": 3.5152916666666667,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.69
+    ],
+    [
+     "white",
+     0.69,
+     1.05
+    ],
+    [
+     "tufts",
+     1.05,
+     1.41
+    ],
+    [
+     "of",
+     1.41,
+     1.48
+    ],
+    [
+     "fur.",
+     1.48,
+     1.95
+    ],
+    [
+     "One,",
+     2.33,
+     2.65
+    ],
+    [
+     "two,",
+     2.65,
+     2.93
+    ],
+    [
+     "three!",
+     2.93,
+     3.51
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the tufts of fur",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Say it with me. Grey-brown in summer!",
+   "t0": 78.4375,
+   "t1": 81.5625,
+   "v0": 78.64541666666669,
+   "dur": 2.6307916666666666,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.34
+    ],
+    [
+     "it",
+     0.34,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.92
+    ],
+    [
+     "Grey-brown",
+     1.24,
+     1.95
+    ],
+    [
+     "in",
+     1.95,
+     2.08
+    ],
+    [
+     "summer!",
+     2.08,
+     2.63
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: grey-brown in summer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Quick check! What color is the fox in summer? Grey-brown, or white?",
+   "t0": 81.5625,
+   "t1": 90.0,
+   "v0": 81.81620833333336,
+   "dur": 4.5615,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.64
+    ],
+    [
+     "What",
+     0.64,
+     0.92
+    ],
+    [
+     "color",
+     0.92,
+     1.26
+    ],
+    [
+     "is",
+     1.26,
+     1.4
+    ],
+    [
+     "the",
+     1.4,
+     1.48
+    ],
+    [
+     "fox",
+     1.48,
+     1.95
+    ],
+    [
+     "in",
+     1.95,
+     2.06
+    ],
+    [
+     "summer?",
+     2.06,
+     2.52
+    ],
+    [
+     "Grey-brown,",
+     2.97,
+     3.87
+    ],
+    [
+     "or",
+     3.87,
+     4.03
+    ],
+    [
+     "white?",
+     4.03,
+     4.56
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tundra",
+   "say": "Grey-brown! Super, friends!",
+   "t0": 90.0,
+   "t1": 92.68187500000003,
+   "v0": 90.11770833333337,
+   "dur": 2.1441666666666666,
+   "words": [
+    [
+     "Grey-brown!",
+     0.02,
+     0.93
+    ],
+    [
+     "Super,",
+     1.04,
+     1.5
+    ],
+    [
+     "friends!",
+     1.5,
+     2.14
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

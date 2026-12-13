@@ -403,7 +403,7 @@ for _s in SHOTS:
 # thumbnail (thumb.py): the promise: the roadrunner racing along the road in its dust, Sandy watching; 1 word, none of the title's words, no watermark
 THUMBS = {
     "za_ep52": {"place": "desertroad", "cam": (960, 540, 1920),
-                "actors": [("calf", 250, 1120, .95, False, "")],
-                "props": [(A.roadrunner_thumb, 1180, 1000, 1.25)],
-                "words": [("WHOOSH!", 1400, 300, 150, "sun", -5)]},
+                "actors": [("calf", 1660, 1090, .72, True, "")],
+                "props": [(A.roadrunner_thumb, 960, 1010, 1.2)],
+                "words": [("WHOOSH!", 560, 230, 150, "sun", -5)]},      # first version: the word on the crest, the tail on Sandy's face, the dust over Sandy
 }

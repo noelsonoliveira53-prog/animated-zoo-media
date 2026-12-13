@@ -106,8 +106,8 @@ def b_skel(q=False): return prop("sk", A.skel, 960, *((520, .58) if q else (510,
 def b_skull(helmet=0, q=False): return prop("su", lambda p: A.skullz(p, helmet), 900 if helmet else 960, *((600, .95) if q else (525, .66)), p=(960, 690, .75) if q else ((830, 640, .62) if helmet else (960, 630, .7)))
 def b_cage(q=False): return prop("cg", A.cage, 960, *((600, .95) if q else (525, .66)), p=(960, 690, .75) if q else (960, 630, .7))
 def b_arm(bend=0, q=False): return prop("ar", lambda p: A.armp(p, bend), 1010, *((700, 1.1) if q else (660, .78)), p=(990, 760, .68) if q else (990, 700, .66))
-def b_leg(q=False): return prop("lg", A.legdoor, 1000, *((650, .8) if q else (620, .6)), p=(980, 600, .66) if q else (980, 650, .74))
-def b_grow(q=False): return prop("gw", A.growb, 960, *((660, 1.0) if q else (610, .62)), p=(960, 680, .8) if q else (960, 640, .68))
+def b_leg(q=False): return prop("lg", A.legdoor, 1000, *((610, .74) if q else (620, .6)), p=(980, 600, .66) if q else (980, 650, .74))
+def b_grow(q=False): return prop("gw", A.growb, 960, *((530, .88) if q else (610, .62)), p=(960, 680, .8) if q else (960, 640, .68))
 def b_join(): return prop("jn", A.join, 960, 600, .95, p=(960, 680, .85))
 def b_bg(q=False): return prop("bb", A.babygrown, 960, *((630, .8) if q else (590, .62)), p=(960, 720, .64) if q else (960, 660, .62))
 def b_bs(q=False): return prop("bs", A.bigsmall, 960, *((650, .75) if q else (590, .6)), p=(960, 720, .55) if q else (960, 660, .6))
@@ -168,7 +168,7 @@ SHOTS = [
     # ---------------------------------------------------------------- PART 2: joints and muscles
     S("paper_gz", BOARD, "A joint is where two bones meet. Joints let us bend and move!", part=2, trans="iris", tag="joint", pcam=PBOARD,
       props=[b_arm()], cam2=W(BOARD, .9), fx=[ON("w:joint", "#{p}ar-g0", "a ring around the elbow"), BEND("w:bend", "#{p}ar", 2)],
-      words=[("w:joint", "JOINT!", .2, .2, 1.0, "sun", (.5, .3), .9)]),
+      words=[("w:joint", "JOINT!", .27, .25, 1.0, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "Where do two bones meet? At a joint, or at a button?", part=2, q=True, tag="question 4", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_arm(q=True)], fx=[ON(0.4, "#{p}ar-g0", ""), ("signs", "w:joint,", ["JOINT", "BUTTON"], 0, "wait:2.0")]),
     S("gtrack", GCAM("gtrack", 1150), "At a joint! Your elbow is a joint, where two arm bones meet.", part=2, tag="joint answer", pcam=GP("gtrack"),
@@ -182,11 +182,11 @@ SHOTS = [
       fx=[HOP("w:knee!"), CURL("w:joint")], words=[("w:knee!", "KNEE!", .8, .4, 1.1, "sun", (.5, .34), .9)]),
     S("paper_gz", BOARD, "Muscles help too. Muscles pull on your bones, and you move!", part=2, tag="muscles", pcam=PBOARD, props=[b_arm()], cam2=W(BOARD, .88),
       fx=[PULSE("w:Muscles:1", "#{p}ar-mus", 1, 1.06), BULGE("w:pull", "#{p}ar", 2), BEND("w:pull", "#{p}ar", 2)],
-      words=[("w:pull", "PULL!", .2, .2, 1.1, "sun", (.5, .3), .9)]),
+      words=[("w:pull", "PULL!", .27, .25, 1.1, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "What pulls on your bones? Muscles, or magnets?", part=2, q=True, tag="question 6", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_arm(q=True)], fx=[PULSE(0.5, "#{p}ar-mus", 2, 1.06), ("signs", "w:Muscles,", ["MUSCLES", "MAGNETS"], 0, "wait:2.0")]),
     S("paper_gz", W(BOARD, .94), "Muscles! They pull, and your arm bends.", part=2, tag="muscles answer", pcam=PBOARD, props=[b_arm()], cam2=W(BOARD, .86),
-      fx=[BULGE("w:pull,", "#{p}ar", 1), BENT("w:bends.", "#{p}ar")], words=[("w:Muscles!", "MUSCLES!", .2, .2, .9, "sun", (.5, .3), .85)]),
+      fx=[BULGE("w:pull,", "#{p}ar", 1), BENT("w:bends.", "#{p}ar")], words=[("w:Muscles!", "MUSCLES!", .28, .25, .9, "sun", (.5, .3), .85)]),
     S("paper_gz", BOARD, "Here is a funny thing. Muscles can only pull. They cannot push the bone back!", part=2, tag="only pull", pcam=PBOARD, props=[b_arm(1)], cam2=W(BOARD, .9),
       fx=[BULGE("w:pull.", "#{p}ar", 1), PULSE("w:push", "#{p}ar-fore", 1, 1.03)], words=[("w:pull.", "ONLY PULL!", .25, .2, .85, "sun", (.5, .3), .8)]),
     S("paper_gz", QBIG, "Can a muscle push a bone back? Yes, or no?", part=2, q=True, tag="question 6b", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
@@ -199,7 +199,7 @@ SHOTS = [
       fx=[HOP("w:Joints:1"), HOP("w:bend!:1"), *IDEA("w:time."), HOP("w:bend!:2")], words=[("w:bend!:1", "JOINTS!", .78, .62, .9, "sun", (.32, .37), .75)]),
     S("paper_gz", BOARD, "Joints help us bend, and muscles pull on our bones. But do our bones grow? Let's find out!", part=2, tag="part 2 recap",
       pcam=PBOARD, props=[b_arm()], fx=[ON("w:Joints", "#{p}ar-g0", ""), BULGE("w:muscles", "#{p}ar", 1)],
-      words=[("w:grow?", "GROW?", .2, .2, 1.1, "sun", (.5, .3), .9)]),
+      words=[("w:grow?", "GROW?", .27, .25, 1.1, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- PART 3: bones are alive and grow
     S("paper_gz", BOARD, "Here is a surprise. Your bones are alive! They grow as you grow.", part=3, trans="iris", tag="alive", pcam=PBOARD,
       props=[b_grow()], cam2=W(BOARD, .9), fx=[SMALLK("#{p}gw"), GROWK("w:grow", "#{p}gw"), ON("w:grow:2", "#{p}gw-up", "an arrow points up")],
@@ -243,7 +243,7 @@ SHOTS = [
     S("paper_gz", QBIG, "Where do two bones meet? At a joint, or at a zipper?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       trans="iris", props=[b_arm(q=True)], fx=[ON(0.4, "#{p}ar-g0", ""), ("signs", "w:joint,", ["JOINT", "ZIPPER"], 0, "wait:2.0")]),
     S("paper_gz", W(BOARD, .94), "At a joint! Joints help you bend.", part=4, tag="quiz 2 answer", pcam=PBOARD, props=[b_arm()], cam2=W(BOARD, .86),
-      fx=[BEND("w:joint!", "#{p}ar", 2)], words=[("w:joint!", "JOINT!", .2, .2, 1.1, "sun", (.5, .3), .9)]),
+      fx=[BEND("w:joint!", "#{p}ar", 2)], words=[("w:joint!", "JOINT!", .27, .25, 1.1, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "What do your bones do as you grow? Grow too, or shrink?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       trans="iris", props=[b_grow(q=True)], fx=[SMALLK("#{p}gw"), ("signs", "w:Grow", ["GROW", "SHRINK"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "They grow! Your bones grow right along with you.", part=4, tag="quiz 3 answer", pcam=PBOARD, props=[b_grow()], cam2=W(BOARD, .9),

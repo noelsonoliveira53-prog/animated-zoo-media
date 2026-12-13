@@ -283,8 +283,8 @@ SHOTS = [
       fx=[("face", 0.02, "mango", "wow"), ("show", "w:know!", "bulb"), ("face", "w:climb", "mango", "happy"), ("arm", "w:branch,", "mango", "r", -100), ("arm", "w:closely!", "mango", "r", 0), ("nod", "w:closely!", "mango")],
       words=[("w:far,", "FAR AWAY...", .3, .24, .56, "pill"), ("w:closely!", "LOOK CLOSELY!", .3, .38, .5, "sun")]),
     S("leafbranch", B1, "So Mango climbs onto the branch, and sits as still as a stone. Milo sits very still, too. Quiet, quiet...", trans="cut", beat="solution", tag="they sit still on the branch",
-      cam2=(840, 520, 1420), actors=ONBR, props=[LN()],
-      fx=[("face", 0.02, "mango", "happy"), ("face", "w:Milo", "milo", "happy"), ("lookat", "w:still:1", "mango", 14)] + MARCH(0.05, d=9.0, dx=60) + BOB(0.05, rep=29),
+      cam2=(880, 520, 1580), actors=ONBR, props=[LN()],      # a slow pull-out: render 1's push-in cut the last leaf at the right edge
+      fx=[("face", 0.02, "mango", "happy"), ("face", "w:Milo", "milo", "happy"), ("lookat", "w:still:1", "mango", 14)] + MARCH(0.05, d=9.0, dx=40) + BOB(0.05, rep=29),
       words=[("w:still:1", "STILL...", .6, .24, .6, "pill"), ("w:Quiet,", "QUIET...", .6, .36, .62, "sun")]),
     S("leafbranch", (870, 500, 1480), "Can you sit very still, like Mango? Still, still, still.", q=True, beat="solution", tag="copy me: sit still", pause=3.0,
       cam2=(880, 500, 1806), actors=ONBR, props=[LN()],

@@ -7028,12 +7028,45 @@
   "date": "2026-12-15",
   "time": "3:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Carrying Leaves Through the Jungle?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 13 2026 about 3:40 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfYP7kQnHPcz8Czt7Qe): Jungle week, Mango the spider monkey and leafcutter ants. Run note docs/cartoon/runs/za_ep54.md."
+  "note": "Claimed Dec 13 2026 about 3:40 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfYP7kQnHPcz8Czt7Qe): Jungle week, Mango the spider monkey and leafcutter ants. Built and checked the same day (run note docs/cartoon/runs/za_ep54.md): plan check, listen.py --episode, stills of every shot (end r1-r2, start, middle, fix rounds f1-f4), 4K render 2 of 2 (render 1: a leaf cut at the frame edge in one shot), pace 0 over 8 s (longest 5.0 s render, 5.2 s AV1), watermark and corner sheets, bookends, frames of render 1 (107) and of the AV1 file (97), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes; the ant drawing and the branch place are new.",
+  "description": "Who is carrying leaves through the jungle? A line of little green leaves is walking along a branch by Mango's tree, and leaves have no feet! Mango the spider monkey wants to find out how they do it. Is it the wind? A caterpillar? The rain? Then Mango has her very own idea. A gentle jungle adventure for ages 2-6 about looking closely, with questions to answer, moves to copy and a little tune.\nKids see that leafcutter ants cut pieces of leaves and carry them to their nest, that the ants walk along a trail to their nest under the ground, and that the ants do not eat the leaves: they use them to grow their food.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Explorers (Leafcutter Ants); San Diego Zoo Wildlife Alliance (Ant; Leafcutter Ant Fact Sheet); Smithsonian Tropical Research Institute (How animals adapt); PBS Deep Look (Where Are the Ants Carrying All Those Leaves?).\n\n#TheAnimatedZoo #LeafcutterAnts #RainforestAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "leafcutter ants for kids",
+   "leafcutter ants",
+   "ants for kids",
+   "ant cartoon",
+   "why do ants carry leaves",
+   "insects for kids",
+   "rainforest animals for kids",
+   "jungle animals for kids",
+   "spider monkey",
+   "monkey cartoon",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep54.jpg",
+  "thumb_text": "SO STRONG!",
+  "seconds": 384.1,
+  "hashtags_topic": [
+   "#LeafcutterAnts",
+   "#RainforestAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#LeafcutterAnts",
+   "#RainforestAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

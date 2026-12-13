@@ -1,0 +1,36 @@
+{
+ "length": 92.6,
+ "shots": 16,
+ "visual_changes": 103,
+ "mean_gap": 0.9,
+ "longest_gap": 3.26,
+ "longest_gap_at": 7.1,
+ "over_6s": [],
+ "places": [
+  "tundra",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue"
+ ],
+ "questions": 9,
+ "longest_without_question": 19.7,
+ "first_words_at": 0.42,
+ "shot_mean": 5.79,
+ "main_intro": {
+  "at": [],
+  "seconds": 0
+ },
+ "fails": [],
+ "words_placed": "176/176",
+ "sync": {
+  "pauses_checked": 17,
+  "onset_err_mean_ms": 17.1,
+  "onset_err_max_ms": 50.0,
+  "suspect_words": [],
+  "cuts": 15,
+  "cuts_on_the_half_beat": 15,
+  "songs_entering_on_a_beat": "0/0",
+  "process": "3D (beat)"
+ }
+}

@@ -81,12 +81,13 @@ def S(place, cam, say="", **kw):
         pc, pc2 = kw.get("pcam"), kw.get("pcam2")
         if isinstance(pc, tuple) and isinstance(pc2, tuple) and pc2 != pc:
             pf = w[6] if len(w) > 6 else (.5, .34); pk = w[7] if len(w) > 7 else min(w[4] if len(w) > 4 else 1.0, 1.2)
+            pf = (pf[0], max(.3, pf[1]))      # under the title band at the END camera (clamped before the conversion: Short 3 r5 had FLUFFY TAIL! pushed onto the head)
             pw, pw2 = pc[2] * 9 / 16, pc2[2] * 9 / 16
             X = pc2[0] + (pf[0] - .5) * pw2; Y = pc2[1] + (pf[1] - .5) * pc2[2]
             pf = (round(.5 + (X - pc[0]) / pw, 3), round(.5 + (Y - pc[1]) / pc[2], 3))
             while len(w) < 8: w.append({4: 1.0, 5: "", 6: (.5, .34), 7: 1.0}[len(w)])
             w[6], w[7] = pf, pk * pw2 / pw
-        if len(w) > 6 and w[6][1] < .3: w[6] = (w[6][0], .3)
+        if len(w) > 6 and w[6][1] < .3 and not (isinstance(pc, tuple) and isinstance(pc2, tuple) and pc2 != pc): w[6] = (w[6][0], .3)
         out.append(tuple(w))
     return _kit.S(place, cam, say, words=out, **kw)
 
@@ -194,11 +195,11 @@ SHOTS = [
       words=[("w:three", "1, 2, 3!", .62, .26, .9, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- PART 1: white in winter, to blend in with the snow
     S("arctic", FOXC, "Here is the first secret. In winter, the Arctic fox has a white coat. White, like the snow!", part=1, q=True, tag="secret 1: a white coat",
-      pcam=FOXCP, cam2=W(FOXC, .9), pcam2=W(FOXCP, .92), hide=["poppy"],
+      pcam=V("arctic", "fox", "head", 800, 20, 40), cam2=W(FOXC, .9), pcam2=W(FOXCP, 1.04), hide=["poppy"],      # 9:16: from the face out to the whole fox (Short 1 render 1: 11.2 s with no visual change)
       fx=[NOFLICK(), LOOK("w:winter,", -8), TAIL("w:white", "fox", 2), LOOK("w:snow!", 10)],
-      words=[("w:snow!", "WHITE!", .72, .3, 1.0, "sun", (.5, .3), .9)]),
+      words=[("w:snow!", "WHITE!", .72, .3, 1.0, "sun", (.66, .3), .9)]),
     S("arctic", FOXQ, "Hmm. What color is the fox's winter coat? White, or orange?", part=1, q=True, tag="question 1-: white or orange", pause=3.2,
-      pcam=FOXQP, cam2=W(FOXQ, 1.08), pcam2=W(FOXQP, 1.05), hide=["poppy"],
+      pcam=V("arctic", "fox", "head", 850, 0, 80), cam2=W(FOXQ, 1.08), pcam2=W(FOXQP, 1.05), hide=["poppy"],      # 9:16 move (Short 1 render 2: 8.2 s)
       fx=[NOFLICK(), LOOK(0.4, -6), ("signs", "w:White,", ["WHITE", "ORANGE"], 0, "wait:2.0")]),
     S("arctic", FOXF, "White! A thick, woolly, white coat, all over.", part=1, tag="a thick white coat",
       pcam=FOXFP, cam2=W(FOXF, .94), pcam2=W(FOXFP, .95), hide=["poppy"],
@@ -301,10 +302,11 @@ SHOTS = [
       words=[("w:Super,", "SUPER!", .5, .26, 1.1, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- PART 3: the bushy tail, like a blanket (and furry feet)
     S("arctic_eve", EFC, "Here is the third secret. It is bedtime in the snow. Look at the fox's long, fluffy tail!", part=3, q=True, tag="secret 3: the fluffy tail",
-      pcam=EFCP, cam2=W(EFC, .9), pcam2=W(EFCP, .92), hide=["poppy"], fx=[NOFLICK(), TAIL("w:Look", "fox", 3), PULSE("w:tail!", "#{p}fox-tail", 1.08, 2, "100% 50%")],
-      words=[("w:tail!", "FLUFFY TAIL!", .66, .3, .8, "sun", (.5, .3), .7)]),
+      pcam=V("arctic_eve", "fox", "tail", 820, 0, 60), cam2=W(EFC, .9), pcam2=W(EFCP, 1.04), hide=["poppy"],      # 9:16: from the tail out to the whole fox (Short 3 render 1: 14.2 s with no visual change)
+      fx=[NOFLICK(), TAIL("w:Look", "fox", 3), PULSE("w:tail!", "#{p}fox-tail", 1.08, 2, "100% 50%")],
+      words=[("w:tail!", "FLUFFY TAIL!", .66, .3, .8, "sun", (.6, .3), .7)]),
     S("arctic_eve", EFQ, "Hmm. At bedtime, is the fluffy tail like a blanket, or like a hat?", part=3, q=True, tag="question 3-: blanket or hat", pause=3.2,
-      pcam=EFQP, cam2=W(EFQ, 1.08), pcam2=W(EFQP, 1.05), hide=["poppy"],
+      pcam=V("arctic_eve", "fox", "head", 850, 0, 80), cam2=W(EFQ, 1.08), pcam2=W(EFQP, 1.05), hide=["poppy"],
       fx=[NOFLICK(), TAIL(0.4, "fox", 2), ("signs", "w:blanket,", ["BLANKET", "HAT"], 0, "wait:2.0")]),
     S("arctic_eve", CUC, "Like a blanket! The fox curls up, and wraps its fluffy tail around its body, to sleep.", part=3, tag="it wraps its tail around to sleep",
       pcam=CUCP, cam2=W(CUC, .94), pcam2=W(CUCP, .95), hide=["poppy"], props=[CURL()],
@@ -397,9 +399,9 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep44": {"place": "snowbottom", "cam": (1250, 640, 1500), "actors": [("arcticfox", 1330, 1000, 1.7, True, "")], "props": [(A30.drift, 1300, 1120, 1.7)],
-                "words": [("FIND ME!", 560, 330, 150, "sun", -4)]},
-    "zc_ep44_short1": {"place": "snowbottom", "cam": (1250, 900, 1200), "actors": [], "props": [(A39.foxlump_thumb, 1250, 1080, 2.4)], "words": [("PEEKABOO!", 540, 1640, 140, "sun")]},
-    "zc_ep44_short2": {"place": "tundra", "cam": (1000, 700, 1300), "actors": [("arcticfox_summer", 1060, 935, 1.3, True, "")], "props": [], "words": [("SUMMER!", 540, 1640, 160, "sun")]},
-    "zc_ep44_short3": {"place": "paper_pink", "cam": (960, 560, 1400), "actors": [], "props": [(A.foxcurl, 960, 760, 1.4)], "words": [("COZY!", 540, 1640, 170, "sun")]},
+    "zc_ep44": {"place": "snowbottom", "cam": (1100, 700, 1300), "actors": [("arcticfox", 1330, 1000, 1.7, True, "")], "props": [(A30.drift, 1480, 1160, 1.35)],
+                "words": [("FIND ME!", 470, 250, 130, "sun", -4)]},
+    "zc_ep44_short1": {"place": "snowbottom", "cam": (1250, 900, 1200), "actors": [], "props": [(A39.foxlump_thumb, 1270, 1080, 1.6)], "words": [("PEEKABOO!", 540, 1640, 140, "sun")]},
+    "zc_ep44_short2": {"place": "tundra", "cam": (1110, 700, 1600), "actors": [("arcticfox_summer", 1060, 935, 1.3, True, "")], "props": [], "words": [("SUMMER!", 540, 1640, 160, "sun")]},
+    "zc_ep44_short3": {"place": "paper_pink", "cam": (960, 560, 1400), "actors": [], "props": [(A.foxcurl, 960, 760, .95)], "words": [("COZY!", 540, 1640, 170, "sun")]},
 }

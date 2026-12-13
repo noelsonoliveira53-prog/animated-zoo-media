@@ -110,7 +110,7 @@ def b_leg(q=False): return prop("lg", A.legdoor, 1000, *((610, .74) if q else (6
 def b_grow(q=False): return prop("gw", A.growb, 960, *((530, .88) if q else (610, .62)), p=(960, 680, .8) if q else (960, 640, .68))
 def b_join(): return prop("jn", A.join, 960, 600, .95, p=(960, 680, .85))
 def b_bg(q=False): return prop("bb", A.babygrown, 960, *((630, .8) if q else (590, .62)), p=(960, 720, .64) if q else (960, 660, .62))
-def b_bs(q=False): return prop("bs", A.bigsmall, 960, *((650, .75) if q else (590, .6)), p=(960, 720, .55) if q else (960, 660, .6))
+def b_bs(q=False): return prop("bs", A.bigsmall, 960, *((650, .75) if q else (590, .6)), p=(960, 700, .5) if q else (960, 640, .52))
 def b_strong(show=1, q=False): return prop("sg", lambda p: A.strong(p, show), 960, *((620, 1.15) if q else (560, .95)), p=(960, 720, .7) if q else (960, 660, .66))
 
 
@@ -282,13 +282,13 @@ for _sp in SHORTS:
 # thumbnails (thumb.py): the example in the picture, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "gc_ep20": {"place": "paper_gz", "cam": (960, 470, 1300), "actors": [],
-                "props": [(A.skel, 640, 440, .5)],
-                "words": [("SKELETON!", 1400, 300, 150, "sun")]},
+                "props": [(A.skel, 640, 455, .41)],
+                "words": [("SKELETON!", 1350, 330, 190, "sun")]},
     "gc_ep20_short1": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
-                       "props": [(lambda p: A.skullz(p, 0), 960, 520, .9)],
+                       "props": [(lambda p: A.skullz(p, 0), 960, 520, .8)],
                        "words": [("SKULL!", 540, 1680, 240, "sun")]},
     "gc_ep20_short2": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
-                       "props": [(lambda p: A.armp(p, 1), 900, 640, 1.0)],
+                       "props": [(lambda p: A.armp(p, 1), 1110, 640, .82)],
                        "words": [("ELBOW!", 540, 1680, 230, "sun")]},
     "gc_ep20_short3": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
                        "props": [(A.growb, 960, 520, .85)],

@@ -152,7 +152,7 @@ EIGHT = lambda s=1.15, nm="eb", **k: CARD(A.eightboard, nm, s, **{"y": 700, "py"
 STILL = lambda s=1.3, nm="sb", **k: CARD(A.stillboard, nm, s, **{"x": 900, **k})
 NECTAR = lambda s=1.25, nm="nb", **k: CARD(H.nectarboard, nm, s, **{"x": 900, "px": 910, **k})
 TONGUE = lambda s=1.1, nm="tb", **k: CARD(A.tongueboard, nm, s, **{"x": 930, "ps": .74, **k})
-BACKB = lambda s=1.25, nm="bb", **k: CARD(H.backboard, nm, s, **{"x": 760, **k})
+BACKB = lambda s=1.25, nm="bb", **k: CARD(H.backboard, nm, s, **{"x": 760, "px": 814, **k})
 DIRS = lambda s=1.15, nm="db", **k: CARD(A.dirboard, nm, s, **k)
 
 # ------------------------------------------------------------------ cameras (16:9: (x, y, width); 9:16: (x, y, height))
@@ -164,6 +164,7 @@ JW = (980, 640, 1920); JWP = (900, 600, 1750)                        # the jungl
 BRD = (960, 560, 1700); BRDP = (960, 600, 1600); BRQ = (960, 600, 2000); BRQP = (960, 560, 1900)
 QS = dict(y=660, py=820, ps=1.0)                                     # a board under the question signs
 
+MAP = WV("humflowers", ["mango"], floor=.74, top=.46, pad=.45)          # 9:16: Mango alone, close (Short 1 pace: two wide views in a row read as one)
 AT = dict(props=[HB(), HW()])                                         # the bird at the flower, its hum lines hidden
 
 
@@ -221,7 +222,7 @@ SHOTS = [
           ("face", "w:Round,", "milo", "happy"), ("hop", "wait:1.2", "milo")],
       words=[("w:draw", "DRAW IT!", .8, .3, .8, "sun", (.5, .33), .75)], **MILO("zoo_eve", 940)),
     S("humflowers", HWD, "Mango flaps her arms too. Monkeys can't fly, but she loves to watch!", part=1, tag="Mango flaps her arms",
-      pcam=HWDP, cam2=W(HWD, .94), pcam2=W(HWDP, 1.0), **AT,
+      pcam=MAP, cam2=W(HWD, .94), pcam2=W(MAP, 1.08), **AT,
       fx=[FLUT(0.02, n=300), HOVER(0.05, n=13), ("face", 0.02, "mango", "happy"),
           ("arm", "w:flaps", "mango", "l", 100), ("arm", "w:flaps", "mango", "r", -100), ("arm", "w:arms", "mango", "l", 40), ("arm", "w:arms", "mango", "r", -40),
           ("arm", "w:too.", "mango", "l", 100), ("arm", "w:too.", "mango", "r", -100), *DOWN("w:Monkeys"), ("hop", "w:watch!", "mango"), TAIL("w:loves", 5)],
@@ -322,7 +323,7 @@ SHOTS = [
           ("arm", "w:flying", "mango", "r", -60), *DOWN("w:friend."), ("hop", "w:friend.", "mango")],
       words=[("w:claps", "CLAP, CLAP!", .5, .26, .8, "sun", (.5, .3), .75)]),
     S("jungle", (1150, 560, 1300), "Hmm. Look at her now! Is she flying up, or down?", part=3, q=True, tag="question 3-b: up or down", pause=3.2,
-      pcam=(1200, 560, 1500), cam2=W((1150, 560, 1300), 1.06), pcam2=(1200, 560, 1580), hide=["mango"], props=[HL(1250, 640)],
+      pcam=(1200, 420, 1600), cam2=W((1150, 560, 1300), 1.06), pcam2=(1200, 420, 1660), hide=["mango"], props=[HL(1250, 640)],
       fx=[FLUT(0.02, "hl", 300), ("to", 0.3, "#{p}hl-bird", {"y": -170, "duration": 2.2, "ease": "sine.inOut"}, "she flies up"),
           ("signs", "w:up,", ["UP", "DOWN"], 0, "wait:2.0")]),
     S("humflowers", HC, "Hummingbirds are tiny. The smallest bird in the whole world is a hummingbird!", part=3, tag="the smallest bird in the world",
@@ -397,10 +398,10 @@ SHORTS = [
 THUMBS = {
     "zc_ep46": {"place": "humflowers", "cam": (1000, 560, 1100), "actors": [], "props": [(A.humthumb, 900, 620, .62)],
                 "words": [("ZOOM!", 960, 200, 160, "sun", -4)]},
-    "zc_ep46_short1": {"place": "humflowers", "cam": (1000, 620, 1300), "actors": [], "props": [(A.eightboard, 1000, 760, .9)],
+    "zc_ep46_short1": {"place": "humflowers", "cam": (1000, 620, 1300), "actors": [], "props": [(A.eightboard, 990, 820, .75)],
                        "words": [("FLAP!", 540, 1640, 170, "sun")]},
-    "zc_ep46_short2": {"place": "humflowers", "cam": (1000, 620, 1300), "actors": [], "props": [(A.tongueboard, 980, 640, .7)],
+    "zc_ep46_short2": {"place": "humflowers", "cam": (1000, 620, 1300), "actors": [], "props": [(A.tongueboard, 958, 640, .56)],
                        "words": [("SIP!", 540, 1640, 170, "sun")]},
-    "zc_ep46_short3": {"place": "humflowers", "cam": (1000, 620, 1300), "actors": [], "props": [(A.dirboard, 1000, 640, .7)],
+    "zc_ep46_short3": {"place": "humflowers", "cam": (1000, 620, 1300), "actors": [], "props": [(H.backboard, 888, 660, .66)],
                        "words": [("WHOA!", 540, 1640, 170, "sun")]},
 }

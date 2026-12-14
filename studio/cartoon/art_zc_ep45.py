@@ -114,10 +114,10 @@ def _grassband(W, H, y0=150):
 
 
 def stripecard(p, W=1500, H=760):
-    a = f'<g id="{p}-a">{_z(p + "-za", -330, 330, .9, "A")}</g>'
-    b = f'<g id="{p}-b">{_z(p + "-zb", 330, 330, .9, "B", flip=True)}</g>'
+    a = f'<g id="{p}-a">{_z(p + "-za", -400, 330, .8, "A")}</g>'
+    b = f'<g id="{p}-b">{_z(p + "-zb", 400, 330, .8, "B", flip=True)}</g>'
     return (f'<g id="{p}">{A44._clip(p, W, H)}<g clip-path="url(#{p}cl)">{_grassband(W, H, 260)}{a}{b}</g>'
-            f'{A44._ring(p + "-ra", -330, 10, 120, 150)}{A44._ring(p + "-rb", 290, 10, 110, 150)}{A44._frame(W, H)}</g>')
+            f'{A44._ring(p + "-ra", -397, 45, 100, 125)}{A44._ring(p + "-rb", 432, 45, 95, 125)}{A44._frame(W, H)}</g>')
 
 
 def patch(p, v="A", w=360, h=240, col=STR):
@@ -147,7 +147,7 @@ def printcard(p, W=1500, H=760):
 
 def browncard(p, W=1500, H=760):
     f = f'<g id="{p}-f">{_z(p + "-zf", -420, 300, .62, "F", c=FOAL, seed=5)}</g>'
-    m = f'<g id="{p}-m">{_z(p + "-zm", 380, 320, .86, "A")}</g>'
+    m = f'<g id="{p}-m">{_z(p + "-zm", 280, 320, .86, "A")}</g>'
     arrow = (f'<g id="{p}-arrow" opacity="0"><circle cx="-40" cy="-160" r="92" fill="#ffffff" stroke="{INK}" stroke-width="10"/>'
              f'<path d="M-90 -160 L0 -160 M-30 -196 L8 -160 L-30 -124" stroke="#ff7a3d" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
     return f'<g id="{p}">{A44._clip(p, W, H)}<g clip-path="url(#{p}cl)">{_grassband(W, H, 250)}{f}{m}</g>{arrow}{A44._frame(W, H)}</g>'
@@ -171,7 +171,7 @@ def knowcard(p, W=1500, H=760):
     waves = (f'<g id="{p}-waves" stroke="#ff7a3d" stroke-width="14" fill="none" stroke-linecap="round">'
              f'<path d="M110 -150 q30 30 0 60"/><path d="M150 -180 q50 60 0 120"/><path d="M190 -210 q70 90 0 180"/></g>')
     v = (f'<g id="{p}-v" transform="translate(470 40)"><defs><clipPath id="{p}hc"><rect x="-230" y="-330" width="460" height="560"/></clipPath></defs>'
-         f'<g clip-path="url(#{p}hc)"><g transform="translate(-180 10) scale(.9)">{_head(p + "-vh")}</g></g>{waves}</g>')
+         f'<g clip-path="url(#{p}hc)"><g transform="translate(-95 10) scale(1.1)">{_head(p + "-vh")}</g></g>{waves}</g>')
     divs = f'<path d="M-250 {-H / 2} L-250 {H / 2} M240 {-H / 2} L240 {H / 2}" stroke="{INK}" stroke-width="10"/>'
     return (f'<g id="{p}">{A44._clip(p, W, H)}<g clip-path="url(#{p}cl)"><rect x="{-W / 2}" y="{-H / 2}" width="{W}" height="{H}" fill="#fff6e4"/>'
             f'<rect x="-750" y="-380" width="500" height="760" fill="#eaf4ff"/><rect x="240" y="-380" width="510" height="760" fill="#fff0f4"/>{s}{n}{v}</g>{divs}{A44._frame(W, H)}</g>')
@@ -182,9 +182,9 @@ def memo(p):
 
 
 def herdcard(p, W=1500, H=760):
-    zs = [("A", -470, 330, .62, False), ("B", -150, 300, .58, True), ("C", 170, 330, .62, False), ("D", 480, 300, .58, True)]
+    zs = [("A", -560, 330, .46, False), ("B", -230, 310, .46, False), ("C", 100, 330, .46, False), ("D", 430, 310, .46, False)]
     out = "".join(f'<g id="{p}-z{k}">{_z(f"{p}-h{k}", x, y, s, v, f)}</g>' for k, (v, x, y, s, f) in enumerate(zs))
-    out += f'<g id="{p}-z4">{_z(p + "-h4", -250, 350, .38, "F", c=FOAL, seed=5)}</g>'
+    out += f'<g id="{p}-z4">{_z(p + "-h4", -60, 355, .34, "F", c=FOAL, seed=5)}</g>'
     return f'<g id="{p}">{A44._clip(p, W, H)}<g clip-path="url(#{p}cl)">{_grassband(W, H, 200)}{out}</g>{A44._frame(W, H)}</g>'
 
 

@@ -113,10 +113,10 @@ Z = lambda who, kind, x, y=GND, s=ZS, f=False: (who, kind, x, y, s, f)
 TU = lambda x, y=GND, s=.5, f=False: ("tumble", "tumble", x, y, s, f)
 STAGES = {
     "savanna": [TU(300), Z("za", "zebA", 760), Z("zb", "zebB", 1230, f=True)],                       # nose to nose
-    "sandtrail": [Z("foal", "foal", 330, s=FS), Z("zb", "zebB", 760, f=True), Z("zc", "zebC", 1160, f=True), Z("za", "zebA", 1560, f=True)],   # find mama
+    "sandtrail": [Z("foal", "foal", 330, s=FS), Z("zb", "zebB", 640, f=True), Z("zc", "zebC", 1030, f=True), Z("za", "zebA", 1560, f=True)],   # find mama
     "acacia": [Z("foal", "foal", 860, s=FS), Z("za", "zebA", 1260, f=True)],                         # mama and her foal
-    "waterhole": [TU(250, GWH, .45), Z("zd", "zebD", 640, GWH, .44), Z("za", "zebA", 1000, GWH, .46), Z("foal", "foal", 1260, GWH, .27),
-                  Z("zb", "zebB", 1460, GWH, .44, True), Z("zc", "zebC", 1760, GWH, .44, True)],                                      # the herd
+    "waterhole": [TU(170, GWH, .45), Z("zd", "zebD", 620, GWH, .44), Z("za", "zebA", 960, GWH, .46), Z("foal", "foal", 1150, GWH, .27),
+                  Z("zb", "zebB", 1460, GWH, .44, True), Z("zc", "zebC", 1720, GWH, .44, True)],                                      # the herd
     "tallgrass": [Z("zc", "zebC", 760), Z("zd", "zebD", 1220, f=True)],                                 # grooming
     "zoo": [("milo", "milo", 960, 940, 1.1)], "zoo_eve": [("milo", "milo", 960, 940, 1.0)],
     "paper": [], "paper_blue": [], "paper_pink": [],
@@ -147,22 +147,22 @@ MEMO_T = lambda hid=True: prop("mm", A.memo, 470, 520, .9, hid, p=(470, 520, .9)
 MEMO_A = lambda hid=True: prop("ma", A.memo, 760, 560, .8, hid, p=(800, 560, .8))           # over the foal at the acacia
 
 # ------------------------------------------------------------------ cameras (16:9: (x, y, width); 9:16: (x, y, height))
-HK = (995, 690, 900); HKP = (995, 650, 900); HKP2 = (995, 700, 1350)                  # the hook: two zebras nose to nose
+HK = (995, 720, 900); HKP = (995, 650, 900); HKP2 = (995, 700, 1350)                  # the hook: two zebras nose to nose
 HKQ = (995, 630, 1300); HKQP = (995, 600, 1500)
 SW = (900, 620, 1920); SWP = (900, 600, 2600)                                         # savanna wide: Tumble and the two zebras
 ZAC = C("savanna", "za", "all", 900, 0, -10); ZACP = WV("savanna", ["za"], floor=.74, top=.42, pad=.2)
-ZAF = C("savanna", "za", "head", 620, 40, 30); ZAFP = V("savanna", "za", "head", 900, 0, -40)
+ZAF = C("savanna", "za", "head", 620, 120, 30); ZAFP = (880, 760, 1050)
 ZAQ = C("savanna", "za", "all", 1250, 0, -110); ZAQP = (ZACP[0], ZACP[1] - 30, round(ZACP[2] * 1.15))
-TRW = (960, 620, 1920); TRWP = (960, 600, 2700)                                       # the sandy path: the foal and three zebras
+TRW = (960, 620, 1920); TRWP = (980, 600, 2800)                                       # the sandy path: the foal and three zebras
 TRF = (330, 820, 700); TRFP = (360, 760, 900)                                         # the foal close
 FOQ = (520, 700, 1200); FOQP = (430, 700, 1300)
-ACW = (1060, 640, 1300); ACWP = WV("acacia", ["foal", "za"], floor=.74, top=.42, pad=.12)    # mama and her foal
-ACF = (1000, 760, 800); ACFP = (1000, 720, 1100)
-WHW = (960, 640, 1920); WHWP = (1000, 600, 2700)                                      # the herd at the water hole
-WHC = (1100, 700, 1350); WHCP = WV("waterhole", ["za", "foal", "zb"], floor=.74, top=.42, pad=.1)
-WHQ = (1060, 620, 1700); WHQP = (1100, 600, 1900)
-TGW = (990, 650, 1300); TGWP = WV("tallgrass", ["zc", "zd"], floor=.74, top=.42, pad=.06)   # grooming
-TGF = (1000, 680, 800); TGFP = (1000, 640, 1000)
+ACW = (1060, 725, 1300); ACWP = WV("acacia", ["foal", "za"], floor=.74, top=.42, pad=.12)    # mama and her foal
+ACF = (1000, 760, 800); ACFP = (1080, 700, 1400)
+WHW = (960, 640, 1920); WHWP = (1200, 560, 2700)                                      # the herd at the water hole
+WHC = (1180, 720, 1150); WHCP = WV("waterhole", ["za", "foal", "zb"], floor=.74, top=.42, pad=.16)
+WHQ = (1060, 620, 1700); WHQP = (1200, 580, 2600)
+TGW = (990, 650, 1300); TGWP = WV("tallgrass", ["zc", "zd"], floor=.7, top=.42, pad=.16)   # grooming
+TGF = (1000, 680, 800); TGFP = W(TGWP, 1.1)
 BRD = (960, 560, 1700); BRDP = (960, 600, 1600); BRQ = (960, 600, 2000); BRQP = (960, 560, 1900)
 
 
@@ -186,12 +186,12 @@ SHOTS = [
     S("savanna", ZAC, "Here is the first secret. Every zebra has its very own stripes!", part=1, q=True, tag="secret 1: its own stripes",
       pcam=V("savanna", "za", "head", 700, 0, 40), cam2=W(ZAC, .9), pcam2=W(ZACP, 1.04), hide=["tumble", "zb"],
       fx=[EAR("w:first", "za"), ZT("w:very", "za", 2)],
-      words=[("w:stripes!", "ITS OWN!", .74, .3, 1.0, "sun", (.66, .3), .9)]),
+      words=[("w:stripes!", "ITS OWN!", .32, .3, .8, "sun", (.66, .3), .9)]),
     S("savanna", ZAQ, "Hmm. Do all zebras have the same stripes? Yes, or no?", part=1, q=True, tag="question 1-: yes or no", pause=3.2,
       pcam=V("savanna", "za", "head", 750, 0, 80), cam2=W(ZAQ, 1.08), pcam2=W(ZAQP, 1.05), hide=["tumble", "zb"],
       fx=[EAR(0.4, "za"), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0")]),
     S("savanna", (995, 690, 1100), "No! No two zebras have the same stripes. Look at this one, and that one!", part=1, tag="no two the same",
-      pcam=(780, 650, 1050), cam2=(995, 690, 1200), pcam2=(1180, 660, 1050), hide=["tumble"],
+      pcam=(800, 640, 800), cam2=(995, 690, 1200), pcam2=(995, 700, 1350), hide=["tumble"],
       fx=[EAR("w:this", "za"), EAR("w:that", "zb"), ZT("w:that", "zb", 2)],
       words=[("w:two", "NOT THE SAME!", .5, .24, .7, "sun", (.5, .3), .7)]),
     S("paper", BRD, "Let's play spot the difference! Look at this zebra's stripes, and that zebra's stripes.", part=1, q=True, tag="board: spot the difference",
@@ -199,18 +199,18 @@ SHOTS = [
       fx=[PULSE("w:this", "#{p}sc-a", 1.04, 1), PULSE("w:that", "#{p}sc-b", 1.04, 1)],
       words=[("w:spot", "SPOT IT!", .5, .24, .8, "sun", (.5, .3), .7)]),
     S("paper", BRQ, "Hmm. Are these stripes the same, or different?", part=1, q=True, tag="question 1a: same or different", pause=3.2,
-      pcam=BRQP, cam2=W(BRQ, 1.04), pcam2=W(BRQP, 1.04), props=[STRIPES(.9, py=760, ps=.5)],
+      pcam=BRQP, cam2=W(BRQ, 1.04), pcam2=W(BRQP, 1.04), props=[STRIPES(.9, y=640, py=760, ps=.5)],
       fx=[PULSE(0.6, "#{p}sc-a", 1.03, 1), PULSE(1.4, "#{p}sc-b", 1.03, 1), ("signs", "w:same,", ["SAME", "DIFFERENT"], 1, "wait:2.0")]),
     S("paper", (720, 600, 1250), "Different! This zebra has a stripe that splits in two.", part=1, tag="the split stripe",
       pcam=(700, 600, 1100), cam2=(860, 580, 1600), pcam2=W(BRDP, 1.04), props=[STRIPES()],
       fx=[SHOW("w:stripe", "#{p}sc-ra", "a ring round the split stripe"), PULSE("w:splits", "#{p}sc-ra", 1.08, 2)],
-      words=[("w:splits", "SPLIT!", .8, .3, .8, "sun", (.5, .3), .75)]),
+      words=[("w:splits", "SPLIT!", .8, .72, .8, "sun", (.5, .3), .75)]),
     S("paper", (1200, 600, 1250), "And this zebra has one big, thick stripe!", part=1, tag="the thick stripe",
       pcam=(1220, 600, 1100), cam2=(1060, 580, 1600), pcam2=W(BRDP, 1.04), props=[STRIPES()],
       fx=[SHOWN("#{p}sc-ra"), SHOW("w:big,", "#{p}sc-rb", "a ring round the thick stripe"), PULSE("w:thick", "#{p}sc-rb", 1.08, 2)],
-      words=[("w:thick", "THICK!", .26, .3, .8, "sun", (.5, .3), .75)]),
-    S("sandtrail", (1160, 640, 1350), "Look at more zebras! Thick stripes, wavy stripes, a split stripe. All different!", part=1, tag="more zebras: all different",
-      pcam=(760, 640, 1300), cam2=W((1160, 640, 1350), .95), pcam2=(1560, 640, 1300), hide=["foal"],
+      words=[("w:thick", "THICK!", .26, .72, .8, "sun", (.5, .3), .75)]),
+    S("sandtrail", (1090, 640, 1560), "Look at more zebras! Thick stripes, wavy stripes, a split stripe. All different!", part=1, tag="more zebras: all different",
+      pcam=(620, 640, 1300), cam2=W((1090, 640, 1560), .97), pcam2=(1090, 640, 2700), hide=["foal"],
       fx=[PULSE("w:Thick", "#{p}zb-all", 1.04, 1, "50% 100%"), PULSE("w:wavy", "#{p}zc-all", 1.04, 1, "50% 100%"), PULSE("w:split", "#{p}za-all", 1.04, 1, "50% 100%"),
           ZT("w:different!", "zb", 2), ZT("w:different!", "za", 2)],
       words=[("w:All", "ALL DIFFERENT!", .5, .24, .7, "sun", (.5, .3), .65)]),
@@ -223,11 +223,11 @@ SHOTS = [
           ("face", "w:own!", "milo", "happy"), ("hop", "wait:1.2", "milo")],
       words=[("w:fingertip!", "YOUR FINGER!", .8, .3, .8, "sun", (.5, .33), .75)], **MILO("zoo", 940)),
     S("paper_blue", BRQ, "Hmm. Who has stripes just like this zebra? Nobody, or everybody?", part=1, q=True, tag="question 1b: nobody or everybody", pause=3.2,
-      pcam=BRQP, cam2=W(BRQ, 1.04), pcam2=W(BRQP, 1.04), props=[PRINT(.9, py=760, ps=.5)],
+      pcam=BRQP, cam2=W(BRQ, 1.04), pcam2=W(BRQP, 1.04), props=[PRINT(.9, y=640, py=760, ps=.5)],
       fx=[PULSE(0.6, "#{p}pc-z", 1.04, 2), ("signs", "w:Nobody,", ["NOBODY", "EVERYBODY"], 0, "wait:2.0")]),
     S("savanna", ZAF, "Nobody! These stripes belong to this zebra, and only this zebra.", part=1, tag="nobody: only this zebra",
       pcam=ZAFP, cam2=W(ZAF, .94), pcam2=W(ZAFP, 1.06), hide=["tumble", "zb"], fx=[EAR("w:Nobody!", "za"), ZT("w:only", "za", 2)],
-      words=[("w:only", "ONLY ME!", .3, .3, .85, "sun", (.5, .3), .8)]),
+      words=[("w:only", "ONLY ME!", .8, .62, .85, "sun", (.5, .3), .8)]),
     S("savanna", SW, "Say it with me. Every zebra has its very own stripes!", part=1, q=True, tag="say it: its own stripes",
       pcam=SWP, cam2=W(SW, .95), pcam2=W(SWP, .95), fx=[TFLAP("w:Say", 2), ZT("w:Every", "za", 2), ZT("w:own", "zb", 2), TRUNK("w:stripes!")],
       words=[("w:Say", "SAY IT!", .62, .26, 1.0, "sun", (.5, .3), .9)]),
@@ -248,30 +248,30 @@ SHOTS = [
     S("paper", BRD, "Brown! A foal's stripes are brown and white at first. They get darker as it grows.", part=2, tag="board: brown stripes",
       pcam=BRDP, cam2=W(BRD, 1.04), pcam2=W(BRDP, 1.04), props=[BROWN()],
       fx=[PULSE("w:brown", "#{p}bc-f", 1.05, 2), SHOW("w:darker", "#{p}bc-arrow", "an arrow: the foal grows"), PULSE("w:grows.", "#{p}bc-m", 1.04, 1)],
-      words=[("w:brown", "BROWN!", .3, .26, .8, "sun", (.3, .3), .7), ("w:darker", "DARKER!", .74, .26, .8, "sun", (.72, .3), .7)]),
+      words=[("w:brown", "BROWN!", .3, .26, .8, "sun", (.3, .3), .7), ("w:darker", "DARKER!", .78, .74, .8, "sun", (.72, .3), .7)]),
     S("acacia", ACW, "The foal learns its mama's stripes, so it can stay close to her.", part=2, tag="it learns mama's stripes",
       pcam=ACWP, cam2=W(ACW, .94), pcam2=W(ACWP, .95), props=[MEMO_A()],
       fx=[SHOW("w:learns", "#{p}ma", "the foal remembers mama's stripes"), PULSE("w:stripes,", "#{p}ma", 1.08, 2), ZT("w:close", "za", 2)],
       words=[("w:learns", "MAMA!", .78, .3, .9, "sun", (.5, .3), .8)]),
     S("sandtrail", TRW, "Let's help the foal find mama! Look for her stripes, the stripe that splits in two!", part=2, q=True, tag="find mama: three zebras",
-      pcam=TRWP, cam2=W(TRW, 1.04), pcam2=W(TRWP, .95), props=[MEMO_T(False)],
+      pcam=TRWP, cam2=W(TRW, 1.04), pcam2=W(TRWP, .97), props=[MEMO_T(False)],
       fx=[PULSE("w:find", "#{p}mm", 1.08, 1), EAR("w:stripes,", "zb"), EAR("w:stripe", "zc"), EAR("w:splits", "za"), PULSE("w:two!", "#{p}mm", 1.08, 2)],
       words=[("w:find", "FIND MAMA!", .5, .24, .8, "sun", (.5, .3), .7)]),
     S("sandtrail", (1160, 640, 1300), "Hmm. Which one is mama? The zebra with wavy stripes, or the zebra with the split stripe?", part=2, q=True, tag="question 2a: wavy or split", pause=3.2,
-      pcam=(1160, 640, 1500), cam2=W((1160, 640, 1300), 1.08), pcam2=(1360, 640, 1500), hide=["foal"],
+      pcam=(1225, 620, 1700), cam2=W((1160, 640, 1300), 1.08), pcam2=(1225, 640, 1800), hide=["foal", "zb"],
       fx=[EAR("w:wavy", "zc"), EAR("w:split", "za"), ("signs", "w:wavy", ["WAVY", "SPLIT"], 1, "wait:2.0")]),
-    S("sandtrail", TRW, "The split stripe! There is mama! The foal trots over to her.", part=2, tag="there is mama",
-      pcam=TRWP, cam2=W(TRW, 1.03), pcam2=W(TRWP, .96), props=[MEMO_T(False)],
+    S("sandtrail", TRW, "The split stripe! The foal trots over to mama. There she is!", part=2, tag="there is mama",
+      pcam=TRWP, cam2=W(TRW, 1.03), pcam2=W(TRWP, .97), props=[MEMO_T(False)],
       fx=[PULSE("w:split", "#{p}za-all", 1.03, 2, "50% 100%"), ("to", "w:trots", "#{p}mm", {"opacity": 0, "duration": .3}, ""),
-          ("walk", "w:trots", "foal", 1000, 2.4), ZT("w:her.", "za", 3)],
+          ("walk", "w:trots", "foal", 910, 2.2), ZT("w:is!", "za", 3)],
       words=[("w:mama!", "MAMA!", .76, .26, .9, "sun", (.75, .3), .8)]),
     S("paper_pink", BRD, "A foal knows its mama by her stripes, by her smell, and by her voice!", part=2, tag="board: stripes, smell, voice",
       pcam=BRDP, cam2=W(BRD, 1.04), pcam2=W(BRDP, 1.04), props=[KNOW()],
       fx=[PULSE("w:stripes,", "#{p}kc-s", 1.08, 2), PULSE("w:smell,", "#{p}kc-n", 1.08, 2), PULSE("w:voice!", "#{p}kc-waves", 1.15, 2)],
-      words=[("w:stripes,", "STRIPES", .18, .74, .6, "sun", (.5, .74), .6), ("w:smell,", "SMELL", .5, .74, .6, "sun", (.5, .74), .6),
-             ("w:voice!", "VOICE", .82, .74, .6, "sun", (.5, .74), .6)]),
+      words=[("w:stripes,", "STRIPES", .18, .74, .6, "sun", (.2, .68), .45), ("w:smell,", "SMELL", .5, .74, .6, "sun", (.49, .68), .45),
+             ("w:voice!", "VOICE", .82, .74, .6, "sun", (.78, .68), .45)]),
     S("paper_pink", BRQ, "Hmm. How else does the foal know its mama? By her smell, or by her shoes?", part=2, q=True, tag="question 2b: smell or shoes", pause=3.2,
-      pcam=BRQP, cam2=W(BRQ, 1.04), pcam2=W(BRQP, 1.04), props=[KNOW(.9, py=760, ps=.5)],
+      pcam=BRQP, cam2=W(BRQ, 1.04), pcam2=W(BRQP, 1.04), props=[KNOW(.9, y=640, py=760, ps=.5)],
       fx=[PULSE(0.6, "#{p}kc-n", 1.05, 2), ("signs", "w:smell,", ["SMELL", "SHOES"], 0, "wait:2.0")]),
     S("zoo_eve", say="By her smell! Let's sniff like a little foal. Sniff, sniff, sniff!", part=2, q=True, tag="sniff like a foal", pause=2.8,
       fx=[("hop", "w:smell!", "milo"), ("to", "w:Sniff,:1", "#{p}milo", {"y": "-=10", "duration": .14, "yoyo": True, "repeat": 7}, "Milo sniffs"),
@@ -280,7 +280,7 @@ SHOTS = [
     S("acacia", ACF, "Mama and her foal, side by side. Nose to nose!", part=2, tag="mama and foal nose to nose",
       pcam=ACFP, cam2=W(ACF, 1.06), pcam2=W(ACFP, 1.06), move={"foal": (960, GND, FS)},
       fx=[NECK("w:Mama", "za", 22, .6, 1), EAR("w:side", "foal"), ZT("w:Nose", "foal", 2), ZT("w:nose!", "za", 2)],
-      words=[("w:side", "SIDE BY SIDE!", .5, .24, .7, "sun", (.5, .3), .65)]),
+      words=[("w:side", "SIDE BY SIDE!", .33, .28, .65, "sun", (.5, .3), .65)]),
     S("acacia", ACW, "Say it with me. The foal knows its mama!", part=2, q=True, tag="say it: the foal knows its mama",
       pcam=ACWP, cam2=W(ACW, .95), pcam2=W(ACWP, .95), fx=[EAR("w:Say", "foal"), ZT("w:knows", "za", 2), ZT("w:mama!", "foal", 2)],
       words=[("w:Say", "SAY IT!", .6, .26, 1.0, "sun", (.5, .3), .9)]),
@@ -292,24 +292,24 @@ SHOTS = [
       words=[("w:Super,", "SUPER!", .5, .26, 1.1, "sun", (.5, .3), .9)]),
     # ---------------------------------------------------------------- PART 3: zebras live together in a herd
     S("waterhole", WHW, "Here is the third secret. Zebras live together, in a group called a herd!", part=3, q=True, tag="secret 3: a herd",
-      pcam=V("waterhole", "za", "head", 760, 0, 40), cam2=W(WHW, .92), pcam2=W(WHWP, .96),
+      pcam=V("waterhole", "za", "head", 760, 0, 40), cam2=W(WHW, 1.04), pcam2=W(WHWP, .97),
       fx=[ZT("w:third", "za", 2), ZT("w:together,", "zb", 2), ZT("w:group", "zc", 2), ZT("w:herd!", "zd", 2), TFLAP("w:herd!", 2)],
       words=[("w:herd!", "A HERD!", .5, .24, 1.0, "sun", (.5, .3), .9)]),
     S("waterhole", WHQ, "Hmm. Do zebras like to live all alone, or together?", part=3, q=True, tag="question 3-: alone or together", pause=3.2,
-      pcam=WHCP, cam2=W(WHQ, 1.08), pcam2=W(WHQP, 1.0),
+      pcam=WHCP, cam2=W(WHQ, 1.08), pcam2=W(WHQP, 1.0), hide=["tumble"],
       fx=[EAR(0.4, "za"), ("signs", "w:alone,", ["ALONE", "TOGETHER"], 1, "wait:2.0")]),
     S("waterhole", WHC, "Together! A herd is made of families: a daddy zebra, some mama zebras, and their foals.", part=3, tag="families: dad, mamas, foals",
-      pcam=WHCP, cam2=W(WHC, .94), pcam2=W(WHCP, 1.06),
+      pcam=WHCP, cam2=W(WHC, .94), pcam2=W(WHCP, 1.06), hide=["tumble", "zd", "zc"],
       fx=[EAR("w:daddy", "zb"), EAR("w:mama", "za"), ZT("w:foals.", "foal", 3)],
       words=[("w:families", "FAMILIES!", .5, .24, .8, "sun", (.5, .3), .75)]),
-    S("waterhole", (1200, 700, 1920), "Let's count the zebras in this herd. One, two, three, four, five!", part=3, q=True, tag="count the herd",
-      pcam=WHWP, cam2=W((1200, 700, 1920), 1.0), pcam2=W(WHWP, .98),
+    S("waterhole", (960, 640, 1920), "Let's count the zebras in this herd. One, two, three, four, five!", part=3, q=True, tag="count the herd",
+      pcam=WHWP, cam2=(1000, 640, 1840), pcam2=W(WHWP, .97), hide=["tumble"],
       fx=[PULSE("w:One,", "#{p}zd-all", 1.04, 1, "50% 100%"), PULSE("w:two,", "#{p}za-all", 1.04, 1, "50% 100%"), PULSE("w:three,", "#{p}foal-all", 1.06, 1, "50% 100%"),
           PULSE("w:four,", "#{p}zb-all", 1.04, 1, "50% 100%"), PULSE("w:five!", "#{p}zc-all", 1.04, 1, "50% 100%")],
-      words=[("w:One,", "1", .3, .3, .8, "sun", (.5, .3), .7), ("w:two,", "2", .4, .3, .8, "sun", (.5, .3), .7), ("w:three,", "3", .5, .3, .8, "sun", (.5, .3), .7),
-             ("w:four,", "4", .6, .3, .8, "sun", (.5, .3), .7), ("w:five!", "5", .7, .3, .8, "sun", (.5, .3), .7)]),
+      words=[("w:One,", "1", .35, .33, .8, "sun", (.15, .4), .5), ("w:two,", "2", .52, .33, .8, "sun", (.37, .4), .5), ("w:three,", "3", .61, .4, .7, "sun", (.48, .46), .45),
+             ("w:four,", "4", .74, .33, .8, "sun", (.645, .4), .5), ("w:five!", "5", .87, .33, .8, "sun", (.82, .4), .5)]),
     S("tallgrass", TGW, "Zebras help each other stay clean. They gently nibble each other's coats!", part=3, tag="they groom each other",
-      pcam=TGWP, cam2=W(TGW, .94), pcam2=W(TGWP, .95),
+      pcam=TGWP, cam2=W(TGW, .94), pcam2=W(TGWP, 1.04),
       fx=[NECK("w:help", "zc", 20, .5, 2), NECK("w:nibble", "zd", 20, .5, 2), MUNCH("w:nibble", "zc", 3), MUNCH("w:coats!", "zd", 3)],
       words=[("w:clean.", "SO CLEAN!", .5, .24, .85, "sun", (.5, .3), .75)]),
     S("tallgrass", TGF, "Hmm. Do zebras help each other keep clean? Yes, or no?", part=3, q=True, tag="question 3a: yes or no", pause=3.2,
@@ -320,7 +320,7 @@ SHOTS = [
       fx=[NECK("w:Nibble,", "zc", 20, .45, 2), MUNCH("w:nibble.", "zd", 3), ZT("w:friends.", "zc", 2), ZT("w:friends.", "zd", 2)],
       words=[("w:friends.", "FRIENDS!", .5, .24, .9, "sun", (.5, .3), .8)]),
     S("waterhole", WHW, "Each family stays together, inside the big herd. Tumble says hello, with his trunk!", part=3, tag="families stay together; Tumble says hello",
-      pcam=WHWP, cam2=W(WHW, 1.04), pcam2=W(WHWP, .94),
+      pcam=WHWP, cam2=W(WHW, 1.04), pcam2=(300, 680, 1150), hide=["zd"],
       fx=[PULSE("w:family", "#{p}za-all", 1.04, 1, "50% 100%"), PULSE("w:family", "#{p}foal-all", 1.06, 1, "50% 100%"), ZT("w:herd.", "zb", 2), ZT("w:herd.", "zc", 2),
           TRUNK("w:hello,", 2), TFLAP("w:trunk!", 2)],
       words=[("w:hello,", "HELLO!", .3, .3, .9, "sun", (.5, .3), .8)]),
@@ -329,34 +329,34 @@ SHOTS = [
           ("face", "w:friends!", "milo", "happy"), ("hop", "wait:1.2", "milo")],
       words=[("w:wave", "WAVE!", .8, .3, .9, "sun", (.5, .33), .8)], **MILO("zoo", 940)),
     S("waterhole", WHC, "And look! The herd eats grass together. Munch, munch, munch!", part=3, tag="they eat grass together",
-      pcam=WHCP, cam2=W(WHC, 1.04), pcam2=W(WHCP, .96),
+      pcam=WHCP, cam2=W(WHC, 1.04), pcam2=W(WHCP, .96), hide=["tumble", "zd", "zc"],
       fx=[NECK("w:eats", "za", 26, .6, 2), NECK("w:grass", "zb", 26, .6, 2), MUNCH("w:Munch,:1", "za", 4), MUNCH("w:Munch,:1", "zb", 4), ZT("w:together.", "foal", 2)],
       words=[("w:grass", "MUNCH!", .5, .24, .9, "sun", (.5, .3), .8)]),
     S("waterhole", WHQ, "Hmm. What do zebras eat together? Grass, or pizza?", part=3, q=True, tag="question 3b: grass or pizza", pause=3.2,
-      pcam=WHQP, cam2=W(WHQ, 1.06), pcam2=W(WHQP, 1.05),
+      pcam=WHQP, cam2=W(WHQ, 1.06), pcam2=W(WHQP, 1.05), hide=["tumble"],
       fx=[ZT(0.4, "za", 2), ("signs", "w:Grass,", ["GRASS", "PIZZA"], 0, "wait:2.0")]),
     S("waterhole", WHW, "Grass! Say it with me. Zebras live together, in a herd!", part=3, q=True, tag="say it: a herd",
-      pcam=WHWP, cam2=W(WHW, .95), pcam2=W(WHWP, .95), fx=[TFLAP("w:Say", 2), ZT("w:Zebras", "za", 2), ZT("w:together,", "zb", 2), ZT("w:herd!", "zc", 2)],
+      pcam=WHWP, cam2=W(WHW, 1.04), pcam2=W(WHWP, .97), fx=[TFLAP("w:Say", 2), ZT("w:Zebras", "za", 2), ZT("w:together,", "zb", 2), ZT("w:herd!", "zc", 2)],
       words=[("w:Say", "SAY IT!", .5, .26, 1.0, "sun", (.5, .3), .9)]),
     S("waterhole", WHQ, "Quick check! What do we call a group of zebras? A herd, or a nest?", part=3, q=True, tag="question 3c", pause=3.2,
-      pcam=WHQP, cam2=W(WHQ, 1.06), pcam2=W(WHQP, 1.05),
+      pcam=WHQP, cam2=W(WHQ, 1.06), pcam2=W(WHQP, 1.05), hide=["tumble"],
       fx=[ZT(0.4, "zb", 2), ("signs", "w:herd,", ["HERD", "NEST"], 0, "wait:2.0")]),
-    S("waterhole", WHW, "A herd! Hooray for the zebras!", part=3, tag="hooray for the zebras", pcam=WHWP, cam2=W(WHW, 1.04), pcam2=W(WHWP, .96),
+    S("waterhole", WHW, "A herd! Hooray for the zebras!", part=3, tag="hooray for the zebras", pcam=WHWP, cam2=W(WHW, 1.04), pcam2=W(WHWP, .97),
       fx=[("hop", "w:Hooray", "tumble"), TRUNK("w:Hooray"), ("hop", "w:zebras!", "foal"), ZT("w:zebras!", "za", 3), ZT("w:zebras!", "zc", 3)],
       words=[("w:Hooray", "HOORAY!", .5, .26, 1.1, "sun", (.5, .3), 1.0)]),
     # ---------------------------------------------------------------- QUIZ
     S("zoo_eve", (960, 560, 1860), "Their very own stripes, a foal that knows its mama, and a herd of friends! Now it is quiz time!", part=4, tag="quiz time", pcam=(960, 560, 1800),
       words=[("w:quiz", "QUIZ TIME!", .5, .3, 1.3, "sun", (.5, .33))], fx=[("hop", "w:stripes,", "milo"), ("hop", "w:herd", "milo"), ("hop", "w:quiz", "milo", 2)]),
     S("paper", BRQ, "Do two zebras ever have the very same stripes? Yes, or no?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=BRQP, cam2=W(BRQ, 1.04),
-      props=[STRIPES(.9, py=760, ps=.5)], fx=[PULSE(0.6, "#{p}sc-a", 1.03, 1), PULSE(1.2, "#{p}sc-b", 1.03, 1), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0")]),
+      props=[STRIPES(.9, y=640, py=760, ps=.5)], fx=[PULSE(0.6, "#{p}sc-a", 1.03, 1), PULSE(1.2, "#{p}sc-b", 1.03, 1), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0")]),
     S("paper", BRD, "No! Every zebra has its very own stripes.", part=4, tag="quiz 1: no", pcam=BRDP, cam2=W(BRD, 1.04), props=[STRIPES()],
-      fx=[SHOW("w:No!", "#{p}sc-ra", "the ring"), SHOW("w:own", "#{p}sc-rb", "the ring")], words=[("w:own", "ITS OWN!", .5, .2, .8, "sun", (.5, .3), .7)]),
+      fx=[SHOW("w:No!", "#{p}sc-ra", "the ring"), SHOW("w:own", "#{p}sc-rb", "the ring")], words=[("w:own", "ITS OWN!", .5, .74, .8, "sun", (.5, .3), .7)]),
     S("paper_pink", BRQ, "How does a foal know its mama? By her stripes, or by her spots?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=BRQP, cam2=W(BRQ, 1.04),
-      props=[KNOW(.9, py=760, ps=.5)], fx=[PULSE(0.6, "#{p}kc-s", 1.06, 2), ("signs", "w:stripes,", ["STRIPES", "SPOTS"], 0, "wait:2.0")]),
+      props=[KNOW(.9, y=640, py=760, ps=.5)], fx=[PULSE(0.6, "#{p}kc-s", 1.06, 2), ("signs", "w:stripes,", ["STRIPES", "SPOTS"], 0, "wait:2.0")]),
     S("paper_pink", BRD, "By her stripes! And her smell, and her voice.", part=4, tag="quiz 2: stripes", pcam=BRDP, cam2=W(BRD, 1.04), props=[KNOW()],
       fx=[PULSE("w:stripes!", "#{p}kc-s", 1.08, 2), PULSE("w:smell,", "#{p}kc-n", 1.08, 1), PULSE("w:voice.", "#{p}kc-waves", 1.15, 1)]),
     S("paper_blue", BRQ, "Where do zebras live? Together in a herd, or all alone?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=BRQP, cam2=W(BRQ, 1.04),
-      props=[HERD(.9, py=760, ps=.5)], fx=[PULSE(0.6, "#{p}hc", 1.03, 1), ("signs", "w:herd,", ["HERD", "ALONE"], 0, "wait:2.0")]),
+      props=[HERD(.9, y=640, py=760, ps=.5)], fx=[PULSE(0.6, "#{p}hc", 1.03, 1), ("signs", "w:herd,", ["HERD", "ALONE"], 0, "wait:2.0")]),
     S("paper_blue", BRD, "Together in a herd! A big zebra family.", part=4, tag="quiz 3: a herd", pcam=BRDP, cam2=W(BRD, 1.04), props=[HERD()],
       fx=[PULSE("w:herd!", "#{p}hc-z4", 1.1, 2, "50% 100%"), PULSE("w:family.", "#{p}hc", 1.03, 1)], words=[("w:herd!", "TOGETHER!", .5, .2, .8, "sun", (.5, .3), .7)]),
     # ---------------------------------------------------------------- RECAP + GOODBYE + LIKE AND SUBSCRIBE
@@ -390,7 +390,7 @@ SHORTS = [
                        words=[("w:mama?", "?", .5, .3, 1.4, "sun", (.5, .34), 1.5)])]},
     {"id": "zc_ep45_short3", "title": "Why Do Zebras Stay Together?", "band": ("WHY STAY", "TOGETHER?"), "thumb_text": "HERD!", "part": 3,
      "extra_first": [S("waterhole", WHC, "Why do zebras stay together? Let's find out!", part=3, q=True, tag="hook: stay together?",
-                       pcam=WHCP, pcam2=W(WHCP, .92), cam2=W(WHC, .9), fx=[ZT(0.4, "za", 2), ZT("w:find", "zb", 2)],
+                       pcam=WHCP, pcam2=W(WHCP, .92), cam2=W(WHC, .9), hide=["tumble", "zd", "zc"], fx=[ZT(0.4, "za", 2), ZT("w:find", "zb", 2)],
                        words=[("w:together?", "?", .5, .3, 1.4, "sun", (.5, .34), 1.5)])]},
 ]
 

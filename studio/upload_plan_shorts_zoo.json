@@ -5894,12 +5894,12 @@
   "date": "2027-01-01",
   "time": "7:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_short_90",
   "from": "zc_ep44",
   "res": "2160x3840",
   "watermark": "top",
-  "note": "Claimed and built Dec 13 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfZNCTsSJz2PadHwBHF): Arctic week, why is the Arctic fox white in winter (the thick white winter coat helps it blend in with the snow, so it is hard to see; in summer its coat turns grey-brown to match the rocks and plants, and it sheds some of its fur, so its summer coat is much less thick; it wraps its fluffy tail around its body like a blanket to sleep, the tail protects its nose from the cold; thick fur on its feet like snow boots). Facts read at the source that day (Columbus Zoo, National Geographic Kids, National Geographic, Aquarium of the Pacific, IFAW, Discover Wildlife, Buffalo Zoo; quotes in the episode docstring). Run note docs/cartoon/runs/zc_ep44.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 13 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfZNCTsSJz2PadHwBHF): Arctic week, why is the Arctic fox white in winter (the thick white winter coat helps it blend in with the snow, so it is hard to see; in summer its coat turns grey-brown to match the rocks and plants, and it sheds some of its fur, so its summer coat is much less thick; it wraps its fluffy tail around its body like a blanket to sleep, the tail protects its nose from the cold; thick fur on its feet like snow boots). Facts read at the source that day (Columbus Zoo, National Geographic Kids, National Geographic, Aquarium of the Pacific, IFAW, Discover Wildlife, Buffalo Zoo; quotes in the episode docstring). Run note docs/cartoon/runs/zc_ep44.md. NOT uploaded: the daily run schedules it. | Scheduled by the Dec 14 daily run (session_014CFVfWaSqZZg2FzidctEq8) for Jan 1 7:30 PM ET; Studio confirmation read.",
   "description": "How does the Arctic fox stay warm? At bedtime, it curls up and wraps its long, fluffy tail around its body, like a blanket. The tail covers its nose and keeps it warm in the cold. And its feet have thick fur, like warm snow boots! A quick animal lesson for kids from “Why Is the Arctic Fox White in Winter?”.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (Arctic Fox); Aquarium of the Pacific (Arctic Fox); IFAW (Arctic foxes); Discover Wildlife (Arctic fox).\n\n#TheAnimatedZoo #ArcticFox #Arctic #Camouflage #AnimalFacts #KidsLearning #Shorts",
   "tags": [
    "how does the arctic fox stay warm",
@@ -5925,7 +5925,9 @@
    "#AnimalFacts",
    "#KidsLearning",
    "#Shorts"
-  ]
+  ],
+  "video_id": "dCvL_Bhla98",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep45_short1.mp4",

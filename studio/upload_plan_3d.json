@@ -6891,12 +6891,12 @@
   "date": "2026-12-14",
   "time": "3:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Racing Along the Desert Road?",
-  "note": "Claimed Dec 12 2026 about 7:45 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfZGYQGNxbzvbDJHc9j): Desert week, Sandy the baby camel and a greater roadrunner. Built and checked the same day (run note docs/cartoon/runs/za_ep52.md): plan check, listen.py --episode, stills of every shot (end r1-r2, start, middle, fix rounds f1-f3), 4K render 1 of 1, pace 0 over 8 s (longest 7.2 s render, 7.5 s AV1), watermark and corner sheets, bookends, frames of the render (105) and of the AV1 file (74), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes.",
+  "note": "Claimed Dec 12 2026 about 7:45 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfZGYQGNxbzvbDJHc9j): Desert week, Sandy the baby camel and a greater roadrunner. Built and checked the same day (run note docs/cartoon/runs/za_ep52.md): plan check, listen.py --episode, stills of every shot (end r1-r2, start, middle, fix rounds f1-f3), 4K render 1 of 1, pace 0 over 8 s (longest 7.2 s render, 7.5 s AV1), watermark and corner sheets, bookends, frames of the render (105) and of the AV1 file (74), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes. | Scheduled by the Dec 14 daily run (session_014CFVfWaSqZZg2FzidctEq8) for Dec 14 3:30 PM ET; Studio confirmation read.",
   "series": "Milo's Zoo Adventures",
   "description": "Who is racing along the desert road? Something whooshes past Sandy's camp in a big cloud of dust, very quick, and Sandy the baby camel wants to know who it is. Is it a tumbleweed? A lizard? The wind? Every time Sandy and Milo look, only little footprints are left on the road. Then Sandy has her very own idea. A gentle desert adventure for ages 2-6 about waiting quietly and watching, with questions to answer, moves to copy and a little tune.\nKids see that a roadrunner is a bird that runs very fast along the ground, that it can fly a little but would rather run, and that its footprint looks like an X, with two toes in front and two toes in back.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nAudubon Guide to North American Birds (greater roadrunner); Cornell Lab of Ornithology, All About Birds (greater roadrunner); Arizona-Sonora Desert Museum (greater roadrunner); National Wildlife Federation (greater roadrunner); National Geographic (greater roadrunner).\n\n#TheAnimatedZoo #Roadrunner #DesertAnimals #KidsCartoon #KidsLearning",
   "tags": [
@@ -6930,7 +6930,9 @@
    "#DesertAnimals",
    "#KidsCartoon",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "NutHHiUj6yg",
+  "thumb_set": true
  },
  {
   "file": "cartoon/za_ep53.mp4",

@@ -5811,12 +5811,12 @@
   "date": "2026-12-30",
   "time": "7:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_short_90",
   "from": "zc_ep44",
   "res": "2160x3840",
   "watermark": "top",
-  "note": "Claimed and built Dec 13 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfZNCTsSJz2PadHwBHF): Arctic week, why is the Arctic fox white in winter (the thick white winter coat helps it blend in with the snow, so it is hard to see; in summer its coat turns grey-brown to match the rocks and plants, and it sheds some of its fur, so its summer coat is much less thick; it wraps its fluffy tail around its body like a blanket to sleep, the tail protects its nose from the cold; thick fur on its feet like snow boots). Facts read at the source that day (Columbus Zoo, National Geographic Kids, National Geographic, Aquarium of the Pacific, IFAW, Discover Wildlife, Buffalo Zoo; quotes in the episode docstring). Run note docs/cartoon/runs/zc_ep44.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 13 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfZNCTsSJz2PadHwBHF): Arctic week, why is the Arctic fox white in winter (the thick white winter coat helps it blend in with the snow, so it is hard to see; in summer its coat turns grey-brown to match the rocks and plants, and it sheds some of its fur, so its summer coat is much less thick; it wraps its fluffy tail around its body like a blanket to sleep, the tail protects its nose from the cold; thick fur on its feet like snow boots). Facts read at the source that day (Columbus Zoo, National Geographic Kids, National Geographic, Aquarium of the Pacific, IFAW, Discover Wildlife, Buffalo Zoo; quotes in the episode docstring). Run note docs/cartoon/runs/zc_ep44.md. NOT uploaded: the daily run schedules it. | Scheduled by the Dec 14 daily run (session_014CFVfWaSqZZg2FzidctEq8) for Dec 30 7:30 PM ET; Studio confirmation read.",
   "description": "Can you spot the white fox in the snow? Look closely! In winter, the Arctic fox has a thick, white coat. The white coat helps it blend in with the snow, so it is very hard to see. On brown ground, the white fox is easy to see! A quick animal lesson for kids from “Why Is the Arctic Fox White in Winter?”.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nColumbus Zoo (Arctic fox); National Geographic (Arctic Fox); Aquarium of the Pacific (Arctic Fox); Buffalo Zoo (Arctic Fox).\n\n#TheAnimatedZoo #ArcticFox #Arctic #Camouflage #AnimalFacts #KidsLearning #Shorts",
   "tags": [
    "can you spot the fox",
@@ -5843,7 +5843,9 @@
    "#AnimalFacts",
    "#KidsLearning",
    "#Shorts"
-  ]
+  ],
+  "video_id": "BS0rLPdrkR4",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep44_short2.mp4",

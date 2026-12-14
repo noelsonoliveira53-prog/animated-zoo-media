@@ -6940,13 +6940,13 @@
   "date": "2026-12-15",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Zooming Across the Savanna?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 13 2026 about 9:05 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfWw6oSM47xCjuh5TPr): Savanna week, Tumble the baby elephant and a cheetah. Built and checked the same day (run note docs/cartoon/runs/za_ep53.md): plan check, listen.py --episode, stills of every shot (end r1-r3, start, middle, fix rounds f1-f2), 4K render 1 of 1, pace 0 over 8 s (longest 7.2 s render and AV1), watermark and corner sheets, bookends, frames of the render (122) and of the AV1 file (74), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes; the cheetah drawing is new.",
+  "note": "Claimed Dec 13 2026 about 9:05 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfWw6oSM47xCjuh5TPr): Savanna week, Tumble the baby elephant and a cheetah. Built and checked the same day (run note docs/cartoon/runs/za_ep53.md): plan check, listen.py --episode, stills of every shot (end r1-r3, start, middle, fix rounds f1-f2), 4K render 1 of 1, pace 0 over 8 s (longest 7.2 s render and AV1), watermark and corner sheets, bookends, frames of the render (122) and of the AV1 file (74), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes; the cheetah drawing is new. | Scheduled by the Dec 14 daily run (session_014CFVfWaSqZZg2FzidctEq8) for Dec 15 1:30 PM ET; Studio confirmation read.",
   "description": "Who is zooming across the savanna? A yellow, spotty blur zooms past Tumble's water hole, very fast, and Tumble the baby elephant wants to know who it is. Is it the wind? The giraffe? The zebras? Every time Tumble and Milo look, the blur is far away. Then Tumble has his very own idea. A gentle savanna adventure for ages 2-6 about waiting quietly and watching, with questions to answer, moves to copy and a little tune.\nKids see that a cheetah is the fastest runner of all the animals on land, that it has black lines on its face from its eyes down to its mouth, and that its long tail helps it turn when it runs fast.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSmithsonian's National Zoo and Conservation Biology Institute (cheetah); National Geographic Kids (cheetah); San Diego Zoo Wildlife Alliance (cheetah); SeaWorld (cheetah characteristics).\n\n#TheAnimatedZoo #Cheetah #SafariAnimals #KidsCartoon #KidsLearning",
   "tags": [
    "cheetah",
@@ -6978,7 +6978,9 @@
    "#SafariAnimals",
    "#KidsCartoon",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "HMBtuQN6zoc",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep44.mp4",

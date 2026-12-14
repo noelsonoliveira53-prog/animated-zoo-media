@@ -139,7 +139,7 @@ def leafegg(pid, zoom=1):
          f'<circle cx="-260" cy="-330" r="175" fill="{SILVER}" stroke="{NAVY}" stroke-width="14"/>{at(-260, -270, eggshape(2.6))}</g>')
     return (f'<g id="{pid}">{leafshape(1)}<g id="{pid}-egg">{at(150, -30, eggshape(1.0))}</g>'
             f'<g id="{pid}-shell" opacity="0">{at(150, -20, SHELL)}</g>'
-            f'<g id="{pid}-baby" opacity="0">{at(260, -20, cat(pid + "-b", .3))}</g>{z}{at(170, -60, ring(pid + "-g0", 90, w=12))}</g>')
+            f'<g id="{pid}-baby" opacity="0">{at(250, -20, cat(pid + "-b", .45))}</g>{z}{at(170, -60, ring(pid + "-g0", 90, w=12))}</g>')
 
 
 # ================================================================== a caterpillar munching a leaf
@@ -179,9 +179,9 @@ def hang(pid, stage=0):
            f'{at(0, 40, bfly(pid + "-wb", .26))}</g>')
     sp = "".join(f'<g transform="translate({x} {y})"><path d="M0 -34 L9 -9 L34 0 L9 9 L0 34 L-9 9 L-34 0 L-9 -9Z" fill="{GOLD}" stroke="{NAVY}" stroke-width="6"/></g>'
                  for x, y in ((-230, -120), (230, -60), (-210, 200), (220, 230)))
-    return (f'<g id="{pid}">{twig(-380, 380, -360)}<g id="{pid}-j" opacity="{1 - stage}">{j}</g>'
+    return (f'<g id="{pid}">{twig(-230, 230, -360)}<g id="{pid}-j" opacity="{1 - stage}">{j}</g>'
             f'<g id="{pid}-chr" opacity="{stage}">{at(0, -140, chrys(pid + "-ch"), 1.05)}{at(0, -140, win, 1.05)}</g>'
-            f'<g id="{pid}-sp" opacity="0">{sp}</g>{at(0, 10, ring(pid + "-g0", 300))}</g>')
+            f'<g id="{pid}-sp" opacity="0">{sp}</g>{at(0, 0, ring(pid + "-g0", 270))}</g>')
 
 
 # ================================================================== out of the chrysalis: wet, crumpled wings open and dry
@@ -207,11 +207,13 @@ def sip(pid, straight=0):
     flower = (f'<path d="M0 340 L0 600" stroke="{LEAFD}" stroke-width="40" stroke-linecap="round"/>{petals}'
               f'<ellipse cx="0" cy="260" rx="90" ry="60" fill="{MAG}" stroke="{NAVY}" stroke-width="10"/>'
               f'<g id="{pid}-nec"><ellipse cx="0" cy="250" rx="34" ry="22" fill="{NECT}" stroke="{NAVY}" stroke-width="6"/></g>')
-    coil = (f'<g id="{pid}-coil" opacity="{1 - straight}"><path d="M0 -120 C0 -80 50 -70 50 -40 C50 -10 10 -10 10 -30 C10 -46 30 -46 30 -36" '
-            f'stroke="{BLK}" stroke-width="12" fill="none" stroke-linecap="round"/></g>')
-    tube = f'<g id="{pid}-tube" opacity="{straight}"><path d="M0 -130 C10 -20 -10 120 0 240" stroke="{BLK}" stroke-width="12" fill="none" stroke-linecap="round"/></g>'
-    return (f'<g id="{pid}">{flower}{tube}<g transform="translate(0 -320)">{bfly(pid + "-bf", .78)}</g>'
-            f'{at(0, -300, coil)}{at(0, 60, ring(pid + "-g0", 190))}</g>')
+    hb = -237
+    def line(d, op, gid): return (f'<g id="{gid}" opacity="{op}"><path d="{d}" stroke="{WHT}" stroke-width="24" fill="none" stroke-linecap="round"/>'
+                                  f'<path d="{d}" stroke="{BLK}" stroke-width="12" fill="none" stroke-linecap="round"/></g>')
+    coil = line(f"M0 {hb} C0 {hb + 50} 80 {hb + 50} 80 {hb + 100} C80 {hb + 150} 20 {hb + 150} 20 {hb + 115} C20 {hb + 88} 52 {hb + 88} 52 {hb + 108}", 1 - straight, pid + "-coil")
+    tube = line(f"M0 {hb} C10 {hb + 120} -10 120 0 240", straight, pid + "-tube")
+    return (f'<g id="{pid}">{flower}{tube}<g transform="translate(0 -200)">{bfly(pid + "-bf", .78)}</g>'
+            f'{coil}{at(0, 20, ring(pid + "-g0", 190))}</g>')
 
 
 # ================================================================== a butterfly lays eggs on a milkweed leaf

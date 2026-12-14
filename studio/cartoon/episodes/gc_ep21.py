@@ -109,13 +109,13 @@ def WRIGGLE(at, sel, n=3, what="it wriggles"): return ("to", at, sel, {"scaleX":
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 QBIG = (960, 560, 1800); PQBIG = (960, 470, 1980)        # a question's 20% pull-out
 def b_pair(q=False): return prop("pr", A.pair, 960, *((600, 1.0) if q else (570, .8)), p=(960, 640, .56) if q else (960, 600, .54))
-def b_cyc(q=False): return prop("cy", A.cycle, 960, *((580, .78) if q else (545, .6)), p=(960, 640, .64) if q else (960, 600, .62))
-def b_egg(q=False, zoom=1): return prop("le", lambda p: A.leafegg(p, zoom), 960, *((700, 1.0) if q else (665, .8)), p=(960, 700, .8) if q else (960, 680, .78))
-def b_munch(q=False): return prop("mu", A.munch, 960, *((600, 1.1) if q else (580, .9)), p=(980, 660, .8) if q else (980, 640, .78))
-def b_molt(skins=0, q=False): return prop("mo", lambda p: A.molt(p, skins), 960, *((690, 1.1) if q else (660, .9)), p=(960, 700, .8) if q else (960, 680, .78))
-def b_hang(stage=0, q=False): return prop("hg", lambda p: A.hang(p, stage), 960, *((600, .95) if q else (575, .78)), p=(960, 640, .9) if q else (960, 620, .86))
-def b_emerge(q=False): return prop("em", A.emerge, 960, *((580, .9) if q else (555, .72)), p=(960, 620, .78) if q else (960, 600, .76))
-def b_sip(straight=0, q=False): return prop("sp", lambda p: A.sip(p, straight), 960, *((530, .74) if q else (520, .56)), p=(960, 580, .66) if q else (960, 560, .64))
+def b_cyc(q=False): return prop("cy", A.cycle, 960, *((610, .72) if q else (545, .6)), p=(960, 660, .8) if q else (960, 600, .62))
+def b_egg(q=False, zoom=1): return prop("le", lambda p: A.leafegg(p, 0 if q else zoom), 960, *((680, 1.5) if q else (665, .8)), p=(960, 700, 1.0) if q else (960, 680, .78))
+def b_munch(q=False): return prop("mu", A.munch, 960, *((736, 1.3) if q else (580, .9)), p=(980, 700, 1.0) if q else (980, 640, .78))
+def b_molt(skins=0, q=False): return prop("mo", lambda p: A.molt(p, skins), 960, *((815, 1.35) if q else (660, .9)), p=(960, 760, 1.0) if q else (960, 680, .78))
+def b_hang(stage=0, q=False): return prop("hg", lambda p: A.hang(p, stage), *((1060, 833, 1.45) if q else (960, 575, .78)), p=(960, 860, 1.2) if q else (960, 700, .86))
+def b_emerge(q=False): return prop("em", A.emerge, *((1040, 740, 1.15) if q else (960, 555, .72)), p=(960, 780, .9) if q else (960, 690, .76))
+def b_sip(straight=0, q=False): return prop("sp", lambda p: A.sip(p, straight), 960, *((560, .8) if q else (470, .62)), p=(960, 600, .85) if q else (960, 560, .64))
 def b_lay(q=False): return prop("ly", A.lay, 960, *((560, .95) if q else (545, .75)), p=(960, 630, .78) if q else (960, 610, .76))
 
 
@@ -136,7 +136,7 @@ SHOTS = [
       words=[("w:lab,", "HELLO!", .74, .5, 1.2, "pill", (.5, .36), 1.0)]),
     S("paper_gz", W(BOARD, .94), "A butterfly's life has four stages. Let's look at each one!", tag="today", pcam=PBOARD, props=[b_cyc()], cam2=W(BOARD, .86),
       fx=[PULSE("w:four", "#{p}cy-s0", 1, 1.06), PULSE("w:four", "#{p}cy-s1", 1, 1.06), PULSE("w:stages.", "#{p}cy-s2", 1, 1.06), PULSE("w:stages.", "#{p}cy-s3", 1, 1.06)],
-      words=[("w:four", "4 STAGES!", .84, .2, .8, "sun", (.5, .3), .8)]),
+      words=[("w:four", "4 STAGES!", .76, .17, .75, "sun", (.5, .3), .8)]),
     # ---------------------------------------------------------------- PART 1: the egg and the caterpillar
     S("paper_gz", BOARD, "First, a butterfly lays a tiny egg on a leaf. Look how small it is!", part=1, trans="iris", tag="egg", pcam=PBOARD,
       props=[b_egg()], cam2=W(BOARD, .9), fx=[ON("w:egg", "#{p}le-g0", "a ring around the tiny egg"), PULSE("w:small", "#{p}le-zoom", 1, 1.05)],
@@ -168,7 +168,7 @@ SHOTS = [
       fx=[*ARMS("w:Pretend", 60, -60, 1.2, "Gizmo pretends to munch"), HOP("w:Munch,"), HOP("w:munch!")],
       words=[("w:Munch,", "MUNCH!", .78, .62, .95, "sun", (.32, .37), .8)]),
     S("gbench", (880, 600, 1550), "Say it with me. Eat and grow! One more time. Eat and grow!", part=1, q=True, tag="say it", pcam=GPL("gbench"),
-      fx=[HOP("w:Eat:1"), HOP("w:grow!:1"), *IDEA("w:time."), HOP("w:grow!:2")], words=[("w:grow!:1", "EAT AND GROW!", .78, .62, .75, "sun", (.32, .37), .68)]),
+      fx=[HOP("w:Eat:1"), HOP("w:grow!:1"), *IDEA("w:time."), HOP("w:grow!:2")], words=[("w:grow!:1", "EAT AND GROW!", .78, .62, .75, "sun", (.5, .3), .68)]),
     S("paper_gz", BOARD, "First a tiny egg, then a hungry caterpillar. But what happens when it gets too big? Let's see!", part=1, tag="part 1 recap", pcam=PBOARD,
       props=[b_cyc()], fx=[ON("w:egg,", "#{p}cy-g0", ""), ON("w:caterpillar.", "#{p}cy-g1", ""), PULSE("w:big?", "#{p}cy-s1", 2, 1.08)],
       words=[("w:big?", "TOO BIG?", .84, .2, .85, "sun", (.5, .3), .8)]),
@@ -184,23 +184,23 @@ SHOTS = [
     S("paper_gz", BOARD, "Most caterpillars shed their skin five times. Let's count! One, two, three, four, five!", part=2, q=True, tag="count five", pcam=PBOARD,
       props=[b_molt(1)], cam2=W(BOARD, .9), fx=[ON("w:One,", "#{p}mo-n0", "one"), ON("w:two,", "#{p}mo-n1", "two"), ON("w:three,", "#{p}mo-n2", "three"),
                                                 ON("w:four,", "#{p}mo-n3", "four"), ON("w:five!:1", "#{p}mo-n4", "five"), WRIGGLE("w:count!", "#{p}mo-cat", 2)],
-      words=[("w:five:1", "5 TIMES!", .84, .7, .85, "sun", (.5, .76), .8)]),
+      words=[("w:five:1", "5 TIMES!", .84, .45, .7, "sun", (.5, .3), .8)]),
     S("glab", (GX, 640, 1400), "Let's wriggle out of our skin, like a caterpillar. Wiggle, wiggle, wiggle!", part=2, q=True, tag="wriggle copy", pause=2.2, pcam=GP("glab"),
       fx=[CURL("w:wriggle", 1.0), HOP("w:Wiggle,"), HOP("w:wiggle!")], words=[("w:Wiggle,", "WIGGLE!", .78, .3, .95, "sun", (.5, .36), .85)]),
     S("paper_gz", BOARD, "When it is big enough, the caterpillar hangs upside down from a twig.", part=2, tag="hang", pcam=PBOARD, props=[b_hang(0)], cam2=W(BOARD, .9),
       fx=[ON("w:hangs", "#{p}hg-g0", "a ring around the hanging caterpillar"), WRIGGLE("w:upside", "#{p}hg-j", 2)],
-      words=[("w:upside", "UPSIDE DOWN!", .8, .74, .75, "sun", (.5, .78), .72)]),
+      words=[("w:upside", "UPSIDE DOWN!", .7, .74, .65, "sun", (.5, .3), .72)]),
     S("paper_gz", BOARD, "Then it sheds its skin one last time. Now, it is a chrysalis!", part=2, tag="chrysalis", pcam=PBOARD, props=[b_hang(0)], cam2=W(BOARD, .88),
       fx=[WRIGGLE("w:sheds", "#{p}hg-j", 2), FADE("w:last", "#{p}hg-j", "the caterpillar's skin comes off"), ON("w:last", "#{p}hg-chr", "the green chrysalis"),
           ON("w:chrysalis!", "#{p}hg-g0", "")],
-      words=[("w:chrysalis!", "CHRYSALIS!", .8, .74, .75, "sun", (.5, .78), .72)]),
+      words=[("w:chrysalis!", "CHRYSALIS!", .73, .74, .7, "sun", (.5, .3), .72)]),
     S("paper_gz", QBIG, "What is this called? A chrysalis, or a nest?", part=2, q=True, tag="question 5", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_hang(1, q=True)], fx=[PULSE(0.5, "#{p}hg-chr", 1, 1.04), ("signs", "w:chrysalis,", ["CHRYSALIS", "NEST"], 0, "wait:2.0")]),
     S("gmeadow", GCAM("gmeadow", 1300), "A chrysalis! It stays still. It does not move or eat.", part=2, tag="chrysalis answer", pcam=GP("gmeadow"),
       fx=[HOP("w:chrysalis!"), CURL("w:still.", 1.4)], words=[("w:still.", "STILL!", .72, .22, 1.0, "sun", (.5, .34), .85)]),
     S("paper_gz", BOARD, "Inside, something amazing happens. Its body changes into a butterfly!", part=2, tag="inside", pcam=PBOARD, props=[b_hang(1)],
       cam2=W(BOARD, .9), fx=[ON("w:Inside,", "#{p}hg-win", "a window shows the inside"), ON("w:amazing", "#{p}hg-sp", "sparkles"), PULSE("w:butterfly!", "#{p}hg-win", 2, 1.06)],
-      words=[("w:Inside,", "INSIDE!", .8, .74, .95, "sun", (.5, .78), .85)]),
+      words=[("w:Inside,", "INSIDE!", .8, .74, .95, "sun", (.5, .3), .85)]),
     S("paper_gz", QBIG, "What is growing inside the chrysalis? A butterfly, or a flower?", part=2, q=True, tag="question 6", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_hang(1, q=True)], fx=[ON(0.4, "#{p}hg-win", ""), ("signs", "w:butterfly,", ["BUTTERFLY", "FLOWER"], 0, "wait:2.0")]),
     S("gtrack", GCAM("gtrack", 1150), "A butterfly! Its wings and legs are taking shape.", part=2, tag="butterfly answer", pcam=GP("gtrack"),
@@ -208,17 +208,17 @@ SHOTS = [
     S("gbench", (880, 600, 1550), "Let's be a chrysalis. Curl up small, and stay very still. One, two, three!", part=2, q=True, tag="still copy", pause=2.2, pcam=GPL("gbench"),
       fx=[CURL("w:Curl", 2.4), HOP("w:three!")], words=[("w:still.", "SO STILL!", .78, .62, .85, "sun", (.32, .37), .75)]),
     S("gbench", (880, 600, 1550), "Say it with me. Chrysalis! One more time. Chrysalis!", part=2, q=True, tag="say it 2", pcam=GPL("gbench"),
-      fx=[HOP("w:Chrysalis!:1"), *IDEA("w:time."), HOP("w:Chrysalis!:2")], words=[("w:Chrysalis!:1", "CHRYSALIS!", .78, .62, .8, "sun", (.32, .37), .72)]),
+      fx=[HOP("w:Chrysalis!:1"), *IDEA("w:time."), HOP("w:Chrysalis!:2")], words=[("w:Chrysalis!:1", "CHRYSALIS!", .78, .62, .8, "sun", (.5, .3), .72)]),
     S("paper_gz", BOARD, "Now it is a chrysalis. What comes out? Let's see!", part=2, tag="part 2 recap", pcam=PBOARD,
       props=[b_cyc()], fx=[ON("w:chrysalis.", "#{p}cy-g2", ""), PULSE("w:out?", "#{p}cy-s3", 2, 1.08)],
-      words=[("w:out?", "WHAT NEXT?", .84, .2, .8, "sun", (.5, .3), .75)]),
+      words=[("w:out?", "WHAT NEXT?", .76, .17, .75, "sun", (.5, .3), .75)]),
     # ---------------------------------------------------------------- PART 3: the butterfly
     S("paper_gz", BOARD, "Out comes a butterfly! At first, its wings look wet and wrinkled.", part=3, trans="iris", tag="out comes", pcam=PBOARD,
       props=[b_emerge()], cam2=W(BOARD, .9), fx=[*CRUMPLED("#{p}em-bf"), ON("w:wings", "#{p}em-g0", "a ring around the crumpled wings"), PULSE("w:wet", "#{p}em-d", 1, 1.1)],
-      words=[("w:wrinkled.", "WRINKLED!", .22, .74, .8, "sun", (.5, .78), .75)]),
+      words=[("w:wrinkled.", "WRINKLED!", .22, .74, .8, "sun", (.5, .3), .75)]),
     S("paper_gz", BOARD, "The butterfly pumps its wings full, until they are dry and strong.", part=3, tag="pump", pcam=PBOARD, props=[b_emerge()], cam2=W(BOARD, .88),
       fx=[*CRUMPLED("#{p}em-bf"), *OPEN("w:pumps", "#{p}em-bf"), FADE("w:dry", "#{p}em-d", "the drops dry up")],
-      words=[("w:dry", "DRY!", .22, .74, 1.1, "sun", (.5, .78), .9)]),
+      words=[("w:dry", "DRY!", .22, .74, 1.1, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "Does a new butterfly fly right away? Or does it wait for its wings to dry?", part=3, q=True, tag="question 7", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_emerge(q=True)], fx=[*CRUMPLED("#{p}em-bf"), ("signs", "w:fly", ["FLY NOW", "WAIT"], 1, "wait:2.0")]),
     S("gpark", GCAM("gpark", 1150), "It waits! Its wings can take up to two hours to dry.", part=3, tag="wait answer", pcam=GP("gpark"),
@@ -230,7 +230,7 @@ SHOTS = [
     S("paper_gz", BOARD, "It drinks with a long tube, like a straw! Then, it curls the tube back up.", part=3, tag="straw", pcam=PBOARD, props=[b_sip(0)], cam2=W(BOARD, .88),
       fx=[FADE("w:long", "#{p}sp-coil"), ON("w:long", "#{p}sp-tube", "the tube uncurls into the flower"), ON("w:straw!", "#{p}sp-g0", "a ring around the tube"),
           FADE("w:curls", "#{p}sp-tube"), ON("w:curls", "#{p}sp-coil", "the tube curls up again"), FADE("w:curls", "#{p}sp-g0")],
-      words=[("w:straw!", "LIKE A STRAW!", .8, .25, .75, "sun", (.5, .3), .7)]),
+      words=[("w:straw!", "LIKE A STRAW!", .27, .3, .65, "sun", (.5, .3), .7)]),
     S("paper_gz", QBIG, "How does a butterfly drink? With a long tube, or with a cup?", part=3, q=True, tag="question 8", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_sip(1, q=True)], fx=[PULSE(0.5, "#{p}sp-nec", 2, 1.2), ("signs", "w:tube,", ["TUBE", "CUP"], 0, "wait:2.0")]),
     S("gmeadow", GCAM("gmeadow", 1300), "With a long tube, like a straw! Sip, sip!", part=3, tag="tube answer", pcam=GP("gmeadow"),
@@ -241,13 +241,13 @@ SHOTS = [
       words=[("w:again!", "AGAIN!", .2, .25, 1.0, "sun", (.5, .3), .85)]),
     S("paper_gz", BOARD, "This big change is called metamorphosis. Egg, caterpillar, chrysalis, butterfly!", part=3, tag="metamorphosis", pcam=PBOARD, props=[b_cyc()], cam2=W(BOARD, .9),
       fx=[ON("w:Egg,", "#{p}cy-g0", ""), ON("w:caterpillar,", "#{p}cy-g1", ""), ON("w:chrysalis,", "#{p}cy-g2", ""), ON("w:butterfly!", "#{p}cy-g3", "")],
-      words=[("w:metamorphosis.", "BIG CHANGE!", .84, .2, .8, "sun", (.5, .3), .75)]),
+      words=[("w:metamorphosis.", "BIG CHANGE!", .74, .17, .7, "sun", (.5, .3), .75)]),
     S("paper_gz", QBIG, "What comes after the chrysalis? A butterfly, or an egg?", part=3, q=True, tag="question 9", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_cyc(q=True)], fx=[ON(0.4, "#{p}cy-g2", ""), ("signs", "w:butterfly,", ["BUTTERFLY", "EGG"], 0, "wait:2.0")]),
     S("gtrack", GCAM("gtrack", 1150), "A butterfly! And then, eggs again.", part=3, tag="after answer", pcam=GP("gtrack"),
       fx=[HOP("w:butterfly!"), *IDEA("w:again.")], words=[("w:butterfly!", "YES!", .8, .4, 1.1, "sun", (.5, .34), .9)]),
     S("gbench", (880, 600, 1550), "Say it with me. Metamorphosis! One more time. Metamorphosis!", part=3, q=True, tag="say it 3", pcam=GPL("gbench"),
-      fx=[HOP("w:Metamorphosis!:1"), *IDEA("w:time."), HOP("w:Metamorphosis!:2")], words=[("w:Metamorphosis!:1", "BIG CHANGE!", .78, .62, .8, "sun", (.32, .37), .72)]),
+      fx=[HOP("w:Metamorphosis!:1"), *IDEA("w:time."), HOP("w:Metamorphosis!:2")], words=[("w:Metamorphosis!:1", "BIG CHANGE!", .78, .62, .8, "sun", (.5, .3), .72)]),
     S("paper_gz", BOARD, "That is how a caterpillar becomes a butterfly!", part=3, tag="part 3 recap",
       pcam=PBOARD, props=[b_pair()], fx=[ON("w:That", "#{p}pr-g0", ""), PULSE("w:That", "#{p}pr-arr", 2, 1.1), ON("w:becomes", "#{p}pr-g1", ""), *FLAP("w:becomes", "#{p}pr-bf", 3)],
       words=[("w:That", "THAT'S HOW!", .5, .14, .8, "sun", (.5, .3), .75)]),
@@ -261,12 +261,12 @@ SHOTS = [
     S("paper_gz", QBIG, "What does a caterpillar turn into? A chrysalis, or a cloud?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       trans="iris", props=[b_hang(1, q=True)], fx=[PULSE(0.4, "#{p}hg-chr", 1, 1.04), ("signs", "w:chrysalis,", ["CHRYSALIS", "CLOUD"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "A chrysalis! And inside, it changes.", part=4, tag="quiz 2 answer", pcam=PBOARD, props=[b_hang(1)], cam2=W(BOARD, .9),
-      fx=[ON("w:inside,", "#{p}hg-win", ""), ON("w:changes.", "#{p}hg-sp", "")], words=[("w:chrysalis!", "YES!", .8, .74, 1.1, "sun", (.5, .78), .9)]),
+      fx=[ON("w:inside,", "#{p}hg-win", ""), ON("w:changes.", "#{p}hg-sp", "")], words=[("w:chrysalis!", "YES!", .8, .74, 1.1, "sun", (.5, .3), .9)]),
     S("paper_gz", QBIG, "What does a new butterfly do before it flies? Dry its wings, or take a bath?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       trans="iris", props=[b_emerge(q=True)], fx=[*CRUMPLED("#{p}em-bf"), ("signs", "w:Dry", ["DRY", "BATH"], 0, "wait:2.0")]),
     S("paper_gz", BOARD, "It dries its wings! Then, off it flies.", part=4, tag="quiz 3 answer", pcam=PBOARD, props=[b_emerge()], cam2=W(BOARD, .9),
       fx=[*CRUMPLED("#{p}em-bf"), *OPEN("w:dries", "#{p}em-bf", 1.6), FADE("w:wings!", "#{p}em-d"), *FLAP("w:flies.", "#{p}em-bf", 2)],
-      words=[("w:dries", "YES!", .22, .74, 1.1, "sun", (.5, .78), .9)]),
+      words=[("w:dries", "YES!", .22, .74, 1.1, "sun", (.5, .3), .9)]),
     S("gmeadow", GCAM("gmeadow", 1300), "Egg, caterpillar, chrysalis, butterfly. Thanks for exploring with me!", part=4, tag="goodbye", pcam=GP("gmeadow"),
       fx=[WAVE("w:Thanks", 5), HOP("w:me!")], words=[("w:Thanks", "BYE-BYE!", .72, .22, 1.0, "pill", (.5, .34), .9)]),
     *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],      # the main intro again, as the last four shots (entering on a cut)
@@ -290,7 +290,7 @@ SHORTS = [
     {"id": "gc_ep21_short3", "title": "What Does a New Butterfly Do? Gizmo Explains", "band": ("WHAT DOES A NEW", "BUTTERFLY?"), "thumb_text": "WINGS!", "part": 3,
      "extra_first": [S("paper_gz", BOARD, "What does a new butterfly do? Let's find out!", part=3, q=True, tag="hook: new butterfly", pcam=PBOARD, who="gizmo", pcam2=W(PBOARD, 1.04),
                        cam2=W(BOARD, .9), props=[b_emerge()], fx=[*CRUMPLED("#{p}em-bf"), *OPEN(0.6, "#{p}em-bf", 2.0)],
-                       words=[(0.4, "?", .2, .25, 1.8, "sun", (.25, .3), 1.2)])]},
+                       words=[(0.4, "?", .2, .25, 1.8, "sun", (.8, .3), 1.2)])]},
 ]
 for _sp in SHORTS:
     for _s in _sp["extra_first"]:

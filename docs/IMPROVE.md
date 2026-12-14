@@ -483,3 +483,11 @@ Every review and every views check adds one concrete thing to do better. Before 
 - (gc_ep20) thumbnails r1: the skull (Short 1) and the arm (Short 2) cut at the left edge, the skeleton's feet cut on the main one. FIXED.
 - (gc_ep20) left: in the explainer "Most grown-ups have two hundred and six bones" caption sits over the grown-up's lower legs (240 s); QUIZ TIME! over the lab bench line (293 s, as in earlier builds); the thigh ring is close to (not over) the left edge in Short 3 (43 s).
 - (gc_ep20) OPEN, as in every build: the short level dip where the first intro joins (about 14.4 s in the listen picture). In toon.mix_parts; not fixed.
+
+## 2026-12-13/14 (Gizmo daily run): gc_ep21 "How Does a Caterpillar Become a Butterfly?" (full list in docs/gizmo/runs/gc_ep21.md)
+- (gc_ep21) stills r1 (16:9): question pull-out props too small again; long words at fx .8-.84 cut at the right edge. FIXED. Fourth build in a row: start question props at about 650 world units tall (QBIG + cam2 1.12 shows about 1130 units of height), centred near world y 645, top below about 290 (the answer signs).
+- (gc_ep21) stills r2-r3 (9:16): a word at p y .76-.78 sits on the caption; moved to .3 it sat on a prop's twig at the top. Rule: in 9:16 words stay at .3 and the prop's top starts below about 380 world units; bench words longer than 8 letters at (.5, .3), not (.32, .37).
+- (gc_ep21) explainer render 1: a cue "w:five!:1" fired on the first "five" ("five times") and showed the fifth dot alone. FIXED (":2"). Count every repeated word of a counting line before writing its cues.
+- (gc_ep21) Studio: the time-list "blank" click at (420, 320) on a long video's Visibility page hit "Save or publish" and folded Schedule. Use (500, 175), the Visibility heading; zread must show the date and time before Schedule.
+- (gc_ep21) left: answer signs touching twig ends / leaves in the chrysalis and wings questions; CUP sign touching the feelers in Short 3; a sparkle on the caption in Short 2.
+- (gc_ep21) OPEN, as in every build: the short level dip right before the closing intro (about 343 s). In toon.mix_parts; not fixed.

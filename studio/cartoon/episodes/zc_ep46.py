@@ -146,14 +146,14 @@ def SHOW(at, sel, what="it shows"): return ("to", at, sel, {"opacity": 1, "durat
 def BWING(at, nm, n=200): return ("to", at, "#{p}%sb-wing" % nm, {"scaleY": .2, "svgOrigin": "10 -18", "duration": .05, "yoyo": True, "repeat": n, "ease": "none"}, "the board bird's wings beat fast")
 
 # ------------------------------------------------------------------ props (boards)
-CARD = lambda fn, nm, s=1.0, x=960, y=600, px=960, py=640, ps=.62: prop(nm, fn, x, y, s, p=(px, py, ps))
-WING = lambda s=1.1, nm="wb", **k: CARD(H.wingboard, nm, s, **{"x": 880, **k})
-EIGHT = lambda s=1.0, nm="eb", **k: CARD(A.eightboard, nm, s, **{"y": 700, "py": 760, **k})
-STILL = lambda s=1.0, nm="sb", **k: CARD(A.stillboard, nm, s, **{"x": 900, **k})
-NECTAR = lambda s=1.0, nm="nb", **k: CARD(H.nectarboard, nm, s, **{"x": 900, **k})
-TONGUE = lambda s=1.0, nm="tb", **k: CARD(A.tongueboard, nm, s, **{"x": 930, "ps": .56, **k})
-BACKB = lambda s=1.0, nm="bb", **k: CARD(H.backboard, nm, s, **{"x": 760, **k})
-DIRS = lambda s=.95, nm="db", **k: CARD(A.dirboard, nm, s, **k)
+CARD = lambda fn, nm, s=1.0, x=960, y=600, px=960, py=660, ps=.85: prop(nm, fn, x, y, s, p=(px, py, ps))
+WING = lambda s=1.4, nm="wb", **k: CARD(H.wingboard, nm, s, **{"x": 880, **k})
+EIGHT = lambda s=1.15, nm="eb", **k: CARD(A.eightboard, nm, s, **{"y": 700, "py": 760, **k})
+STILL = lambda s=1.3, nm="sb", **k: CARD(A.stillboard, nm, s, **{"x": 900, **k})
+NECTAR = lambda s=1.25, nm="nb", **k: CARD(H.nectarboard, nm, s, **{"x": 900, "px": 910, **k})
+TONGUE = lambda s=1.1, nm="tb", **k: CARD(A.tongueboard, nm, s, **{"x": 930, "ps": .74, **k})
+BACKB = lambda s=1.25, nm="bb", **k: CARD(H.backboard, nm, s, **{"x": 760, **k})
+DIRS = lambda s=1.15, nm="db", **k: CARD(A.dirboard, nm, s, **k)
 
 # ------------------------------------------------------------------ cameras (16:9: (x, y, width); 9:16: (x, y, height))
 HC = (1130, 640, 820); HCP = (1130, 660, 1000)                       # the hummingbird at the flower, close
@@ -162,7 +162,7 @@ HWD = (960, 640, 1920); HWDP = (880, 600, 1750)                      # wide: Man
 HBK = (1000, 640, 1150); HBKP = (980, 640, 1350)                     # the backward flight
 JW = (980, 640, 1920); JWP = (900, 600, 1750)                        # the jungle: the directions game
 BRD = (960, 560, 1700); BRDP = (960, 600, 1600); BRQ = (960, 600, 2000); BRQP = (960, 560, 1900)
-QS = dict(y=660, py=780, ps=.52)                                     # a board under the question signs
+QS = dict(y=660, py=820, ps=1.0)                                     # a board under the question signs
 
 AT = dict(props=[HB(), HW()])                                         # the bird at the flower, its hum lines hidden
 
@@ -203,7 +203,7 @@ SHOTS = [
           ("face", "w:name!", "mango", "happy"), *DOWN("w:name!")],
       words=[("w:Hum,:1", "HUM, HUM!", .45, .26, .8, "sun", (.5, .3), .75)]),
     S("paper_blue", BRQ, "Hmm. What makes the humming sound? Its wings, or its beak?", part=1, q=True, tag="question 1a: wings or beak", pause=3.2,
-      pcam=BRQP, props=[WING(.95, **QS)], fx=[BWING(0.05, "wb"), ("signs", "w:wings,", ["WINGS", "BEAK"], 0, "wait:2.0")]),
+      pcam=BRQP, props=[WING(1.15, **QS)], fx=[BWING(0.05, "wb"), ("signs", "w:wings,", ["WINGS", "BEAK"], 0, "wait:2.0")]),
     S("paper_blue", BRD, "Its wings! The humming sound comes from its fast wings.", part=1, tag="its wings make the hum",
       pcam=BRDP, props=[WING()], fx=[BWING(0.05, "wb"), PULSE("w:wings!", "#{p}wbb-wing", 1.15, 2)],
       words=[("w:wings!", "WINGS!", .76, .74, .8, "sun", (.5, .3), .75)]),
@@ -215,7 +215,7 @@ SHOTS = [
           PULSE("w:side!", "#{p}eb-eight", 1.06, 1)],
       words=[("w:eight,", "8", .26, .5, 1.4, "sun", (.2, .55), 1.0)]),
     S("paper", BRQ, "Hmm. What shape do its wings make? An eight, or a square?", part=1, q=True, tag="question 1b: eight or square", pause=3.2,
-      pcam=BRQP, props=[EIGHT(.85, **QS)], fx=[BWING(0.05, "eb"), PULSE(0.6, "#{p}eb-eight", 1.05, 2), ("signs", "w:eight,", ["EIGHT", "SQUARE"], 0, "wait:2.0")]),
+      pcam=BRQP, props=[EIGHT(.85, **{**QS, "y": 780, "py": 880, "ps": .9})], fx=[BWING(0.05, "eb"), PULSE(0.6, "#{p}eb-eight", 1.05, 2), ("signs", "w:eight,", ["EIGHT", "SQUARE"], 0, "wait:2.0")]),
     S("zoo_eve", say="An eight! Let's draw a sideways eight in the air, with one finger. Round, and round!", part=1, q=True, tag="copy me: draw an eight", pause=2.8,
       fx=[("hop", "w:eight!:1", "milo"), ("to", "w:draw", "#{p}milo", {"rotation": 7, "svgOrigin": "0 0", "duration": .3, "yoyo": True, "repeat": 7}, "Milo sways round"),
           ("face", "w:Round,", "milo", "happy"), ("hop", "wait:1.2", "milo")],
@@ -258,13 +258,13 @@ SHOTS = [
           SIP("w:Sip,", "nbb", 7)],
       words=[("w:nectar.", "NECTAR!", .76, .3, .8, "sun", (.5, .3), .75)]),
     S("paper", BRQ, "Hmm. What does a hummingbird drink? Nectar, or juice?", part=2, q=True, tag="question 2a: nectar or juice", pause=3.2,
-      pcam=BRQP, props=[NECTAR(.85, **QS)], fx=[BWING(0.05, "nb"), ("signs", "w:Nectar,", ["NECTAR", "JUICE"], 0, "wait:2.0")]),
+      pcam=BRQP, props=[NECTAR(1.05, **QS)], fx=[BWING(0.05, "nb"), ("signs", "w:Nectar,", ["NECTAR", "JUICE"], 0, "wait:2.0")]),
     S("paper_blue", BRD, "Nectar! It drinks with a long tongue. Look! The tip splits in two, like a fork!", part=2, tag="board: a long tongue like a fork",
       pcam=BRDP, props=[TONGUE()],
       fx=[BWING(0.05, "tb"), PULSE("w:tongue.", "#{p}tb-tongue", 1.04, 1), SHOW("w:tip", "#{p}tb-ring", "a ring round the split tip"), PULSE("w:fork!", "#{p}tb-ring", 1.1, 2)],
       words=[("w:long", "LONG!", .5, .26, .9, "sun", (.5, .3), .8), ("w:fork!", "FORK!", .78, .7, .8, "sun", (.72, .74), .7)]),
     S("paper_blue", BRQ, "Hmm. Is a hummingbird's tongue short, or long?", part=2, q=True, tag="question 2b: short or long", pause=3.2,
-      pcam=BRQP, props=[TONGUE(.85, **QS)], fx=[BWING(0.05, "tb"), PULSE(0.6, "#{p}tb-tongue", 1.04, 2), ("signs", "w:short,", ["SHORT", "LONG"], 1, "wait:2.0")]),
+      pcam=BRQP, props=[TONGUE(.95, **{**QS, "ps": .85})], fx=[BWING(0.05, "tb"), PULSE(0.6, "#{p}tb-tongue", 1.04, 2), ("signs", "w:short,", ["SHORT", "LONG"], 1, "wait:2.0")]),
     S("humflowers", HC, "Long! It licks very, very fast. About thirteen times, every second!", part=2, tag="it licks very fast",
       pcam=HCP, cam2=W(HC, .94), pcam2=W(HCP, .96), hide=["mango"], **AT,
       fx=[FLUT(0.02, n=240), HOVER(0.05, n=11, dy=-6), SIP("w:licks", n=40)],
@@ -304,10 +304,10 @@ SHOTS = [
       pcam=BRDP, props=[DIRS()],
       fx=[BWING(0.05, "db"), PULSE("w:up,", "#{p}db-up", 1.15, 1), PULSE("w:down,", "#{p}db-down", 1.15, 1), PULSE("w:forward,", "#{p}db-fwd", 1.15, 1),
           PULSE("w:backward,", "#{p}db-back", 1.15, 1),
-          ("to", "w:upside", "#{p}dbb-bird", {"rotation": 180, "svgOrigin": "0 0", "duration": .5, "yoyo": True, "repeat": 1, "repeatDelay": .6, "ease": "sine.inOut"}, "the bird flips upside down")],
+          ("to", "w:upside", "#{p}dbb-bird", {"rotation": 180, "svgOrigin": "0 0", "duration": .35, "yoyo": True, "repeat": 1, "repeatDelay": .35, "ease": "sine.inOut"}, "the bird flips upside down")],
       words=[("w:upside", "UPSIDE DOWN!", .78, .74, .65, "sun", (.5, .3), .6)]),
     S("paper", BRQ, "Hmm. Can a hummingbird fly straight up? Yes, or no?", part=3, q=True, tag="question 3a: straight up?", pause=3.2,
-      pcam=BRQP, props=[DIRS(.8, **QS)], fx=[BWING(0.05, "db"), PULSE(0.6, "#{p}db-up", 1.12, 2), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
+      pcam=BRQP, props=[DIRS(.95, **{**QS, "ps": .95})], fx=[BWING(0.05, "db"), PULSE(0.6, "#{p}db-up", 1.12, 2), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("zoo_eve", say="Yes! Let's move like a hummingbird. Reach up high! Bend down low! Now take a little step back!", part=3, q=True, tag="copy me: up, down, back", pause=2.8,
       fx=[("hop", "w:Yes!", "milo"), ("to", "w:Reach", "#{p}milo", {"y": "-=40", "duration": .4, "yoyo": True, "repeat": 1}, "Milo reaches up"),
           ("to", "w:Bend", "#{p}milo-body", {"scaleY": .9, "svgOrigin": "0 0", "duration": .3, "yoyo": True, "repeat": 1}, "Milo bends down"),
@@ -346,23 +346,23 @@ SHOTS = [
     S("zoo_eve", (960, 560, 1860), "Very fast wings, a long tongue, and flying backward! Now it is quiz time!", part=4, tag="quiz time", pcam=(960, 560, 1800),
       words=[("w:quiz", "QUIZ TIME!", .5, .3, 1.3, "sun", (.5, .33))], fx=[("hop", "w:wings,", "milo"), ("hop", "w:backward!", "milo"), ("hop", "w:quiz", "milo", 2)]),
     S("paper_blue", BRQ, "How do a hummingbird's wings beat? Slowly, or very fast?", part=4, q=True, tag="quiz 1", pause=3.2, pcam=BRQP,
-      props=[WING(.95, **QS)], fx=[BWING(0.05, "wb"), ("signs", "w:Slowly,", ["SLOWLY", "FAST"], 1, "wait:2.0")]),
+      props=[WING(1.15, **QS)], fx=[BWING(0.05, "wb"), ("signs", "w:Slowly,", ["SLOWLY", "FAST"], 1, "wait:2.0")]),
     S("paper_blue", BRD, "Very fast! Hum, hum, hum!", part=4, tag="quiz 1: very fast", pcam=BRDP, props=[WING()],
       fx=[BWING(0.05, "wb"), PULSE("w:Hum,:1", "#{p}wbw", 1.15, 3, "0% 50%")], words=[("w:fast!", "SO FAST!", .76, .74, .8, "sun", (.5, .3), .7)]),
     S("paper", BRQ, "What does a hummingbird drink from flowers? Nectar, or milk?", part=4, q=True, tag="quiz 2", pause=3.2, pcam=BRQP,
-      props=[NECTAR(.85, **QS)], fx=[BWING(0.05, "nb"), ("signs", "w:Nectar,", ["NECTAR", "MILK"], 0, "wait:2.0")]),
+      props=[NECTAR(1.05, **QS)], fx=[BWING(0.05, "nb"), ("signs", "w:Nectar,", ["NECTAR", "MILK"], 0, "wait:2.0")]),
     S("paper", BRD, "Nectar! It sips with its long tongue.", part=4, tag="quiz 2: nectar", pcam=BRDP, props=[NECTAR()],
       fx=[BWING(0.05, "nb"), SIP("w:sips", "nbb", 9)], words=[("w:Nectar!", "NECTAR!", .76, .3, .8, "sun", (.5, .3), .7)]),
     S("paper_pink", BRQ, "Can a hummingbird fly backward? Yes, or no?", part=4, q=True, tag="quiz 3", pause=3.2, pcam=BRQP,
-      props=[BACKB(.85, **QS)], fx=[BWING(0.05, "bb"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
+      props=[BACKB(1.05, **QS)], fx=[BWING(0.05, "bb"), ("signs", "w:Yes,", ["YES", "NO"], 0, "wait:2.0")]),
     S("paper_pink", BRD, "Yes! It is the only bird that can.", part=4, tag="quiz 3: yes", pcam=BRDP, props=[BACKB()],
       fx=[BWING(0.05, "bb"), ("to", "w:Yes!", "#{p}bb-bird", {"x": 120, "duration": 1.2, "ease": "sine.inOut"}, "the bird flies backward")],
       words=[("w:only", "ONLY ONE!", .76, .72, .75, "sun", (.5, .3), .7)]),
     # ---------------------------------------------------------------- RECAP + GOODBYE + LIKE AND SUBSCRIBE
     S("paper", (960, 600, 1900), "Its wings beat very fast, it hovers and sips nectar, and it can fly backward. Now you know!", part=4, tag="recap",
       pcam=(960, 640, 2600), cam2=(960, 600, 1800),
-      props=[WING(.42, nm="r1", x=360, y=620, px=900, py=400, ps=.4), NECTAR(.36, nm="r2", x=960, y=620, px=960, py=740, ps=.36),
-             BACKB(.4, nm="r3", x=1480, y=640, px=880, py=1080, ps=.4)],
+      props=[WING(.62, nm="r1", x=420, y=620, px=900, py=400, ps=.4), NECTAR(.5, nm="r2", x=960, y=620, px=960, py=740, ps=.36),
+             BACKB(.55, nm="r3", x=1480, y=640, px=880, py=1080, ps=.4)],
       fx=[PULSE("w:wings", "#{p}r1", 1.08, 2), PULSE("w:hovers", "#{p}r2", 1.08, 2), PULSE("w:backward.", "#{p}r3", 1.08, 2)],
       words=[("w:wings", "1", .2, .3, 1.0, "sun", (.18, .2), .9), ("w:hovers", "2", .5, .3, 1.0, "sun", (.18, .5), .9), ("w:backward.", "3", .8, .3, 1.0, "sun", (.18, .78), .9)]),
     S("humflowers", HWD, "Thank you, little hummingbird! See you soon, Mango!", part=4, tag="goodbye friends", pcam=HWDP, cam2=W(HWD, 1.04), **AT,

@@ -27,7 +27,7 @@ def _fan(k0=0.35):
 
 def eightboard(p):
     eight = ("M0 0 C60 -90 200 -90 200 0 C200 90 60 90 0 0 C-60 -90 -200 -90 -200 0 C-200 90 -60 90 0 0Z")
-    return (f'<g id="{p}"><g id="{p}-eight" transform="translate(40 -330)">'
+    return (f'<g id="{p}"><g id="{p}-eight" transform="translate(50 -400) scale(1.45)">'
             f'<path d="{eight}" stroke="{ORANGE}" stroke-width="22" fill="none" stroke-linecap="round" stroke-dasharray="2 34"/>'
             f'<path d="{eight}" stroke="{ORANGE}" stroke-width="10" fill="none" opacity=".55"/>'
             f'<circle id="{p}-dot" cx="200" cy="0" r="22" fill="#ffd23f" stroke="{ORANGE_D}" stroke-width="7"/></g>'

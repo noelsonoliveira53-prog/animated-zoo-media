@@ -1,5 +1,46 @@
 # Weekly review (The Animated Zoo), Mondays
 
+## Week Dec 7 - 13, 2026 (read Mon Dec 14, daily run session_014CFVfWaSqZZg2FzidctEq8)
+
+Source: Studio > Analytics > Advanced mode (Content), "Last 7 days" = Dec 7 - 13, per-video table sorted by watch time (top 50 rows read: views, watch time,
+subscribers, impressions, CTR, average view duration, % viewed); each title matched to its plan entry's format. Not read this week: traffic sources per video,
+retention graphs (drop points), likes. Every judgement is against the channel's own median of the 2D long rows read (CTR 2.7%, 11.0% viewed, AVD 0:40).
+
+Channel, 7 days: 88,515 views, 261.2 h watch time, 482,250 thumbnail impressions, CTR 2.4%, average view duration 0:25, 17.5% viewed, +93 subscribers
+(last week: 110,681 views, 284.7 h, +92).
+
+### Pillars (only 2D pillars get slots; the 3D songs are "what came before")
+
+| Pillar | Videos in the top 50 | Views | Watch h | Seconds watched per view | Median CTR | Median % viewed | Subs |
+|---|---|---|---|---|---|---|---|
+| 2D adventures | 21 | 4,783 | 56.9 | 42.8 | 2.6% | 11.3% | +14 |
+| 2D fact lessons + Guess With Milo | 18 | 3,822 | 47.3 | 44.6 | 2.8% | 10.9% | +7 |
+| 2D lesson Shorts (cartoon_short_90) | 1 | 155 | 1.1 | 25.5 | 0.6% | 171.5% | 0 |
+| Compilations | 0 (none built yet) | - | - | - | - | - | - |
+| 3D songs and song Shorts (public, no slot) | Lion Short 44,407 / 60.5 h; Nest Short 17,433 / 22.7 h; 8 long songs 2,386 / 23.3 h | | | | | | |
+
+Slot decision: NO slot moved. Lessons edge adventures on watch time per view for the first time (44.6 vs 42.8 s, 4%; last week adventures led 39.9 vs 34.5 s)
+and on CTR (2.8% vs 2.6%), but adventures brought twice the subscribers (+14 vs +7) and one week's 2-second lead is not a trend. If lessons lead again
+next Monday, move the 3:30 PM adventure slot to a lesson.
+
+### Top 3 (2D long videos by watch time)
+
+1. "Who Has a Long Swirly Tooth in the Sea?" (za_ep42, narwhal): 416 views, 7.2 h, CTR 3.7%, AVD 1:00 (16.8%), +2 subs.
+2. "How Do Baby Sea Turtles Find the Sea?" (zc_ep29): 208 views, 5.4 h, CTR 2.7%, AVD 1:23 (22.1%, the best hold of any 2D long video this week).
+3. "Can Tula Show Milo the Rainbow Reef?" (za_ep24): 415 views, 5.3 h, CTR 2.1%, AVD 0:40 (11.7%), 15,102 impressions (the most of any 2D video).
+What they share: all three are OCEAN episodes, and the next two by hold are ocean too ("Who Can Change Colour Under the Sea?" AVD 0:57, "Whose Tail Is This?"
+1:10). The two best holds name one strange, visible animal feature (a swirly tooth) or one baby's journey (hatchlings to the sea) in the title.
+
+### Bottom 3 (2D long videos in the top 50, by % viewed)
+
+1. "Can Clover Find the Hen's Eggs?" (za_ep30): 255 views, CTR 2.6% (median), AVD 0:21, 5.7%.
+2. "What Do Sea Turtles Eat?" (zc_ep19): 243 views, CTR 2.8% (median), AVD 0:24, 6.6%.
+3. "Can Mango Build a Bed in the Trees?" (za_ep22): 255 views, CTR 2.1%, AVD 0:25, 7.3% (last week's top video by watch time: its AVD fell from 0:50 to 0:25).
+za_ep30 and zc_ep19 are clicked at the median and lost in the first half-minute: no packaging change; the fix goes to the next builds (docs/IMPROVE.md
+2026-12-14 "views"). Packaging change applied this week instead to the weakest CTR with real reach: "Can Poppy Slide Down the Snowy Hill?" (za_ep10, CTR 1.2%
+on 11,895 impressions, 7.7% viewed) retitled in Studio to "Is Poppy Too Shy to Slide Down the Snowy Hill?" (the story's real conflict; thumbnail WHEE! shares
+no word with it). Last week's retitle "Can a Monkey Hang by Its Tail?" (zc_ep04) read CTR 0.9% on 2,647 impressions this week (1.6% before): it did not help.
+
 ## Week Nov 30 - Dec 6, 2026 (read Mon Dec 7, daily run session_014CFVfVKwB3SqvtuUbTJtTt)
 
 Source: Studio > Analytics > Advanced mode (Content), "Last 7 days" = Nov 30 - Dec 6, per-video table sorted by watch time (top 50 rows read: views, watch time,

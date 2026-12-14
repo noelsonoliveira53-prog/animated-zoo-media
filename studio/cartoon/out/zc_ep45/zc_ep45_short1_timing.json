@@ -1,0 +1,1783 @@
+{
+ "id": "zc_ep45_short1",
+ "total": 91.25808333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.3,
+  "shots": 16,
+  "visual_changes": 92,
+  "mean_gap": 0.99,
+  "longest_gap": 3.61,
+  "longest_gap_at": 69.8,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "sandtrail",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 24.7,
+  "first_words_at": 0.42,
+  "shot_mean": 5.7,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "174/174",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 28.1,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: spot the stripes?"
+  ],
+  [
+   0.75,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   1.55,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.75,
+   "new place",
+   "the sunny savanna secret 1: its own stripes"
+  ],
+  [
+   4.68,
+   "action",
+   "za flicks an ear"
+  ],
+  [
+   7.57,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   8.27,
+   "word",
+   "ITS OWN!"
+  ],
+  [
+   9.38,
+   "new shot",
+   "the sunny savanna question 1-: yes or no"
+  ],
+  [
+   9.78,
+   "action",
+   "za flicks an ear"
+  ],
+  [
+   12.43,
+   "sign",
+   "YES"
+  ],
+  [
+   12.78,
+   "sign",
+   "NO"
+  ],
+  [
+   13.99,
+   "thinking dot",
+   "1"
+  ],
+  [
+   14.67,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.34,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.83,
+   "answer",
+   "NO"
+  ],
+  [
+   17.19,
+   "new shot",
+   "the sunny savanna no two the same"
+  ],
+  [
+   17.97,
+   "word",
+   "NOT THE SAME!"
+  ],
+  [
+   20.84,
+   "action",
+   "za flicks an ear"
+  ],
+  [
+   21.7,
+   "action",
+   "zb flicks an ear"
+  ],
+  [
+   21.7,
+   "action",
+   "zb swishes its tail"
+  ],
+  [
+   22.5,
+   "new place",
+   "the picture board board: spot the difference"
+  ],
+  [
+   23.43,
+   "word",
+   "SPOT IT!"
+  ],
+  [
+   25.39,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.75,
+   "new shot",
+   "the picture board question 1a: same or different"
+  ],
+  [
+   29.35,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.15,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.52,
+   "sign",
+   "SAME"
+  ],
+  [
+   30.87,
+   "sign",
+   "DIFFERENT"
+  ],
+  [
+   32.29,
+   "thinking dot",
+   "1"
+  ],
+  [
+   32.96,
+   "thinking dot",
+   "2"
+  ],
+  [
+   33.64,
+   "thinking dot",
+   "3"
+  ],
+  [
+   34.12,
+   "answer",
+   "DIFFERENT"
+  ],
+  [
+   35.31,
+   "new shot",
+   "the picture board the split stripe"
+  ],
+  [
+   37.28,
+   "action",
+   "a ring round the split stripe"
+  ],
+  [
+   37.94,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   37.94,
+   "word",
+   "SPLIT!"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the picture board the thick stripe"
+  ],
+  [
+   40.88,
+   "action",
+   "a ring round the thick stripe"
+  ],
+  [
+   41.38,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   41.38,
+   "word",
+   "THICK!"
+  ],
+  [
+   42.5,
+   "new place",
+   "the sandy path more zebras: all different"
+  ],
+  [
+   44.49,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   45.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   46.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   47.58,
+   "word",
+   "ALL DIFFERENT!"
+  ],
+  [
+   47.8,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   47.8,
+   "action",
+   "zb swishes its tail"
+  ],
+  [
+   48.75,
+   "new place",
+   "the picture board (blue) board: like fingerprints"
+  ],
+  [
+   48.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   50.35,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   50.35,
+   "action",
+   "a ring round the fingertip"
+  ],
+  [
+   51.66,
+   "action",
+   "a ring round the stripes"
+  ],
+  [
+   53.44,
+   "new place",
+   "the zoo gate look at your fingertip"
+  ],
+  [
+   53.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.98,
+   "word",
+   "YOUR FINGER!"
+  ],
+  [
+   55.53,
+   "action",
+   "Milo peers closely"
+  ],
+  [
+   57.54,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   59.48,
+   "action",
+   "milo hops"
+  ],
+  [
+   61.25,
+   "new place",
+   "the picture board (blue) question 1b: nobody or everybody"
+  ],
+  [
+   61.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.14,
+   "sign",
+   "NOBODY"
+  ],
+  [
+   64.49,
+   "sign",
+   "EVERYBODY"
+  ],
+  [
+   66.54,
+   "thinking dot",
+   "1"
+  ],
+  [
+   67.21,
+   "thinking dot",
+   "2"
+  ],
+  [
+   67.88,
+   "thinking dot",
+   "3"
+  ],
+  [
+   68.37,
+   "answer",
+   "NOBODY"
+  ],
+  [
+   69.69,
+   "new place",
+   "the sunny savanna nobody: only this zebra"
+  ],
+  [
+   69.79,
+   "action",
+   "za flicks an ear"
+  ],
+  [
+   73.4,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   73.4,
+   "word",
+   "ONLY ME!"
+  ],
+  [
+   75.0,
+   "new shot",
+   "the sunny savanna say it: its own stripes"
+  ],
+  [
+   75.13,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   75.13,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   76.47,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   78.27,
+   "action",
+   "zb swishes its tail"
+  ],
+  [
+   78.45,
+   "action",
+   "Tumble lifts his trunk"
+  ],
+  [
+   79.38,
+   "new shot",
+   "the sunny savanna question 1c"
+  ],
+  [
+   79.78,
+   "action",
+   "za flicks an ear"
+  ],
+  [
+   82.91,
+   "sign",
+   "STRIPES"
+  ],
+  [
+   83.26,
+   "sign",
+   "HAT"
+  ],
+  [
+   84.77,
+   "thinking dot",
+   "1"
+  ],
+  [
+   85.44,
+   "thinking dot",
+   "2"
+  ],
+  [
+   86.11,
+   "thinking dot",
+   "3"
+  ],
+  [
+   86.6,
+   "answer",
+   "STRIPES"
+  ],
+  [
+   87.81,
+   "new shot",
+   "the sunny savanna great job 1"
+  ],
+  [
+   89.08,
+   "action",
+   "Tumble lifts his trunk"
+  ],
+  [
+   89.08,
+   "action",
+   "tumble hops"
+  ],
+  [
+   89.08,
+   "word",
+   "GREAT!"
+  ],
+  [
+   89.38,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   89.8,
+   "action",
+   "zb swishes its tail"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper",
+   "say": "Can you spot the different stripes? Look closely!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.0612083333333335,
+   "words": [
+    [
+     "Can",
+     0.03,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.33
+    ],
+    [
+     "spot",
+     0.33,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.81
+    ],
+    [
+     "different",
+     0.81,
+     1.13
+    ],
+    [
+     "stripes?",
+     1.13,
+     1.76
+    ],
+    [
+     "Look",
+     2.08,
+     2.32
+    ],
+    [
+     "closely!",
+     2.32,
+     3.06
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: spot the stripes?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the first secret. Every zebra has its very own stripes!",
+   "t0": 3.75,
+   "t1": 9.375,
+   "v0": 4.021208333333333,
+   "dur": 4.932666666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.38
+    ],
+    [
+     "is",
+     0.38,
+     0.57
+    ],
+    [
+     "the",
+     0.57,
+     0.66
+    ],
+    [
+     "first",
+     0.66,
+     1.1
+    ],
+    [
+     "secret.",
+     1.1,
+     1.72
+    ],
+    [
+     "Every",
+     2.19,
+     2.57
+    ],
+    [
+     "zebra",
+     2.57,
+     3.08
+    ],
+    [
+     "has",
+     3.08,
+     3.38
+    ],
+    [
+     "its",
+     3.38,
+     3.55
+    ],
+    [
+     "very",
+     3.55,
+     4.04
+    ],
+    [
+     "own",
+     4.04,
+     4.25
+    ],
+    [
+     "stripes!",
+     4.25,
+     4.93
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1: its own stripes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Do all zebras have the same stripes? Yes, or no?",
+   "t0": 9.375,
+   "t1": 17.1875,
+   "v0": 9.493875,
+   "dur": 4.011166666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Do",
+     0.45,
+     0.65
+    ],
+    [
+     "all",
+     0.65,
+     0.81
+    ],
+    [
+     "zebras",
+     0.81,
+     1.34
+    ],
+    [
+     "have",
+     1.34,
+     1.53
+    ],
+    [
+     "the",
+     1.53,
+     1.6
+    ],
+    [
+     "same",
+     1.6,
+     1.89
+    ],
+    [
+     "stripes?",
+     1.89,
+     2.54
+    ],
+    [
+     "Yes,",
+     2.94,
+     3.42
+    ],
+    [
+     "or",
+     3.42,
+     3.6
+    ],
+    [
+     "no?",
+     3.6,
+     4.01
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1-: yes or no",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "No! No two zebras have the same stripes. Look at this one, and that one!",
+   "t0": 17.1875,
+   "t1": 22.5,
+   "v0": 17.24504166666667,
+   "dur": 5.062458333333334,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.46
+    ],
+    [
+     "No",
+     0.46,
+     0.72
+    ],
+    [
+     "two",
+     0.72,
+     0.98
+    ],
+    [
+     "zebras",
+     0.98,
+     1.54
+    ],
+    [
+     "have",
+     1.54,
+     1.75
+    ],
+    [
+     "the",
+     1.75,
+     1.84
+    ],
+    [
+     "same",
+     1.84,
+     2.17
+    ],
+    [
+     "stripes.",
+     2.17,
+     2.84
+    ],
+    [
+     "Look",
+     3.31,
+     3.5
+    ],
+    [
+     "at",
+     3.5,
+     3.59
+    ],
+    [
+     "this",
+     3.59,
+     3.84
+    ],
+    [
+     "one,",
+     3.84,
+     4.18
+    ],
+    [
+     "and",
+     4.18,
+     4.45
+    ],
+    [
+     "that",
+     4.45,
+     4.69
+    ],
+    [
+     "one!",
+     4.69,
+     5.06
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "no two the same",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Let's play spot the difference! Look at this zebra's stripes, and that zebra's stripes.",
+   "t0": 22.5,
+   "t1": 28.75,
+   "v0": 22.847500000000007,
+   "dur": 5.66025,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.33
+    ],
+    [
+     "play",
+     0.33,
+     0.58
+    ],
+    [
+     "spot",
+     0.58,
+     0.96
+    ],
+    [
+     "the",
+     0.96,
+     1.04
+    ],
+    [
+     "difference!",
+     1.04,
+     1.74
+    ],
+    [
+     "Look",
+     2.25,
+     2.46
+    ],
+    [
+     "at",
+     2.46,
+     2.54
+    ],
+    [
+     "this",
+     2.54,
+     2.77
+    ],
+    [
+     "zebra's",
+     2.77,
+     3.22
+    ],
+    [
+     "stripes,",
+     3.22,
+     3.93
+    ],
+    [
+     "and",
+     3.93,
+     4.2
+    ],
+    [
+     "that",
+     4.2,
+     4.42
+    ],
+    [
+     "zebra's",
+     4.42,
+     4.95
+    ],
+    [
+     "stripes.",
+     4.95,
+     5.66
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "board: spot the difference",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Are these stripes the same, or different?",
+   "t0": 28.75,
+   "t1": 35.3125,
+   "v0": 29.04775000000001,
+   "dur": 2.7565,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.44
+    ],
+    [
+     "Are",
+     0.63,
+     0.72
+    ],
+    [
+     "these",
+     0.72,
+     0.94
+    ],
+    [
+     "stripes",
+     0.94,
+     1.38
+    ],
+    [
+     "the",
+     1.38,
+     1.47
+    ],
+    [
+     "same,",
+     1.47,
+     1.98
+    ],
+    [
+     "or",
+     1.98,
+     2.13
+    ],
+    [
+     "different?",
+     2.13,
+     2.756
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a: same or different",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Different! This zebra has a stripe that splits in two.",
+   "t0": 35.3125,
+   "t1": 39.375,
+   "v0": 35.54425000000001,
+   "dur": 3.469875,
+   "words": [
+    [
+     "Different!",
+     0.02,
+     0.68
+    ],
+    [
+     "This",
+     0.83,
+     1.12
+    ],
+    [
+     "zebra",
+     1.12,
+     1.51
+    ],
+    [
+     "has",
+     1.51,
+     1.71
+    ],
+    [
+     "a",
+     1.71,
+     1.74
+    ],
+    [
+     "stripe",
+     1.74,
+     2.25
+    ],
+    [
+     "that",
+     2.25,
+     2.4
+    ],
+    [
+     "splits",
+     2.4,
+     2.83
+    ],
+    [
+     "in",
+     2.83,
+     3.01
+    ],
+    [
+     "two.",
+     3.01,
+     3.47
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the split stripe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "And this zebra has one big, thick stripe!",
+   "t0": 39.375,
+   "t1": 42.5,
+   "v0": 39.55412500000001,
+   "dur": 2.651708333333333,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.15
+    ],
+    [
+     "this",
+     0.15,
+     0.36
+    ],
+    [
+     "zebra",
+     0.36,
+     0.73
+    ],
+    [
+     "has",
+     0.73,
+     0.99
+    ],
+    [
+     "one",
+     0.99,
+     1.33
+    ],
+    [
+     "big,",
+     1.33,
+     1.83
+    ],
+    [
+     "thick",
+     1.83,
+     2.09
+    ],
+    [
+     "stripe!",
+     2.09,
+     2.65
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the thick stripe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandtrail",
+   "say": "Look at more zebras! Thick stripes, wavy stripes, a split stripe. All different!",
+   "t0": 42.5,
+   "t1": 48.75,
+   "v0": 42.745833333333344,
+   "dur": 5.6727083333333335,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.22
+    ],
+    [
+     "at",
+     0.22,
+     0.29
+    ],
+    [
+     "more",
+     0.29,
+     0.52
+    ],
+    [
+     "zebras!",
+     0.52,
+     1.31
+    ],
+    [
+     "Thick",
+     1.74,
+     1.98
+    ],
+    [
+     "stripes,",
+     1.98,
+     2.56
+    ],
+    [
+     "wavy",
+     2.56,
+     3.01
+    ],
+    [
+     "stripes,",
+     3.01,
+     3.58
+    ],
+    [
+     "a",
+     3.58,
+     3.66
+    ],
+    [
+     "split",
+     3.66,
+     4.05
+    ],
+    [
+     "stripe.",
+     4.05,
+     4.59
+    ],
+    [
+     "All",
+     4.83,
+     5.05
+    ],
+    [
+     "different!",
+     5.05,
+     5.67
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "more zebras: all different",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Zebra stripes are like fingerprints. No two are the same!",
+   "t0": 48.75,
+   "t1": 53.4375,
+   "v0": 48.958541666666676,
+   "dur": 4.038458333333334,
+   "words": [
+    [
+     "Zebra",
+     0.03,
+     0.41
+    ],
+    [
+     "stripes",
+     0.41,
+     1.01
+    ],
+    [
+     "are",
+     1.01,
+     1.12
+    ],
+    [
+     "like",
+     1.12,
+     1.39
+    ],
+    [
+     "fingerprints.",
+     1.39,
+     2.28
+    ],
+    [
+     "No",
+     2.7,
+     3.0
+    ],
+    [
+     "two",
+     3.0,
+     3.27
+    ],
+    [
+     "are",
+     3.27,
+     3.37
+    ],
+    [
+     "the",
+     3.37,
+     3.46
+    ],
+    [
+     "same!",
+     3.46,
+     4.038
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: like fingerprints",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Look at your fingertip! Can you see tiny lines? They are all your own!",
+   "t0": 53.4375,
+   "t1": 61.25,
+   "v0": 53.537000000000006,
+   "dur": 4.421875,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.28
+    ],
+    [
+     "at",
+     0.28,
+     0.34
+    ],
+    [
+     "your",
+     0.34,
+     0.44
+    ],
+    [
+     "fingertip!",
+     0.44,
+     1.18
+    ],
+    [
+     "Can",
+     1.5,
+     1.65
+    ],
+    [
+     "you",
+     1.65,
+     1.75
+    ],
+    [
+     "see",
+     1.75,
+     1.99
+    ],
+    [
+     "tiny",
+     1.99,
+     2.48
+    ],
+    [
+     "lines?",
+     2.48,
+     3.13
+    ],
+    [
+     "They",
+     3.32,
+     3.47
+    ],
+    [
+     "are",
+     3.47,
+     3.61
+    ],
+    [
+     "all",
+     3.61,
+     3.8
+    ],
+    [
+     "your",
+     3.8,
+     4.0
+    ],
+    [
+     "own!",
+     4.0,
+     4.42
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "look at your fingertip",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. Who has stripes just like this zebra? Nobody, or everybody?",
+   "t0": 61.25,
+   "t1": 69.6875,
+   "v0": 61.298875,
+   "dur": 4.7519583333333335,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.39
+    ],
+    [
+     "Who",
+     0.39,
+     0.58
+    ],
+    [
+     "has",
+     0.58,
+     0.69
+    ],
+    [
+     "stripes",
+     0.69,
+     1.2
+    ],
+    [
+     "just",
+     1.2,
+     1.41
+    ],
+    [
+     "like",
+     1.41,
+     1.59
+    ],
+    [
+     "this",
+     1.59,
+     1.83
+    ],
+    [
+     "zebra?",
+     1.83,
+     2.35
+    ],
+    [
+     "Nobody,",
+     2.84,
+     3.71
+    ],
+    [
+     "or",
+     3.71,
+     3.92
+    ],
+    [
+     "everybody?",
+     3.92,
+     4.75
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b: nobody or everybody",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Nobody! These stripes belong to this zebra, and only this zebra.",
+   "t0": 69.6875,
+   "t1": 75.0,
+   "v0": 69.79083333333334,
+   "dur": 4.797416666666667,
+   "words": [
+    [
+     "Nobody!",
+     0.0,
+     0.83
+    ],
+    [
+     "These",
+     1.15,
+     1.35
+    ],
+    [
+     "stripes",
+     1.35,
+     1.82
+    ],
+    [
+     "belong",
+     1.82,
+     2.26
+    ],
+    [
+     "to",
+     2.26,
+     2.37
+    ],
+    [
+     "this",
+     2.37,
+     2.62
+    ],
+    [
+     "zebra,",
+     2.62,
+     3.14
+    ],
+    [
+     "and",
+     3.37,
+     3.61
+    ],
+    [
+     "only",
+     3.61,
+     3.96
+    ],
+    [
+     "this",
+     3.96,
+     4.24
+    ],
+    [
+     "zebra.",
+     4.24,
+     4.797
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "nobody: only this zebra",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Say it with me. Every zebra has its very own stripes!",
+   "t0": 75.0,
+   "t1": 79.375,
+   "v0": 75.12825000000001,
+   "dur": 4.034458333333333,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.4
+    ],
+    [
+     "with",
+     0.4,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.93
+    ],
+    [
+     "Every",
+     1.34,
+     1.72
+    ],
+    [
+     "zebra",
+     1.72,
+     2.21
+    ],
+    [
+     "has",
+     2.21,
+     2.5
+    ],
+    [
+     "its",
+     2.5,
+     2.68
+    ],
+    [
+     "very",
+     2.68,
+     3.14
+    ],
+    [
+     "own",
+     3.14,
+     3.32
+    ],
+    [
+     "stripes!",
+     3.32,
+     4.03
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: its own stripes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Quick check! What is every zebra's very own? Its stripes, or a hat?",
+   "t0": 79.375,
+   "t1": 87.8125,
+   "v0": 79.70270833333335,
+   "dur": 4.57575,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.71
+    ],
+    [
+     "What",
+     0.71,
+     0.86
+    ],
+    [
+     "is",
+     0.86,
+     0.98
+    ],
+    [
+     "every",
+     0.98,
+     1.36
+    ],
+    [
+     "zebra's",
+     1.36,
+     1.87
+    ],
+    [
+     "very",
+     1.87,
+     2.19
+    ],
+    [
+     "own?",
+     2.19,
+     2.59
+    ],
+    [
+     "Its",
+     3.0,
+     3.21
+    ],
+    [
+     "stripes,",
+     3.21,
+     3.86
+    ],
+    [
+     "or",
+     3.86,
+     4.04
+    ],
+    [
+     "a",
+     4.04,
+     4.07
+    ],
+    [
+     "hat?",
+     4.07,
+     4.576
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Its stripes! Great job, friends!",
+   "t0": 87.8125,
+   "t1": 90.85808333333335,
+   "v0": 88.01845833333336,
+   "dur": 2.419625,
+   "words": [
+    [
+     "Its",
+     0.01,
+     0.24
+    ],
+    [
+     "stripes!",
+     0.24,
+     0.91
+    ],
+    [
+     "Great",
+     1.06,
+     1.36
+    ],
+    [
+     "job,",
+     1.36,
+     1.78
+    ],
+    [
+     "friends!",
+     1.78,
+     2.42
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

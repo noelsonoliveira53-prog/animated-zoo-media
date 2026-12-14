@@ -191,7 +191,7 @@ SHOTS = [
       pcam=V("savanna", "za", "head", 750, 0, 80), cam2=W(ZAQ, 1.08), pcam2=W(ZAQP, 1.05), hide=["tumble", "zb"],
       fx=[EAR(0.4, "za"), ("signs", "w:Yes,", ["YES", "NO"], 1, "wait:2.0")]),
     S("savanna", (995, 690, 1100), "No! No two zebras have the same stripes. Look at this one, and that one!", part=1, tag="no two the same",
-      pcam=(800, 640, 800), cam2=(995, 690, 1200), pcam2=(995, 700, 1350), hide=["tumble"],
+      pcam=(995, 650, 800), cam2=(995, 690, 1200), pcam2=(995, 700, 1350), hide=["tumble"],
       fx=[EAR("w:this", "za"), EAR("w:that", "zb"), ZT("w:that", "zb", 2)],
       words=[("w:two", "NOT THE SAME!", .5, .24, .7, "sun", (.5, .3), .7)]),
     S("paper", BRD, "Let's play spot the difference! Look at this zebra's stripes, and that zebra's stripes.", part=1, q=True, tag="board: spot the difference",
@@ -396,10 +396,12 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep45": {"place": "savanna", "cam": (995, 640, 1100), "actors": [], "props": [(A.twins_thumb, 995, 930, .55)],
-                "words": [("TWINS?", 960, 250, 150, "sun", -4)]},
-    "zc_ep45_short1": {"place": "paper", "cam": (960, 560, 1600), "actors": [], "props": [(A.stripecard, 960, 560, 1.0)], "words": [("FIND IT!", 540, 1640, 150, "sun")]},
-    "zc_ep45_short2": {"place": "acacia", "cam": (1050, 700, 1000), "actors": [("foal", 960, 930, .5, False, ""), ("zebA", 1280, 930, .55, True, "")], "props": [],
+    "zc_ep45": {"place": "savanna", "cam": (995, 560, 1100), "actors": [], "props": [(A.twins_thumb, 995, 700, .62)],
+                "words": [("TWINS?", 960, 200, 150, "sun", -4)]},
+    "zc_ep45_short1": {"place": "savanna", "cam": (995, 720, 1400), "actors": [("zebA", 790, 930, .5, False, ""), ("zebB", 1200, 930, .5, True, "")], "props": [],
+                       "words": [("FIND IT!", 540, 1640, 150, "sun")]},
+    "zc_ep45_short2": {"place": "acacia", "cam": (1080, 720, 1300), "actors": [("foal", 860, 930, .45, False, ""), ("zebA", 1290, 930, .5, True, "")], "props": [],
                        "words": [("SNIFF!", 540, 1640, 170, "sun")]},
-    "zc_ep45_short3": {"place": "paper_blue", "cam": (960, 560, 1600), "actors": [], "props": [(A.herdcard, 960, 560, 1.0)], "words": [("HERD!", 540, 1640, 170, "sun")]},
+    "zc_ep45_short3": {"place": "waterhole", "cam": (1090, 720, 1450), "actors": [("zebA", 850, 925, .5, False, ""), ("foal", 1060, 925, .3, False, ""), ("zebB", 1330, 925, .5, True, "")],
+                       "props": [], "words": [("HERD!", 540, 1640, 170, "sun")]},
 }

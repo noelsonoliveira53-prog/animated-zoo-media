@@ -1,0 +1,1786 @@
+{
+ "id": "gc_ep21_short2",
+ "total": 92.63550000000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 92.6,
+  "shots": 16,
+  "visual_changes": 83,
+  "mean_gap": 1.12,
+  "longest_gap": 4.27,
+  "longest_gap_at": 32.3,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "glab",
+   "gmeadow",
+   "gtrack",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 8,
+  "longest_without_question": 17.8,
+  "first_words_at": 0.42,
+  "shot_mean": 5.79,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "183/183",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 23.8,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: chrysalis"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   0.8,
+   "action",
+   "a part lights up"
+  ],
+  [
+   3.12,
+   "new shot",
+   "the picture board (blueprint) tight"
+  ],
+  [
+   4.91,
+   "action",
+   "a ring around the old skin"
+  ],
+  [
+   5.88,
+   "action",
+   "it wriggles"
+  ],
+  [
+   5.88,
+   "word",
+   "TOO TIGHT!"
+  ],
+  [
+   7.17,
+   "action",
+   "the caterpillar wriggles forward"
+  ],
+  [
+   7.17,
+   "action",
+   "the old skin is left behind"
+  ],
+  [
+   9.38,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   9.88,
+   "action",
+   "it wriggles"
+  ],
+  [
+   11.86,
+   "sign",
+   "SKIN"
+  ],
+  [
+   12.21,
+   "sign",
+   "COAT"
+  ],
+  [
+   14.92,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.59,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.27,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.75,
+   "answer",
+   "SKIN"
+  ],
+  [
+   18.12,
+   "new place",
+   "the sunny park after the rain skin answer"
+  ],
+  [
+   18.3,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   18.3,
+   "word",
+   "SHED!"
+  ],
+  [
+   20.63,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   21.56,
+   "new place",
+   "the picture board (blueprint) count five"
+  ],
+  [
+   23.67,
+   "word",
+   "5 TIMES!"
+  ],
+  [
+   25.47,
+   "action",
+   "it wriggles"
+  ],
+  [
+   26.45,
+   "action",
+   "one"
+  ],
+  [
+   26.74,
+   "action",
+   "two"
+  ],
+  [
+   27.02,
+   "action",
+   "three"
+  ],
+  [
+   27.38,
+   "action",
+   "four"
+  ],
+  [
+   27.85,
+   "action",
+   "five"
+  ],
+  [
+   28.75,
+   "new place",
+   "Gizmo's lab wriggle copy"
+  ],
+  [
+   29.36,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   32.29,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   32.29,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   32.29,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   36.56,
+   "new place",
+   "the picture board (blueprint) hang"
+  ],
+  [
+   38.82,
+   "action",
+   "a ring around the hanging caterpillar"
+  ],
+  [
+   39.39,
+   "action",
+   "it wriggles"
+  ],
+  [
+   39.39,
+   "word",
+   "UPSIDE DOWN!"
+  ],
+  [
+   41.56,
+   "new shot",
+   "the picture board (blueprint) chrysalis"
+  ],
+  [
+   41.92,
+   "action",
+   "it wriggles"
+  ],
+  [
+   43.07,
+   "action",
+   "the caterpillar's skin comes off"
+  ],
+  [
+   43.07,
+   "action",
+   "the green chrysalis"
+  ],
+  [
+   45.3,
+   "word",
+   "CHRYSALIS!"
+  ],
+  [
+   46.56,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   47.06,
+   "action",
+   "a part lights up"
+  ],
+  [
+   48.15,
+   "sign",
+   "CHRYSALIS"
+  ],
+  [
+   48.5,
+   "sign",
+   "NEST"
+  ],
+  [
+   50.15,
+   "thinking dot",
+   "1"
+  ],
+  [
+   50.82,
+   "thinking dot",
+   "2"
+  ],
+  [
+   51.49,
+   "thinking dot",
+   "3"
+  ],
+  [
+   51.98,
+   "answer",
+   "CHRYSALIS"
+  ],
+  [
+   53.12,
+   "new place",
+   "the flower meadow chrysalis answer"
+  ],
+  [
+   53.47,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   54.69,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   54.69,
+   "word",
+   "STILL!"
+  ],
+  [
+   57.81,
+   "new place",
+   "the picture board (blueprint) inside"
+  ],
+  [
+   57.94,
+   "action",
+   "a window shows the inside"
+  ],
+  [
+   57.94,
+   "word",
+   "INSIDE!"
+  ],
+  [
+   59.31,
+   "action",
+   "sparkles"
+  ],
+  [
+   62.72,
+   "action",
+   "a part lights up"
+  ],
+  [
+   64.06,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   66.72,
+   "sign",
+   "BUTTERFLY"
+  ],
+  [
+   67.07,
+   "sign",
+   "FLOWER"
+  ],
+  [
+   69.13,
+   "thinking dot",
+   "1"
+  ],
+  [
+   69.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   70.48,
+   "thinking dot",
+   "3"
+  ],
+  [
+   70.96,
+   "answer",
+   "BUTTERFLY"
+  ],
+  [
+   72.19,
+   "new place",
+   "the bike path in the park butterfly answer"
+  ],
+  [
+   72.44,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   73.81,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   73.81,
+   "word",
+   "WINGS!"
+  ],
+  [
+   76.25,
+   "new place",
+   "Gizmo's work bench still copy"
+  ],
+  [
+   77.95,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   79.58,
+   "word",
+   "SO STILL!"
+  ],
+  [
+   81.19,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   84.38,
+   "new shot",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   85.42,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   85.42,
+   "word",
+   "CHRYSALIS!"
+  ],
+  [
+   86.7,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   87.25,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   88.44,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   90.81,
+   "action",
+   "a part lights up"
+  ],
+  [
+   90.81,
+   "word",
+   "WHAT NEXT?"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "What is a chrysalis? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.45825,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.25
+    ],
+    [
+     "is",
+     0.25,
+     0.38
+    ],
+    [
+     "a",
+     0.38,
+     0.46
+    ],
+    [
+     "chrysalis?",
+     0.46,
+     1.21
+    ],
+    [
+     "Let's",
+     1.43,
+     1.69
+    ],
+    [
+     "find",
+     1.69,
+     2.05
+    ],
+    [
+     "out!",
+     2.05,
+     2.458
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: chrysalis",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "It grows so much, its skin gets too tight! So it wriggles out of its old skin!",
+   "t0": 3.125,
+   "t1": 9.375,
+   "v0": 3.41825,
+   "dur": 5.532125,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.1
+    ],
+    [
+     "grows",
+     0.1,
+     0.41
+    ],
+    [
+     "so",
+     0.41,
+     0.71
+    ],
+    [
+     "much,",
+     0.71,
+     1.15
+    ],
+    [
+     "its",
+     1.15,
+     1.49
+    ],
+    [
+     "skin",
+     1.49,
+     1.94
+    ],
+    [
+     "gets",
+     1.94,
+     2.22
+    ],
+    [
+     "too",
+     2.22,
+     2.46
+    ],
+    [
+     "tight!",
+     2.46,
+     2.99
+    ],
+    [
+     "So",
+     3.47,
+     3.69
+    ],
+    [
+     "it",
+     3.69,
+     3.75
+    ],
+    [
+     "wriggles",
+     3.75,
+     4.22
+    ],
+    [
+     "out",
+     4.22,
+     4.41
+    ],
+    [
+     "of",
+     4.41,
+     4.52
+    ],
+    [
+     "its",
+     4.52,
+     4.65
+    ],
+    [
+     "old",
+     4.65,
+     5.01
+    ],
+    [
+     "skin!",
+     5.01,
+     5.53
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "tight",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What does a growing caterpillar do? Shed its old skin, or put on a coat?",
+   "t0": 9.375,
+   "t1": 18.125,
+   "v0": 9.490374999999998,
+   "dur": 4.942958333333333,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.18
+    ],
+    [
+     "does",
+     0.18,
+     0.33
+    ],
+    [
+     "a",
+     0.33,
+     0.38
+    ],
+    [
+     "growing",
+     0.38,
+     0.88
+    ],
+    [
+     "caterpillar",
+     0.88,
+     1.53
+    ],
+    [
+     "do?",
+     1.53,
+     1.95
+    ],
+    [
+     "Shed",
+     2.37,
+     2.64
+    ],
+    [
+     "its",
+     2.64,
+     2.8
+    ],
+    [
+     "old",
+     2.8,
+     3.09
+    ],
+    [
+     "skin,",
+     3.09,
+     3.7
+    ],
+    [
+     "or",
+     3.7,
+     3.91
+    ],
+    [
+     "put",
+     3.91,
+     4.16
+    ],
+    [
+     "on",
+     4.16,
+     4.28
+    ],
+    [
+     "a",
+     4.28,
+     4.33
+    ],
+    [
+     "coat?",
+     4.33,
+     4.94
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "It sheds its old skin, and keeps on growing!",
+   "t0": 18.125,
+   "t1": 21.5625,
+   "v0": 18.173333333333332,
+   "dur": 3.0445,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.13
+    ],
+    [
+     "sheds",
+     0.13,
+     0.5
+    ],
+    [
+     "its",
+     0.5,
+     0.63
+    ],
+    [
+     "old",
+     0.63,
+     0.98
+    ],
+    [
+     "skin,",
+     0.98,
+     1.77
+    ],
+    [
+     "and",
+     1.77,
+     1.91
+    ],
+    [
+     "keeps",
+     1.91,
+     2.22
+    ],
+    [
+     "on",
+     2.22,
+     2.46
+    ],
+    [
+     "growing!",
+     2.46,
+     3.04
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "skin answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Most caterpillars shed their skin five times. Let's count! One, two, three, four, five!",
+   "t0": 21.5625,
+   "t1": 28.75,
+   "v0": 21.757833333333334,
+   "dur": 6.76625,
+   "words": [
+    [
+     "Most",
+     0.0,
+     0.32
+    ],
+    [
+     "caterpillars",
+     0.32,
+     1.04
+    ],
+    [
+     "shed",
+     1.04,
+     1.33
+    ],
+    [
+     "their",
+     1.33,
+     1.46
+    ],
+    [
+     "skin",
+     1.46,
+     1.91
+    ],
+    [
+     "five",
+     1.91,
+     2.32
+    ],
+    [
+     "times.",
+     2.32,
+     3.06
+    ],
+    [
+     "Let's",
+     3.46,
+     3.71
+    ],
+    [
+     "count!",
+     3.71,
+     4.24
+    ],
+    [
+     "One,",
+     4.69,
+     4.98
+    ],
+    [
+     "two,",
+     4.98,
+     5.26
+    ],
+    [
+     "three,",
+     5.26,
+     5.62
+    ],
+    [
+     "four,",
+     5.62,
+     6.09
+    ],
+    [
+     "five!",
+     6.09,
+     6.766
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count five",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Let's wriggle out of our skin, like a caterpillar. Wiggle, wiggle, wiggle!",
+   "t0": 28.75,
+   "t1": 36.5625,
+   "v0": 29.064083333333336,
+   "dur": 4.829791666666667,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.3
+    ],
+    [
+     "wriggle",
+     0.3,
+     0.7
+    ],
+    [
+     "out",
+     0.7,
+     0.85
+    ],
+    [
+     "of",
+     0.85,
+     0.93
+    ],
+    [
+     "our",
+     0.93,
+     1.05
+    ],
+    [
+     "skin,",
+     1.05,
+     1.56
+    ],
+    [
+     "like",
+     1.56,
+     1.74
+    ],
+    [
+     "a",
+     1.74,
+     1.78
+    ],
+    [
+     "caterpillar.",
+     1.78,
+     2.67
+    ],
+    [
+     "Wiggle,",
+     3.23,
+     3.73
+    ],
+    [
+     "wiggle,",
+     3.73,
+     4.32
+    ],
+    [
+     "wiggle!",
+     4.32,
+     4.83
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "wriggle copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When it is big enough, the caterpillar hangs upside down from a twig.",
+   "t0": 36.5625,
+   "t1": 41.5625,
+   "v0": 36.633875,
+   "dur": 4.467833333333333,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.14
+    ],
+    [
+     "it",
+     0.14,
+     0.26
+    ],
+    [
+     "is",
+     0.26,
+     0.41
+    ],
+    [
+     "big",
+     0.41,
+     0.7
+    ],
+    [
+     "enough,",
+     0.7,
+     1.11
+    ],
+    [
+     "the",
+     1.11,
+     1.49
+    ],
+    [
+     "caterpillar",
+     1.49,
+     2.19
+    ],
+    [
+     "hangs",
+     2.19,
+     2.76
+    ],
+    [
+     "upside",
+     2.76,
+     3.34
+    ],
+    [
+     "down",
+     3.34,
+     3.69
+    ],
+    [
+     "from",
+     3.69,
+     3.87
+    ],
+    [
+     "a",
+     3.87,
+     3.92
+    ],
+    [
+     "twig.",
+     3.92,
+     4.468
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "hang",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Then it sheds its skin one last time. Now, it is a chrysalis!",
+   "t0": 41.5625,
+   "t1": 46.5625,
+   "v0": 41.641708333333334,
+   "dur": 4.508916666666667,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.15
+    ],
+    [
+     "it",
+     0.15,
+     0.28
+    ],
+    [
+     "sheds",
+     0.28,
+     0.65
+    ],
+    [
+     "its",
+     0.65,
+     0.83
+    ],
+    [
+     "skin",
+     0.83,
+     1.18
+    ],
+    [
+     "one",
+     1.18,
+     1.43
+    ],
+    [
+     "last",
+     1.43,
+     1.8
+    ],
+    [
+     "time.",
+     1.8,
+     2.28
+    ],
+    [
+     "Now,",
+     2.75,
+     3.32
+    ],
+    [
+     "it",
+     3.32,
+     3.45
+    ],
+    [
+     "is",
+     3.45,
+     3.59
+    ],
+    [
+     "a",
+     3.59,
+     3.66
+    ],
+    [
+     "chrysalis!",
+     3.66,
+     4.509
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "chrysalis",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is this called? A chrysalis, or a nest?",
+   "t0": 46.5625,
+   "t1": 53.125,
+   "v0": 46.690625,
+   "dur": 2.9707916666666665,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.23
+    ],
+    [
+     "is",
+     0.23,
+     0.38
+    ],
+    [
+     "this",
+     0.38,
+     0.59
+    ],
+    [
+     "called?",
+     0.59,
+     1.14
+    ],
+    [
+     "A",
+     1.4,
+     1.46
+    ],
+    [
+     "chrysalis,",
+     1.46,
+     2.18
+    ],
+    [
+     "or",
+     2.18,
+     2.38
+    ],
+    [
+     "a",
+     2.38,
+     2.41
+    ],
+    [
+     "nest?",
+     2.41,
+     2.97
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "A chrysalis! It stays still. It does not move or eat.",
+   "t0": 53.125,
+   "t1": 57.8125,
+   "v0": 53.40141666666666,
+   "dur": 3.9965,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "chrysalis!",
+     0.07,
+     0.79
+    ],
+    [
+     "It",
+     0.79,
+     0.94
+    ],
+    [
+     "stays",
+     0.94,
+     1.29
+    ],
+    [
+     "still.",
+     1.29,
+     1.82
+    ],
+    [
+     "It",
+     2.19,
+     2.27
+    ],
+    [
+     "does",
+     2.27,
+     2.49
+    ],
+    [
+     "not",
+     2.49,
+     2.77
+    ],
+    [
+     "move",
+     2.77,
+     3.26
+    ],
+    [
+     "or",
+     3.26,
+     3.56
+    ],
+    [
+     "eat.",
+     3.56,
+     3.997
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "chrysalis answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Inside, something amazing happens. Its body changes into a butterfly!",
+   "t0": 57.8125,
+   "t1": 64.0625,
+   "v0": 57.93791666666666,
+   "dur": 5.6735,
+   "words": [
+    [
+     "Inside,",
+     0.0,
+     0.88
+    ],
+    [
+     "something",
+     0.88,
+     1.37
+    ],
+    [
+     "amazing",
+     1.37,
+     1.98
+    ],
+    [
+     "happens.",
+     1.98,
+     2.71
+    ],
+    [
+     "Its",
+     3.18,
+     3.35
+    ],
+    [
+     "body",
+     3.35,
+     3.82
+    ],
+    [
+     "changes",
+     3.82,
+     4.47
+    ],
+    [
+     "into",
+     4.47,
+     4.74
+    ],
+    [
+     "a",
+     4.74,
+     4.78
+    ],
+    [
+     "butterfly!",
+     4.78,
+     5.67
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "inside",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is growing inside the chrysalis? A butterfly, or a flower?",
+   "t0": 64.0625,
+   "t1": 72.1875,
+   "v0": 64.15141666666666,
+   "dur": 4.492333333333334,
+   "words": [
+    [
+     "What",
+     0.02,
+     0.18
+    ],
+    [
+     "is",
+     0.18,
+     0.31
+    ],
+    [
+     "growing",
+     0.31,
+     0.8
+    ],
+    [
+     "inside",
+     0.8,
+     1.29
+    ],
+    [
+     "the",
+     1.29,
+     1.36
+    ],
+    [
+     "chrysalis?",
+     1.36,
+     2.09
+    ],
+    [
+     "A",
+     2.51,
+     2.57
+    ],
+    [
+     "butterfly,",
+     2.57,
+     3.5
+    ],
+    [
+     "or",
+     3.5,
+     3.73
+    ],
+    [
+     "a",
+     3.73,
+     3.76
+    ],
+    [
+     "flower?",
+     3.76,
+     4.49
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "A butterfly! Its wings and legs are taking shape.",
+   "t0": 72.1875,
+   "t1": 76.25,
+   "v0": 72.38375,
+   "dur": 3.573125,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "butterfly!",
+     0.06,
+     0.97
+    ],
+    [
+     "Its",
+     1.25,
+     1.43
+    ],
+    [
+     "wings",
+     1.43,
+     2.0
+    ],
+    [
+     "and",
+     2.0,
+     2.12
+    ],
+    [
+     "legs",
+     2.12,
+     2.54
+    ],
+    [
+     "are",
+     2.54,
+     2.62
+    ],
+    [
+     "taking",
+     2.62,
+     3.01
+    ],
+    [
+     "shape.",
+     3.01,
+     3.57
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "butterfly answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Let's be a chrysalis. Curl up small, and stay very still. One, two, three!",
+   "t0": 76.25,
+   "t1": 84.375,
+   "v0": 76.49687500000002,
+   "dur": 5.283333333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.24
+    ],
+    [
+     "be",
+     0.24,
+     0.39
+    ],
+    [
+     "a",
+     0.39,
+     0.44
+    ],
+    [
+     "chrysalis.",
+     0.44,
+     1.21
+    ],
+    [
+     "Curl",
+     1.45,
+     1.78
+    ],
+    [
+     "up",
+     1.78,
+     1.9
+    ],
+    [
+     "small,",
+     1.9,
+     2.4
+    ],
+    [
+     "and",
+     2.4,
+     2.51
+    ],
+    [
+     "stay",
+     2.51,
+     2.76
+    ],
+    [
+     "very",
+     2.76,
+     3.08
+    ],
+    [
+     "still.",
+     3.08,
+     3.67
+    ],
+    [
+     "One,",
+     4.1,
+     4.38
+    ],
+    [
+     "two,",
+     4.38,
+     4.69
+    ],
+    [
+     "three!",
+     4.69,
+     5.28
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "still copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Chrysalis! One more time. Chrysalis!",
+   "t0": 84.375,
+   "t1": 88.4375,
+   "v0": 84.52020833333336,
+   "dur": 3.5152916666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.26
+    ],
+    [
+     "it",
+     0.26,
+     0.33
+    ],
+    [
+     "with",
+     0.33,
+     0.51
+    ],
+    [
+     "me.",
+     0.51,
+     0.9
+    ],
+    [
+     "Chrysalis!",
+     0.9,
+     1.53
+    ],
+    [
+     "One",
+     1.78,
+     1.92
+    ],
+    [
+     "more",
+     1.92,
+     2.18
+    ],
+    [
+     "time.",
+     2.18,
+     2.73
+    ],
+    [
+     "Chrysalis!",
+     2.73,
+     3.51
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Now it is a chrysalis. What comes out? Let's see!",
+   "t0": 88.4375,
+   "t1": 92.23550000000003,
+   "v0": 88.57550000000003,
+   "dur": 3.24,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.39
+    ],
+    [
+     "it",
+     0.39,
+     0.48
+    ],
+    [
+     "is",
+     0.48,
+     0.61
+    ],
+    [
+     "a",
+     0.61,
+     0.65
+    ],
+    [
+     "chrysalis.",
+     0.65,
+     1.44
+    ],
+    [
+     "What",
+     1.78,
+     1.91
+    ],
+    [
+     "comes",
+     1.91,
+     2.23
+    ],
+    [
+     "out?",
+     2.23,
+     2.5
+    ],
+    [
+     "Let's",
+     2.5,
+     2.87
+    ],
+    [
+     "see!",
+     2.87,
+     3.24
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

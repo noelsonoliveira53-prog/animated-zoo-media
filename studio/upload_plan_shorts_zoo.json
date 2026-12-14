@@ -5771,12 +5771,12 @@
   "date": "2027-01-01",
   "time": "11:30 AM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_short_90",
   "from": "zc_ep43",
   "res": "2160x3840",
   "watermark": "top",
-  "note": "Claimed and built Dec 12 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfVv8ENZfHFsPxrh8m1): Guess With Milo, whose shell is this (tortoise: the shell is part of its body, joined to its backbone and ribs, it can never climb out, head and legs pull in, the bumpy squares are like our fingernails, the shell grows with it; hermit crab: lives in an empty snail shell, soft tummy, hides inside, moves into a bigger shell as it grows; snail: born with its shell, the shell grows with it, the baby shell is in the middle of the spiral, eyes on its long tentacles, pulls itself in, glides slowly on its foot with slime, seen when it rains). Facts read at the source that day (SDZWA African spurred tortoise, WSU Ask Dr. Universe, Seattle Aquarium, SF Zoo, National Aquarium, Smithsonian's National Zoo, Wonderopolis, Missouri Dept. of Conservation, NHM London, Toronto Public Library Kids, Carnegie Museum, Mental Floss; quotes in the episode docstring). Run note docs/cartoon/runs/zc_ep43.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 12 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfVv8ENZfHFsPxrh8m1): Guess With Milo, whose shell is this (tortoise: the shell is part of its body, joined to its backbone and ribs, it can never climb out, head and legs pull in, the bumpy squares are like our fingernails, the shell grows with it; hermit crab: lives in an empty snail shell, soft tummy, hides inside, moves into a bigger shell as it grows; snail: born with its shell, the shell grows with it, the baby shell is in the middle of the spiral, eyes on its long tentacles, pulls itself in, glides slowly on its foot with slime, seen when it rains). Facts read at the source that day (SDZWA African spurred tortoise, WSU Ask Dr. Universe, Seattle Aquarium, SF Zoo, National Aquarium, Smithsonian's National Zoo, Wonderopolis, Missouri Dept. of Conservation, NHM London, Toronto Public Library Kids, Carnegie Museum, Mental Floss; quotes in the episode docstring). Run note docs/cartoon/runs/zc_ep43.md. NOT uploaded: the daily run schedules it. | Scheduled by the Dec 14 daily run (session_014CFVfWaSqZZg2FzidctEq8) for Jan 1 11:30 AM ET; Studio confirmation read.",
   "tags": [
    "whose shell is this",
    "snail shell",
@@ -5801,7 +5801,9 @@
    "#KidsLearning",
    "#Shorts"
   ],
-  "seconds": 93.6
+  "seconds": 93.6,
+  "video_id": "DwO_eemnoJI",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep44_short1.mp4",

@@ -7075,12 +7075,44 @@
   "date": "2026-12-17",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Wakes Up the Farm Every Morning?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 13 2026 about 7:35 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfYXhwcivUaV6wXQki6): Farm week, Clover the lamb and the rooster at sunrise. Run note docs/cartoon/runs/za_ep55.md."
+  "note": "Claimed Dec 13 2026 about 7:35 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfYXhwcivUaV6wXQki6): Farm week, Clover the lamb and the rooster at sunrise. Built and checked the same day (run note docs/cartoon/runs/za_ep55.md): plan check, listen.py --episode, stills of every shot (end r1-r3, start, middle, fix rounds f1-f4), 4K render 1 of 1, pace 0 over 8 s (longest 6.8 s), watermark and corner sheets, bookends, frames of the render (99) and of the AV1 file (99), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes; the rooster drawing, the alarm clock and the sunrise places are new.",
+  "description": "Who wakes up the farm every morning? Every day at sunrise a loud call wakes Clover the lamb: cock-a-doodle-doo! Clover and Milo want to find out who is calling. Is it the old alarm clock in the barn? The ducks on the pond? Mama Sheep? Every time they run to look, the call is over... Then Clover has her very own idea. A gentle farm adventure for ages 2-6 about patience and waiting quietly, with questions to answer, moves to copy and a little tune.\nKids see that a rooster is a grown-up boy chicken with a big red comb and long tail feathers, that roosters crow every morning and often start before the sun comes up, and that hens lay eggs but roosters do not.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nThe Old Farmer's Almanac (Why Do Roosters Crow?); RSPCA Australia Knowledgebase (Do I need to keep a rooster with my backyard hens?); A-Z Animals (Roosters Do More Than Crow); National Geographic (How a Rooster Knows to Crow at Dawn); Smithsonian (How Do Roosters Know When to Crow?).\n\n#TheAnimatedZoo #Rooster #FarmAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "rooster for kids",
+   "rooster cartoon",
+   "why do roosters crow",
+   "cock a doodle doo",
+   "chickens for kids",
+   "farm animals for kids",
+   "farm story for kids",
+   "lamb cartoon",
+   "morning song for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep55.jpg",
+  "thumb_text": "SO EARLY!",
+  "seconds": 348.5,
+  "hashtags_topic": [
+   "#Rooster",
+   "#FarmAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Rooster",
+   "#FarmAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

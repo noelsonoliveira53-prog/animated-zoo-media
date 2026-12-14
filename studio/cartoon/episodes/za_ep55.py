@@ -92,7 +92,7 @@ def S(place, cam, say="", **kw):
 
 EP = {"id": "za_ep55", "kind": "story", "nest": True, "beat": True, "voice": "af_heart", "speed": 0.8, "gap": 0.4, "music": 0.5, "lead_in": 0.3, "tail": 1.2,
       "cast": {"milo": {"voice": "af_heart", "speed": .8}, "clover": {"voice": "af_bella", "speed": .88, "pitch": 4, "formant": 1.2, "gain": .9}},
-      "title": "Who Wakes Up the Farm Every Morning?", "thumb_text": "RISE AND SHINE!",
+      "title": "Who Wakes Up the Farm Every Morning?", "thumb_text": "SO EARLY!",
       "series": "Milo's Zoo Adventures",
       "description": ("Who wakes up the farm every morning? Every day at sunrise a loud call wakes Clover the lamb: cock-a-doodle-doo! Clover and Milo "
                       "want to find out who is calling. Is it the old alarm clock in the barn? The ducks on the pond? Mama Sheep? Every time they run "
@@ -371,10 +371,10 @@ for _s in SHOTS:
         _c, _c2 = _s["cam"], _s["cam2"]; _s["cam2"] = (_c2[0], _c2[1], max(_c2[2], round(_c[2] * 1.22)))
         _s["cam2"] = _feet(_s["place"], _s["cam"], dict(cam2=_s["cam2"], actors=_s["actors"], hide=_s["hide"]))[1]["cam2"]      # the wider end keeps her feet above the band too
 
-# thumbnail (thumb.py): the promise's answer picture: the rooster calling on his fence post with the sun rising behind; 3 words, none of the title's words, no watermark
+# thumbnail (thumb.py): the promise's answer picture: the rooster calling on his fence post with the sun rising behind; 2 words, none of the title's words, no watermark
 THUMBS = {
-    "za_ep55": {"place": "fencepost", "cam": (1300, 470, 1100),
-                "actors": [("lamb", 900, G, .52, False, "")],
-                "props": [(A.rooster, 1420, FP[1], 1.0)],
-                "words": [("RISE AND SHINE!", 700, 180, 130, "sun", -4)]},
+    "za_ep55": {"place": "fencepost", "cam": (1120, 470, 1100),
+                "actors": [],
+                "props": [(A.rooster, FP[0], FP[1], 1.0)],
+                "words": [("SO EARLY!", 460, 230, 160, "sun", -4)]},      # first version: the words on the tail, Clover cut by the frame bottom
 }

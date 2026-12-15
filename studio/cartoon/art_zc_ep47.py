@@ -121,3 +121,8 @@ def mama_asleep(pid):
     svg = art2.elephant(pid).replace(f'<g id="{pid}-eye-lid" opacity="0">', f'<g id="{pid}-eye-lid" opacity="1">')
     svg = svg.replace(f'<g id="{pid}-neck"', f'<g id="{pid}-neck" transform="rotate(9 200 -420)"', 1)
     return f'<g id="{pid}">{svg}</g>'
+
+
+def tumble_nap_asleep(pid):
+    """Tumble lying down with his eyes shut (the Short 1 thumbnail)."""
+    return tumble_nap(pid).replace(f'<g id="{pid}-eye-lid" opacity="0">', f'<g id="{pid}-eye-lid" opacity="1">')

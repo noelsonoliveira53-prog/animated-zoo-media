@@ -333,7 +333,7 @@ class Film:
                 js.append(f'tl.to("#{p}-ear",{{rotation:-18,svgOrigin:"284 -640",duration:.09,yoyo:true,repeat:3}},{tt:.2f});'); tt += r.uniform(2.2, 4.0)
             if not busy: js.append(f'tl.fromTo("#{p}-neck",{{rotation:-1.5,svgOrigin:"190 -330"}},{{rotation:2,duration:1.3,yoyo:true,repeat:{max(1, int(d / 1.3) | 1)},ease:"sine.inOut"}},{t0:.2f});')
             eyes = [f"{p}-eye"]
-        asleep = min([when(s, f[1]) for f in s["fx"] if f[0] == "sleep" and f[2] == aid] or [1e9])      # after ("sleep", at, who) the eyes stay shut
+        asleep = min([when(s, f[1]) for f in s["fx"] if f[0] in ("sleep", "asleep") and f[2] == aid] or [1e9])      # after ("sleep", at, who) the eyes stay shut
         tb = t0 + r.uniform(.5, 1.8)
         while tb < min(s["t1"] - .3, asleep - 1.2):
             for e in eyes: js.append(f'tl.set("#{e}-lid",{{opacity:1}},{tb:.2f});tl.set("#{e}-lid",{{opacity:0}},{tb + .13:.2f});')
@@ -373,7 +373,7 @@ class Film:
             while tt < s["t1"] - .5: js.append(f'tl.to("#{p}-ear",{{rotation:-18,svgOrigin:"284 -640",duration:.09,yoyo:true,repeat:3}},{tt:.3f});'); tt += BEAT * r.choice((4, 5, 6))
             if not busy: js.append(f'tl.fromTo("#{p}-neck",{{rotation:-1.5,svgOrigin:"190 -330"}},{{rotation:2,duration:{2 * BEAT:.4f},yoyo:true,repeat:{R(2 * BEAT)},ease:"sine.inOut"}},{t0:.3f});')
             eyes = [f"{p}-eye"]
-        asleep = min([when(s, f[1]) for f in s["fx"] if f[0] == "sleep" and f[2] == aid] or [1e9])
+        asleep = min([when(s, f[1]) for f in s["fx"] if f[0] in ("sleep", "asleep") and f[2] == aid] or [1e9])
         tb = t0 + BEAT * r.choice((1, 2, 3))
         while tb < min(s["t1"] - .3, asleep - 1.2):
             for e in eyes: js.append(f'tl.set("#{e}-lid",{{opacity:1}},{tb:.3f});tl.set("#{e}-lid",{{opacity:0}},{tb + .13:.3f});')
@@ -531,6 +531,8 @@ class Film:
             t = when(s, f[1]); BT = s.get("bl", BEAT); n = f[3] if len(f) > 3 and f[3] else max(1, int((s["t1"] - t) / BT + 0.2)); p = P(f[2])
             self.add(f'tl.fromTo("#{p}-wl",{{rotation:-6,svgOrigin:"-96 -182"}},{{rotation:44,duration:{BT / 2:.4f},yoyo:true,repeat:{2 * n - 1},ease:"sine.inOut"}},{t:.3f});'
                      f'tl.fromTo("#{p}-wr",{{rotation:6,svgOrigin:"96 -182"}},{{rotation:-44,duration:{BT / 2:.4f},yoyo:true,repeat:{2 * n - 1},ease:"sine.inOut"}},{t:.3f});'); self.ev(t, "action", f"{f[2]} flaps")
+        elif k == "asleep":       # already asleep from `at` on (zc_ep47): the eyes stay shut and the idle blinks stop ("asleep", at, who)
+            t = when(s, f[1]); self.add(f'tl.set("#{P(f[2])}-eye-lid",{{opacity:1}},{t:.2f});')
         elif k == "snd": self.snd.append((when(s, f[1]), f[2]))
         else: raise KeyError(k)
 

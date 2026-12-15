@@ -138,7 +138,7 @@ def SHUT(at, who="mama"): return ("sleep", at, who)
 def TRUNKDOWN(at, who="mama", d=1.4): return ("to", at, "#{p}%s-trunk" % who, {"scaleY": 1.28, "svgOrigin": "392 -430", "duration": d, "ease": "sine.inOut"}, "the end of her trunk rests on the ground")
 def ASLEEP(who="mama"):
     """already asleep when the shot opens: eyes shut, head a little low, trunk tip on the ground"""
-    return [("to", 0.0, "#{p}%s-eye-lid" % who, {"opacity": 1, "duration": .01}, ""), ("to", 0.0, "#{p}%s-neck" % who, {"rotation": 9, "svgOrigin": "190 -330", "duration": .01}, ""),
+    return [("asleep", 0.0, who), ("to", 0.0, "#{p}%s-neck" % who, {"rotation": 9, "svgOrigin": "190 -330", "duration": .01}, ""),
             ("to", 0.0, "#{p}%s-trunk" % who, {"scaleY": 1.28, "svgOrigin": "392 -430", "duration": .01}, "")]
 def BREATHE(at, who="mama", n=5): return ("to", at, "#{p}%s-body,#{p}%s" % (who, who), {"scaleY": 1.015, "svgOrigin": "0 0", "duration": 1.0, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, "%s breathes slowly" % who)
 def WAKE(at, who="mama"): return [("to", at, "#{p}%s-eye-lid" % who, {"opacity": 0, "duration": .2}, "%s opens her eyes" % who),
@@ -426,11 +426,11 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep47": {"place": "savnight", "cam": (1240, 600, 1250), "actors": [], "props": [(A.mama_asleep, 1320, 930, .95), (A.zzz, 1130, 260, 1.2)],
+    "zc_ep47": {"place": "savnight", "cam": (1300, 560, 1500), "actors": [], "props": [(A.mama_asleep, 1320, 930, .95), (A.zzz, 1730, 410, .9)],
                 "words": [("SHH!", 520, 260, 190, "sun", -5)]},
-    "zc_ep47_short1": {"place": "acacia", "cam": (760, 640, 1200), "actors": [], "props": [(A.tumble_nap, 620, 900, .8), (A.zzz, 880, 520, 1.0)],
+    "zc_ep47_short1": {"place": "acacia", "cam": (760, 640, 1200), "actors": [], "props": [(A.tumble_nap_asleep, 620, 900, .8), (A.zzz, 910, 520, .8)],
                        "words": [("FLUMP!", 540, 1640, 170, "sun")]},
-    "zc_ep47_short2": {"place": "savnight", "cam": (1240, 600, 1300), "actors": [], "props": [(A.mama_asleep, 1320, 930, .95), (A.zzz, 1130, 260, 1.0)],
+    "zc_ep47_short2": {"place": "savnight", "cam": (1420, 640, 1750), "actors": [], "props": [(A.mama_asleep, 1320, 930, .95), (A.zzz, 1700, 330, 1.0)],
                        "words": [("SHH!", 540, 1640, 170, "sun")]},
     "zc_ep47_short3": {"place": "paper_blue", "cam": (960, 600, 1500), "actors": [], "props": [(A.clockboard, 960, 600, 1.4)],
                        "words": [("TICK TOCK!", 540, 1640, 150, "sun")]},

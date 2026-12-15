@@ -1,8 +1,9 @@
 # gc_ep22 "How Do Fish Breathe Underwater? Gizmo Explains" (Gizmo daily run, Dec 14 9:49 PM to Dec 15 about 12:35 AM ET, session_014CFVfXUjKPE9tkEw62S4Sj)
 
 ## Result in one line
-A new 2D explainer on how fish breathe (Gizmo's main intro at both ends) and its three Shorts were built and checked; all four are "to_upload"
-(review.py PASS x4, upload_guard OK TO UPLOAD x4). Upload: see the section at the end.
+A new 2D explainer on how fish breathe (Gizmo's main intro at both ends) and its three Shorts were built, checked and scheduled on Gizmo Explains:
+explainer heTI0vNF7oQ Dec 17 2:10 PM; Shorts R2MzgYdKd3s Dec 18 7:10 PM, l-varyKs3AQ Dec 19 12:10 PM, 40hUbSsxC80 Dec 20 8:10 AM
+(review.py PASS x4, upload_guard OK TO UPLOAD x4).
 
 `upload_guard.py --audit --channel gizmo` at the start: 84 live, 0 failures. `--next explainer --channel gizmo`: nothing unfinished, no Shorts missing,
 nothing waiting; "How Do Fish Breathe Underwater?" (angle "gills take oxygen from the water"), id gc_ep22, explainer Dec 17 2:10 PM, Shorts Dec 18 7:10 PM,
@@ -74,3 +75,14 @@ Titles and descriptions carry no "blood" (review.py's banned words, as gc_ep04 a
   "blowhole" sound (not phonemize-checked).
 - Motion (mouth gulping, gill flap opening, dots moving into the gills, the dolphin rising, the shark swimming) was looked at in still frames only.
 - review.py: no lesson spec for the word check, no --job for the scene plan (as for gc_ep01-21). No dub tracks (the 3-language rule waits for Noelson's yes).
+
+## Upload
+Dec 15 about 12:45-1:05 AM ET: no other commit in the 40 minutes before (the newest was this build's 12:38 AM commit); upload_guard printed OK TO UPLOAD for
+each; Studio showed no limit message and no sign-in page. Studio was on The Animated Zoo and was switched with avatar menu > Switch account > Gizmo
+Explains; drawer name "Gizmo Explains" and URL id UCJaMYOrKCEA54kaOMyYNiKQ read before arming (zup refuses any other) and in zread before every Schedule;
+window.__SHA = 9253526f, __PLAN = upload_plan_gizmo_v3.json (studio-upload2.js helpers pasted with zmeta reading __PLAN and zup checking Gizmo's name and
+id); zlive live = [] for all four titles (Videos list 30 rows with gc_ep21 as control, Shorts list 30 rows with gc_ep21's Short 1 as control); each armed
+file's size matched the local file; made for kids, custom thumbnail (data: image in the dialog); date by clicking the day in the open calendar, time by
+ztime + typing + Return, then the blank click at (500, 175) (nothing folded). The "still checking your content" notice acknowledged with Got it. Ids
+committed one by one (061fc3f, f8cde65, d91e3c8, f602ec7). The Shorts list then showed the three rows Scheduled Dec 18/19/20. Studio switched back to
+The Animated Zoo and its name and id (UC1YuY8nqnViTtm85qxE_M1w) read.

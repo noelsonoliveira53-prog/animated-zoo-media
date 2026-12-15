@@ -10,15 +10,40 @@ Milo's sung line in za_ep02 "sounds robotic". From now on no cartoon shot has a 
 Evidence: `drafts/growth_test_2026-11/01_audit.md` (lessons lose 61-68% of viewers in the first 10 s; every lesson so far opened with a greeting).
 1. **Cold open.** Shot 1 shows the episode's promise (the mystery, the problem, the example) from the first frame, and the first spoken line asks
    or shows the title's question within 0-3 s. Never open on "Hi, friends! I'm Milo..." or a channel greeting. Milo says his name AFTER the hook
-   (around 0:08-0:12), once. The first answer signs or the first obstacle are on screen by 0:20.
+   (around 0:08-0:12), once. The story's first turn (the first obstacle, the first surprise) is on screen by 0:20.
 2. **Title.** The promise in the first 40 characters, as the question a child would ask ("Whose Feet Are These?", "Why Do Camels Have Humps?");
    a series name last if there is one ("Guess With Milo"); no "for Kids!" filler, no "5 Fun Facts", under 60 characters, no '<' '>' and no "AI".
 3. **Thumbnail.** ONE big object (the mystery or the animal doing the action) filling about half the frame, high-contrast background,
    Milo only where he adds meaning (looking, pointing, guessing), 1-2 words (3 at most), none of the title's words (`thumb.py`). It shows the
    same picture as the first shot, so the click leads straight to what was promised. Check it at 168x94 px.
-4. **Answering room.** Every question is followed by 4 s of thinking time with the answer signs on screen; every action line ("Can you...")
-   gets about 3 s to do it. No sound effect on a spoken word; the music bed ducked under every line.
+4. **Answering room (the end quiz only, since Dec 14 2026: see FLOW).** Each quiz question is followed by 4 s of thinking time with the
+   answer signs on screen. Inside the story nothing stops for the viewer. No sound effect on a spoken word; the music bed ducked under every line.
 5. **Each Short** opens on its own mystery (the part's first shot), never on a greeting.
+
+## FLOW: one flowing story, one random quiz at the end (owner, Dec 14 2026 9:33 PM: "Change the animated zoo episodes to be more fluid and ask just a random quiz at the end right now it feels repetitive we need better story telling change all automations updated to that")
+Why: every lesson had become the same loop (fact, "Hmm." question, two signs, 4 s of dots, copy-me action, "Say it with me", quick check):
+zc_ep46 had 17 answer-sign stops and 10 "Hmm." lines, za_ep57 had 11 sign stops; zc_ep40-46 all repeat "Say it with me" three times.
+From za_ep58 (adventures) and zc_ep47 (lessons and Guess With Milo) on, the plan check (`toon.py --plan`, `flow_gate`) holds every episode to this:
+1. **One story, told without stopping.** A lesson is a story too: Milo goes WITH the animal through a moment of its life (a morning, a
+   problem, a trip), and each fact is what happens in it ("the hummingbird tips into the flower and drinks" + the nectar drawn), not a fact
+   read and then asked about. No answer signs, no thinking-time dots, no pause over 1.5 s inside the story (songs excepted).
+2. **Storytelling.** Someone wants something in the first 20 s; every scene ends with what causes the next one ("but..." / "so..." between
+   scenes, never "and then"); each obstacle is a different KIND of problem (too far, too small, too dark; not three times the same wall);
+   the friends find the answer with what the animal can really do (the facts); a small callback at the end to the first scene; one feeling
+   per scene (curious, surprised, proud, cosy). Dialogue between characters, not narration over a still picture: two voices in most scenes.
+3. **Fluid picture.** Motion carries across the cut (an actor still walking or flying when the next shot opens, the camera pushing in the
+   same direction), `trans` varied by the story (iris into a new place, a cut on action within a place), no shot that starts frozen. Every
+   word in sync, each fact shown on screen as it is said.
+4. **No formula lines.** None of "Say it with me", "Can you guess", "Let's find out", "Let's count", more than one "Hmm."; no line said twice;
+   at most 2 lines of 4+ words copied from the 8 episodes before it (the check reads their timing files in `out/`).
+5. **The quiz, once, at the end.** Right before the like-and-subscribe goodbye (at most two shots between): Milo says something like "Quiz
+   time! What do you remember?" and asks 2 or 3 questions drawn by `quiz.pick(EP["id"], BANK)` from a bank of 4-6 questions about what the
+   episode SHOWED (`studio/cartoon/quiz.py` has the template). Each: the signs (`("signs", "w:<last word>", options, correct, "wait:2.0")`),
+   `pause=3.2`, `beat="quiz"`, `part=0` (never in a Short), the animal or the example back on screen at the reveal. The right sign is on a
+   random side (the draw makes sure it is not the same every time). Look at every reveal frame as before.
+6. **Shorts.** Each lesson part is still cut whole into a Short of 85-95 s: a part is a chapter of the story with its own small turn and ending
+   line, so it stands alone without a quiz.
+Episodes built before keep their file and their old rules (a fix re-render does not rewrite them). Gizmo Explains keeps its own format.
 
 ## MAIN INTRO in every new long 2D episode (owner, Nov 20 2026 12:44 PM: "create a main intro for the animated zoo that will be repeated on every episode ... just for future ones")
 `studio/cartoon/intro.py` (made richer on the owner's ask, Nov 20 12:56 PM: "more sophisticated with more details and effects"): the same four shots
@@ -65,9 +90,10 @@ Never in a 9:16 Short, so it has no 9:16 framing. Rules the stills taught (Nov 2
 ## Guess With Milo (2D series, owner Nov 20 2026: "Guess With Milo should be always 2d not 3d; 3d is only for viral songs")
 A Guess With Milo episode is a `cartoon_lesson` (5:00-6:30, three parts of 83-90 s, three Shorts) with this shape:
 - Cold open on ONE mystery clue (a footprint, two ears in the grass, a wobbling egg). The first line asks "Who ...?". The words "Guess With Milo" are said once after the hook.
-- Each part: its own clue on the board → two answer signs → 4 s thinking time → the animal walks in on "It is the ...!" (the reveal) → the
-  fact with an on-screen example → a "Hmm." question with thinking time → one copy-me action → "Say it with me" → a quick check with answer signs.
-- Quiz with all three animals, then a recap of the three clues; the closing picture names the next Guess With Milo.
+- Since Dec 14 2026 (FLOW, zc_ep47 on): each part is a chapter of one search: Milo and a friend follow the clue through a place, other clues
+  appear as they go (the sound, the shadow, the food left behind), and the animal shows itself by DOING the thing the clue came from; the
+  fact is what it does, shown as it is said. No signs and no thinking pauses inside the parts.
+- The end quiz (2-3 questions drawn by quiz.pick, e.g. "Whose footprint was the round one?"), then the closing picture names the next Guess With Milo.
 - Title "Whose/Who ... ? Guess With Milo"; Shorts' title band "WHOSE" / "FOOT?" style (two lines, at most 15 and 10 letters).
 - The titles are queued in `docs/cartoon/build_plan.py` (theme "guess"), so `upload_guard.py --next lesson` hands them out first.
 - It is the approved 2D fact-lesson format with a new opening and series name, so it posts like any cartoon lesson. Send the owner the first
@@ -122,7 +148,7 @@ Each build is its own session with its own copy of the repo. So that their pushe
 
 ## A fact lesson and its three Shorts
 Model: `episodes/zc_ep02.py` (three parts with `part=1|2|3`, `SHORTS`, `THUMBS`, a 9:16 camera `pcam` on every shot, `pcam2` for wide views, the two-line title band) plus `"beat": True` in EP as in `episodes/za_ep02.py`.
-- Lesson: at least 5:00, three parts written 83-90 s each so part + hook is a Short of 85-95 s; questions with answer signs and thinking time (reveal at least 1 s before the shot ends), on-screen examples of the exact thing, every word in sync.
+- Lesson: at least 5:00, three parts written 83-90 s each so part + hook is a Short of 85-95 s; told as one flowing story (FLOW), on-screen examples of the exact thing, every word in sync; the end quiz (2-3 random questions, reveal at least 1 s before the shot ends) after part 3, part=0.
 - Stills of EVERY shot twice: `./stills.sh <id> L sheet.jpg 8 300` (16:9) and `./stills.sh <id> 0|1|2 sheet.jpg 8 300` (9:16), again after each fix.
 - Render the lesson (`python3 toon.py <id>`), then each Short (`python3 toon.py <id> --short 0`, then 1, then 2), one at a time. Every finished file: `--check4k` (3840x2160, Shorts 2160x3840), pace check, watermark check and corner sheet, frames looked at, listen.py, AV1 encode into `cartoon/`, its own thumbnail (`thumb.py`; 3 words at most, none of its title's words), review.py.
 

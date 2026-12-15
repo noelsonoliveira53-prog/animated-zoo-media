@@ -619,6 +619,63 @@ tl.to({{}},{{duration:.01}},{total - .01:.3f});window.__timelines["main"]=tl;tl.
 PRE_INTRO = {f"za_ep{k:02d}" for k in range(1, 9)} | {f"zc_ep{k:02d}" for k in range(1, 11)}      # live (scheduled or public) before the main intro existed: a fix re-render keeps them without it
 
 
+# FLOW episodes (owner, Dec 14 2026 9:33 PM: "Change the animated zoo episodes to be more fluid and ask just a random quiz at the end
+# right now it feels repetitive we need better story telling"): from za_ep58 and zc_ep47 on, a Zoo lesson or adventure is one flowing story,
+# no answer signs and no thinking-time stops inside it, ONE quiz of 2-3 questions drawn at random (quiz.py) right before the goodbye, and no
+# formula lines repeated inside the episode or copied from the episodes before it. Older episodes keep their file and their rules.
+FLOW_FROM = {"za": 58, "zc": 47}
+FORMULAS = ("say it with me", "can you guess", "let's find out", "let's count", "think, think")
+
+
+def is_flow(ep):
+    m = re.match(r"(z[ac])_ep(\d+)$", str(ep.get("id", "")))
+    return bool(m) and ep.get("wm") != "brand/gizmo" and ep.get("kind") != "song" and int(m.group(2)) >= FLOW_FROM[m.group(1)]
+
+
+def _norm(t): return re.sub(r"[^a-z' ]+", " ", (t or "").lower()).split()
+
+
+def flow_gate(film, total, ep, res, fails):
+    sh = [s for s in film.shots if not (s.get("tag") or "").startswith("INTRO")]
+    signs = [k for k, s in enumerate(sh) if any(isinstance(f, (list, tuple)) and f and f[0] == "signs" for f in s.get("fx", ()))]
+    quiz = [k for k, s in enumerate(sh) if s.get("beat") == "quiz"]
+    res["quiz"] = {"questions": len(signs), "at": [round(sh[k]["t0"], 1) for k in signs]}
+    out = [sh[k].get("tag") or str(k) for k in signs if sh[k].get("beat") != "quiz"]
+    if out: fails.append(f"answer signs inside the story ({', '.join(out[:4])}): the only questions with signs are the quiz at the end (quiz.py, docs/CARTOON_RUN.md FLOW)")
+    qz = [k for k in signs if sh[k].get("beat") == "quiz"]
+    if not 2 <= len(qz) <= 3: fails.append(f"the quiz at the end has {len(qz)} questions with answer signs (2 or 3, drawn by quiz.pick)")
+    if quiz:
+        if quiz != list(range(quiz[0], quiz[-1] + 1)): fails.append("the quiz shots are not together: the quiz is one block at the end")
+        if quiz[-1] < len(sh) - 3 or quiz[0] < len(sh) * .6: fails.append("the quiz must come right before the goodbye (after the story, at most two shots between it and the like-and-subscribe line)")
+        if any(sh[k].get("part") not in (0, None, 4) for k in quiz): fails.append("quiz shots carry part=0 (they are never in a Short)")
+    if len(qz) > 1:
+        sides = []
+        for k in qz:
+            f = next(f for f in sh[k]["fx"] if isinstance(f, (list, tuple)) and f and f[0] == "signs"); sides.append(f[3])
+        if len(set(sides)) == 1: fails.append("every quiz answer is on the same side: draw the quiz with quiz.pick")
+    stops = [s.get("tag") or "" for s in sh if s.get("beat") != "quiz" and not s.get("sung") and (s.get("pause") or 0) > 1.5]
+    if stops: fails.append(f"{len(stops)} stops of more than 1.5 s inside the story ({', '.join(stops[:4])}): the story flows, only the quiz waits for the viewer")
+    lines = [(s.get("tag") or "", " ".join(_norm(s.get("say")))) for s in sh if s.get("say") and "like and subscribe" not in s.get("say", "").lower()]
+    seen, twice = set(), []
+    for tag, l in lines:
+        if len(l.split()) >= 3 and l in seen: twice.append(l)
+        seen.add(l)
+    if twice: fails.append(f"the same line said twice: {twice[:3]}")
+    form = [l for _, l in lines if any(f in l for f in FORMULAS)] + [l for _, l in lines if l.split()[:1] == ["hmm"]][1:]
+    if form: fails.append(f"formula lines ({len(form)}), e.g. {form[:3]}: tell it in the story's own words")
+    # the episodes before it: no line of 4 words or more copied from the last 8 of the same kind
+    m = re.match(r"(z[ac])_ep(\d+)$", ep["id"]); old = set()
+    for n in range(int(m.group(2)) - 1, max(0, int(m.group(2)) - 9), -1):
+        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", f"{m.group(1)}_ep{n:02d}", f"{m.group(1)}_ep{n:02d}_timing.json")
+        try:
+            for s in json.load(open(f)).get("shots", []):
+                if not (s.get("tag") or "").startswith("INTRO") and "subscribe" not in (s.get("say") or "").lower(): old.add(" ".join(_norm(s.get("say"))))
+        except Exception: pass
+    copied = sorted({l for _, l in lines if len(l.split()) >= 4 and l in old})
+    res["lines_from_earlier_episodes"] = copied
+    if len(copied) > 2: fails.append(f"{len(copied)} lines copied word for word from the last episodes, e.g. {copied[:3]}: write this story's own lines")
+
+
 def plan_gate(film, total, ep):
     ev = sorted(film.events); ts = [e[0] for e in ev] + [total]; gaps = [(ts[k], ts[k + 1]) for k in range(len(ts) - 1)]
     worst = max(gaps, key=lambda g: g[1] - g[0]); over = [g for g in gaps if g[1] - g[0] > MAXGAP]
@@ -677,8 +734,9 @@ def plan_gate(film, total, ep):
             if film.shots[0]["v0"] > 1.0 or film.shots[0].get("beat") != "hook": fails.append("the first shot must be the hook, spoken in the first 5 seconds")
             if beats and "ending" in beats and "low" in beats and not (beats.index("low") < beats.index("solution") < len(beats) - beats[::-1].index("ending")): fails.append("the beats are out of order (low moment, then the solution, then the ending)")
         else:
-            if qg and max(qg) > 60: fails.append(f"{max(qg):.0f} s without a question to the viewer (about every 45 s)")
+            if not is_flow(ep) and qg and max(qg) > 60: fails.append(f"{max(qg):.0f} s without a question to the viewer (about every 45 s)")
             if film.shots[0]["v0"] > 1.0 or not film.shots[0]["q"]: fails.append("the first shot must be the hook question, spoken in the first 5 seconds")
+        if is_flow(ep): flow_gate(film, total, ep, res, fails)
     res["fails"] = fails
     return res, ev
 

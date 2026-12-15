@@ -1,0 +1,39 @@
+# za_ep57 "Whose Giant Egg Is by the Water Hole?" (cartoon adventure, Savanna week: Tumble the baby elephant and the ostrich) - run note
+
+Started Dec 14 2026 about 3:10 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfVjK6wnkBxky8AKFi4): claim (commit 5a0f1b21), episode, art and score written, plan check, listen.py --episode and stills (commit 0c5f9b9b, 3:41 PM). That session left no run note and no commit after 3:41 PM.
+Finished Dec 14 2026 about 7:27 PM - 9:50 PM ET by the session's clock, by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfWmw92vtPvmPLTzq9G): `upload_guard.py --next adventure` listed za_ep57 under "unfinished_first", with no commit on it for 3h46m and no run note, so this build took it over (commit c5fc56f3) instead of starting the next title (za_ep58, clownfish).
+Slot: Dec 17 2026, 1:30 PM ET. Not uploaded (the 6:31 AM daily run does that). No browser, nothing on the PC.
+
+Setup: the session started with a full checkout (18 GB .git, detached at a commit already on origin/main, clean); it was deleted and the repo cloned light as the task says. setup.sh ok, hyperframes and the Python packages there. 2 CPU cores. `upload_guard.py --audit`: 309 live videos in the plans, 0 failures, 0 topic pairs.
+
+## Story and facts
+As the episode docstring describes (written by the 3:07 PM build): a giant egg in a little sandy nest by Tumble's water hole; guesses rock (Tumble), ball (Milo), coconut (Tumble), each settled by looking; someone big and feathery hurries past each time they tiptoe close; low moment (Tumble a little sad, Milo stays); Tumble's own idea: go far back, wait in the shade, quiet and still; the mama ostrich comes back and sits on her egg; the daddy comes too. Three facts with questions, copy-me moves on the spot (tiptoe, be still, run on the spot), the rhyme SAID by Tumble, the tune on instruments, two recap questions, closing rhyme, end tune, goodbye (no "Bye-bye"), Milo's like-and-subscribe line, closing intro. Nobody is hurt, lost, crying or trapped; nobody touches the egg or the birds.
+Facts: read at the source today by the 3:07 PM build (quotes in the docstring), and read AGAIN today by this build, about 7:35 PM ET, through the session's page reader: San Diego Zoo Wildlife Alliance, Ostrich (served as a stored copy retrieved Dec 14 2026 20:17 UTC) and Los Angeles Zoo, Ostrich (loaded live). Every line said in the film is on those pages: biggest bird (SDZ, LAZ), biggest egg (SDZ, LAZ), about 24 chicken eggs (SDZ only), cannot fly but runs very fast (SDZ, LAZ), the hen sits in the day and the male at night (SDZ, LAZ), females grayish brown and males black and white (SDZ, LAZ), big eyes (SDZ, LAZ), long legs and long neck (SDZ), a shallow nest scratched in the dirt (SDZ; LAZ says "excavated").
+
+## Checks done by this build (and what they showed)
+- Plan check: pass. 382.2 s (two intros 30.4 s, at 11.6 and 366.2 s), 760/760 words placed, 56/56 cuts on the half-beat, 8/8 songs on a beat, onset error mean 25.5 ms, no suspect word, longest gap 5.0 s, nothing over 6 s, 14 questions, longest stretch without a question 55.4 s.
+- `listen.py --episode za_ep57` before the render: key C (fit .95), tempo heard 95.3, no click, no silence; CLASH lines only the bed's known E4 over F2 (57.4, 147.4, 177.4, 237.4, 267.4 s), none inside the hook score or the tune shots (300.6-310.6, 343.8-348.8 s). Picture looked at.
+- Stills (16:9; no Short from an adventure), looked at: the end of every shot (57; look/part0-3.jpg), 18 middle stills of the moving moments (look/mid.jpg: the hook, the question signs, both feathery rushes, the ball rolling and bouncing, the coconut, the friend leaving into the grass, the mama walking in and sitting down, the daddy walking in, the egg board, the run board, both tune shots), and 4 close looks (look/z1.jpg). Nothing needed a fix before the render (see "Seen and left").
+- Render 1 (4K, tmux, about 7:39-8:33 PM ET) is the final render: --check4k 3840x2160; pace_check 0 stretches over 8 s (longest 7.0 s; SAME SHOT 8 over 8 s, 24%); MARK yes; BOOKENDS yes. Corner sheet looked at (look/corner.jpg): sky, trees, clouds, sun, sign corners; no word or face under the mark. 107 frames looked at (look/fin_0-4.jpg: the middle and 1 s before the end of every non-intro shot, one per intro shot, the last frame): every reveal on the right sign (GIANT, SMOOTH, NEST, EGG, SAD, OSTRICH, OSTRICH, OSTRICH, NO, FAR BACK, DADDY); the rhyme shots and both tune shots as planned; the film ends on the logo with the whole cast.
+- listen.py on the rendered file: -15.4 LUFS, true peak -1.3 dB, no clipped samples, no clicks, no silences, key C (fit .94). Picture looked at: even level, and one very short dip (to about -58 dB) where the closing intro joins at about 366 s, the same kind as the known dip at the intro join (OPEN engine item in IMPROVE, toon.mix_parts); listen.py did not call it a silence. listen.py measures, it does not hear.
+- AV1 encode (tmux, about 8:37-9:03 PM ET): cartoon/za_ep57.mp4, 382.2 s, 87 MB: --check4k 3840x2160, pace_check 0 over 8 s (longest 7.0 s), MARK yes, BOOKENDS yes. Corner sheet of the AV1 file looked at (look/corner_av1.jpg): as the render's. 107 frames of the AV1 file looked at (look/av1_0-4.jpg): every reveal on the right sign, nothing new seen.
+- Thumbnail (thumb.py, the drawing the 3:07 PM build wrote): looked at full size and at 168x94 (look/thumb_168.png): one giant egg in its nest, Milo peeking over the nest's rim, SO HUGE! (none of the title's words). Copied to brand/zoo/thumb_za_ep57.jpg.
+- review.py PASS (contact sheet studio/zoo3d/finished/review_za_ep57.png looked at). Hashtags `#TheAnimatedZoo #Ostrich #SavannaAnimals #KidsCartoon #KidsLearning` (hashtags.py --check OK). `upload_guard.py cartoon/za_ep57.mp4`: OK TO UPLOAD; it printed 21 of 20 uploads in the last 24 hours by the commit log: the daily run must count again in Studio before uploading.
+- After the render and the encode: the silent file, the HyperFrames artifacts and the work folder deleted.
+
+## Seen in the finished file and left
+- The answer words A COCONUT? and NIGHT: DADDY are small and tilted for their first moment (the word's entrance), as in earlier adventures.
+- In the warm-ending, tune and FAR BACK question shots Tumble stands about one and a half elephant lengths from the nest, with Milo between: "far back" reads as "a bit back", not very far.
+- The egg's lower shading stroke reads as a pale band across the egg in the thumbnail at full size (the same drawing as in the film; at 168x94 it reads as an egg).
+- The hook's egg is the same size as in the later nest shots; "so, so big" rests on the words and the close camera, not on a size comparison (the 24-chicken-eggs board shows the size later).
+
+## Not checked / open
+- Nobody has heard the voices, the hook score, the two tunes or the pronunciation (listen.py measures only).
+- The ostrich drawings come from art_zc_ep14; the sitting mama, the feathery blur, the rock, ball, coconut, run board and egg thumbnail (art_za_ep57) are a first look for the owner.
+- The 3:07 PM build's own look at its stills is in its commit message only (r1-r2, m1, s1, x1, f1); this build looked again at every shot itself.
+- review.py's cartoon notes ("no song/lesson spec found", "no --job given") as for every cartoon.
+- The session's clock is the source of every time here.
+
+## Final file
+- cartoon/za_ep57.mp4: AV1 4K (3840x2160), 382.2 s; review.py PASS.
+- Plan entry studio/upload_plan_3d.json: status to_upload, Dec 17 2026 1:30 PM, title "Whose Giant Egg Is by the Water Hole?", description (no '<' '>', no AI, no "subscribe", the channel boilerplate, where the facts come from, the hashtag line last), tags, thumb brand/zoo/thumb_za_ep57.jpg (SO HUGE!), seconds 382.2.

@@ -1,0 +1,389 @@
+START  14:08:56
+{
+ "length": 357.7,
+ "shots": 62,
+ "visual_changes": 439,
+ "mean_gap": 0.81,
+ "longest_gap": 5.32,
+ "longest_gap_at": 308.4,
+ "over_6s": [],
+ "places": [
+  "hotdunes",
+  "intro_gate",
+  "intro_logo",
+  "trail",
+  "dune_eve",
+  "oasis",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_pink"
+ ],
+ "questions": 3,
+ "longest_without_question": 298.8,
+ "first_words_at": 0.42,
+ "shot_mean": 5.77,
+ "main_intro": {
+  "at": [
+   16.6,
+   342.2
+  ],
+  "seconds": 29.9
+ },
+ "quiz": {
+  "questions": 2,
+  "at": [
+   298.8,
+   313.8
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "836/836",
+ "sync": {
+  "pauses_checked": 75,
+  "onset_err_mean_ms": 29.5,
+  "onset_err_max_ms": 110.0,
+  "suspect_words": [],
+  "cuts": 61,
+  "cuts_on_the_half_beat": 61,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (280ms)
+[Browser:WARN] GSAP target #s1_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s1_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s4c1,#s4c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s14c1,#s14c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s15c1,#s15c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s18_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s18_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s19_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s19_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s20_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s20_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s22_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s22_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s23_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s23_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s24_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s24_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s27_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s27_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s28_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s28_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s29_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s29_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s30_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s30_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s31_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s31_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s32_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s32_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s33_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s33_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s34_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s34_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s35_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s35_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s35_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s35_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s36_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s36_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s37_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s37_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s38_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s38_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s39_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s39_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s42_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s42_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s43_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s43_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s44_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s44_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s45_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s45_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s46_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s46_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s47_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s47_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s48_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s48_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s49_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s49_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s50_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s50_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s54c1,#s54c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s55c1,#s55c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s56_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s56_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s56_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s56_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s60c1,#s60c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s61c1,#s61c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] GSAP proxy flush complete (1582ms)
+[initSession:screenshot] pollHfReady complete (1631ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1642ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1642ms)
+[initSession:screenshot] media + fonts + tailwind ready (1650ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1692ms)
+
+  This project pins hyperframes@0.8.231 (latest 0.10.46).
+  Bump it: npx hyperframes@latest upgrade --project
+
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep48/zc_ep48.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep48/zc_ep48.mp4 357.7 s
+EXIT 0  14:49:44
+START --short 0 14:49:44
+{
+ "length": 93.1,
+ "shots": 15,
+ "visual_changes": 88,
+ "mean_gap": 1.06,
+ "longest_gap": 5.07,
+ "longest_gap_at": 4.2,
+ "over_6s": [],
+ "places": [
+  "trail",
+  "hotdunes"
+ ],
+ "picture_boards": [
+  "paper_pink"
+ ],
+ "questions": 1,
+ "longest_without_question": 93.1,
+ "first_words_at": 0.42,
+ "shot_mean": 6.21,
+ "main_intro": {
+  "at": [],
+  "seconds": 0
+ },
+ "fails": [],
+ "words_placed": "240/240",
+ "sync": {
+  "pauses_checked": 20,
+  "onset_err_mean_ms": 26.0,
+  "onset_err_max_ms": 70.0,
+  "suspect_words": [],
+  "cuts": 14,
+  "cuts_on_the_half_beat": 14,
+  "songs_entering_on_a_beat": "0/0",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (123ms)
+[Browser:WARN] GSAP target #s0c1,#s0c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s2_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s2_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s3_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s3_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s9c1,#s9c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s10c1,#s10c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-frown not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] GSAP proxy flush complete (290ms)
+[initSession:screenshot] pollHfReady complete (311ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (314ms)
+[initSession:screenshot] applyVideoMetadataHints complete (314ms)
+[initSession:screenshot] media + fonts + tailwind ready (319ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (337ms)
+4K 2160x3840 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep48/zc_ep48_short1.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep48/zc_ep48_short1.mp4 93.1 s
+EXIT 0 --short 0 14:59:14
+START --short 1 14:59:14
+{
+ "length": 90.8,
+ "shots": 18,
+ "visual_changes": 90,
+ "mean_gap": 1.01,
+ "longest_gap": 4.53,
+ "longest_gap_at": 82.3,
+ "over_6s": [],
+ "places": [
+  "hotdunes"
+ ],
+ "picture_boards": [],
+ "questions": 1,
+ "longest_without_question": 90.8,
+ "first_words_at": 0.42,
+ "shot_mean": 5.05,
+ "main_intro": {
+  "at": [],
+  "seconds": 0
+ },
+ "fails": [],
+ "words_placed": "226/226",
+ "sync": {
+  "pauses_checked": 22,
+  "onset_err_mean_ms": 30.0,
+  "onset_err_max_ms": 80.0,
+  "suspect_words": [],
+  "cuts": 17,
+  "cuts_on_the_half_beat": 17,
+  "songs_entering_on_a_beat": "0/0",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (297ms)
+[initSession:screenshot] GSAP proxy flush complete (308ms)
+[Browser:WARN] GSAP target #s1_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s1_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s3_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s3_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s4_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s4_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s5_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s5_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s6_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s6_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s9_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s9_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s15_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s15_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_sandy-frown not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (807ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (821ms)
+[initSession:screenshot] applyVideoMetadataHints complete (821ms)
+[initSession:screenshot] media + fonts + tailwind ready (828ms)
+[initSession:screenshot] static-frame dedup: disabled (verification cost cannot save captures) (1861ms)
+4K 2160x3840 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep48/zc_ep48_short2.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep48/zc_ep48_short2.mp4 90.8 s
+EXIT 0 --short 1 15:13:35
+START --short 2 15:13:35
+{
+ "length": 93.3,
+ "shots": 15,
+ "visual_changes": 77,
+ "mean_gap": 1.21,
+ "longest_gap": 4.53,
+ "longest_gap_at": 32.8,
+ "over_6s": [],
+ "places": [
+  "dune_eve",
+  "oasis"
+ ],
+ "picture_boards": [],
+ "questions": 1,
+ "longest_without_question": 93.3,
+ "first_words_at": 0.42,
+ "shot_mean": 6.22,
+ "main_intro": {
+  "at": [],
+  "seconds": 0
+ },
+ "fails": [],
+ "words_placed": "243/243",
+ "sync": {
+  "pauses_checked": 21,
+  "onset_err_mean_ms": 29.0,
+  "onset_err_max_ms": 110.0,
+  "suspect_words": [],
+  "cuts": 14,
+  "cuts_on_the_half_beat": 14,
+  "songs_entering_on_a_beat": "0/0",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (204ms)
+[Browser:WARN] GSAP target #s1_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s1_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s2_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s2_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s3_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s3_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s6_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s6_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s9_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s9_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_mama-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_mama-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-frown not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] GSAP proxy flush complete (416ms)
+[initSession:screenshot] pollHfReady complete (440ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (449ms)
+[initSession:screenshot] applyVideoMetadataHints complete (449ms)
+[initSession:screenshot] media + fonts + tailwind ready (464ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (486ms)
+4K 2160x3840 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep48/zc_ep48_short3.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep48/zc_ep48_short3.mp4 93.3 s
+EXIT 0 --short 2 15:24:13
+ALLDONE

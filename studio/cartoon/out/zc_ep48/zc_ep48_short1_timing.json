@@ -1,0 +1,2077 @@
+{
+ "id": "zc_ep48_short1",
+ "total": 93.12125000000006,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 93.1,
+  "shots": 15,
+  "visual_changes": 88,
+  "mean_gap": 1.06,
+  "longest_gap": 5.07,
+  "longest_gap_at": 4.2,
+  "over_6s": [],
+  "places": [
+   "trail",
+   "hotdunes"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.1,
+  "first_words_at": 0.42,
+  "shot_mean": 6.21,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "240/240",
+  "sync": {
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 26.0,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (pink) hook: tough knees?"
+  ],
+  [
+   0.3,
+   "action",
+   "it pulses"
+  ],
+  [
+   1.87,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new place",
+   "the rocky trail the long walk"
+  ],
+  [
+   4.16,
+   "action",
+   "mama walks"
+  ],
+  [
+   4.16,
+   "action",
+   "sandy walks"
+  ],
+  [
+   9.23,
+   "word",
+   "A LONG WAY!"
+  ],
+  [
+   12.49,
+   "action",
+   "milo flies"
+  ],
+  [
+   13.68,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   14.69,
+   "new shot",
+   "the rocky trail Sandy: can we rest?"
+  ],
+  [
+   14.71,
+   "action",
+   "sandy looks sleepy"
+  ],
+  [
+   16.41,
+   "action",
+   "sandy wobbles"
+  ],
+  [
+   16.41,
+   "word",
+   "SO TIRED!"
+  ],
+  [
+   18.58,
+   "action",
+   "sandy looks"
+  ],
+  [
+   19.38,
+   "new shot",
+   "the rocky trail Mama: we'll rest by the dune"
+  ],
+  [
+   19.39,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   19.76,
+   "action",
+   "mama nods"
+  ],
+  [
+   21.27,
+   "action",
+   "mama looks"
+  ],
+  [
+   21.27,
+   "word",
+   "REST TIME"
+  ],
+  [
+   22.43,
+   "action",
+   "mama looks"
+  ],
+  [
+   23.12,
+   "new shot",
+   "the rocky trail Milo is tired too"
+  ],
+  [
+   23.14,
+   "action",
+   "milo looks sleepy"
+  ],
+  [
+   23.41,
+   "word",
+   "PHEW!"
+  ],
+  [
+   26.14,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   28.67,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   29.78,
+   "action",
+   "milo hops"
+  ],
+  [
+   30.62,
+   "new place",
+   "the hot dunes at midday the hot sand shimmers"
+  ],
+  [
+   30.73,
+   "action",
+   "mama walks"
+  ],
+  [
+   30.73,
+   "action",
+   "sandy walks"
+  ],
+  [
+   35.34,
+   "action",
+   "the hot air shimmers"
+  ],
+  [
+   35.34,
+   "picture",
+   "ht"
+  ],
+  [
+   35.34,
+   "word",
+   "HOT SAND!"
+  ],
+  [
+   37.07,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   37.79,
+   "action",
+   "the hot air shimmers"
+  ],
+  [
+   37.79,
+   "picture",
+   "ht2"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the hot dunes at midday Milo looks for shade"
+  ],
+  [
+   40.23,
+   "action",
+   "milo flies"
+  ],
+  [
+   43.38,
+   "action",
+   "milo flies"
+  ],
+  [
+   43.38,
+   "action",
+   "the hot air shimmers"
+  ],
+  [
+   43.38,
+   "picture",
+   "ht"
+  ],
+  [
+   43.38,
+   "word",
+   "NO SHADE!"
+  ],
+  [
+   45.38,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   46.56,
+   "new shot",
+   "the hot dunes at midday Sandy: how can we lie down?"
+  ],
+  [
+   46.58,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   46.86,
+   "action",
+   "the hot air shimmers"
+  ],
+  [
+   46.86,
+   "picture",
+   "ht"
+  ],
+  [
+   47.69,
+   "action",
+   "sandy looks"
+  ],
+  [
+   49.7,
+   "action",
+   "sandy looks"
+  ],
+  [
+   49.7,
+   "word",
+   "LIE DOWN?"
+  ],
+  [
+   50.94,
+   "new shot",
+   "the hot dunes at midday Mama: look at my knees"
+  ],
+  [
+   50.96,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   51.52,
+   "action",
+   "mama nods"
+  ],
+  [
+   53.68,
+   "word",
+   "SOMETHING SPECIAL"
+  ],
+  [
+   55.92,
+   "action",
+   "mama looks"
+  ],
+  [
+   56.88,
+   "new place",
+   "the picture board (pink) fact: pads on the knees and chest"
+  ],
+  [
+   59.28,
+   "action",
+   "it pulses"
+  ],
+  [
+   59.28,
+   "word",
+   "KNEE PADS"
+  ],
+  [
+   60.26,
+   "action",
+   "mama looks"
+  ],
+  [
+   64.31,
+   "action",
+   "it pulses"
+  ],
+  [
+   64.31,
+   "action",
+   "mama looks"
+  ],
+  [
+   64.31,
+   "word",
+   "CHEST PAD"
+  ],
+  [
+   65.31,
+   "new shot",
+   "the picture board (pink) fact: the pads protect from hot sand"
+  ],
+  [
+   66.21,
+   "action",
+   "mama: front"
+  ],
+  [
+   66.78,
+   "action",
+   "it pulses"
+  ],
+  [
+   66.78,
+   "word",
+   "SAFE ON HOT SAND"
+  ],
+  [
+   69.66,
+   "action",
+   "mama: down"
+  ],
+  [
+   70.14,
+   "action",
+   "it pulses"
+  ],
+  [
+   71.25,
+   "new place",
+   "the hot dunes at midday Sandy: like leather cushions"
+  ],
+  [
+   71.27,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   71.95,
+   "action",
+   "sandy looks"
+  ],
+  [
+   74.96,
+   "action",
+   "sandy looks"
+  ],
+  [
+   74.96,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   74.96,
+   "word",
+   "CUSHIONS!"
+  ],
+  [
+   75.94,
+   "new shot",
+   "the hot dunes at midday Sandy: show me how"
+  ],
+  [
+   75.96,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   76.45,
+   "action",
+   "sandy hops"
+  ],
+  [
+   80.16,
+   "action",
+   "sandy nods"
+  ],
+  [
+   80.16,
+   "word",
+   "SHOW ME!"
+  ],
+  [
+   81.25,
+   "new shot",
+   "the hot dunes at midday Mama: a special order"
+  ],
+  [
+   81.27,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   81.84,
+   "action",
+   "mama nods"
+  ],
+  [
+   85.2,
+   "action",
+   "mama looks"
+  ],
+  [
+   85.2,
+   "word",
+   "1, 2!"
+  ],
+  [
+   85.94,
+   "new shot",
+   "the hot dunes at midday Milo watches: what first?"
+  ],
+  [
+   86.7,
+   "action",
+   "milo flies"
+  ],
+  [
+   89.41,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   91.64,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   91.64,
+   "word",
+   "FIRST?"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_pink",
+   "say": "Why do camels have tough knees? Look closely!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.1662916666666665,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.27
+    ],
+    [
+     "do",
+     0.27,
+     0.39
+    ],
+    [
+     "camels",
+     0.39,
+     0.9
+    ],
+    [
+     "have",
+     0.9,
+     1.12
+    ],
+    [
+     "tough",
+     1.12,
+     1.45
+    ],
+    [
+     "knees?",
+     1.45,
+     1.98
+    ],
+    [
+     "Look",
+     2.25,
+     2.45
+    ],
+    [
+     "closely!",
+     2.45,
+     3.166
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: tough knees?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "trail",
+   "say": "It is the middle of a hot, sunny day. Sandy and Mama have walked a long, long way across the desert, with Milo flying beside them.",
+   "t0": 4.0625,
+   "t1": 14.6875,
+   "v0": 4.126291666666667,
+   "dur": 10.30975,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.25
+    ],
+    [
+     "is",
+     0.25,
+     0.52
+    ],
+    [
+     "the",
+     0.52,
+     0.59
+    ],
+    [
+     "middle",
+     0.59,
+     0.96
+    ],
+    [
+     "of",
+     0.96,
+     1.08
+    ],
+    [
+     "a",
+     1.08,
+     1.12
+    ],
+    [
+     "hot,",
+     1.12,
+     1.82
+    ],
+    [
+     "sunny",
+     1.82,
+     2.23
+    ],
+    [
+     "day.",
+     2.23,
+     2.65
+    ],
+    [
+     "Sandy",
+     3.36,
+     3.88
+    ],
+    [
+     "and",
+     3.88,
+     3.99
+    ],
+    [
+     "Mama",
+     3.99,
+     4.42
+    ],
+    [
+     "have",
+     4.42,
+     4.7
+    ],
+    [
+     "walked",
+     4.7,
+     5.06
+    ],
+    [
+     "a",
+     5.06,
+     5.1
+    ],
+    [
+     "long,",
+     5.1,
+     5.83
+    ],
+    [
+     "long",
+     5.83,
+     6.39
+    ],
+    [
+     "way",
+     6.39,
+     6.68
+    ],
+    [
+     "across",
+     6.68,
+     7.12
+    ],
+    [
+     "the",
+     7.12,
+     7.21
+    ],
+    [
+     "desert,",
+     7.21,
+     7.82
+    ],
+    [
+     "with",
+     8.18,
+     8.36
+    ],
+    [
+     "Milo",
+     8.36,
+     8.93
+    ],
+    [
+     "flying",
+     8.93,
+     9.55
+    ],
+    [
+     "beside",
+     9.55,
+     10.05
+    ],
+    [
+     "them.",
+     10.05,
+     10.29
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the long walk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "trail",
+   "say": "Mama, my legs are so tired! Can we stop for a little rest?",
+   "t0": 14.6875,
+   "t1": 19.375,
+   "v0": 14.976041666666665,
+   "dur": 4.101291666666667,
+   "words": [
+    [
+     "Mama,",
+     0.01,
+     0.56
+    ],
+    [
+     "my",
+     0.56,
+     0.73
+    ],
+    [
+     "legs",
+     0.73,
+     1.1
+    ],
+    [
+     "are",
+     1.1,
+     1.17
+    ],
+    [
+     "so",
+     1.17,
+     1.43
+    ],
+    [
+     "tired!",
+     1.43,
+     2.09
+    ],
+    [
+     "Can",
+     2.52,
+     2.66
+    ],
+    [
+     "we",
+     2.66,
+     2.76
+    ],
+    [
+     "stop",
+     2.76,
+     3.15
+    ],
+    [
+     "for",
+     3.15,
+     3.3
+    ],
+    [
+     "a",
+     3.3,
+     3.33
+    ],
+    [
+     "little",
+     3.33,
+     3.6
+    ],
+    [
+     "rest?",
+     3.6,
+     4.1
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sandy: can we rest?",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "trail",
+   "say": "Of course, little one. We'll rest by the big sand dune.",
+   "t0": 19.375,
+   "t1": 23.125,
+   "v0": 19.617333333333335,
+   "dur": 3.240125,
+   "words": [
+    [
+     "Of",
+     0.01,
+     0.14
+    ],
+    [
+     "course,",
+     0.14,
+     0.6
+    ],
+    [
+     "little",
+     0.6,
+     0.85
+    ],
+    [
+     "one.",
+     0.85,
+     1.17
+    ],
+    [
+     "We'll",
+     1.52,
+     1.65
+    ],
+    [
+     "rest",
+     1.65,
+     1.97
+    ],
+    [
+     "by",
+     1.97,
+     2.11
+    ],
+    [
+     "the",
+     2.11,
+     2.21
+    ],
+    [
+     "big",
+     2.21,
+     2.43
+    ],
+    [
+     "sand",
+     2.43,
+     2.81
+    ],
+    [
+     "dune.",
+     2.81,
+     3.24
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama: we'll rest by the dune",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "trail",
+   "say": "Phew! Milo is tired, too. Flying all morning in the hot sun is hard work, for a little bird.",
+   "t0": 23.125,
+   "t1": 30.625,
+   "v0": 23.397458333333336,
+   "dur": 6.856125,
+   "words": [
+    [
+     "Phew!",
+     0.01,
+     0.53
+    ],
+    [
+     "Milo",
+     0.53,
+     1.0
+    ],
+    [
+     "is",
+     1.0,
+     1.19
+    ],
+    [
+     "tired,",
+     1.19,
+     1.73
+    ],
+    [
+     "too.",
+     1.73,
+     2.17
+    ],
+    [
+     "Flying",
+     2.74,
+     3.27
+    ],
+    [
+     "all",
+     3.27,
+     3.49
+    ],
+    [
+     "morning",
+     3.49,
+     3.91
+    ],
+    [
+     "in",
+     3.91,
+     3.99
+    ],
+    [
+     "the",
+     3.99,
+     4.05
+    ],
+    [
+     "hot",
+     4.05,
+     4.38
+    ],
+    [
+     "sun",
+     4.38,
+     4.74
+    ],
+    [
+     "is",
+     4.74,
+     4.93
+    ],
+    [
+     "hard",
+     4.93,
+     5.27
+    ],
+    [
+     "work,",
+     5.27,
+     5.83
+    ],
+    [
+     "for",
+     5.83,
+     6.06
+    ],
+    [
+     "a",
+     6.06,
+     6.11
+    ],
+    [
+     "little",
+     6.11,
+     6.38
+    ],
+    [
+     "bird.",
+     6.38,
+     6.856
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo is tired too",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "So they walk over to the big dune. But here, the sand is very hot. Look how the air above it shimmers in the sun!",
+   "t0": 30.625,
+   "t1": 39.375,
+   "v0": 30.793583333333338,
+   "dur": 8.353416666666666,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.18
+    ],
+    [
+     "they",
+     0.18,
+     0.31
+    ],
+    [
+     "walk",
+     0.31,
+     0.7
+    ],
+    [
+     "over",
+     0.7,
+     1.04
+    ],
+    [
+     "to",
+     1.04,
+     1.17
+    ],
+    [
+     "the",
+     1.17,
+     1.26
+    ],
+    [
+     "big",
+     1.26,
+     1.57
+    ],
+    [
+     "dune.",
+     1.57,
+     2.1
+    ],
+    [
+     "But",
+     2.53,
+     2.66
+    ],
+    [
+     "here,",
+     2.66,
+     3.2
+    ],
+    [
+     "the",
+     3.47,
+     3.56
+    ],
+    [
+     "sand",
+     3.56,
+     4.02
+    ],
+    [
+     "is",
+     4.02,
+     4.19
+    ],
+    [
+     "very",
+     4.19,
+     4.55
+    ],
+    [
+     "hot.",
+     4.55,
+     5.12
+    ],
+    [
+     "Look",
+     5.67,
+     5.91
+    ],
+    [
+     "how",
+     5.91,
+     6.11
+    ],
+    [
+     "the",
+     6.11,
+     6.28
+    ],
+    [
+     "air",
+     6.28,
+     6.61
+    ],
+    [
+     "above",
+     6.61,
+     6.87
+    ],
+    [
+     "it",
+     6.87,
+     7.0
+    ],
+    [
+     "shimmers",
+     7.0,
+     7.6
+    ],
+    [
+     "in",
+     7.6,
+     7.73
+    ],
+    [
+     "the",
+     7.73,
+     7.8
+    ],
+    [
+     "sun!",
+     7.8,
+     8.35
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the hot sand shimmers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Milo looks around for a cool spot. But there is no shade here, only bright, hot sand.",
+   "t0": 39.375,
+   "t1": 46.5625,
+   "v0": 39.687000000000005,
+   "dur": 6.604791666666666,
+   "words": [
+    [
+     "Milo",
+     0.01,
+     0.54
+    ],
+    [
+     "looks",
+     0.54,
+     0.88
+    ],
+    [
+     "around",
+     0.88,
+     1.26
+    ],
+    [
+     "for",
+     1.26,
+     1.46
+    ],
+    [
+     "a",
+     1.46,
+     1.49
+    ],
+    [
+     "cool",
+     1.49,
+     1.86
+    ],
+    [
+     "spot.",
+     1.86,
+     2.51
+    ],
+    [
+     "But",
+     2.98,
+     3.11
+    ],
+    [
+     "there",
+     3.11,
+     3.28
+    ],
+    [
+     "is",
+     3.28,
+     3.42
+    ],
+    [
+     "no",
+     3.42,
+     3.69
+    ],
+    [
+     "shade",
+     3.69,
+     4.18
+    ],
+    [
+     "here,",
+     4.18,
+     4.57
+    ],
+    [
+     "only",
+     4.85,
+     5.18
+    ],
+    [
+     "bright,",
+     5.18,
+     5.69
+    ],
+    [
+     "hot",
+     5.69,
+     6.05
+    ],
+    [
+     "sand.",
+     6.05,
+     6.6
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo looks for shade",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Ooh, Mama! The sand is so hot. How can we lie down on it?",
+   "t0": 46.5625,
+   "t1": 50.9375,
+   "v0": 46.83179166666667,
+   "dur": 3.8986666666666667,
+   "words": [
+    [
+     "Ooh,",
+     0.02,
+     0.17
+    ],
+    [
+     "Mama!",
+     0.17,
+     0.62
+    ],
+    [
+     "The",
+     0.78,
+     0.86
+    ],
+    [
+     "sand",
+     0.86,
+     1.21
+    ],
+    [
+     "is",
+     1.21,
+     1.28
+    ],
+    [
+     "so",
+     1.28,
+     1.55
+    ],
+    [
+     "hot.",
+     1.55,
+     2.09
+    ],
+    [
+     "How",
+     2.44,
+     2.63
+    ],
+    [
+     "can",
+     2.63,
+     2.76
+    ],
+    [
+     "we",
+     2.76,
+     2.87
+    ],
+    [
+     "lie",
+     2.87,
+     3.13
+    ],
+    [
+     "down",
+     3.13,
+     3.42
+    ],
+    [
+     "on",
+     3.42,
+     3.62
+    ],
+    [
+     "it?",
+     3.62,
+     3.899
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sandy: how can we lie down?",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Don't worry, Sandy. Camels have something special for hot sand. Look at my knees!",
+   "t0": 50.9375,
+   "t1": 56.875,
+   "v0": 51.27045833333333,
+   "dur": 5.192458333333334,
+   "words": [
+    [
+     "Don't",
+     0.01,
+     0.25
+    ],
+    [
+     "worry,",
+     0.25,
+     0.61
+    ],
+    [
+     "Sandy.",
+     0.61,
+     1.17
+    ],
+    [
+     "Camels",
+     1.46,
+     1.88
+    ],
+    [
+     "have",
+     1.88,
+     2.07
+    ],
+    [
+     "something",
+     2.07,
+     2.41
+    ],
+    [
+     "special",
+     2.41,
+     2.84
+    ],
+    [
+     "for",
+     2.84,
+     2.99
+    ],
+    [
+     "hot",
+     2.99,
+     3.28
+    ],
+    [
+     "sand.",
+     3.28,
+     3.76
+    ],
+    [
+     "Look",
+     4.25,
+     4.43
+    ],
+    [
+     "at",
+     4.43,
+     4.5
+    ],
+    [
+     "my",
+     4.5,
+     4.65
+    ],
+    [
+     "knees!",
+     4.65,
+     5.19
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama: look at my knees",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Mama has thick, tough pads on her knees, made of leathery skin. And there is one more big pad, right on her chest!",
+   "t0": 56.875,
+   "t1": 65.3125,
+   "v0": 57.002916666666664,
+   "dur": 7.947,
+   "words": [
+    [
+     "Mama",
+     0.0,
+     0.43
+    ],
+    [
+     "has",
+     0.43,
+     0.76
+    ],
+    [
+     "thick,",
+     0.76,
+     1.29
+    ],
+    [
+     "tough",
+     1.29,
+     1.62
+    ],
+    [
+     "pads",
+     1.62,
+     2.1
+    ],
+    [
+     "on",
+     2.1,
+     2.18
+    ],
+    [
+     "her",
+     2.18,
+     2.28
+    ],
+    [
+     "knees,",
+     2.28,
+     2.91
+    ],
+    [
+     "made",
+     2.91,
+     3.15
+    ],
+    [
+     "of",
+     3.15,
+     3.26
+    ],
+    [
+     "leathery",
+     3.26,
+     3.72
+    ],
+    [
+     "skin.",
+     3.72,
+     4.32
+    ],
+    [
+     "And",
+     4.96,
+     5.07
+    ],
+    [
+     "there",
+     5.07,
+     5.21
+    ],
+    [
+     "is",
+     5.21,
+     5.37
+    ],
+    [
+     "one",
+     5.37,
+     5.62
+    ],
+    [
+     "more",
+     5.62,
+     5.86
+    ],
+    [
+     "big",
+     5.86,
+     6.14
+    ],
+    [
+     "pad,",
+     6.14,
+     6.79
+    ],
+    [
+     "right",
+     6.79,
+     7.12
+    ],
+    [
+     "on",
+     7.12,
+     7.21
+    ],
+    [
+     "her",
+     7.21,
+     7.31
+    ],
+    [
+     "chest!",
+     7.31,
+     7.947
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: pads on the knees and chest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "These tough pads protect a camel from the hot sand, when it kneels down on it.",
+   "t0": 65.3125,
+   "t1": 71.25,
+   "v0": 65.48991666666667,
+   "dur": 5.426125,
+   "words": [
+    [
+     "These",
+     0.0,
+     0.37
+    ],
+    [
+     "tough",
+     0.37,
+     0.72
+    ],
+    [
+     "pads",
+     0.72,
+     1.29
+    ],
+    [
+     "protect",
+     1.29,
+     1.82
+    ],
+    [
+     "a",
+     1.82,
+     1.86
+    ],
+    [
+     "camel",
+     1.86,
+     2.4
+    ],
+    [
+     "from",
+     2.4,
+     2.59
+    ],
+    [
+     "the",
+     2.59,
+     2.66
+    ],
+    [
+     "hot",
+     2.66,
+     3.03
+    ],
+    [
+     "sand,",
+     3.03,
+     3.58
+    ],
+    [
+     "when",
+     3.98,
+     4.09
+    ],
+    [
+     "it",
+     4.09,
+     4.17
+    ],
+    [
+     "kneels",
+     4.17,
+     4.65
+    ],
+    [
+     "down",
+     4.65,
+     4.95
+    ],
+    [
+     "on",
+     4.95,
+     5.16
+    ],
+    [
+     "it.",
+     5.16,
+     5.426
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: the pads protect from hot sand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Ooh! Your knees look bumpy and tough, Mama, like little leather cushions!",
+   "t0": 71.25,
+   "t1": 75.9375,
+   "v0": 71.45604166666668,
+   "dur": 4.210625,
+   "words": [
+    [
+     "Ooh!",
+     0.02,
+     0.29
+    ],
+    [
+     "Your",
+     0.29,
+     0.49
+    ],
+    [
+     "knees",
+     0.49,
+     0.79
+    ],
+    [
+     "look",
+     0.79,
+     0.98
+    ],
+    [
+     "bumpy",
+     0.98,
+     1.38
+    ],
+    [
+     "and",
+     1.38,
+     1.51
+    ],
+    [
+     "tough,",
+     1.51,
+     1.98
+    ],
+    [
+     "Mama,",
+     1.98,
+     2.49
+    ],
+    [
+     "like",
+     2.83,
+     3.02
+    ],
+    [
+     "little",
+     3.02,
+     3.26
+    ],
+    [
+     "leather",
+     3.26,
+     3.5
+    ],
+    [
+     "cushions!",
+     3.5,
+     4.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sandy: like leather cushions",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Tough pads! Mama, I want to kneel down just like you. Please show me how!",
+   "t0": 75.9375,
+   "t1": 81.25,
+   "v0": 76.20666666666669,
+   "dur": 4.736,
+   "words": [
+    [
+     "Tough",
+     0.0,
+     0.24
+    ],
+    [
+     "pads!",
+     0.24,
+     0.86
+    ],
+    [
+     "Mama,",
+     1.19,
+     1.75
+    ],
+    [
+     "I",
+     1.75,
+     1.84
+    ],
+    [
+     "want",
+     1.84,
+     2.05
+    ],
+    [
+     "to",
+     2.05,
+     2.13
+    ],
+    [
+     "kneel",
+     2.13,
+     2.36
+    ],
+    [
+     "down",
+     2.36,
+     2.7
+    ],
+    [
+     "just",
+     2.7,
+     2.93
+    ],
+    [
+     "like",
+     2.93,
+     3.14
+    ],
+    [
+     "you.",
+     3.14,
+     3.39
+    ],
+    [
+     "Please",
+     3.61,
+     3.95
+    ],
+    [
+     "show",
+     3.95,
+     4.14
+    ],
+    [
+     "me",
+     4.14,
+     4.25
+    ],
+    [
+     "how!",
+     4.25,
+     4.736
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sandy: show me how",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Watch carefully, then. A camel kneels down in a special order.",
+   "t0": 81.25,
+   "t1": 85.9375,
+   "v0": 81.4826666666667,
+   "dur": 4.1025,
+   "words": [
+    [
+     "Watch",
+     0.02,
+     0.36
+    ],
+    [
+     "carefully,",
+     0.36,
+     0.91
+    ],
+    [
+     "then.",
+     0.91,
+     1.3
+    ],
+    [
+     "A",
+     1.86,
+     1.92
+    ],
+    [
+     "camel",
+     1.92,
+     2.35
+    ],
+    [
+     "kneels",
+     2.35,
+     2.72
+    ],
+    [
+     "down",
+     2.72,
+     3.08
+    ],
+    [
+     "in",
+     3.08,
+     3.19
+    ],
+    [
+     "a",
+     3.19,
+     3.22
+    ],
+    [
+     "special",
+     3.22,
+     3.72
+    ],
+    [
+     "order.",
+     3.72,
+     4.1
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama: a special order",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Milo flutters up high above them, so he can see everything. What will Mama do first?",
+   "t0": 85.9375,
+   "t1": 92.72125000000005,
+   "v0": 86.12516666666671,
+   "dur": 6.176083333333334,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.57
+    ],
+    [
+     "flutters",
+     0.57,
+     1.14
+    ],
+    [
+     "up",
+     1.14,
+     1.33
+    ],
+    [
+     "high",
+     1.33,
+     1.7
+    ],
+    [
+     "above",
+     1.7,
+     2.07
+    ],
+    [
+     "them,",
+     2.07,
+     2.36
+    ],
+    [
+     "so",
+     2.56,
+     2.7
+    ],
+    [
+     "he",
+     2.7,
+     2.81
+    ],
+    [
+     "can",
+     2.81,
+     2.97
+    ],
+    [
+     "see",
+     2.97,
+     3.28
+    ],
+    [
+     "everything.",
+     3.28,
+     4.03
+    ],
+    [
+     "What",
+     4.56,
+     4.72
+    ],
+    [
+     "will",
+     4.72,
+     4.83
+    ],
+    [
+     "Mama",
+     4.83,
+     5.28
+    ],
+    [
+     "do",
+     5.28,
+     5.51
+    ],
+    [
+     "first?",
+     5.51,
+     6.176
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo watches: what first?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

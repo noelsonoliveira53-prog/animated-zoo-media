@@ -7434,12 +7434,45 @@
   "date": "2026-12-20",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Lives in the Wiggly Sea Garden?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 15 2026 about 9:00 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfVWZeDatWYmGYNu1Ry): Ocean week, Tula the sea turtle and the clownfish in the sea anemone. First adventure under FLOW (one story, one random quiz at the end)."
+  "note": "Claimed Dec 15 2026 about 9:00 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfVWZeDatWYmGYNu1Ry): Ocean week, Tula the sea turtle and the clownfish in the sea anemone. First adventure under FLOW (one story, one random quiz at the end). Finished Dec 15 2026 about 11:40 AM ET by that build (run note docs/cartoon/runs/za_ep58.md): facts read at the source today, plan check (FLOW gate) exit 0, listen.py --episode before rendering, stills of every shot (r1-r5), 4K render 2 of 2 (render 1's frames found the clownfish cut at the edge in four shots and no fish in the 'excuse me' shot; fixed), pace 0 over 8 s, watermark and corner sheets, bookends, 107 frames of render 2 and 57 of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tune.",
+  "description": "Who lives in the wiggly sea garden? A flash of orange zips into the soft, waving arms on Tula's reef, and Tula the sea turtle wants to meet whoever lives there. But every time she comes close, the orange friend hides! Rushing in, looking down from the sky, sneaking through the seagrass... nothing works. Then Milo and Tula find a kinder way. A gentle ocean story for ages 2-6 about patience and being a good neighbour, with a little tune and a quiz at the end.\nKids see that a clownfish is bright orange with three white stripes, that it lives among the wiggly arms (tentacles) of a sea anemone, that the arms sting other fish but the clownfish isn't bothered by them, so its home keeps it safe, and that it stays close to home.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (clown anemonefish); Georgia Aquarium (clown anemonefish); Aquarium of the Pacific (clown anemonefish); Ocean Conservancy (clownfish); Florida Museum of Natural History (clown anemonefish).\n\n#TheAnimatedZoo #Clownfish #OceanAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "clownfish",
+   "clownfish for kids",
+   "sea anemone",
+   "clownfish and anemone",
+   "where do clownfish live",
+   "sea turtle for kids",
+   "ocean animals for kids",
+   "sea animals for kids",
+   "under the sea",
+   "coral reef for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep58.jpg",
+  "thumb_text": "PEEK-A-BOO!",
+  "seconds": 339.7,
+  "hashtags_topic": [
+   "#Clownfish",
+   "#OceanAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Clownfish",
+   "#OceanAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

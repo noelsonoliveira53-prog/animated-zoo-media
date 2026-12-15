@@ -7221,13 +7221,13 @@
   "date": "2026-12-16",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Hopping Across the Desert at Night?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 14 2026 about 8:55 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfXA4uKF15pXfDBX4Fd): Desert week, Sandy the baby camel and the jerboa. Five new adventure themes written into docs/cartoon/build_plan.py first (every title had a plan entry). Built and checked the same day (run note docs/cartoon/runs/za_ep56.md): facts read at the source today, plan check, listen.py --episode, stills of every shot (end r1-r3, middle, start, fix rounds f1-f8), 4K render 1 of 1, pace 0 over 8 s (longest 6.8 s), watermark and corner sheets, bookends, frames of the render (103) and of the AV1 file (103), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes; the jerboa drawing is new.",
+  "note": "Claimed Dec 14 2026 about 8:55 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfXA4uKF15pXfDBX4Fd): Desert week, Sandy the baby camel and the jerboa. Five new adventure themes written into docs/cartoon/build_plan.py first (every title had a plan entry). Built and checked the same day (run note docs/cartoon/runs/za_ep56.md): facts read at the source today, plan check, listen.py --episode, stills of every shot (end r1-r3, middle, start, fix rounds f1-f8), 4K render 1 of 1, pace 0 over 8 s (longest 6.8 s), watermark and corner sheets, bookends, frames of the render (103) and of the AV1 file (103), listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tunes; the jerboa drawing is new. | Scheduled by the Dec 15 daily run (session_014CFVfWL5PkBqf95LuzFFqQ) for Dec 16 1:30 PM ET; Studio confirmation read.",
   "description": "Who is hopping across the desert at night? Every morning there are little footprints on the sand by Sandy's camp, and Sandy the baby camel wants to know who made them. Is it a bouncing ball? The little grasshopper? A bird, like Milo? Then Sandy has her very own idea: stay up with Mama when the moon comes up, and watch very quietly. A gentle desert adventure for ages 2-6 about patience and waiting, with questions to answer, moves to copy and a little tune.\nKids see that a jerboa hops on its long back legs, that jerboas come out at night when the desert is cool and sleep in a burrow under the sand in the hot day, and that a jerboa's long tail helps it balance.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nAnimal Diversity Web, University of Michigan (lesser Egyptian jerboa); A-Z Animals (jerboa); DesertUSA (the jerboa).\n\n#TheAnimatedZoo #Jerboa #DesertAnimals #KidsCartoon #KidsLearning",
   "tags": [
    "jerboa",
@@ -7260,7 +7260,9 @@
    "#DesertAnimals",
    "#KidsCartoon",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "wU7rvLu93-w",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep46.mp4",

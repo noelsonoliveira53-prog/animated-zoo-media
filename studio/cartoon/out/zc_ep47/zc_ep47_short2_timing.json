@@ -1,0 +1,2102 @@
+{
+ "id": "zc_ep47_short2",
+ "total": 94.45262500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.5,
+  "shots": 14,
+  "visual_changes": 114,
+  "mean_gap": 0.83,
+  "longest_gap": 3.44,
+  "longest_gap_at": 64.1,
+  "over_6s": [],
+  "places": [
+   "savnight",
+   "savdusk"
+  ],
+  "picture_boards": [],
+  "questions": 1,
+  "longest_without_question": 94.5,
+  "first_words_at": 0.42,
+  "shot_mean": 6.75,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "222/222",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 28.7,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the savanna at night hook: asleep on its feet?"
+  ],
+  [
+   0.1,
+   "action",
+   "mama breathes slowly"
+  ],
+  [
+   0.3,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   0.3,
+   "picture",
+   "zz"
+  ],
+  [
+   1.97,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new place",
+   "the savanna at sunset sunset: wide awake"
+  ],
+  [
+   4.16,
+   "action",
+   "tumble walks"
+  ],
+  [
+   5.7,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   6.62,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   9.6,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   10.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   10.39,
+   "word",
+   "WIDE AWAKE!"
+  ],
+  [
+   10.75,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   11.56,
+   "new place",
+   "the savanna at night the moon is high: still awake"
+  ],
+  [
+   12.3,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   12.3,
+   "word",
+   "THE MOON!"
+  ],
+  [
+   14.04,
+   "action",
+   "mama nods"
+  ],
+  [
+   15.35,
+   "action",
+   "milo hops"
+  ],
+  [
+   15.77,
+   "action",
+   "aunt flaps an ear"
+  ],
+  [
+   17.13,
+   "action",
+   "aunt's trunk moves"
+  ],
+  [
+   17.84,
+   "action",
+   "aunt's trunk moves"
+  ],
+  [
+   18.75,
+   "new shot",
+   "the savanna at night Tumble: why still awake?"
+  ],
+  [
+   18.77,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   19.98,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   19.98,
+   "word",
+   "SO LATE!"
+  ],
+  [
+   20.62,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   21.79,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   23.41,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   24.38,
+   "new shot",
+   "the savanna at night fact: they sleep in the early hours"
+  ],
+  [
+   24.51,
+   "action",
+   "milo hops"
+  ],
+  [
+   27.62,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   27.62,
+   "word",
+   "EARLY MORNING"
+  ],
+  [
+   28.68,
+   "action",
+   "milo hops"
+  ],
+  [
+   30.15,
+   "word",
+   "BEFORE SUNRISE"
+  ],
+  [
+   30.53,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   31.88,
+   "new shot",
+   "the savanna at night they wait: something happens"
+  ],
+  [
+   33.43,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   33.43,
+   "action",
+   "tumble looks sleepy"
+  ],
+  [
+   33.43,
+   "word",
+   "WAIT..."
+  ],
+  [
+   35.89,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   37.52,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   37.98,
+   "action",
+   "mama nods"
+  ],
+  [
+   39.06,
+   "new shot",
+   "the savanna at night Mama falls asleep: trunk on the ground"
+  ],
+  [
+   39.81,
+   "action",
+   "mama blinks slowly"
+  ],
+  [
+   40.71,
+   "action",
+   "mama falls asleep"
+  ],
+  [
+   40.71,
+   "word",
+   "EYES CLOSED"
+  ],
+  [
+   44.0,
+   "action",
+   "the end of her trunk rests on the ground"
+  ],
+  [
+   45.5,
+   "action",
+   "mama breathes slowly"
+  ],
+  [
+   46.11,
+   "action",
+   "it pulses"
+  ],
+  [
+   46.11,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   46.11,
+   "picture",
+   "zz"
+  ],
+  [
+   46.11,
+   "word",
+   "ON THE GROUND!"
+  ],
+  [
+   47.19,
+   "new shot",
+   "the savanna at night Tumble: she's asleep standing up"
+  ],
+  [
+   47.21,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   48.47,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   48.47,
+   "word",
+   "ASLEEP!"
+  ],
+  [
+   49.61,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   50.11,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   51.11,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   52.19,
+   "new shot",
+   "the savanna at night fact: much of their sleep is standing up"
+  ],
+  [
+   52.29,
+   "action",
+   "mama breathes slowly"
+  ],
+  [
+   52.39,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   52.39,
+   "picture",
+   "zz"
+  ],
+  [
+   52.44,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.44,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   55.5,
+   "word",
+   "STANDING UP!"
+  ],
+  [
+   56.99,
+   "action",
+   "it pulses"
+  ],
+  [
+   57.4,
+   "action",
+   "it pulses"
+  ],
+  [
+   57.84,
+   "action",
+   "it pulses"
+  ],
+  [
+   58.39,
+   "action",
+   "it pulses"
+  ],
+  [
+   59.38,
+   "new shot",
+   "the savanna at night fact: the herd sleeps together"
+  ],
+  [
+   59.58,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   59.58,
+   "picture",
+   "zz"
+  ],
+  [
+   60.5,
+   "action",
+   "aunt blinks slowly"
+  ],
+  [
+   61.4,
+   "action",
+   "aunt falls asleep"
+  ],
+  [
+   61.4,
+   "action",
+   "the end of her trunk rests on the ground"
+  ],
+  [
+   61.81,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   61.81,
+   "picture",
+   "zz2"
+  ],
+  [
+   63.76,
+   "word",
+   "THE WHOLE HERD"
+  ],
+  [
+   64.06,
+   "action",
+   "aunt breathes slowly"
+  ],
+  [
+   67.5,
+   "new shot",
+   "the savanna at night Tumble tries to sleep standing up"
+  ],
+  [
+   67.52,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   68.27,
+   "action",
+   "tumble hops"
+  ],
+  [
+   68.27,
+   "word",
+   "LIKE MAMA!"
+  ],
+  [
+   68.52,
+   "action",
+   "tumble blinks slowly"
+  ],
+  [
+   69.42,
+   "action",
+   "tumble falls asleep"
+  ],
+  [
+   71.25,
+   "new shot",
+   "the savanna at night Tumble wobbles and lies down"
+  ],
+  [
+   73.33,
+   "action",
+   "Tumble wobbles"
+  ],
+  [
+   74.15,
+   "action",
+   "tnap blinks slowly"
+  ],
+  [
+   75.05,
+   "action",
+   "Tumble lies down"
+  ],
+  [
+   75.05,
+   "action",
+   "tnap falls asleep"
+  ],
+  [
+   75.05,
+   "word",
+   "FLUMP!"
+  ],
+  [
+   77.58,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   77.58,
+   "picture",
+   "zz2"
+  ],
+  [
+   78.94,
+   "action",
+   "milo hops"
+  ],
+  [
+   79.69,
+   "new shot",
+   "the savanna at night goodnight, you two"
+  ],
+  [
+   79.89,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   79.89,
+   "picture",
+   "zz"
+  ],
+  [
+   80.09,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   80.09,
+   "picture",
+   "zz2"
+  ],
+  [
+   81.42,
+   "action",
+   "mama breathes slowly"
+  ],
+  [
+   81.42,
+   "word",
+   "ON HER FEET"
+  ],
+  [
+   83.47,
+   "action",
+   "tnap breathes slowly"
+  ],
+  [
+   83.47,
+   "word",
+   "LYING DOWN"
+  ],
+  [
+   84.75,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   86.56,
+   "new shot",
+   "the savanna at night the quiet savanna"
+  ],
+  [
+   86.76,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   86.76,
+   "picture",
+   "zz"
+  ],
+  [
+   87.06,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   87.06,
+   "picture",
+   "zz2"
+  ],
+  [
+   87.38,
+   "word",
+   "TWINKLE"
+  ],
+  [
+   89.48,
+   "action",
+   "mama breathes slowly"
+  ],
+  [
+   92.24,
+   "action",
+   "milo hops"
+  ],
+  [
+   93.13,
+   "action",
+   "Milo flaps his wings"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "savnight",
+   "say": "Can an elephant sleep on its feet? Look closely!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.2941666666666665,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.22
+    ],
+    [
+     "an",
+     0.22,
+     0.31
+    ],
+    [
+     "elephant",
+     0.31,
+     0.89
+    ],
+    [
+     "sleep",
+     0.89,
+     1.25
+    ],
+    [
+     "on",
+     1.25,
+     1.38
+    ],
+    [
+     "its",
+     1.38,
+     1.55
+    ],
+    [
+     "feet?",
+     1.55,
+     2.01
+    ],
+    [
+     "Look",
+     2.33,
+     2.58
+    ],
+    [
+     "closely!",
+     2.58,
+     3.29
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: asleep on its feet?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savdusk",
+   "say": "The sun goes down, and the sky turns orange. Tumble and Milo stand very still, wide awake.",
+   "t0": 4.0625,
+   "t1": 11.5625,
+   "v0": 4.254166666666666,
+   "dur": 7.030166666666666,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "sun",
+     0.09,
+     0.46
+    ],
+    [
+     "goes",
+     0.46,
+     0.75
+    ],
+    [
+     "down,",
+     0.75,
+     1.24
+    ],
+    [
+     "and",
+     1.24,
+     1.39
+    ],
+    [
+     "the",
+     1.39,
+     1.45
+    ],
+    [
+     "sky",
+     1.45,
+     1.91
+    ],
+    [
+     "turns",
+     1.91,
+     2.37
+    ],
+    [
+     "orange.",
+     2.37,
+     3.0
+    ],
+    [
+     "Tumble",
+     3.61,
+     4.0
+    ],
+    [
+     "and",
+     4.0,
+     4.1
+    ],
+    [
+     "Milo",
+     4.1,
+     4.53
+    ],
+    [
+     "stand",
+     4.53,
+     4.93
+    ],
+    [
+     "very",
+     4.93,
+     5.35
+    ],
+    [
+     "still,",
+     5.35,
+     5.86
+    ],
+    [
+     "wide",
+     6.14,
+     6.5
+    ],
+    [
+     "awake.",
+     6.5,
+     7.03
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "sunset: wide awake",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Now the moon is high. The grown-up elephants are still awake, standing together in the moonlight.",
+   "t0": 11.5625,
+   "t1": 18.75,
+   "v0": 11.824333333333332,
+   "dur": 6.72825,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.38
+    ],
+    [
+     "the",
+     0.38,
+     0.48
+    ],
+    [
+     "moon",
+     0.48,
+     0.87
+    ],
+    [
+     "is",
+     0.87,
+     1.04
+    ],
+    [
+     "high.",
+     1.04,
+     1.6
+    ],
+    [
+     "The",
+     2.14,
+     2.22
+    ],
+    [
+     "grown-up",
+     2.22,
+     2.83
+    ],
+    [
+     "elephants",
+     2.83,
+     3.42
+    ],
+    [
+     "are",
+     3.42,
+     3.53
+    ],
+    [
+     "still",
+     3.53,
+     3.95
+    ],
+    [
+     "awake,",
+     3.95,
+     4.73
+    ],
+    [
+     "standing",
+     4.73,
+     5.31
+    ],
+    [
+     "together",
+     5.31,
+     5.84
+    ],
+    [
+     "in",
+     5.84,
+     5.95
+    ],
+    [
+     "the",
+     5.95,
+     6.02
+    ],
+    [
+     "moonlight.",
+     6.02,
+     6.728
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the moon is high: still awake",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Milo, it's so late, and the stars are out! Why are the big elephants still awake?",
+   "t0": 18.75,
+   "t1": 24.375,
+   "v0": 19.092583333333334,
+   "dur": 4.878791666666666,
+   "words": [
+    [
+     "Milo,",
+     0.01,
+     0.52
+    ],
+    [
+     "it's",
+     0.52,
+     0.75
+    ],
+    [
+     "so",
+     0.75,
+     0.89
+    ],
+    [
+     "late,",
+     0.89,
+     1.33
+    ],
+    [
+     "and",
+     1.33,
+     1.47
+    ],
+    [
+     "the",
+     1.47,
+     1.53
+    ],
+    [
+     "stars",
+     1.53,
+     2.03
+    ],
+    [
+     "are",
+     2.03,
+     2.17
+    ],
+    [
+     "out!",
+     2.17,
+     2.7
+    ],
+    [
+     "Why",
+     2.7,
+     2.97
+    ],
+    [
+     "are",
+     2.97,
+     3.06
+    ],
+    [
+     "the",
+     3.06,
+     3.17
+    ],
+    [
+     "big",
+     3.17,
+     3.45
+    ],
+    [
+     "elephants",
+     3.45,
+     4.03
+    ],
+    [
+     "still",
+     4.03,
+     4.32
+    ],
+    [
+     "awake?",
+     4.32,
+     4.879
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble: why still awake?",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Wild elephants sleep mostly in the very early hours of the morning, long before the sun comes up.",
+   "t0": 24.375,
+   "t1": 31.875,
+   "v0": 24.511375000000005,
+   "dur": 7.043083333333334,
+   "words": [
+    [
+     "Wild",
+     0.0,
+     0.5
+    ],
+    [
+     "elephants",
+     0.5,
+     1.26
+    ],
+    [
+     "sleep",
+     1.26,
+     1.71
+    ],
+    [
+     "mostly",
+     1.71,
+     2.33
+    ],
+    [
+     "in",
+     2.33,
+     2.43
+    ],
+    [
+     "the",
+     2.43,
+     2.5
+    ],
+    [
+     "very",
+     2.5,
+     3.11
+    ],
+    [
+     "early",
+     3.11,
+     3.52
+    ],
+    [
+     "hours",
+     3.52,
+     4.01
+    ],
+    [
+     "of",
+     4.01,
+     4.09
+    ],
+    [
+     "the",
+     4.09,
+     4.17
+    ],
+    [
+     "morning,",
+     4.17,
+     4.71
+    ],
+    [
+     "long",
+     5.21,
+     5.64
+    ],
+    [
+     "before",
+     5.64,
+     5.94
+    ],
+    [
+     "the",
+     5.94,
+     6.02
+    ],
+    [
+     "sun",
+     6.02,
+     6.36
+    ],
+    [
+     "comes",
+     6.36,
+     6.73
+    ],
+    [
+     "up.",
+     6.73,
+     7.04
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: they sleep in the early hours",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "So Tumble and Milo wait, and wait. Then, in the quietest part of the night, something happens.",
+   "t0": 31.875,
+   "t1": 39.0625,
+   "v0": 32.094458333333336,
+   "dur": 6.6466666666666665,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.23
+    ],
+    [
+     "Tumble",
+     0.23,
+     0.75
+    ],
+    [
+     "and",
+     0.75,
+     0.86
+    ],
+    [
+     "Milo",
+     0.86,
+     1.34
+    ],
+    [
+     "wait,",
+     1.34,
+     1.83
+    ],
+    [
+     "and",
+     1.83,
+     2.0
+    ],
+    [
+     "wait.",
+     2.0,
+     2.54
+    ],
+    [
+     "Then,",
+     3.07,
+     3.54
+    ],
+    [
+     "in",
+     3.54,
+     3.73
+    ],
+    [
+     "the",
+     3.73,
+     3.8
+    ],
+    [
+     "quietest",
+     3.8,
+     4.51
+    ],
+    [
+     "part",
+     4.51,
+     4.74
+    ],
+    [
+     "of",
+     4.74,
+     4.82
+    ],
+    [
+     "the",
+     4.82,
+     4.91
+    ],
+    [
+     "night,",
+     4.91,
+     5.43
+    ],
+    [
+     "something",
+     5.43,
+     5.89
+    ],
+    [
+     "happens.",
+     5.89,
+     6.647
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "they wait: something happens",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Look! Mama's eyes close. Slowly, slowly, the end of her trunk comes down, and rests on the ground.",
+   "t0": 39.0625,
+   "t1": 47.1875,
+   "v0": 39.281125,
+   "dur": 7.5052916666666665,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.44
+    ],
+    [
+     "Mama's",
+     0.44,
+     1.05
+    ],
+    [
+     "eyes",
+     1.05,
+     1.43
+    ],
+    [
+     "close.",
+     1.43,
+     2.02
+    ],
+    [
+     "Slowly,",
+     2.63,
+     3.31
+    ],
+    [
+     "slowly,",
+     3.31,
+     4.06
+    ],
+    [
+     "the",
+     4.06,
+     4.31
+    ],
+    [
+     "end",
+     4.31,
+     4.54
+    ],
+    [
+     "of",
+     4.54,
+     4.61
+    ],
+    [
+     "her",
+     4.61,
+     4.72
+    ],
+    [
+     "trunk",
+     4.72,
+     5.09
+    ],
+    [
+     "comes",
+     5.09,
+     5.5
+    ],
+    [
+     "down,",
+     5.5,
+     6.02
+    ],
+    [
+     "and",
+     6.02,
+     6.22
+    ],
+    [
+     "rests",
+     6.22,
+     6.65
+    ],
+    [
+     "on",
+     6.65,
+     6.76
+    ],
+    [
+     "the",
+     6.76,
+     6.83
+    ],
+    [
+     "ground.",
+     6.83,
+     7.5
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama falls asleep: trunk on the ground",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Look, Milo! She's asleep, and she's still standing up! How does she not fall over?",
+   "t0": 47.1875,
+   "t1": 52.1875,
+   "v0": 47.32641666666667,
+   "dur": 4.565166666666666,
+   "words": [
+    [
+     "Look,",
+     0.01,
+     0.28
+    ],
+    [
+     "Milo!",
+     0.28,
+     0.84
+    ],
+    [
+     "She's",
+     0.84,
+     1.14
+    ],
+    [
+     "asleep,",
+     1.14,
+     1.7
+    ],
+    [
+     "and",
+     1.7,
+     1.82
+    ],
+    [
+     "she's",
+     1.82,
+     2.02
+    ],
+    [
+     "still",
+     2.02,
+     2.28
+    ],
+    [
+     "standing",
+     2.28,
+     2.78
+    ],
+    [
+     "up!",
+     2.78,
+     3.16
+    ],
+    [
+     "How",
+     3.16,
+     3.34
+    ],
+    [
+     "does",
+     3.34,
+     3.45
+    ],
+    [
+     "she",
+     3.45,
+     3.59
+    ],
+    [
+     "not",
+     3.59,
+     3.78
+    ],
+    [
+     "fall",
+     3.78,
+     4.14
+    ],
+    [
+     "over?",
+     4.14,
+     4.56
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble: she's asleep standing up",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Yes! Wild elephants do much of their sleeping standing up, on their four big, strong legs.",
+   "t0": 52.1875,
+   "t1": 59.375,
+   "v0": 52.43158333333333,
+   "dur": 6.502083333333333,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.58
+    ],
+    [
+     "Wild",
+     0.79,
+     1.24
+    ],
+    [
+     "elephants",
+     1.24,
+     1.96
+    ],
+    [
+     "do",
+     1.96,
+     2.11
+    ],
+    [
+     "much",
+     2.11,
+     2.32
+    ],
+    [
+     "of",
+     2.32,
+     2.39
+    ],
+    [
+     "their",
+     2.39,
+     2.52
+    ],
+    [
+     "sleeping",
+     2.52,
+     3.07
+    ],
+    [
+     "standing",
+     3.07,
+     3.62
+    ],
+    [
+     "up,",
+     3.62,
+     3.9
+    ],
+    [
+     "on",
+     4.31,
+     4.43
+    ],
+    [
+     "their",
+     4.43,
+     4.56
+    ],
+    [
+     "four",
+     4.56,
+     4.97
+    ],
+    [
+     "big,",
+     4.97,
+     5.41
+    ],
+    [
+     "strong",
+     5.41,
+     5.96
+    ],
+    [
+     "legs.",
+     5.96,
+     6.5
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: much of their sleep is standing up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Then Auntie elephant closes her eyes too. Often, the whole herd sleeps, and wakes up, at the same time.",
+   "t0": 59.375,
+   "t1": 67.5,
+   "v0": 59.47366666666666,
+   "dur": 7.541458333333333,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.21
+    ],
+    [
+     "Auntie",
+     0.21,
+     0.69
+    ],
+    [
+     "elephant",
+     0.69,
+     1.26
+    ],
+    [
+     "closes",
+     1.26,
+     1.76
+    ],
+    [
+     "her",
+     1.76,
+     1.93
+    ],
+    [
+     "eyes",
+     1.93,
+     2.34
+    ],
+    [
+     "too.",
+     2.34,
+     2.77
+    ],
+    [
+     "Often,",
+     3.43,
+     4.0
+    ],
+    [
+     "the",
+     4.0,
+     4.29
+    ],
+    [
+     "whole",
+     4.29,
+     4.59
+    ],
+    [
+     "herd",
+     4.59,
+     4.99
+    ],
+    [
+     "sleeps,",
+     4.99,
+     5.64
+    ],
+    [
+     "and",
+     5.64,
+     5.78
+    ],
+    [
+     "wakes",
+     5.78,
+     6.13
+    ],
+    [
+     "up,",
+     6.13,
+     6.38
+    ],
+    [
+     "at",
+     6.38,
+     6.51
+    ],
+    [
+     "the",
+     6.51,
+     6.58
+    ],
+    [
+     "same",
+     6.58,
+     6.98
+    ],
+    [
+     "time.",
+     6.98,
+     7.54
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the herd sleeps together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "I want to sleep standing up, just like Mama! Here I go...",
+   "t0": 67.5,
+   "t1": 71.25,
+   "v0": 67.555125,
+   "dur": 3.369625,
+   "words": [
+    [
+     "I",
+     0.0,
+     0.12
+    ],
+    [
+     "want",
+     0.12,
+     0.34
+    ],
+    [
+     "to",
+     0.34,
+     0.4
+    ],
+    [
+     "sleep",
+     0.4,
+     0.71
+    ],
+    [
+     "standing",
+     0.71,
+     1.22
+    ],
+    [
+     "up,",
+     1.22,
+     1.48
+    ],
+    [
+     "just",
+     1.48,
+     1.7
+    ],
+    [
+     "like",
+     1.7,
+     1.86
+    ],
+    [
+     "Mama!",
+     1.86,
+     2.48
+    ],
+    [
+     "Here",
+     2.48,
+     2.72
+    ],
+    [
+     "I",
+     2.72,
+     2.8
+    ],
+    [
+     "go...",
+     2.8,
+     3.37
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble tries to sleep standing up",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Tumble shuts his eyes. He wobbles, and wobbles, and flump! He lies down, all snug, right next to Mama.",
+   "t0": 71.25,
+   "t1": 79.6875,
+   "v0": 71.46475000000001,
+   "dur": 7.992708333333334,
+   "words": [
+    [
+     "Tumble",
+     0.0,
+     0.35
+    ],
+    [
+     "shuts",
+     0.35,
+     0.69
+    ],
+    [
+     "his",
+     0.69,
+     0.89
+    ],
+    [
+     "eyes.",
+     0.89,
+     1.46
+    ],
+    [
+     "He",
+     1.73,
+     1.87
+    ],
+    [
+     "wobbles,",
+     1.87,
+     2.56
+    ],
+    [
+     "and",
+     2.56,
+     2.72
+    ],
+    [
+     "wobbles,",
+     2.72,
+     3.43
+    ],
+    [
+     "and",
+     3.43,
+     3.59
+    ],
+    [
+     "flump!",
+     3.59,
+     4.16
+    ],
+    [
+     "He",
+     4.7,
+     4.85
+    ],
+    [
+     "lies",
+     4.85,
+     5.31
+    ],
+    [
+     "down,",
+     5.31,
+     5.85
+    ],
+    [
+     "all",
+     5.85,
+     6.12
+    ],
+    [
+     "snug,",
+     6.12,
+     6.76
+    ],
+    [
+     "right",
+     6.97,
+     7.15
+    ],
+    [
+     "next",
+     7.15,
+     7.39
+    ],
+    [
+     "to",
+     7.39,
+     7.48
+    ],
+    [
+     "Mama.",
+     7.48,
+     7.99
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble wobbles and lies down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "Big Mama sleeps on her feet. Little Tumble sleeps lying down. Goodnight, you two!",
+   "t0": 79.6875,
+   "t1": 86.5625,
+   "v0": 79.99745833333336,
+   "dur": 6.120333333333333,
+   "words": [
+    [
+     "Big",
+     0.0,
+     0.3
+    ],
+    [
+     "Mama",
+     0.3,
+     0.76
+    ],
+    [
+     "sleeps",
+     0.76,
+     1.24
+    ],
+    [
+     "on",
+     1.24,
+     1.33
+    ],
+    [
+     "her",
+     1.33,
+     1.42
+    ],
+    [
+     "feet.",
+     1.42,
+     1.95
+    ],
+    [
+     "Little",
+     2.33,
+     2.56
+    ],
+    [
+     "Tumble",
+     2.56,
+     3.03
+    ],
+    [
+     "sleeps",
+     3.03,
+     3.47
+    ],
+    [
+     "lying",
+     3.47,
+     3.92
+    ],
+    [
+     "down.",
+     3.92,
+     4.42
+    ],
+    [
+     "Goodnight,",
+     4.75,
+     5.45
+    ],
+    [
+     "you",
+     5.45,
+     5.64
+    ],
+    [
+     "two!",
+     5.64,
+     6.12
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "goodnight, you two",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savnight",
+   "say": "The stars twinkle, and the whole savanna is quiet. Everyone is asleep, except one little bird.",
+   "t0": 86.5625,
+   "t1": 94.05262500000003,
+   "v0": 86.6577916666667,
+   "dur": 6.974833333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "stars",
+     0.1,
+     0.72
+    ],
+    [
+     "twinkle,",
+     0.72,
+     1.31
+    ],
+    [
+     "and",
+     1.44,
+     1.58
+    ],
+    [
+     "the",
+     1.58,
+     1.64
+    ],
+    [
+     "whole",
+     1.64,
+     1.96
+    ],
+    [
+     "savanna",
+     1.96,
+     2.59
+    ],
+    [
+     "is",
+     2.59,
+     2.82
+    ],
+    [
+     "quiet.",
+     2.82,
+     3.5
+    ],
+    [
+     "Everyone",
+     4.12,
+     4.66
+    ],
+    [
+     "is",
+     4.66,
+     4.84
+    ],
+    [
+     "asleep,",
+     4.84,
+     5.58
+    ],
+    [
+     "except",
+     5.58,
+     5.98
+    ],
+    [
+     "one",
+     5.98,
+     6.28
+    ],
+    [
+     "little",
+     6.28,
+     6.47
+    ],
+    [
+     "bird.",
+     6.47,
+     6.97
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the quiet savanna",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

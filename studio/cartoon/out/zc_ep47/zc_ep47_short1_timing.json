@@ -1,0 +1,2042 @@
+{
+ "id": "zc_ep47_short1",
+ "total": 89.05812500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.1,
+  "shots": 14,
+  "visual_changes": 92,
+  "mean_gap": 0.97,
+  "longest_gap": 4.49,
+  "longest_gap_at": 71.8,
+  "over_6s": [],
+  "places": [
+   "acacia"
+  ],
+  "picture_boards": [],
+  "questions": 1,
+  "longest_without_question": 89.1,
+  "first_words_at": 0.42,
+  "shot_mean": 6.36,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "234/234",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 27.1,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the tall acacia tree hook: when do they nap?"
+  ],
+  [
+   0.1,
+   "action",
+   "tnap breathes slowly"
+  ],
+  [
+   0.2,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   0.2,
+   "picture",
+   "zz"
+  ],
+  [
+   2.1,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the tall acacia tree a hot afternoon: Tumble yawns"
+  ],
+  [
+   4.47,
+   "action",
+   "tumble walks"
+  ],
+  [
+   6.04,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   9.19,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   9.76,
+   "action",
+   "milo hops"
+  ],
+  [
+   11.4,
+   "action",
+   "tumble looks sleepy"
+  ],
+  [
+   11.4,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   11.4,
+   "word",
+   "YAWN!"
+  ],
+  [
+   12.74,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   13.44,
+   "new shot",
+   "the tall acacia tree Tumble: I need a nap"
+  ],
+  [
+   13.46,
+   "action",
+   "tumble looks sleepy"
+  ],
+  [
+   14.82,
+   "action",
+   "tumble nods"
+  ],
+  [
+   16.09,
+   "word",
+   "NAP TIME!"
+  ],
+  [
+   17.21,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   17.98,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   18.75,
+   "new shot",
+   "the tall acacia tree Flump: Tumble lies down"
+  ],
+  [
+   19.06,
+   "action",
+   "Tumble lies down"
+  ],
+  [
+   19.06,
+   "word",
+   "FLUMP!"
+  ],
+  [
+   23.07,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   23.4,
+   "action",
+   "tnap blinks slowly"
+  ],
+  [
+   24.3,
+   "action",
+   "tnap falls asleep"
+  ],
+  [
+   25.03,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   25.03,
+   "picture",
+   "zz"
+  ],
+  [
+   25.94,
+   "new shot",
+   "the tall acacia tree Milo: a nap in the day"
+  ],
+  [
+   27.02,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.27,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   30.5,
+   "word",
+   "IN THE DAY!"
+  ],
+  [
+   31.32,
+   "action",
+   "milo hops"
+  ],
+  [
+   32.19,
+   "new shot",
+   "the tall acacia tree fact: little elephants nap any time"
+  ],
+  [
+   32.29,
+   "action",
+   "tnap breathes slowly"
+  ],
+  [
+   32.39,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   32.39,
+   "picture",
+   "zz"
+  ],
+  [
+   34.87,
+   "action",
+   "tnap flaps an ear"
+  ],
+  [
+   35.69,
+   "word",
+   "ANY TIME!"
+  ],
+  [
+   38.75,
+   "new shot",
+   "the tall acacia tree Mama stays standing"
+  ],
+  [
+   41.86,
+   "word",
+   "STANDING!"
+  ],
+  [
+   42.28,
+   "action",
+   "mama nods"
+  ],
+  [
+   44.17,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   44.59,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   46.25,
+   "new shot",
+   "the tall acacia tree Mama: I rest standing up"
+  ],
+  [
+   46.27,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   46.61,
+   "action",
+   "mama's trunk moves"
+  ],
+  [
+   48.58,
+   "action",
+   "mama's trunk moves"
+  ],
+  [
+   48.58,
+   "word",
+   "DAYTIME"
+  ],
+  [
+   49.76,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   50.94,
+   "new shot",
+   "the tall acacia tree Milo keeps Tumble company"
+  ],
+  [
+   51.14,
+   "action",
+   "the Z's float up"
+  ],
+  [
+   51.14,
+   "picture",
+   "zz"
+  ],
+  [
+   51.79,
+   "action",
+   "milo flies"
+  ],
+  [
+   53.33,
+   "word",
+   "UP HE GOES!"
+  ],
+  [
+   56.06,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   57.07,
+   "action",
+   "tnap breathes slowly"
+  ],
+  [
+   58.12,
+   "new shot",
+   "the tall acacia tree Tumble wakes up"
+  ],
+  [
+   60.14,
+   "action",
+   "Tumble opens his eyes"
+  ],
+  [
+   60.88,
+   "action",
+   "Tumble gets up"
+  ],
+  [
+   60.88,
+   "word",
+   "STRETCH!"
+  ],
+  [
+   61.62,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   63.72,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   63.72,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   64.52,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.31,
+   "new shot",
+   "the tall acacia tree Tumble: when do you sleep?"
+  ],
+  [
+   65.33,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   65.64,
+   "action",
+   "mama nods"
+  ],
+  [
+   66.03,
+   "word",
+   "WHEN?"
+  ],
+  [
+   66.38,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   67.04,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   68.04,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   69.06,
+   "new shot",
+   "the tall acacia tree Mama: late at night"
+  ],
+  [
+   69.08,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   69.67,
+   "action",
+   "mama nods"
+  ],
+  [
+   69.67,
+   "word",
+   "LATE AT NIGHT"
+  ],
+  [
+   70.11,
+   "action",
+   "mama's trunk moves"
+  ],
+  [
+   71.76,
+   "action",
+   "mama flaps an ear"
+  ],
+  [
+   76.25,
+   "new shot",
+   "the tall acacia tree Tumble: I want to stay up"
+  ],
+  [
+   76.27,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   77.42,
+   "action",
+   "tumble hops"
+  ],
+  [
+   77.42,
+   "word",
+   "TONIGHT!"
+  ],
+  [
+   78.77,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   79.74,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   80.94,
+   "new shot",
+   "the tall acacia tree the plan: stay up tonight"
+  ],
+  [
+   80.96,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   81.1,
+   "action",
+   "milo hops"
+  ],
+  [
+   82.22,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   82.22,
+   "word",
+   "SHH!"
+  ],
+  [
+   84.33,
+   "action",
+   "tumble hops"
+  ],
+  [
+   86.34,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   87.81,
+   "action",
+   "tumble hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "acacia",
+   "say": "When does a baby elephant take a nap? Look at Tumble!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.465125,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.19
+    ],
+    [
+     "does",
+     0.19,
+     0.36
+    ],
+    [
+     "a",
+     0.36,
+     0.4
+    ],
+    [
+     "baby",
+     0.4,
+     0.91
+    ],
+    [
+     "elephant",
+     0.91,
+     1.46
+    ],
+    [
+     "take",
+     1.46,
+     1.65
+    ],
+    [
+     "a",
+     1.65,
+     1.68
+    ],
+    [
+     "nap?",
+     1.68,
+     2.13
+    ],
+    [
+     "Look",
+     2.46,
+     2.72
+    ],
+    [
+     "at",
+     2.72,
+     2.85
+    ],
+    [
+     "Tumble!",
+     2.85,
+     3.46
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: when do they nap?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "But first, it is a hot afternoon on the savanna. Tumble has played all morning, and now he yawns a great big yawn.",
+   "t0": 4.375,
+   "t1": 13.4375,
+   "v0": 4.425125,
+   "dur": 8.819541666666666,
+   "words": [
+    [
+     "But",
+     0.01,
+     0.14
+    ],
+    [
+     "first,",
+     0.14,
+     0.76
+    ],
+    [
+     "it",
+     0.87,
+     1.01
+    ],
+    [
+     "is",
+     1.01,
+     1.14
+    ],
+    [
+     "a",
+     1.14,
+     1.18
+    ],
+    [
+     "hot",
+     1.18,
+     1.61
+    ],
+    [
+     "afternoon",
+     1.61,
+     2.46
+    ],
+    [
+     "on",
+     2.46,
+     2.63
+    ],
+    [
+     "the",
+     2.63,
+     2.7
+    ],
+    [
+     "savanna.",
+     2.7,
+     3.38
+    ],
+    [
+     "Tumble",
+     4.13,
+     4.57
+    ],
+    [
+     "has",
+     4.57,
+     4.76
+    ],
+    [
+     "played",
+     4.76,
+     5.15
+    ],
+    [
+     "all",
+     5.15,
+     5.33
+    ],
+    [
+     "morning,",
+     5.33,
+     5.92
+    ],
+    [
+     "and",
+     6.28,
+     6.41
+    ],
+    [
+     "now",
+     6.41,
+     6.76
+    ],
+    [
+     "he",
+     6.76,
+     6.97
+    ],
+    [
+     "yawns",
+     6.97,
+     7.48
+    ],
+    [
+     "a",
+     7.48,
+     7.52
+    ],
+    [
+     "great",
+     7.52,
+     8.04
+    ],
+    [
+     "big",
+     8.04,
+     8.31
+    ],
+    [
+     "yawn.",
+     8.31,
+     8.82
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "a hot afternoon: Tumble yawns",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Milo, I'm so sleepy. I need a nap, right here in the shade of the big tree.",
+   "t0": 13.4375,
+   "t1": 18.75,
+   "v0": 13.784666666666666,
+   "dur": 4.727166666666666,
+   "words": [
+    [
+     "Milo,",
+     0.0,
+     0.58
+    ],
+    [
+     "I'm",
+     0.58,
+     0.77
+    ],
+    [
+     "so",
+     0.77,
+     1.04
+    ],
+    [
+     "sleepy.",
+     1.04,
+     1.74
+    ],
+    [
+     "I",
+     1.93,
+     2.03
+    ],
+    [
+     "need",
+     2.03,
+     2.26
+    ],
+    [
+     "a",
+     2.26,
+     2.31
+    ],
+    [
+     "nap,",
+     2.31,
+     2.71
+    ],
+    [
+     "right",
+     2.71,
+     3.03
+    ],
+    [
+     "here",
+     3.03,
+     3.28
+    ],
+    [
+     "in",
+     3.28,
+     3.37
+    ],
+    [
+     "the",
+     3.37,
+     3.43
+    ],
+    [
+     "shade",
+     3.43,
+     3.82
+    ],
+    [
+     "of",
+     3.82,
+     3.91
+    ],
+    [
+     "the",
+     3.91,
+     3.98
+    ],
+    [
+     "big",
+     3.98,
+     4.2
+    ],
+    [
+     "tree.",
+     4.2,
+     4.727
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble: I need a nap",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Flump! Tumble lies down on the warm ground, under the tall tree, and closes his eyes.",
+   "t0": 18.75,
+   "t1": 25.9375,
+   "v0": 19.051833333333335,
+   "dur": 6.561541666666667,
+   "words": [
+    [
+     "Flump!",
+     0.01,
+     0.58
+    ],
+    [
+     "Tumble",
+     0.79,
+     1.22
+    ],
+    [
+     "lies",
+     1.22,
+     1.7
+    ],
+    [
+     "down",
+     1.7,
+     2.11
+    ],
+    [
+     "on",
+     2.11,
+     2.24
+    ],
+    [
+     "the",
+     2.24,
+     2.31
+    ],
+    [
+     "warm",
+     2.31,
+     2.76
+    ],
+    [
+     "ground,",
+     2.76,
+     3.38
+    ],
+    [
+     "under",
+     3.73,
+     3.92
+    ],
+    [
+     "the",
+     3.92,
+     4.02
+    ],
+    [
+     "tall",
+     4.02,
+     4.39
+    ],
+    [
+     "tree,",
+     4.39,
+     4.96
+    ],
+    [
+     "and",
+     4.96,
+     5.25
+    ],
+    [
+     "closes",
+     5.25,
+     5.79
+    ],
+    [
+     "his",
+     5.79,
+     5.98
+    ],
+    [
+     "eyes.",
+     5.98,
+     6.56
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Flump: Tumble lies down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Shh, Mama! Tumble is taking a nap, right in the middle of the sunny day!",
+   "t0": 25.9375,
+   "t1": 32.1875,
+   "v0": 26.153375000000004,
+   "dur": 5.620875,
+   "words": [
+    [
+     "Shh,",
+     0.87,
+     0.99
+    ],
+    [
+     "Mama!",
+     0.99,
+     1.52
+    ],
+    [
+     "Tumble",
+     2.03,
+     2.48
+    ],
+    [
+     "is",
+     2.48,
+     2.64
+    ],
+    [
+     "taking",
+     2.64,
+     3.09
+    ],
+    [
+     "a",
+     3.09,
+     3.12
+    ],
+    [
+     "nap,",
+     3.12,
+     3.61
+    ],
+    [
+     "right",
+     3.84,
+     4.18
+    ],
+    [
+     "in",
+     4.18,
+     4.29
+    ],
+    [
+     "the",
+     4.29,
+     4.35
+    ],
+    [
+     "middle",
+     4.35,
+     4.62
+    ],
+    [
+     "of",
+     4.62,
+     4.71
+    ],
+    [
+     "the",
+     4.71,
+     4.78
+    ],
+    [
+     "sunny",
+     4.78,
+     5.17
+    ],
+    [
+     "day!",
+     5.17,
+     5.62
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: a nap in the day",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Little elephants like Tumble can lie down to sleep at any time, in the day or in the night.",
+   "t0": 32.1875,
+   "t1": 38.75,
+   "v0": 32.31425,
+   "dur": 6.1429583333333335,
+   "words": [
+    [
+     "Little",
+     0.01,
+     0.26
+    ],
+    [
+     "elephants",
+     0.26,
+     0.93
+    ],
+    [
+     "like",
+     0.93,
+     1.15
+    ],
+    [
+     "Tumble",
+     1.15,
+     1.67
+    ],
+    [
+     "can",
+     1.67,
+     1.86
+    ],
+    [
+     "lie",
+     1.86,
+     2.19
+    ],
+    [
+     "down",
+     2.19,
+     2.48
+    ],
+    [
+     "to",
+     2.48,
+     2.56
+    ],
+    [
+     "sleep",
+     2.56,
+     3.03
+    ],
+    [
+     "at",
+     3.03,
+     3.17
+    ],
+    [
+     "any",
+     3.17,
+     3.38
+    ],
+    [
+     "time,",
+     3.38,
+     3.95
+    ],
+    [
+     "in",
+     4.42,
+     4.55
+    ],
+    [
+     "the",
+     4.55,
+     4.63
+    ],
+    [
+     "day",
+     4.63,
+     5.12
+    ],
+    [
+     "or",
+     5.24,
+     5.47
+    ],
+    [
+     "in",
+     5.47,
+     5.59
+    ],
+    [
+     "the",
+     5.59,
+     5.66
+    ],
+    [
+     "night.",
+     5.66,
+     6.14
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: little elephants nap any time",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "But Mama does not lie down. She stands beside him in the shade, and gently flaps her big ears.",
+   "t0": 38.75,
+   "t1": 46.25,
+   "v0": 38.99720833333333,
+   "dur": 7.055083333333333,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.15
+    ],
+    [
+     "Mama",
+     0.15,
+     0.71
+    ],
+    [
+     "does",
+     0.71,
+     0.97
+    ],
+    [
+     "not",
+     0.97,
+     1.28
+    ],
+    [
+     "lie",
+     1.28,
+     1.61
+    ],
+    [
+     "down.",
+     1.61,
+     2.14
+    ],
+    [
+     "She",
+     2.7,
+     2.86
+    ],
+    [
+     "stands",
+     2.86,
+     3.28
+    ],
+    [
+     "beside",
+     3.28,
+     3.76
+    ],
+    [
+     "him",
+     3.76,
+     3.92
+    ],
+    [
+     "in",
+     3.92,
+     4.01
+    ],
+    [
+     "the",
+     4.01,
+     4.08
+    ],
+    [
+     "shade,",
+     4.08,
+     4.7
+    ],
+    [
+     "and",
+     4.98,
+     5.17
+    ],
+    [
+     "gently",
+     5.17,
+     5.59
+    ],
+    [
+     "flaps",
+     5.59,
+     6.09
+    ],
+    [
+     "her",
+     6.09,
+     6.2
+    ],
+    [
+     "big",
+     6.2,
+     6.45
+    ],
+    [
+     "ears.",
+     6.45,
+     7.05
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama stays standing",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Rest, my little one. In the daytime, I rest standing up.",
+   "t0": 46.25,
+   "t1": 50.9375,
+   "v0": 46.59229166666667,
+   "dur": 4.109458333333333,
+   "words": [
+    [
+     "Rest,",
+     0.02,
+     0.54
+    ],
+    [
+     "my",
+     0.54,
+     0.72
+    ],
+    [
+     "little",
+     0.72,
+     1.02
+    ],
+    [
+     "one.",
+     1.02,
+     1.38
+    ],
+    [
+     "In",
+     1.79,
+     1.91
+    ],
+    [
+     "the",
+     1.91,
+     1.99
+    ],
+    [
+     "daytime,",
+     1.99,
+     2.72
+    ],
+    [
+     "I",
+     2.72,
+     2.86
+    ],
+    [
+     "rest",
+     2.86,
+     3.17
+    ],
+    [
+     "standing",
+     3.17,
+     3.7
+    ],
+    [
+     "up.",
+     3.7,
+     4.109
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama: I rest standing up",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Milo flies up to a low branch of the tree, to keep his good friend company while he sleeps.",
+   "t0": 50.9375,
+   "t1": 58.125,
+   "v0": 51.24175,
+   "dur": 6.464875,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.55
+    ],
+    [
+     "flies",
+     0.55,
+     1.14
+    ],
+    [
+     "up",
+     1.14,
+     1.36
+    ],
+    [
+     "to",
+     1.36,
+     1.55
+    ],
+    [
+     "a",
+     1.55,
+     1.61
+    ],
+    [
+     "low",
+     1.61,
+     2.09
+    ],
+    [
+     "branch",
+     2.09,
+     2.55
+    ],
+    [
+     "of",
+     2.55,
+     2.63
+    ],
+    [
+     "the",
+     2.63,
+     2.72
+    ],
+    [
+     "tree,",
+     2.72,
+     3.24
+    ],
+    [
+     "to",
+     3.65,
+     3.77
+    ],
+    [
+     "keep",
+     3.77,
+     4.03
+    ],
+    [
+     "his",
+     4.03,
+     4.19
+    ],
+    [
+     "good",
+     4.19,
+     4.45
+    ],
+    [
+     "friend",
+     4.45,
+     4.82
+    ],
+    [
+     "company",
+     4.82,
+     5.45
+    ],
+    [
+     "while",
+     5.45,
+     5.67
+    ],
+    [
+     "he",
+     5.67,
+     5.83
+    ],
+    [
+     "sleeps.",
+     5.83,
+     6.46
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo keeps Tumble company",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "A little while later, Tumble wakes up and stretches his trunk. Then he has a big question for Mama.",
+   "t0": 58.125,
+   "t1": 65.3125,
+   "v0": 58.246625,
+   "dur": 6.838875,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "little",
+     0.08,
+     0.43
+    ],
+    [
+     "while",
+     0.43,
+     0.76
+    ],
+    [
+     "later,",
+     0.76,
+     1.23
+    ],
+    [
+     "Tumble",
+     1.46,
+     1.89
+    ],
+    [
+     "wakes",
+     1.89,
+     2.24
+    ],
+    [
+     "up",
+     2.24,
+     2.48
+    ],
+    [
+     "and",
+     2.48,
+     2.63
+    ],
+    [
+     "stretches",
+     2.63,
+     3.2
+    ],
+    [
+     "his",
+     3.2,
+     3.37
+    ],
+    [
+     "trunk.",
+     3.37,
+     3.89
+    ],
+    [
+     "Then",
+     4.44,
+     4.8
+    ],
+    [
+     "he",
+     4.8,
+     4.96
+    ],
+    [
+     "has",
+     4.96,
+     5.17
+    ],
+    [
+     "a",
+     5.17,
+     5.21
+    ],
+    [
+     "big",
+     5.21,
+     5.47
+    ],
+    [
+     "question",
+     5.47,
+     6.12
+    ],
+    [
+     "for",
+     6.12,
+     6.27
+    ],
+    [
+     "Mama.",
+     6.27,
+     6.839
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble wakes up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Mama, when do you sleep? I never, ever see you sleeping!",
+   "t0": 65.3125,
+   "t1": 69.0625,
+   "v0": 65.6255,
+   "dur": 3.0415,
+   "words": [
+    [
+     "Mama,",
+     0.01,
+     0.4
+    ],
+    [
+     "when",
+     0.4,
+     0.55
+    ],
+    [
+     "do",
+     0.55,
+     0.64
+    ],
+    [
+     "you",
+     0.64,
+     0.75
+    ],
+    [
+     "sleep?",
+     0.75,
+     1.31
+    ],
+    [
+     "I",
+     1.31,
+     1.41
+    ],
+    [
+     "never,",
+     1.41,
+     1.86
+    ],
+    [
+     "ever",
+     1.86,
+     2.11
+    ],
+    [
+     "see",
+     2.11,
+     2.27
+    ],
+    [
+     "you",
+     2.27,
+     2.41
+    ],
+    [
+     "sleeping!",
+     2.41,
+     3.04
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble: when do you sleep?",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Late at night, little one, when the savanna is dark and quiet. Big elephants sleep only a little.",
+   "t0": 69.0625,
+   "t1": 76.25,
+   "v0": 69.20700000000001,
+   "dur": 6.582125,
+   "words": [
+    [
+     "Late",
+     0.03,
+     0.39
+    ],
+    [
+     "at",
+     0.39,
+     0.46
+    ],
+    [
+     "night,",
+     0.46,
+     0.9
+    ],
+    [
+     "little",
+     0.9,
+     1.14
+    ],
+    [
+     "one,",
+     1.14,
+     1.52
+    ],
+    [
+     "when",
+     1.52,
+     1.71
+    ],
+    [
+     "the",
+     1.71,
+     1.77
+    ],
+    [
+     "savanna",
+     1.77,
+     2.33
+    ],
+    [
+     "is",
+     2.33,
+     2.55
+    ],
+    [
+     "dark",
+     2.55,
+     3.07
+    ],
+    [
+     "and",
+     3.07,
+     3.18
+    ],
+    [
+     "quiet.",
+     3.18,
+     3.88
+    ],
+    [
+     "Big",
+     4.49,
+     4.67
+    ],
+    [
+     "elephants",
+     4.67,
+     5.37
+    ],
+    [
+     "sleep",
+     5.37,
+     5.73
+    ],
+    [
+     "only",
+     5.73,
+     6.09
+    ],
+    [
+     "a",
+     6.09,
+     6.13
+    ],
+    [
+     "little.",
+     6.13,
+     6.58
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama: late at night",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Only a little? Then tonight, I want to stay up late, and see it for myself!",
+   "t0": 76.25,
+   "t1": 80.9375,
+   "v0": 76.32912500000002,
+   "dur": 4.221416666666666,
+   "words": [
+    [
+     "Only",
+     0.0,
+     0.36
+    ],
+    [
+     "a",
+     0.36,
+     0.4
+    ],
+    [
+     "little?",
+     0.4,
+     0.77
+    ],
+    [
+     "Then",
+     0.77,
+     1.09
+    ],
+    [
+     "tonight,",
+     1.09,
+     1.59
+    ],
+    [
+     "I",
+     1.59,
+     1.69
+    ],
+    [
+     "want",
+     1.69,
+     1.91
+    ],
+    [
+     "to",
+     1.91,
+     1.97
+    ],
+    [
+     "stay",
+     1.97,
+     2.27
+    ],
+    [
+     "up",
+     2.27,
+     2.44
+    ],
+    [
+     "late,",
+     2.44,
+     2.81
+    ],
+    [
+     "and",
+     2.81,
+     2.92
+    ],
+    [
+     "see",
+     2.92,
+     3.18
+    ],
+    [
+     "it",
+     3.18,
+     3.26
+    ],
+    [
+     "for",
+     3.26,
+     3.41
+    ],
+    [
+     "myself!",
+     3.41,
+     4.22
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble: I want to stay up",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "acacia",
+   "say": "Me too! We'll be as quiet as two little mice. Tonight, Tumble and Milo will watch the big elephants sleep!",
+   "t0": 80.9375,
+   "t1": 88.65812500000003,
+   "v0": 81.0905416666667,
+   "dur": 7.147583333333333,
+   "words": [
+    [
+     "Me",
+     0.01,
+     0.2
+    ],
+    [
+     "too!",
+     0.2,
+     0.76
+    ],
+    [
+     "We'll",
+     0.76,
+     0.89
+    ],
+    [
+     "be",
+     0.89,
+     1.01
+    ],
+    [
+     "as",
+     1.01,
+     1.13
+    ],
+    [
+     "quiet",
+     1.13,
+     1.62
+    ],
+    [
+     "as",
+     1.62,
+     1.78
+    ],
+    [
+     "two",
+     1.78,
+     1.97
+    ],
+    [
+     "little",
+     1.97,
+     2.15
+    ],
+    [
+     "mice.",
+     2.15,
+     2.68
+    ],
+    [
+     "Tonight,",
+     3.24,
+     4.07
+    ],
+    [
+     "Tumble",
+     4.07,
+     4.45
+    ],
+    [
+     "and",
+     4.45,
+     4.56
+    ],
+    [
+     "Milo",
+     4.56,
+     5.09
+    ],
+    [
+     "will",
+     5.09,
+     5.25
+    ],
+    [
+     "watch",
+     5.25,
+     5.74
+    ],
+    [
+     "the",
+     5.74,
+     5.82
+    ],
+    [
+     "big",
+     5.82,
+     6.07
+    ],
+    [
+     "elephants",
+     6.07,
+     6.72
+    ],
+    [
+     "sleep!",
+     6.72,
+     7.148
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the plan: stay up tonight",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

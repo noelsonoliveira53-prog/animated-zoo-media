@@ -79,7 +79,7 @@ def bigfish(pid, arrows=0, gills=False):
     -f-m its mouth, -f-gc its gill flap; arrows (opacity `arrows`): -in water into the mouth, -ov water over the gills, -out water out under the
     flap; -o oxygen dots in the water (opacity 0); rings -g0 (the gills, behind the head), -g1 (the mouth)."""
     arr_in = f'<g id="{pid}-in" opacity="{arrows}">{art.arrow(pid + "ai", -640, 30, -390, 30, ACC)}</g>'
-    arr_ov = f'<g id="{pid}-ov" opacity="{arrows}">{art.arrow(pid + "ao", -300, -10, -150, -10, "#ffffff")}</g>'
+    arr_ov = f'<g id="{pid}-ov" opacity="{arrows}">{art.arrow(pid + "ao", -250, 50, -100, 50, "#ffffff")}</g>'
     arr_out = f'<g id="{pid}-out" opacity="{arrows}">{art.arrow(pid + "ax", -110, 120, 40, 290, ACC)}</g>'
     o = f'<g id="{pid}-o" opacity="0">{dots(((-560, -200), (-470, -270), (-600, 150), (-500, 240), (430, -280), (560, -200), (520, 250)))}</g>'
     return (f'<g id="{pid}">{panel(1400, 760)}{bubbles(((-420, -220, 22), (-380, -290, 16), (-350, -340, 11)))}'

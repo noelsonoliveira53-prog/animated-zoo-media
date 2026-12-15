@@ -216,7 +216,7 @@ SHOTS = [
       words=[("w:slits", "SLITS!", .78, .2, 1.0, "sun", (.5, .3), .9)]),
     S("paper_gz", BOARD, "Most sharks have five gill slits. Let's count! One, two, three, four, five!", part=3, q=True, tag="count five", pcam=PBOARD,
       props=[b_shark()], cam2=W(BOARD, .9), fx=[ON("w:One,", "#{p}sk-n0", "one"), ON("w:two,", "#{p}sk-n1", "two"), ON("w:three,", "#{p}sk-n2", "three"),
-                                                ON("w:four,", "#{p}sk-n3", "four"), ON("w:five!", "#{p}sk-n4", "five")],
+                                                ON("w:four,", "#{p}sk-n3", "four"), ON("w:five!:2", "#{p}sk-n4", "five")],
       words=[("w:five:1", "5 SLITS!", .8, .8, .8, "sun", (.5, .3), .8)]),
     S("paper_gz", QBIG, "How many gill slits do most sharks have? Two, or five?", part=3, q=True, tag="question 7", pause=3.2, pcam=PQBIG, cam2=W(QBIG, 1.12), pcam2=W(PQBIG, 1.08),
       props=[b_shark(q=True)], fx=[PULSE(0.4, "#{p}sk-g0", 0, 1.0), ON(0.4, "#{p}sk-g0", ""), ("signs", "w:five?", ["TWO", "FIVE"], 1, "wait:2.0")]),
@@ -299,15 +299,15 @@ for _sp in SHORTS:
 # thumbnails (thumb.py): the example in the picture, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "gc_ep22": {"place": "paper_gz", "cam": (960, 470, 1300), "actors": [],
-                "props": [(lambda p: A.bigfish(p, 1, True).replace(f'id="{p}-g0" opacity="0"', f'id="{p}-g0" opacity="1"'), 960, 560, .8)],
+                "props": [(lambda p: A.bigfish(p, 0, True).replace(f'id="{p}-g0" opacity="0"', f'id="{p}-g0" opacity="1"'), 960, 560, .8)],
                 "words": [("GILLS!", 960, 170, 190, "sun")]},
     "gc_ep22_short1": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
-                       "props": [(lambda p: A.bigfish(p, 1), 960, 700, .6)],
+                       "props": [(lambda p: A.bigfish(p, 1), 960, 700, .52)],
                        "words": [("GULP!", 540, 1680, 230, "sun")]},
     "gc_ep22_short2": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
                        "props": [(lambda p: A.gillzoom(p).replace(f'id="{p}-ob" opacity="0"', f'id="{p}-ob" opacity="1"'), 990, 640, .62)],
                        "words": [("BLOOD!", 540, 1680, 230, "sun")]},
     "gc_ep22_short3": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
-                       "props": [(lambda p: A.dolphin(p).replace(f'id="{p}-sp" opacity="0"', f'id="{p}-sp" opacity="1"'), 960, 620, .62)],
+                       "props": [(lambda p: A.dolphin(p).replace(f'id="{p}-sp" opacity="0"', f'id="{p}-sp" opacity="1"'), 960, 640, .52)],
                        "words": [("BLOWHOLE!", 540, 1680, 190, "sun")]},
 }

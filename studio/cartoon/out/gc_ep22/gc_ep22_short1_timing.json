@@ -1,0 +1,1837 @@
+{
+ "id": "gc_ep22_short1",
+ "total": 88.28337500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.3,
+  "shots": 15,
+  "visual_changes": 76,
+  "mean_gap": 1.16,
+  "longest_gap": 4.7,
+  "longest_gap_at": 70.6,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "gpond",
+   "gmeadow",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 6,
+  "longest_without_question": 27.5,
+  "first_words_at": 0.42,
+  "shot_mean": 5.89,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "205/205",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 30.0,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: through a fish"
+  ],
+  [
+   0.2,
+   "action",
+   "the fish opens and closes its mouth"
+  ],
+  [
+   0.2,
+   "action",
+   "the gill flap opens and closes"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the picture board (blueprint) oxygen"
+  ],
+  [
+   4.48,
+   "action",
+   "the fish swims across the tank"
+  ],
+  [
+   5.31,
+   "action",
+   "a part lights up"
+  ],
+  [
+   5.31,
+   "word",
+   "OXYGEN!"
+  ],
+  [
+   8.75,
+   "new shot",
+   "the picture board (blueprint) in the water"
+  ],
+  [
+   11.99,
+   "action",
+   "tiny oxygen dots in the water"
+  ],
+  [
+   12.64,
+   "word",
+   "IN THE WATER!"
+  ],
+  [
+   14.46,
+   "action",
+   "a ring around some dots"
+  ],
+  [
+   15.94,
+   "new shot",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   16.34,
+   "action",
+   "a part lights up"
+  ],
+  [
+   18.07,
+   "sign",
+   "YES"
+  ],
+  [
+   18.42,
+   "sign",
+   "NO"
+  ],
+  [
+   19.7,
+   "thinking dot",
+   "1"
+  ],
+  [
+   20.38,
+   "thinking dot",
+   "2"
+  ],
+  [
+   21.05,
+   "thinking dot",
+   "3"
+  ],
+  [
+   21.54,
+   "answer",
+   "YES"
+  ],
+  [
+   22.81,
+   "new place",
+   "the sunny park after the rain yes answer"
+  ],
+  [
+   22.97,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   22.97,
+   "word",
+   "YES!"
+  ],
+  [
+   26.8,
+   "action",
+   "Gizmo points down"
+  ],
+  [
+   28.44,
+   "new place",
+   "the picture board (blueprint) in the mouth"
+  ],
+  [
+   31.35,
+   "action",
+   "water goes into the mouth"
+  ],
+  [
+   32.5,
+   "action",
+   "a ring around the mouth"
+  ],
+  [
+   33.43,
+   "action",
+   "the fish opens and closes its mouth"
+  ],
+  [
+   33.43,
+   "word",
+   "GULP!"
+  ],
+  [
+   34.38,
+   "new shot",
+   "the picture board (blueprint) over the gills"
+  ],
+  [
+   35.05,
+   "action",
+   "the water flows over the gills"
+  ],
+  [
+   36.04,
+   "action",
+   "a ring around the gills"
+  ],
+  [
+   36.04,
+   "word",
+   "GILLS!"
+  ],
+  [
+   38.75,
+   "new shot",
+   "the picture board (blueprint) out the flap"
+  ],
+  [
+   40.08,
+   "action",
+   "the water goes out under the flap"
+  ],
+  [
+   40.08,
+   "word",
+   "OUT!"
+  ],
+  [
+   41.12,
+   "action",
+   "the gill flap opens and closes"
+  ],
+  [
+   43.44,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   43.84,
+   "action",
+   "the fish opens and closes its mouth"
+  ],
+  [
+   45.7,
+   "sign",
+   "MOUTH"
+  ],
+  [
+   46.05,
+   "sign",
+   "TAIL"
+  ],
+  [
+   47.99,
+   "thinking dot",
+   "1"
+  ],
+  [
+   48.67,
+   "thinking dot",
+   "2"
+  ],
+  [
+   49.34,
+   "thinking dot",
+   "3"
+  ],
+  [
+   49.83,
+   "answer",
+   "MOUTH"
+  ],
+  [
+   50.94,
+   "new place",
+   "the park pond mouth answer"
+  ],
+  [
+   51.57,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   51.57,
+   "word",
+   "MOUTH!"
+  ],
+  [
+   53.24,
+   "action",
+   "Gizmo points to the pond"
+  ],
+  [
+   55.62,
+   "new place",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   56.02,
+   "action",
+   "the gill flap opens and closes"
+  ],
+  [
+   58.06,
+   "sign",
+   "EYES"
+  ],
+  [
+   58.41,
+   "sign",
+   "GILLS"
+  ],
+  [
+   60.44,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.12,
+   "thinking dot",
+   "2"
+  ],
+  [
+   61.79,
+   "thinking dot",
+   "3"
+  ],
+  [
+   62.28,
+   "answer",
+   "GILLS"
+  ],
+  [
+   63.44,
+   "new place",
+   "the flower meadow gills answer"
+  ],
+  [
+   64.01,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   64.01,
+   "word",
+   "GILLS!"
+  ],
+  [
+   65.57,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   66.56,
+   "new place",
+   "Gizmo's work bench fish mouth copy"
+  ],
+  [
+   67.85,
+   "action",
+   "Gizmo pretends to be a fish"
+  ],
+  [
+   69.49,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   69.49,
+   "word",
+   "OPEN, CLOSE!"
+  ],
+  [
+   70.61,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   75.31,
+   "new shot",
+   "Gizmo's work bench say it"
+  ],
+  [
+   76.89,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   77.67,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   77.67,
+   "word",
+   "IN AND OUT!"
+  ],
+  [
+   79.09,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   80.82,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   81.88,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   82.46,
+   "action",
+   "a part lights up"
+  ],
+  [
+   83.17,
+   "action",
+   "a part lights up"
+  ],
+  [
+   86.8,
+   "word",
+   "LOOK CLOSER!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How does water go through a fish? Let's find out!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.263333333333333,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.25
+    ],
+    [
+     "does",
+     0.25,
+     0.49
+    ],
+    [
+     "water",
+     0.49,
+     0.94
+    ],
+    [
+     "go",
+     0.94,
+     1.17
+    ],
+    [
+     "through",
+     1.17,
+     1.45
+    ],
+    [
+     "a",
+     1.45,
+     1.48
+    ],
+    [
+     "fish?",
+     1.48,
+     2.05
+    ],
+    [
+     "Let's",
+     2.37,
+     2.63
+    ],
+    [
+     "find",
+     2.63,
+     2.98
+    ],
+    [
+     "out!",
+     2.98,
+     3.26
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: through a fish",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Every fish needs oxygen to live, just like you and me.",
+   "t0": 4.0625,
+   "t1": 8.75,
+   "v0": 4.223333333333334,
+   "dur": 4.064541666666667,
+   "words": [
+    [
+     "Every",
+     0.01,
+     0.26
+    ],
+    [
+     "fish",
+     0.26,
+     0.74
+    ],
+    [
+     "needs",
+     0.74,
+     1.09
+    ],
+    [
+     "oxygen",
+     1.09,
+     1.74
+    ],
+    [
+     "to",
+     1.74,
+     1.83
+    ],
+    [
+     "live,",
+     1.83,
+     2.36
+    ],
+    [
+     "just",
+     2.73,
+     3.02
+    ],
+    [
+     "like",
+     3.02,
+     3.26
+    ],
+    [
+     "you",
+     3.26,
+     3.55
+    ],
+    [
+     "and",
+     3.55,
+     3.66
+    ],
+    [
+     "me.",
+     3.66,
+     4.06
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "oxygen",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "But where is it? Oxygen from the air is mixed into the water. It is much too tiny to see!",
+   "t0": 8.75,
+   "t1": 15.9375,
+   "v0": 8.827874999999999,
+   "dur": 6.7115,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.16
+    ],
+    [
+     "where",
+     0.16,
+     0.63
+    ],
+    [
+     "is",
+     0.63,
+     0.82
+    ],
+    [
+     "it?",
+     0.82,
+     1.0
+    ],
+    [
+     "Oxygen",
+     1.54,
+     2.2
+    ],
+    [
+     "from",
+     2.2,
+     2.41
+    ],
+    [
+     "the",
+     2.41,
+     2.56
+    ],
+    [
+     "air",
+     2.56,
+     2.99
+    ],
+    [
+     "is",
+     2.99,
+     3.16
+    ],
+    [
+     "mixed",
+     3.16,
+     3.54
+    ],
+    [
+     "into",
+     3.54,
+     3.73
+    ],
+    [
+     "the",
+     3.73,
+     3.81
+    ],
+    [
+     "water.",
+     3.81,
+     4.44
+    ],
+    [
+     "It",
+     4.85,
+     4.96
+    ],
+    [
+     "is",
+     4.96,
+     5.1
+    ],
+    [
+     "much",
+     5.1,
+     5.39
+    ],
+    [
+     "too",
+     5.39,
+     5.63
+    ],
+    [
+     "tiny",
+     5.63,
+     6.1
+    ],
+    [
+     "to",
+     6.1,
+     6.21
+    ],
+    [
+     "see!",
+     6.21,
+     6.71
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "in the water",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Is there oxygen in water? Yes, or no?",
+   "t0": 15.9375,
+   "t1": 22.8125,
+   "v0": 16.079375,
+   "dur": 3.136625,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.15
+    ],
+    [
+     "there",
+     0.15,
+     0.35
+    ],
+    [
+     "oxygen",
+     0.35,
+     1.0
+    ],
+    [
+     "in",
+     1.0,
+     1.09
+    ],
+    [
+     "water?",
+     1.09,
+     1.67
+    ],
+    [
+     "Yes,",
+     1.99,
+     2.42
+    ],
+    [
+     "or",
+     2.42,
+     2.67
+    ],
+    [
+     "no?",
+     2.67,
+     3.137
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Yes! There is oxygen in water. But water has much less of it than the air.",
+   "t0": 22.8125,
+   "t1": 28.4375,
+   "v0": 22.956,
+   "dur": 5.181875,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.52
+    ],
+    [
+     "There",
+     0.52,
+     0.76
+    ],
+    [
+     "is",
+     0.76,
+     0.9
+    ],
+    [
+     "oxygen",
+     0.9,
+     1.56
+    ],
+    [
+     "in",
+     1.56,
+     1.66
+    ],
+    [
+     "water.",
+     1.66,
+     2.26
+    ],
+    [
+     "But",
+     2.68,
+     2.8
+    ],
+    [
+     "water",
+     2.8,
+     3.35
+    ],
+    [
+     "has",
+     3.35,
+     3.56
+    ],
+    [
+     "much",
+     3.56,
+     3.84
+    ],
+    [
+     "less",
+     3.84,
+     4.14
+    ],
+    [
+     "of",
+     4.14,
+     4.26
+    ],
+    [
+     "it",
+     4.26,
+     4.39
+    ],
+    [
+     "than",
+     4.39,
+     4.59
+    ],
+    [
+     "the",
+     4.59,
+     4.76
+    ],
+    [
+     "air.",
+     4.76,
+     5.18
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "yes answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "So how does a fish get it? First, it takes water in, through its mouth. Gulp!",
+   "t0": 28.4375,
+   "t1": 34.375,
+   "v0": 28.677875000000004,
+   "dur": 5.283833333333333,
+   "words": [
+    [
+     "So",
+     0.0,
+     0.19
+    ],
+    [
+     "how",
+     0.19,
+     0.39
+    ],
+    [
+     "does",
+     0.39,
+     0.54
+    ],
+    [
+     "a",
+     0.54,
+     0.58
+    ],
+    [
+     "fish",
+     0.58,
+     0.96
+    ],
+    [
+     "get",
+     0.96,
+     1.23
+    ],
+    [
+     "it?",
+     1.23,
+     1.44
+    ],
+    [
+     "First,",
+     1.75,
+     2.24
+    ],
+    [
+     "it",
+     2.24,
+     2.37
+    ],
+    [
+     "takes",
+     2.37,
+     2.67
+    ],
+    [
+     "water",
+     2.67,
+     3.14
+    ],
+    [
+     "in,",
+     3.14,
+     3.41
+    ],
+    [
+     "through",
+     3.41,
+     3.68
+    ],
+    [
+     "its",
+     3.68,
+     3.82
+    ],
+    [
+     "mouth.",
+     3.82,
+     4.43
+    ],
+    [
+     "Gulp!",
+     4.75,
+     5.28
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "in the mouth",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The water flows over its gills, right behind its head.",
+   "t0": 34.375,
+   "t1": 38.75,
+   "v0": 34.50170833333333,
+   "dur": 3.944916666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "water",
+     0.08,
+     0.55
+    ],
+    [
+     "flows",
+     0.55,
+     1.13
+    ],
+    [
+     "over",
+     1.13,
+     1.39
+    ],
+    [
+     "its",
+     1.39,
+     1.54
+    ],
+    [
+     "gills,",
+     1.54,
+     2.18
+    ],
+    [
+     "right",
+     2.55,
+     2.87
+    ],
+    [
+     "behind",
+     2.87,
+     3.31
+    ],
+    [
+     "its",
+     3.31,
+     3.46
+    ],
+    [
+     "head.",
+     3.46,
+     3.94
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "over the gills",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Then the water goes out, through a flap on each side of its head.",
+   "t0": 38.75,
+   "t1": 43.4375,
+   "v0": 38.986625,
+   "dur": 4.0757916666666665,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.28
+    ],
+    [
+     "the",
+     0.28,
+     0.34
+    ],
+    [
+     "water",
+     0.34,
+     0.74
+    ],
+    [
+     "goes",
+     0.74,
+     1.09
+    ],
+    [
+     "out,",
+     1.09,
+     1.45
+    ],
+    [
+     "through",
+     1.8,
+     2.1
+    ],
+    [
+     "a",
+     2.1,
+     2.13
+    ],
+    [
+     "flap",
+     2.13,
+     2.61
+    ],
+    [
+     "on",
+     2.61,
+     2.77
+    ],
+    [
+     "each",
+     2.77,
+     3.08
+    ],
+    [
+     "side",
+     3.08,
+     3.41
+    ],
+    [
+     "of",
+     3.41,
+     3.49
+    ],
+    [
+     "its",
+     3.49,
+     3.64
+    ],
+    [
+     "head.",
+     3.64,
+     4.076
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "out the flap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does the water go in? Through the mouth, or through the tail?",
+   "t0": 43.4375,
+   "t1": 50.9375,
+   "v0": 43.60241666666666,
+   "dur": 3.9044166666666666,
+   "words": [
+    [
+     "Where",
+     0.02,
+     0.13
+    ],
+    [
+     "does",
+     0.13,
+     0.34
+    ],
+    [
+     "the",
+     0.34,
+     0.41
+    ],
+    [
+     "water",
+     0.41,
+     0.81
+    ],
+    [
+     "go",
+     0.81,
+     1.1
+    ],
+    [
+     "in?",
+     1.1,
+     1.4
+    ],
+    [
+     "Through",
+     1.75,
+     2.02
+    ],
+    [
+     "the",
+     2.02,
+     2.1
+    ],
+    [
+     "mouth,",
+     2.1,
+     2.66
+    ],
+    [
+     "or",
+     2.66,
+     2.89
+    ],
+    [
+     "through",
+     2.89,
+     3.22
+    ],
+    [
+     "the",
+     3.22,
+     3.33
+    ],
+    [
+     "tail?",
+     3.33,
+     3.9
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpond",
+   "say": "Through the mouth! The fish in this pond do it all day long.",
+   "t0": 50.9375,
+   "t1": 55.625,
+   "v0": 51.246833333333335,
+   "dur": 3.9307083333333335,
+   "words": [
+    [
+     "Through",
+     0.0,
+     0.24
+    ],
+    [
+     "the",
+     0.24,
+     0.32
+    ],
+    [
+     "mouth!",
+     0.32,
+     0.98
+    ],
+    [
+     "The",
+     1.34,
+     1.43
+    ],
+    [
+     "fish",
+     1.43,
+     1.77
+    ],
+    [
+     "in",
+     1.77,
+     1.85
+    ],
+    [
+     "this",
+     1.85,
+     1.99
+    ],
+    [
+     "pond",
+     1.99,
+     2.44
+    ],
+    [
+     "do",
+     2.44,
+     2.69
+    ],
+    [
+     "it",
+     2.69,
+     2.85
+    ],
+    [
+     "all",
+     2.85,
+     3.2
+    ],
+    [
+     "day",
+     3.2,
+     3.45
+    ],
+    [
+     "long.",
+     3.45,
+     3.93
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "mouth answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And where does the water go out? By the gills, or by the eyes?",
+   "t0": 55.625,
+   "t1": 63.4375,
+   "v0": 55.71754166666667,
+   "dur": 4.239541666666667,
+   "words": [
+    [
+     "And",
+     0.03,
+     0.2
+    ],
+    [
+     "where",
+     0.2,
+     0.3
+    ],
+    [
+     "does",
+     0.3,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.62
+    ],
+    [
+     "water",
+     0.62,
+     1.02
+    ],
+    [
+     "go",
+     1.02,
+     1.27
+    ],
+    [
+     "out?",
+     1.27,
+     1.64
+    ],
+    [
+     "By",
+     2.06,
+     2.23
+    ],
+    [
+     "the",
+     2.23,
+     2.34
+    ],
+    [
+     "gills,",
+     2.34,
+     2.95
+    ],
+    [
+     "or",
+     2.95,
+     3.12
+    ],
+    [
+     "by",
+     3.12,
+     3.37
+    ],
+    [
+     "the",
+     3.37,
+     3.56
+    ],
+    [
+     "eyes?",
+     3.56,
+     4.24
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "By the gills! Out through the gill flaps.",
+   "t0": 63.4375,
+   "t1": 66.5625,
+   "v0": 63.69708333333334,
+   "dur": 2.5602916666666666,
+   "words": [
+    [
+     "By",
+     0.0,
+     0.2
+    ],
+    [
+     "the",
+     0.2,
+     0.31
+    ],
+    [
+     "gills!",
+     0.31,
+     1.1
+    ],
+    [
+     "Out",
+     1.1,
+     1.3
+    ],
+    [
+     "through",
+     1.3,
+     1.53
+    ],
+    [
+     "the",
+     1.53,
+     1.61
+    ],
+    [
+     "gill",
+     1.61,
+     1.87
+    ],
+    [
+     "flaps.",
+     1.87,
+     2.56
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "gills answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Let's try it. Pretend you are a fish. Open your mouth, and close it. Open, and close!",
+   "t0": 66.5625,
+   "t1": 75.3125,
+   "v0": 66.79737500000002,
+   "dur": 6.089625,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.3
+    ],
+    [
+     "try",
+     0.3,
+     0.71
+    ],
+    [
+     "it.",
+     0.71,
+     1.05
+    ],
+    [
+     "Pretend",
+     1.05,
+     1.48
+    ],
+    [
+     "you",
+     1.48,
+     1.65
+    ],
+    [
+     "are",
+     1.65,
+     1.81
+    ],
+    [
+     "a",
+     1.81,
+     1.84
+    ],
+    [
+     "fish.",
+     1.84,
+     2.42
+    ],
+    [
+     "Open",
+     2.69,
+     3.01
+    ],
+    [
+     "your",
+     3.01,
+     3.15
+    ],
+    [
+     "mouth,",
+     3.15,
+     3.67
+    ],
+    [
+     "and",
+     3.67,
+     3.81
+    ],
+    [
+     "close",
+     3.81,
+     4.2
+    ],
+    [
+     "it.",
+     4.2,
+     4.4
+    ],
+    [
+     "Open,",
+     4.78,
+     5.29
+    ],
+    [
+     "and",
+     5.29,
+     5.45
+    ],
+    [
+     "close!",
+     5.45,
+     6.09
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "fish mouth copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. In the mouth, out the gills! One more time. In the mouth, out the gills!",
+   "t0": 75.3125,
+   "t1": 81.875,
+   "v0": 75.62700000000002,
+   "dur": 5.879041666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.61
+    ],
+    [
+     "me.",
+     0.61,
+     0.89
+    ],
+    [
+     "In",
+     1.08,
+     1.19
+    ],
+    [
+     "the",
+     1.19,
+     1.26
+    ],
+    [
+     "mouth,",
+     1.26,
+     1.75
+    ],
+    [
+     "out",
+     1.75,
+     1.93
+    ],
+    [
+     "the",
+     1.93,
+     2.04
+    ],
+    [
+     "gills!",
+     2.04,
+     2.71
+    ],
+    [
+     "One",
+     3.04,
+     3.2
+    ],
+    [
+     "more",
+     3.2,
+     3.46
+    ],
+    [
+     "time.",
+     3.46,
+     4.07
+    ],
+    [
+     "In",
+     4.07,
+     4.24
+    ],
+    [
+     "the",
+     4.24,
+     4.31
+    ],
+    [
+     "mouth,",
+     4.31,
+     4.85
+    ],
+    [
+     "out",
+     4.85,
+     5.08
+    ],
+    [
+     "the",
+     5.08,
+     5.19
+    ],
+    [
+     "gills!",
+     5.19,
+     5.879
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Water in, water out. But what do the gills do with the water? Let's look closer!",
+   "t0": 81.875,
+   "t1": 87.88337500000003,
+   "v0": 82.0460416666667,
+   "dur": 5.417333333333334,
+   "words": [
+    [
+     "Water",
+     0.01,
+     0.41
+    ],
+    [
+     "in,",
+     0.41,
+     0.79
+    ],
+    [
+     "water",
+     0.79,
+     1.12
+    ],
+    [
+     "out.",
+     1.12,
+     1.46
+    ],
+    [
+     "But",
+     1.46,
+     1.55
+    ],
+    [
+     "what",
+     1.97,
+     2.26
+    ],
+    [
+     "do",
+     2.26,
+     2.4
+    ],
+    [
+     "the",
+     2.4,
+     2.5
+    ],
+    [
+     "gills",
+     2.5,
+     3.01
+    ],
+    [
+     "do",
+     3.01,
+     3.19
+    ],
+    [
+     "with",
+     3.19,
+     3.36
+    ],
+    [
+     "the",
+     3.36,
+     3.43
+    ],
+    [
+     "water?",
+     3.43,
+     4.04
+    ],
+    [
+     "Let's",
+     4.3,
+     4.58
+    ],
+    [
+     "look",
+     4.58,
+     4.75
+    ],
+    [
+     "closer!",
+     4.75,
+     5.417
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

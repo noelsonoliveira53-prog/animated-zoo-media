@@ -1,0 +1,1851 @@
+{
+ "id": "gc_ep22_short3",
+ "total": 93.81854166666672,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 93.8,
+  "shots": 15,
+  "visual_changes": 70,
+  "mean_gap": 1.34,
+  "longest_gap": 4.75,
+  "longest_gap_at": 66.2,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "gmeadow",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 6,
+  "longest_without_question": 37.2,
+  "first_words_at": 0.42,
+  "shot_mean": 6.25,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "212/212",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 21.4,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: sharks and dolphins"
+  ],
+  [
+   0.2,
+   "action",
+   "it swims forward"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the picture board (blueprint) shark"
+  ],
+  [
+   4.41,
+   "action",
+   "the shark swims"
+  ],
+  [
+   8.02,
+   "action",
+   "a ring around the gill slits"
+  ],
+  [
+   8.02,
+   "word",
+   "SLITS!"
+  ],
+  [
+   10.0,
+   "new shot",
+   "the picture board (blueprint) count five"
+  ],
+  [
+   11.28,
+   "word",
+   "5 SLITS!"
+  ],
+  [
+   14.23,
+   "action",
+   "one"
+  ],
+  [
+   14.46,
+   "action",
+   "two"
+  ],
+  [
+   14.74,
+   "action",
+   "three"
+  ],
+  [
+   15.07,
+   "action",
+   "four"
+  ],
+  [
+   15.5,
+   "action",
+   "five"
+  ],
+  [
+   16.56,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   16.96,
+   "action",
+   "a part lights up"
+  ],
+  [
+   19.97,
+   "sign",
+   "TWO"
+  ],
+  [
+   20.32,
+   "sign",
+   "FIVE"
+  ],
+  [
+   21.14,
+   "thinking dot",
+   "1"
+  ],
+  [
+   21.81,
+   "thinking dot",
+   "2"
+  ],
+  [
+   22.48,
+   "thinking dot",
+   "3"
+  ],
+  [
+   22.97,
+   "answer",
+   "FIVE"
+  ],
+  [
+   24.06,
+   "new place",
+   "the sunny park after the rain five answer"
+  ],
+  [
+   24.4,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   24.4,
+   "word",
+   "FIVE!"
+  ],
+  [
+   27.42,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   28.44,
+   "new place",
+   "the picture board (blueprint) ram"
+  ],
+  [
+   29.23,
+   "action",
+   "it swims forward"
+  ],
+  [
+   29.23,
+   "word",
+   "SWIM!"
+  ],
+  [
+   30.57,
+   "action",
+   "water flows into the open mouth"
+  ],
+  [
+   32.14,
+   "action",
+   "water goes out of the slits"
+  ],
+  [
+   34.06,
+   "new shot",
+   "the picture board (blueprint) nurse shark"
+  ],
+  [
+   37.04,
+   "word",
+   "REST!"
+  ],
+  [
+   38.76,
+   "action",
+   "water goes into the resting shark's mouth"
+  ],
+  [
+   40.94,
+   "new shot",
+   "the picture board (blueprint) dolphin"
+  ],
+  [
+   41.51,
+   "action",
+   "the dolphin comes up"
+  ],
+  [
+   45.94,
+   "word",
+   "A MAMMAL!"
+  ],
+  [
+   47.81,
+   "new shot",
+   "the picture board (blueprint) blowhole"
+  ],
+  [
+   49.94,
+   "action",
+   "the dolphin comes up"
+  ],
+  [
+   51.44,
+   "action",
+   "a puff of breath above the blowhole"
+  ],
+  [
+   52.6,
+   "action",
+   "a ring around the blowhole"
+  ],
+  [
+   52.6,
+   "word",
+   "BLOWHOLE!"
+  ],
+  [
+   53.75,
+   "new shot",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   54.05,
+   "action",
+   "the dolphin comes up"
+  ],
+  [
+   57.0,
+   "sign",
+   "GILLS"
+  ],
+  [
+   57.35,
+   "sign",
+   "LUNGS"
+  ],
+  [
+   59.16,
+   "thinking dot",
+   "1"
+  ],
+  [
+   59.84,
+   "thinking dot",
+   "2"
+  ],
+  [
+   60.51,
+   "thinking dot",
+   "3"
+  ],
+  [
+   61.0,
+   "answer",
+   "LUNGS"
+  ],
+  [
+   62.19,
+   "new place",
+   "the flower meadow lungs answer"
+  ],
+  [
+   62.75,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   62.75,
+   "word",
+   "LUNGS!"
+  ],
+  [
+   64.87,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   66.25,
+   "new place",
+   "the picture board (blueprint) tarpon"
+  ],
+  [
+   71.0,
+   "action",
+   "a bubble of air at its mouth"
+  ],
+  [
+   71.0,
+   "action",
+   "a ring around the mouth"
+  ],
+  [
+   71.0,
+   "word",
+   "GULP!"
+  ],
+  [
+   73.44,
+   "new place",
+   "Gizmo's lab breath copy"
+  ],
+  [
+   76.18,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   78.71,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.71,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   81.88,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   83.6,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   83.6,
+   "word",
+   "FISH HAVE GILLS!"
+  ],
+  [
+   84.64,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   85.73,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   86.88,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   86.92,
+   "word",
+   "THAT'S HOW!"
+  ],
+  [
+   90.01,
+   "action",
+   "the fish opens and closes its mouth"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Do sharks and dolphins have gills? Let's find out!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.438041666666667,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.24
+    ],
+    [
+     "sharks",
+     0.24,
+     0.72
+    ],
+    [
+     "and",
+     0.72,
+     0.86
+    ],
+    [
+     "dolphins",
+     0.86,
+     1.43
+    ],
+    [
+     "have",
+     1.43,
+     1.64
+    ],
+    [
+     "gills?",
+     1.64,
+     2.23
+    ],
+    [
+     "Let's",
+     2.55,
+     2.81
+    ],
+    [
+     "find",
+     2.81,
+     3.17
+    ],
+    [
+     "out!",
+     3.17,
+     3.438
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: sharks and dolphins",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Sharks are fish, and they have gills too! Look at the slits on the side of its head.",
+   "t0": 4.0625,
+   "t1": 10.0,
+   "v0": 4.398041666666667,
+   "dur": 5.359125,
+   "words": [
+    [
+     "Sharks",
+     0.01,
+     0.48
+    ],
+    [
+     "are",
+     0.48,
+     0.58
+    ],
+    [
+     "fish,",
+     0.58,
+     1.13
+    ],
+    [
+     "and",
+     1.13,
+     1.41
+    ],
+    [
+     "they",
+     1.41,
+     1.51
+    ],
+    [
+     "have",
+     1.51,
+     1.74
+    ],
+    [
+     "gills",
+     1.74,
+     2.26
+    ],
+    [
+     "too!",
+     2.26,
+     2.71
+    ],
+    [
+     "Look",
+     3.22,
+     3.44
+    ],
+    [
+     "at",
+     3.44,
+     3.53
+    ],
+    [
+     "the",
+     3.53,
+     3.62
+    ],
+    [
+     "slits",
+     3.62,
+     4.11
+    ],
+    [
+     "on",
+     4.11,
+     4.24
+    ],
+    [
+     "the",
+     4.24,
+     4.32
+    ],
+    [
+     "side",
+     4.32,
+     4.68
+    ],
+    [
+     "of",
+     4.68,
+     4.77
+    ],
+    [
+     "its",
+     4.77,
+     4.9
+    ],
+    [
+     "head.",
+     4.9,
+     5.359
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "shark",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Most sharks have five gill slits. Let's count! One, two, three, four, five!",
+   "t0": 10.0,
+   "t1": 16.5625,
+   "v0": 10.297166666666666,
+   "dur": 5.823375,
+   "words": [
+    [
+     "Most",
+     0.0,
+     0.31
+    ],
+    [
+     "sharks",
+     0.31,
+     0.78
+    ],
+    [
+     "have",
+     0.78,
+     0.98
+    ],
+    [
+     "five",
+     0.98,
+     1.44
+    ],
+    [
+     "gill",
+     1.44,
+     1.74
+    ],
+    [
+     "slits.",
+     1.74,
+     2.34
+    ],
+    [
+     "Let's",
+     2.69,
+     2.95
+    ],
+    [
+     "count!",
+     2.95,
+     3.47
+    ],
+    [
+     "One,",
+     3.93,
+     4.16
+    ],
+    [
+     "two,",
+     4.16,
+     4.44
+    ],
+    [
+     "three,",
+     4.44,
+     4.77
+    ],
+    [
+     "four,",
+     4.77,
+     5.2
+    ],
+    [
+     "five!",
+     5.2,
+     5.82
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count five",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How many gill slits do most sharks have? Two, or five?",
+   "t0": 16.5625,
+   "t1": 24.0625,
+   "v0": 16.66054166666667,
+   "dur": 3.988375,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.14
+    ],
+    [
+     "many",
+     0.14,
+     0.34
+    ],
+    [
+     "gill",
+     0.34,
+     0.64
+    ],
+    [
+     "slits",
+     0.64,
+     1.04
+    ],
+    [
+     "do",
+     1.04,
+     1.16
+    ],
+    [
+     "most",
+     1.16,
+     1.38
+    ],
+    [
+     "sharks",
+     1.38,
+     1.85
+    ],
+    [
+     "have?",
+     1.85,
+     2.35
+    ],
+    [
+     "Two,",
+     2.7,
+     3.11
+    ],
+    [
+     "or",
+     3.11,
+     3.31
+    ],
+    [
+     "five?",
+     3.31,
+     3.988
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Five! And some sharks have even more, up to seven.",
+   "t0": 24.0625,
+   "t1": 28.4375,
+   "v0": 24.388916666666674,
+   "dur": 3.571833333333333,
+   "words": [
+    [
+     "Five!",
+     0.01,
+     0.72
+    ],
+    [
+     "And",
+     0.72,
+     0.87
+    ],
+    [
+     "some",
+     0.87,
+     1.12
+    ],
+    [
+     "sharks",
+     1.12,
+     1.6
+    ],
+    [
+     "have",
+     1.6,
+     1.8
+    ],
+    [
+     "even",
+     1.8,
+     2.12
+    ],
+    [
+     "more,",
+     2.12,
+     2.62
+    ],
+    [
+     "up",
+     2.79,
+     2.92
+    ],
+    [
+     "to",
+     2.92,
+     3.03
+    ],
+    [
+     "seven.",
+     3.03,
+     3.57
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "five answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Some sharks swim with their mouths open, so the water flows over their gills.",
+   "t0": 28.4375,
+   "t1": 34.0625,
+   "v0": 28.50075000000001,
+   "dur": 5.343166666666667,
+   "words": [
+    [
+     "Some",
+     0.01,
+     0.25
+    ],
+    [
+     "sharks",
+     0.25,
+     0.73
+    ],
+    [
+     "swim",
+     0.73,
+     1.2
+    ],
+    [
+     "with",
+     1.2,
+     1.32
+    ],
+    [
+     "their",
+     1.32,
+     1.47
+    ],
+    [
+     "mouths",
+     1.47,
+     2.07
+    ],
+    [
+     "open,",
+     2.07,
+     2.57
+    ],
+    [
+     "so",
+     2.98,
+     3.12
+    ],
+    [
+     "the",
+     3.12,
+     3.19
+    ],
+    [
+     "water",
+     3.19,
+     3.64
+    ],
+    [
+     "flows",
+     3.64,
+     4.29
+    ],
+    [
+     "over",
+     4.29,
+     4.49
+    ],
+    [
+     "their",
+     4.49,
+     4.67
+    ],
+    [
+     "gills.",
+     4.67,
+     5.34
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "ram",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Other sharks, like nurse sharks, can rest on the sand and still pump water over their gills.",
+   "t0": 34.0625,
+   "t1": 40.9375,
+   "v0": 34.38391666666668,
+   "dur": 6.332583333333333,
+   "words": [
+    [
+     "Other",
+     0.01,
+     0.24
+    ],
+    [
+     "sharks,",
+     0.24,
+     0.85
+    ],
+    [
+     "like",
+     0.85,
+     1.06
+    ],
+    [
+     "nurse",
+     1.06,
+     1.41
+    ],
+    [
+     "sharks,",
+     1.41,
+     2.04
+    ],
+    [
+     "can",
+     2.46,
+     2.66
+    ],
+    [
+     "rest",
+     2.66,
+     3.0
+    ],
+    [
+     "on",
+     3.0,
+     3.12
+    ],
+    [
+     "the",
+     3.12,
+     3.19
+    ],
+    [
+     "sand",
+     3.19,
+     3.83
+    ],
+    [
+     "and",
+     3.83,
+     3.98
+    ],
+    [
+     "still",
+     3.98,
+     4.38
+    ],
+    [
+     "pump",
+     4.38,
+     4.78
+    ],
+    [
+     "water",
+     4.78,
+     5.27
+    ],
+    [
+     "over",
+     5.27,
+     5.48
+    ],
+    [
+     "their",
+     5.48,
+     5.66
+    ],
+    [
+     "gills.",
+     5.66,
+     6.33
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "nurse shark",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Now look at this dolphin. Is it a fish? No! A dolphin is a mammal, just like you.",
+   "t0": 40.9375,
+   "t1": 47.8125,
+   "v0": 41.25650000000001,
+   "dur": 6.197041666666666,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.25
+    ],
+    [
+     "look",
+     0.25,
+     0.48
+    ],
+    [
+     "at",
+     0.48,
+     0.56
+    ],
+    [
+     "this",
+     0.56,
+     0.77
+    ],
+    [
+     "dolphin.",
+     0.77,
+     1.48
+    ],
+    [
+     "Is",
+     1.7,
+     1.83
+    ],
+    [
+     "it",
+     1.83,
+     1.9
+    ],
+    [
+     "a",
+     1.9,
+     1.94
+    ],
+    [
+     "fish?",
+     1.94,
+     2.61
+    ],
+    [
+     "No!",
+     3.01,
+     3.76
+    ],
+    [
+     "A",
+     3.76,
+     3.85
+    ],
+    [
+     "dolphin",
+     3.85,
+     4.5
+    ],
+    [
+     "is",
+     4.5,
+     4.63
+    ],
+    [
+     "a",
+     4.63,
+     4.68
+    ],
+    [
+     "mammal,",
+     4.68,
+     5.27
+    ],
+    [
+     "just",
+     5.27,
+     5.58
+    ],
+    [
+     "like",
+     5.58,
+     5.87
+    ],
+    [
+     "you.",
+     5.87,
+     6.197
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "dolphin",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "It has no gills. It swims up to the top, and breathes air through a blowhole.",
+   "t0": 47.8125,
+   "t1": 53.75,
+   "v0": 47.99354166666667,
+   "dur": 5.306541666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.09
+    ],
+    [
+     "has",
+     0.09,
+     0.37
+    ],
+    [
+     "no",
+     0.37,
+     0.62
+    ],
+    [
+     "gills.",
+     0.62,
+     1.33
+    ],
+    [
+     "It",
+     1.82,
+     1.95
+    ],
+    [
+     "swims",
+     1.95,
+     2.42
+    ],
+    [
+     "up",
+     2.42,
+     2.57
+    ],
+    [
+     "to",
+     2.57,
+     2.68
+    ],
+    [
+     "the",
+     2.68,
+     2.79
+    ],
+    [
+     "top,",
+     2.79,
+     3.28
+    ],
+    [
+     "and",
+     3.28,
+     3.45
+    ],
+    [
+     "breathes",
+     3.45,
+     4.05
+    ],
+    [
+     "air",
+     4.05,
+     4.29
+    ],
+    [
+     "through",
+     4.29,
+     4.57
+    ],
+    [
+     "a",
+     4.57,
+     4.61
+    ],
+    [
+     "blowhole.",
+     4.61,
+     5.307
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "blowhole",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How does a dolphin breathe? With gills, or with lungs, through a blowhole?",
+   "t0": 53.75,
+   "t1": 62.1875,
+   "v0": 53.84008333333334,
+   "dur": 4.838125,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.19
+    ],
+    [
+     "does",
+     0.19,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.39
+    ],
+    [
+     "dolphin",
+     0.39,
+     1.0
+    ],
+    [
+     "breathe?",
+     1.0,
+     1.59
+    ],
+    [
+     "With",
+     2.06,
+     2.23
+    ],
+    [
+     "gills,",
+     2.23,
+     2.84
+    ],
+    [
+     "or",
+     2.84,
+     2.96
+    ],
+    [
+     "with",
+     2.96,
+     3.16
+    ],
+    [
+     "lungs,",
+     3.16,
+     3.77
+    ],
+    [
+     "through",
+     3.77,
+     4.03
+    ],
+    [
+     "a",
+     4.03,
+     4.07
+    ],
+    [
+     "blowhole?",
+     4.07,
+     4.838
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "With its lungs! A dolphin breathes air, like you do.",
+   "t0": 62.1875,
+   "t1": 66.25,
+   "v0": 62.41820833333334,
+   "dur": 3.630708333333333,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.16
+    ],
+    [
+     "its",
+     0.16,
+     0.33
+    ],
+    [
+     "lungs!",
+     0.33,
+     1.03
+    ],
+    [
+     "A",
+     1.39,
+     1.46
+    ],
+    [
+     "dolphin",
+     1.46,
+     2.05
+    ],
+    [
+     "breathes",
+     2.05,
+     2.45
+    ],
+    [
+     "air,",
+     2.45,
+     2.81
+    ],
+    [
+     "like",
+     2.81,
+     3.09
+    ],
+    [
+     "you",
+     3.09,
+     3.26
+    ],
+    [
+     "do.",
+     3.26,
+     3.63
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "lungs answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "This fish is a tarpon. It has gills, and it can also gulp air at the top of the water!",
+   "t0": 66.25,
+   "t1": 73.4375,
+   "v0": 66.58891666666668,
+   "dur": 6.5105,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.26
+    ],
+    [
+     "fish",
+     0.26,
+     0.69
+    ],
+    [
+     "is",
+     0.69,
+     0.84
+    ],
+    [
+     "a",
+     0.84,
+     0.91
+    ],
+    [
+     "tarpon.",
+     0.91,
+     1.83
+    ],
+    [
+     "It",
+     2.29,
+     2.42
+    ],
+    [
+     "has",
+     2.42,
+     2.67
+    ],
+    [
+     "gills,",
+     2.67,
+     3.36
+    ],
+    [
+     "and",
+     3.55,
+     3.69
+    ],
+    [
+     "it",
+     3.69,
+     3.77
+    ],
+    [
+     "can",
+     3.77,
+     3.91
+    ],
+    [
+     "also",
+     3.91,
+     4.41
+    ],
+    [
+     "gulp",
+     4.41,
+     4.86
+    ],
+    [
+     "air",
+     4.86,
+     5.2
+    ],
+    [
+     "at",
+     5.2,
+     5.28
+    ],
+    [
+     "the",
+     5.28,
+     5.37
+    ],
+    [
+     "top",
+     5.37,
+     5.78
+    ],
+    [
+     "of",
+     5.78,
+     5.88
+    ],
+    [
+     "the",
+     5.88,
+     5.94
+    ],
+    [
+     "water!",
+     5.94,
+     6.51
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "tarpon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Let's breathe like a dolphin. Take a big breath of air in. And breathe out. Whoosh!",
+   "t0": 73.4375,
+   "t1": 81.875,
+   "v0": 73.63941666666669,
+   "dur": 5.73,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.27
+    ],
+    [
+     "breathe",
+     0.27,
+     0.72
+    ],
+    [
+     "like",
+     0.72,
+     0.91
+    ],
+    [
+     "a",
+     0.91,
+     0.97
+    ],
+    [
+     "dolphin.",
+     0.97,
+     1.68
+    ],
+    [
+     "Take",
+     1.94,
+     2.16
+    ],
+    [
+     "a",
+     2.16,
+     2.21
+    ],
+    [
+     "big",
+     2.21,
+     2.54
+    ],
+    [
+     "breath",
+     2.54,
+     2.81
+    ],
+    [
+     "of",
+     2.81,
+     2.93
+    ],
+    [
+     "air",
+     2.93,
+     3.37
+    ],
+    [
+     "in.",
+     3.37,
+     3.64
+    ],
+    [
+     "And",
+     3.89,
+     4.05
+    ],
+    [
+     "breathe",
+     4.05,
+     4.38
+    ],
+    [
+     "out.",
+     4.38,
+     4.74
+    ],
+    [
+     "Whoosh!",
+     5.07,
+     5.73
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "breath copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Fish have gills! One more time. Fish have gills!",
+   "t0": 81.875,
+   "t1": 86.875,
+   "v0": 82.1094166666667,
+   "dur": 4.275375,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.35
+    ],
+    [
+     "with",
+     0.35,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.81
+    ],
+    [
+     "Fish",
+     1.06,
+     1.3
+    ],
+    [
+     "have",
+     1.3,
+     1.49
+    ],
+    [
+     "gills!",
+     1.49,
+     2.05
+    ],
+    [
+     "One",
+     2.05,
+     2.27
+    ],
+    [
+     "more",
+     2.27,
+     2.53
+    ],
+    [
+     "time.",
+     2.53,
+     3.07
+    ],
+    [
+     "Fish",
+     3.07,
+     3.4
+    ],
+    [
+     "have",
+     3.4,
+     3.62
+    ],
+    [
+     "gills!",
+     3.62,
+     4.27
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "That is how fish breathe underwater! Water in, oxygen into the blood, water out.",
+   "t0": 86.875,
+   "t1": 93.41854166666671,
+   "v0": 86.9247916666667,
+   "dur": 6.07375,
+   "words": [
+    [
+     "That",
+     0.0,
+     0.19
+    ],
+    [
+     "is",
+     0.19,
+     0.33
+    ],
+    [
+     "how",
+     0.33,
+     0.5
+    ],
+    [
+     "fish",
+     0.5,
+     0.9
+    ],
+    [
+     "breathe",
+     0.9,
+     1.35
+    ],
+    [
+     "underwater!",
+     1.35,
+     2.15
+    ],
+    [
+     "Water",
+     2.69,
+     3.09
+    ],
+    [
+     "in,",
+     3.09,
+     3.41
+    ],
+    [
+     "oxygen",
+     3.69,
+     4.37
+    ],
+    [
+     "into",
+     4.37,
+     4.58
+    ],
+    [
+     "the",
+     4.58,
+     4.71
+    ],
+    [
+     "blood,",
+     4.71,
+     5.24
+    ],
+    [
+     "water",
+     5.24,
+     5.69
+    ],
+    [
+     "out.",
+     5.69,
+     6.07
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

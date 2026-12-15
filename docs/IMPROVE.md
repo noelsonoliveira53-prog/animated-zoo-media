@@ -512,3 +512,12 @@ Every review and every views check adds one concrete thing to do better. Before 
 ## 2026-12-14: Episodes repetitive (owner, 9:33 PM: "more fluid ... just a random quiz at the end ... it feels repetitive we need better story telling")
 - 2026-12-14: Every lesson ran the same loop (fact, "Hmm." question, two signs, 4 s of dots, copy-me action, "Say it with me", quick check): zc_ep46 had 17 answer-sign stops and 10 "Hmm." lines, za_ep57 11 sign stops, zc_ep40-46 each "Say it with me" three times. Fixed in the engine for za_ep58+ and zc_ep47+: FLOW (docs/CARTOON_RUN.md), toon.py flow_gate, one random end quiz (quiz.py). Open until the first FLOW lesson and adventure are finished and their frames show the story running without stops (why: the owner's message; counts from the episode files)
 - 2026-12-14: Gizmo Explains had the same loop (gc_ep21: 12 answer-sign stops, 4 "Let's find out", 3 "Say it with me"). FLOW extended to gc_ep23+ (owner, 9:55 PM: "Do the same for gizmo explains channel"); gc_ep22 was already in production under the old rules. Open until the first FLOW explainer's frames show it (why: the owner's message; counts from gc_ep21.py)
+
+## 2026-12-14/15 (Gizmo daily run): gc_ep22 "How Do Fish Breathe Underwater?" (full list in docs/gizmo/runs/gc_ep22.md)
+- (gc_ep22) built in the old format: the FLOW change (one story, one random quiz) starts at gc_ep23 (commit 67c48ea, Noelson 9:55 PM).
+- (gc_ep22) stills r1 (16:9): board props too big again (fifth build in a row): a 1300-1400 unit wide prop needs about s .82 on BOARD with cam2 .88-.9; words at fy .86-.9 sit on the caption. FIXED. Rule: board words at fy .2-.3, never below .8.
+- (gc_ep22) stills r1 (9:16): a hand-written 9:16 camera on a new place cut Gizmo at the edge and put the word on his head. Use GP(place) for every Gizmo shot. Board props in 9:16 at y 620, not 680 (the caption sat on their bottom). FIXED.
+- (gc_ep22) explainer render 1: a counting cue "w:five!" fired on "five gill slits" (third time: gc_ep21, gc_ep22). FIXED (":2"). Write ":2" on the last word of every counting line whose number was said before.
+- (gc_ep22) review.py: "blood" is a banned word in titles and descriptions; a body-science description says "into the fish's body". FIXED.
+- (gc_ep22) left: a two-line 9:16 caption touches a prop's lower-left (Short 2, 14 s); bench words over the lab monitor in 9:16.
+- (gc_ep22) OPEN, as in every build: the short level dip where the first intro joins (about 15.6 s). In toon.mix_parts; not fixed.

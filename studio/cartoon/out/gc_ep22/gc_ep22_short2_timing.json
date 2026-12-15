@@ -1,0 +1,1787 @@
+{
+ "id": "gc_ep22_short2",
+ "total": 93.68666666666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.7,
+  "shots": 16,
+  "visual_changes": 70,
+  "mean_gap": 1.34,
+  "longest_gap": 4.47,
+  "longest_gap_at": 32.7,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "gpond",
+   "gmeadow",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 6,
+  "longest_without_question": 25.3,
+  "first_words_at": 0.42,
+  "shot_mean": 5.86,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "196/196",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 24.4,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: red gills"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the picture board (blueprint) the gills"
+  ],
+  [
+   5.99,
+   "action",
+   "a ring around the close-up of the gills"
+  ],
+  [
+   8.49,
+   "word",
+   "FEATHERS?"
+  ],
+  [
+   9.69,
+   "new shot",
+   "the picture board (blueprint) red and thin"
+  ],
+  [
+   10.41,
+   "action",
+   "a part lights up"
+  ],
+  [
+   10.41,
+   "word",
+   "RED!"
+  ],
+  [
+   14.69,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   16.59,
+   "sign",
+   "RED"
+  ],
+  [
+   16.94,
+   "sign",
+   "BLUE"
+  ],
+  [
+   18.26,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.93,
+   "thinking dot",
+   "2"
+  ],
+  [
+   19.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   20.09,
+   "answer",
+   "RED"
+  ],
+  [
+   21.25,
+   "new place",
+   "the sunny park after the rain red answer"
+  ],
+  [
+   21.52,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   21.52,
+   "word",
+   "RED!"
+  ],
+  [
+   22.34,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   24.06,
+   "new place",
+   "the picture board (blueprint) into the blood"
+  ],
+  [
+   24.94,
+   "action",
+   "the water flows past the gills"
+  ],
+  [
+   27.35,
+   "action",
+   "the oxygen dots go into the red gills"
+  ],
+  [
+   27.35,
+   "action",
+   "the oxygen dots leave the water"
+  ],
+  [
+   29.33,
+   "word",
+   "BLOOD!"
+  ],
+  [
+   30.31,
+   "new shot",
+   "the picture board (blueprint) carbon dioxide"
+  ],
+  [
+   32.72,
+   "action",
+   "grey dots go out into the water"
+  ],
+  [
+   32.72,
+   "word",
+   "OUT!"
+  ],
+  [
+   37.19,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   40.41,
+   "sign",
+   "BLOOD"
+  ],
+  [
+   40.76,
+   "sign",
+   "AIR"
+  ],
+  [
+   42.87,
+   "thinking dot",
+   "1"
+  ],
+  [
+   43.54,
+   "thinking dot",
+   "2"
+  ],
+  [
+   44.22,
+   "thinking dot",
+   "3"
+  ],
+  [
+   44.7,
+   "answer",
+   "BLOOD"
+  ],
+  [
+   45.94,
+   "new place",
+   "the park pond blood answer"
+  ],
+  [
+   46.49,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   46.49,
+   "word",
+   "BLOOD!"
+  ],
+  [
+   48.07,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   50.31,
+   "new place",
+   "the picture board (blueprint) tiny folds"
+  ],
+  [
+   52.5,
+   "action",
+   "a part lights up"
+  ],
+  [
+   52.5,
+   "word",
+   "FOLDS!"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the picture board (blueprint) the flap"
+  ],
+  [
+   57.4,
+   "action",
+   "a ring around the gill flap"
+  ],
+  [
+   59.65,
+   "action",
+   "the gill flap opens and closes"
+  ],
+  [
+   61.85,
+   "word",
+   "A DOOR!"
+  ],
+  [
+   62.5,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   62.9,
+   "action",
+   "the gill flap opens and closes"
+  ],
+  [
+   66.14,
+   "sign",
+   "HAT"
+  ],
+  [
+   66.49,
+   "sign",
+   "FLAP"
+  ],
+  [
+   67.18,
+   "thinking dot",
+   "1"
+  ],
+  [
+   67.85,
+   "thinking dot",
+   "2"
+  ],
+  [
+   68.53,
+   "thinking dot",
+   "3"
+  ],
+  [
+   69.01,
+   "answer",
+   "FLAP"
+  ],
+  [
+   70.31,
+   "new place",
+   "the flower meadow flap answer"
+  ],
+  [
+   70.93,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   73.06,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   73.06,
+   "word",
+   "SAFE!"
+  ],
+  [
+   74.06,
+   "new place",
+   "Gizmo's lab flap copy"
+  ],
+  [
+   75.93,
+   "action",
+   "Gizmo puts his hands up by his face"
+  ],
+  [
+   77.69,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   77.69,
+   "word",
+   "FLAP, FLAP!"
+  ],
+  [
+   79.01,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   82.81,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   84.03,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   84.03,
+   "word",
+   "GILLS!"
+  ],
+  [
+   84.92,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   85.47,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   86.56,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   89.7,
+   "action",
+   "a part lights up"
+  ],
+  [
+   89.7,
+   "word",
+   "ALL?"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Why are fish gills red? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.846416666666667,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.29
+    ],
+    [
+     "are",
+     0.29,
+     0.4
+    ],
+    [
+     "fish",
+     0.4,
+     0.77
+    ],
+    [
+     "gills",
+     0.77,
+     1.16
+    ],
+    [
+     "red?",
+     1.16,
+     1.63
+    ],
+    [
+     "Let's",
+     1.86,
+     2.12
+    ],
+    [
+     "find",
+     2.12,
+     2.48
+    ],
+    [
+     "out!",
+     2.48,
+     2.846
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: red gills",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Let's look under the flap. These are the gills! They look like soft, red feathers.",
+   "t0": 3.75,
+   "t1": 9.6875,
+   "v0": 3.806416666666667,
+   "dur": 5.415791666666666,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.29
+    ],
+    [
+     "look",
+     0.29,
+     0.47
+    ],
+    [
+     "under",
+     0.47,
+     0.64
+    ],
+    [
+     "the",
+     0.64,
+     0.75
+    ],
+    [
+     "flap.",
+     0.75,
+     1.32
+    ],
+    [
+     "These",
+     1.61,
+     1.99
+    ],
+    [
+     "are",
+     1.99,
+     2.07
+    ],
+    [
+     "the",
+     2.07,
+     2.18
+    ],
+    [
+     "gills!",
+     2.18,
+     2.87
+    ],
+    [
+     "They",
+     3.15,
+     3.28
+    ],
+    [
+     "look",
+     3.28,
+     3.52
+    ],
+    [
+     "like",
+     3.52,
+     3.75
+    ],
+    [
+     "soft,",
+     3.75,
+     4.33
+    ],
+    [
+     "red",
+     4.33,
+     4.68
+    ],
+    [
+     "feathers.",
+     4.68,
+     5.416
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the gills",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Gills are red, because they are full of blood. And they are very thin.",
+   "t0": 9.6875,
+   "t1": 14.6875,
+   "v0": 9.762208333333332,
+   "dur": 4.56975,
+   "words": [
+    [
+     "Gills",
+     0.01,
+     0.51
+    ],
+    [
+     "are",
+     0.51,
+     0.65
+    ],
+    [
+     "red,",
+     0.65,
+     1.12
+    ],
+    [
+     "because",
+     1.12,
+     1.51
+    ],
+    [
+     "they",
+     1.51,
+     1.69
+    ],
+    [
+     "are",
+     1.69,
+     1.8
+    ],
+    [
+     "full",
+     1.8,
+     2.17
+    ],
+    [
+     "of",
+     2.17,
+     2.28
+    ],
+    [
+     "blood.",
+     2.28,
+     2.82
+    ],
+    [
+     "And",
+     3.29,
+     3.42
+    ],
+    [
+     "they",
+     3.42,
+     3.57
+    ],
+    [
+     "are",
+     3.57,
+     3.68
+    ],
+    [
+     "very",
+     3.68,
+     4.04
+    ],
+    [
+     "thin.",
+     4.04,
+     4.57
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "red and thin",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What color are the gills? Red, or blue?",
+   "t0": 14.6875,
+   "t1": 21.25,
+   "v0": 14.871958333333332,
+   "dur": 2.900125,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.24
+    ],
+    [
+     "color",
+     0.24,
+     0.58
+    ],
+    [
+     "are",
+     0.58,
+     0.66
+    ],
+    [
+     "the",
+     0.66,
+     0.76
+    ],
+    [
+     "gills?",
+     0.76,
+     1.42
+    ],
+    [
+     "Red,",
+     1.72,
+     2.1
+    ],
+    [
+     "or",
+     2.1,
+     2.34
+    ],
+    [
+     "blue?",
+     2.34,
+     2.9
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Red! Like the blood inside them.",
+   "t0": 21.25,
+   "t1": 24.0625,
+   "v0": 21.512083333333333,
+   "dur": 2.126,
+   "words": [
+    [
+     "Red!",
+     0.01,
+     0.55
+    ],
+    [
+     "Like",
+     0.55,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.83
+    ],
+    [
+     "blood",
+     0.83,
+     1.24
+    ],
+    [
+     "inside",
+     1.24,
+     1.86
+    ],
+    [
+     "them.",
+     1.86,
+     2.07
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "red answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "As the water flows past, the oxygen goes from the water into the fish's blood!",
+   "t0": 24.0625,
+   "t1": 30.3125,
+   "v0": 24.178083333333337,
+   "dur": 5.693375,
+   "words": [
+    [
+     "As",
+     0.0,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.29
+    ],
+    [
+     "water",
+     0.29,
+     0.76
+    ],
+    [
+     "flows",
+     0.76,
+     1.26
+    ],
+    [
+     "past,",
+     1.26,
+     1.94
+    ],
+    [
+     "the",
+     2.32,
+     2.45
+    ],
+    [
+     "oxygen",
+     2.45,
+     3.17
+    ],
+    [
+     "goes",
+     3.17,
+     3.52
+    ],
+    [
+     "from",
+     3.52,
+     3.69
+    ],
+    [
+     "the",
+     3.69,
+     3.75
+    ],
+    [
+     "water",
+     3.75,
+     4.29
+    ],
+    [
+     "into",
+     4.29,
+     4.5
+    ],
+    [
+     "the",
+     4.5,
+     4.6
+    ],
+    [
+     "fish's",
+     4.6,
+     5.15
+    ],
+    [
+     "blood!",
+     5.15,
+     5.69
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "into the blood",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And something the fish does not need goes out, into the water. It is called carbon dioxide.",
+   "t0": 30.3125,
+   "t1": 37.1875,
+   "v0": 30.41145833333334,
+   "dur": 6.5385,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "something",
+     0.13,
+     0.6
+    ],
+    [
+     "the",
+     0.6,
+     0.68
+    ],
+    [
+     "fish",
+     0.68,
+     1.15
+    ],
+    [
+     "does",
+     1.15,
+     1.35
+    ],
+    [
+     "not",
+     1.35,
+     1.62
+    ],
+    [
+     "need",
+     1.62,
+     1.93
+    ],
+    [
+     "goes",
+     1.93,
+     2.31
+    ],
+    [
+     "out,",
+     2.31,
+     2.74
+    ],
+    [
+     "into",
+     2.74,
+     3.01
+    ],
+    [
+     "the",
+     3.01,
+     3.09
+    ],
+    [
+     "water.",
+     3.09,
+     3.7
+    ],
+    [
+     "It",
+     4.24,
+     4.35
+    ],
+    [
+     "is",
+     4.35,
+     4.49
+    ],
+    [
+     "called",
+     4.49,
+     4.91
+    ],
+    [
+     "carbon",
+     4.91,
+     5.47
+    ],
+    [
+     "dioxide.",
+     5.47,
+     6.538
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "carbon dioxide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does the oxygen go? Into the fish's blood, or up into the air?",
+   "t0": 37.1875,
+   "t1": 45.9375,
+   "v0": 37.48995833333334,
+   "dur": 4.892458333333333,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.13
+    ],
+    [
+     "does",
+     0.13,
+     0.33
+    ],
+    [
+     "the",
+     0.33,
+     0.47
+    ],
+    [
+     "oxygen",
+     0.47,
+     1.13
+    ],
+    [
+     "go?",
+     1.13,
+     1.6
+    ],
+    [
+     "Into",
+     2.05,
+     2.28
+    ],
+    [
+     "the",
+     2.28,
+     2.39
+    ],
+    [
+     "fish's",
+     2.39,
+     2.92
+    ],
+    [
+     "blood,",
+     2.92,
+     3.5
+    ],
+    [
+     "or",
+     3.5,
+     3.82
+    ],
+    [
+     "up",
+     3.82,
+     4.03
+    ],
+    [
+     "into",
+     4.03,
+     4.26
+    ],
+    [
+     "the",
+     4.26,
+     4.46
+    ],
+    [
+     "air?",
+     4.46,
+     4.89
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpond",
+   "say": "Into the blood! The blood carries it through the fish's body.",
+   "t0": 45.9375,
+   "t1": 50.3125,
+   "v0": 46.12241666666667,
+   "dur": 3.995875,
+   "words": [
+    [
+     "Into",
+     0.0,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.37
+    ],
+    [
+     "blood!",
+     0.37,
+     1.0
+    ],
+    [
+     "The",
+     1.43,
+     1.52
+    ],
+    [
+     "blood",
+     1.52,
+     1.95
+    ],
+    [
+     "carries",
+     1.95,
+     2.45
+    ],
+    [
+     "it",
+     2.45,
+     2.57
+    ],
+    [
+     "through",
+     2.57,
+     2.83
+    ],
+    [
+     "the",
+     2.83,
+     2.91
+    ],
+    [
+     "fish's",
+     2.91,
+     3.45
+    ],
+    [
+     "body.",
+     3.45,
+     3.996
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "blood answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Each gill has lots of tiny folds, so lots of water can touch them.",
+   "t0": 50.3125,
+   "t1": 55.9375,
+   "v0": 50.65829166666667,
+   "dur": 5.087958333333333,
+   "words": [
+    [
+     "Each",
+     0.01,
+     0.26
+    ],
+    [
+     "gill",
+     0.26,
+     0.61
+    ],
+    [
+     "has",
+     0.61,
+     0.85
+    ],
+    [
+     "lots",
+     0.85,
+     1.26
+    ],
+    [
+     "of",
+     1.26,
+     1.36
+    ],
+    [
+     "tiny",
+     1.36,
+     1.84
+    ],
+    [
+     "folds,",
+     1.84,
+     2.61
+    ],
+    [
+     "so",
+     2.99,
+     3.19
+    ],
+    [
+     "lots",
+     3.19,
+     3.69
+    ],
+    [
+     "of",
+     3.69,
+     3.84
+    ],
+    [
+     "water",
+     3.84,
+     4.26
+    ],
+    [
+     "can",
+     4.26,
+     4.45
+    ],
+    [
+     "touch",
+     4.45,
+     4.83
+    ],
+    [
+     "them.",
+     4.83,
+     5.088
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "tiny folds",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A hard, bony flap covers the gills. It opens and closes, like a little door.",
+   "t0": 55.9375,
+   "t1": 62.5,
+   "v0": 56.28625,
+   "dur": 6.011,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "hard,",
+     0.05,
+     0.66
+    ],
+    [
+     "bony",
+     0.66,
+     1.11
+    ],
+    [
+     "flap",
+     1.11,
+     1.54
+    ],
+    [
+     "covers",
+     1.54,
+     1.91
+    ],
+    [
+     "the",
+     1.91,
+     1.99
+    ],
+    [
+     "gills.",
+     1.99,
+     2.67
+    ],
+    [
+     "It",
+     3.15,
+     3.36
+    ],
+    [
+     "opens",
+     3.36,
+     4.0
+    ],
+    [
+     "and",
+     4.0,
+     4.14
+    ],
+    [
+     "closes,",
+     4.14,
+     5.01
+    ],
+    [
+     "like",
+     5.01,
+     5.24
+    ],
+    [
+     "a",
+     5.24,
+     5.28
+    ],
+    [
+     "little",
+     5.28,
+     5.56
+    ],
+    [
+     "door.",
+     5.56,
+     6.01
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the flap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What covers the gills? A little hat, or a bony flap?",
+   "t0": 62.5,
+   "t1": 70.3125,
+   "v0": 62.837250000000004,
+   "dur": 3.85525,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.22
+    ],
+    [
+     "covers",
+     0.22,
+     0.65
+    ],
+    [
+     "the",
+     0.65,
+     0.74
+    ],
+    [
+     "gills?",
+     0.74,
+     1.43
+    ],
+    [
+     "A",
+     1.84,
+     1.89
+    ],
+    [
+     "little",
+     1.89,
+     2.12
+    ],
+    [
+     "hat,",
+     2.12,
+     2.56
+    ],
+    [
+     "or",
+     2.56,
+     2.81
+    ],
+    [
+     "a",
+     2.81,
+     2.85
+    ],
+    [
+     "bony",
+     2.85,
+     3.3
+    ],
+    [
+     "flap?",
+     3.3,
+     3.85
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "A bony flap! It keeps the soft gills safe.",
+   "t0": 70.3125,
+   "t1": 74.0625,
+   "v0": 70.43250000000002,
+   "dur": 3.2312916666666665,
+   "words": [
+    [
+     "A",
+     0.0,
+     0.08
+    ],
+    [
+     "bony",
+     0.08,
+     0.5
+    ],
+    [
+     "flap!",
+     0.5,
+     1.05
+    ],
+    [
+     "It",
+     1.34,
+     1.47
+    ],
+    [
+     "keeps",
+     1.47,
+     1.76
+    ],
+    [
+     "the",
+     1.76,
+     1.86
+    ],
+    [
+     "soft",
+     1.86,
+     2.29
+    ],
+    [
+     "gills",
+     2.29,
+     2.63
+    ],
+    [
+     "safe.",
+     2.63,
+     3.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "flap answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Let's make gill flaps! Put your hands by your cheeks. Open, close! Open, close!",
+   "t0": 74.0625,
+   "t1": 82.8125,
+   "v0": 74.20379166666669,
+   "dur": 5.9242083333333335,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.28
+    ],
+    [
+     "make",
+     0.28,
+     0.49
+    ],
+    [
+     "gill",
+     0.49,
+     0.8
+    ],
+    [
+     "flaps!",
+     0.8,
+     1.41
+    ],
+    [
+     "Put",
+     1.41,
+     1.61
+    ],
+    [
+     "your",
+     1.61,
+     1.73
+    ],
+    [
+     "hands",
+     1.73,
+     2.17
+    ],
+    [
+     "by",
+     2.17,
+     2.33
+    ],
+    [
+     "your",
+     2.33,
+     2.47
+    ],
+    [
+     "cheeks.",
+     2.47,
+     3.09
+    ],
+    [
+     "Open,",
+     3.49,
+     3.92
+    ],
+    [
+     "close!",
+     3.92,
+     4.51
+    ],
+    [
+     "Open,",
+     4.81,
+     5.28
+    ],
+    [
+     "close!",
+     5.28,
+     5.92
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "flap copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Gills! One more time. Gills!",
+   "t0": 82.8125,
+   "t1": 86.5625,
+   "v0": 82.86800000000004,
+   "dur": 3.2542916666666666,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.35
+    ],
+    [
+     "with",
+     0.35,
+     0.52
+    ],
+    [
+     "me.",
+     0.52,
+     0.8
+    ],
+    [
+     "Gills!",
+     1.16,
+     1.58
+    ],
+    [
+     "One",
+     1.58,
+     1.78
+    ],
+    [
+     "more",
+     1.78,
+     2.05
+    ],
+    [
+     "time.",
+     2.05,
+     2.6
+    ],
+    [
+     "Gills!",
+     2.6,
+     3.25
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Gills take oxygen from the water. But do all sea animals breathe like this? Let's see!",
+   "t0": 86.5625,
+   "t1": 93.2866666666667,
+   "v0": 86.6622916666667,
+   "dur": 6.204375,
+   "words": [
+    [
+     "Gills",
+     0.01,
+     0.46
+    ],
+    [
+     "take",
+     0.46,
+     0.74
+    ],
+    [
+     "oxygen",
+     0.74,
+     1.46
+    ],
+    [
+     "from",
+     1.46,
+     1.64
+    ],
+    [
+     "the",
+     1.64,
+     1.7
+    ],
+    [
+     "water.",
+     1.7,
+     2.29
+    ],
+    [
+     "But",
+     2.69,
+     2.84
+    ],
+    [
+     "do",
+     2.84,
+     3.04
+    ],
+    [
+     "all",
+     3.04,
+     3.22
+    ],
+    [
+     "sea",
+     3.22,
+     3.56
+    ],
+    [
+     "animals",
+     3.56,
+     4.08
+    ],
+    [
+     "breathe",
+     4.08,
+     4.48
+    ],
+    [
+     "like",
+     4.48,
+     4.74
+    ],
+    [
+     "this?",
+     4.74,
+     5.16
+    ],
+    [
+     "Let's",
+     5.52,
+     5.85
+    ],
+    [
+     "see!",
+     5.85,
+     6.2
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

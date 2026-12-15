@@ -64,8 +64,8 @@ EP = {"id": "gc_ep22", "nest": True, "beat": True, "voice": "am_michael", "speed
                       "A gentle science lesson for ages 4-8 with questions to answer, things to try and a quiz at the end.\n"
                       "Kids learn that every fish needs oxygen, just like people; that oxygen from the air is mixed into the water, but there is "
                       "less of it in water than in air; that a fish takes water in through its mouth, the water flows over its gills, and goes out "
-                      "through a flap on each side of its head; that gills are thin and red because they are full of blood; that oxygen goes from "
-                      "the water into the fish's blood, and carbon dioxide goes out into the water; that a bony flap opens and closes and keeps the "
+                      "through a flap on each side of its head; that gills are thin, red and feathery; that oxygen goes from "
+                      "the water into the fish's body through its gills, and carbon dioxide goes out into the water; that a bony flap opens and closes and keeps the "
                       "gills safe; that most sharks have five gill slits, and some sharks swim with their mouths open to breathe while nurse sharks "
                       "can breathe while they rest; that a dolphin is a mammal, not a fish, and breathes air with its lungs through a blowhole; and "
                       "that the tarpon can also gulp air at the top of the water.\n\n"
@@ -281,7 +281,7 @@ SHORTS = [
      "extra_first": [S("paper_gz", BOARD, "How does water go through a fish? Let's find out!", part=1, q=True, tag="hook: through a fish", pcam=PBOARD, who="gizmo", pcam2=W(PBOARD, 1.04),
                        cam2=W(BOARD, .9), props=[b_fish()], fx=[GULP(0.2, "#{p}bf-f", 3), FLAPGC(0.2, "#{p}bf-f", 3)],
                        words=[(0.4, "?", .8, .2, 1.8, "sun", (.75, .3), 1.2)])]},
-    {"id": "gc_ep22_short2", "title": "Why Are Fish Gills Red? Gizmo Explains", "band": ("WHY ARE", "GILLS RED?"), "thumb_text": "BLOOD!", "part": 2,
+    {"id": "gc_ep22_short2", "title": "Why Are Fish Gills Red? Gizmo Explains", "band": ("WHY ARE", "GILLS RED?"), "thumb_text": "FEATHERS?", "part": 2,
      "extra_first": [S("paper_gz", BOARD, "Why are fish gills red? Let's find out!", part=2, q=True, tag="hook: red gills", pcam=PBOARD, who="gizmo", pcam2=W(PBOARD, 1.04),
                        cam2=W(BOARD, .9), props=[b_zoom()], fx=[ON(0.3, "#{p}gz-g0", "")],
                        words=[(0.4, "?", .2, .17, 1.8, "sun", (.8, .3), 1.2)])]},
@@ -305,8 +305,8 @@ THUMBS = {
                        "props": [(lambda p: A.bigfish(p, 1), 960, 700, .52)],
                        "words": [("GULP!", 540, 1680, 230, "sun")]},
     "gc_ep22_short2": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
-                       "props": [(lambda p: A.gillzoom(p).replace(f'id="{p}-ob" opacity="0"', f'id="{p}-ob" opacity="1"'), 990, 640, .62)],
-                       "words": [("BLOOD!", 540, 1680, 230, "sun")]},
+                       "props": [(lambda p: A.gillzoom(p).replace(f'id="{p}-ob" opacity="0"', f'id="{p}-ob" opacity="1"'), 952, 640, .6)],
+                       "words": [("FEATHERS?", 540, 1680, 190, "sun")]},
     "gc_ep22_short3": {"place": "paper_gz", "cam": (960, 560, 1300), "actors": [],
                        "props": [(lambda p: A.dolphin(p).replace(f'id="{p}-sp" opacity="0"', f'id="{p}-sp" opacity="1"'), 960, 640, .52)],
                        "words": [("BLOWHOLE!", 540, 1680, 190, "sun")]},

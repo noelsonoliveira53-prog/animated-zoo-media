@@ -107,14 +107,14 @@ G = 930
 TU = lambda x, y=G, s=.6, f=False, k="tumble", a="tumble": (a, k, x, y, s, f)
 TN = lambda x, y=G, s=.6, f=False: ("tnap", "tumble_nap", x, y, s, f)          # Tumble lying down
 MA = lambda x, y=G, s=.88, f=True: ("mama", "elephant", x, y, s, f)
-AU = lambda x, y=G - 30, s=.74, f=True: ("aunt", "elephant", x, y, s, f)
+AU = lambda x, y=G - 30, s=.55, f=True: ("aunt", "elephant", x, y, s, f)
 MI = lambda x, y, s=.55, fly=False: ("milo", "milo", x, y, s, False, fly)
 STAGES = {
-    "acacia":    [TU(560), TN(560), MA(1360), MI(1010, G)],
-    "savdusk":   [TU(600), MA(1330), MI(990, G)],
-    "savnight":  [TU(520), TN(520), MA(1260), AU(1760), MI(900, 560, .5, True)],
-    "acacnight": [TU(560), TN(560), MA(1360), MI(990, G)],
-    "savdawn":   [TU(560), TN(560), MA(1260), AU(1760), MI(940, 540, .5, True)],
+    "acacia":    [TU(420), TN(420), MA(1320), MI(810, 470, .5, True)],
+    "savdusk":   [TU(420), MA(1320), MI(810, 470, .5, True)],
+    "savnight":  [TU(420), TN(420), MA(1320), AU(1880), MI(810, 470, .5, True)],
+    "acacnight": [TU(420), TN(420), MA(1320), MI(810, 470, .5, True)],
+    "savdawn":   [TU(420), TN(420), MA(1320), AU(1880), MI(810, 470, .5, True)],
     "zoo": [("milo", "milo", 960, 940, 1.1)], "zoo_eve": [("milo", "milo", 960, 940, 1.0)],
     "paper": [], "paper_blue": [], "paper_pink": [],
     **INTRO_STAGES,
@@ -150,7 +150,7 @@ def PULSE(at, sel, k=1.12, n=1, o="50% 50%"): return ("to", at, sel, {"scale": k
 def MFLAP(at, n=5): return ("to", at, "#{p}milo-wl,#{p}milo-wr", {"y": -26, "duration": .16, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, "Milo flaps his wings")
 
 # ------------------------------------------------------------------ cameras (16:9: (x, y, width); 9:16: (x, y, height))
-WIDE = (960, 560, 1920)
+WIDE = (1000, 560, 2100)
 TH = lambda place, w=900, dx=80, dy=20, who="tumble": C(place, who, "head", w, dx, dy)
 MH = lambda place, w=1000, dx=-80, dy=40: C(place, "mama", "head", w, dx, dy)
 TV = lambda place, who="tumble", h=1150: V(place, who, "body", h, 0, -60)
@@ -176,74 +176,74 @@ LAST = {"STANDING": "standing", "ANY TIME": "time,", "GROUND": "ground,", "2 HOU
 
 SHOTS = [
     # ---------------------------------------------------------------- HOOK: the promise from the first frame: Mama asleep on her feet under the moon
-    S("savnight", (1180, 600, 1250), "Shh! Look at Mama elephant. Her eyes are closed. Is she asleep, standing up?", q=True, tag="hook: asleep standing up?",
-      pcam=V("savnight", "mama", "body", 1300, -40, -40), cam2=(1180, 590, 1150), pcam2=V("savnight", "mama", "body", 1220, -40, -40), hide=["tumble", "tnap", "aunt", "milo"],
-      props=[ZZP(1500, 260, .9)], fx=[*ASLEEP(), BREATHE(0.1, n=4), *ZZ("w:closed.")],
-      words=[("w:standing", "STANDING UP?", .5, .24, .8, "sun", (.5, .32), .8)]),
-    S("savnight", TH("savnight", 980), "She is! I'm Milo the bluebird, and tonight, Tumble and I will stay awake and watch how wild elephants sleep!", tag="hook: Milo and Tumble",
-      pcam=V("savnight", "tumble", "head", 1250, 120, 60), cam2=TH("savnight", 900), pcam2=V("savnight", "tumble", "head", 1180, 120, 60), actors=[TU(520), MA(1260), MI(900, 560, .5, True)],
+    S("savnight", (1240, 600, 1250), "Shh! Look at Mama elephant. Her eyes are closed. Is she asleep, standing up?", q=True, tag="hook: asleep standing up?",
+      pcam=V("savnight", "mama", "body", 1500, -120, -40), cam2=(1240, 590, 1150), pcam2=V("savnight", "mama", "body", 1420, -120, -40), hide=["tumble", "tnap", "aunt", "milo"],
+      props=[ZZP(1130, 240, .9)], fx=[*ASLEEP(), BREATHE(0.1, n=4), *ZZ("w:closed.")],
+      words=[("w:standing", "STANDING UP?", .74, .3, .8, "sun", (.5, .32), .8)]),
+    S("savnight", (660, 590, 1250), "She is! I'm Milo the bluebird, and tonight, Tumble and I will stay awake and watch how wild elephants sleep!", tag="hook: Milo and Tumble",
+      pcam=V("savnight", "tumble", "head", 1250, 120, 60), cam2=(660, 590, 1180), pcam2=V("savnight", "tumble", "head", 1180, 120, 60), hide=["tnap"],
       fx=[*ASLEEP(), ("face", 0.02, "tumble", "happy"), MFLAP("w:Milo", 5), FLAP("w:tonight,", n=5), ("hop", "w:awake", "tumble"), ("hop", "w:watch", "milo")],
       words=[("w:tonight,", "TONIGHT!", .74, .3, .7, "sun", (.5, .32), .8)]),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # both intros enter on a cut (IMPROVE Dec 7)
     # ---------------------------------------------------------------- PART 1: the afternoon nap
     S("acacia", WIDE, "But first, it is a hot afternoon on the savanna. Tumble has played all morning, and now he yawns a great big yawn.", part=1, trans="iris", tag="a hot afternoon: Tumble yawns",
       pcam=PAIR("acacia"), cam2=(980, 580, 1760), pcam2=W(PAIR("acacia"), .94), hide=["tnap"],
-      fx=[("walk", 0.1, "tumble", 120, 2.4), ("face", "w:played", "tumble", "happy"), ("trunk", "w:yawns", "tumble", -70, .6), ("face", "w:yawns", "tumble", "sleepy"),
+      fx=[("walk", 0.1, "tumble", 60, 2.4), ("face", "w:played", "tumble", "happy"), ("trunk", "w:yawns", "tumble", -70, .6), ("face", "w:yawns", "tumble", "sleepy"),
           ("trunk", "w:yawn.", "tumble", 0, .8), FLAP("w:afternoon", "mama", 5), ("hop", "w:morning,", "milo")],
       words=[("w:yawns", "YAWN!", .32, .3, .9, "sun", (.5, .32), .9)]),
-    S("acacia", (760, 600, 1100), "Milo, I'm so sleepy. I need a nap, right here in the shade of the big tree.", who="tumble", part=1, tag="Tumble: I need a nap",
-      pcam=TV("acacia", h=1050), cam2=(760, 600, 1000), pcam2=TV("acacia", h=980), hide=["tnap"], move={"tumble": (680, G, .6)},
+    S("acacia", (580, 600, 1100), "Milo, I'm so sleepy. I need a nap, right here in the shade of the big tree.", who="tumble", part=1, tag="Tumble: I need a nap",
+      pcam=TV("acacia", h=1050), cam2=(580, 600, 1000), pcam2=TV("acacia", h=980), hide=["tnap"], move={"tumble": (420, G, .6)},
       fx=[("face", 0.02, "tumble", "sleepy"), ("nod", "w:sleepy.", "tumble"), ("trunk", "w:shade", "tumble", -30, .6), ("trunk", "w:tree.", "tumble", 0, .6)],
       words=[("w:nap,", "NAP TIME!", .74, .3, .7, "sun", (.5, .32), .8)]),
     S("acacia", WIDE, "Flump! Tumble lies down on the warm ground, under the tall tree, and closes his eyes.", part=1, tag="Flump: Tumble lies down",
-      pcam=PAIR("acacia", ("tnap", "mama")), cam2=(900, 600, 1700), pcam2=W(PAIR("acacia", ("tnap", "mama")), .94), move={"tumble": (680, G, .6), "tnap": (680, G, .6)}, props=[ZZP(1000, 560, .8)],
+      pcam=PAIR("acacia", ("tnap", "mama")), cam2=(900, 600, 1700), pcam2=W(PAIR("acacia", ("tnap", "mama")), .94), move={"tumble": (420, G, .6), "tnap": (420, G, .6)}, props=[ZZP(600, 620, .8)],
       fx=[HIDE_NAP, *NAPIN("w:Flump!"), SHUT("w:closes", "tnap"), *ZZ("w:eyes."), FLAP("w:tall", "mama", 4)],
       words=[("w:Flump!", "FLUMP!", .62, .26, .9, "sun", (.5, .32), .9)]),
-    S("acacia", C("acacia", "milo", "body", 820, 60, -60), "Shh, Mama! Tumble is taking a nap, right in the middle of the sunny day!", part=1, tag="Milo: a nap in the day",
-      pcam=V("acacia", "milo", "body", 1100, 60, -80), cam2=C("acacia", "milo", "body", 760, 60, -60), pcam2=V("acacia", "milo", "body", 1040, 60, -80), hide=["tumble"], move={"tnap": (680, G, .6)},
+    S("acacia", (640, 580, 1200), "Shh, Mama! Tumble is taking a nap, right in the middle of the sunny day!", part=1, tag="Milo: a nap in the day",
+      pcam=PAIR("acacia", ("tnap", "milo")), cam2=(640, 580, 1150), pcam2=W(PAIR("acacia", ("tnap", "milo")), .95), hide=["tumble"], move={"tnap": (420, G, .6)},
       fx=[*ASLEEP("tnap"), ("hop", "w:Shh,", "milo"), MFLAP("w:nap,", 4), ("hop", "w:day!", "milo")],
       words=[("w:middle", "IN THE DAY!", .74, .3, .8, "sun", (.5, .32), .8)]),
-    S("acacia", (760, 700, 1000), "Little elephants like Tumble can lie down to sleep at any time, in the day or in the night.", part=1, tag="fact: little elephants nap any time",
-      pcam=V("acacia", "tnap", "body", 1000, 120, -40), cam2=(760, 710, 920), pcam2=V("acacia", "tnap", "body", 940, 120, -40), hide=["tumble"], move={"tnap": (680, G, .6)},
-      props=[ZZP(1010, 520, .8)], fx=[*ASLEEP("tnap"), BREATHE(0.1, "tnap", 5), *ZZ(0.2), FLAP("w:sleep", "tnap", 3)],
+    S("acacia", (560, 700, 1000), "Little elephants like Tumble can lie down to sleep at any time, in the day or in the night.", part=1, tag="fact: little elephants nap any time",
+      pcam=V("acacia", "tnap", "body", 1260, 20, -40), cam2=(560, 710, 920), pcam2=V("acacia", "tnap", "body", 1200, 20, -40), hide=["tumble"], move={"tnap": (420, G, .6)},
+      props=[ZZP(600, 620, .8)], fx=[*ASLEEP("tnap"), BREATHE(0.1, "tnap", 5), *ZZ(0.2), FLAP("w:sleep", "tnap", 3)],
       words=[("w:time,", "ANY TIME!", .74, .3, .8, "sun", (.5, .3), .8)]),
     S("acacia", MH("acacia", 1000), "But Mama does not lie down. She stands beside him in the shade, and gently flaps her big ears.", part=1, tag="Mama stays standing",
-      pcam=V("acacia", "mama", "body", 1250, -60, -40), cam2=MH("acacia", 920), pcam2=V("acacia", "mama", "body", 1180, -60, -40), hide=["tumble"], move={"tnap": (680, G, .6)},
+      pcam=V("acacia", "mama", "body", 1250, -60, -40), cam2=MH("acacia", 920), pcam2=V("acacia", "mama", "body", 1180, -60, -40), hide=["tumble"], move={"tnap": (420, G, .6)},
       fx=[*ASLEEP("tnap"), FLAP("w:flaps", "mama", 7), ("nod", "w:beside", "mama"), ("face", "w:gently", "mama", "happy")],
       words=[("w:stands", "STANDING!", .3, .3, .8, "sun", (.5, .32), .8)]),
     S("acacia", MH("acacia", 900, -60, 30), "Rest, my little one. In the daytime, I rest standing up.", who="mama", part=1, tag="Mama: I rest standing up",
-      pcam=V("acacia", "mama", "head", 1100, -60, 80), cam2=MH("acacia", 840, -60, 30), pcam2=V("acacia", "mama", "head", 1040, -60, 80), hide=["tumble"], move={"tnap": (680, G, .6)},
+      pcam=V("acacia", "mama", "head", 1100, -60, 80), cam2=MH("acacia", 840, -60, 30), pcam2=V("acacia", "mama", "head", 1040, -60, 80), hide=["tumble"], move={"tnap": (420, G, .6)},
       fx=[*ASLEEP("tnap"), ("face", 0.02, "mama", "happy"), ("trunk", "w:Rest,", "mama", -20, .8), ("trunk", "w:daytime,", "mama", 0, .8), FLAP("w:standing", "mama", 3)],
       words=[("w:daytime,", "DAYTIME", .3, .3, .7, "pill", (.5, .32), .7)]),
     S("acacia", WIDE, "Milo flies up to a low branch of the tree, to keep his good friend company while he sleeps.", part=1, tag="Milo keeps Tumble company",
-      pcam=PAIR("acacia", ("tnap", "mama")), cam2=(940, 590, 1800), pcam2=W(PAIR("acacia", ("tnap", "mama")), .95), hide=["tumble"], move={"tnap": (680, G, .6)}, props=[ZZP(1010, 560, .7)],
+      pcam=PAIR("acacia", ("tnap", "mama")), cam2=(940, 590, 1800), pcam2=W(PAIR("acacia", ("tnap", "mama")), .95), hide=["tumble"], move={"tnap": (420, G, .6)}, props=[ZZP(600, 620, .7)],
       fx=[*ASLEEP("tnap"), *ZZ(0.2), ("fly", "w:flies", "milo", 1120, 520, 1.6), FLAP("w:company", "mama", 4), BREATHE("w:sleeps.", "tnap", 2)],
       words=[("w:branch,", "UP HE GOES!", .3, .3, .8, "sun", (.5, .32), .8)]),
     S("acacia", WIDE, "A little while later, Tumble wakes up and stretches his trunk. Then he has a big question for Mama.", part=1, tag="Tumble wakes up",
-      pcam=PAIR("acacia"), cam2=(960, 580, 1800), pcam2=W(PAIR("acacia"), .95), move={"tumble": (680, G, .6), "tnap": (680, G, .6)},
+      pcam=PAIR("acacia"), cam2=(960, 580, 1800), pcam2=W(PAIR("acacia"), .95), move={"tumble": (420, G, .6), "tnap": (420, G, .6)},
       fx=[*ASLEEP("tnap"), HIDE_UP, ("to", "w:wakes", "#{p}tnap-eye-lid", {"opacity": 0, "duration": .2}, "Tumble opens his eyes"), *NAPOUT("w:stretches"),
           ("trunk", "w:trunk.", "tumble", -90, .7), ("trunk", "w:question", "tumble", 0, .6), ("face", "w:question", "tumble", "wow"), ("hop", "w:Mama.", "milo")],
       words=[("w:stretches", "STRETCH!", .5, .26, .8, "sun", (.5, .32), .8)]),
-    S("acacia", (900, 600, 1150), "Mama, when do you sleep? I never, ever see you sleeping!", who="tumble", part=1, tag="Tumble: when do you sleep?",
-      pcam=PAIR("acacia", ("tumble",)), cam2=(900, 600, 1060), pcam2=W(PAIR("acacia", ("tumble",)), .94), hide=["tnap"], move={"tumble": (680, G, .6)},
+    S("acacia", (640, 600, 1150), "Mama, when do you sleep? I never, ever see you sleeping!", who="tumble", part=1, tag="Tumble: when do you sleep?",
+      pcam=PAIR("acacia", ("tumble",)), cam2=(640, 600, 1060), pcam2=W(PAIR("acacia", ("tumble",)), .94), hide=["tnap"], move={"tumble": (420, G, .6)},
       fx=[("face", 0.02, "tumble", "wow"), ("trunk", "w:sleep?", "tumble", -40, .5), ("trunk", "w:never,", "tumble", 0, .5), FLAP("w:sleeping!", n=4), ("nod", "w:Mama,", "mama")],
       words=[("w:when", "WHEN?", .3, .3, 1.0, "sun", (.5, .32), .9)]),
     S("acacia", MH("acacia", 900, -60, 30), "Late at night, little one, when the savanna is dark and quiet. Big elephants sleep only a little.", who="mama", part=1, tag="Mama: late at night",
-      pcam=V("acacia", "mama", "head", 1100, -60, 80), cam2=MH("acacia", 840, -60, 30), pcam2=V("acacia", "mama", "head", 1040, -60, 80), hide=["tnap"], move={"tumble": (680, G, .6)},
+      pcam=V("acacia", "mama", "head", 1100, -60, 80), cam2=MH("acacia", 840, -60, 30), pcam2=V("acacia", "mama", "head", 1040, -60, 80), hide=["tnap"], move={"tumble": (420, G, .6)},
       fx=[("face", 0.02, "mama", "happy"), ("nod", "w:night,", "mama"), FLAP("w:dark", "mama", 3), ("trunk", "w:little.", "mama", -20, .6)],
       words=[("w:night,", "LATE AT NIGHT", .3, .3, .7, "pill", (.5, .32), .7)]),
-    S("acacia", (900, 600, 1150), "Only a little? Then tonight, I want to stay up late, and see it for myself!", who="tumble", part=1, tag="Tumble: I want to stay up",
-      pcam=PAIR("acacia", ("tumble",)), cam2=(900, 600, 1060), pcam2=W(PAIR("acacia", ("tumble",)), .94), hide=["tnap"], move={"tumble": (680, G, .6)},
+    S("acacia", (640, 600, 1150), "Only a little? Then tonight, I want to stay up late, and see it for myself!", who="tumble", part=1, tag="Tumble: I want to stay up",
+      pcam=PAIR("acacia", ("tumble",)), cam2=(640, 600, 1060), pcam2=W(PAIR("acacia", ("tumble",)), .94), hide=["tnap"], move={"tumble": (420, G, .6)},
       fx=[("face", 0.02, "tumble", "happy"), ("hop", "w:tonight,", "tumble"), FLAP("w:late,", n=4), ("trunk", "w:myself!", "tumble", -60, .5)],
       words=[("w:tonight,", "TONIGHT!", .3, .3, 1.0, "sun", (.5, .32), .9)]),
     S("acacia", WIDE, "Me too! We'll be as quiet as two little mice. Tonight, Tumble and Milo will watch the big elephants sleep!", part=1, tag="the plan: stay up tonight",
-      pcam=PAIR("acacia", ("tumble", "milo")), cam2=(960, 590, 1820), pcam2=W(PAIR("acacia", ("tumble", "milo")), .95), hide=["tnap"], move={"tumble": (680, G, .6)},
+      pcam=PAIR("acacia", ("tumble", "milo")), cam2=(960, 590, 1820), pcam2=W(PAIR("acacia", ("tumble", "milo")), .95), hide=["tnap"], move={"tumble": (420, G, .6)},
       fx=[("face", 0.02, "tumble", "happy"), ("hop", "w:Me", "milo"), MFLAP("w:quiet", 5), ("hop", "w:Tonight,", "tumble"), FLAP("w:watch", n=4), ("hop", "w:sleep!", "tumble")],
       words=[("w:quiet", "SHH!", .5, .26, 1.0, "sun", (.5, .32), .9)]),
     # ---------------------------------------------------------------- PART 2: the night: Mama sleeps standing up
     S("savdusk", WIDE, "The sun goes down, and the sky turns orange. Tumble and Milo stand very still, wide awake.", part=2, trans="iris", tag="sunset: wide awake",
       pcam=PAIR("savdusk", ("tumble", "milo")), cam2=(960, 590, 1760), pcam2=W(PAIR("savdusk", ("tumble", "milo")), .94),
-      fx=[("walk", 0.1, "tumble", 90, 2.2), ("face", "w:orange.", "tumble", "wow"), ("face", "w:still,", "tumble", "happy"), FLAP("w:awake.", n=4), ("hop", "w:wide", "milo"), FLAP("w:sky", "mama", 3)],
+      fx=[("walk", 0.1, "tumble", 60, 2.2), ("face", "w:orange.", "tumble", "wow"), ("face", "w:still,", "tumble", "happy"), FLAP("w:awake.", n=4), ("hop", "w:wide", "milo"), FLAP("w:sky", "mama", 3)],
       words=[("w:wide", "WIDE AWAKE!", .5, .26, .9, "sun", (.5, .32), .8)]),
     S("savnight", WIDE, "Now the moon is high. The grown-up elephants are still awake, standing together in the moonlight.", part=2, tag="the moon is high: still awake",
       pcam=PAIR("savnight", ("mama", "aunt")), cam2=(1000, 580, 1800), pcam2=W(PAIR("savnight", ("mama", "aunt")), .94), hide=["tnap"],
@@ -261,52 +261,52 @@ SHOTS = [
       pcam=PAIR("savnight", ("tumble", "mama")), cam2=(1040, 600, 1700), pcam2=W(PAIR("savnight", ("tumble", "mama")), .92), hide=["tnap"],
       fx=[FLAP("w:wait,", n=3), ("face", "w:wait.", "tumble", "sleepy"), MFLAP("w:quietest", 3), ("face", "w:something", "tumble", "wow"), ("nod", "w:happens.", "mama")],
       words=[("w:wait,", "WAIT...", .3, .3, .8, "pill", (.5, .32), .8)]),
-    S("savnight", (1180, 600, 1250), "Look! Mama's eyes close. Slowly, slowly, the end of her trunk comes down, and rests on the ground.", part=2, tag="Mama falls asleep: trunk on the ground",
-      pcam=V("savnight", "mama", "body", 1300, -40, -40), cam2=(1180, 600, 1120), pcam2=V("savnight", "mama", "body", 1200, -40, -40), hide=["tumble", "tnap", "aunt", "milo"],
-      props=[ZZP(1500, 260, .9)], fx=[SHUT("w:close."), TRUNKDOWN("w:trunk", d=2.0), BREATHE("w:rests", n=3), *ZZ("w:ground."), PULSE("w:ground.", "#{p}mama-trunk", 1.04, 1, "50% 0%")],
-      words=[("w:close.", "EYES CLOSED", .5, .24, .7, "pill", (.5, .3), .7), ("w:ground.", "ON THE GROUND!", .5, .36, .7, "sun", (.5, .42), .7)]),
+    S("savnight", (1240, 600, 1250), "Look! Mama's eyes close. Slowly, slowly, the end of her trunk comes down, and rests on the ground.", part=2, tag="Mama falls asleep: trunk on the ground",
+      pcam=V("savnight", "mama", "body", 1500, -120, -40), cam2=(1240, 600, 1120), pcam2=V("savnight", "mama", "body", 1420, -120, -40), hide=["tumble", "tnap", "aunt", "milo"],
+      props=[ZZP(1130, 240, .9)], fx=[SHUT("w:close."), TRUNKDOWN("w:trunk", d=2.0), BREATHE("w:rests", n=3), *ZZ("w:ground."), PULSE("w:ground.", "#{p}mama-trunk", 1.04, 1, "50% 0%")],
+      words=[("w:close.", "EYES CLOSED", .74, .26, .7, "pill", (.5, .3), .7), ("w:ground.", "ON THE GROUND!", .74, .38, .7, "sun", (.5, .42), .7)]),
     S("savnight", TH("savnight", 900), "Look, Milo! She's asleep, and she's still standing up! How does she not fall over?", who="tumble", part=2, tag="Tumble: she's asleep standing up",
       pcam=V("savnight", "tumble", "head", 1150, 120, 60), cam2=TH("savnight", 840), pcam2=V("savnight", "tumble", "head", 1080, 120, 60), hide=["tnap"],
       fx=[*ASLEEP(), ("face", 0.02, "tumble", "wow"), FLAP("w:asleep!", n=4), ("trunk", "w:standing", "tumble", -50, .5), ("trunk", "w:up!", "tumble", 0, .5), ("face", "w:fall", "tumble", "wow")],
       words=[("w:asleep!", "ASLEEP!", .74, .3, .8, "sun", (.5, .32), .8)]),
     S("savnight", WIDE, "Yes! Wild elephants do much of their sleeping standing up, on their four big, strong legs.", part=2, tag="fact: much of their sleep is standing up",
-      pcam=PAIR("savnight", ("tumble", "mama")), cam2=(1000, 580, 1780), pcam2=W(PAIR("savnight", ("tumble", "mama")), .95), hide=["tnap"], props=[ZZP(1520, 250, .9)],
+      pcam=PAIR("savnight", ("tumble", "mama")), cam2=(1000, 580, 1780), pcam2=W(PAIR("savnight", ("tumble", "mama")), .95), hide=["tnap"], props=[ZZP(1130, 240, .9)],
       fx=[*ASLEEP(), BREATHE(0.1, n=4), *ZZ(0.2), ("hop", "w:Yes!", "milo"), ("face", "w:Yes!", "tumble", "happy"),
           *[PULSE(f"w:{w}", f"#{{p}}mama-{l}", 1.06, 1, "50% 0%") for w, l in (("four", "fl"), ("big,", "bl"), ("strong", "fl2"), ("legs.", "bl2"))]],
       words=[("w:standing", "STANDING UP!", .5, .24, .8, "sun", (.5, .3), .8)]),
-    S("savnight", (1520, 600, 1250), "Then Auntie elephant closes her eyes too. Often, the whole herd sleeps, and wakes up, at the same time.", part=2, tag="fact: the herd sleeps together",
-      pcam=PAIR("savnight", ("mama", "aunt")), cam2=(1500, 590, 1380), pcam2=W(PAIR("savnight", ("mama", "aunt")), .95), hide=["tumble", "tnap", "milo"],
-      props=[ZZP(1500, 260, .9), ZZP(1950, 330, .7, "zz2")], fx=[*ASLEEP(), SHUT("w:eyes", "aunt"), TRUNKDOWN("w:eyes", "aunt", 1.6), *ZZ("w:too.", "zz2"), *ZZ(0.2), BREATHE("w:herd", "aunt", 3)],
+    S("savnight", (1580, 600, 1500), "Then Auntie elephant closes her eyes too. Often, the whole herd sleeps, and wakes up, at the same time.", part=2, tag="fact: the herd sleeps together",
+      pcam=PAIR("savnight", ("mama", "aunt")), cam2=(1580, 590, 1620), pcam2=W(PAIR("savnight", ("mama", "aunt")), .95), hide=["tumble", "tnap", "milo"],
+      props=[ZZP(1130, 240, .9), ZZP(1680, 440, .7, "zz2")], fx=[*ASLEEP(), SHUT("w:eyes", "aunt"), TRUNKDOWN("w:eyes", "aunt", 1.6), *ZZ("w:too.", "zz2"), *ZZ(0.2), BREATHE("w:herd", "aunt", 3)],
       words=[("w:whole", "THE WHOLE HERD", .5, .24, .7, "sun", (.5, .3), .7)]),
     S("savnight", TH("savnight", 900), "I want to sleep standing up, just like Mama! Here I go...", who="tumble", part=2, tag="Tumble tries to sleep standing up",
       pcam=V("savnight", "tumble", "head", 1150, 120, 60), cam2=TH("savnight", 840), pcam2=V("savnight", "tumble", "head", 1080, 120, 60), hide=["tnap"],
       fx=[*ASLEEP(), ("face", 0.02, "tumble", "happy"), ("hop", "w:standing", "tumble"), SHUT("w:Mama!", "tumble")],
       words=[("w:standing", "LIKE MAMA!", .74, .3, .8, "sun", (.5, .32), .8)]),
     S("savnight", WIDE, "Tumble shuts his eyes. He wobbles, and wobbles, and flump! He lies down, all snug, right next to Mama.", part=2, tag="Tumble wobbles and lies down",
-      pcam=PAIR("savnight", ("tumble", "mama")), cam2=(900, 600, 1700), pcam2=W(PAIR("savnight", ("tumble", "mama")), .95), props=[ZZP(1520, 250, .9), ZZP(820, 600, .7, "zz2")],
+      pcam=PAIR("savnight", ("tumble", "mama")), cam2=(900, 600, 1700), pcam2=W(PAIR("savnight", ("tumble", "mama")), .95), props=[ZZP(1130, 240, .9), ZZP(600, 620, .7, "zz2")],
       fx=[*ASLEEP(), HIDE_NAP, ("to", 0.0, "#{p}tumble-eye-lid", {"opacity": 1, "duration": .01}, ""),
           ("to", "w:wobbles,", "#{p}tumble", {"rotation": 4, "svgOrigin": "0 0", "duration": .35, "yoyo": True, "repeat": 3, "ease": "sine.inOut"}, "Tumble wobbles"),
           *NAPIN("w:flump!"), SHUT("w:flump!", "tnap"), *ZZ("w:snug,", "zz2"), ("hop", "w:Mama.", "milo")],
       words=[("w:flump!", "FLUMP!", .4, .26, .9, "sun", (.5, .32), .9)]),
     S("savnight", (900, 640, 1500), "Big Mama sleeps on her feet. Little Tumble sleeps lying down. Goodnight, you two!", part=2, tag="goodnight, you two",
-      pcam=PAIR("savnight", ("tnap", "mama")), cam2=(920, 630, 1400), pcam2=W(PAIR("savnight", ("tnap", "mama")), .94), hide=["tumble", "aunt"], props=[ZZP(1520, 250, .9), ZZP(820, 600, .7, "zz2")],
+      pcam=PAIR("savnight", ("tnap", "mama")), cam2=(920, 630, 1400), pcam2=W(PAIR("savnight", ("tnap", "mama")), .94), hide=["tumble", "aunt"], props=[ZZP(1130, 240, .9), ZZP(600, 620, .7, "zz2")],
       fx=[*ASLEEP(), *ASLEEP("tnap"), *ZZ(0.2), *ZZ(0.4, "zz2"), BREATHE("w:feet.", n=3), BREATHE("w:lying", "tnap", 3), MFLAP("w:Goodnight,", 3)],
       words=[("w:feet.", "ON HER FEET", .66, .26, .7, "pill", (.5, .3), .7), ("w:lying", "LYING DOWN", .3, .4, .7, "pill", (.5, .42), .7)]),
     # ---------------------------------------------------------------- PART 3: before dawn to sunrise: two hours, every third or fourth night, some nights none
     S("savnight", (960, 520, 1920), "The stars twinkle, and the whole savanna is quiet. Everyone is asleep, except one little bird.", part=2, tag="the quiet savanna",
-      pcam=WV("savnight", ["milo"], pad=.9), cam2=(960, 540, 1800), pcam2=W(WV("savnight", ["milo"], pad=.9), .94), hide=["tumble"], props=[ZZP(1520, 250, .9), ZZP(820, 600, .7, "zz2")],
+      pcam=WV("savnight", ["milo"], pad=.9), cam2=(960, 540, 1800), pcam2=W(WV("savnight", ["milo"], pad=.9), .94), hide=["tumble"], props=[ZZP(1130, 240, .9), ZZP(600, 620, .7, "zz2")],
       fx=[*ASLEEP(), *ASLEEP("tnap"), *ASLEEP("aunt"), *ZZ(0.2), *ZZ(0.5, "zz2"), BREATHE("w:quiet.", n=3), ("hop", "w:except", "milo"), MFLAP("w:bird.", 4)],
       words=[("w:twinkle,", "TWINKLE", .5, .24, .8, "sun", (.5, .3), .8)]),
     S("acacnight", WIDE, "Milo keeps watch under the big tree. And before long, Mama opens her eyes. She is awake again already!", part=3, trans="iris", tag="Mama is awake again already",
-      pcam=PAIR("acacnight", ("tnap", "mama")), cam2=(1000, 600, 1760), pcam2=W(PAIR("acacnight", ("tnap", "mama")), .95), hide=["tumble"], props=[ZZP(1560, 260, .9)],
+      pcam=PAIR("acacnight", ("tnap", "mama")), cam2=(1000, 600, 1760), pcam2=W(PAIR("acacnight", ("tnap", "mama")), .95), hide=["tumble"], props=[ZZP(1130, 240, .9)],
       fx=[*ASLEEP(), *ASLEEP("tnap"), *ZZ(0.1), ("hop", "w:watch", "milo"), *WAKE("w:opens"), ("to", "w:opens", "#{p}zz_w", {"opacity": 0, "duration": .3}, ""), FLAP("w:already!", "mama", 4)],
       words=[("w:awake", "AWAKE!", .7, .26, .9, "sun", (.5, .32), .8)]),
     S("acacnight", WIDE, "Tumble wakes up too, and gets up on his feet, with a question.", part=3, tag="Tumble gets up",
       pcam=PAIR("acacnight", ("tumble", "mama")), cam2=(900, 600, 1600), pcam2=W(PAIR("acacnight", ("tumble", "mama")), .94),
       fx=[*ASLEEP("tnap"), HIDE_UP, ("to", "w:wakes", "#{p}tnap-eye-lid", {"opacity": 0, "duration": .2}, ""), *NAPOUT("w:gets"), ("face", "w:question.", "tumble", "wow"), ("hop", "w:feet,", "milo")],
       words=[("w:wakes", "GOOD MORNING?", .5, .26, .8, "sun", (.5, .32), .8)]),
-    S("acacnight", (900, 600, 1150), "Mama, did you sleep only a tiny bit? I slept for a long, long time!", who="tumble", part=3, tag="Tumble: only a tiny bit?",
-      pcam=PAIR("acacnight", ("tumble",)), cam2=(900, 600, 1060), pcam2=W(PAIR("acacnight", ("tumble",)), .94), hide=["tnap"],
+    S("acacnight", (640, 600, 1150), "Mama, did you sleep only a tiny bit? I slept for a long, long time!", who="tumble", part=3, tag="Tumble: only a tiny bit?",
+      pcam=PAIR("acacnight", ("tumble",)), cam2=(640, 600, 1060), pcam2=W(PAIR("acacnight", ("tumble",)), .94), hide=["tnap"],
       fx=[("face", 0.02, "tumble", "wow"), ("trunk", "w:sleep", "tumble", -40, .5), ("trunk", "w:bit?", "tumble", 0, .5), FLAP("w:tiny", n=3), ("face", "w:long,", "tumble", "happy"), ("hop", "w:time!", "tumble")],
       words=[("w:tiny", "A TINY BIT?", .3, .3, .8, "sun", (.5, .32), .8)]),
     S("acacnight", MH("acacnight", 900, -60, 30), "Yes, little one. Wild elephants sleep only about two hours, in a whole day and night.", who="mama", part=3, tag="Mama: about two hours a day",
@@ -317,9 +317,9 @@ SHOTS = [
       pcam=BRDP, props=[CARD(A.clockboard, "cb", 1.15, py=620, ps=.95)],
       fx=[("to", "w:round,", "#{p}cb-min", {"rotation": 720, "svgOrigin": "0 0", "duration": 2.2, "ease": "none"}, "the clock hand goes round"),
           ("to", "w:round,", "#{p}cb-hr", {"rotation": 60, "svgOrigin": "0 0", "duration": 2.2, "ease": "none"}, ""), PULSE("w:this", "#{p}cb-wedge", 1.05, 2, "0% 100%"), PULSE("w:Just", "#{p}cb", 1.04, 1)],
-      words=[("w:this", "2 HOURS!", .78, .3, 1.0, "sun", (.5, .26), .9)]),
-    S("acacnight", (900, 600, 1150), "And do you ever lie down to sleep, like me?", who="tumble", part=3, tag="Tumble: do you ever lie down?",
-      pcam=PAIR("acacnight", ("tumble",)), cam2=(900, 600, 1060), pcam2=W(PAIR("acacnight", ("tumble",)), .94), hide=["tnap"],
+      words=[("w:this", "2 HOURS!", .76, .74, 1.0, "sun", (.5, .26), .9)]),
+    S("acacnight", (640, 600, 1150), "And do you ever lie down to sleep, like me?", who="tumble", part=3, tag="Tumble: do you ever lie down?",
+      pcam=PAIR("acacnight", ("tumble",)), cam2=(640, 600, 1060), pcam2=W(PAIR("acacnight", ("tumble",)), .94), hide=["tnap"],
       fx=[("face", 0.02, "tumble", "happy"), ("trunk", "w:lie", "tumble", -40, .5), ("trunk", "w:me?", "tumble", 0, .5), FLAP("w:ever", n=3)],
       words=[("w:lie", "LIE DOWN?", .3, .3, .8, "sun", (.5, .32), .8)]),
     S("acacnight", MH("acacnight", 900, -60, 30), "Sometimes. A wild elephant lies down to sleep only on every third or fourth night.", who="mama", part=3, tag="Mama: every third or fourth night",
@@ -334,8 +334,8 @@ SHOTS = [
       pcam=V("acacnight", "milo", "body", 1100, 0, -80), cam2=C("acacnight", "milo", "body", 740, 0, -40), pcam2=V("acacnight", "milo", "body", 1040, 0, -80), hide=["tnap"],
       fx=[("hop", "w:some", "milo"), MFLAP("w:don't", 5), ("hop", "w:all!", "milo")],
       words=[("w:all!", "NO SLEEP!", .74, .3, .9, "sun", (.5, .32), .8)]),
-    S("acacnight", (900, 600, 1150), "No sleep at all? Mama, you're amazing!", who="tumble", part=3, tag="Tumble: you're amazing",
-      pcam=PAIR("acacnight", ("tumble",)), cam2=(900, 600, 1060), pcam2=W(PAIR("acacnight", ("tumble",)), .94), hide=["tnap"],
+    S("acacnight", (640, 600, 1150), "No sleep at all? Mama, you're amazing!", who="tumble", part=3, tag="Tumble: you're amazing",
+      pcam=PAIR("acacnight", ("tumble",)), cam2=(640, 600, 1060), pcam2=W(PAIR("acacnight", ("tumble",)), .94), hide=["tnap"],
       fx=[("face", 0.02, "tumble", "wow"), ("hop", "w:Mama,", "tumble"), FLAP("w:amazing!", n=4), ("trunk", "w:amazing!", "tumble", -80, .5)],
       words=[("w:amazing!", "WOW!", .3, .3, 1.0, "sun", (.5, .32), .9)]),
     S("acacnight", MH("acacnight", 900, -60, 30), "And you, my little one, are a very good sleeper.", who="mama", part=3, tag="Mama: a very good sleeper",
@@ -344,7 +344,7 @@ SHOTS = [
       words=[("w:good", "GOOD SLEEPER!", .3, .3, .8, "sun", (.5, .32), .7)]),
     S("savdawn", WIDE, "Then the sky turns pink, and the sun comes up. The whole herd is awake, ready for a brand new day.", part=3, trans="iris", tag="sunrise: the herd wakes",
       pcam=PAIR("savdawn", ("tumble", "mama")), cam2=(960, 590, 1800), pcam2=W(PAIR("savdawn", ("tumble", "mama")), .94), hide=["tnap"],
-      fx=[("walk", 0.1, "tumble", 100, 2.2), ("face", "w:pink,", "tumble", "happy"), FLAP("w:sun", "mama", 4), FLAP("w:herd", "aunt", 4), ("trunk", "w:ready", "aunt", -60, .7), ("trunk", "w:new", "aunt", 0, .7), MFLAP("w:brand", 5)],
+      fx=[("walk", 0.1, "tumble", 60, 2.2), ("face", "w:pink,", "tumble", "happy"), FLAP("w:sun", "mama", 4), FLAP("w:herd", "aunt", 4), ("trunk", "w:ready", "aunt", -60, .7), ("trunk", "w:new", "aunt", 0, .7), MFLAP("w:brand", 5)],
       words=[("w:sun", "SUNRISE!", .5, .26, .9, "sun", (.5, .32), .9)]),
     S("savdawn", C("savdawn", "milo", "body", 820, 40, 0), "Milo yawns a little yawn. Staying up all night is hard work, for a small bird!", part=3, tag="Milo yawns",
       pcam=V("savdawn", "milo", "body", 1100, 40, -40), cam2=C("savdawn", "milo", "body", 760, 40, 0), pcam2=V("savdawn", "milo", "body", 1040, 40, -40), hide=["tnap"],
@@ -355,13 +355,13 @@ SHOTS = [
       fx=[("face", 0.02, "tumble", "happy"), ("hop", "w:stayed", "tumble"), ("trunk", "w:another", "tumble", -70, .6), ("face", "w:nap.", "tumble", "sleepy"), ("trunk", "w:nap.", "tumble", 0, .6)],
       words=[("w:another", "ANOTHER NAP!", .74, .3, .7, "sun", (.5, .32), .7)]),
     S("savdawn", (900, 620, 1500), "Flump! And that's fine. For a little elephant, any time can be nap time, and Mama stands right beside him.", part=3, tag="callback: any time is nap time",
-      pcam=PAIR("savdawn", ("tnap", "mama")), cam2=(920, 630, 1400), pcam2=W(PAIR("savdawn", ("tnap", "mama")), .94), hide=["aunt"], props=[ZZP(820, 600, .7, "zz2")],
+      pcam=PAIR("savdawn", ("tnap", "mama")), cam2=(920, 630, 1400), pcam2=W(PAIR("savdawn", ("tnap", "mama")), .94), hide=["aunt"], props=[ZZP(600, 620, .7, "zz2")],
       fx=[HIDE_NAP, *NAPIN("w:Flump!"), SHUT("w:fine.", "tnap"), *ZZ("w:little", "zz2"), ("face", "w:Mama", "mama", "happy"), FLAP("w:beside", "mama", 3), ("hop", "w:time,", "milo")],
       words=[("w:nap", "NAP TIME!", .3, .3, .9, "sun", (.5, .32), .8)]),
 ]
 
 # ---------------------------------------------------------------- QUIZ (drawn from BANK by quiz.pick, seeded by the id; part 0: never in a Short)
-QCAM = {"savnight": ((1100, 600, 1500), "mama"), "acacia": ((900, 620, 1400), "tnap"), "paper_blue": (BRD, None), "savdawn": ((1000, 600, 1700), "mama")}
+QCAM = {"savnight": ((1100, 600, 1500), "mama"), "acacia": ((700, 620, 1400), "tnap"), "paper_blue": (BRD, None), "savdawn": ((1000, 600, 1700), "mama")}
 QUIZ = [S("zoo_eve", (960, 560, 1860), "Quiz time! What do you remember from our night on the savanna?", beat="quiz", tag="quiz time", pcam=(960, 560, 1800),
           words=[("w:Quiz", "QUIZ TIME!", .5, .3, 1.3, "sun", (.5, .33))], fx=[("hop", "w:Quiz", "milo"), ("hop", "w:remember", "milo"), ("hop", "w:savanna?", "milo", 2)])]
 _bank = {b["q"]: b for b in BANK}
@@ -377,8 +377,8 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
         cam, who = QCAM[place]
         hid = {"savnight": ["tumble", "aunt", "milo"], "acacia": ["tumble", "milo"], "savdawn": ["tumble", "aunt", "milo"]}[place]
         st = {"savnight": [*ASLEEP(), BREATHE(0.2, n=4), ("show", 0.4, "zz"), ("to", 0.6, "#{p}zz-a,#{p}zz-b,#{p}zz-c", {"y": -24, "opacity": .55, "duration": .9, "yoyo": True, "repeat": 7, "stagger": .3}, "the Z's float up")], "acacia": [*ASLEEP("tnap"), FLAP(0.5, "mama", 3), BREATHE(0.2, "tnap", 4), ("show", 0.4, "zz"), ("to", 0.6, "#{p}zz-a,#{p}zz-b,#{p}zz-c", {"y": -24, "opacity": .55, "duration": .9, "yoyo": True, "repeat": 7, "stagger": .3}, "the Z's float up"), FLAP(3.2, "mama", 3)], "savdawn": [FLAP(0.5, "mama", 3)]}[place]
-        mv = {"acacia": {"tnap": (680, G, .6)}}.get(place, {})
-        zp = {"savnight": [ZZP(1500, 260, .9)], "acacia": [ZZP(1010, 520, .8)]}.get(place, [])
+        mv = {"acacia": {"tnap": (420, G, .6)}}.get(place, {})
+        zp = {"savnight": [ZZP(1130, 240, .9)], "acacia": [ZZP(600, 620, .8)]}.get(place, [])
         lw = line.split(); mid = [lw[len(lw) // 2], lw[3 * len(lw) // 4]]
         if len(set(mid)) < 2 or any(lw.count(w) > 1 for w in mid): mid = [w for w in lw[len(lw) // 2:] if lw.count(w) == 1][:2]
         qs = dict(hide=hid, move=mv, fx=list(st), props=zp)
@@ -393,12 +393,14 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
 SHOTS += QUIZ + [
     # ---------------------------------------------------------------- GOODBYE + LIKE AND SUBSCRIBE + the main intro again
     S("savdawn", (900, 620, 1500), "Sleep tight, Tumble! Thank you for a wonderful night, Mama!", tag="goodbye friends", pcam=PAIR("savdawn", ("tnap", "mama")), cam2=(920, 630, 1600),
-      hide=["aunt", "tumble"], props=[ZZP(820, 600, .7, "zz2")], fx=[*ASLEEP("tnap"), *ZZ(0.2, "zz2"), ("face", 0.02, "mama", "happy"), ("nod", "w:Mama!", "mama"), ("hop", "w:Sleep", "milo"), MFLAP("w:wonderful", 4)],
+      hide=["aunt", "tumble"], props=[ZZP(600, 620, .7, "zz2")], fx=[*ASLEEP("tnap"), *ZZ(0.2, "zz2"), ("face", 0.02, "mama", "happy"), ("nod", "w:Mama!", "mama"), ("hop", "w:Sleep", "milo"), MFLAP("w:wonderful", 4)],
       words=[("w:tight,", "SLEEP TIGHT!", .3, .3, .9, "sun", (.5, .32), .8)]),
     S("zoo_eve", say=SUBSCRIBE_LINE, tag="goodbye: like and subscribe", fx=[("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo")],
       words=[("w:Thank", "THANK YOU!", .8, .2, .72, "sun", (.5, .33), .8)], **MILO("zoo_eve", 940)),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # the main intro again as the last shots, entering on a cut
 ]
+for _s in SHOTS:        # Milo stays out of the close two-character views (he was cut at the frame top in stills r2)
+    if (_s["tag"].startswith(("Tumble:", "Mama:")) or _s["tag"] in ("fact: little elephants nap any time", "Mama stays standing", "Tumble tries to sleep standing up")) and "milo" not in _s["hide"]: _s["hide"].append("milo")
 for _s in SHOTS:        # a picture board never drifts closer: it only pulls out a little (16:9 and 9:16)
     if _s["place"].startswith("paper") and _s["pcam"] and not _s["pcam2"]: _s["pcam2"] = W(_s["pcam"], 1.04)
     if _s["place"].startswith("paper") and not _s["cam2"]: _s["cam2"] = W(_s["cam"], 1.04)
@@ -406,16 +408,16 @@ for _s in SHOTS:        # a picture board never drifts closer: it only pulls out
 # Shorts: each part whole, after its own mystery shot (a close camera, the question band), never the quiz
 SHORTS = [
     {"id": "zc_ep47_short1", "title": "When Do Baby Elephants Take a Nap?", "band": ("WHEN DO THEY", "NAP?"), "thumb_text": "FLUMP!", "part": 1,
-     "extra_first": [S("acacia", (760, 700, 1000), "When does a baby elephant take a nap? Look at Tumble!", part=1, q=True, tag="hook: when do they nap?",
-                       pcam=V("acacia", "tnap", "body", 940, 120, -40), cam2=(760, 700, 920), pcam2=V("acacia", "tnap", "body", 1000, 120, -40), hide=["tumble"],
-                       move={"tnap": (680, G, .6)}, props=[ZZP(1010, 520, .8)], fx=[*ASLEEP("tnap"), BREATHE(0.1, "tnap", 3), *ZZ(0.2)],
+     "extra_first": [S("acacia", (560, 700, 1000), "When does a baby elephant take a nap? Look at Tumble!", part=1, q=True, tag="hook: when do they nap?",
+                       pcam=V("acacia", "tnap", "body", 1200, 20, -40), cam2=(560, 700, 920), pcam2=V("acacia", "tnap", "body", 1260, 20, -40), hide=["tumble", "milo"],
+                       move={"tnap": (420, G, .6)}, props=[ZZP(600, 620, .8)], fx=[*ASLEEP("tnap"), BREATHE(0.1, "tnap", 3), *ZZ(0.2)],
                        words=[("w:nap?", "?", .3, .3, 1.4, "sun", (.5, .34), 1.5)])]},
     {"id": "zc_ep47_short2", "title": "Can an Elephant Sleep on Its Feet?", "band": ("ASLEEP ON", "ITS FEET?"), "thumb_text": "SHH!", "part": 2,
-     "extra_first": [S("savnight", (1180, 600, 1250), "Can an elephant sleep on its feet? Look closely!", part=2, q=True, tag="hook: asleep on its feet?",
-                       pcam=V("savnight", "mama", "body", 1220, -40, -40), cam2=(1180, 600, 1150), pcam2=V("savnight", "mama", "body", 1300, -40, -40),
-                       hide=["tumble", "tnap", "aunt", "milo"], props=[ZZP(1500, 260, .9)], fx=[*ASLEEP(), BREATHE(0.1, n=3), *ZZ(0.3)],
+     "extra_first": [S("savnight", (1240, 600, 1250), "Can an elephant sleep on its feet? Look closely!", part=2, q=True, tag="hook: asleep on its feet?",
+                       pcam=V("savnight", "mama", "body", 1500, -120, -40), cam2=(1240, 600, 1150), pcam2=V("savnight", "mama", "body", 1560, -120, -40),
+                       hide=["tumble", "tnap", "aunt", "milo"], props=[ZZP(1130, 240, .9)], fx=[*ASLEEP(), BREATHE(0.1, n=3), *ZZ(0.3)],
                        words=[("w:feet?", "?", .3, .3, 1.4, "sun", (.5, .34), 1.5)])]},
-    {"id": "zc_ep47_short3", "title": "How Long Do Wild Elephants Sleep?", "band": ("HOW LONG DO", "THEY SLEEP?"), "thumb_text": "TICK TOCK!", "part": 3,
+    {"id": "zc_ep47_short3", "title": "How Long Do Wild Elephants Sleep?", "band": ("SLEEP FOR", "HOW LONG?"), "thumb_text": "TICK TOCK!", "part": 3,
      "extra_first": [S("paper_blue", (960, 580, 1500), "How long do wild elephants sleep? Watch the clock!", part=3, q=True, tag="hook: how long?",
                        pcam=(960, 620, 1400), pcam2=(960, 620, 1500), cam2=(960, 580, 1600), props=[CARD(A.clockboard, "cb", 1.15, py=620, ps=.95)],
                        fx=[("to", "w:Watch", "#{p}cb-min", {"rotation": 360, "svgOrigin": "0 0", "duration": 1.6, "ease": "none"}, "the clock hand goes round"), PULSE(0.3, "#{p}cb", 1.04, 1)],
@@ -424,11 +426,11 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep47": {"place": "savnight", "cam": (1180, 600, 1250), "actors": [], "props": [(A.mama_asleep, 1260, 930, .95), (A.zzz, 1560, 300, 1.2)],
+    "zc_ep47": {"place": "savnight", "cam": (1240, 600, 1250), "actors": [], "props": [(A.mama_asleep, 1320, 930, .95), (A.zzz, 1130, 260, 1.2)],
                 "words": [("SHH!", 520, 260, 190, "sun", -5)]},
-    "zc_ep47_short1": {"place": "acacia", "cam": (760, 640, 1200), "actors": [], "props": [(A.tumble_nap, 700, 900, .8), (A.zzz, 1000, 520, 1.0)],
+    "zc_ep47_short1": {"place": "acacia", "cam": (760, 640, 1200), "actors": [], "props": [(A.tumble_nap, 620, 900, .8), (A.zzz, 880, 520, 1.0)],
                        "words": [("FLUMP!", 540, 1640, 170, "sun")]},
-    "zc_ep47_short2": {"place": "savnight", "cam": (1180, 600, 1300), "actors": [], "props": [(A.mama_asleep, 1260, 930, .95), (A.zzz, 1560, 300, 1.0)],
+    "zc_ep47_short2": {"place": "savnight", "cam": (1240, 600, 1300), "actors": [], "props": [(A.mama_asleep, 1320, 930, .95), (A.zzz, 1130, 260, 1.0)],
                        "words": [("SHH!", 540, 1640, 170, "sun")]},
     "zc_ep47_short3": {"place": "paper_blue", "cam": (960, 600, 1500), "actors": [], "props": [(A.clockboard, 960, 600, 1.4)],
                        "words": [("TICK TOCK!", 540, 1640, 150, "sun")]},

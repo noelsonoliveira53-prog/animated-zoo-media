@@ -40,20 +40,25 @@ def _night(far, mid, near):
     return far, _tint(mid, NIGHT), _tint(near, NIGHT) + '<rect x="-500" y="-900" width="2920" height="2900" fill="#101a3c" opacity=".12"/>'
 
 
-def bg_savnight(p): return _night(*art2.bg_savanna(p))
-def bg_acacnight(p): return _night(*A21.bg_acacia(p))
+def _top(far, col):
+    """the sky goes on above the frame top: tall 9:16 views showed a strip of another colour above y -900 (CLAUDE.md, cartoon stills)"""
+    return f'<rect x="-500" y="-4000" width="2920" height="3200" fill="{col}"/>' + far
+
+
+def bg_savnight(p): f, m, n = _night(*art2.bg_savanna(p)); return _top(f, "#1d2b5c"), m, n
+def bg_acacnight(p): f, m, n = _night(*A21.bg_acacia(p)); return _top(f, "#1d2b5c"), m, n
 
 
 def bg_savdusk(p):
     far, mid, near = art2.bg_savanna(p)
     far = _tint(far, DUSK).replace('cx="1500" cy="220"', 'cx="1500" cy="560"')
-    return far, _tint(mid, DUSK), _tint(near, DUSK)
+    return _top(far, "#ff9f7a"), _tint(mid, DUSK), _tint(near, DUSK)
 
 
 def bg_savdawn(p):
     far, mid, near = art2.bg_savanna(p)
     far = _tint(far, DAWN).replace('cx="1500" cy="220"', 'cx="1560" cy="600"')
-    return far, _tint(mid, DAWN), _tint(near, DAWN)
+    return _top(far, "#9cc4f0"), _tint(mid, DAWN), _tint(near, DAWN)
 
 
 art.BG.update({"savnight": bg_savnight, "acacnight": bg_acacnight, "savdusk": bg_savdusk, "savdawn": bg_savdawn})

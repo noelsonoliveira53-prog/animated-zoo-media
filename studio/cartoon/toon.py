@@ -623,13 +623,13 @@ PRE_INTRO = {f"za_ep{k:02d}" for k in range(1, 9)} | {f"zc_ep{k:02d}" for k in r
 # right now it feels repetitive we need better story telling"): from za_ep58 and zc_ep47 on, a Zoo lesson or adventure is one flowing story,
 # no answer signs and no thinking-time stops inside it, ONE quiz of 2-3 questions drawn at random (quiz.py) right before the goodbye, and no
 # formula lines repeated inside the episode or copied from the episodes before it. Older episodes keep their file and their rules.
-FLOW_FROM = {"za": 58, "zc": 47}
+FLOW_FROM = {"za": 58, "zc": 47, "gc": 23}      # gc: Gizmo Explains (owner, Dec 14 2026 9:55 PM: "Do the same for gizmo explains channel")
 FORMULAS = ("say it with me", "can you guess", "let's find out", "let's count", "think, think")
 
 
 def is_flow(ep):
-    m = re.match(r"(z[ac])_ep(\d+)$", str(ep.get("id", "")))
-    return bool(m) and ep.get("wm") != "brand/gizmo" and ep.get("kind") != "song" and int(m.group(2)) >= FLOW_FROM[m.group(1)]
+    m = re.match(r"(z[ac]|gc)_ep(\d+)$", str(ep.get("id", "")))
+    return bool(m) and ep.get("kind") != "song" and int(m.group(2)) >= FLOW_FROM[m.group(1)]
 
 
 def _norm(t): return re.sub(r"[^a-z' ]+", " ", (t or "").lower()).split()
@@ -664,7 +664,7 @@ def flow_gate(film, total, ep, res, fails):
     form = [l for _, l in lines if any(f in l for f in FORMULAS)] + [l for _, l in lines if l.split()[:1] == ["hmm"]][1:]
     if form: fails.append(f"formula lines ({len(form)}), e.g. {form[:3]}: tell it in the story's own words")
     # the episodes before it: no line of 4 words or more copied from the last 8 of the same kind
-    m = re.match(r"(z[ac])_ep(\d+)$", ep["id"]); old = set()
+    m = re.match(r"(z[ac]|gc)_ep(\d+)$", ep["id"]); old = set()
     for n in range(int(m.group(2)) - 1, max(0, int(m.group(2)) - 9), -1):
         f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", f"{m.group(1)}_ep{n:02d}", f"{m.group(1)}_ep{n:02d}_timing.json")
         try:

@@ -43,7 +43,7 @@ From za_ep58 (adventures) and zc_ep47 (lessons and Guess With Milo) on, the plan
    random side (the draw makes sure it is not the same every time). Look at every reveal frame as before.
 6. **Shorts.** Each lesson part is still cut whole into a Short of 85-95 s: a part is a chapter of the story with its own small turn and ending
    line, so it stands alone without a quiz.
-Episodes built before keep their file and their old rules (a fix re-render does not rewrite them). Gizmo Explains keeps its own format.
+Episodes built before keep their file and their old rules (a fix re-render does not rewrite them). Gizmo Explains follows FLOW from gc_ep23 on (owner, Dec 14 2026 9:55 PM: "Do the same for gizmo explains channel"): Gizmo and Pal in place of Milo and the animal, no like-and-subscribe line.
 
 ## MAIN INTRO in every new long 2D episode (owner, Nov 20 2026 12:44 PM: "create a main intro for the animated zoo that will be repeated on every episode ... just for future ones")
 `studio/cartoon/intro.py` (made richer on the owner's ask, Nov 20 12:56 PM: "more sophisticated with more details and effects"): the same four shots

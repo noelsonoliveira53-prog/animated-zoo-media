@@ -32,9 +32,15 @@ back after a reload of the customization page.
 
 ## What the channel posts
 
-- ONE cartoon explainer a day, 5:00 to 6:30 long, built like an Animated Zoo cartoon fact lesson (interactive: questions with answer signs and
-  thinking time, on-screen examples of the exact thing explained, every word in sync, a quiz at the end) with Gizmo as the host and science
-  examples instead of animals. Three parts of 83-90 s, each cut whole into one vertical Short (85-95 s, 2160x3840, every shot framed again for 9:16).
+- ONE cartoon explainer a day, 5:00 to 6:30 long, built like an Animated Zoo cartoon fact lesson with Gizmo as the host and science
+  examples instead of animals. FLOW since gc_ep23 (owner, Dec 14 2026 9:55 PM: "Do the same for gizmo explains channel", after the Zoo's
+  9:33 PM "more fluid ... just a random quiz at the end ... it feels repetitive we need better story telling"): the explainer is ONE story
+  told without stopping (Gizmo and Pal set out to make or fix or find something, and each step of the science is what happens to them, shown
+  on screen as it is said; every scene causes the next; different kinds of problem; dialogue between them; motion carried across the cuts);
+  no answer signs, thinking-time dots or stops over 1.5 s inside it; none of the formula lines ("Say it with me", "Let's find out", "Let's
+  count", "Can you guess", more than one "Hmm."); its own words; and ONE quiz of 2-3 questions drawn with `quiz.pick(EP["id"], BANK)`
+  right before the goodbye (beat="quiz", part=0, never in a Short). docs/CARTOON_RUN.md "FLOW" is the whole rule; toon.py's plan check
+  (`flow_gate`) enforces it for gc_ep23 on (gc_ep21 had 12 sign stops, 4 "Let's find out", 3 "Say it with me"). Three parts of 83-90 s, each cut whole into one vertical Short (85-95 s, 2160x3840, every shot framed again for 9:16).
   [Until Nov 21 11:27 AM this was a 3D explainer; see 2D ONLY above.]
 - Slots (ET): explainer 2:10 PM; its Shorts on the next days at 8:10 AM, 12:10 PM and 7:10 PM, each on its own day. Always scheduled, never published
   at once. `python3 studio/upload_guard.py --next explainer --channel gizmo` prints the topic, the id (gc_epNN), the slots, what waits and what is missing.

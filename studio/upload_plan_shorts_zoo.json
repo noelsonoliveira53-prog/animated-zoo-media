@@ -6349,12 +6349,12 @@
   "date": "2027-01-05",
   "time": "7:30 AM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_short_90",
   "from": "zc_ep48",
   "res": "2160x3840",
   "watermark": "top",
-  "note": "Claimed and built Dec 15 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfX7rD3RCWjXBRdeRxP): Desert week, how a camel kneels down, a FLOW lesson (one story without stops, one random quiz at the end): tough pads on Mama's knees and chest protect her from the hot sand; a camel kneels front legs first, then back legs; Sandy mixes up the order (story, not a fact) and tries again; when a camel lies down air can still flow under its body, which helps keep it cool; getting up is back legs first, then front legs. Facts read at the source that day (NHM, Oakland Zoo, Louisville Zoo, fohn.net, Cornell, Collette, The Roving Gypsy; quotes in the episode docstring). New kneeling camel rigs (art_zc_ep48.py), not seen by the owner yet. Run note docs/cartoon/runs/zc_ep48.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 15 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfX7rD3RCWjXBRdeRxP): Desert week, how a camel kneels down, a FLOW lesson (one story without stops, one random quiz at the end): tough pads on Mama's knees and chest protect her from the hot sand; a camel kneels front legs first, then back legs; Sandy mixes up the order (story, not a fact) and tries again; when a camel lies down air can still flow under its body, which helps keep it cool; getting up is back legs first, then front legs. Facts read at the source that day (NHM, Oakland Zoo, Louisville Zoo, fohn.net, Cornell, Collette, The Roving Gypsy; quotes in the episode docstring). New kneeling camel rigs (art_zc_ep48.py), not seen by the owner yet. Run note docs/cartoon/runs/zc_ep48.md. NOT uploaded: the daily run schedules it. | Scheduled by the Dec 16 daily run (session_014CFVfWsuoZjGM9qFdf26he) for 2027-01-05 7:30 AM ET; Studio confirmation read.",
   "description": "Why do camels have tough knees? Look closely at Mama camel! Camels have thick, tough pads of leathery skin on their knees and on their chest, and the pads protect them from the hot sand when they kneel down. A quick animal story for kids from “How Does a Camel Kneel Down?”.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNatural History Museum, London (How do camels survive in deserts?); Oakland Zoo (Dromedary camel); Louisville Zoo (Dromedary camel); fohn.net (Arabian camels).\n\n#TheAnimatedZoo #Camel #DesertAnimals #AnimalFacts #KidsLearning #Shorts",
   "tags": [
    "why do camels have tough knees",
@@ -6378,7 +6378,9 @@
    "#AnimalFacts",
    "#KidsLearning",
    "#Shorts"
-  ]
+  ],
+  "video_id": "TGWQ2fyDRIU",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep48_short2.mp4",

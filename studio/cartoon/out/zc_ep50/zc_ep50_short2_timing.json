@@ -1,0 +1,2006 @@
+{
+ "id": "zc_ep50_short2",
+ "total": 89.87225000000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.9,
+  "shots": 14,
+  "visual_changes": 85,
+  "mean_gap": 1.06,
+  "longest_gap": 4.42,
+  "longest_gap_at": 38.4,
+  "over_6s": [],
+  "places": [
+   "nook",
+   "puddletrack"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 89.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.42,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "233/233",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 28.1,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the quiet corner behind the barn hook: how does a pig dig?"
+  ],
+  [
+   0.1,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   1.11,
+   "action",
+   "soil flies up"
+  ],
+  [
+   1.58,
+   "word",
+   "?"
+  ],
+  [
+   3.41,
+   "action",
+   "soil flies up"
+  ],
+  [
+   4.38,
+   "new place",
+   "the farm track with little puddles down the farm track"
+  ],
+  [
+   4.39,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   4.47,
+   "action",
+   "rosie walks"
+  ],
+  [
+   4.67,
+   "action",
+   "clover walks"
+  ],
+  [
+   6.29,
+   "word",
+   "THE FARM TRACK"
+  ],
+  [
+   7.12,
+   "action",
+   "Rosie puts her nose down"
+  ],
+  [
+   8.58,
+   "action",
+   "milo flies"
+  ],
+  [
+   11.25,
+   "new shot",
+   "the farm track with little puddles the track is too hard"
+  ],
+  [
+   12.12,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   14.43,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   16.45,
+   "action",
+   "rosie looks wow"
+  ],
+  [
+   16.45,
+   "word",
+   "TOO HARD!"
+  ],
+  [
+   19.38,
+   "new shot",
+   "the farm track with little puddles Clover: tap, tap"
+  ],
+  [
+   19.39,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   21.04,
+   "action",
+   "clover hops"
+  ],
+  [
+   21.04,
+   "action",
+   "clover hops"
+  ],
+  [
+   21.04,
+   "word",
+   "TAP, TAP!"
+  ],
+  [
+   22.96,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   24.38,
+   "new shot",
+   "the farm track with little puddles Rosie: softer behind the barn"
+  ],
+  [
+   24.39,
+   "action",
+   "rosie looks wow"
+  ],
+  [
+   26.98,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   26.98,
+   "word",
+   "SOFT SOIL!"
+  ],
+  [
+   27.85,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   28.96,
+   "action",
+   "rosie hops"
+  ],
+  [
+   30.0,
+   "new place",
+   "the quiet corner behind the barn the soft soil behind the barn"
+  ],
+  [
+   30.02,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   30.1,
+   "action",
+   "rosie walks"
+  ],
+  [
+   30.2,
+   "action",
+   "clover walks"
+  ],
+  [
+   32.54,
+   "word",
+   "SOFT AND DARK"
+  ],
+  [
+   35.39,
+   "action",
+   "Rosie puts her nose down"
+  ],
+  [
+   37.41,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   38.12,
+   "new shot",
+   "the quiet corner behind the barn fact: digging with the snout is rooting"
+  ],
+  [
+   38.17,
+   "picture",
+   "pl"
+  ],
+  [
+   38.23,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   38.23,
+   "action",
+   "the heap of soil grows"
+  ],
+  [
+   38.41,
+   "action",
+   "soil flies up"
+  ],
+  [
+   38.41,
+   "action",
+   "soil flies up"
+  ],
+  [
+   42.83,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   44.88,
+   "action",
+   "rosie looks wow"
+  ],
+  [
+   45.22,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   45.22,
+   "action",
+   "soil flies up"
+  ],
+  [
+   45.22,
+   "word",
+   "ROOTING!"
+  ],
+  [
+   46.25,
+   "new shot",
+   "the quiet corner behind the barn Milo: look at the soil fly"
+  ],
+  [
+   46.27,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   46.32,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   47.55,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   50.38,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   51.81,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.44,
+   "new place",
+   "the picture board (blue) fact: the flat, round disc"
+  ],
+  [
+   55.4,
+   "action",
+   "the disc bends"
+  ],
+  [
+   55.97,
+   "word",
+   "FLAT AND ROUND"
+  ],
+  [
+   57.82,
+   "word",
+   "STRONG AND BENDY"
+  ],
+  [
+   58.89,
+   "action",
+   "the disc bends"
+  ],
+  [
+   61.56,
+   "new shot",
+   "the picture board (blue) fact: the snout feels things"
+  ],
+  [
+   63.78,
+   "action",
+   "the disc bends"
+  ],
+  [
+   63.78,
+   "word",
+   "GOOD AT FEELING"
+  ],
+  [
+   67.83,
+   "action",
+   "the nostrils sniff"
+  ],
+  [
+   68.75,
+   "new place",
+   "the quiet corner behind the barn Clover: soil on my nose"
+  ],
+  [
+   68.77,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   69.0,
+   "action",
+   "clover hops"
+  ],
+  [
+   70.46,
+   "word",
+   "OOPS!"
+  ],
+  [
+   71.84,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   72.81,
+   "new shot",
+   "the quiet corner behind the barn a worm pops up"
+  ],
+  [
+   74.5,
+   "action",
+   "the worm wiggles"
+  ],
+  [
+   74.5,
+   "picture",
+   "wm"
+  ],
+  [
+   75.67,
+   "action",
+   "rosie looks wow"
+  ],
+  [
+   75.67,
+   "word",
+   "A WORM!"
+  ],
+  [
+   78.12,
+   "new shot",
+   "the quiet corner behind the barn Rosie: hello, little worm"
+  ],
+  [
+   78.14,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   78.23,
+   "word",
+   "HELLO, WORM!"
+  ],
+  [
+   80.42,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   81.48,
+   "action",
+   "rosie hops"
+  ],
+  [
+   83.75,
+   "new shot",
+   "the quiet corner behind the barn Rosie: under the apple tree"
+  ],
+  [
+   83.77,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   83.77,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   83.85,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   85.82,
+   "action",
+   "the smell drifts"
+  ],
+  [
+   85.82,
+   "picture",
+   "wf"
+  ],
+  [
+   87.3,
+   "word",
+   "THE APPLE TREE!"
+  ],
+  [
+   88.4,
+   "action",
+   "clover hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "nook",
+   "say": "How does a pig dig in the soil? Watch this pink snout!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.608041666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.19
+    ],
+    [
+     "does",
+     0.19,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.39
+    ],
+    [
+     "pig",
+     0.39,
+     0.69
+    ],
+    [
+     "dig",
+     0.69,
+     0.99
+    ],
+    [
+     "in",
+     0.99,
+     1.08
+    ],
+    [
+     "the",
+     1.08,
+     1.16
+    ],
+    [
+     "soil?",
+     1.16,
+     1.73
+    ],
+    [
+     "Watch",
+     2.07,
+     2.45
+    ],
+    [
+     "this",
+     2.45,
+     2.66
+    ],
+    [
+     "pink",
+     2.66,
+     2.99
+    ],
+    [
+     "snout!",
+     2.99,
+     3.608
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how does a pig dig?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "puddletrack",
+   "say": "So Rosie trots down the farm track, nose first, and Clover hops along right behind her.",
+   "t0": 4.375,
+   "t1": 11.25,
+   "v0": 4.568041666666667,
+   "dur": 6.433125,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.22
+    ],
+    [
+     "Rosie",
+     0.22,
+     0.67
+    ],
+    [
+     "trots",
+     0.67,
+     1.1
+    ],
+    [
+     "down",
+     1.1,
+     1.27
+    ],
+    [
+     "the",
+     1.27,
+     1.34
+    ],
+    [
+     "farm",
+     1.34,
+     1.72
+    ],
+    [
+     "track,",
+     1.72,
+     2.27
+    ],
+    [
+     "nose",
+     2.55,
+     3.02
+    ],
+    [
+     "first,",
+     3.02,
+     3.58
+    ],
+    [
+     "and",
+     3.88,
+     4.01
+    ],
+    [
+     "Clover",
+     4.01,
+     4.45
+    ],
+    [
+     "hops",
+     4.45,
+     4.95
+    ],
+    [
+     "along",
+     4.95,
+     5.45
+    ],
+    [
+     "right",
+     5.45,
+     5.71
+    ],
+    [
+     "behind",
+     5.71,
+     6.19
+    ],
+    [
+     "her.",
+     6.19,
+     6.43
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "down the farm track",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "puddletrack",
+   "say": "Rosie pushes her snout into the track. Push! But the ground here is hard and dry, and packed tight.",
+   "t0": 11.25,
+   "t1": 19.375,
+   "v0": 11.541166666666665,
+   "dur": 7.510166666666667,
+   "words": [
+    [
+     "Rosie",
+     0.01,
+     0.58
+    ],
+    [
+     "pushes",
+     0.58,
+     1.02
+    ],
+    [
+     "her",
+     1.02,
+     1.12
+    ],
+    [
+     "snout",
+     1.12,
+     1.56
+    ],
+    [
+     "into",
+     1.56,
+     1.73
+    ],
+    [
+     "the",
+     1.73,
+     1.81
+    ],
+    [
+     "track.",
+     1.81,
+     2.38
+    ],
+    [
+     "Push!",
+     2.89,
+     3.48
+    ],
+    [
+     "But",
+     3.91,
+     4.04
+    ],
+    [
+     "the",
+     4.04,
+     4.11
+    ],
+    [
+     "ground",
+     4.11,
+     4.52
+    ],
+    [
+     "here",
+     4.52,
+     4.77
+    ],
+    [
+     "is",
+     4.77,
+     4.91
+    ],
+    [
+     "hard",
+     4.91,
+     5.5
+    ],
+    [
+     "and",
+     5.5,
+     5.64
+    ],
+    [
+     "dry,",
+     5.64,
+     6.15
+    ],
+    [
+     "and",
+     6.15,
+     6.55
+    ],
+    [
+     "packed",
+     6.55,
+     6.98
+    ],
+    [
+     "tight.",
+     6.98,
+     7.51
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the track is too hard",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "puddletrack",
+   "say": "Can I help, Rosie? Tap, tap go my hooves! Oh. Nothing happens.",
+   "t0": 19.375,
+   "t1": 24.375,
+   "v0": 19.591333333333335,
+   "dur": 4.390333333333333,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.18
+    ],
+    [
+     "I",
+     0.18,
+     0.24
+    ],
+    [
+     "help,",
+     0.24,
+     0.57
+    ],
+    [
+     "Rosie?",
+     0.57,
+     1.07
+    ],
+    [
+     "Tap,",
+     1.45,
+     1.78
+    ],
+    [
+     "tap",
+     1.78,
+     2.08
+    ],
+    [
+     "go",
+     2.08,
+     2.2
+    ],
+    [
+     "my",
+     2.2,
+     2.37
+    ],
+    [
+     "hooves!",
+     2.37,
+     2.91
+    ],
+    [
+     "Oh.",
+     3.15,
+     3.37
+    ],
+    [
+     "Nothing",
+     3.37,
+     3.74
+    ],
+    [
+     "happens.",
+     3.74,
+     4.39
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Clover: tap, tap",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "puddletrack",
+   "say": "Oof! It's too hard to dig here. The soil is softer behind the barn. This way, friends!",
+   "t0": 24.375,
+   "t1": 30.0,
+   "v0": 24.521666666666672,
+   "dur": 5.271625,
+   "words": [
+    [
+     "Oof!",
+     0.08,
+     0.3
+    ],
+    [
+     "It's",
+     0.3,
+     0.53
+    ],
+    [
+     "too",
+     0.53,
+     0.72
+    ],
+    [
+     "hard",
+     0.72,
+     0.96
+    ],
+    [
+     "to",
+     0.96,
+     1.05
+    ],
+    [
+     "dig",
+     1.05,
+     1.25
+    ],
+    [
+     "here.",
+     1.25,
+     1.59
+    ],
+    [
+     "The",
+     1.86,
+     1.93
+    ],
+    [
+     "soil",
+     1.93,
+     2.35
+    ],
+    [
+     "is",
+     2.35,
+     2.46
+    ],
+    [
+     "softer",
+     2.46,
+     2.93
+    ],
+    [
+     "behind",
+     2.93,
+     3.26
+    ],
+    [
+     "the",
+     3.26,
+     3.33
+    ],
+    [
+     "barn.",
+     3.33,
+     3.81
+    ],
+    [
+     "This",
+     4.21,
+     4.44
+    ],
+    [
+     "way,",
+     4.44,
+     4.64
+    ],
+    [
+     "friends!",
+     4.64,
+     5.27
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Rosie: softer behind the barn",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nook",
+   "say": "Behind the red barn, the soil is soft and dark. Rosie puts her snout right down, and starts to dig!",
+   "t0": 30.0,
+   "t1": 38.125,
+   "v0": 30.333291666666675,
+   "dur": 7.537458333333333,
+   "words": [
+    [
+     "Behind",
+     0.0,
+     0.43
+    ],
+    [
+     "the",
+     0.43,
+     0.51
+    ],
+    [
+     "red",
+     0.51,
+     0.77
+    ],
+    [
+     "barn,",
+     0.77,
+     1.32
+    ],
+    [
+     "the",
+     1.52,
+     1.6
+    ],
+    [
+     "soil",
+     1.6,
+     2.09
+    ],
+    [
+     "is",
+     2.09,
+     2.21
+    ],
+    [
+     "soft",
+     2.21,
+     2.86
+    ],
+    [
+     "and",
+     2.86,
+     3.07
+    ],
+    [
+     "dark.",
+     3.07,
+     3.59
+    ],
+    [
+     "Rosie",
+     4.19,
+     4.7
+    ],
+    [
+     "puts",
+     4.7,
+     4.94
+    ],
+    [
+     "her",
+     4.94,
+     5.06
+    ],
+    [
+     "snout",
+     5.06,
+     5.55
+    ],
+    [
+     "right",
+     5.55,
+     5.9
+    ],
+    [
+     "down,",
+     5.9,
+     6.37
+    ],
+    [
+     "and",
+     6.37,
+     6.56
+    ],
+    [
+     "starts",
+     6.56,
+     6.96
+    ],
+    [
+     "to",
+     6.96,
+     7.08
+    ],
+    [
+     "dig!",
+     7.08,
+     7.537
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the soft soil behind the barn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nook",
+   "say": "Push, scoop, push! She digs in the soil with her snout, looking for food. This digging is called rooting.",
+   "t0": 38.125,
+   "t1": 46.25,
+   "v0": 38.41075000000001,
+   "dur": 7.3617083333333335,
+   "words": [
+    [
+     "Push,",
+     0.0,
+     0.43
+    ],
+    [
+     "scoop,",
+     0.43,
+     0.93
+    ],
+    [
+     "push!",
+     0.93,
+     1.51
+    ],
+    [
+     "She",
+     1.88,
+     2.07
+    ],
+    [
+     "digs",
+     2.07,
+     2.5
+    ],
+    [
+     "in",
+     2.5,
+     2.6
+    ],
+    [
+     "the",
+     2.6,
+     2.67
+    ],
+    [
+     "soil",
+     2.67,
+     3.12
+    ],
+    [
+     "with",
+     3.12,
+     3.25
+    ],
+    [
+     "her",
+     3.25,
+     3.35
+    ],
+    [
+     "snout,",
+     3.35,
+     3.87
+    ],
+    [
+     "looking",
+     3.87,
+     4.25
+    ],
+    [
+     "for",
+     4.25,
+     4.42
+    ],
+    [
+     "food.",
+     4.42,
+     4.98
+    ],
+    [
+     "This",
+     5.49,
+     5.8
+    ],
+    [
+     "digging",
+     5.8,
+     6.31
+    ],
+    [
+     "is",
+     6.31,
+     6.47
+    ],
+    [
+     "called",
+     6.47,
+     6.81
+    ],
+    [
+     "rooting.",
+     6.81,
+     7.36
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: digging with the snout is rooting",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nook",
+   "say": "Look at all that soil fly, Clover! Rosie's snout pushes it out of the way, scoop after scoop.",
+   "t0": 46.25,
+   "t1": 53.4375,
+   "v0": 46.31245833333334,
+   "dur": 6.778875,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.26
+    ],
+    [
+     "at",
+     0.26,
+     0.43
+    ],
+    [
+     "all",
+     0.43,
+     0.65
+    ],
+    [
+     "that",
+     0.65,
+     0.84
+    ],
+    [
+     "soil",
+     0.84,
+     1.24
+    ],
+    [
+     "fly,",
+     1.24,
+     1.81
+    ],
+    [
+     "Clover!",
+     1.81,
+     2.54
+    ],
+    [
+     "Rosie's",
+     3.2,
+     3.67
+    ],
+    [
+     "snout",
+     3.67,
+     4.07
+    ],
+    [
+     "pushes",
+     4.07,
+     4.56
+    ],
+    [
+     "it",
+     4.56,
+     4.66
+    ],
+    [
+     "out",
+     4.66,
+     4.81
+    ],
+    [
+     "of",
+     4.81,
+     4.9
+    ],
+    [
+     "the",
+     4.9,
+     4.98
+    ],
+    [
+     "way,",
+     4.98,
+     5.5
+    ],
+    [
+     "scoop",
+     5.5,
+     5.9
+    ],
+    [
+     "after",
+     5.9,
+     6.28
+    ],
+    [
+     "scoop.",
+     6.28,
+     6.779
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: look at the soil fly",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "At the end of a pig's snout is a flat, round disc. It is strong, and it bends, just right for digging.",
+   "t0": 53.4375,
+   "t1": 61.5625,
+   "v0": 53.63133333333334,
+   "dur": 7.47975,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.12
+    ],
+    [
+     "the",
+     0.12,
+     0.24
+    ],
+    [
+     "end",
+     0.24,
+     0.49
+    ],
+    [
+     "of",
+     0.49,
+     0.56
+    ],
+    [
+     "a",
+     0.56,
+     0.62
+    ],
+    [
+     "pig's",
+     0.62,
+     1.02
+    ],
+    [
+     "snout",
+     1.02,
+     1.55
+    ],
+    [
+     "is",
+     1.55,
+     1.73
+    ],
+    [
+     "a",
+     1.73,
+     1.77
+    ],
+    [
+     "flat,",
+     1.77,
+     2.34
+    ],
+    [
+     "round",
+     2.34,
+     2.87
+    ],
+    [
+     "disc.",
+     2.87,
+     3.4
+    ],
+    [
+     "It",
+     3.97,
+     4.09
+    ],
+    [
+     "is",
+     4.09,
+     4.19
+    ],
+    [
+     "strong,",
+     4.19,
+     4.99
+    ],
+    [
+     "and",
+     4.99,
+     5.16
+    ],
+    [
+     "it",
+     5.16,
+     5.26
+    ],
+    [
+     "bends,",
+     5.26,
+     5.91
+    ],
+    [
+     "just",
+     6.16,
+     6.49
+    ],
+    [
+     "right",
+     6.49,
+     6.81
+    ],
+    [
+     "for",
+     6.81,
+     6.96
+    ],
+    [
+     "digging.",
+     6.96,
+     7.48
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the flat, round disc",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "And a pig's snout is very good at feeling things, too. So Rosie can feel her way through the soil.",
+   "t0": 61.5625,
+   "t1": 68.75,
+   "v0": 61.65108333333334,
+   "dur": 6.759375,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.14
+    ],
+    [
+     "a",
+     0.14,
+     0.19
+    ],
+    [
+     "pig's",
+     0.19,
+     0.68
+    ],
+    [
+     "snout",
+     0.68,
+     1.25
+    ],
+    [
+     "is",
+     1.25,
+     1.46
+    ],
+    [
+     "very",
+     1.46,
+     1.76
+    ],
+    [
+     "good",
+     1.76,
+     2.04
+    ],
+    [
+     "at",
+     2.04,
+     2.13
+    ],
+    [
+     "feeling",
+     2.13,
+     2.56
+    ],
+    [
+     "things,",
+     2.56,
+     3.03
+    ],
+    [
+     "too.",
+     3.03,
+     3.49
+    ],
+    [
+     "So",
+     4.04,
+     4.26
+    ],
+    [
+     "Rosie",
+     4.26,
+     4.86
+    ],
+    [
+     "can",
+     4.86,
+     5.04
+    ],
+    [
+     "feel",
+     5.04,
+     5.38
+    ],
+    [
+     "her",
+     5.38,
+     5.52
+    ],
+    [
+     "way",
+     5.52,
+     5.86
+    ],
+    [
+     "through",
+     5.86,
+     6.1
+    ],
+    [
+     "the",
+     6.1,
+     6.18
+    ],
+    [
+     "soil.",
+     6.18,
+     6.759
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the snout feels things",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nook",
+   "say": "Hee hee! A little bit of soil landed right on my nose!",
+   "t0": 68.75,
+   "t1": 72.8125,
+   "v0": 68.95045833333334,
+   "dur": 3.4658333333333333,
+   "words": [
+    [
+     "Hee",
+     0.05,
+     0.21
+    ],
+    [
+     "hee!",
+     0.21,
+     0.65
+    ],
+    [
+     "A",
+     1.08,
+     1.13
+    ],
+    [
+     "little",
+     1.13,
+     1.32
+    ],
+    [
+     "bit",
+     1.32,
+     1.45
+    ],
+    [
+     "of",
+     1.45,
+     1.51
+    ],
+    [
+     "soil",
+     1.51,
+     1.93
+    ],
+    [
+     "landed",
+     1.93,
+     2.34
+    ],
+    [
+     "right",
+     2.34,
+     2.67
+    ],
+    [
+     "on",
+     2.67,
+     2.74
+    ],
+    [
+     "my",
+     2.74,
+     2.89
+    ],
+    [
+     "nose!",
+     2.89,
+     3.466
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Clover: soil on my nose",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nook",
+   "say": "Wiggle, wiggle! Up pops a little pink worm, right out of the soft soil.",
+   "t0": 72.8125,
+   "t1": 78.125,
+   "v0": 72.95629166666669,
+   "dur": 4.72,
+   "words": [
+    [
+     "Wiggle,",
+     0.04,
+     0.51
+    ],
+    [
+     "wiggle!",
+     0.51,
+     1.0
+    ],
+    [
+     "Up",
+     1.54,
+     1.66
+    ],
+    [
+     "pops",
+     1.66,
+     2.05
+    ],
+    [
+     "a",
+     2.05,
+     2.09
+    ],
+    [
+     "little",
+     2.09,
+     2.29
+    ],
+    [
+     "pink",
+     2.29,
+     2.71
+    ],
+    [
+     "worm,",
+     2.71,
+     3.27
+    ],
+    [
+     "right",
+     3.27,
+     3.58
+    ],
+    [
+     "out",
+     3.58,
+     3.69
+    ],
+    [
+     "of",
+     3.69,
+     3.75
+    ],
+    [
+     "the",
+     3.75,
+     3.82
+    ],
+    [
+     "soft",
+     3.82,
+     4.19
+    ],
+    [
+     "soil.",
+     4.19,
+     4.72
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a worm pops up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nook",
+   "say": "Hello, little worm! You're not the yummy thing I smelled. Back you go, nice and cosy.",
+   "t0": 78.125,
+   "t1": 83.75,
+   "v0": 78.21629166666669,
+   "dur": 5.091166666666667,
+   "words": [
+    [
+     "Hello,",
+     0.01,
+     0.38
+    ],
+    [
+     "little",
+     0.38,
+     0.68
+    ],
+    [
+     "worm!",
+     0.68,
+     1.06
+    ],
+    [
+     "You're",
+     1.23,
+     1.34
+    ],
+    [
+     "not",
+     1.34,
+     1.51
+    ],
+    [
+     "the",
+     1.51,
+     1.58
+    ],
+    [
+     "yummy",
+     1.58,
+     1.85
+    ],
+    [
+     "thing",
+     1.85,
+     2.1
+    ],
+    [
+     "I",
+     2.1,
+     2.2
+    ],
+    [
+     "smelled.",
+     2.2,
+     2.78
+    ],
+    [
+     "Back",
+     3.26,
+     3.54
+    ],
+    [
+     "you",
+     3.54,
+     3.64
+    ],
+    [
+     "go,",
+     3.64,
+     4.0
+    ],
+    [
+     "nice",
+     4.0,
+     4.44
+    ],
+    [
+     "and",
+     4.44,
+     4.57
+    ],
+    [
+     "cosy.",
+     4.57,
+     5.09
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Rosie: hello, little worm",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nook",
+   "say": "Sniff, sniff. The smell is much stronger over there, under the big apple tree. Come on!",
+   "t0": 83.75,
+   "t1": 89.47225000000003,
+   "v0": 83.84745833333336,
+   "dur": 5.204791666666667,
+   "words": [
+    [
+     "Sniff,",
+     0.01,
+     0.36
+    ],
+    [
+     "sniff.",
+     0.36,
+     0.81
+    ],
+    [
+     "The",
+     1.12,
+     1.2
+    ],
+    [
+     "smell",
+     1.2,
+     1.57
+    ],
+    [
+     "is",
+     1.57,
+     1.73
+    ],
+    [
+     "much",
+     1.73,
+     1.97
+    ],
+    [
+     "stronger",
+     1.97,
+     2.47
+    ],
+    [
+     "over",
+     2.47,
+     2.66
+    ],
+    [
+     "there,",
+     2.66,
+     2.97
+    ],
+    [
+     "under",
+     2.97,
+     3.16
+    ],
+    [
+     "the",
+     3.16,
+     3.25
+    ],
+    [
+     "big",
+     3.25,
+     3.45
+    ],
+    [
+     "apple",
+     3.45,
+     3.8
+    ],
+    [
+     "tree.",
+     3.8,
+     4.21
+    ],
+    [
+     "Come",
+     4.55,
+     4.79
+    ],
+    [
+     "on!",
+     4.79,
+     5.2
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Rosie: under the apple tree",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,2004 @@
+{
+ "id": "zc_ep50_short3",
+ "total": 90.5500416666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.6,
+  "shots": 14,
+  "visual_changes": 85,
+  "mean_gap": 1.07,
+  "longest_gap": 4.51,
+  "longest_gap_at": 64.9,
+  "over_6s": [],
+  "places": [
+   "meadow"
+  ],
+  "picture_boards": [],
+  "questions": 1,
+  "longest_without_question": 90.6,
+  "first_words_at": 0.42,
+  "shot_mean": 6.47,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "233/233",
+  "sync": {
+   "pauses_checked": 24,
+   "onset_err_mean_ms": 23.3,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the green meadow hook: what is under the leaves?"
+  ],
+  [
+   0.02,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   0.1,
+   "action",
+   "Rosie puts her nose down"
+  ],
+  [
+   0.4,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   2.87,
+   "word",
+   "?"
+  ],
+  [
+   5.62,
+   "new shot",
+   "the green meadow leaves under the apple tree"
+  ],
+  [
+   5.64,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   5.72,
+   "action",
+   "rosie walks"
+  ],
+  [
+   6.03,
+   "action",
+   "clover walks"
+  ],
+  [
+   9.97,
+   "word",
+   "CRUNCHY LEAVES"
+  ],
+  [
+   11.78,
+   "action",
+   "Rosie puts her nose down"
+  ],
+  [
+   12.81,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   13.44,
+   "new shot",
+   "the green meadow Clover: the leaves are in the way"
+  ],
+  [
+   13.46,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   16.2,
+   "action",
+   "clover hops"
+  ],
+  [
+   16.9,
+   "word",
+   "IN THE WAY!"
+  ],
+  [
+   18.28,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   19.38,
+   "new shot",
+   "the green meadow Rosie: my nose smells through the leaves"
+  ],
+  [
+   19.39,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   20.52,
+   "action",
+   "the smell drifts"
+  ],
+  [
+   20.52,
+   "picture",
+   "wf"
+  ],
+  [
+   21.83,
+   "word",
+   "RIGHT THROUGH!"
+  ],
+  [
+   23.22,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   25.31,
+   "new shot",
+   "the green meadow the leaves are pushed aside"
+  ],
+  [
+   25.33,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   25.41,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   26.99,
+   "action",
+   "the leaves are pushed aside"
+  ],
+  [
+   28.33,
+   "word",
+   "SWISH!"
+  ],
+  [
+   30.4,
+   "action",
+   "the heap of soil grows"
+  ],
+  [
+   30.4,
+   "picture",
+   "pl"
+  ],
+  [
+   31.76,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   31.76,
+   "action",
+   "soil flies up"
+  ],
+  [
+   33.44,
+   "new shot",
+   "the green meadow out comes a root"
+  ],
+  [
+   33.52,
+   "action",
+   "soil flies up"
+  ],
+  [
+   33.54,
+   "action",
+   "Rosie pushes with her snout"
+  ],
+  [
+   34.75,
+   "action",
+   "soil flies up"
+  ],
+  [
+   36.34,
+   "picture",
+   "rt"
+  ],
+  [
+   38.45,
+   "action",
+   "rosie looks wow"
+  ],
+  [
+   38.45,
+   "word",
+   "A ROOT!"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the green meadow Clover: how did you know?"
+  ],
+  [
+   39.4,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   39.5,
+   "action",
+   "clover hops"
+  ],
+  [
+   39.5,
+   "word",
+   "WOW!"
+  ],
+  [
+   43.16,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   44.38,
+   "new shot",
+   "the green meadow Rosie: what my nose smelled"
+  ],
+  [
+   44.4,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   44.52,
+   "action",
+   "rosie hops"
+  ],
+  [
+   45.37,
+   "word",
+   "SWEET AND CRUNCHY"
+  ],
+  [
+   47.85,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   50.62,
+   "new shot",
+   "the green meadow fact: pigs eat roots and vegetables"
+  ],
+  [
+   50.65,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   50.73,
+   "action",
+   "Rosie munches"
+  ],
+  [
+   50.73,
+   "action",
+   "crunch"
+  ],
+  [
+   53.17,
+   "word",
+   "ROOTS AND VEGETABLES"
+  ],
+  [
+   56.31,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   58.12,
+   "new shot",
+   "the green meadow Clover: a nose and a shovel"
+  ],
+  [
+   58.15,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   61.9,
+   "action",
+   "clover hops"
+  ],
+  [
+   61.9,
+   "word",
+   "A NOSE AND A SHOVEL!"
+  ],
+  [
+   63.45,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   64.06,
+   "new shot",
+   "the green meadow Milo: what a clever snout"
+  ],
+  [
+   64.08,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   64.93,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   69.44,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.44,
+   "word",
+   "CLEVER SNOUT!"
+  ],
+  [
+   71.25,
+   "new shot",
+   "the green meadow Rosie: thank you, Clover"
+  ],
+  [
+   71.27,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   71.59,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   73.66,
+   "action",
+   "rosie hops"
+  ],
+  [
+   76.19,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   76.88,
+   "new shot",
+   "the green meadow Clover: you sniff, I hop"
+  ],
+  [
+   76.89,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   79.18,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   80.63,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   81.08,
+   "action",
+   "clover hops"
+  ],
+  [
+   81.08,
+   "word",
+   "HOP, HOP!"
+  ],
+  [
+   82.19,
+   "new shot",
+   "the green meadow callback: sniff, snuffle, snort"
+  ],
+  [
+   82.21,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   82.21,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   84.34,
+   "action",
+   "Rosie puts her nose down"
+  ],
+  [
+   85.04,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   86.89,
+   "action",
+   "clover hops"
+  ],
+  [
+   86.89,
+   "word",
+   "SNORT!"
+  ],
+  [
+   88.46,
+   "action",
+   "the smell drifts"
+  ],
+  [
+   88.46,
+   "picture",
+   "wf"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "meadow",
+   "say": "What is this pig looking for, under all these leaves? Let's watch her nose!",
+   "t0": 0.0,
+   "t1": 5.625,
+   "v0": 0.42,
+   "dur": 4.753708333333333,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.38
+    ],
+    [
+     "this",
+     0.38,
+     0.61
+    ],
+    [
+     "pig",
+     0.61,
+     1.02
+    ],
+    [
+     "looking",
+     1.02,
+     1.39
+    ],
+    [
+     "for,",
+     1.39,
+     1.76
+    ],
+    [
+     "under",
+     1.76,
+     2.02
+    ],
+    [
+     "all",
+     2.02,
+     2.18
+    ],
+    [
+     "these",
+     2.18,
+     2.45
+    ],
+    [
+     "leaves?",
+     2.45,
+     3.02
+    ],
+    [
+     "Let's",
+     3.44,
+     3.71
+    ],
+    [
+     "watch",
+     3.71,
+     4.04
+    ],
+    [
+     "her",
+     4.04,
+     4.14
+    ],
+    [
+     "nose!",
+     4.14,
+     4.75
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: what is under the leaves?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Under the apple tree, the grass is covered with crunchy, fallen leaves. And the yummy smell is right there!",
+   "t0": 5.625,
+   "t1": 13.4375,
+   "v0": 5.713708333333333,
+   "dur": 7.51575,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.26
+    ],
+    [
+     "the",
+     0.26,
+     0.4
+    ],
+    [
+     "apple",
+     0.4,
+     0.85
+    ],
+    [
+     "tree,",
+     0.85,
+     1.37
+    ],
+    [
+     "the",
+     1.61,
+     1.7
+    ],
+    [
+     "grass",
+     1.7,
+     2.15
+    ],
+    [
+     "is",
+     2.15,
+     2.29
+    ],
+    [
+     "covered",
+     2.29,
+     2.78
+    ],
+    [
+     "with",
+     2.78,
+     2.96
+    ],
+    [
+     "crunchy,",
+     2.96,
+     3.66
+    ],
+    [
+     "fallen",
+     3.66,
+     4.26
+    ],
+    [
+     "leaves.",
+     4.26,
+     4.88
+    ],
+    [
+     "And",
+     5.43,
+     5.54
+    ],
+    [
+     "the",
+     5.54,
+     5.61
+    ],
+    [
+     "yummy",
+     5.61,
+     6.07
+    ],
+    [
+     "smell",
+     6.07,
+     6.57
+    ],
+    [
+     "is",
+     6.57,
+     6.76
+    ],
+    [
+     "right",
+     6.76,
+     7.1
+    ],
+    [
+     "there!",
+     7.1,
+     7.516
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "leaves under the apple tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Oh no, Rosie! All those crunchy leaves are in the way. How will you ever find it now?",
+   "t0": 13.4375,
+   "t1": 19.375,
+   "v0": 13.769458333333333,
+   "dur": 5.356708333333334,
+   "words": [
+    [
+     "Oh",
+     0.01,
+     0.18
+    ],
+    [
+     "no,",
+     0.18,
+     0.59
+    ],
+    [
+     "Rosie!",
+     0.59,
+     1.19
+    ],
+    [
+     "All",
+     1.57,
+     1.74
+    ],
+    [
+     "those",
+     1.74,
+     2.0
+    ],
+    [
+     "crunchy",
+     2.0,
+     2.43
+    ],
+    [
+     "leaves",
+     2.43,
+     2.85
+    ],
+    [
+     "are",
+     2.85,
+     2.96
+    ],
+    [
+     "in",
+     2.96,
+     3.05
+    ],
+    [
+     "the",
+     3.05,
+     3.13
+    ],
+    [
+     "way.",
+     3.13,
+     3.54
+    ],
+    [
+     "How",
+     3.94,
+     4.06
+    ],
+    [
+     "will",
+     4.06,
+     4.17
+    ],
+    [
+     "you",
+     4.17,
+     4.29
+    ],
+    [
+     "ever",
+     4.29,
+     4.51
+    ],
+    [
+     "find",
+     4.51,
+     4.86
+    ],
+    [
+     "it",
+     4.86,
+     4.94
+    ],
+    [
+     "now?",
+     4.94,
+     5.357
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Clover: the leaves are in the way",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "That's easy! My nose can smell it, right through the leaves. Sniff, sniff! It's down here.",
+   "t0": 19.375,
+   "t1": 25.3125,
+   "v0": 19.66616666666667,
+   "dur": 5.254166666666666,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.21
+    ],
+    [
+     "easy!",
+     0.21,
+     0.71
+    ],
+    [
+     "My",
+     0.71,
+     0.85
+    ],
+    [
+     "nose",
+     0.85,
+     1.16
+    ],
+    [
+     "can",
+     1.16,
+     1.31
+    ],
+    [
+     "smell",
+     1.31,
+     1.67
+    ],
+    [
+     "it,",
+     1.67,
+     1.83
+    ],
+    [
+     "right",
+     1.83,
+     2.16
+    ],
+    [
+     "through",
+     2.16,
+     2.3
+    ],
+    [
+     "the",
+     2.3,
+     2.39
+    ],
+    [
+     "leaves.",
+     2.39,
+     2.95
+    ],
+    [
+     "Sniff,",
+     3.55,
+     3.93
+    ],
+    [
+     "sniff!",
+     3.93,
+     4.37
+    ],
+    [
+     "It's",
+     4.37,
+     4.62
+    ],
+    [
+     "down",
+     4.62,
+     4.88
+    ],
+    [
+     "here.",
+     4.88,
+     5.25
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Rosie: my nose smells through the leaves",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Rosie pushes the leaves aside with her snout, swish, swoosh. Then down she goes, and roots in the soil.",
+   "t0": 25.3125,
+   "t1": 33.4375,
+   "v0": 25.460333333333338,
+   "dur": 7.507583333333334,
+   "words": [
+    [
+     "Rosie",
+     0.01,
+     0.55
+    ],
+    [
+     "pushes",
+     0.55,
+     1.01
+    ],
+    [
+     "the",
+     1.01,
+     1.11
+    ],
+    [
+     "leaves",
+     1.11,
+     1.53
+    ],
+    [
+     "aside",
+     1.53,
+     1.97
+    ],
+    [
+     "with",
+     1.97,
+     2.08
+    ],
+    [
+     "her",
+     2.08,
+     2.2
+    ],
+    [
+     "snout,",
+     2.2,
+     2.87
+    ],
+    [
+     "swish,",
+     2.87,
+     3.43
+    ],
+    [
+     "swoosh.",
+     3.43,
+     4.07
+    ],
+    [
+     "Then",
+     4.69,
+     4.94
+    ],
+    [
+     "down",
+     4.94,
+     5.25
+    ],
+    [
+     "she",
+     5.25,
+     5.44
+    ],
+    [
+     "goes,",
+     5.44,
+     6.07
+    ],
+    [
+     "and",
+     6.07,
+     6.3
+    ],
+    [
+     "roots",
+     6.3,
+     6.76
+    ],
+    [
+     "in",
+     6.76,
+     6.86
+    ],
+    [
+     "the",
+     6.86,
+     6.93
+    ],
+    [
+     "soil.",
+     6.93,
+     7.508
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the leaves are pushed aside",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Deeper and deeper she digs, until... out comes a big, round, orange root!",
+   "t0": 33.4375,
+   "t1": 39.375,
+   "v0": 33.507916666666674,
+   "dur": 5.4115,
+   "words": [
+    [
+     "Deeper",
+     0.01,
+     0.51
+    ],
+    [
+     "and",
+     0.51,
+     0.67
+    ],
+    [
+     "deeper",
+     0.67,
+     1.02
+    ],
+    [
+     "she",
+     1.02,
+     1.24
+    ],
+    [
+     "digs,",
+     1.24,
+     1.73
+    ],
+    [
+     "until...",
+     1.73,
+     2.28
+    ],
+    [
+     "out",
+     2.83,
+     3.08
+    ],
+    [
+     "comes",
+     3.08,
+     3.36
+    ],
+    [
+     "a",
+     3.36,
+     3.41
+    ],
+    [
+     "big,",
+     3.41,
+     3.94
+    ],
+    [
+     "round,",
+     3.94,
+     4.4
+    ],
+    [
+     "orange",
+     4.4,
+     4.94
+    ],
+    [
+     "root!",
+     4.94,
+     5.41
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "out comes a root",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Wow! A root, hiding all the way down there? How did you know, Rosie?",
+   "t0": 39.375,
+   "t1": 44.375,
+   "v0": 39.45941666666668,
+   "dur": 4.514625,
+   "words": [
+    [
+     "Wow!",
+     0.04,
+     0.58
+    ],
+    [
+     "A",
+     0.69,
+     0.77
+    ],
+    [
+     "root,",
+     0.77,
+     1.25
+    ],
+    [
+     "hiding",
+     1.41,
+     1.84
+    ],
+    [
+     "all",
+     1.84,
+     2.03
+    ],
+    [
+     "the",
+     2.03,
+     2.1
+    ],
+    [
+     "way",
+     2.1,
+     2.32
+    ],
+    [
+     "down",
+     2.32,
+     2.62
+    ],
+    [
+     "there?",
+     2.62,
+     2.91
+    ],
+    [
+     "How",
+     3.39,
+     3.47
+    ],
+    [
+     "did",
+     3.47,
+     3.62
+    ],
+    [
+     "you",
+     3.62,
+     3.7
+    ],
+    [
+     "know,",
+     3.7,
+     3.95
+    ],
+    [
+     "Rosie?",
+     3.95,
+     4.51
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Clover: how did you know?",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Here it is! A sweet, crunchy root. This is what my nose smelled, all the way from the fence!",
+   "t0": 44.375,
+   "t1": 50.625,
+   "v0": 44.51404166666668,
+   "dur": 5.671833333333334,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.21
+    ],
+    [
+     "it",
+     0.21,
+     0.28
+    ],
+    [
+     "is!",
+     0.28,
+     0.81
+    ],
+    [
+     "A",
+     0.81,
+     0.86
+    ],
+    [
+     "sweet,",
+     0.86,
+     1.32
+    ],
+    [
+     "crunchy",
+     1.32,
+     1.75
+    ],
+    [
+     "root.",
+     1.75,
+     2.09
+    ],
+    [
+     "This",
+     2.67,
+     2.88
+    ],
+    [
+     "is",
+     2.88,
+     3.02
+    ],
+    [
+     "what",
+     3.02,
+     3.19
+    ],
+    [
+     "my",
+     3.19,
+     3.34
+    ],
+    [
+     "nose",
+     3.34,
+     3.64
+    ],
+    [
+     "smelled,",
+     3.64,
+     4.19
+    ],
+    [
+     "all",
+     4.36,
+     4.54
+    ],
+    [
+     "the",
+     4.54,
+     4.62
+    ],
+    [
+     "way",
+     4.62,
+     4.82
+    ],
+    [
+     "from",
+     4.82,
+     5.01
+    ],
+    [
+     "the",
+     5.01,
+     5.09
+    ],
+    [
+     "fence!",
+     5.09,
+     5.67
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Rosie: what my nose smelled",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Crunch, crunch! Pigs like to eat roots and vegetables. And a pig's great nose helps it find them.",
+   "t0": 50.625,
+   "t1": 58.125,
+   "v0": 50.72587500000001,
+   "dur": 7.208458333333334,
+   "words": [
+    [
+     "Crunch,",
+     0.0,
+     0.55
+    ],
+    [
+     "crunch!",
+     0.55,
+     1.11
+    ],
+    [
+     "Pigs",
+     1.4,
+     1.76
+    ],
+    [
+     "like",
+     1.76,
+     1.93
+    ],
+    [
+     "to",
+     1.93,
+     2.12
+    ],
+    [
+     "eat",
+     2.12,
+     2.44
+    ],
+    [
+     "roots",
+     2.44,
+     2.95
+    ],
+    [
+     "and",
+     2.95,
+     3.11
+    ],
+    [
+     "vegetables.",
+     3.11,
+     4.02
+    ],
+    [
+     "And",
+     4.5,
+     4.64
+    ],
+    [
+     "a",
+     4.64,
+     4.68
+    ],
+    [
+     "pig's",
+     4.68,
+     5.19
+    ],
+    [
+     "great",
+     5.19,
+     5.58
+    ],
+    [
+     "nose",
+     5.58,
+     6.01
+    ],
+    [
+     "helps",
+     6.01,
+     6.39
+    ],
+    [
+     "it",
+     6.39,
+     6.51
+    ],
+    [
+     "find",
+     6.51,
+     6.95
+    ],
+    [
+     "them.",
+     6.95,
+     7.18
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: pigs eat roots and vegetables",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Rosie, your snout is a nose for sniffing, and a shovel for digging, all in one!",
+   "t0": 58.125,
+   "t1": 64.0625,
+   "v0": 58.47433333333334,
+   "dur": 5.347,
+   "words": [
+    [
+     "Rosie,",
+     0.01,
+     0.6
+    ],
+    [
+     "your",
+     0.88,
+     1.02
+    ],
+    [
+     "snout",
+     1.02,
+     1.51
+    ],
+    [
+     "is",
+     1.51,
+     1.63
+    ],
+    [
+     "a",
+     1.63,
+     1.66
+    ],
+    [
+     "nose",
+     1.66,
+     2.12
+    ],
+    [
+     "for",
+     2.12,
+     2.23
+    ],
+    [
+     "sniffing,",
+     2.23,
+     2.89
+    ],
+    [
+     "and",
+     3.31,
+     3.4
+    ],
+    [
+     "a",
+     3.4,
+     3.43
+    ],
+    [
+     "shovel",
+     3.43,
+     3.88
+    ],
+    [
+     "for",
+     3.88,
+     4.04
+    ],
+    [
+     "digging,",
+     4.04,
+     4.57
+    ],
+    [
+     "all",
+     4.57,
+     4.85
+    ],
+    [
+     "in",
+     4.85,
+     4.98
+    ],
+    [
+     "one!",
+     4.98,
+     5.347
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Clover: a nose and a shovel",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "And it found breakfast all by itself, under the leaves and the soil! What a clever snout, Rosie.",
+   "t0": 64.0625,
+   "t1": 71.25,
+   "v0": 64.36133333333335,
+   "dur": 6.675416666666667,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.16
+    ],
+    [
+     "it",
+     0.16,
+     0.24
+    ],
+    [
+     "found",
+     0.24,
+     0.57
+    ],
+    [
+     "breakfast",
+     0.57,
+     1.26
+    ],
+    [
+     "all",
+     1.26,
+     1.49
+    ],
+    [
+     "by",
+     1.49,
+     1.74
+    ],
+    [
+     "itself,",
+     1.74,
+     2.45
+    ],
+    [
+     "under",
+     2.66,
+     2.87
+    ],
+    [
+     "the",
+     2.87,
+     2.99
+    ],
+    [
+     "leaves",
+     2.99,
+     3.59
+    ],
+    [
+     "and",
+     3.59,
+     3.71
+    ],
+    [
+     "the",
+     3.71,
+     3.77
+    ],
+    [
+     "soil!",
+     3.77,
+     4.34
+    ],
+    [
+     "What",
+     4.93,
+     5.04
+    ],
+    [
+     "a",
+     5.04,
+     5.08
+    ],
+    [
+     "clever",
+     5.08,
+     5.51
+    ],
+    [
+     "snout,",
+     5.51,
+     6.05
+    ],
+    [
+     "Rosie.",
+     6.05,
+     6.67
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: what a clever snout",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Thank you for following my nose with me, Clover. Will you sniff for lunch with me later?",
+   "t0": 71.25,
+   "t1": 76.875,
+   "v0": 71.57675000000002,
+   "dur": 5.035625,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.34
+    ],
+    [
+     "you",
+     0.34,
+     0.45
+    ],
+    [
+     "for",
+     0.45,
+     0.59
+    ],
+    [
+     "following",
+     0.59,
+     1.12
+    ],
+    [
+     "my",
+     1.12,
+     1.28
+    ],
+    [
+     "nose",
+     1.28,
+     1.65
+    ],
+    [
+     "with",
+     1.65,
+     1.81
+    ],
+    [
+     "me,",
+     1.81,
+     2.08
+    ],
+    [
+     "Clover.",
+     2.08,
+     2.69
+    ],
+    [
+     "Will",
+     3.3,
+     3.4
+    ],
+    [
+     "you",
+     3.4,
+     3.51
+    ],
+    [
+     "sniff",
+     3.51,
+     3.86
+    ],
+    [
+     "for",
+     3.86,
+     4.03
+    ],
+    [
+     "lunch",
+     4.03,
+     4.36
+    ],
+    [
+     "with",
+     4.36,
+     4.49
+    ],
+    [
+     "me",
+     4.49,
+     4.61
+    ],
+    [
+     "later?",
+     4.61,
+     5.036
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Rosie: thank you, Clover",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Yes, please! But you do all the sniffing, Rosie, and I'll do all the hopping!",
+   "t0": 76.875,
+   "t1": 82.1875,
+   "v0": 77.15237500000002,
+   "dur": 4.539541666666667,
+   "words": [
+    [
+     "Yes,",
+     0.01,
+     0.37
+    ],
+    [
+     "please!",
+     0.37,
+     0.92
+    ],
+    [
+     "But",
+     1.39,
+     1.52
+    ],
+    [
+     "you",
+     1.52,
+     1.64
+    ],
+    [
+     "do",
+     1.64,
+     1.79
+    ],
+    [
+     "all",
+     1.79,
+     1.96
+    ],
+    [
+     "the",
+     1.96,
+     2.03
+    ],
+    [
+     "sniffing,",
+     2.03,
+     2.66
+    ],
+    [
+     "Rosie,",
+     2.66,
+     3.33
+    ],
+    [
+     "and",
+     3.33,
+     3.48
+    ],
+    [
+     "I'll",
+     3.48,
+     3.58
+    ],
+    [
+     "do",
+     3.58,
+     3.74
+    ],
+    [
+     "all",
+     3.74,
+     3.86
+    ],
+    [
+     "the",
+     3.86,
+     3.93
+    ],
+    [
+     "hopping!",
+     3.93,
+     4.54
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Clover: you sniff, I hop",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "And just like this morning, Rosie's snout goes sniff, snuffle, snort, looking for the next yummy thing.",
+   "t0": 82.1875,
+   "t1": 90.1500416666667,
+   "v0": 82.23191666666669,
+   "dur": 7.498125,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.18
+    ],
+    [
+     "just",
+     0.18,
+     0.41
+    ],
+    [
+     "like",
+     0.41,
+     0.59
+    ],
+    [
+     "this",
+     0.59,
+     0.79
+    ],
+    [
+     "morning,",
+     0.79,
+     1.33
+    ],
+    [
+     "Rosie's",
+     1.63,
+     2.11
+    ],
+    [
+     "snout",
+     2.11,
+     2.56
+    ],
+    [
+     "goes",
+     2.56,
+     2.81
+    ],
+    [
+     "sniff,",
+     2.81,
+     3.45
+    ],
+    [
+     "snuffle,",
+     3.78,
+     4.43
+    ],
+    [
+     "snort,",
+     4.66,
+     5.31
+    ],
+    [
+     "looking",
+     5.55,
+     5.97
+    ],
+    [
+     "for",
+     5.97,
+     6.13
+    ],
+    [
+     "the",
+     6.13,
+     6.23
+    ],
+    [
+     "next",
+     6.23,
+     6.71
+    ],
+    [
+     "yummy",
+     6.71,
+     7.05
+    ],
+    [
+     "thing.",
+     7.05,
+     7.498
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "callback: sniff, snuffle, snort",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

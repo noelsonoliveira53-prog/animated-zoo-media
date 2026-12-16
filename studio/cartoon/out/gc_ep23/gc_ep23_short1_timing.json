@@ -1,0 +1,1952 @@
+{
+ "id": "gc_ep23_short1",
+ "total": 90.1757916666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.2,
+  "shots": 14,
+  "visual_changes": 69,
+  "mean_gap": 1.31,
+  "longest_gap": 4.12,
+  "longest_gap_at": 73.9,
+  "over_6s": [],
+  "places": [
+   "gbeach",
+   "ghills"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.2,
+  "first_words_at": 0.42,
+  "shot_mean": 6.44,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "238/238",
+  "sync": {
+   "pauses_checked": 23,
+   "onset_err_mean_ms": 24.8,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny beach with the big flat rock hook: salt on the rock?"
+  ],
+  [
+   0.3,
+   "action",
+   "it pulses"
+  ],
+  [
+   1.35,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the sunny beach with the big flat rock the splash"
+  ],
+  [
+   3.77,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   3.84,
+   "action",
+   "a wave splashes the rock"
+  ],
+  [
+   3.84,
+   "action",
+   "pal hops"
+  ],
+  [
+   3.84,
+   "picture",
+   "sp"
+  ],
+  [
+   3.84,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   6.37,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   8.67,
+   "action",
+   "it pulses"
+  ],
+  [
+   10.47,
+   "action",
+   "it pulses"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the sunny beach with the big flat rock the pool dries"
+  ],
+  [
+   12.32,
+   "word",
+   "SUNSHINE"
+  ],
+  [
+   16.09,
+   "action",
+   "the water dries away"
+  ],
+  [
+   17.84,
+   "action",
+   "white salt is left"
+  ],
+  [
+   18.75,
+   "new shot",
+   "the sunny beach with the big flat rock Pal: salt was hiding?"
+  ],
+  [
+   18.77,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   22.04,
+   "action",
+   "pal hops"
+  ],
+  [
+   22.04,
+   "word",
+   "SALT!"
+  ],
+  [
+   24.15,
+   "action",
+   "pal points"
+  ],
+  [
+   25.94,
+   "new shot",
+   "the sunny beach with the big flat rock Gizmo: mixed in"
+  ],
+  [
+   26.17,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   28.37,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   28.37,
+   "word",
+   "MIXED IN!"
+  ],
+  [
+   31.64,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   32.5,
+   "new place",
+   "the picture board (blueprint) board: dissolved"
+  ],
+  [
+   32.82,
+   "action",
+   "it pulses"
+  ],
+  [
+   32.82,
+   "word",
+   "DISSOLVED!"
+  ],
+  [
+   34.14,
+   "action",
+   "it pulses"
+  ],
+  [
+   36.65,
+   "action",
+   "the tiny bits of salt in the water"
+  ],
+  [
+   39.69,
+   "new shot",
+   "the picture board (blueprint) board: table salt"
+  ],
+  [
+   41.36,
+   "action",
+   "it pulses"
+  ],
+  [
+   42.53,
+   "word",
+   "THE SAME!"
+  ],
+  [
+   44.58,
+   "action",
+   "it pulses"
+  ],
+  [
+   45.94,
+   "new place",
+   "the sunny beach with the big flat rock Pal: a giant salt shaker?"
+  ],
+  [
+   45.96,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   49.16,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   49.16,
+   "word",
+   "GIANT?"
+  ],
+  [
+   50.66,
+   "action",
+   "pal hops"
+  ],
+  [
+   51.56,
+   "new shot",
+   "the sunny beach with the big flat rock Gizmo: a clue"
+  ],
+  [
+   51.76,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   54.95,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   54.95,
+   "word",
+   "A CLUE!"
+  ],
+  [
+   56.05,
+   "action",
+   "gizmo points"
+  ],
+  [
+   56.71,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   59.06,
+   "new place",
+   "the hills with a river rivers bring salt"
+  ],
+  [
+   62.21,
+   "action",
+   "arrows down the river to the sea"
+  ],
+  [
+   64.79,
+   "word",
+   "SALT!"
+  ],
+  [
+   65.94,
+   "new place",
+   "the sunny beach with the big flat rock Pal: river water isn't salty"
+  ],
+  [
+   65.96,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   66.2,
+   "action",
+   "pal hops"
+  ],
+  [
+   67.77,
+   "word",
+   "NOT SALTY?"
+  ],
+  [
+   69.06,
+   "new place",
+   "the picture board (blueprint) board: river jar and sea jar"
+  ],
+  [
+   72.08,
+   "action",
+   "a ring around the river jar"
+  ],
+  [
+   72.08,
+   "word",
+   "A TEENY BIT"
+  ],
+  [
+   73.88,
+   "action",
+   "it pulses"
+  ],
+  [
+   78.0,
+   "action",
+   "a ring around the sea jar"
+  ],
+  [
+   78.0,
+   "word",
+   "LOTS!"
+  ],
+  [
+   79.06,
+   "new place",
+   "the sunny beach with the big flat rock Pal: where does the river get it?"
+  ],
+  [
+   79.08,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   79.65,
+   "word",
+   "WHERE?"
+  ],
+  [
+   80.17,
+   "action",
+   "pal points"
+  ],
+  [
+   82.5,
+   "new shot",
+   "the sunny beach with the big flat rock up the river we go"
+  ],
+  [
+   83.4,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   83.4,
+   "action",
+   "pal flies"
+  ],
+  [
+   83.8,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   83.8,
+   "word",
+   "MOUNTAINS!"
+  ],
+  [
+   86.43,
+   "action",
+   "pal hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gbeach",
+   "say": "Why is there white salt on this rock? Watch!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.884541666666667,
+   "words": [
+    [
+     "Why",
+     0.03,
+     0.25
+    ],
+    [
+     "is",
+     0.25,
+     0.46
+    ],
+    [
+     "there",
+     0.46,
+     0.61
+    ],
+    [
+     "white",
+     0.61,
+     0.93
+    ],
+    [
+     "salt",
+     0.93,
+     1.32
+    ],
+    [
+     "on",
+     1.32,
+     1.4
+    ],
+    [
+     "this",
+     1.4,
+     1.55
+    ],
+    [
+     "rock?",
+     1.55,
+     1.93
+    ],
+    [
+     "Watch!",
+     2.28,
+     2.88
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: salt on the rock?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Splash! This morning, a big wave sprayed sea water onto the flat rock, and filled a little pool.",
+   "t0": 3.75,
+   "t1": 11.5625,
+   "v0": 3.8445416666666667,
+   "dur": 7.221625,
+   "words": [
+    [
+     "Splash!",
+     0.0,
+     0.78
+    ],
+    [
+     "This",
+     0.93,
+     1.18
+    ],
+    [
+     "morning,",
+     1.18,
+     1.76
+    ],
+    [
+     "a",
+     2.11,
+     2.18
+    ],
+    [
+     "big",
+     2.18,
+     2.53
+    ],
+    [
+     "wave",
+     2.53,
+     2.98
+    ],
+    [
+     "sprayed",
+     2.98,
+     3.44
+    ],
+    [
+     "sea",
+     3.44,
+     3.71
+    ],
+    [
+     "water",
+     3.71,
+     4.21
+    ],
+    [
+     "onto",
+     4.21,
+     4.4
+    ],
+    [
+     "the",
+     4.4,
+     4.47
+    ],
+    [
+     "flat",
+     4.47,
+     4.83
+    ],
+    [
+     "rock,",
+     4.83,
+     5.39
+    ],
+    [
+     "and",
+     5.77,
+     5.91
+    ],
+    [
+     "filled",
+     5.91,
+     6.34
+    ],
+    [
+     "a",
+     6.34,
+     6.37
+    ],
+    [
+     "little",
+     6.37,
+     6.63
+    ],
+    [
+     "pool.",
+     6.63,
+     7.22
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the splash",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Then the warm sun shone on the pool, all morning long. And little by little, the water went away.",
+   "t0": 11.5625,
+   "t1": 18.75,
+   "v0": 11.606166666666667,
+   "dur": 6.737625,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.17
+    ],
+    [
+     "the",
+     0.17,
+     0.24
+    ],
+    [
+     "warm",
+     0.24,
+     0.71
+    ],
+    [
+     "sun",
+     0.71,
+     1.1
+    ],
+    [
+     "shone",
+     1.1,
+     1.6
+    ],
+    [
+     "on",
+     1.6,
+     1.76
+    ],
+    [
+     "the",
+     1.76,
+     1.83
+    ],
+    [
+     "pool,",
+     1.83,
+     2.4
+    ],
+    [
+     "all",
+     2.65,
+     2.88
+    ],
+    [
+     "morning",
+     2.88,
+     3.26
+    ],
+    [
+     "long.",
+     3.26,
+     3.78
+    ],
+    [
+     "And",
+     4.35,
+     4.48
+    ],
+    [
+     "little",
+     4.48,
+     4.75
+    ],
+    [
+     "by",
+     4.75,
+     5.0
+    ],
+    [
+     "little,",
+     5.0,
+     5.39
+    ],
+    [
+     "the",
+     5.39,
+     5.52
+    ],
+    [
+     "water",
+     5.52,
+     6.03
+    ],
+    [
+     "went",
+     6.03,
+     6.23
+    ],
+    [
+     "away.",
+     6.23,
+     6.738
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the pool dries",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "And now there's only this white stuff left. It's salt! Gizmo, was the salt hiding in the sea water?",
+   "t0": 18.75,
+   "t1": 25.9375,
+   "v0": 18.88379166666667,
+   "dur": 6.631208333333333,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.14
+    ],
+    [
+     "now",
+     0.14,
+     0.46
+    ],
+    [
+     "there's",
+     0.46,
+     0.71
+    ],
+    [
+     "only",
+     0.71,
+     1.04
+    ],
+    [
+     "this",
+     1.04,
+     1.25
+    ],
+    [
+     "white",
+     1.25,
+     1.56
+    ],
+    [
+     "stuff",
+     1.56,
+     1.87
+    ],
+    [
+     "left.",
+     1.87,
+     2.33
+    ],
+    [
+     "It's",
+     2.93,
+     3.16
+    ],
+    [
+     "salt!",
+     3.16,
+     3.62
+    ],
+    [
+     "Gizmo,",
+     4.03,
+     4.66
+    ],
+    [
+     "was",
+     4.66,
+     4.8
+    ],
+    [
+     "the",
+     4.8,
+     4.89
+    ],
+    [
+     "salt",
+     4.89,
+     5.27
+    ],
+    [
+     "hiding",
+     5.27,
+     5.77
+    ],
+    [
+     "in",
+     5.77,
+     5.86
+    ],
+    [
+     "the",
+     5.86,
+     5.92
+    ],
+    [
+     "sea",
+     5.92,
+     6.16
+    ],
+    [
+     "water?",
+     6.16,
+     6.63
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: salt was hiding?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "It was! Sea water has salt mixed right into it, so well mixed in that you can't see it.",
+   "t0": 25.9375,
+   "t1": 32.5,
+   "v0": 26.055000000000007,
+   "dur": 6.122041666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.11
+    ],
+    [
+     "was!",
+     0.11,
+     0.74
+    ],
+    [
+     "Sea",
+     1.1,
+     1.33
+    ],
+    [
+     "water",
+     1.33,
+     1.8
+    ],
+    [
+     "has",
+     1.8,
+     1.93
+    ],
+    [
+     "salt",
+     1.93,
+     2.31
+    ],
+    [
+     "mixed",
+     2.31,
+     2.66
+    ],
+    [
+     "right",
+     2.66,
+     2.94
+    ],
+    [
+     "into",
+     2.94,
+     3.35
+    ],
+    [
+     "it,",
+     3.35,
+     3.54
+    ],
+    [
+     "so",
+     3.86,
+     4.06
+    ],
+    [
+     "well",
+     4.06,
+     4.38
+    ],
+    [
+     "mixed",
+     4.38,
+     4.79
+    ],
+    [
+     "in",
+     4.79,
+     4.98
+    ],
+    [
+     "that",
+     4.98,
+     5.13
+    ],
+    [
+     "you",
+     5.13,
+     5.26
+    ],
+    [
+     "can't",
+     5.26,
+     5.58
+    ],
+    [
+     "see",
+     5.58,
+     5.92
+    ],
+    [
+     "it.",
+     5.92,
+     5.99
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: mixed in",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "It dissolves, a bit like sugar stirred into a drink. It's still there, in tiny, tiny bits.",
+   "t0": 32.5,
+   "t1": 39.6875,
+   "v0": 32.717041666666674,
+   "dur": 6.778125,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.1
+    ],
+    [
+     "dissolves,",
+     0.1,
+     0.94
+    ],
+    [
+     "a",
+     0.94,
+     1.0
+    ],
+    [
+     "bit",
+     1.0,
+     1.2
+    ],
+    [
+     "like",
+     1.2,
+     1.42
+    ],
+    [
+     "sugar",
+     1.42,
+     1.88
+    ],
+    [
+     "stirred",
+     1.88,
+     2.33
+    ],
+    [
+     "into",
+     2.33,
+     2.6
+    ],
+    [
+     "a",
+     2.6,
+     2.64
+    ],
+    [
+     "drink.",
+     2.64,
+     3.19
+    ],
+    [
+     "It's",
+     3.75,
+     3.93
+    ],
+    [
+     "still",
+     3.93,
+     4.29
+    ],
+    [
+     "there,",
+     4.29,
+     4.85
+    ],
+    [
+     "in",
+     4.85,
+     5.01
+    ],
+    [
+     "tiny,",
+     5.01,
+     5.72
+    ],
+    [
+     "tiny",
+     5.72,
+     6.22
+    ],
+    [
+     "bits.",
+     6.22,
+     6.778
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: dissolved",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And most of the salt in the sea is the same kind as the salt on your table at home.",
+   "t0": 39.6875,
+   "t1": 45.9375,
+   "v0": 40.035166666666676,
+   "dur": 5.6437083333333335,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "most",
+     0.13,
+     0.44
+    ],
+    [
+     "of",
+     0.44,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.62
+    ],
+    [
+     "salt",
+     0.62,
+     1.13
+    ],
+    [
+     "in",
+     1.13,
+     1.25
+    ],
+    [
+     "the",
+     1.25,
+     1.32
+    ],
+    [
+     "sea",
+     1.32,
+     1.87
+    ],
+    [
+     "is",
+     2.26,
+     2.39
+    ],
+    [
+     "the",
+     2.39,
+     2.49
+    ],
+    [
+     "same",
+     2.49,
+     2.87
+    ],
+    [
+     "kind",
+     2.87,
+     3.59
+    ],
+    [
+     "as",
+     3.59,
+     3.75
+    ],
+    [
+     "the",
+     3.75,
+     3.84
+    ],
+    [
+     "salt",
+     3.84,
+     4.3
+    ],
+    [
+     "on",
+     4.3,
+     4.4
+    ],
+    [
+     "your",
+     4.4,
+     4.54
+    ],
+    [
+     "table",
+     4.54,
+     5.04
+    ],
+    [
+     "at",
+     5.04,
+     5.13
+    ],
+    [
+     "home.",
+     5.13,
+     5.64
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: table salt",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "So who put all that salt in the sea? Is there a giant salt shaker up in the sky?",
+   "t0": 45.9375,
+   "t1": 51.5625,
+   "v0": 46.21887500000001,
+   "dur": 4.993,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.18
+    ],
+    [
+     "who",
+     0.18,
+     0.31
+    ],
+    [
+     "put",
+     0.31,
+     0.53
+    ],
+    [
+     "all",
+     0.53,
+     0.72
+    ],
+    [
+     "that",
+     0.72,
+     0.92
+    ],
+    [
+     "salt",
+     0.92,
+     1.35
+    ],
+    [
+     "in",
+     1.35,
+     1.47
+    ],
+    [
+     "the",
+     1.47,
+     1.53
+    ],
+    [
+     "sea?",
+     1.53,
+     2.04
+    ],
+    [
+     "Is",
+     2.58,
+     2.72
+    ],
+    [
+     "there",
+     2.72,
+     2.91
+    ],
+    [
+     "a",
+     2.91,
+     2.94
+    ],
+    [
+     "giant",
+     2.94,
+     3.39
+    ],
+    [
+     "salt",
+     3.39,
+     3.73
+    ],
+    [
+     "shaker",
+     3.73,
+     4.16
+    ],
+    [
+     "up",
+     4.16,
+     4.29
+    ],
+    [
+     "in",
+     4.29,
+     4.38
+    ],
+    [
+     "the",
+     4.38,
+     4.44
+    ],
+    [
+     "sky?",
+     4.44,
+     4.99
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: a giant salt shaker?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Ha ha! No giant salt shaker. But here's a clue. Look where that river runs into the sea.",
+   "t0": 51.5625,
+   "t1": 59.0625,
+   "v0": 51.75187500000001,
+   "dur": 6.827708333333334,
+   "words": [
+    [
+     "Ha",
+     0.01,
+     0.29
+    ],
+    [
+     "ha!",
+     0.29,
+     0.69
+    ],
+    [
+     "No",
+     0.69,
+     0.96
+    ],
+    [
+     "giant",
+     0.96,
+     1.45
+    ],
+    [
+     "salt",
+     1.45,
+     1.79
+    ],
+    [
+     "shaker.",
+     1.79,
+     2.36
+    ],
+    [
+     "But",
+     2.67,
+     2.85
+    ],
+    [
+     "here's",
+     2.85,
+     3.14
+    ],
+    [
+     "a",
+     3.14,
+     3.2
+    ],
+    [
+     "clue.",
+     3.2,
+     3.81
+    ],
+    [
+     "Look",
+     4.3,
+     4.56
+    ],
+    [
+     "where",
+     4.56,
+     4.71
+    ],
+    [
+     "that",
+     4.71,
+     4.96
+    ],
+    [
+     "river",
+     4.96,
+     5.38
+    ],
+    [
+     "runs",
+     5.38,
+     5.92
+    ],
+    [
+     "into",
+     5.92,
+     6.14
+    ],
+    [
+     "the",
+     6.14,
+     6.26
+    ],
+    [
+     "sea.",
+     6.26,
+     6.828
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: a clue",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghills",
+   "say": "All over the world, rivers flow down into the sea. And every river brings some salt with it!",
+   "t0": 59.0625,
+   "t1": 65.9375,
+   "v0": 59.119583333333345,
+   "dur": 6.45475,
+   "words": [
+    [
+     "All",
+     0.01,
+     0.29
+    ],
+    [
+     "over",
+     0.29,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.59
+    ],
+    [
+     "world,",
+     0.59,
+     1.23
+    ],
+    [
+     "rivers",
+     1.53,
+     2.04
+    ],
+    [
+     "flow",
+     2.04,
+     2.37
+    ],
+    [
+     "down",
+     2.37,
+     2.79
+    ],
+    [
+     "into",
+     2.79,
+     2.97
+    ],
+    [
+     "the",
+     2.97,
+     3.09
+    ],
+    [
+     "sea.",
+     3.09,
+     3.66
+    ],
+    [
+     "And",
+     4.15,
+     4.36
+    ],
+    [
+     "every",
+     4.36,
+     4.67
+    ],
+    [
+     "river",
+     4.67,
+     5.04
+    ],
+    [
+     "brings",
+     5.04,
+     5.43
+    ],
+    [
+     "some",
+     5.43,
+     5.67
+    ],
+    [
+     "salt",
+     5.67,
+     6.12
+    ],
+    [
+     "with",
+     6.12,
+     6.33
+    ],
+    [
+     "it!",
+     6.33,
+     6.41
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "rivers bring salt",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "A river? But river water isn't salty, is it?",
+   "t0": 65.9375,
+   "t1": 69.0625,
+   "v0": 66.11433333333335,
+   "dur": 2.6975,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "river?",
+     0.09,
+     0.53
+    ],
+    [
+     "But",
+     0.68,
+     0.81
+    ],
+    [
+     "river",
+     0.81,
+     1.04
+    ],
+    [
+     "water",
+     1.04,
+     1.37
+    ],
+    [
+     "isn't",
+     1.37,
+     1.66
+    ],
+    [
+     "salty,",
+     1.66,
+     2.29
+    ],
+    [
+     "is",
+     2.29,
+     2.44
+    ],
+    [
+     "it?",
+     2.44,
+     2.697
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: river water isn't salty",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Not very. River water has only a teeny bit of salt. Rain keeps filling the rivers with fresh water. The sea has lots!",
+   "t0": 69.0625,
+   "t1": 79.0625,
+   "v0": 69.35183333333336,
+   "dur": 9.390958333333334,
+   "words": [
+    [
+     "Not",
+     0.0,
+     0.3
+    ],
+    [
+     "very.",
+     0.3,
+     0.89
+    ],
+    [
+     "River",
+     1.33,
+     1.57
+    ],
+    [
+     "water",
+     1.57,
+     2.08
+    ],
+    [
+     "has",
+     2.08,
+     2.27
+    ],
+    [
+     "only",
+     2.27,
+     2.67
+    ],
+    [
+     "a",
+     2.67,
+     2.73
+    ],
+    [
+     "teeny",
+     2.73,
+     3.22
+    ],
+    [
+     "bit",
+     3.22,
+     3.37
+    ],
+    [
+     "of",
+     3.37,
+     3.46
+    ],
+    [
+     "salt.",
+     3.46,
+     4.07
+    ],
+    [
+     "Rain",
+     4.53,
+     5.03
+    ],
+    [
+     "keeps",
+     5.03,
+     5.38
+    ],
+    [
+     "filling",
+     5.38,
+     5.81
+    ],
+    [
+     "the",
+     5.81,
+     5.89
+    ],
+    [
+     "rivers",
+     5.89,
+     6.4
+    ],
+    [
+     "with",
+     6.4,
+     6.56
+    ],
+    [
+     "fresh",
+     6.56,
+     6.93
+    ],
+    [
+     "water.",
+     6.93,
+     7.56
+    ],
+    [
+     "The",
+     7.98,
+     8.06
+    ],
+    [
+     "sea",
+     8.06,
+     8.43
+    ],
+    [
+     "has",
+     8.43,
+     8.65
+    ],
+    [
+     "lots!",
+     8.65,
+     9.39
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: river jar and sea jar",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Then where does the river get its teeny bit of salt from?",
+   "t0": 79.0625,
+   "t1": 82.5,
+   "v0": 79.2827916666667,
+   "dur": 3.0075,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.37
+    ],
+    [
+     "where",
+     0.37,
+     0.57
+    ],
+    [
+     "does",
+     0.57,
+     0.75
+    ],
+    [
+     "the",
+     0.75,
+     0.89
+    ],
+    [
+     "river",
+     0.89,
+     1.22
+    ],
+    [
+     "get",
+     1.22,
+     1.46
+    ],
+    [
+     "its",
+     1.46,
+     1.68
+    ],
+    [
+     "teeny",
+     1.68,
+     2.02
+    ],
+    [
+     "bit",
+     2.02,
+     2.17
+    ],
+    [
+     "of",
+     2.17,
+     2.23
+    ],
+    [
+     "salt",
+     2.23,
+     2.62
+    ],
+    [
+     "from?",
+     2.62,
+     3.007
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: where does the river get it?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "From high up in the mountains, where the river begins. Hold on, Pal. Up the river we go!",
+   "t0": 82.5,
+   "t1": 89.77579166666669,
+   "v0": 82.8302916666667,
+   "dur": 6.5255,
+   "words": [
+    [
+     "From",
+     0.01,
+     0.2
+    ],
+    [
+     "high",
+     0.2,
+     0.57
+    ],
+    [
+     "up",
+     0.57,
+     0.8
+    ],
+    [
+     "in",
+     0.8,
+     0.9
+    ],
+    [
+     "the",
+     0.9,
+     0.97
+    ],
+    [
+     "mountains,",
+     0.97,
+     1.75
+    ],
+    [
+     "where",
+     1.75,
+     1.88
+    ],
+    [
+     "the",
+     1.88,
+     1.96
+    ],
+    [
+     "river",
+     1.96,
+     2.28
+    ],
+    [
+     "begins.",
+     2.28,
+     3.07
+    ],
+    [
+     "Hold",
+     3.6,
+     3.94
+    ],
+    [
+     "on,",
+     3.94,
+     4.32
+    ],
+    [
+     "Pal.",
+     4.32,
+     4.86
+    ],
+    [
+     "Up",
+     5.25,
+     5.38
+    ],
+    [
+     "the",
+     5.38,
+     5.49
+    ],
+    [
+     "river",
+     5.49,
+     5.79
+    ],
+    [
+     "we",
+     5.79,
+     5.98
+    ],
+    [
+     "go!",
+     5.98,
+     6.52
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "up the river we go",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

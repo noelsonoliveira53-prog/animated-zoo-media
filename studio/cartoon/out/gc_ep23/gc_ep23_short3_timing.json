@@ -1,0 +1,2054 @@
+{
+ "id": "gc_ep23_short3",
+ "total": 93.86158333333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 93.9,
+  "shots": 14,
+  "visual_changes": 69,
+  "mean_gap": 1.36,
+  "longest_gap": 5.55,
+  "longest_gap_at": 24.7,
+  "over_6s": [],
+  "places": [
+   "gbeach",
+   "gsky",
+   "gwindow"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.7,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "257/257",
+  "sync": {
+   "pauses_checked": 22,
+   "onset_err_mean_ms": 28.2,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: the sun's trick?"
+  ],
+  [
+   0.1,
+   "action",
+   "it appears"
+  ],
+  [
+   0.2,
+   "action",
+   "the water vapor rises"
+  ],
+  [
+   2.27,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "new place",
+   "the sunny beach with the big flat rock back at the beach"
+  ],
+  [
+   4.47,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   4.67,
+   "action",
+   "pal flies"
+  ],
+  [
+   7.15,
+   "word",
+   "HOT SUN!"
+  ],
+  [
+   9.69,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   11.56,
+   "new place",
+   "the picture board (blueprint) board: water vapor rises"
+  ],
+  [
+   12.44,
+   "action",
+   "warm lines"
+  ],
+  [
+   15.37,
+   "action",
+   "the water vapor rises"
+  ],
+  [
+   16.65,
+   "word",
+   "WATER VAPOR"
+  ],
+  [
+   20.0,
+   "new place",
+   "the sunny beach with the big flat rock Pal: does the salt fly up too?"
+  ],
+  [
+   20.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   20.36,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   22.07,
+   "word",
+   "THE SALT?"
+  ],
+  [
+   24.01,
+   "action",
+   "pal hops"
+  ],
+  [
+   24.69,
+   "action",
+   "the vapor keeps rising"
+  ],
+  [
+   24.69,
+   "new place",
+   "the picture board (blueprint) board: the salt stays"
+  ],
+  [
+   30.24,
+   "action",
+   "a ring around the salt left in the sea"
+  ],
+  [
+   31.23,
+   "action",
+   "it pulses"
+  ],
+  [
+   31.23,
+   "word",
+   "THE SALT STAYS!"
+  ],
+  [
+   32.81,
+   "new place",
+   "the sunny beach with the big flat rock Pal: water up, salt down"
+  ],
+  [
+   33.99,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   33.99,
+   "word",
+   "UP!"
+  ],
+  [
+   35.27,
+   "action",
+   "pal hops"
+  ],
+  [
+   35.27,
+   "word",
+   "DOWN!"
+  ],
+  [
+   36.95,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   37.81,
+   "new place",
+   "the open sky over the hill the vapor makes a cloud"
+  ],
+  [
+   37.91,
+   "action",
+   "the cloud grows"
+  ],
+  [
+   40.4,
+   "action",
+   "pal hops"
+  ],
+  [
+   45.08,
+   "action",
+   "gizmo points"
+  ],
+  [
+   45.08,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   45.08,
+   "word",
+   "A CLOUD!"
+  ],
+  [
+   46.25,
+   "new shot",
+   "the open sky over the hill rain over the land again"
+  ],
+  [
+   46.35,
+   "action",
+   "it drifts"
+  ],
+  [
+   49.69,
+   "action",
+   "it appears"
+  ],
+  [
+   49.69,
+   "action",
+   "the rain falls"
+  ],
+  [
+   49.69,
+   "word",
+   "RAIN AGAIN!"
+  ],
+  [
+   50.68,
+   "action",
+   "pal hops"
+  ],
+  [
+   52.81,
+   "new place",
+   "the picture board (blueprint) board: round and round"
+  ],
+  [
+   53.18,
+   "action",
+   "it pulses"
+  ],
+  [
+   56.01,
+   "action",
+   "it pulses"
+  ],
+  [
+   56.01,
+   "word",
+   "ROUND AND ROUND"
+  ],
+  [
+   58.39,
+   "action",
+   "it pulses"
+  ],
+  [
+   60.17,
+   "action",
+   "it pulses"
+  ],
+  [
+   61.25,
+   "new place",
+   "the sunny beach with the big flat rock Pal: a little more salt"
+  ],
+  [
+   61.27,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   61.31,
+   "action",
+   "pal sways"
+  ],
+  [
+   64.62,
+   "word",
+   "MORE SALT!"
+  ],
+  [
+   65.79,
+   "action",
+   "pal hops"
+  ],
+  [
+   66.56,
+   "new shot",
+   "the sunny beach with the big flat rock Gizmo: that's why"
+  ],
+  [
+   66.82,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   69.35,
+   "word",
+   "A LONG, LONG TIME"
+  ],
+  [
+   71.4,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   72.89,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   75.31,
+   "new place",
+   "the sunny lab window the dish by the window"
+  ],
+  [
+   75.51,
+   "action",
+   "pal flies"
+  ],
+  [
+   77.72,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   77.72,
+   "word",
+   "THE DISH!"
+  ],
+  [
+   80.94,
+   "new shot",
+   "the sunny lab window Pal: the salt stayed in the dish"
+  ],
+  [
+   81.14,
+   "action",
+   "the water dries away"
+  ],
+  [
+   83.77,
+   "action",
+   "white salt left in the dish"
+  ],
+  [
+   83.77,
+   "word",
+   "SALT!"
+  ],
+  [
+   86.88,
+   "new shot",
+   "the sunny lab window Pal: now I know"
+  ],
+  [
+   91.21,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   91.21,
+   "action",
+   "pal hops"
+  ],
+  [
+   91.21,
+   "word",
+   "NOW I KNOW!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "What happens when the sun warms the sea? Watch this!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.685,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.2
+    ],
+    [
+     "happens",
+     0.2,
+     0.72
+    ],
+    [
+     "when",
+     0.72,
+     0.9
+    ],
+    [
+     "the",
+     0.9,
+     0.98
+    ],
+    [
+     "sun",
+     0.98,
+     1.32
+    ],
+    [
+     "warms",
+     1.32,
+     1.76
+    ],
+    [
+     "the",
+     1.76,
+     1.85
+    ],
+    [
+     "sea?",
+     1.85,
+     2.4
+    ],
+    [
+     "Watch",
+     2.79,
+     3.23
+    ],
+    [
+     "this!",
+     3.23,
+     3.68
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: the sun's trick?",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Back at the beach, the sun is high and hot. It shines down and warms the top of the sea.",
+   "t0": 4.375,
+   "t1": 11.5625,
+   "v0": 4.6450000000000005,
+   "dur": 6.662083333333333,
+   "words": [
+    [
+     "Back",
+     0.0,
+     0.3
+    ],
+    [
+     "at",
+     0.3,
+     0.4
+    ],
+    [
+     "the",
+     0.4,
+     0.48
+    ],
+    [
+     "beach,",
+     0.48,
+     1.05
+    ],
+    [
+     "the",
+     1.28,
+     1.39
+    ],
+    [
+     "sun",
+     1.39,
+     1.78
+    ],
+    [
+     "is",
+     1.78,
+     1.9
+    ],
+    [
+     "high",
+     1.9,
+     2.39
+    ],
+    [
+     "and",
+     2.39,
+     2.5
+    ],
+    [
+     "hot.",
+     2.5,
+     3.05
+    ],
+    [
+     "It",
+     3.57,
+     3.72
+    ],
+    [
+     "shines",
+     3.72,
+     4.33
+    ],
+    [
+     "down",
+     4.33,
+     4.84
+    ],
+    [
+     "and",
+     4.84,
+     5.04
+    ],
+    [
+     "warms",
+     5.04,
+     5.47
+    ],
+    [
+     "the",
+     5.47,
+     5.56
+    ],
+    [
+     "top",
+     5.56,
+     5.97
+    ],
+    [
+     "of",
+     5.97,
+     6.08
+    ],
+    [
+     "the",
+     6.08,
+     6.16
+    ],
+    [
+     "sea.",
+     6.16,
+     6.66
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "back at the beach",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When the sun heats the sea, the water turns into a gas called water vapor, and up it rises, into the air!",
+   "t0": 11.5625,
+   "t1": 20.0,
+   "v0": 11.847083333333334,
+   "dur": 7.964625,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.12
+    ],
+    [
+     "the",
+     0.12,
+     0.2
+    ],
+    [
+     "sun",
+     0.2,
+     0.59
+    ],
+    [
+     "heats",
+     0.59,
+     0.98
+    ],
+    [
+     "the",
+     0.98,
+     1.08
+    ],
+    [
+     "sea,",
+     1.08,
+     1.67
+    ],
+    [
+     "the",
+     2.14,
+     2.22
+    ],
+    [
+     "water",
+     2.22,
+     2.7
+    ],
+    [
+     "turns",
+     2.7,
+     3.21
+    ],
+    [
+     "into",
+     3.21,
+     3.48
+    ],
+    [
+     "a",
+     3.48,
+     3.52
+    ],
+    [
+     "gas",
+     3.52,
+     4.05
+    ],
+    [
+     "called",
+     4.05,
+     4.38
+    ],
+    [
+     "water",
+     4.38,
+     4.8
+    ],
+    [
+     "vapor,",
+     4.8,
+     5.36
+    ],
+    [
+     "and",
+     5.8,
+     5.93
+    ],
+    [
+     "up",
+     5.93,
+     6.1
+    ],
+    [
+     "it",
+     6.1,
+     6.22
+    ],
+    [
+     "rises,",
+     6.22,
+     7.02
+    ],
+    [
+     "into",
+     7.02,
+     7.27
+    ],
+    [
+     "the",
+     7.27,
+     7.48
+    ],
+    [
+     "air!",
+     7.48,
+     7.96
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: water vapor rises",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Up goes the water! But what about the salt? Does the salt fly up too?",
+   "t0": 20.0,
+   "t1": 24.6875,
+   "v0": 20.351708333333338,
+   "dur": 4.091458333333334,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.17
+    ],
+    [
+     "goes",
+     0.17,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.54
+    ],
+    [
+     "water!",
+     0.54,
+     1.03
+    ],
+    [
+     "But",
+     1.17,
+     1.28
+    ],
+    [
+     "what",
+     1.28,
+     1.44
+    ],
+    [
+     "about",
+     1.44,
+     1.65
+    ],
+    [
+     "the",
+     1.65,
+     1.72
+    ],
+    [
+     "salt?",
+     1.72,
+     2.28
+    ],
+    [
+     "Does",
+     2.55,
+     2.73
+    ],
+    [
+     "the",
+     2.73,
+     2.82
+    ],
+    [
+     "salt",
+     2.82,
+     3.19
+    ],
+    [
+     "fly",
+     3.19,
+     3.54
+    ],
+    [
+     "up",
+     3.54,
+     3.66
+    ],
+    [
+     "too?",
+     3.66,
+     4.09
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: does the salt fly up too?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "No! Only the water goes up. When the water rises into the air, the salt is left behind, in the sea.",
+   "t0": 24.6875,
+   "t1": 32.8125,
+   "v0": 24.983166666666673,
+   "dur": 7.6254583333333334,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.46
+    ],
+    [
+     "Only",
+     0.46,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.02
+    ],
+    [
+     "water",
+     1.02,
+     1.44
+    ],
+    [
+     "goes",
+     1.44,
+     1.81
+    ],
+    [
+     "up.",
+     1.81,
+     2.14
+    ],
+    [
+     "When",
+     2.67,
+     2.79
+    ],
+    [
+     "the",
+     2.79,
+     2.85
+    ],
+    [
+     "water",
+     2.85,
+     3.31
+    ],
+    [
+     "rises",
+     3.31,
+     4.02
+    ],
+    [
+     "into",
+     4.02,
+     4.23
+    ],
+    [
+     "the",
+     4.23,
+     4.44
+    ],
+    [
+     "air,",
+     4.44,
+     4.87
+    ],
+    [
+     "the",
+     5.19,
+     5.26
+    ],
+    [
+     "salt",
+     5.26,
+     5.77
+    ],
+    [
+     "is",
+     5.77,
+     5.92
+    ],
+    [
+     "left",
+     5.92,
+     6.25
+    ],
+    [
+     "behind,",
+     6.25,
+     6.9
+    ],
+    [
+     "in",
+     6.9,
+     7.01
+    ],
+    [
+     "the",
+     7.01,
+     7.08
+    ],
+    [
+     "sea.",
+     7.08,
+     7.62
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the salt stays",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "So the water goes up, and the salt stays down! Just like on our rock!",
+   "t0": 32.8125,
+   "t1": 37.8125,
+   "v0": 33.148625,
+   "dur": 4.305041666666667,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "the",
+     0.17,
+     0.25
+    ],
+    [
+     "water",
+     0.25,
+     0.52
+    ],
+    [
+     "goes",
+     0.52,
+     0.84
+    ],
+    [
+     "up,",
+     0.84,
+     1.11
+    ],
+    [
+     "and",
+     1.11,
+     1.37
+    ],
+    [
+     "the",
+     1.37,
+     1.43
+    ],
+    [
+     "salt",
+     1.43,
+     1.78
+    ],
+    [
+     "stays",
+     1.78,
+     2.12
+    ],
+    [
+     "down!",
+     2.12,
+     2.62
+    ],
+    [
+     "Just",
+     3.16,
+     3.42
+    ],
+    [
+     "like",
+     3.42,
+     3.6
+    ],
+    [
+     "on",
+     3.6,
+     3.7
+    ],
+    [
+     "our",
+     3.7,
+     3.8
+    ],
+    [
+     "rock!",
+     3.8,
+     4.3
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: water up, salt down",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsky",
+   "say": "High up in the sky, the water vapor cools off, and turns back into tiny drops of water. They make a cloud!",
+   "t0": 37.8125,
+   "t1": 46.25,
+   "v0": 37.99366666666667,
+   "dur": 7.849666666666667,
+   "words": [
+    [
+     "High",
+     0.0,
+     0.33
+    ],
+    [
+     "up",
+     0.33,
+     0.54
+    ],
+    [
+     "in",
+     0.54,
+     0.64
+    ],
+    [
+     "the",
+     0.64,
+     0.71
+    ],
+    [
+     "sky,",
+     0.71,
+     1.33
+    ],
+    [
+     "the",
+     1.59,
+     1.65
+    ],
+    [
+     "water",
+     1.65,
+     2.01
+    ],
+    [
+     "vapor",
+     2.01,
+     2.41
+    ],
+    [
+     "cools",
+     2.41,
+     2.96
+    ],
+    [
+     "off,",
+     2.96,
+     3.32
+    ],
+    [
+     "and",
+     3.32,
+     3.51
+    ],
+    [
+     "turns",
+     3.51,
+     3.91
+    ],
+    [
+     "back",
+     3.91,
+     4.22
+    ],
+    [
+     "into",
+     4.22,
+     4.41
+    ],
+    [
+     "tiny",
+     4.41,
+     4.98
+    ],
+    [
+     "drops",
+     4.98,
+     5.46
+    ],
+    [
+     "of",
+     5.46,
+     5.59
+    ],
+    [
+     "water.",
+     5.59,
+     6.15
+    ],
+    [
+     "They",
+     6.71,
+     6.83
+    ],
+    [
+     "make",
+     6.83,
+     7.04
+    ],
+    [
+     "a",
+     7.04,
+     7.09
+    ],
+    [
+     "cloud!",
+     7.09,
+     7.85
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the vapor makes a cloud",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsky",
+   "say": "The wind blows the cloud over the land, and the rain falls again on the mountain rocks.",
+   "t0": 46.25,
+   "t1": 52.8125,
+   "v0": 46.38333333333333,
+   "dur": 6.2236666666666665,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "wind",
+     0.08,
+     0.59
+    ],
+    [
+     "blows",
+     0.59,
+     1.09
+    ],
+    [
+     "the",
+     1.09,
+     1.16
+    ],
+    [
+     "cloud",
+     1.16,
+     1.74
+    ],
+    [
+     "over",
+     1.74,
+     1.93
+    ],
+    [
+     "the",
+     1.93,
+     2.03
+    ],
+    [
+     "land,",
+     2.03,
+     2.67
+    ],
+    [
+     "and",
+     3.1,
+     3.25
+    ],
+    [
+     "the",
+     3.25,
+     3.31
+    ],
+    [
+     "rain",
+     3.31,
+     3.79
+    ],
+    [
+     "falls",
+     3.79,
+     4.3
+    ],
+    [
+     "again",
+     4.3,
+     4.74
+    ],
+    [
+     "on",
+     4.74,
+     4.95
+    ],
+    [
+     "the",
+     4.95,
+     5.02
+    ],
+    [
+     "mountain",
+     5.02,
+     5.57
+    ],
+    [
+     "rocks.",
+     5.57,
+     6.22
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "rain over the land again",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Rain takes more salt from the rocks, rivers carry it to the sea, and the sun lifts away only the water.",
+   "t0": 52.8125,
+   "t1": 61.25,
+   "v0": 53.147,
+   "dur": 7.609,
+   "words": [
+    [
+     "Rain",
+     0.03,
+     0.44
+    ],
+    [
+     "takes",
+     0.44,
+     0.78
+    ],
+    [
+     "more",
+     0.78,
+     1.04
+    ],
+    [
+     "salt",
+     1.04,
+     1.44
+    ],
+    [
+     "from",
+     1.44,
+     1.64
+    ],
+    [
+     "the",
+     1.64,
+     1.71
+    ],
+    [
+     "rocks,",
+     1.71,
+     2.38
+    ],
+    [
+     "rivers",
+     2.86,
+     3.33
+    ],
+    [
+     "carry",
+     3.33,
+     3.72
+    ],
+    [
+     "it",
+     3.72,
+     3.82
+    ],
+    [
+     "to",
+     3.82,
+     3.93
+    ],
+    [
+     "the",
+     3.93,
+     4.06
+    ],
+    [
+     "sea,",
+     4.06,
+     4.63
+    ],
+    [
+     "and",
+     5.04,
+     5.16
+    ],
+    [
+     "the",
+     5.16,
+     5.24
+    ],
+    [
+     "sun",
+     5.24,
+     5.66
+    ],
+    [
+     "lifts",
+     5.66,
+     6.03
+    ],
+    [
+     "away",
+     6.03,
+     6.49
+    ],
+    [
+     "only",
+     6.49,
+     6.94
+    ],
+    [
+     "the",
+     6.94,
+     7.02
+    ],
+    [
+     "water.",
+     7.02,
+     7.609
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: round and round",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Round and round it goes! And every time, a little more salt stays in the sea.",
+   "t0": 61.25,
+   "t1": 66.5625,
+   "v0": 61.296,
+   "dur": 4.98325,
+   "words": [
+    [
+     "Round",
+     0.01,
+     0.44
+    ],
+    [
+     "and",
+     0.44,
+     0.54
+    ],
+    [
+     "round",
+     0.54,
+     0.85
+    ],
+    [
+     "it",
+     0.85,
+     0.94
+    ],
+    [
+     "goes!",
+     0.94,
+     1.53
+    ],
+    [
+     "And",
+     2.06,
+     2.18
+    ],
+    [
+     "every",
+     2.18,
+     2.46
+    ],
+    [
+     "time,",
+     2.46,
+     3.05
+    ],
+    [
+     "a",
+     3.05,
+     3.1
+    ],
+    [
+     "little",
+     3.1,
+     3.32
+    ],
+    [
+     "more",
+     3.32,
+     3.53
+    ],
+    [
+     "salt",
+     3.53,
+     3.9
+    ],
+    [
+     "stays",
+     3.9,
+     4.3
+    ],
+    [
+     "in",
+     4.3,
+     4.43
+    ],
+    [
+     "the",
+     4.43,
+     4.49
+    ],
+    [
+     "sea.",
+     4.49,
+     4.98
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: a little more salt",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Yes! It has gone on for a very, very long time, so the salt built up and up. That's why the ocean is salty!",
+   "t0": 66.5625,
+   "t1": 75.3125,
+   "v0": 66.81925000000001,
+   "dur": 8.110166666666666,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.59
+    ],
+    [
+     "It",
+     0.59,
+     0.68
+    ],
+    [
+     "has",
+     0.68,
+     0.82
+    ],
+    [
+     "gone",
+     0.82,
+     1.19
+    ],
+    [
+     "on",
+     1.19,
+     1.46
+    ],
+    [
+     "for",
+     1.46,
+     1.67
+    ],
+    [
+     "a",
+     1.67,
+     1.7
+    ],
+    [
+     "very,",
+     1.7,
+     2.2
+    ],
+    [
+     "very",
+     2.2,
+     2.53
+    ],
+    [
+     "long",
+     2.53,
+     2.94
+    ],
+    [
+     "time,",
+     2.94,
+     3.54
+    ],
+    [
+     "so",
+     3.91,
+     4.05
+    ],
+    [
+     "the",
+     4.05,
+     4.14
+    ],
+    [
+     "salt",
+     4.14,
+     4.58
+    ],
+    [
+     "built",
+     4.58,
+     4.92
+    ],
+    [
+     "up",
+     4.92,
+     5.1
+    ],
+    [
+     "and",
+     5.1,
+     5.21
+    ],
+    [
+     "up.",
+     5.21,
+     5.56
+    ],
+    [
+     "That's",
+     6.07,
+     6.37
+    ],
+    [
+     "why",
+     6.37,
+     6.63
+    ],
+    [
+     "the",
+     6.63,
+     6.8
+    ],
+    [
+     "ocean",
+     6.8,
+     7.26
+    ],
+    [
+     "is",
+     7.26,
+     7.37
+    ],
+    [
+     "salty!",
+     7.37,
+     8.11
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: that's why",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Back in the lab, Pal checks the dish of sea water left by the sunny window.",
+   "t0": 75.3125,
+   "t1": 80.9375,
+   "v0": 75.46941666666669,
+   "dur": 5.116208333333334,
+   "words": [
+    [
+     "Back",
+     0.0,
+     0.3
+    ],
+    [
+     "in",
+     0.3,
+     0.4
+    ],
+    [
+     "the",
+     0.4,
+     0.46
+    ],
+    [
+     "lab,",
+     0.46,
+     1.06
+    ],
+    [
+     "Pal",
+     1.47,
+     1.79
+    ],
+    [
+     "checks",
+     1.79,
+     2.16
+    ],
+    [
+     "the",
+     2.16,
+     2.25
+    ],
+    [
+     "dish",
+     2.25,
+     2.57
+    ],
+    [
+     "of",
+     2.57,
+     2.68
+    ],
+    [
+     "sea",
+     2.68,
+     2.99
+    ],
+    [
+     "water",
+     2.99,
+     3.47
+    ],
+    [
+     "left",
+     3.47,
+     3.86
+    ],
+    [
+     "by",
+     3.86,
+     4.03
+    ],
+    [
+     "the",
+     4.03,
+     4.15
+    ],
+    [
+     "sunny",
+     4.15,
+     4.54
+    ],
+    [
+     "window.",
+     4.54,
+     5.116
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the dish by the window",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Look! The water has gone into the air, and the salt stayed in the dish, just like on the rock!",
+   "t0": 80.9375,
+   "t1": 86.875,
+   "v0": 81.12562500000003,
+   "dur": 5.331625,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.39
+    ],
+    [
+     "The",
+     0.39,
+     0.51
+    ],
+    [
+     "water",
+     0.51,
+     0.82
+    ],
+    [
+     "has",
+     0.82,
+     1.0
+    ],
+    [
+     "gone",
+     1.0,
+     1.3
+    ],
+    [
+     "into",
+     1.3,
+     1.48
+    ],
+    [
+     "the",
+     1.48,
+     1.65
+    ],
+    [
+     "air,",
+     1.65,
+     2.06
+    ],
+    [
+     "and",
+     2.46,
+     2.58
+    ],
+    [
+     "the",
+     2.58,
+     2.64
+    ],
+    [
+     "salt",
+     2.64,
+     3.01
+    ],
+    [
+     "stayed",
+     3.01,
+     3.35
+    ],
+    [
+     "in",
+     3.35,
+     3.45
+    ],
+    [
+     "the",
+     3.45,
+     3.52
+    ],
+    [
+     "dish,",
+     3.52,
+     4.01
+    ],
+    [
+     "just",
+     4.2,
+     4.48
+    ],
+    [
+     "like",
+     4.48,
+     4.66
+    ],
+    [
+     "on",
+     4.66,
+     4.75
+    ],
+    [
+     "the",
+     4.75,
+     4.83
+    ],
+    [
+     "rock!",
+     4.83,
+     5.33
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: the salt stayed in the dish",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "The sun takes the water, and the salt stays behind. Now I know why the ocean is salty!",
+   "t0": 86.875,
+   "t1": 93.46158333333337,
+   "v0": 86.99725000000004,
+   "dur": 6.044333333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "sun",
+     0.08,
+     0.45
+    ],
+    [
+     "takes",
+     0.45,
+     0.76
+    ],
+    [
+     "the",
+     0.76,
+     0.85
+    ],
+    [
+     "water,",
+     0.85,
+     1.32
+    ],
+    [
+     "and",
+     1.51,
+     1.66
+    ],
+    [
+     "the",
+     1.66,
+     1.72
+    ],
+    [
+     "salt",
+     1.72,
+     2.06
+    ],
+    [
+     "stays",
+     2.06,
+     2.41
+    ],
+    [
+     "behind.",
+     2.41,
+     3.1
+    ],
+    [
+     "Now",
+     3.73,
+     4.07
+    ],
+    [
+     "I",
+     4.07,
+     4.21
+    ],
+    [
+     "know",
+     4.21,
+     4.43
+    ],
+    [
+     "why",
+     4.43,
+     4.69
+    ],
+    [
+     "the",
+     4.69,
+     4.87
+    ],
+    [
+     "ocean",
+     4.87,
+     5.28
+    ],
+    [
+     "is",
+     5.28,
+     5.38
+    ],
+    [
+     "salty!",
+     5.38,
+     6.04
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: now I know",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

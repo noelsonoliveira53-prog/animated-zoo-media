@@ -1,0 +1,2083 @@
+{
+ "id": "zc_ep49_short2",
+ "total": 93.92245833333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 93.9,
+  "shots": 15,
+  "visual_changes": 81,
+  "mean_gap": 1.16,
+  "longest_gap": 4.93,
+  "longest_gap_at": 23.6,
+  "over_6s": [],
+  "places": [
+   "mangotree"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.26,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "248/248",
+  "sync": {
+   "pauses_checked": 24,
+   "onset_err_mean_ms": 27.5,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blue) hook: what is on its toes?"
+  ],
+  [
+   0.6,
+   "action",
+   "a toe pad pulses"
+  ],
+  [
+   2.42,
+   "word",
+   "?"
+  ],
+  [
+   5.31,
+   "new place",
+   "Mango's favourite tree in the jungle the wet, slippery tree"
+  ],
+  [
+   6.19,
+   "action",
+   "fern hops"
+  ],
+  [
+   6.19,
+   "action",
+   "fern walks"
+  ],
+  [
+   7.83,
+   "action",
+   "mango walks"
+  ],
+  [
+   9.46,
+   "action",
+   "milo flies"
+  ],
+  [
+   12.04,
+   "word",
+   "WET AND SLIPPERY"
+  ],
+  [
+   13.75,
+   "new shot",
+   "Mango's favourite tree in the jungle Fern climbs straight up"
+  ],
+  [
+   13.77,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   13.99,
+   "action",
+   "Fern reaches up"
+  ],
+  [
+   13.99,
+   "action",
+   "fern flies"
+  ],
+  [
+   15.29,
+   "word",
+   "STRAIGHT UP!"
+  ],
+  [
+   16.07,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   19.06,
+   "new shot",
+   "Mango's favourite tree in the jungle Mango: my hands keep sliding"
+  ],
+  [
+   19.08,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   19.16,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   19.16,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   20.94,
+   "word",
+   "SO SLIPPERY!"
+  ],
+  [
+   22.51,
+   "action",
+   "Mango slides a little"
+  ],
+  [
+   23.44,
+   "new shot",
+   "Mango's favourite tree in the jungle Mango slides down and giggles"
+  ],
+  [
+   23.54,
+   "action",
+   "Mango slides down"
+  ],
+  [
+   23.63,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   28.56,
+   "action",
+   "mango hops"
+  ],
+  [
+   28.56,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   29.96,
+   "action",
+   "Fern reaches up"
+  ],
+  [
+   30.94,
+   "new shot",
+   "Mango's favourite tree in the jungle Fern: look at my toes"
+  ],
+  [
+   30.96,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   31.65,
+   "action",
+   "Fern reaches up"
+  ],
+  [
+   33.81,
+   "action",
+   "Fern reaches up"
+  ],
+  [
+   33.81,
+   "word",
+   "ROUND PADS"
+  ],
+  [
+   35.62,
+   "new place",
+   "the picture board (blue) fact: a sticky pad on every toe"
+  ],
+  [
+   38.91,
+   "action",
+   "a toe pad pulses"
+  ],
+  [
+   38.91,
+   "word",
+   "TOE PADS"
+  ],
+  [
+   40.71,
+   "action",
+   "a toe pad pulses"
+  ],
+  [
+   40.71,
+   "word",
+   "STICKY!"
+  ],
+  [
+   43.12,
+   "new shot",
+   "the picture board (blue) fact: a thin, wet layer"
+  ],
+  [
+   45.39,
+   "action",
+   "the wet layer shines"
+  ],
+  [
+   45.39,
+   "word",
+   "THIN AND WET"
+  ],
+  [
+   48.48,
+   "action",
+   "a toe pad pulses"
+  ],
+  [
+   50.92,
+   "word",
+   "EVEN WET LEAVES"
+  ],
+  [
+   51.88,
+   "new place",
+   "Mango's favourite tree in the jungle Mango: sticky toe pads!"
+  ],
+  [
+   51.9,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   52.19,
+   "action",
+   "mango hops"
+  ],
+  [
+   52.19,
+   "word",
+   "STICKY TOES!"
+  ],
+  [
+   53.85,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   55.42,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   58.12,
+   "new shot",
+   "Mango's favourite tree in the jungle Fern: I can hang upside down"
+  ],
+  [
+   58.15,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   59.25,
+   "action",
+   "Fern reaches up"
+  ],
+  [
+   62.66,
+   "action",
+   "fern looks wow"
+  ],
+  [
+   62.66,
+   "word",
+   "UPSIDE DOWN?"
+  ],
+  [
+   63.75,
+   "new shot",
+   "Mango's favourite tree in the jungle fact: upside down under the branch"
+  ],
+  [
+   63.77,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   66.82,
+   "action",
+   "Fern sways, upside down"
+  ],
+  [
+   66.82,
+   "word",
+   "UPSIDE DOWN!"
+  ],
+  [
+   71.0,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   71.88,
+   "new shot",
+   "Mango's favourite tree in the jungle Milo: our own way up"
+  ],
+  [
+   71.89,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   72.03,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   72.03,
+   "word",
+   "WOW!"
+  ],
+  [
+   74.75,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   76.42,
+   "action",
+   "milo hops"
+  ],
+  [
+   77.19,
+   "new shot",
+   "Mango's favourite tree in the jungle Mango climbs the dry side"
+  ],
+  [
+   77.39,
+   "action",
+   "Mango climbs up"
+  ],
+  [
+   80.65,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   80.65,
+   "word",
+   "SLOWLY!"
+  ],
+  [
+   81.59,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   82.0,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   82.17,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   83.31,
+   "action",
+   "milo flies"
+  ],
+  [
+   85.31,
+   "new shot",
+   "Mango's favourite tree in the jungle Mango: we made it"
+  ],
+  [
+   85.33,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   85.74,
+   "action",
+   "mango hops"
+  ],
+  [
+   85.74,
+   "word",
+   "WE MADE IT!"
+  ],
+  [
+   88.07,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   89.06,
+   "new shot",
+   "Mango's favourite tree in the jungle Fern: to the very top"
+  ],
+  [
+   89.08,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   89.66,
+   "word",
+   "TO THE TOP!"
+  ],
+  [
+   90.95,
+   "action",
+   "Fern sways"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_blue",
+   "say": "What is on the end of a tree frog's toes? Look at these round bumps!",
+   "t0": 0.0,
+   "t1": 5.3125,
+   "v0": 0.42,
+   "dur": 4.593041666666666,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.39
+    ],
+    [
+     "on",
+     0.39,
+     0.54
+    ],
+    [
+     "the",
+     0.54,
+     0.71
+    ],
+    [
+     "end",
+     0.71,
+     0.99
+    ],
+    [
+     "of",
+     0.99,
+     1.08
+    ],
+    [
+     "a",
+     1.08,
+     1.13
+    ],
+    [
+     "tree",
+     1.13,
+     1.46
+    ],
+    [
+     "frog's",
+     1.46,
+     2.0
+    ],
+    [
+     "toes?",
+     2.0,
+     2.63
+    ],
+    [
+     "Look",
+     3.02,
+     3.27
+    ],
+    [
+     "at",
+     3.27,
+     3.36
+    ],
+    [
+     "these",
+     3.36,
+     3.63
+    ],
+    [
+     "round",
+     3.63,
+     4.0
+    ],
+    [
+     "bumps!",
+     4.0,
+     4.59
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: what is on its toes?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "So Fern hops off the leaf, and over to a tall, tall tree. Its bark is wet and slippery from the rain.",
+   "t0": 5.3125,
+   "t1": 13.75,
+   "v0": 5.553041666666666,
+   "dur": 7.885375,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.22
+    ],
+    [
+     "Fern",
+     0.22,
+     0.64
+    ],
+    [
+     "hops",
+     0.64,
+     1.04
+    ],
+    [
+     "off",
+     1.04,
+     1.25
+    ],
+    [
+     "the",
+     1.25,
+     1.36
+    ],
+    [
+     "leaf,",
+     1.36,
+     1.81
+    ],
+    [
+     "and",
+     2.12,
+     2.28
+    ],
+    [
+     "over",
+     2.28,
+     2.61
+    ],
+    [
+     "to",
+     2.61,
+     2.78
+    ],
+    [
+     "a",
+     2.78,
+     2.86
+    ],
+    [
+     "tall,",
+     2.86,
+     3.45
+    ],
+    [
+     "tall",
+     3.45,
+     3.91
+    ],
+    [
+     "tree.",
+     3.91,
+     4.43
+    ],
+    [
+     "Its",
+     5.04,
+     5.23
+    ],
+    [
+     "bark",
+     5.23,
+     5.66
+    ],
+    [
+     "is",
+     5.66,
+     5.86
+    ],
+    [
+     "wet",
+     5.86,
+     6.32
+    ],
+    [
+     "and",
+     6.32,
+     6.49
+    ],
+    [
+     "slippery",
+     6.49,
+     7.03
+    ],
+    [
+     "from",
+     7.03,
+     7.25
+    ],
+    [
+     "the",
+     7.25,
+     7.35
+    ],
+    [
+     "rain.",
+     7.35,
+     7.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the wet, slippery tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "Up goes Fern, straight up the wet trunk, one sticky step at a time!",
+   "t0": 13.75,
+   "t1": 19.0625,
+   "v0": 13.978416666666664,
+   "dur": 4.705166666666667,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.21
+    ],
+    [
+     "goes",
+     0.21,
+     0.6
+    ],
+    [
+     "Fern,",
+     0.6,
+     1.14
+    ],
+    [
+     "straight",
+     1.31,
+     1.67
+    ],
+    [
+     "up",
+     1.67,
+     1.77
+    ],
+    [
+     "the",
+     1.77,
+     1.87
+    ],
+    [
+     "wet",
+     1.87,
+     2.09
+    ],
+    [
+     "trunk,",
+     2.09,
+     2.61
+    ],
+    [
+     "one",
+     2.88,
+     3.22
+    ],
+    [
+     "sticky",
+     3.22,
+     3.68
+    ],
+    [
+     "step",
+     3.68,
+     3.98
+    ],
+    [
+     "at",
+     3.98,
+     4.07
+    ],
+    [
+     "a",
+     4.07,
+     4.13
+    ],
+    [
+     "time!",
+     4.13,
+     4.7
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Fern climbs straight up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "My turn! Ooh, the bark is so slippery. My hands keep sliding!",
+   "t0": 19.0625,
+   "t1": 23.4375,
+   "v0": 19.223583333333334,
+   "dur": 3.86525,
+   "words": [
+    [
+     "My",
+     0.01,
+     0.18
+    ],
+    [
+     "turn!",
+     0.18,
+     0.66
+    ],
+    [
+     "Ooh,",
+     0.96,
+     1.07
+    ],
+    [
+     "the",
+     1.07,
+     1.2
+    ],
+    [
+     "bark",
+     1.2,
+     1.5
+    ],
+    [
+     "is",
+     1.5,
+     1.59
+    ],
+    [
+     "so",
+     1.59,
+     1.72
+    ],
+    [
+     "slippery.",
+     1.72,
+     2.28
+    ],
+    [
+     "My",
+     2.61,
+     2.73
+    ],
+    [
+     "hands",
+     2.73,
+     3.09
+    ],
+    [
+     "keep",
+     3.09,
+     3.29
+    ],
+    [
+     "sliding!",
+     3.29,
+     3.86
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: my hands keep sliding",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "Whoosh! Mango slides back down, onto the soft, wet leaves. She giggles. How does Fern do it?",
+   "t0": 23.4375,
+   "t1": 30.9375,
+   "v0": 23.628833333333336,
+   "dur": 7.0735,
+   "words": [
+    [
+     "Whoosh!",
+     0.0,
+     0.59
+    ],
+    [
+     "Mango",
+     0.73,
+     1.18
+    ],
+    [
+     "slides",
+     1.18,
+     1.74
+    ],
+    [
+     "back",
+     1.74,
+     2.06
+    ],
+    [
+     "down,",
+     2.06,
+     2.44
+    ],
+    [
+     "onto",
+     2.44,
+     2.65
+    ],
+    [
+     "the",
+     2.65,
+     2.73
+    ],
+    [
+     "soft,",
+     2.73,
+     3.35
+    ],
+    [
+     "wet",
+     3.35,
+     3.67
+    ],
+    [
+     "leaves.",
+     3.67,
+     4.26
+    ],
+    [
+     "She",
+     4.75,
+     4.93
+    ],
+    [
+     "giggles.",
+     4.93,
+     5.55
+    ],
+    [
+     "How",
+     5.9,
+     6.1
+    ],
+    [
+     "does",
+     6.1,
+     6.33
+    ],
+    [
+     "Fern",
+     6.33,
+     6.64
+    ],
+    [
+     "do",
+     6.64,
+     6.83
+    ],
+    [
+     "it?",
+     6.83,
+     7.07
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango slides down and giggles",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "Look at my toes, Mango! Can you see the round pads, right on the tips?",
+   "t0": 30.9375,
+   "t1": 35.625,
+   "v0": 31.242333333333338,
+   "dur": 4.119458333333333,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.19
+    ],
+    [
+     "at",
+     0.19,
+     0.26
+    ],
+    [
+     "my",
+     0.26,
+     0.41
+    ],
+    [
+     "toes,",
+     0.41,
+     0.91
+    ],
+    [
+     "Mango!",
+     0.91,
+     1.48
+    ],
+    [
+     "Can",
+     1.79,
+     1.92
+    ],
+    [
+     "you",
+     1.92,
+     2.0
+    ],
+    [
+     "see",
+     2.0,
+     2.18
+    ],
+    [
+     "the",
+     2.18,
+     2.27
+    ],
+    [
+     "round",
+     2.27,
+     2.57
+    ],
+    [
+     "pads,",
+     2.57,
+     3.07
+    ],
+    [
+     "right",
+     3.07,
+     3.4
+    ],
+    [
+     "on",
+     3.4,
+     3.51
+    ],
+    [
+     "the",
+     3.51,
+     3.58
+    ],
+    [
+     "tips?",
+     3.58,
+     4.119
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Fern: look at my toes",
+   "who": "fern",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "At the end of each toe, a tree frog has a round pad. The pads are sticky, and help her to climb.",
+   "t0": 35.625,
+   "t1": 43.125,
+   "v0": 35.90179166666667,
+   "dur": 6.943125,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.12
+    ],
+    [
+     "the",
+     0.12,
+     0.26
+    ],
+    [
+     "end",
+     0.26,
+     0.5
+    ],
+    [
+     "of",
+     0.5,
+     0.57
+    ],
+    [
+     "each",
+     0.57,
+     0.78
+    ],
+    [
+     "toe,",
+     0.78,
+     1.22
+    ],
+    [
+     "a",
+     1.35,
+     1.43
+    ],
+    [
+     "tree",
+     1.43,
+     1.8
+    ],
+    [
+     "frog",
+     1.8,
+     2.29
+    ],
+    [
+     "has",
+     2.29,
+     2.49
+    ],
+    [
+     "a",
+     2.49,
+     2.52
+    ],
+    [
+     "round",
+     2.52,
+     3.01
+    ],
+    [
+     "pad.",
+     3.01,
+     3.52
+    ],
+    [
+     "The",
+     4.15,
+     4.23
+    ],
+    [
+     "pads",
+     4.23,
+     4.73
+    ],
+    [
+     "are",
+     4.73,
+     4.81
+    ],
+    [
+     "sticky,",
+     4.81,
+     5.55
+    ],
+    [
+     "and",
+     5.55,
+     5.79
+    ],
+    [
+     "help",
+     5.79,
+     6.09
+    ],
+    [
+     "her",
+     6.09,
+     6.2
+    ],
+    [
+     "to",
+     6.2,
+     6.3
+    ],
+    [
+     "climb.",
+     6.3,
+     6.94
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: a sticky pad on every toe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "The pads are covered with a thin, wet layer. It helps them stick to almost anything, even wet, slippery leaves!",
+   "t0": 43.125,
+   "t1": 51.875,
+   "v0": 43.38491666666667,
+   "dur": 8.192125,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "pads",
+     0.11,
+     0.59
+    ],
+    [
+     "are",
+     0.59,
+     0.68
+    ],
+    [
+     "covered",
+     0.68,
+     1.18
+    ],
+    [
+     "with",
+     1.18,
+     1.37
+    ],
+    [
+     "a",
+     1.37,
+     1.4
+    ],
+    [
+     "thin,",
+     1.4,
+     2.01
+    ],
+    [
+     "wet",
+     2.01,
+     2.32
+    ],
+    [
+     "layer.",
+     2.32,
+     2.86
+    ],
+    [
+     "It",
+     3.5,
+     3.61
+    ],
+    [
+     "helps",
+     3.61,
+     3.95
+    ],
+    [
+     "them",
+     3.95,
+     4.09
+    ],
+    [
+     "stick",
+     4.09,
+     4.5
+    ],
+    [
+     "to",
+     4.5,
+     4.61
+    ],
+    [
+     "almost",
+     4.61,
+     5.1
+    ],
+    [
+     "anything,",
+     5.1,
+     5.76
+    ],
+    [
+     "even",
+     6.1,
+     6.43
+    ],
+    [
+     "wet,",
+     6.43,
+     6.92
+    ],
+    [
+     "slippery",
+     6.92,
+     7.54
+    ],
+    [
+     "leaves!",
+     7.54,
+     8.19
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: a thin, wet layer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "Sticky toe pads! So that's how you climb up a wet tree, Fern. My hands don't have those!",
+   "t0": 51.875,
+   "t1": 58.125,
+   "v0": 52.11704166666667,
+   "dur": 5.795083333333333,
+   "words": [
+    [
+     "Sticky",
+     0.07,
+     0.37
+    ],
+    [
+     "toe",
+     0.37,
+     0.67
+    ],
+    [
+     "pads!",
+     0.67,
+     1.19
+    ],
+    [
+     "So",
+     1.6,
+     1.73
+    ],
+    [
+     "that's",
+     1.73,
+     1.94
+    ],
+    [
+     "how",
+     1.94,
+     2.04
+    ],
+    [
+     "you",
+     2.04,
+     2.19
+    ],
+    [
+     "climb",
+     2.19,
+     2.52
+    ],
+    [
+     "up",
+     2.52,
+     2.63
+    ],
+    [
+     "a",
+     2.63,
+     2.66
+    ],
+    [
+     "wet",
+     2.66,
+     2.89
+    ],
+    [
+     "tree,",
+     2.89,
+     3.3
+    ],
+    [
+     "Fern.",
+     3.3,
+     3.85
+    ],
+    [
+     "My",
+     4.25,
+     4.37
+    ],
+    [
+     "hands",
+     4.37,
+     4.8
+    ],
+    [
+     "don't",
+     4.8,
+     4.97
+    ],
+    [
+     "have",
+     4.97,
+     5.22
+    ],
+    [
+     "those!",
+     5.22,
+     5.79
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: sticky toe pads!",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "Yes! And now watch this, Mango. With my sticky toes, I can even hang upside down!",
+   "t0": 58.125,
+   "t1": 63.75,
+   "v0": 58.452125,
+   "dur": 5.04925,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.48
+    ],
+    [
+     "And",
+     0.48,
+     0.63
+    ],
+    [
+     "now",
+     0.63,
+     0.8
+    ],
+    [
+     "watch",
+     0.8,
+     1.19
+    ],
+    [
+     "this,",
+     1.19,
+     1.4
+    ],
+    [
+     "Mango.",
+     1.4,
+     1.97
+    ],
+    [
+     "With",
+     2.33,
+     2.46
+    ],
+    [
+     "my",
+     2.46,
+     2.62
+    ],
+    [
+     "sticky",
+     2.62,
+     2.98
+    ],
+    [
+     "toes,",
+     2.98,
+     3.56
+    ],
+    [
+     "I",
+     3.56,
+     3.66
+    ],
+    [
+     "can",
+     3.66,
+     3.81
+    ],
+    [
+     "even",
+     3.81,
+     3.98
+    ],
+    [
+     "hang",
+     3.98,
+     4.21
+    ],
+    [
+     "upside",
+     4.21,
+     4.62
+    ],
+    [
+     "down!",
+     4.62,
+     5.049
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Fern: I can hang upside down",
+   "who": "fern",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "Fern climbs under the branch, and holds on upside down, with just her sticky toes. She does not fall!",
+   "t0": 63.75,
+   "t1": 71.875,
+   "v0": 64.041375,
+   "dur": 7.439583333333333,
+   "words": [
+    [
+     "Fern",
+     0.01,
+     0.51
+    ],
+    [
+     "climbs",
+     0.51,
+     1.08
+    ],
+    [
+     "under",
+     1.08,
+     1.21
+    ],
+    [
+     "the",
+     1.21,
+     1.3
+    ],
+    [
+     "branch,",
+     1.3,
+     1.87
+    ],
+    [
+     "and",
+     1.87,
+     2.17
+    ],
+    [
+     "holds",
+     2.17,
+     2.66
+    ],
+    [
+     "on",
+     2.66,
+     2.78
+    ],
+    [
+     "upside",
+     2.78,
+     3.33
+    ],
+    [
+     "down,",
+     3.33,
+     3.88
+    ],
+    [
+     "with",
+     4.09,
+     4.23
+    ],
+    [
+     "just",
+     4.23,
+     4.5
+    ],
+    [
+     "her",
+     4.5,
+     4.58
+    ],
+    [
+     "sticky",
+     4.58,
+     5.01
+    ],
+    [
+     "toes.",
+     5.01,
+     5.69
+    ],
+    [
+     "She",
+     6.3,
+     6.48
+    ],
+    [
+     "does",
+     6.48,
+     6.68
+    ],
+    [
+     "not",
+     6.68,
+     6.96
+    ],
+    [
+     "fall!",
+     6.96,
+     7.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: upside down under the branch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "Wow! Upside down, in the rain! Mango, let's find our own way up.",
+   "t0": 71.875,
+   "t1": 77.1875,
+   "v0": 72.02095833333334,
+   "dur": 4.949583333333333,
+   "words": [
+    [
+     "Wow!",
+     0.01,
+     0.5
+    ],
+    [
+     "Upside",
+     0.58,
+     1.09
+    ],
+    [
+     "down,",
+     1.09,
+     1.48
+    ],
+    [
+     "in",
+     1.48,
+     1.58
+    ],
+    [
+     "the",
+     1.58,
+     1.67
+    ],
+    [
+     "rain!",
+     1.67,
+     2.21
+    ],
+    [
+     "Mango,",
+     2.73,
+     3.36
+    ],
+    [
+     "let's",
+     3.53,
+     3.83
+    ],
+    [
+     "find",
+     3.83,
+     4.05
+    ],
+    [
+     "our",
+     4.05,
+     4.22
+    ],
+    [
+     "own",
+     4.22,
+     4.4
+    ],
+    [
+     "way",
+     4.4,
+     4.63
+    ],
+    [
+     "up.",
+     4.63,
+     4.95
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: our own way up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "So Mango climbs the dry side of the tree, slowly, hand over hand, and Milo flies beside her.",
+   "t0": 77.1875,
+   "t1": 85.3125,
+   "v0": 77.51054166666668,
+   "dur": 7.557375,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.18
+    ],
+    [
+     "Mango",
+     0.18,
+     0.66
+    ],
+    [
+     "climbs",
+     0.66,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.27
+    ],
+    [
+     "dry",
+     1.27,
+     1.71
+    ],
+    [
+     "side",
+     1.71,
+     2.1
+    ],
+    [
+     "of",
+     2.1,
+     2.18
+    ],
+    [
+     "the",
+     2.18,
+     2.27
+    ],
+    [
+     "tree,",
+     2.27,
+     2.82
+    ],
+    [
+     "slowly,",
+     3.14,
+     3.95
+    ],
+    [
+     "hand",
+     4.08,
+     4.49
+    ],
+    [
+     "over",
+     4.49,
+     4.66
+    ],
+    [
+     "hand,",
+     4.66,
+     5.22
+    ],
+    [
+     "and",
+     5.68,
+     5.8
+    ],
+    [
+     "Milo",
+     5.8,
+     6.27
+    ],
+    [
+     "flies",
+     6.27,
+     6.84
+    ],
+    [
+     "beside",
+     6.84,
+     7.34
+    ],
+    [
+     "her.",
+     7.34,
+     7.557
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango climbs the dry side",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "We made it, all the way up! Where do we go now, Fern?",
+   "t0": 85.3125,
+   "t1": 89.0625,
+   "v0": 85.6079166666667,
+   "dur": 2.987875,
+   "words": [
+    [
+     "We",
+     0.0,
+     0.13
+    ],
+    [
+     "made",
+     0.13,
+     0.37
+    ],
+    [
+     "it,",
+     0.37,
+     0.55
+    ],
+    [
+     "all",
+     0.55,
+     0.8
+    ],
+    [
+     "the",
+     0.8,
+     0.87
+    ],
+    [
+     "way",
+     0.87,
+     1.12
+    ],
+    [
+     "up!",
+     1.12,
+     1.4
+    ],
+    [
+     "Where",
+     1.75,
+     1.85
+    ],
+    [
+     "do",
+     1.85,
+     1.97
+    ],
+    [
+     "we",
+     1.97,
+     2.06
+    ],
+    [
+     "go",
+     2.06,
+     2.19
+    ],
+    [
+     "now,",
+     2.19,
+     2.46
+    ],
+    [
+     "Fern?",
+     2.46,
+     2.988
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: we made it",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mangotree",
+   "say": "To the very top of the tree! Follow me, friends, it's not far now.",
+   "t0": 89.0625,
+   "t1": 93.52245833333338,
+   "v0": 89.1357916666667,
+   "dur": 3.966666666666667,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.1
+    ],
+    [
+     "the",
+     0.1,
+     0.2
+    ],
+    [
+     "very",
+     0.2,
+     0.52
+    ],
+    [
+     "top",
+     0.52,
+     0.83
+    ],
+    [
+     "of",
+     0.83,
+     0.92
+    ],
+    [
+     "the",
+     0.92,
+     1.01
+    ],
+    [
+     "tree!",
+     1.01,
+     1.52
+    ],
+    [
+     "Follow",
+     1.81,
+     2.11
+    ],
+    [
+     "me,",
+     2.11,
+     2.31
+    ],
+    [
+     "friends,",
+     2.31,
+     2.82
+    ],
+    [
+     "it's",
+     2.82,
+     3.01
+    ],
+    [
+     "not",
+     3.01,
+     3.23
+    ],
+    [
+     "far",
+     3.23,
+     3.47
+    ],
+    [
+     "now.",
+     3.47,
+     3.967
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Fern: to the very top",
+   "who": "fern",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

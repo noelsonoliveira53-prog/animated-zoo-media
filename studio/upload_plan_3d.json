@@ -7579,12 +7579,12 @@
   "date": "2026-12-19",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "How Does a Tree Frog Stick to Leaves?",
-  "note": "Claimed and built Dec 16 2026 by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfWEEuLAHKpVPkaA6cq): Jungle week, how a tree frog sticks to leaves, a FLOW lesson (one story without stops, one random quiz at the end): Mango and Milo find Fern the tree frog asleep under a leaf in the rain (many tree frogs sleep in the daytime and wake up at night; eyes closed, legs tucked in); a round, sticky pad at the end of each toe, covered with a thin, wet layer that helps it stick to almost anything, even wet, slippery leaves; she climbs straight up the wet trunk and hangs upside down; at night she catches a moth with her long, sticky tongue (tree frogs eat bugs like moths and crickets). Facts read at the source that day (AMNH, Science News Explores, BioKIDS, San Diego Zoo Wildlife Alliance, San Francisco Zoo, Smithsonian's National Zoo, Rainforest Alliance, National Geographic; quotes in the episode docstring). New kinds for the existing frog drawing (asleep, upside down, climbing; art_zc_ep49.py) and a new night treetops place, not seen by the owner yet. Run note docs/cartoon/runs/zc_ep49.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 16 2026 by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfWEEuLAHKpVPkaA6cq): Jungle week, how a tree frog sticks to leaves, a FLOW lesson (one story without stops, one random quiz at the end): Mango and Milo find Fern the tree frog asleep under a leaf in the rain (many tree frogs sleep in the daytime and wake up at night; eyes closed, legs tucked in); a round, sticky pad at the end of each toe, covered with a thin, wet layer that helps it stick to almost anything, even wet, slippery leaves; she climbs straight up the wet trunk and hangs upside down; at night she catches a moth with her long, sticky tongue (tree frogs eat bugs like moths and crickets). Facts read at the source that day (AMNH, Science News Explores, BioKIDS, San Diego Zoo Wildlife Alliance, San Francisco Zoo, Smithsonian's National Zoo, Rainforest Alliance, National Geographic; quotes in the episode docstring). New kinds for the existing frog drawing (asleep, upside down, climbing; art_zc_ep49.py) and a new night treetops place, not seen by the owner yet. Run note docs/cartoon/runs/zc_ep49.md. NOT uploaded: the daily run schedules it. | Scheduled by the Dec 16 daily run (session_014CFVfWsuoZjGM9qFdf26he) for 2026-12-19 9:30 AM ET; Studio confirmation read.",
   "series": "Animal Facts with Milo",
   "description": "How does a tree frog stick to leaves? A little frog holds on under a wet, wobbly leaf in the pouring rain... how does she do it? Spend one rainy day and night in the jungle with Milo the bluebird, Mango the spider monkey and Fern the tree frog: a gentle animal story for ages 2-6, with a little quiz at the end.\nKids see that a tree frog has a round, sticky pad at the end of each toe that helps it climb; that the pads are covered with a thin, wet layer that helps them stick to almost anything, even wet, slippery leaves, so a tree frog can climb straight up a tree and even hang upside down; that many tree frogs sleep in the daytime, stuck on a leaf with their eyes closed, and wake up at night; and that they eat bugs, catching a moth with a long, sticky tongue.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nAmerican Museum of Natural History (Sticky Fingers); Science News Explores (Not Slippery When Wet); University of Michigan BioKIDS (Tree frogs, Hylidae); San Diego Zoo Wildlife Alliance (Legendary Leapers); San Francisco Zoo (Red-eyed tree frog); Smithsonian's National Zoo (New at the Zoo: Red-Eyed Tree Frogs); Rainforest Alliance (Red-eyed tree frog); National Geographic (Red-eyed tree frog).\n\n#TheAnimatedZoo #TreeFrog #RainforestAnimals #AnimalFacts #KidsLearning",
   "tags": [
@@ -7615,7 +7615,9 @@
    "#RainforestAnimals",
    "#AnimalFacts",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "CFtkaqBnPWk",
+  "thumb_set": true
  },
  {
   "file": "cartoon/za_ep60.mp4",

@@ -6388,12 +6388,12 @@
   "date": "2027-01-06",
   "time": "7:30 AM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_short_90",
   "from": "zc_ep48",
   "res": "2160x3840",
   "watermark": "top",
-  "note": "Claimed and built Dec 15 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfX7rD3RCWjXBRdeRxP): Desert week, how a camel kneels down, a FLOW lesson (one story without stops, one random quiz at the end): tough pads on Mama's knees and chest protect her from the hot sand; a camel kneels front legs first, then back legs; Sandy mixes up the order (story, not a fact) and tries again; when a camel lies down air can still flow under its body, which helps keep it cool; getting up is back legs first, then front legs. Facts read at the source that day (NHM, Oakland Zoo, Louisville Zoo, fohn.net, Cornell, Collette, The Roving Gypsy; quotes in the episode docstring). New kneeling camel rigs (art_zc_ep48.py), not seen by the owner yet. Run note docs/cartoon/runs/zc_ep48.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 15 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfX7rD3RCWjXBRdeRxP): Desert week, how a camel kneels down, a FLOW lesson (one story without stops, one random quiz at the end): tough pads on Mama's knees and chest protect her from the hot sand; a camel kneels front legs first, then back legs; Sandy mixes up the order (story, not a fact) and tries again; when a camel lies down air can still flow under its body, which helps keep it cool; getting up is back legs first, then front legs. Facts read at the source that day (NHM, Oakland Zoo, Louisville Zoo, fohn.net, Cornell, Collette, The Roving Gypsy; quotes in the episode docstring). New kneeling camel rigs (art_zc_ep48.py), not seen by the owner yet. Run note docs/cartoon/runs/zc_ep48.md. NOT uploaded: the daily run schedules it. | Scheduled by the Dec 16 daily run (session_014CFVfWsuoZjGM9qFdf26he) for 2027-01-06 7:30 AM ET; Studio confirmation read.",
   "description": "Which legs does a camel bend first? Watch Mama camel! A camel kneels down front legs first, onto its knees, while its back end is still up high; then the back legs fold, and it rests on its chest. Sandy the baby camel tries it too. A quick animal story for kids from “How Does a Camel Kneel Down?”.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nCornell University Career Services (Wendy Chen: Camel rides); Collette (How to ride a camel); The Roving Gypsy (Take a camel ride in Cairo).\n\n#TheAnimatedZoo #Camel #DesertAnimals #AnimalFacts #KidsLearning #Shorts",
   "tags": [
    "how does a camel kneel down",
@@ -6417,7 +6417,9 @@
    "#AnimalFacts",
    "#KidsLearning",
    "#Shorts"
-  ]
+  ],
+  "video_id": "onD13dzYHkU",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep48_short3.mp4",

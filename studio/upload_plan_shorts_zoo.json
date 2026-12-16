@@ -6642,12 +6642,12 @@
   "date": "2027-01-06",
   "time": "7:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_short_90",
   "from": "zc_ep50",
   "res": "2160x3840",
   "watermark": "top",
-  "note": "Claimed and built Dec 16 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfXqzW7hAmbnMLjcDdL): Farm week, what a pig does with its snout, a FLOW lesson (one story without stops, one random quiz at the end): Clover the lamb and Milo follow Rosie the pig on a breakfast walk, nose first: pigs do not see very well but have a great sense of smell (no animal on the farm smells better); the nostrils are on the snout; the hard track is too hard, the soft soil behind the barn is dug: rooting; the snout's flat, round disc, strong and bendy, very good at feeling things; a worm pops up and wriggles back; under the apple tree the leaves are pushed aside and a sweet root is dug up: pigs like to eat roots and vegetables. Facts read at the source that day (National Geographic Kids, The Old Farmer's Almanac, FOUR PAWS UK, Countryfile, FarmHealthOnline, Swine Extension, Rutgers 4-H; quotes in the episode docstring). NEW: Rosie the pig as a speaking rig (art_zc_ep50.py, the look of za_ep45's pig) with an existing voice setting (Penny's af_sarah), not seen or heard by the owner yet. Run note docs/cartoon/runs/zc_ep50.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 16 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfXqzW7hAmbnMLjcDdL): Farm week, what a pig does with its snout, a FLOW lesson (one story without stops, one random quiz at the end): Clover the lamb and Milo follow Rosie the pig on a breakfast walk, nose first: pigs do not see very well but have a great sense of smell (no animal on the farm smells better); the nostrils are on the snout; the hard track is too hard, the soft soil behind the barn is dug: rooting; the snout's flat, round disc, strong and bendy, very good at feeling things; a worm pops up and wriggles back; under the apple tree the leaves are pushed aside and a sweet root is dug up: pigs like to eat roots and vegetables. Facts read at the source that day (National Geographic Kids, The Old Farmer's Almanac, FOUR PAWS UK, Countryfile, FarmHealthOnline, Swine Extension, Rutgers 4-H; quotes in the episode docstring). NEW: Rosie the pig as a speaking rig (art_zc_ep50.py, the look of za_ep45's pig) with an existing voice setting (Penny's af_sarah), not seen or heard by the owner yet. Run note docs/cartoon/runs/zc_ep50.md. NOT uploaded: the daily run schedules it. | Scheduled by the Dec 16 daily run (session_014CFVfWsuoZjGM9qFdf26he) for 2027-01-06 7:30 PM ET; Studio confirmation read.",
   "thumb_text": "PUSH!",
   "description": "How does a pig dig in the soil? Watch this pink snout! Pigs dig in the soil with their snouts to look for food, and this digging is called rooting. At the end of a pig's snout is a flat, round disc, strong and bendy, just right for digging, and very good at feeling things. Clover the lamb and Milo the bluebird follow Rosie the pig behind the barn. A quick animal story for kids from “What Does a Pig Do With Its Snout?”.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (Pig); The Old Farmer's Almanac (The Perks of Pigs); FOUR PAWS UK (10 facts about pigs); Countryfile.com (woolly pigs); FarmHealthOnline (Pig behaviour); Swine Extension (Why do pigs root?); Rutgers 4-H Animal Science (Don't Root For That).\n\n#TheAnimatedZoo #Pig #FarmAnimals #AnimalFacts #KidsLearning #Shorts",
   "tags": [
@@ -6672,7 +6672,9 @@
    "#AnimalFacts",
    "#KidsLearning",
    "#Shorts"
-  ]
+  ],
+  "video_id": "vNvUNLEo6Ok",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep50_short3.mp4",

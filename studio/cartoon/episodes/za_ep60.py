@@ -244,7 +244,7 @@ SHOTS = [
       words=[("w:Phew!", "PHEW!", .3, .26, .8, "sun"), ("w:gone!", "GONE!", .3, .42, .7, "pill")]),
     # ------------------------------------------------------------ OBSTACLE 2: can't see it: it lands by brown leaves and the blue is gone
     S("jungle", WIDE, "But look, over there! The flash lands on a twig, beside some old brown leaves. And all the blue is gone!", trans="iris", beat="obstacle2", tag="it lands: the blue is gone",
-      cam2=(1080, 560, 1700), actors=[MA(560), MI(820, 500)], props=[LEAVES(), BF(1700, 300, .24)],
+      cam2=(1080, 560, 1700), actors=[MA(560), MI(820, 500)], hide=["milo"], props=[LEAVES(), BF(1700, 300, .24)],      # render 3: Milo cut at the frame top, under NO BLUE?
       fx=[("face", 0.02, "mango", "happy"), ("walk", 0.1, "mango", 120, 1.6), *FLAP(0.02, 3.6), *GO(0.1, -300, 284, 3.4, ease="power1.out"), *CLOSE("w:lands", d=.4), ("face", "w:gone!", "mango", "wow"), ("lookat", "w:twig,", "mango", 4)],
       words=[("w:gone!", "NO BLUE?", .3, .3, .7, "pill")]),
     S("jungle", MC("jungle", 780, 140, 30, stage=[MA(680), MI(820, 500)]), "It was blue a moment ago. Now I can only see brown, brown, brown. Which one is the flash?", who="mango", beat="obstacle2", tag="Mango: only brown",
@@ -273,7 +273,7 @@ SHOTS = [
       actors=[MA(820), MI(560, 520)], hide=["milo"], props=[FLOWER(1100)], fx=[("face", 0.02, "mango", "happy"), ("arm", "w:Come", "mango", "r", -110), ("arm", "w:lovely", "mango", "r", -40), ("nod", "w:you.", "mango"), *WOBBLE("w:red", "fw", 2)],
       words=[("w:Come", "COME AND SEE!", .3, .26, .6, "pill")]),
     S("mangotree", (1060, 520, 1500), "Here comes the blue flash, zipping by. It flies over the flower, round the flower, and right past it.", beat="obstacle3", tag="it flies right past the flower",
-      cam2=(1080, 520, 1400), actors=[MA(820), MI(560, 520)], props=[FLOWER(1100), BF(200, 260, .24)],
+      cam2=(1080, 520, 1400), actors=[MA(820), MI(560, 520)], hide=["milo"], props=[FLOWER(1100), BF(200, 540, .24)],      # render 2: the butterfly flew above the frame (camera moved down for the feet);: Milo sat under the mark, cut at the frame top
       fx=[*FLAP(0.02, 9.0), *FLASH(0.3, 8.0), *GO(0.1, 840, 0, 2.0), *GO("w:over", 120, -100, 1.0), *GO("w:round", 180, 200, 1.2), *GO("w:past", 900, -300, 1.8, ease="power1.in"), ("face", "w:past", "mango", "wow"), ("lookat", "w:over", "mango", -6)],
       words=[("w:over", "OVER...", .82, .26, .55, "pill"), ("w:round", "ROUND...", .82, .38, .55, "pill"), ("w:past", "PAST!", .82, .5, .7, "sun")]),
     S("mangotree", MB("mangotree", 760, stage=[MA(820), MI(560, 520)]), "It didn't stop at all! That butterfly doesn't want the flower.", beat="obstacle3", tag="Milo: it didn't stop",
@@ -335,11 +335,11 @@ SHOTS = [
     S("leafbranch", (LAND[0] - 40, LAND[1] + 20, 560), "Look very closely. It uncurls a long, thin mouthpart, like a drinking straw, and sips the sweet fruit juice.", beat="fact", tag="fact: a drinking straw",
       cam2=(LAND[0] - 50, LAND[1] + 30, 500), actors=WAIT, hide=["mango", "milo"], props=[FRUIT(FRX, BR + 6, .62), BF(*LAND, .3, closed=True)],
       fx=[*SIP("w:uncurls"), *QUIVER("w:sips", 4), *DRIP("w:juice.")],
-      words=[("w:straw,", "A DRINKING STRAW", .5, .22, .5, "sun"), ("w:sips", "SIP, SIP...", .26, .4, .5, "pill")]),
+      words=[("w:straw,", "A DRINKING STRAW", .3, .22, .42, "sun"), ("w:sips", "SIP, SIP...", .3, .36, .45, "pill")]),
     S("leafbranch", (LAND[0] - 20, LAND[1] + 20, 620), "And it tastes the fruit with little tasters, on its legs!", beat="fact", tag="fact: it tastes with its legs",
       cam2=(LAND[0] - 20, LAND[1] + 30, 560), actors=WAIT, hide=["mango", "milo"], props=[FRUIT(FRX, BR + 6, .62), BF(*LAND, .3, closed=True)],
       fx=[*SIPPING(), ("to", "w:legs!", "#{p}bf-feet", {"y": -6, "duration": .2, "yoyo": True, "repeat": 5}, "its legs tap the fruit")],
-      words=[("w:tasters,", "TASTY LEGS!", .5, .22, .6, "sun")]),
+      words=[("w:tasters,", "TASTY LEGS!", .28, .24, .55, "sun")]),
     S("leafbranch", MC("leafbranch", 800, 140, 30, stage=WAIT), "So it doesn't want flowers. It wants old, squishy fruit, just like the fruit I didn't want!", who="mango", beat="solution", tag="Mango: it wants squishy fruit",
       actors=WAIT, hide=["milo"], fx=[("face", 0.02, "mango", "happy"), ("nod", "w:flowers.", "mango"), ("hop", "w:squishy", "mango"), TAIL("w:fruit!:2", 5)],
       words=[("w:squishy", "SQUISHY FRUIT!", .74, .26, .6, "sun")]),
@@ -363,8 +363,8 @@ SHOTS = [
       words=[(TB(8), "WHAT A TREAT!", .7, .3, .62, "pill")]),
     # ------------------------------------------------------------ WARM ENDING: evening; the callback to the morning's blue flash
     S("jungle_eve", WIDE, "Now the sky turns orange and gold. The butterfly opens its wings, and flutters away. Blue, brown, blue.", trans="iris", beat="ending", tag="evening: the butterfly flutters away",
-      cam2=(1000, 540, 1760), actors=[MA(760, 934), MI(1040, 520)], props=[BF(900, 600, .26, closed=True)],
-      fx=[("face", 0.02, "mango", "happy"), *OPEN("w:opens"), *FLAP("w:opens", 6.0), *FLASH("w:flutters", 4.0), *GO("w:flutters", 900, -420, 4.0), ("lookat", "w:away.", "mango", -8)],
+      cam2=(1000, 540, 1760), actors=[MA(760, 934), MI(1040, 520)], props=[BF(900, 640, .26, closed=True)],      # render 3: the flight crossed Milo's face
+      fx=[("face", 0.02, "mango", "happy"), *OPEN("w:opens"), *FLAP("w:opens", 6.0), *FLASH("w:flutters", 4.0), *GO("w:flutters", 1100, -60, 4.0), ("lookat", "w:away.", "mango", -8)],
       words=[("w:gold.", "ORANGE AND GOLD", .27, .26, .55, "sun")]),
     S("jungle_eve", MC("jungle_eve", 800, 140, 30, stage=[MA(760, 934), MI(1040, 520)]), "This morning, a blue flash zipped past my branch. Now I know it was a butterfly, hungry for fruit.", who="mango", beat="ending", tag="Mango: now I know",
       actors=[MA(760, 934), MI(1040, 520)], hide=["milo"], fx=[("face", 0.02, "mango", "happy"), ("hop", "w:know", "mango"), ("nod", "w:fruit.", "mango"), TAIL("w:butterfly,", 5)],
@@ -395,7 +395,7 @@ SHOTS += QUIZ + [
     S("jungle_eve", WIDE, "What a bright, fluttery day. Thank you, Mango, for sitting so still!", beat="ending", tag="goodbye friends",
       cam2=(900, 600, 1700), actors=[MA(760, 934), MI(1040, 520)],
       fx=[("face", 0.02, "mango", "happy"), ("hop", "w:Thank", "milo"), ("nod", "w:still!", "mango"), TAIL("w:fluttery", 4)],
-      words=[("w:Thank", "THANK YOU, MANGO!", .5, .26, .66, "sun")]),
+      words=[("w:Thank", "THANK YOU, MANGO!", .3, .26, .6, "sun")]),
     # the goodbye asks to like and subscribe (owner, Nov 27 2026 7:29 PM): Milo alone, the last shot before the closing intro
     S("zoo_eve", (1180, 400, 1000), SUBSCRIBE_LINE, beat="ending", tag="goodbye: like and subscribe", cam2=(1180, 410, 1100), hide=["mango"],
       fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo")],
@@ -405,7 +405,7 @@ SHOTS += QUIZ + [
 
 # thumbnail (thumb.py): one object: a big open blue morpho on a green leaf, Mango peeking; 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "za_ep60": {"place": "leafbranch", "cam": (1000, 470, 1100), "actors": [("monkey", 560, BR, .7, False)],
+    "za_ep60": {"place": "leafbranch", "cam": (1000, 470, 1100), "actors": [("monkey", 640, BR, .7, False)],
                 "props": [(A.oldfruit, 1080, BR + 6, .8), (A.morpho, 1090, BR - 230, .62)],
-                "words": [("SO SHINY!", 960, 160, 130, "sun", -4)]},
+                "words": [("SO SHINY!", 470, 150, 112, "sun", -4)]},
 }

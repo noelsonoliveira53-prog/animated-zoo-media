@@ -87,7 +87,7 @@ def toeboard(pid):
         toes += f'<path d="{d}" stroke="{ln}" stroke-width="96" stroke-linecap="round"/><path d="{d}" stroke="{c["dark"]}" stroke-width="76" stroke-linecap="round"/>'
         pads += (f'<g id="{pid}-pad{k}"><circle cx="{x}" cy="{y}" r="74" fill="{c["toe"]}" stroke="{ln}" stroke-width="9"/>'
                  f'<circle cx="{x - 22}" cy="{y - 24}" r="18" fill="#fff" opacity=".55"/></g>')
-        wet += (f'<circle cx="{x}" cy="{y}" r="80" fill="#bfe6fb" opacity=".45"/>'
+        wet += (f'<circle cx="{x}" cy="{y}" r="80" fill="#bfe6fb" opacity=".2"/>'
                 f'<circle cx="{x + 30}" cy="{y + 22}" r="11" fill="#e8f7ff" stroke="#58b9e8" stroke-width="4"/><circle cx="{x - 34}" cy="{y + 30}" r="8" fill="#e8f7ff" stroke="#58b9e8" stroke-width="4"/>'
                 f'<path d="M{x - 44} {y - 6} q20 -30 52 -36" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" opacity=".9"/>')
     palm = (f'<ellipse cx="0" cy="190" rx="170" ry="120" fill="{c["dark"]}" stroke="{ln}" stroke-width="10"/>'

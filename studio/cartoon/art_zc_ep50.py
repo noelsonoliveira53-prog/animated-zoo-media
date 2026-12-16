@@ -141,6 +141,6 @@ def rosiethumb(p):
     big = f'<g transform="translate(-330 20) scale(2.0)">{rosie(p + "r", down=40)}</g>'
     clods = "".join(f'<g transform="translate({x} {y}) scale({s})"><path d="M-26 -10 q-6 -26 20 -30 q30 -6 34 18 q4 26 -24 28 q-26 2 -30 -16Z" fill="{SOIL[0]}" stroke="{SOIL[1]}" stroke-width="6"/></g>'
                     for x, y, s in ((420, -200, 2.4), (560, -60, 2.0), (330, -360, 1.8), (600, -300, 1.6), (480, -470, 1.3)))
-    ground = f'<path d="M-900 0 Q0 -30 900 0 L900 500 L-900 500Z" fill="{SOIL[0]}"/><path d="M120 10 Q300 -90 520 10Z" fill="{SOIL[1]}"/>'
-    waves = f'<g transform="translate(150 -330) scale(2.2)">{A08.nose_waves(p + "w")}</g>'
+    ground = f'<path d="M-2400 10 Q0 -30 2400 10 L2400 900 L-2400 900Z" fill="{SOIL[0]}"/><path d="M120 14 Q320 -80 560 14Z" fill="{SOIL[1]}"/>'
+    waves = f'<g transform="translate(380 -40) scale(2.0)">{A08.nose_waves(p + "w")}</g>'
     return f'<g id="{p}">{ground}{big}{clods}{waves}</g>'

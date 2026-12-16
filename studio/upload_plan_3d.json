@@ -7674,12 +7674,42 @@
   "date": "2026-12-19",
   "time": "5:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "What Does a Pig Do With Its Snout?",
-  "note": "Claimed Dec 16 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfXqzW7hAmbnMLjcDdL): Farm week, what a pig does with its snout, a FLOW lesson. Building.",
-  "series": "Animal Facts with Milo"
+  "note": "Claimed and built Dec 16 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfXqzW7hAmbnMLjcDdL): Farm week, what a pig does with its snout, a FLOW lesson (one story without stops, one random quiz at the end): Clover the lamb and Milo follow Rosie the pig on a breakfast walk, nose first: pigs do not see very well but have a great sense of smell (no animal on the farm smells better); the nostrils are on the snout; the hard track is too hard, the soft soil behind the barn is dug: rooting; the snout's flat, round disc, strong and bendy, very good at feeling things; a worm pops up and wriggles back; under the apple tree the leaves are pushed aside and a sweet root is dug up: pigs like to eat roots and vegetables. Facts read at the source that day (National Geographic Kids, The Old Farmer's Almanac, FOUR PAWS UK, Countryfile, FarmHealthOnline, Swine Extension, Rutgers 4-H; quotes in the episode docstring). NEW: Rosie the pig as a speaking rig (art_zc_ep50.py, the look of za_ep45's pig) with an existing voice setting (Penny's af_sarah), not seen or heard by the owner yet. Run note docs/cartoon/runs/zc_ep50.md. NOT uploaded: the daily run schedules it.",
+  "series": "Animal Facts with Milo",
+  "description": "What does a pig do with its snout? A pink nose pushes into the ground, and soil flies everywhere... what is it doing? Spend one sunny morning on the farm with Milo the bluebird, Clover the lamb and Rosie the pig, nose first: a gentle animal story for ages 2-6, with a little quiz at the end.\nKids see that pigs dig in the soil with their snouts to search for food, and that this digging is called rooting; that pigs do not see very well, but have a great sense of smell; that a pig's nostrils are on its snout; that the end of the snout is a flat, round disc, strong and bendy, just right for digging, and very good at feeling things; and that pigs like to eat roots and vegetables.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (Pig); The Old Farmer's Almanac (The Perks of Pigs); FOUR PAWS UK (10 facts about pigs); Countryfile.com (woolly pigs); FarmHealthOnline (Pig behaviour); Swine Extension (Why do pigs root?); Rutgers 4-H Animal Science (Don't Root For That).\n\n#TheAnimatedZoo #Pig #FarmAnimals #AnimalFacts #KidsLearning",
+  "tags": [
+   "what does a pig do with its snout",
+   "pig snout",
+   "pigs for kids",
+   "pig facts for kids",
+   "why do pigs dig",
+   "pig rooting",
+   "farm animals for kids",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Clover the lamb",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep50.jpg",
+  "thumb_text": "SNIFF!",
+  "seconds": 349.0,
+  "hashtags_topic": [
+   "#Pig",
+   "#FarmAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Pig",
+   "#FarmAnimals",
+   "#AnimalFacts",
+   "#KidsLearning"
+  ]
  }
 ]

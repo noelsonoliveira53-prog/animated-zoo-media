@@ -317,7 +317,7 @@ SHOTS = [
       fx=[*DIG(0.1, 2), *SCATTER("w:aside"), ("show", "w:down", "pl", None, False), HEAP("w:down", 2.4), *DIG("w:roots", 3), *FLING("w:roots", "so"), ("face", 0.02, "rosie", "happy")],
       words=[("w:swish,", "SWISH!", .3, .3, .9, "sun", (.5, .32), .8)]),
     S("meadow", NC("meadow", M_DIG, 780), "Deeper and deeper she digs, until... out comes a big, round, orange root!", part=3, tag="out comes a root",
-      actors=M_DIG, hide=["clover", "milo"], pcam=NV("meadow", M_DIG), cam2=NC("meadow", M_DIG, 720), pcam2=NV("meadow", M_DIG, 940),
+      actors=M_DIG, hide=["clover", "milo"], pcam=(615, 746, 1080), cam2=NC("meadow", M_DIG, 720), pcam2=(615, 746, 1060),
       props=[PILE(_mn[0] + 30, GT, hidden=False), SOIL("so", _mn[0] + 20, GT), ROOT(_mn[0] + 150, GT - 50)],
       fx=[*DIG(0.1, 4), *FLING("w:Deeper", "so"), *FLING("w:digs,", "so", 200), ("show", "w:out", "rt"), ("face", "w:root!", "rosie", "wow")],
       words=[("w:root!", "A ROOT!", .76, .24, .9, "sun", (.5, .32), .8)]),
@@ -341,7 +341,7 @@ SHOTS = [
     S("meadow", MIH("meadow", M_ALL), "And it found breakfast all by itself, under the leaves and the soil! What a clever snout, Rosie.", part=3, tag="Milo: what a clever snout",
       actors=M_ALL, hide=["clover", "rosie"], pcam=MIV("meadow", M_ALL), cam2=MIH("meadow", M_ALL, 640), pcam2=MIV("meadow", M_ALL, 1000),
       fx=[("face", 0.02, "milo", "happy"), MFLAP("w:breakfast,", 5), ("hop", "w:clever", "milo")],
-      words=[("w:clever", "CLEVER SNOUT!", .3, .62, .8, "sun", (.5, .62), .8)]),
+      words=[("w:clever", "CLEVER SNOUT!", .3, .62, .8, "sun", (.5, .32), .8)]),
     S("meadow", RH("meadow", M_ALL, 760), "Thank you for following my nose with me, Clover. Will you sniff for lunch with me later?", who="rosie", part=3, tag="Rosie: thank you, Clover",
       actors=M_ALL, hide=["clover", "milo"], pcam=RV("meadow", M_ALL), cam2=RH("meadow", M_ALL, 700), pcam2=RV("meadow", M_ALL, 1000),
       fx=[("face", 0.02, "rosie", "happy"), ("hop", "w:Clover.", "rosie"), SNIFF("w:later?", 2)],
@@ -420,9 +420,9 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep50": {"place": "nook", "cam": (1060, 700, 1200), "actors": [], "props": [(A.rosiethumb, 900, 900, .55)],
+    "zc_ep50": {"place": "farm", "cam": (1060, 700, 1200), "actors": [], "props": [(A.rosiethumb, 900, 900, .55)],
                 "words": [("SNIFF!", 560, 260, 190, "sun", -5)]},
-    "zc_ep50_short1": {"place": "farm_dawn", "cam": (1100, 760, 1000), "actors": [], "props": [(A.rosie, 1000, 945, 1.2), (A.whiff, 1380, 900, 1.4)],
+    "zc_ep50_short1": {"place": "farm_dawn", "cam": (1100, 760, 1000), "actors": [], "props": [(A.rosie, 940, 945, 1.2), (A.whiff, 1250, 880, 1.2)],
                        "words": [("BEST NOSE!", 540, 1640, 170, "sun")]},
     "zc_ep50_short2": {"place": "paper_blue", "cam": (960, 600, 1500), "actors": [], "props": [(A.snoutboard, 960, 640, 1.0)],
                        "words": [("PUSH!", 540, 1640, 200, "sun")]},

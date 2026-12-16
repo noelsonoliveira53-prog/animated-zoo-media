@@ -224,8 +224,9 @@ SHOTS = [
       actors=SHORE, hide=["milo"], fx=[("face", 0.02, "poppy", "wow"), LOOK(0.02, 4), ("nod", "w:place.", "poppy"), ("face", "w:meet", "poppy", "happy"), ("hop", "w:carrying", "poppy")],
       words=[("w:walk,", "NO WALKING TREES!", .3, .22, .5, "pill"), ("w:meet", "MEET THEM!", .3, .36, .7, "sun")]),
     S("arctic", MC("arctic", 820, stage=SHORE), "I'm Milo the bluebird, and Poppy the polar bear cub is my friend. Off we go, after the walking branches!", beat="hook", tag="hook: Milo",
-      actors=SHORE, hide=["poppy"], fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Milo", "milo"), ("hop", "w:Off", "milo")],
-      words=[("w:Milo", "MILO!", .3, .26, .8, "sun")]),
+      cam2=(MC("arctic", 820, stage=SHORE)[0], MC("arctic", 820, stage=SHORE)[1], 700), actors=SHORE, hide=["poppy"],
+      fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Milo", "milo"), ("hop", "w:friend.", "milo"), ("hop", "w:Off", "milo")],
+      words=[("w:Milo", "MILO!", .3, .26, .8, "sun"), ("w:Off", "OFF WE GO!", .72, .3, .6, "pill")]),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # the main intro, right after the hook, entering on a cut
     # ------------------------------------------------------------ GOAL, then OBSTACLE 1: too far: the branches walk away over the hill
     S("arctic", WIDE, "So Poppy pads across the snow, as fast as her big paws can go. But the branches walk on, toward the big white hill.", trans="iris", beat="goal", tag="Poppy hurries after them",
@@ -307,7 +308,7 @@ SHOTS = [
       cam2=(900, 600, 1700), actors=WAIT, props=[LICH(LCX, GA + 30, .62), DRIFT(640, GA + 50, .5, 640, "bk2")],
       fx=[*LC_OPEN(), ("face", 0.02, "poppy", "happy"), ("nod", "w:quiet", "poppy"), ("hop", "w:Milo", "milo"), ("to", "w:still", "#{p}poppy", {"y": "+=6", "duration": .8, "yoyo": True, "repeat": 3, "ease": "sine.inOut"}, "Poppy breathes slowly")],
       words=[("w:quiet", "QUIET AS SNOW", .5, .24, .6, "sun")]),
-    S("arctic", WIDE, "Step, step, step. Over the big drift come the branches, and under them walks a reindeer!", beat="solution", tag="a reindeer walks in",
+    S("arctic", WIDE, "Step, step, step. In come the branches, and under them walks a reindeer!", beat="solution", tag="a reindeer walks in",
       cam2=(1000, 560, 1800), actors=WAIT, props=[LICH(LCX, GA + 30, .62), DRIFT(640, GA + 50, .5, 640, "bk2"), RD(FX0 + 120)],
       fx=[*LC_OPEN(), ("face", 0.02, "poppy", "happy"), *WALK("w:Step,:1", -(FX0 + 120 - RDX), 6.0), *EAR("w:reindeer!", 2), ("face", "w:reindeer!", "poppy", "wow"), TAIL(1.0, 5)[0]],
       words=[("w:Step,:1", "STEP, STEP!", .3, .26, .6, "pill"), ("w:reindeer!", "A REINDEER!", .62, .24, .7, "sun")]),
@@ -319,7 +320,7 @@ SHOTS = [
       actors=WAIT, hide=["milo"], props=[DRIFT(640, GA + 50, .5, 640, "bk2")], fx=[("face", 0.02, "poppy", "wow"), ("face", "w:reindeer,", "poppy", "happy"), ("nod", "w:along!", "poppy")],
       words=[("w:reindeer,", "A REINDEER!", .3, .24, .7, "sun")]),
     S("arctic", (RDX - 120, 760, 1000), "The reindeer scrapes the snow away, with its hooves. Scrape, scrape, scrape! It is digging for its food.", beat="fact", tag="fact: it scrapes the snow with its hooves",
-      cam2=(RDX - 120, 760, 920), actors=WAIT, hide=["poppy", "milo"], props=[RD(RDX), LICH(LCX, GA + 30, .62), PUFF(LCX + 80, GA + 10, .6)],
+      cam2=(RDX - 120, 760, 920), actors=WAIT, hide=["poppy", "milo"], props=[RD(RDX), LICH(LCX, GA + 30, .62), PUFF(RDX - 45, GA + 6, .6)],
       fx=[*DOWN(0.1), *SCRAPE("w:scrapes", 3), *PUFFS("w:scrapes", 2), *SCRAPE("w:Scrape,:1", 5), *PUFFS("w:Scrape,:1", 3), *UNCOVER("w:digging", d=1.2)],
       words=[("w:hooves.", "HOOVES!", .72, .2, .8, "sun"), ("w:Scrape,:1", "SCRAPE, SCRAPE!", .72, .32, .55, "pill")]),
     S("arctic", (LCX + 40, 830, 760), "Under the snow, there is lichen. Some people call it reindeer moss. Munch, munch, munch!", beat="fact", tag="fact: lichen under the snow",
@@ -327,7 +328,7 @@ SHOTS = [
       fx=[*LC_OPEN(), ("to", "w:lichen.", "#{p}lc-moss", {"scale": 1.1, "transformOrigin": "50% 100%", "duration": .4, "yoyo": True, "repeat": 3}, "the lichen"), *MUNCH("w:Munch,:1", 7), *EAR(0.5, 2)],
       words=[("w:lichen.", "LICHEN!", .74, .2, .8, "sun"), ("w:moss.", "REINDEER MOSS", .74, .32, .5, "pill")]),
     S("arctic", WIDE, "And here comes another reindeer, a mama, with smaller antlers. She scrapes, and she munches too.", beat="fact", tag="the mama reindeer",
-      cam2=(1040, 560, 1800), actors=WAIT, props=[LICH(LCX, GA + 30, .62), LICH(LMX, GA + 34, .55, "lc2"), DRIFT(640, GA + 50, .5, 640, "bk2"), RD(RDX, graze=True), RM(FX0 + 80), PUFF(LMX + 60, GA + 14, .5)],
+      cam2=(1040, 560, 1800), actors=WAIT, props=[LICH(LCX, GA + 30, .62), LICH(LMX, GA + 34, .55, "lc2"), DRIFT(640, GA + 50, .5, 640, "bk2"), RD(RDX, graze=True), RM(FX0 + 80), PUFF(RMX - 40, GA + 8, .5)],
       fx=[*LC_OPEN(), *MUNCH(0.2, 9), *WALK("w:here", -(FX0 + 80 - RMX), 4.0, "rm", "the mama reindeer walks in"), *DOWN("w:scrapes,", "rm"), *SCRAPE("w:scrapes,", 4, "rm"), *PUFFS("w:scrapes,", 2), *UNCOVER("w:munches", "lc2", 1.0), *MUNCH("w:munches", 4, "rm")],
       words=[("w:mama,", "A MAMA!", .7, .26, .7, "sun")]),
     S("arctic", (RMX - 60, 690, 900), "Papa and mama reindeer can both grow antlers. In most other kinds of deer, only the papas do!", beat="fact", tag="fact: mamas grow antlers too",
@@ -385,8 +386,8 @@ for n, question, options, correct, (line, word) in QS:
                   props=[LICH(LCX, GA + 30, .62), RD(RDX, graze=n % 2 == 0)],
                   fx=[*LC_OPEN(), *(MUNCH(0.2, 9) if n % 2 == 0 else EAR(0.4, 3)), ("signs", f"w:{last}", options, correct, "wait:2.0")]))
     QUIZ.append(S("arctic", (RDX - 100, 700, 1000), line, beat="quiz", part=0, tag=f"quiz {n}: {options[correct].lower()}", actors=WAIT, hide=["poppy", "milo"],
-                  cam2=(RDX - 100, 700, 940), props=[LICH(LCX, GA + 30, .62), RD(RDX, graze=n % 2 == 1), PUFF(LCX + 80, GA + 10, .6)],
-                  fx=[*LC_OPEN(), *(SCRAPE(0.3, 4) + PUFFS(0.3, 2) if n % 2 == 1 else EAR(0.3, 3))],
+                  cam2=(RDX - 100, 700, 940), props=[LICH(LCX, GA + 30, .62), RD(RDX, graze=n % 2 == 1)],
+                  fx=[*LC_OPEN(), *(SCRAPE(0.3, 4) if n % 2 == 1 else EAR(0.3, 3))],
                   words=[(f"w:{line.split()[0]}", word, .3, .24, .8, "sun")]))
 
 SHOTS += QUIZ + [
@@ -404,7 +405,7 @@ SHOTS += QUIZ + [
 
 # thumbnail (thumb.py): one object: big antlers sticking up over a snowdrift, Poppy peeking; 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "za_ep59": {"place": "arctic", "cam": (1240, 640, 1100), "actors": [PB(820, GA, .62)],
+    "za_ep59": {"place": "arctic", "cam": (1240, 640, 1100), "actors": [("bear", 780, GA, .66, False)],
                 "props": [(lambda q: A.antup(q, 1.0), 1360, BT + 6, .62), (lambda q: A51.bank(q, 900), BX, GA + 6, 1.0)],
-                "words": [("WALKING TREES?", 1240, 150, 120, "sun", -4)]},
+                "words": [("WALKING TREES?", 960, 160, 130, "sun", -4)]},
 }

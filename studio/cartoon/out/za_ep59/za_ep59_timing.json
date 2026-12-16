@@ -1,6 +1,6 @@
 {
  "id": "za_ep59",
- "total": 337.8571666666666,
+ "total": 336.6071666666666,
  "bpm": 96,
  "beats": [
   0.0,
@@ -541,17 +541,15 @@
   334.375,
   335.0,
   335.625,
-  336.25,
-  336.875,
-  337.5
+  336.25
  ],
  "plan": {
-  "length": 337.9,
+  "length": 336.6,
   "shots": 55,
-  "visual_changes": 443,
+  "visual_changes": 444,
   "mean_gap": 0.76,
-  "longest_gap": 5.56,
-  "longest_gap_at": 208.8,
+  "longest_gap": 5.58,
+  "longest_gap_at": 207.5,
   "over_6s": [],
   "places": [
    "arctic",
@@ -564,13 +562,13 @@
   ],
   "picture_boards": [],
   "questions": 3,
-  "longest_without_question": 284.4,
+  "longest_without_question": 283.1,
   "first_words_at": 0.42,
-  "shot_mean": 6.14,
+  "shot_mean": 6.12,
   "main_intro": {
    "at": [
     22.8,
-    321.9
+    320.6
    ],
    "seconds": 30.4
   },
@@ -590,16 +588,16 @@
   "quiz": {
    "questions": 2,
    "at": [
-    284.4,
-    295.3
+    283.1,
+    294.1
    ]
   },
   "lines_from_earlier_episodes": [],
   "fails": [],
-  "words_placed": "736/736",
+  "words_placed": "733/733",
   "sync": {
-   "pauses_checked": 56,
-   "onset_err_mean_ms": 25.2,
+   "pauses_checked": 55,
+   "onset_err_mean_ms": 24.5,
    "onset_err_max_ms": 90.0,
    "suspect_words": [],
    "cuts": 54,
@@ -705,9 +703,19 @@
    "MILO!"
   ],
   [
+   18.29,
+   "action",
+   "milo hops"
+  ],
+  [
    19.53,
    "action",
    "milo hops"
+  ],
+  [
+   19.53,
+   "word",
+   "OFF WE GO!"
   ],
   [
    22.81,
@@ -1755,934 +1763,969 @@
    "STEP, STEP!"
   ],
   [
-   173.21,
+   171.94,
    "action",
    "an ear twitches"
   ],
   [
-   173.21,
+   171.94,
    "action",
    "poppy looks wow"
   ],
   [
-   173.21,
+   171.94,
    "word",
    "A REINDEER!"
   ],
   [
-   174.38,
+   173.12,
    "new shot",
    "the snowy Arctic fact: antlers"
   ],
   [
-   175.32,
+   174.04,
    "action",
    "an ear twitches"
   ],
   [
-   175.32,
+   174.04,
    "word",
    "ANTLERS!"
   ],
   [
-   177.73,
+   176.45,
    "action",
    "the reindeer tips its antlers"
   ],
   [
-   177.73,
+   176.45,
    "word",
    "MADE OF BONE"
   ],
   [
-   181.25,
+   180.0,
    "new shot",
    "the snowy Arctic Poppy: a reindeer!"
   ],
   [
-   181.27,
+   180.02,
    "action",
    "poppy looks wow"
   ],
   [
-   182.73,
+   181.45,
    "action",
    "poppy looks happy"
   ],
   [
-   182.73,
+   181.45,
    "word",
    "A REINDEER!"
   ],
   [
-   183.43,
+   182.15,
    "action",
    "poppy nods"
   ],
   [
-   184.38,
+   183.12,
    "new shot",
    "the snowy Arctic fact: it scrapes the snow with its hooves"
   ],
   [
-   184.47,
+   183.22,
    "action",
    "the reindeer bends down"
   ],
   [
-   185.17,
+   183.89,
    "action",
    "it scrapes the snow with its front hoof"
   ],
   [
-   185.17,
+   183.89,
    "action",
    "snow flies up"
   ],
   [
-   186.85,
+   185.57,
    "word",
    "HOOVES!"
   ],
   [
-   187.97,
+   186.69,
    "action",
    "it scrapes the snow with its front hoof"
   ],
   [
-   187.97,
+   186.69,
    "action",
    "snow flies up"
   ],
   [
-   187.97,
+   186.69,
    "word",
    "SCRAPE, SCRAPE!"
   ],
   [
-   190.44,
+   189.16,
    "action",
    "the snow is scraped away: lichen!"
   ],
   [
-   192.19,
+   190.94,
    "new shot",
    "the snowy Arctic fact: lichen under the snow"
   ],
   [
-   192.69,
+   191.44,
    "action",
    "an ear twitches"
   ],
   [
-   193.53,
+   192.26,
    "action",
    "the lichen"
   ],
   [
-   193.53,
+   192.26,
    "word",
    "LICHEN!"
   ],
   [
-   196.14,
+   194.87,
    "word",
    "REINDEER MOSS"
   ],
   [
-   197.16,
+   195.89,
    "action",
    "munch, munch"
   ],
   [
-   199.06,
+   197.81,
    "new shot",
    "the snowy Arctic the mama reindeer"
   ],
   [
-   199.26,
+   198.01,
    "action",
    "munch, munch"
   ],
   [
-   199.5,
+   198.22,
    "action",
    "the mama reindeer walks in"
   ],
   [
-   201.4,
+   200.12,
    "word",
    "A MAMA!"
   ],
   [
-   204.37,
+   203.09,
    "action",
    "it scrapes the snow with its front hoof"
   ],
   [
-   204.37,
+   203.09,
    "action",
    "snow flies up"
   ],
   [
-   204.37,
+   203.09,
    "action",
    "the reindeer bends down"
   ],
   [
-   205.31,
+   204.03,
    "action",
    "munch, munch"
   ],
   [
-   205.31,
+   204.03,
    "action",
    "the snow is scraped away: lichen!"
   ],
   [
-   206.56,
+   205.31,
    "new shot",
    "the snowy Arctic fact: mamas grow antlers too"
   ],
   [
-   208.82,
+   207.54,
    "action",
    "an ear twitches"
   ],
   [
-   208.82,
+   207.54,
    "word",
    "MAMAS TOO!"
   ],
   [
-   214.38,
+   213.12,
    "new shot",
    "the snowy Arctic dancing branches"
   ],
   [
-   214.57,
+   213.32,
    "action",
    "munch, munch"
   ],
   [
-   214.88,
+   213.62,
    "action",
    "munch, munch"
   ],
   [
-   218.69,
+   217.41,
    "action",
    "the antlers bob up and down"
   ],
   [
-   220.51,
+   219.23,
    "word",
    "DANCING BRANCHES!"
   ],
   [
-   222.19,
+   220.94,
    "new shot",
    "the snowy Arctic Poppy: walking to lunch"
   ],
   [
-   222.21,
+   220.96,
    "action",
    "poppy looks happy"
   ],
   [
-   223.74,
+   222.46,
    "action",
    "poppy nods"
   ],
   [
-   223.74,
+   222.46,
    "word",
    "LUNCH!"
   ],
   [
-   225.07,
+   223.79,
    "action",
    "poppy looks"
   ],
   [
-   226.88,
+   225.62,
    "new shot",
    "the snowy Arctic fact: they live in the far north"
   ],
   [
-   226.9,
+   225.65,
    "action",
    "milo looks happy"
   ],
   [
-   229.67,
+   228.39,
    "action",
    "milo hops"
   ],
   [
-   229.67,
+   228.39,
    "word",
    "THE FAR NORTH"
   ],
   [
-   230.29,
+   229.01,
    "word",
    "THE ARCTIC"
   ],
   [
-   232.05,
+   230.77,
    "action",
    "milo hops"
   ],
   [
-   233.12,
+   231.88,
    "new shot",
    "the snowy Arctic Poppy says hello softly"
   ],
   [
-   233.15,
+   231.9,
    "action",
    "poppy looks happy"
   ],
   [
-   233.32,
+   232.07,
    "action",
    "munch, munch"
   ],
   [
-   233.38,
+   232.1,
    "action",
    "poppy nods"
   ],
   [
-   233.38,
+   232.1,
    "action",
    "the reindeer looks up"
   ],
   [
-   233.38,
+   232.1,
    "word",
    "HELLO..."
   ],
   [
-   233.83,
+   232.55,
    "action",
    "an ear twitches"
   ],
   [
-   235.77,
+   234.49,
    "action",
    "the reindeer bends down"
   ],
   [
-   236.47,
+   235.19,
    "action",
    "munch, munch"
   ],
   [
-   237.5,
+   236.25,
    "new shot",
    "the snowy Arctic the reindeer rhyme"
   ],
   [
-   237.52,
+   236.27,
    "action",
    "poppy looks happy"
   ],
   [
-   237.7,
+   236.45,
    "action",
    "munch, munch"
   ],
   [
-   237.8,
+   236.52,
    "action",
    "it scrapes the snow with its front hoof"
   ],
   [
-   237.8,
+   236.52,
    "word",
    "SCRAPE, SCRAPE!"
   ],
   [
-   239.47,
+   238.19,
    "action",
    "poppy nods"
   ],
   [
-   241.88,
+   240.6,
    "word",
    "ANTLERS TOO!"
   ],
   [
-   243.09,
+   241.81,
    "action",
    "poppy nods"
   ],
   [
-   243.54,
+   242.26,
    "action",
    "an ear twitches"
   ],
   [
-   245.31,
+   244.06,
    "new shot",
    "the snowy Arctic song: the reindeer tune"
   ],
   [
-   245.33,
+   244.08,
    "action",
    "poppy looks happy"
   ],
   [
-   245.43,
+   244.18,
    "action",
    "Poppy bobs to the tune"
   ],
   [
-   245.43,
+   244.18,
    "word",
    "SCRAPE, SCRAPE!"
   ],
   [
-   246.05,
+   244.8,
    "action",
    "munch, munch"
   ],
   [
-   246.05,
+   244.8,
    "action",
    "munch, munch"
   ],
   [
-   246.68,
+   245.43,
+   "action",
+   "milo hops"
+  ],
+  [
+   247.93,
    "action",
    "milo hops"
   ],
   [
    249.18,
-   "action",
-   "milo hops"
-  ],
-  [
-   250.43,
    "word",
    "MUNCH, MUNCH!"
   ],
   [
-   252.93,
+   251.68,
    "action",
    "milo hops"
   ],
   [
-   255.62,
+   254.38,
    "new place",
    "the Arctic shore in the evening evening: the reindeer walk on"
   ],
   [
-   255.65,
+   254.4,
    "action",
    "poppy looks happy"
   ],
   [
-   257.87,
+   256.62,
    "word",
    "PINK AND GOLD"
   ],
   [
-   259.62,
+   258.38,
    "action",
    "the reindeer walks"
   ],
   [
-   261.2,
+   259.95,
    "action",
    "poppy looks"
   ],
   [
-   263.75,
+   262.5,
    "new shot",
    "the Arctic shore in the evening the papa reindeer nods"
   ],
   [
-   264.95,
+   263.7,
    "action",
    "an ear twitches"
   ],
   [
-   267.45,
+   266.2,
    "action",
    "the reindeer nods"
   ],
   [
-   267.45,
+   266.2,
    "word",
    "A LITTLE NOD!"
   ],
   [
-   269.38,
+   268.12,
    "new shot",
    "the Arctic shore in the evening Milo: now we know"
   ],
   [
-   269.39,
+   268.14,
    "action",
    "milo looks happy"
   ],
   [
-   274.28,
+   273.03,
    "action",
    "milo hops"
   ],
   [
-   274.28,
+   273.03,
    "word",
    "NOW WE KNOW!"
   ],
   [
-   275.47,
+   274.22,
    "action",
    "milo hops"
   ],
   [
-   275.94,
+   274.69,
    "new shot",
    "the Arctic shore in the evening Poppy: goodnight, reindeer"
   ],
   [
-   275.96,
+   274.71,
    "action",
    "poppy looks happy"
   ],
   [
-   276.28,
+   275.03,
    "action",
    "poppy nods"
   ],
   [
-   276.28,
+   275.03,
    "word",
    "GOODNIGHT!"
   ],
   [
-   278.26,
+   277.01,
    "action",
    "poppy nods"
   ],
   [
-   280.94,
+   279.69,
    "new place",
    "the zoo at sunset quiz time"
   ],
   [
-   281.02,
+   279.77,
    "action",
    "milo hops"
   ],
   [
-   281.02,
+   279.77,
    "word",
    "QUIZ TIME!"
   ],
   [
-   282.54,
+   281.29,
    "action",
    "milo hops"
   ],
   [
-   283.75,
+   282.5,
    "action",
    "milo hops"
   ],
   [
-   284.38,
+   283.12,
    "new place",
    "the snowy Arctic quiz 1"
   ],
   [
-   284.77,
+   283.52,
    "action",
    "an ear twitches"
   ],
   [
-   287.85,
+   286.6,
    "sign",
    "YES"
   ],
   [
-   288.2,
+   286.95,
    "sign",
    "NO"
   ],
   [
-   288.75,
+   287.5,
    "thinking dot",
    "1"
   ],
   [
-   289.42,
+   288.17,
    "thinking dot",
    "2"
   ],
   [
-   290.1,
+   288.85,
    "thinking dot",
    "3"
   ],
   [
-   290.58,
+   289.33,
    "answer",
    "YES"
   ],
   [
-   291.88,
+   290.62,
    "new shot",
    "the snowy Arctic quiz 1: yes"
   ],
   [
-   291.99,
+   290.74,
    "word",
    "YES!"
   ],
   [
-   292.18,
+   290.93,
    "action",
    "it scrapes the snow with its front hoof"
   ],
   [
-   292.18,
-   "action",
-   "snow flies up"
-  ],
-  [
-   295.31,
+   294.06,
    "new shot",
    "the snowy Arctic quiz 2"
   ],
   [
-   295.51,
+   294.26,
    "action",
    "munch, munch"
   ],
   [
-   298.9,
+   297.65,
    "sign",
    "STICKS"
   ],
   [
-   299.25,
+   298.0,
    "sign",
    "ANTLERS"
   ],
   [
-   300.06,
+   298.81,
    "thinking dot",
    "1"
   ],
   [
-   300.73,
+   299.48,
    "thinking dot",
    "2"
   ],
   [
-   301.4,
+   300.15,
    "thinking dot",
    "3"
   ],
   [
-   301.89,
+   300.64,
    "answer",
    "ANTLERS"
   ],
   [
-   303.12,
+   301.88,
    "new shot",
    "the snowy Arctic quiz 2: antlers"
   ],
   [
-   303.34,
+   302.09,
    "word",
    "ANTLERS!"
   ],
   [
-   303.43,
+   302.18,
    "action",
    "an ear twitches"
   ],
   [
-   305.94,
+   304.69,
    "new place",
    "the Arctic shore in the evening goodbye friends"
   ],
   [
-   305.96,
+   304.71,
    "action",
    "poppy looks happy"
   ],
   [
-   308.53,
+   307.28,
    "action",
    "milo hops"
   ],
   [
-   308.53,
+   307.28,
    "word",
    "THANK YOU, POPPY!"
   ],
   [
-   310.3,
+   309.05,
    "action",
    "poppy nods"
   ],
   [
-   311.25,
+   310.0,
    "new place",
    "the zoo at sunset goodbye: like and subscribe"
   ],
   [
-   311.27,
+   310.02,
    "action",
    "milo looks happy"
   ],
   [
-   311.6,
+   310.35,
    "action",
    "milo hops"
   ],
   [
-   311.6,
+   310.35,
    "word",
    "THANK YOU!"
   ],
   [
-   316.76,
+   315.51,
    "action",
    "milo hops"
   ],
   [
-   321.88,
+   320.62,
    "action",
    "a hot-air balloon rises far away"
   ],
   [
-   321.88,
+   320.62,
    "action",
    "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
   ],
   [
-   321.88,
+   320.62,
    "action",
    "the sun's rays turn"
   ],
   [
-   321.88,
+   320.62,
    "new place",
    "the zoo gate (main intro) INTRO 1: the sky"
   ],
   [
-   321.93,
+   320.68,
    "action",
    "Milo flies across the sky, under the sun"
   ],
   [
-   322.68,
+   321.43,
    "action",
    "Milo does a roll"
   ],
   [
-   325.31,
+   324.06,
    "new shot",
    "the zoo gate (main intro) INTRO 2: the gate"
   ],
   [
-   325.5,
+   324.25,
    "action",
    "tumble pops up"
   ],
   [
-   325.78,
+   324.53,
    "action",
    "a flower pops up"
   ],
   [
-   325.82,
+   324.57,
    "action",
    "mango pops up"
   ],
   [
-   326.13,
+   324.88,
    "action",
    "sandy pops up"
   ],
   [
-   326.25,
+   325.0,
    "action",
    "Milo swoops in and lands on the arch"
   ],
   [
-   326.44,
+   325.19,
    "action",
    "tula pops up"
   ],
   [
-   326.75,
+   325.5,
    "action",
    "poppy pops up"
   ],
   [
-   326.87,
+   325.62,
    "action",
    "sandy nods"
   ],
   [
-   326.87,
+   325.62,
    "action",
    "tumble's trunk moves"
   ],
   [
-   327.07,
+   325.82,
    "action",
    "clover pops up"
   ],
   [
-   327.19,
+   325.94,
    "action",
    "mango moves an arm"
   ],
   [
-   327.19,
+   325.94,
    "action",
    "mango moves an arm"
   ],
   [
-   327.38,
+   326.13,
    "action",
    "hazel pops up"
   ],
   [
-   327.66,
+   326.41,
    "action",
    "tumble's trunk moves"
   ],
   [
-   328.12,
+   326.87,
    "action",
    "a star grows out of the gate and fills the picture"
   ],
   [
-   328.44,
+   327.19,
    "action",
    "out of the flash"
   ],
   [
-   328.44,
+   327.19,
    "action",
    "the sunburst turns"
   ],
   [
-   328.44,
+   327.19,
    "new place",
    "the logo (main intro) INTRO 3: the logo"
   ],
   [
-   328.63,
+   327.38,
    "action",
    "the badge pops"
   ],
   [
-   329.2,
+   327.95,
    "action",
    "a letter drops in"
   ],
   [
-   329.35,
+   328.1,
    "action",
    "a letter drops in"
   ],
   [
-   329.51,
+   328.26,
    "action",
    "a letter drops in"
   ],
   [
-   329.66,
+   328.41,
    "action",
    "a letter drops in"
   ],
   [
-   329.82,
+   328.57,
    "action",
    "a letter drops in"
   ],
   [
-   329.98,
+   328.73,
    "action",
    "a letter drops in"
   ],
   [
-   330.13,
+   328.88,
    "action",
    "a letter drops in"
   ],
   [
-   330.29,
+   329.04,
    "action",
    "a letter drops in"
   ],
   [
-   330.33,
+   329.08,
    "action",
    "ZOO slams in"
   ],
   [
-   330.33,
+   329.08,
    "action",
    "ZOO slams in"
   ],
   [
-   330.33,
+   329.08,
    "action",
    "ZOO slams in"
   ],
   [
-   330.63,
+   329.38,
    "action",
    "a firework"
   ],
   [
-   330.63,
+   329.38,
    "action",
    "the rainbow draws on"
   ],
   [
-   330.79,
+   329.54,
    "action",
    "a firework"
   ],
   [
-   330.94,
+   329.69,
    "action",
    "confetti"
   ],
   [
-   330.94,
+   329.69,
    "action",
    "the O's bounce"
   ],
   [
-   331.04,
+   329.79,
    "action",
    "the O's bounce"
   ],
   [
-   331.25,
+   330.0,
    "action",
    "Milo flies onto the badge"
   ],
   [
-   331.37,
+   330.12,
    "action",
    "Milo does a roll"
+  ],
+  [
+   330.31,
+   "action",
+   "a firework"
+  ],
+  [
+   330.51,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   330.82,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   330.94,
+   "action",
+   "a firework"
+  ],
+  [
+   331.13,
+   "action",
+   "mango pops up"
+  ],
+  [
+   331.13,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   331.44,
+   "action",
+   "clover pops up"
+  ],
+  [
+   331.44,
+   "action",
+   "tula pops up"
   ],
   [
    331.56,
@@ -2692,135 +2735,95 @@
   [
    331.76,
    "action",
-   "tumble pops up"
-  ],
-  [
-   332.07,
-   "action",
-   "sandy pops up"
-  ],
-  [
-   332.19,
-   "action",
-   "a firework"
-  ],
-  [
-   332.38,
-   "action",
-   "mango pops up"
-  ],
-  [
-   332.38,
-   "action",
-   "poppy pops up"
-  ],
-  [
-   332.69,
-   "action",
-   "clover pops up"
-  ],
-  [
-   332.69,
-   "action",
-   "tula pops up"
-  ],
-  [
-   332.81,
-   "action",
-   "a firework"
-  ],
-  [
-   333.01,
-   "action",
    "hazel pops up"
   ],
   [
-   333.13,
+   331.88,
    "action",
    "the letters do a wave"
   ],
   [
-   333.28,
+   332.03,
    "action",
    "a firework"
   ],
   [
-   333.75,
+   332.5,
    "action",
    "a firework"
   ],
   [
-   333.75,
+   332.5,
    "new shot",
    "the logo (main intro) INTRO 4: Milo says the name"
   ],
   [
-   333.87,
+   332.62,
    "action",
    "T word lights up"
   ],
   [
-   333.89,
+   332.64,
    "action",
    "a firework"
   ],
   [
-   334.05,
+   332.8,
    "action",
    "A word lights up"
   ],
   [
-   334.77,
+   333.52,
    "action",
    "Z word lights up"
   ],
   [
-   335.26,
+   334.01,
    "action",
    "Milo flips"
   ],
   [
-   335.26,
+   334.01,
    "action",
    "a firework"
   ],
   [
-   335.26,
+   334.01,
    "action",
    "confetti"
   ],
   [
-   335.26,
+   334.01,
    "action",
    "mango moves an arm"
   ],
   [
-   335.26,
+   334.01,
    "action",
    "mango moves an arm"
   ],
   [
-   335.26,
+   334.01,
    "action",
    "tumble's trunk moves"
   ],
   [
-   335.38,
+   334.13,
    "action",
    "a firework"
   ],
   [
-   335.56,
+   334.31,
    "action",
    "a firework"
   ],
   [
-   335.56,
+   334.31,
    "action",
    "the letters do a wave"
   ],
   [
-   335.68,
+   334.43,
    "action",
    "a firework"
   ]
@@ -5253,91 +5256,76 @@
   },
   {
    "place": "arctic",
-   "say": "Step, step, step. Over the big drift come the branches, and under them walks a reindeer!",
+   "say": "Step, step, step. In come the branches, and under them walks a reindeer!",
    "t0": 167.8125,
-   "t1": 174.375,
+   "t1": 173.125,
    "v0": 167.8637083333335,
-   "dur": 6.092375,
+   "dur": 4.813791666666667,
    "words": [
     [
      "Step,",
      0.01,
-     0.45
+     0.4
     ],
     [
      "step,",
-     0.45,
-     0.87
+     0.4,
+     0.8
     ],
     [
      "step.",
-     0.87,
-     1.38
+     0.8,
+     1.3
     ],
     [
-     "Over",
-     1.87,
-     2.12
-    ],
-    [
-     "the",
-     2.12,
-     2.23
-    ],
-    [
-     "big",
-     2.23,
-     2.6
-    ],
-    [
-     "drift",
-     2.6,
-     3.06
+     "In",
+     1.81,
+     1.97
     ],
     [
      "come",
-     3.06,
-     3.22
+     1.97,
+     2.18
     ],
     [
      "the",
-     3.22,
-     3.3
+     2.18,
+     2.25
     ],
     [
      "branches,",
-     3.3,
-     4.09
+     2.25,
+     3.05
     ],
     [
      "and",
-     4.28,
-     4.43
+     3.05,
+     3.23
     ],
     [
      "under",
-     4.43,
-     4.64
+     3.23,
+     3.44
     ],
     [
      "them",
-     4.64,
-     4.97
+     3.44,
+     3.74
     ],
     [
      "walks",
-     4.97,
-     5.3
+     3.74,
+     4.05
     ],
     [
      "a",
-     5.3,
-     5.35
+     4.05,
+     4.08
     ],
     [
      "reindeer!",
-     5.35,
-     6.09
+     4.08,
+     4.81
     ]
    ],
    "part": 0,
@@ -5350,9 +5338,9 @@
   {
    "place": "arctic",
    "say": "The branches are antlers! Antlers are made of bone, and they grow right on the reindeer's head.",
-   "t0": 174.375,
-   "t1": 181.25,
-   "v0": 174.47608333333352,
+   "t0": 173.125,
+   "t1": 180.0,
+   "v0": 173.1975000000002,
    "dur": 6.32975,
    "words": [
     [
@@ -5451,9 +5439,9 @@
   {
    "place": "arctic",
    "say": "Walking branches! It was a reindeer, all along!",
-   "t0": 181.25,
-   "t1": 184.375,
-   "v0": 181.32583333333352,
+   "t0": 180.0,
+   "t1": 183.125,
+   "v0": 180.0472500000002,
    "dur": 2.684375,
    "words": [
     [
@@ -5507,9 +5495,9 @@
   {
    "place": "arctic",
    "say": "The reindeer scrapes the snow away, with its hooves. Scrape, scrape, scrape! It is digging for its food.",
-   "t0": 184.375,
-   "t1": 192.1875,
-   "v0": 184.53020833333352,
+   "t0": 183.125,
+   "t1": 190.9375,
+   "v0": 183.2516250000002,
    "dur": 7.2244166666666665,
    "words": [
     [
@@ -5613,9 +5601,9 @@
   {
    "place": "arctic",
    "say": "Under the snow, there is lichen. Some people call it reindeer moss. Munch, munch, munch!",
-   "t0": 192.1875,
-   "t1": 199.0625,
-   "v0": 192.27462500000019,
+   "t0": 190.9375,
+   "t1": 197.8125,
+   "v0": 190.99604166666686,
    "dur": 6.5405,
    "words": [
     [
@@ -5704,9 +5692,9 @@
   {
    "place": "arctic",
    "say": "And here comes another reindeer, a mama, with smaller antlers. She scrapes, and she munches too.",
-   "t0": 199.0625,
-   "t1": 206.5625,
-   "v0": 199.3351250000002,
+   "t0": 197.8125,
+   "t1": 205.3125,
+   "v0": 198.05654166666687,
    "dur": 6.898166666666667,
    "words": [
     [
@@ -5800,9 +5788,9 @@
   {
    "place": "arctic",
    "say": "Papa and mama reindeer can both grow antlers. In most other kinds of deer, only the papas do!",
-   "t0": 206.5625,
-   "t1": 214.375,
-   "v0": 206.75329166666688,
+   "t0": 205.3125,
+   "t1": 213.125,
+   "v0": 205.47470833333355,
    "dur": 7.380041666666667,
    "words": [
     [
@@ -5906,9 +5894,9 @@
   {
    "place": "arctic",
    "say": "The two reindeer munch side by side, and their antlers bob up and down, like dancing branches.",
-   "t0": 214.375,
-   "t1": 222.1875,
-   "v0": 214.65333333333356,
+   "t0": 213.125,
+   "t1": 220.9375,
+   "v0": 213.37475000000023,
    "dur": 7.166625,
    "words": [
     [
@@ -6007,9 +5995,9 @@
   {
    "place": "arctic",
    "say": "So the branches were walking to lunch! They were looking for lichen, under the snow.",
-   "t0": 222.1875,
-   "t1": 226.875,
-   "v0": 222.33995833333358,
+   "t0": 220.9375,
+   "t1": 225.625,
+   "v0": 221.06137500000025,
    "dur": 4.1851666666666665,
    "words": [
     [
@@ -6098,9 +6086,9 @@
   {
    "place": "arctic",
    "say": "Reindeer live in the cold, snowy far north, the Arctic. Just like you, Poppy!",
-   "t0": 226.875,
-   "t1": 233.125,
-   "v0": 227.04512500000027,
+   "t0": 225.625,
+   "t1": 231.875,
+   "v0": 225.76654166666694,
    "dur": 5.805208333333334,
    "words": [
     [
@@ -6184,9 +6172,9 @@
   {
    "place": "arctic",
    "say": "Hello, reindeer. I'll stay right here, nice and quiet, while you eat your lunch.",
-   "t0": 233.125,
-   "t1": 237.5,
-   "v0": 233.3703333333336,
+   "t0": 231.875,
+   "t1": 236.25,
+   "v0": 232.09175000000027,
    "dur": 3.885625,
    "words": [
     [
@@ -6270,9 +6258,9 @@
   {
    "place": "arctic",
    "say": "Scrape, scrape, scrape, with hooves so strong, munching lichen all day long! Mama, papa, antlers too. Reindeer friends, hello to you!",
-   "t0": 237.5,
-   "t1": 245.3125,
-   "v0": 237.77595833333362,
+   "t0": 236.25,
+   "t1": 244.0625,
+   "v0": 236.4973750000003,
    "dur": 7.303833333333333,
    "words": [
     [
@@ -6391,9 +6379,9 @@
   {
    "place": "arctic",
    "say": "",
-   "t0": 245.3125,
-   "t1": 255.625,
-   "v0": 245.625,
+   "t0": 244.0625,
+   "t1": 254.375,
+   "v0": 244.375,
    "dur": 10.0,
    "words": [],
    "part": 0,
@@ -6406,9 +6394,9 @@
   {
    "place": "arctic_eve",
    "say": "Now the sky turns pink and gold. The reindeer walk slowly on, side by side, over the snow.",
-   "t0": 255.625,
-   "t1": 263.75,
-   "v0": 255.745,
+   "t0": 254.375,
+   "t1": 262.5,
+   "v0": 254.495,
    "dur": 7.602041666666667,
    "words": [
     [
@@ -6512,9 +6500,9 @@
   {
    "place": "arctic_eve",
    "say": "The papa reindeer looks back, and gives Poppy a little nod of his big antlers.",
-   "t0": 263.75,
-   "t1": 269.375,
-   "v0": 263.86704166666664,
+   "t0": 262.5,
+   "t1": 268.125,
+   "v0": 262.61704166666664,
    "dur": 5.239375,
    "words": [
     [
@@ -6603,9 +6591,9 @@
   {
    "place": "arctic_eve",
    "say": "This morning, we saw two branches walking on the snow. Now we know who was carrying them!",
-   "t0": 269.375,
-   "t1": 275.9375,
-   "v0": 269.6264166666666,
+   "t0": 268.125,
+   "t1": 274.6875,
+   "v0": 268.3764166666666,
    "dur": 6.11175,
    "words": [
     [
@@ -6704,9 +6692,9 @@
   {
    "place": "arctic_eve",
    "say": "Goodnight, reindeer! Next time, I'll come softly, and wait by the little green patch.",
-   "t0": 275.9375,
-   "t1": 280.9375,
-   "v0": 276.25816666666657,
+   "t0": 274.6875,
+   "t1": 279.6875,
+   "v0": 275.00816666666657,
    "dur": 4.240666666666667,
    "words": [
     [
@@ -6790,9 +6778,9 @@
   {
    "place": "zoo_eve",
    "say": "Quiz time! What do you remember from our snowy day?",
-   "t0": 280.9375,
-   "t1": 284.375,
-   "v0": 281.0188333333332,
+   "t0": 279.6875,
+   "t1": 283.125,
+   "v0": 279.7688333333332,
    "dur": 3.1687083333333335,
    "words": [
     [
@@ -6856,9 +6844,9 @@
   {
    "place": "arctic",
    "say": "Can a mama reindeer have antlers? Yes, or no?",
-   "t0": 284.375,
-   "t1": 291.875,
-   "v0": 284.7075416666665,
+   "t0": 283.125,
+   "t1": 290.625,
+   "v0": 283.4575416666665,
    "dur": 3.55675,
    "words": [
     [
@@ -6917,9 +6905,9 @@
   {
    "place": "arctic",
    "say": "Yes! Mama and papa reindeer both can.",
-   "t0": 291.875,
-   "t1": 295.3125,
-   "v0": 291.9842916666665,
+   "t0": 290.625,
+   "t1": 294.0625,
+   "v0": 290.7342916666665,
    "dur": 2.8535,
    "words": [
     [
@@ -6968,9 +6956,9 @@
   {
    "place": "arctic",
    "say": "What were the branches on the reindeer's head? Antlers, or sticks?",
-   "t0": 295.3125,
-   "t1": 303.125,
-   "v0": 295.35779166666646,
+   "t0": 294.0625,
+   "t1": 301.875,
+   "v0": 294.10779166666646,
    "dur": 4.213583333333333,
    "words": [
     [
@@ -7039,9 +7027,9 @@
   {
    "place": "arctic",
    "say": "Antlers! They grow right on its head.",
-   "t0": 303.125,
-   "t1": 305.9375,
-   "v0": 303.2913749999998,
+   "t0": 301.875,
+   "t1": 304.6875,
+   "v0": 302.0413749999998,
    "dur": 2.287875,
    "words": [
     [
@@ -7090,9 +7078,9 @@
   {
    "place": "arctic_eve",
    "say": "What a gentle, snowy day. Thank you, Poppy, for waiting so quietly!",
-   "t0": 305.9375,
-   "t1": 311.25,
-   "v0": 306.09924999999976,
+   "t0": 304.6875,
+   "t1": 310.0,
+   "v0": 304.84924999999976,
    "dur": 4.969666666666667,
    "words": [
     [
@@ -7166,9 +7154,9 @@
   {
    "place": "zoo_eve",
    "say": "Thank you, friends! If you like The Animated Zoo, don't forget to like and subscribe, to keep supporting our zoo friends. See you next time!",
-   "t0": 311.25,
-   "t1": 321.875,
-   "v0": 311.5889166666664,
+   "t0": 310.0,
+   "t1": 320.625,
+   "v0": 310.3389166666664,
    "dur": 9.880708333333333,
    "words": [
     [
@@ -7307,9 +7295,9 @@
   {
    "place": "intro_gate",
    "say": "",
-   "t0": 321.875,
-   "t1": 325.3125,
-   "v0": 322.5,
+   "t0": 320.625,
+   "t1": 324.0625,
+   "v0": 321.25,
    "dur": 2.5,
    "words": [],
    "part": 0,
@@ -7322,9 +7310,9 @@
   {
    "place": "intro_gate",
    "say": "",
-   "t0": 325.3125,
-   "t1": 328.4375,
-   "v0": 325.625,
+   "t0": 324.0625,
+   "t1": 327.1875,
+   "v0": 324.375,
    "dur": 2.5,
    "words": [],
    "part": 0,
@@ -7337,9 +7325,9 @@
   {
    "place": "intro_logo",
    "say": "",
-   "t0": 328.4375,
-   "t1": 333.75,
-   "v0": 328.75,
+   "t0": 327.1875,
+   "t1": 332.5,
+   "v0": 327.5,
    "dur": 5.0,
    "words": [],
    "part": 0,
@@ -7352,9 +7340,9 @@
   {
    "place": "intro_logo",
    "say": "The Animated Zoo!",
-   "t0": 333.75,
-   "t1": 336.6571666666666,
-   "v0": 333.87,
+   "t0": 332.5,
+   "t1": 335.4071666666666,
+   "v0": 332.62,
    "dur": 1.3871666666666667,
    "words": [
     [

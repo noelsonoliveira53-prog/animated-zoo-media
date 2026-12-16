@@ -7526,12 +7526,45 @@
   "date": "2026-12-21",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Has Branches on Its Head in the Snow?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 15 2026 about 7:40 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfYHWA6mdMgEmqWVAC2): Arctic week, Poppy the polar bear cub and the reindeer's antlers. FLOW adventure (one story, one random quiz at the end)."
+  "note": "Claimed Dec 15 2026 about 7:40 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfYHWA6mdMgEmqWVAC2): Arctic week, Poppy the polar bear cub and the reindeer's antlers. FLOW adventure (one story, one random quiz at the end). Finished Dec 15 2026 about 10:00 PM ET by that build (run note docs/cartoon/runs/za_ep59.md): facts read at the source today, plan check (FLOW gate) exit 0, listen.py --episode before rendering, stills of every shot (r1-r5), 4K render 2 of 2 (render 1 failed pace_check at 0:14 and its frames found a line naming a drift not on screen and snow puffs over the reindeer's face; fixed), pace 0 over 8 s, watermark and corner sheets, bookends, 103 frames of render 2 and 8 of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tune.",
+  "description": "Who has branches on its head in the snow? Two big branches are walking along a snowdrift by Poppy's shore, and Poppy the polar bear cub wants to meet whoever is carrying them. But they are too far away, then soft snow hides their footprints, and then the crunchy snow is much too noisy! A little green patch in the snow gives Milo and Poppy an idea. A gentle Arctic story for ages 2-6 about waiting quietly, with a little tune and a quiz at the end.\nKids see that a reindeer's branches are antlers, that a reindeer scrapes the snow away with its hooves to find lichen (reindeer moss) to eat, that mama and papa reindeer both grow antlers, and that reindeer live in the cold far north.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (reindeer facts); PBS Nature (reindeer fact sheet); U.S. Food and Drug Administration (fun facts about reindeer and caribou); Smithsonian's National Zoo (25 Days of Reindeer); PBS NewsHour (7 things you didn't know about reindeer).\n\n#TheAnimatedZoo #Reindeer #ArcticAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "reindeer",
+   "reindeer for kids",
+   "reindeer antlers",
+   "what do reindeer eat",
+   "reindeer cartoon",
+   "polar bear cub",
+   "polar bear for kids",
+   "arctic animals for kids",
+   "winter animals for kids",
+   "snow animals for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep59.jpg",
+  "thumb_text": "WALKING TREES?",
+  "seconds": 336.6,
+  "hashtags_topic": [
+   "#Reindeer",
+   "#ArcticAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Reindeer",
+   "#ArcticAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

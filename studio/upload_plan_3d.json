@@ -7623,13 +7623,13 @@
   "date": "2026-12-18",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Flashes Blue Through the Jungle?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 16 2026 about 9:10 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfW4aEHsYxrjE6hLpfh): Jungle week, Mango the spider monkey and a blue morpho butterfly. FLOW adventure (one story, one random quiz at the end). Five new adventure themes were written into docs/cartoon/build_plan.py first (every adventure title had a plan entry). Finished Dec 16 2026 about 1:55 PM ET by that build (run note docs/cartoon/runs/za_ep60.md): facts read at the source today (Rainforest Alliance, Florida Museum, UF IFAS, Smithsonian NMNH), plan check (FLOW gate) exit 0, listen.py --episode before rendering, stills of every shot (r1-r9), 4K render 4 of 4 (renders 1-3 had words over faces, Milo cut at the frame top and under the mark, the butterfly flying above the frame; fixed), pace 0 over 8 s, watermark and corner sheet, bookends, 116 frames of each render and 12 of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tune; the owner has not seen the new butterfly drawing.",
+  "note": "Claimed Dec 16 2026 about 9:10 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfW4aEHsYxrjE6hLpfh): Jungle week, Mango the spider monkey and a blue morpho butterfly. FLOW adventure (one story, one random quiz at the end). Five new adventure themes were written into docs/cartoon/build_plan.py first (every adventure title had a plan entry). Finished Dec 16 2026 about 1:55 PM ET by that build (run note docs/cartoon/runs/za_ep60.md): facts read at the source today (Rainforest Alliance, Florida Museum, UF IFAS, Smithsonian NMNH), plan check (FLOW gate) exit 0, listen.py --episode before rendering, stills of every shot (r1-r9), 4K render 4 of 4 (renders 1-3 had words over faces, Milo cut at the frame top and under the mark, the butterfly flying above the frame; fixed), pace 0 over 8 s, watermark and corner sheet, bookends, 116 frames of each render and 12 of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS. Nobody has heard the voices or the tune; the owner has not seen the new butterfly drawing. | Scheduled by the Dec 16 daily run (session_014CFVfWsuoZjGM9qFdf26he) for 2026-12-18 5:30 AM ET; Studio confirmation read.",
   "description": "Who flashes blue through the jungle? A bright blue flash zips past Mango's branch, and Mango the spider monkey wants to see it up close. But it is much too quick to follow, then the blue disappears by some brown leaves, and it flies right past her lovely red flower! An old, squishy fruit gives Milo and Mango an idea. A gentle jungle story for ages 2-6 about sitting still and watching closely, with a little tune and a quiz at the end.\nKids see that a blue morpho butterfly is bright blue on top and brown with round spots underneath, that the brown helps it hide when its wings are closed, that it sips the juice of very ripe fruit through a long mouthpart like a drinking straw and tastes with its legs, and that blue morphos live in the rainforests of Central and South America.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nRainforest Alliance (blue morpho butterfly); Florida Museum of Natural History (blue morpho butterflies; Blue in a sea of green); University of Florida IFAS Featured Creatures (blue morpho); Smithsonian National Museum of Natural History (Science How? butterfly adaptations).\n\n#TheAnimatedZoo #BlueMorpho #Butterfly #KidsCartoon #KidsLearning",
   "tags": [
    "blue morpho butterfly",
@@ -7662,7 +7662,9 @@
    "#Butterfly",
    "#KidsCartoon",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "bh7s3mjZCls",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep50.mp4",

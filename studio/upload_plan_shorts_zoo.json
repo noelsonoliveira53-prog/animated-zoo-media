@@ -6427,12 +6427,12 @@
   "date": "2027-01-07",
   "time": "7:30 AM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_short_90",
   "from": "zc_ep48",
   "res": "2160x3840",
   "watermark": "top",
-  "note": "Claimed and built Dec 15 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfX7rD3RCWjXBRdeRxP): Desert week, how a camel kneels down, a FLOW lesson (one story without stops, one random quiz at the end): tough pads on Mama's knees and chest protect her from the hot sand; a camel kneels front legs first, then back legs; Sandy mixes up the order (story, not a fact) and tries again; when a camel lies down air can still flow under its body, which helps keep it cool; getting up is back legs first, then front legs. Facts read at the source that day (NHM, Oakland Zoo, Louisville Zoo, fohn.net, Cornell, Collette, The Roving Gypsy; quotes in the episode docstring). New kneeling camel rigs (art_zc_ep48.py), not seen by the owner yet. Run note docs/cartoon/runs/zc_ep48.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 15 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfX7rD3RCWjXBRdeRxP): Desert week, how a camel kneels down, a FLOW lesson (one story without stops, one random quiz at the end): tough pads on Mama's knees and chest protect her from the hot sand; a camel kneels front legs first, then back legs; Sandy mixes up the order (story, not a fact) and tries again; when a camel lies down air can still flow under its body, which helps keep it cool; getting up is back legs first, then front legs. Facts read at the source that day (NHM, Oakland Zoo, Louisville Zoo, fohn.net, Cornell, Collette, The Roving Gypsy; quotes in the episode docstring). New kneeling camel rigs (art_zc_ep48.py), not seen by the owner yet. Run note docs/cartoon/runs/zc_ep48.md. NOT uploaded: the daily run schedules it. | Scheduled by the Dec 16 daily run (session_014CFVfWsuoZjGM9qFdf26he) for 2027-01-07 7:30 AM ET; Studio confirmation read.",
   "description": "How does a camel stand up again? Look at Mama! Getting up is the other way round: back legs first, then front legs. And when a camel lies down with its legs folded under it, air can still flow under its body, which helps keep it cool. A quick animal story for kids from “How Does a Camel Kneel Down?”.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nCornell University Career Services (Wendy Chen: Camel rides); Collette (How to ride a camel); The Roving Gypsy (Take a camel ride in Cairo); fohn.net (Arabian camels); Natural History Museum, London (How do camels survive in deserts?).\n\n#TheAnimatedZoo #Camel #DesertAnimals #AnimalFacts #KidsLearning #Shorts",
   "tags": [
    "how does a camel stand up",
@@ -6456,7 +6456,9 @@
    "#AnimalFacts",
    "#KidsLearning",
    "#Shorts"
-  ]
+  ],
+  "video_id": "TbykhGUXblw",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep49_short1.mp4",

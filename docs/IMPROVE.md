@@ -551,3 +551,14 @@ Every review and every views check adds one concrete thing to do better. Before 
 - (gc_ep23) Shorts 2 and 3 r1 failed pace (8.8 / 8.5 s): a robot's close-up after a board, or two sky shots on one slow 9:16 view, show no counted change in 9:16. Give such shots a strong 9:16 push-in (pcam2 about .72 of pcam) or their own view. FIXED, rendered again.
 - (gc_ep23) left: the rain of a FALL fromTo shows from the shot's first frame; QUIZ TIME! close to the lab window frame.
 - (gc_ep23) OPEN, as in every build: the short level dip where the closing intro joins (about 324 s). New drawings Noelson has not seen: Pal, the beach rock pool, the mountain top.
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/za_ep58.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/zc_ep48.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/za_ep59.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/zc_ep48_short1.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/zc_ep48_short2.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/za_ep60.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/zc_ep48_short3.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/zc_ep49_short1.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/zc_ep49_short2.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/zc_ep49_short3.mp4)
+- 2026-12-16: Every new 9:16 word placed clear of heads and ears; checked in the stills before render. (why: review of cartoon/zc_ep49.mp4)

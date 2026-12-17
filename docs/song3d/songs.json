@@ -1,0 +1,13 @@
+{
+ "note": "Original song topics for the cloud-made 3D song Shorts (docs/song3d/SONG3D_CLOUD_RUN.md). Every word and tune is new; no borrowed melodies, nursery rhymes or known characters. `upload_guard.py --next song` takes the first topic whose animal has no song Short yet and gives it the next free 3:30 PM slot that passes the day rule. Add five new topics here when the list runs out.",
+ "songs": [
+  {"title": "Can You Hop Like a Kangaroo?", "animal": "kangaroo", "move": "hop, hop, hop with both feet; the joey peeks out of the pouch", "fact": "A kangaroo hops on its two big back feet and uses its strong tail for balance.", "thumb": "HOP HOP!"},
+  {"title": "Can You Swim Like a Dolphin?", "animal": "dolphin", "move": "swim arms, then a jump up and a click-click", "fact": "Dolphins talk to each other with clicks and whistles.", "thumb": "CLICK CLICK!"},
+  {"title": "Can You Waddle Like a Penguin?", "animal": "penguin", "move": "waddle side to side, then slide on the tummy", "fact": "Penguins slide on their tummies over the ice.", "thumb": "WADDLE!"},
+  {"title": "How Does the Whale Sing?", "animal": "whale", "move": "a long low hum, then a big tail splash with both arms", "fact": "Humpback whales sing long songs under the water.", "thumb": "WHALE SONG"},
+  {"title": "Can You Stand Like a Flamingo?", "animal": "flamingo", "move": "stand on one leg and hold still, then switch legs", "fact": "Flamingos often stand on one leg.", "thumb": "ONE LEG!"},
+  {"title": "Can You Wiggle Like a Jellyfish?", "animal": "jellyfish", "move": "float the arms up and down and wiggle the fingers", "fact": "A jellyfish has no bones and floats in the sea.", "thumb": "WIGGLE!"},
+  {"title": "What Does the Owl Say?", "animal": "owl", "move": "hoo-hoo, then turn the head slowly left and right", "fact": "An owl can turn its head very far to look behind it.", "thumb": "HOO HOO!"},
+  {"title": "Can You Stomp Like an Elephant?", "animal": "elephant", "move": "stomp, stomp, stomp, then swing the arm like a trunk", "fact": "An elephant uses its trunk to smell, drink and pick things up.", "thumb": "STOMP!", "sample": "a 12 s sample was made Dec 17 2026 (Highfield job 220940f8-9d66-4739-aad4-a6c4411b5e41); too short to post, it is a test only"}
+ ]
+}

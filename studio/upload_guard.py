@@ -27,7 +27,13 @@ model we have"): on The Animated Zoo no 3D file is uploaded any more, song, less
 3:30 PM slot that was the song's is an adventure slot. 3D videos that were scheduled and not public yet carry "hold_2d_only" (Private in Studio, not deleted).
 Gizmo Explains (--channel gizmo) is 2D only too (owner, Nov 21 2026 11:27 AM: "chaneg gizmo as well"): its 3D formats gizmo_explainer and gizmo_short_90 are
 REFUSED, and its 3D entries that were never rendered carry "hold_2d_only". Its cartoon explainers (cartoon_lesson, cartoon_short_90 in upload_plan_gizmo_v3.json)
-stay "hold_review" until the owner has watched one full video and approved it (the marker file studio/cartoon/GIZMO_CARTOON_APPROVED)."""
+stay "hold_review" until the owner has watched one full video and approved it (the marker file studio/cartoon/GIZMO_CARTOON_APPROVED).
+
+3D SONGS ARE BACK (owner, Dec 17 2026 11:33 AM: "Bring them back" / "Bring the m back buit not produced locally"): The Animated Zoo uploads 3D songs again,
+one a day, in the 3:30 PM slot (kind "song": `--next song`). New ones are vertical song Shorts (format "3d_song_short") made in the cloud with Highfield
+(docs/song3d/SONG3D_CLOUD_RUN.md), never rendered on the PC. Until the owner has watched one full cloud song Short and said yes (marker file
+studio/song3d/SONG3D_APPROVED) they finish as "hold_review". The two held songs zoo3d_ep21 and zoo3d_ep22 are "to_reschedule": they are on YouTube
+already (Private), so the daily run only sets their schedule. 3D lessons and their Shorts stay held."""
 import json, os, re, sys, ast, datetime, subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
@@ -36,14 +42,16 @@ if "--channel" in sys.argv and sys.argv[sys.argv.index("--channel") + 1] == "giz
     PLANS = ["upload_plan_gizmo_v3.json"]; sys.argv[sys.argv.index("--channel"):sys.argv.index("--channel") + 2] = []
 LIVE = ("scheduled", "published", "public")
 NEVER = ("hold_review", "hold_fix", "hold_fact_check", "hold_3d_cap", "hold_2d_only", "in_production", "paused_channel", "rendering_variety", "rejected", "dropped", "private", "spare_song_cut")
-ZOO_3D = ("3d_singalong", "3d_singalong_vids_hook", "vids_full", "3d_lesson", "3d_lesson_v3", "3d_short_cut", "3d_short_test", "lesson_fact_short_90", "lesson_fact_short_4k")      # The Animated Zoo is 2D only since Nov 20 2026 11:13 PM
+ZOO_3D = ("3d_singalong_vids_hook", "vids_full", "3d_lesson", "3d_lesson_v3", "3d_short_cut", "3d_short_test", "lesson_fact_short_90", "lesson_fact_short_4k")      # 3D formats that stay refused (2D ONLY of Nov 20 2026); songs came back Dec 17 2026: "3d_singalong" (the held songs) and "3d_song_short" (cloud-made)
 GIZMO = PLANS == ["upload_plan_gizmo_v3.json"]
 GIZMO_3D = ("gizmo_explainer", "gizmo_short_90")      # Gizmo Explains is 2D only since Nov 21 2026 11:27 AM
 GIZMO_OK = os.path.join(HERE, "cartoon", "GIZMO_CARTOON_APPROVED")      # written when the owner has watched one full Gizmo cartoon and said yes
-LATE = {"adventure": ["1:30 PM", "3:30 PM"], "lesson": ["5:30 PM"]}      # tomorrow's slots a build of today still reaches (uploaded by tomorrow's 6:31 AM run)
+SONG_OK = os.path.join(HERE, "song3d", "SONG3D_APPROVED")      # written when the owner has watched one full cloud-made song Short and said yes
+SONG_FLOOR = 250      # Highfield credits: below this a song build makes nothing and tells the owner (one 20 s 720p Short is about 143 before the 4K upscale)
+LATE = {"adventure": ["1:30 PM"], "lesson": ["5:30 PM"], "song": ["3:30 PM"]}      # tomorrow's slots a build of today still reaches (uploaded by tomorrow's 6:31 AM run)
 STOP = set("a an the and or of to in on at for with by from is are do does did can what why how who whose where when which this that it its his her "
            "kids kid milo song songs story stories fun facts fact video learn animal animals baby little big all day".split())
-SLOTS = {"adventure": ["5:30 AM", "1:30 PM", "3:30 PM"], "lesson": ["9:30 AM", "5:30 PM"], "short": ["7:30 AM", "11:30 AM", "7:30 PM"], "explainer": ["2:10 PM"], "gizmo_short": ["8:10 AM", "12:10 PM", "7:10 PM"]}      # 3:30 PM was the 3D song's slot until Nov 20 2026; three adventure builds a day fill the three adventure slots
+SLOTS = {"adventure": ["5:30 AM", "1:30 PM"], "song": ["3:30 PM"], "lesson": ["9:30 AM", "5:30 PM"], "short": ["7:30 AM", "11:30 AM", "7:30 PM"], "explainer": ["2:10 PM"], "gizmo_short": ["8:10 AM", "12:10 PM", "7:10 PM"]}      # 3:30 PM is the 3D song's slot again since Dec 17 2026 (an adventure already claimed for it keeps it); adventures have two slots a day
 
 
 def load():
@@ -108,6 +116,9 @@ def check(name, replace=None, same_topic_ok=None):
     if not GIZMO and (e.get("format") or "") in ZOO_3D: fails.append(f'2D ONLY (owner, Nov 20 2026 11:13 PM): "{e.get("format")}" is a 3D format; no 3D video is uploaded to The Animated Zoo, not as a fix either')
     if GIZMO and (e.get("format") or "") in GIZMO_3D: fails.append(f'2D ONLY (owner, Nov 21 2026 11:27 AM): "{e.get("format")}" is a 3D format; no 3D video is uploaded to Gizmo Explains, not as a fix either')
     if GIZMO and (e.get("format") or "").startswith("cartoon_") and not os.path.exists(GIZMO_OK): fails.append("Gizmo's cartoon format is not approved yet: the owner watches one full video first (docs/GIZMO_RUN.md); then studio/cartoon/GIZMO_CARTOON_APPROVED is written")
+    if st == "to_reschedule":
+        return [f'{name}: "to_reschedule" is not an upload: the video {vid} is on YouTube already; set its schedule on its details page (docs/DAILY_RUN.md C.1)'], notes
+    if (e.get("format") or "") == "3d_song_short" and not os.path.exists(SONG_OK): fails.append("the cloud song Short format is not approved yet: the owner watches one full video first (docs/song3d/SONG3D_CLOUD_RUN.md); then studio/song3d/SONG3D_APPROVED is written")
     if replace:
         if vid != replace: fails.append(f"--replace {replace}: the entry's live id is {vid}; a replacement names the id it replaces")
         if not os.path.exists(os.path.join(REPO, e["file"])): fails.append(f'{e["file"]} is not in the repo')
@@ -150,6 +161,8 @@ def audit():
         if e["file"] in seen: fails.append(f'two plan entries for {e["file"]}')
         seen[e["file"]] = 1
         if e.get("video_id") and e.get("status") == "to_upload": fails.append(f'{e["file"]} says to_upload but carries {e["video_id"]}')
+        if e.get("status") == "to_reschedule" and not (e.get("video_id") and e.get("date") and e.get("time")): fails.append(f'{e["file"]} is "to_reschedule" without a video id, date and time')
+        if not GIZMO and (e.get("format") or "") == "3d_song_short" and e.get("status") == "to_upload" and not os.path.exists(SONG_OK): fails.append(f'{e["file"]} says to_upload, and the cloud song Short format is not approved yet: set it "hold_review"')
         if not GIZMO and (e.get("format") or "") in ZOO_3D and e.get("status") in ("to_upload", "in_production"): fails.append(f'{e["file"]} is 3D ({e.get("format")}) and "{e.get("status")}": The Animated Zoo is 2D only, set it "hold_2d_only"')
         if GIZMO and (e.get("format") or "") in GIZMO_3D and e.get("status") in ("to_upload", "in_production"): fails.append(f'{e["file"]} is 3D ({e.get("format")}) and "{e.get("status")}": Gizmo Explains is 2D only, set it "hold_2d_only"')
         if GIZMO and (e.get("format") or "").startswith("cartoon_") and e.get("status") == "to_upload" and not os.path.exists(GIZMO_OK): fails.append(f'{e["file"]} says to_upload, and Gizmo\'s cartoon format is not approved yet: set it "hold_review"')
@@ -166,7 +179,7 @@ def themes():
 
 
 ANIMALS = set("lion elephant giraffe zebra hippo tiger bear panda monkey fox koala horse pig cow rhino camel octopus penguin flamingo meerkat snail ant "
-              "owl frog tapir bat crab anteater macaw eagle dinosaur rex shark whale dolphin turtle sloth kangaroo seal duck chicken sheep goat rabbit".split())
+              "owl frog tapir bat crab anteater macaw eagle dinosaur rex shark whale dolphin turtle sloth kangaroo seal duck chicken sheep goat rabbit jellyfish".split())
 NAMES = {"mango": "monkey", "tumble": "elephant", "sandy": "camel", "jungle": "rainforest", "rainforest": "rainforest", "dino": "dinosaur",
          "poppy": "bear", "polar": "bear", "snow": "snow", "snowy": "snow", "arctic": "snow",
          "clover": "sheep", "lamb": "sheep", "flock": "sheep", "hazel": "hedgehog", "hedgehog": "hedgehog"}      # Poppy the polar bear cub and the snow stories (za_ep10, za_ep11: two snow titles the day rule did not see, Nov 21)
@@ -186,10 +199,10 @@ def free_slots(es, kind, n, start, title=None, avoid_days=(), soon=None):
     """Free slots of a kind from start on. With a title: skip days that already carry an upload on the same animal/topic, and give each slot its own day
     (three Shorts of one lesson never share a day, and never the lesson's own day: avoid_days). soon = a day before start whose LATE slots count too
     (tomorrow afternoon: a build that ends today is uploaded by tomorrow's 6:31 AM run; tomorrow's morning slots are out of reach)."""
-    hold = LIVE + ("to_upload", "in_production") + (("hold_review",) if GIZMO else ())      # Gizmo: a cartoon that waits for the owner's yes keeps its slot
-    taken = {(e.get("date"), e.get("time")) for e in es if e.get("date") and is_short(e) == (kind in ("short", "gizmo_short")) and e.get("status") in hold}
+    hold = LIVE + ("to_upload", "in_production", "to_reschedule") + (("hold_review",) if GIZMO or kind == "song" else ())      # Gizmo and songs: a video that waits for the owner's yes keeps its slot
+    taken = {(e.get("date"), e.get("time")) for e in es if e.get("date") and (kind == "song" or is_short(e) == (kind in ("short", "gizmo_short"))) and e.get("status") in hold}      # a song slot is taken by anything at 3:30 PM, long or Short
     mine = animals(title) if title else set()
-    busy = {e.get("date") for e in es if mine and e.get("date") and e.get("status") in LIVE + ("to_upload", "in_production") and animals(e.get("title")) & mine}
+    busy = {e.get("date") for e in es if mine and e.get("date") and e.get("status") in LIVE + ("to_upload", "in_production", "to_reschedule") and animals(e.get("title")) & mine}
     out = []; d = start
     if soon and soon < start and not (title and (soon.isoformat() in busy or soon.isoformat() in avoid_days)):
         for t in LATE.get(kind, []):
@@ -225,8 +238,27 @@ def nxt_gizmo():
     return out
 
 
+def nxt_song():
+    """The Animated Zoo: the next cloud-made 3D song Short (docs/song3d/SONG3D_CLOUD_RUN.md). A song topic is free when no song entry holds its animal."""
+    es = load(); songs = [e for e in es if (e.get("format") or "") in ("3d_singalong", "3d_song_short") and e.get("status") not in ("dropped", "rejected")]
+    topics = json.load(open(os.path.join(REPO, "docs/song3d/songs.json")))["songs"]
+    shorts = [e for e in songs if e.get("format") == "3d_song_short"]
+    pick = next((t for t in topics if not any(norm(e.get("title")) == norm(t["title"]) or (t["animal"] in animals(e.get("title")) and e.get("format") == "3d_song_short") for e in shorts)), None)
+    nums = [int(m.group(1)) for e in es for m in [re.search(r"zsong_ep(\d+)", e["file"])] if m]
+    ok = os.path.exists(SONG_OK); soon = today() + datetime.timedelta(days=1)
+    slot = free_slots(es, "song", 1, today() + datetime.timedelta(days=2), pick["title"] if pick else None, soon=soon)[0]
+    out = {"kind": "song", "id": f"zsong_ep{max(nums + [0]) + 1:02d}", "slot": slot, "format": "3d_song_short", "format_approved": ok, "finish_as": "to_upload" if ok else "hold_review",
+           "credit_floor": SONG_FLOOR, "made_in": "the cloud with Highfield only, never on the PC (owner, Dec 17 2026 11:33 AM)"}
+    out["waiting"] = [{"file": e["file"], "title": e.get("title"), "status": e.get("status")} for e in shorts if e.get("status") == "hold_review"]
+    if not ok and out["waiting"]: out["note"] = "a cloud song Short already waits for the owner's yes: build NO new one until he has said yes (then write studio/song3d/SONG3D_APPROVED)"
+    if pick: out.update(pick)
+    else: out["title"] = None; out["note2"] = "every song of docs/song3d/songs.json has an entry: add five new original song topics first"
+    return out
+
+
 def nxt(kind):
     if GIZMO: return nxt_gizmo()
+    if kind == "song": return nxt_song()
     es = load(); have = [x for e in es if e.get("status") not in ("dropped", "rejected") for x in (e.get("title") or "", e.get("theme_title") or "") if x]   # theme_title: the THEMES title a build renamed (viral packaging, za_ep10)
     key = "les" if kind == "lesson" else "adv"; pick = None; start = today() + datetime.timedelta(days=2); soon = today() + datetime.timedelta(days=1)
     pre = "zc_ep" if kind == "lesson" else "za_ep"; ths = themes()

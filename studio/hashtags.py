@@ -43,7 +43,7 @@ def fixed(e, gizmo):
     """(channel tag, format tag) for this entry."""
     if gizmo: return "#GizmoExplains", "#ScienceForKids"
     f = (e.get("format") or "") + " " + (e.get("file") or "")
-    if "cartoon_song" in f or "/zm_" in f: return "#TheAnimatedZoo", "#KidsSongs"      # the 2D sing-along series (Dec 11 2026)
+    if "cartoon_song" in f or "/zm_" in f or "3d_song_short" in f: return "#TheAnimatedZoo", "#KidsSongs"      # the 2D sing-along series (Dec 11 2026)
     return "#TheAnimatedZoo", ("#KidsCartoon" if "adventure" in f or "/za_" in f else "#AnimalFacts")
 
 

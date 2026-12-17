@@ -1,0 +1,7429 @@
+{
+ "id": "gc_ep24",
+ "total": 352.7116666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625,
+  181.25,
+  181.875,
+  182.5,
+  183.125,
+  183.75,
+  184.375,
+  185.0,
+  185.625,
+  186.25,
+  186.875,
+  187.5,
+  188.125,
+  188.75,
+  189.375,
+  190.0,
+  190.625,
+  191.25,
+  191.875,
+  192.5,
+  193.125,
+  193.75,
+  194.375,
+  195.0,
+  195.625,
+  196.25,
+  196.875,
+  197.5,
+  198.125,
+  198.75,
+  199.375,
+  200.0,
+  200.625,
+  201.25,
+  201.875,
+  202.5,
+  203.125,
+  203.75,
+  204.375,
+  205.0,
+  205.625,
+  206.25,
+  206.875,
+  207.5,
+  208.125,
+  208.75,
+  209.375,
+  210.0,
+  210.625,
+  211.25,
+  211.875,
+  212.5,
+  213.125,
+  213.75,
+  214.375,
+  215.0,
+  215.625,
+  216.25,
+  216.875,
+  217.5,
+  218.125,
+  218.75,
+  219.375,
+  220.0,
+  220.625,
+  221.25,
+  221.875,
+  222.5,
+  223.125,
+  223.75,
+  224.375,
+  225.0,
+  225.625,
+  226.25,
+  226.875,
+  227.5,
+  228.125,
+  228.75,
+  229.375,
+  230.0,
+  230.625,
+  231.25,
+  231.875,
+  232.5,
+  233.125,
+  233.75,
+  234.375,
+  235.0,
+  235.625,
+  236.25,
+  236.875,
+  237.5,
+  238.125,
+  238.75,
+  239.375,
+  240.0,
+  240.625,
+  241.25,
+  241.875,
+  242.5,
+  243.125,
+  243.75,
+  244.375,
+  245.0,
+  245.625,
+  246.25,
+  246.875,
+  247.5,
+  248.125,
+  248.75,
+  249.375,
+  250.0,
+  250.625,
+  251.25,
+  251.875,
+  252.5,
+  253.125,
+  253.75,
+  254.375,
+  255.0,
+  255.625,
+  256.25,
+  256.875,
+  257.5,
+  258.125,
+  258.75,
+  259.375,
+  260.0,
+  260.625,
+  261.25,
+  261.875,
+  262.5,
+  263.125,
+  263.75,
+  264.375,
+  265.0,
+  265.625,
+  266.25,
+  266.875,
+  267.5,
+  268.125,
+  268.75,
+  269.375,
+  270.0,
+  270.625,
+  271.25,
+  271.875,
+  272.5,
+  273.125,
+  273.75,
+  274.375,
+  275.0,
+  275.625,
+  276.25,
+  276.875,
+  277.5,
+  278.125,
+  278.75,
+  279.375,
+  280.0,
+  280.625,
+  281.25,
+  281.875,
+  282.5,
+  283.125,
+  283.75,
+  284.375,
+  285.0,
+  285.625,
+  286.25,
+  286.875,
+  287.5,
+  288.125,
+  288.75,
+  289.375,
+  290.0,
+  290.625,
+  291.25,
+  291.875,
+  292.5,
+  293.125,
+  293.75,
+  294.375,
+  295.0,
+  295.625,
+  296.25,
+  296.875,
+  297.5,
+  298.125,
+  298.75,
+  299.375,
+  300.0,
+  300.625,
+  301.25,
+  301.875,
+  302.5,
+  303.125,
+  303.75,
+  304.375,
+  305.0,
+  305.625,
+  306.25,
+  306.875,
+  307.5,
+  308.125,
+  308.75,
+  309.375,
+  310.0,
+  310.625,
+  311.25,
+  311.875,
+  312.5,
+  313.125,
+  313.75,
+  314.375,
+  315.0,
+  315.625,
+  316.25,
+  316.875,
+  317.5,
+  318.125,
+  318.75,
+  319.375,
+  320.0,
+  320.625,
+  321.25,
+  321.875,
+  322.5,
+  323.125,
+  323.75,
+  324.375,
+  325.0,
+  325.625,
+  326.25,
+  326.875,
+  327.5,
+  328.125,
+  328.75,
+  329.375,
+  330.0,
+  330.625,
+  331.25,
+  331.875,
+  332.5,
+  333.125,
+  333.75,
+  334.375,
+  335.0,
+  335.625,
+  336.25,
+  336.875,
+  337.5,
+  338.125,
+  338.75,
+  339.375,
+  340.0,
+  340.625,
+  341.25,
+  341.875,
+  342.5,
+  343.125,
+  343.75,
+  344.375,
+  345.0,
+  345.625,
+  346.25,
+  346.875,
+  347.5,
+  348.125,
+  348.75,
+  349.375,
+  350.0,
+  350.625,
+  351.25,
+  351.875,
+  352.5
+ ],
+ "plan": {
+  "length": 352.7,
+  "shots": 60,
+  "visual_changes": 365,
+  "mean_gap": 0.97,
+  "longest_gap": 5.84,
+  "longest_gap_at": 273.2,
+  "over_6s": [],
+  "places": [
+   "gbench",
+   "gz_intro",
+   "gz_logo",
+   "gyard",
+   "gmeadow",
+   "gpark",
+   "glab"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 4,
+  "longest_without_question": 295.0,
+  "first_words_at": 0.42,
+  "shot_mean": 5.88,
+  "main_intro": {
+   "at": [
+    15.0,
+    336.9
+   ],
+   "seconds": 30.5
+  },
+  "quiz": {
+   "questions": 3,
+   "at": [
+    295.0,
+    307.8,
+    320.9
+   ]
+  },
+  "lines_from_earlier_episodes": [],
+  "fails": [],
+  "words_placed": "804/804",
+  "sync": {
+   "pauses_checked": 67,
+   "onset_err_mean_ms": 30.1,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 59,
+   "cuts_on_the_half_beat": 59,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's work bench hook: how do muscles help us move?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   0.2,
+   "action",
+   "it appears"
+  ],
+  [
+   0.3,
+   "action",
+   "it pulses"
+  ],
+  [
+   3.23,
+   "action",
+   "pal points"
+  ],
+  [
+   5.58,
+   "action",
+   "Pal lifts the forearm and it flops down"
+  ],
+  [
+   5.58,
+   "word",
+   "FLOP!"
+  ],
+  [
+   6.56,
+   "new shot",
+   "Gizmo's work bench hook: Gizmo and Pal"
+  ],
+  [
+   7.05,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   7.05,
+   "word",
+   "GIZMO"
+  ],
+  [
+   9.26,
+   "action",
+   "pal hops"
+  ],
+  [
+   9.26,
+   "word",
+   "PAL"
+  ],
+  [
+   11.9,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   15.0,
+   "action",
+   "the gears turn"
+  ],
+  [
+   15.0,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   15.05,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   15.82,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   16.13,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   16.44,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   17.19,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   17.19,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   17.19,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   18.44,
+   "action",
+   "the gears turn"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   18.63,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   20.31,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   20.94,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   21.25,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   21.56,
+   "action",
+   "out of the flash"
+  ],
+  [
+   21.56,
+   "action",
+   "the rays turn"
+  ],
+  [
+   21.56,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   22.01,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   22.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   22.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   22.94,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   23.26,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   23.45,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   24.06,
+   "action",
+   "confetti"
+  ],
+  [
+   24.06,
+   "action",
+   "the line draws on"
+  ],
+  [
+   24.37,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   24.57,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   24.69,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   25.37,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   25.5,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   26.25,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   26.88,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   27.01,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   27.51,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   28.42,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   28.42,
+   "action",
+   "confetti"
+  ],
+  [
+   28.42,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   28.72,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   29.69,
+   "new place",
+   "Gizmo's work bench the floppy arm"
+  ],
+  [
+   30.24,
+   "action",
+   "pal hops"
+  ],
+  [
+   33.34,
+   "action",
+   "it pulses"
+  ],
+  [
+   35.34,
+   "action",
+   "a ring around the elbow"
+  ],
+  [
+   35.34,
+   "word",
+   "ELBOW"
+  ],
+  [
+   38.88,
+   "action",
+   "Pal lifts the forearm and it flops down"
+  ],
+  [
+   38.88,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   38.88,
+   "word",
+   "FLOP!"
+  ],
+  [
+   39.69,
+   "new shot",
+   "Gizmo's work bench Pal tries again"
+  ],
+  [
+   41.43,
+   "action",
+   "Pal lifts the forearm and it flops down"
+  ],
+  [
+   42.37,
+   "word",
+   "FLOP!"
+  ],
+  [
+   42.85,
+   "action",
+   "Pal lifts the forearm and it flops down"
+  ],
+  [
+   43.81,
+   "word",
+   "FLOP!"
+  ],
+  [
+   44.69,
+   "new shot",
+   "Gizmo's work bench Pal: what does a kid's arm have?"
+  ],
+  [
+   44.71,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   45.88,
+   "action",
+   "pal hops"
+  ],
+  [
+   48.15,
+   "action",
+   "pal points"
+  ],
+  [
+   48.15,
+   "word",
+   "WHAT?"
+  ],
+  [
+   50.31,
+   "new shot",
+   "Gizmo's work bench Gizmo: muscles!"
+  ],
+  [
+   50.44,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   50.44,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   50.44,
+   "word",
+   "MUSCLES!"
+  ],
+  [
+   53.06,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   57.84,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   57.84,
+   "word",
+   "600+"
+  ],
+  [
+   59.06,
+   "new place",
+   "the picture board (blueprint) board: muscles everywhere"
+  ],
+  [
+   59.99,
+   "action",
+   "it appears"
+  ],
+  [
+   59.99,
+   "word",
+   "600+ MUSCLES"
+  ],
+  [
+   62.36,
+   "action",
+   "it pulses"
+  ],
+  [
+   63.11,
+   "action",
+   "it pulses"
+  ],
+  [
+   63.97,
+   "action",
+   "it pulses"
+  ],
+  [
+   65.58,
+   "action",
+   "it pulses"
+  ],
+  [
+   66.56,
+   "new place",
+   "Gizmo's work bench Pal: how does a muscle move a bone?"
+  ],
+  [
+   66.58,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   67.62,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   70.11,
+   "action",
+   "pal hops"
+  ],
+  [
+   70.11,
+   "word",
+   "HOW?"
+  ],
+  [
+   70.94,
+   "new place",
+   "the picture board (blueprint) board: biceps and tendon"
+  ],
+  [
+   74.46,
+   "action",
+   "a ring around the biceps"
+  ],
+  [
+   74.46,
+   "word",
+   "BICEPS"
+  ],
+  [
+   77.37,
+   "action",
+   "a ring around the tendon"
+  ],
+  [
+   77.37,
+   "word",
+   "TENDON"
+  ],
+  [
+   78.18,
+   "action",
+   "it pulses"
+  ],
+  [
+   80.0,
+   "new shot",
+   "the picture board (blueprint) board: tendons everywhere"
+  ],
+  [
+   82.15,
+   "word",
+   "STRONG ROPES"
+  ],
+  [
+   86.9,
+   "action",
+   "it pulses"
+  ],
+  [
+   87.71,
+   "action",
+   "it pulses"
+  ],
+  [
+   88.5,
+   "action",
+   "it pulses"
+  ],
+  [
+   89.38,
+   "new shot",
+   "the picture board (blueprint) board: the biceps pulls"
+  ],
+  [
+   90.78,
+   "action",
+   "the muscle gets shorter and fatter as it pulls"
+  ],
+  [
+   91.48,
+   "action",
+   "the lower arm bends up at the elbow"
+  ],
+  [
+   92.95,
+   "action",
+   "a ring around the elbow"
+  ],
+  [
+   96.93,
+   "word",
+   "PULL!"
+  ],
+  [
+   97.81,
+   "new place",
+   "Gizmo's work bench Pal: a stretchy band!"
+  ],
+  [
+   97.83,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   99.88,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   101.15,
+   "action",
+   "pal hops"
+  ],
+  [
+   101.15,
+   "word",
+   "A BAND!"
+  ],
+  [
+   101.88,
+   "new shot",
+   "Gizmo's work bench the pink band"
+  ],
+  [
+   102.08,
+   "action",
+   "Pal holds the forearm straight"
+  ],
+  [
+   103.45,
+   "action",
+   "the pink band appears"
+  ],
+  [
+   103.45,
+   "word",
+   "PINK BAND"
+  ],
+  [
+   106.9,
+   "action",
+   "an arrow along the band"
+  ],
+  [
+   107.42,
+   "action",
+   "it pulses"
+  ],
+  [
+   108.44,
+   "action",
+   "it appears"
+  ],
+  [
+   108.44,
+   "new shot",
+   "Gizmo's work bench the arm bends"
+  ],
+  [
+   108.67,
+   "action",
+   "the Robo-Arm's forearm turns at the elbow"
+  ],
+  [
+   108.67,
+   "word",
+   "UP!"
+  ],
+  [
+   111.73,
+   "action",
+   "it pulses"
+  ],
+  [
+   114.69,
+   "new shot",
+   "Gizmo's work bench Pal: it bends!"
+  ],
+  [
+   114.71,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   114.86,
+   "action",
+   "pal hops"
+  ],
+  [
+   114.86,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   114.86,
+   "word",
+   "IT BENDS!"
+  ],
+  [
+   117.71,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   118.57,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   119.38,
+   "new shot",
+   "Gizmo's work bench Pal pushes the band"
+  ],
+  [
+   123.03,
+   "action",
+   "the band goes slack"
+  ],
+  [
+   123.03,
+   "action",
+   "the band goes wiggly"
+  ],
+  [
+   126.19,
+   "action",
+   "it pulses"
+  ],
+  [
+   126.19,
+   "word",
+   "WIGGLY!"
+  ],
+  [
+   127.53,
+   "action",
+   "it pulses"
+  ],
+  [
+   128.75,
+   "new shot",
+   "Gizmo's work bench Pal: why won't it push?"
+  ],
+  [
+   128.77,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   129.42,
+   "action",
+   "pal points"
+  ],
+  [
+   129.75,
+   "word",
+   "PUSH?"
+  ],
+  [
+   131.25,
+   "new shot",
+   "Gizmo's work bench Gizmo: only pull"
+  ],
+  [
+   132.59,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   132.59,
+   "word",
+   "ONLY PULL!"
+  ],
+  [
+   134.52,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   137.84,
+   "action",
+   "gizmo points"
+  ],
+  [
+   139.06,
+   "new shot",
+   "Gizmo's work bench Gizmo: feel your biceps"
+  ],
+  [
+   139.37,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   139.9,
+   "action",
+   "Gizmo bends his arm up"
+  ],
+  [
+   143.53,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   143.53,
+   "word",
+   "BICEPS!"
+  ],
+  [
+   145.0,
+   "new shot",
+   "Gizmo's work bench Pal: how does it get straight?"
+  ],
+  [
+   145.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   147.11,
+   "action",
+   "pal hops"
+  ],
+  [
+   147.11,
+   "word",
+   "STRAIGHT?"
+  ],
+  [
+   147.41,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   148.12,
+   "new place",
+   "the picture board (blueprint) board: the triceps"
+  ],
+  [
+   151.06,
+   "action",
+   "a ring around the triceps"
+  ],
+  [
+   151.06,
+   "word",
+   "TRICEPS"
+  ],
+  [
+   154.78,
+   "action",
+   "the lower arm bends up at the elbow"
+  ],
+  [
+   154.78,
+   "action",
+   "the muscle gets shorter and fatter as it pulls"
+  ],
+  [
+   157.19,
+   "new shot",
+   "the picture board (blueprint) board: a team"
+  ],
+  [
+   157.38,
+   "action",
+   "the lower arm bends up at the elbow"
+  ],
+  [
+   157.38,
+   "action",
+   "the muscle gets shorter and fatter as it pulls"
+  ],
+  [
+   159.6,
+   "action",
+   "the lower arm bends up at the elbow"
+  ],
+  [
+   159.6,
+   "action",
+   "the muscle gets shorter and fatter as it pulls"
+  ],
+  [
+   162.85,
+   "word",
+   "A TEAM!"
+  ],
+  [
+   163.73,
+   "action",
+   "the lower arm bends up at the elbow"
+  ],
+  [
+   163.73,
+   "action",
+   "the muscle gets shorter and fatter as it pulls"
+  ],
+  [
+   164.69,
+   "new place",
+   "Gizmo's work bench Pal: a partner band!"
+  ],
+  [
+   164.71,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   165.0,
+   "action",
+   "pal hops"
+  ],
+  [
+   166.72,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   166.72,
+   "word",
+   "A PARTNER!"
+  ],
+  [
+   167.81,
+   "new shot",
+   "Gizmo's work bench the blue band"
+  ],
+  [
+   168.99,
+   "action",
+   "the blue band appears"
+  ],
+  [
+   172.29,
+   "action",
+   "an arrow along the blue band"
+  ],
+  [
+   173.1,
+   "action",
+   "the Robo-Arm's forearm turns at the elbow"
+  ],
+  [
+   173.1,
+   "word",
+   "DOWN!"
+  ],
+  [
+   174.69,
+   "new shot",
+   "Gizmo's work bench Pal: hooray!"
+  ],
+  [
+   174.71,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   174.92,
+   "action",
+   "pal hops"
+  ],
+  [
+   174.92,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   176.45,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   177.81,
+   "new shot",
+   "Gizmo's work bench up and down"
+  ],
+  [
+   177.99,
+   "action",
+   "the Robo-Arm bends up and goes down again"
+  ],
+  [
+   178.62,
+   "action",
+   "pal hops"
+  ],
+  [
+   178.62,
+   "word",
+   "UP, DOWN!"
+  ],
+  [
+   183.24,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   183.24,
+   "action",
+   "the Robo-Arm bends up and goes down again"
+  ],
+  [
+   183.6,
+   "action",
+   "pal waves"
+  ],
+  [
+   184.38,
+   "new place",
+   "the picture board (blueprint) board: the leg team"
+  ],
+  [
+   187.31,
+   "action",
+   "the lower leg swings back and forth"
+  ],
+  [
+   187.31,
+   "word",
+   "RUN!"
+  ],
+  [
+   188.78,
+   "action",
+   "a ring around the muscle in front"
+  ],
+  [
+   190.14,
+   "action",
+   "a ring around the muscle behind"
+  ],
+  [
+   192.22,
+   "action",
+   "the lower leg swings back and forth"
+  ],
+  [
+   193.44,
+   "new place",
+   "Gizmo's work bench Gizmo: take turns"
+  ],
+  [
+   193.5,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   194.34,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   198.27,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   198.27,
+   "word",
+   "TAKE TURNS!"
+  ],
+  [
+   199.38,
+   "new shot",
+   "Gizmo's work bench Pal: who pulls a kid's muscles?"
+  ],
+  [
+   199.4,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   200.14,
+   "action",
+   "pal waves"
+  ],
+  [
+   201.16,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   203.87,
+   "action",
+   "pal points"
+  ],
+  [
+   203.87,
+   "word",
+   "WHO PULLS?"
+  ],
+  [
+   205.62,
+   "new place",
+   "the sunny yard Gizmo: you do!"
+  ],
+  [
+   205.68,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   205.82,
+   "action",
+   "pal flies"
+  ],
+  [
+   208.5,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   208.5,
+   "word",
+   "THINK!"
+  ],
+  [
+   210.96,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   212.65,
+   "action",
+   "pal waves"
+  ],
+  [
+   213.44,
+   "new shot",
+   "the sunny yard Pal: the boss?"
+  ],
+  [
+   213.46,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   214.64,
+   "action",
+   "pal hops"
+  ],
+  [
+   214.64,
+   "word",
+   "THE BOSS?"
+  ],
+  [
+   216.25,
+   "new shot",
+   "the sunny yard Gizmo: some work on their own"
+  ],
+  [
+   216.64,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   219.95,
+   "action",
+   "gizmo points"
+  ],
+  [
+   219.95,
+   "word",
+   "ON THEIR OWN!"
+  ],
+  [
+   221.07,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   222.5,
+   "new place",
+   "the picture board (blueprint) board: the heart"
+  ],
+  [
+   222.95,
+   "action",
+   "a ring around the heart"
+  ],
+  [
+   222.95,
+   "action",
+   "the heart beats"
+  ],
+  [
+   224.87,
+   "word",
+   "BEAT, BEAT!"
+  ],
+  [
+   229.69,
+   "new place",
+   "the sunny yard Pal: even asleep?"
+  ],
+  [
+   229.71,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   232.09,
+   "action",
+   "pal hops"
+  ],
+  [
+   232.09,
+   "word",
+   "ASLEEP?"
+  ],
+  [
+   233.12,
+   "new shot",
+   "the sunny yard Gizmo: even then"
+  ],
+  [
+   233.21,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   235.85,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   235.85,
+   "word",
+   "BEAT, BEAT!"
+  ],
+  [
+   237.81,
+   "new place",
+   "the picture board (blueprint) board: the stomach"
+  ],
+  [
+   237.91,
+   "action",
+   "the heart beats"
+  ],
+  [
+   238.94,
+   "action",
+   "a ring around the stomach"
+  ],
+  [
+   241.42,
+   "action",
+   "the stomach squeezes"
+  ],
+  [
+   241.42,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   245.0,
+   "new place",
+   "the flower meadow Pal: smiling too?"
+  ],
+  [
+   245.05,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   245.2,
+   "action",
+   "pal flies"
+  ],
+  [
+   248.71,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   248.71,
+   "word",
+   "SMILING?"
+  ],
+  [
+   249.21,
+   "action",
+   "pal hops"
+  ],
+  [
+   250.0,
+   "new place",
+   "the picture board (blueprint) board: the smile"
+  ],
+  [
+   251.62,
+   "action",
+   "the cheek muscles show"
+  ],
+  [
+   253.42,
+   "action",
+   "it pulses"
+  ],
+  [
+   253.42,
+   "word",
+   "SMILE!"
+  ],
+  [
+   255.11,
+   "action",
+   "it pulses"
+  ],
+  [
+   256.25,
+   "new place",
+   "the flower meadow Pal: I smile with my screen"
+  ],
+  [
+   256.27,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   257.41,
+   "action",
+   "pal hops"
+  ],
+  [
+   259.33,
+   "action",
+   "pal hops"
+  ],
+  [
+   259.33,
+   "word",
+   "SMILE!"
+  ],
+  [
+   260.31,
+   "new shot",
+   "the flower meadow Gizmo: rest a little"
+  ],
+  [
+   261.75,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   264.09,
+   "word",
+   "REST!"
+  ],
+  [
+   266.14,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   266.88,
+   "new place",
+   "the picture board (blueprint) board: play every day"
+  ],
+  [
+   267.29,
+   "action",
+   "the ball card"
+  ],
+  [
+   268.0,
+   "action",
+   "the shoe card"
+  ],
+  [
+   268.65,
+   "action",
+   "the music card"
+  ],
+  [
+   272.35,
+   "action",
+   "it pulses"
+  ],
+  [
+   272.35,
+   "word",
+   "STRONG!"
+  ],
+  [
+   273.12,
+   "new place",
+   "the sunny park after the rain the arm lifts the ball"
+  ],
+  [
+   273.18,
+   "action",
+   "pal flies"
+  ],
+  [
+   279.02,
+   "action",
+   "the Robo-Arm's forearm turns at the elbow"
+  ],
+  [
+   279.62,
+   "action",
+   "it pulses"
+  ],
+  [
+   279.62,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   279.62,
+   "word",
+   "UP!"
+  ],
+  [
+   280.62,
+   "new shot",
+   "the sunny park after the rain the arm puts the ball down"
+  ],
+  [
+   281.71,
+   "action",
+   "the Robo-Arm's forearm turns at the elbow"
+  ],
+  [
+   283.7,
+   "action",
+   "the Robo-Arm bends up and goes down again"
+  ],
+  [
+   284.88,
+   "word",
+   "A TEAM!"
+  ],
+  [
+   286.56,
+   "new shot",
+   "the sunny park after the rain Pal: now I know"
+  ],
+  [
+   287.07,
+   "action",
+   "pal hops"
+  ],
+  [
+   288.18,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   289.5,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   289.5,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   289.5,
+   "word",
+   "NOW I KNOW!"
+  ],
+  [
+   291.56,
+   "new place",
+   "Gizmo's lab quiz time"
+  ],
+  [
+   291.76,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   291.76,
+   "word",
+   "QUIZ TIME!"
+  ],
+  [
+   293.18,
+   "action",
+   "pal hops"
+  ],
+  [
+   295.0,
+   "new place",
+   "the picture board (blueprint) quiz 1"
+  ],
+  [
+   295.3,
+   "action",
+   "it pulses"
+  ],
+  [
+   298.53,
+   "sign",
+   "600+"
+  ],
+  [
+   298.88,
+   "sign",
+   "6"
+  ],
+  [
+   300.84,
+   "thinking dot",
+   "1"
+  ],
+  [
+   301.51,
+   "thinking dot",
+   "2"
+  ],
+  [
+   302.19,
+   "thinking dot",
+   "3"
+  ],
+  [
+   302.67,
+   "answer",
+   "600+"
+  ],
+  [
+   303.75,
+   "new shot",
+   "the picture board (blueprint) quiz 1: 600+"
+  ],
+  [
+   304.05,
+   "action",
+   "it appears"
+  ],
+  [
+   304.09,
+   "word",
+   "600+!"
+  ],
+  [
+   304.25,
+   "action",
+   "it pulses"
+  ],
+  [
+   307.81,
+   "new shot",
+   "the picture board (blueprint) quiz 2"
+  ],
+  [
+   308.11,
+   "action",
+   "the arm bends and straightens, again and again"
+  ],
+  [
+   312.39,
+   "sign",
+   "ALONE"
+  ],
+  [
+   312.74,
+   "sign",
+   "PAIRS"
+  ],
+  [
+   313.42,
+   "thinking dot",
+   "1"
+  ],
+  [
+   314.1,
+   "thinking dot",
+   "2"
+  ],
+  [
+   314.77,
+   "thinking dot",
+   "3"
+  ],
+  [
+   315.26,
+   "answer",
+   "PAIRS"
+  ],
+  [
+   316.56,
+   "new shot",
+   "the picture board (blueprint) quiz 2: pairs"
+  ],
+  [
+   316.68,
+   "word",
+   "PAIRS!"
+  ],
+  [
+   316.76,
+   "action",
+   "it appears"
+  ],
+  [
+   316.86,
+   "action",
+   "the lower arm bends up at the elbow"
+  ],
+  [
+   316.86,
+   "action",
+   "the muscle gets shorter and fatter as it pulls"
+  ],
+  [
+   320.94,
+   "new place",
+   "Gizmo's work bench quiz 3"
+  ],
+  [
+   321.24,
+   "action",
+   "it pulses"
+  ],
+  [
+   323.89,
+   "sign",
+   "PUSH"
+  ],
+  [
+   324.24,
+   "sign",
+   "ONLY PULL"
+  ],
+  [
+   324.92,
+   "thinking dot",
+   "1"
+  ],
+  [
+   325.59,
+   "thinking dot",
+   "2"
+  ],
+  [
+   326.26,
+   "thinking dot",
+   "3"
+  ],
+  [
+   326.75,
+   "answer",
+   "ONLY PULL"
+  ],
+  [
+   328.12,
+   "new shot",
+   "Gizmo's work bench quiz 3: only pull"
+  ],
+  [
+   328.18,
+   "word",
+   "PULL!"
+  ],
+  [
+   328.32,
+   "action",
+   "it appears"
+  ],
+  [
+   328.43,
+   "action",
+   "the Robo-Arm's forearm turns at the elbow"
+  ],
+  [
+   332.81,
+   "new place",
+   "the sunny park after the rain goodbye"
+  ],
+  [
+   333.02,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   334.49,
+   "action",
+   "pal waves"
+  ],
+  [
+   335.46,
+   "word",
+   "BYE-BYE!"
+  ],
+  [
+   335.83,
+   "action",
+   "pal hops"
+  ],
+  [
+   336.88,
+   "action",
+   "the gears turn"
+  ],
+  [
+   336.88,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   336.93,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   337.69,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   338.0,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   338.32,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   339.06,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   339.06,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   339.06,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   340.31,
+   "action",
+   "the gears turn"
+  ],
+  [
+   340.31,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   340.5,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   342.19,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   342.81,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   343.12,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   343.44,
+   "action",
+   "out of the flash"
+  ],
+  [
+   343.44,
+   "action",
+   "the rays turn"
+  ],
+  [
+   343.44,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   343.88,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   344.2,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   344.51,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   344.82,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   345.13,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   345.33,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   345.94,
+   "action",
+   "confetti"
+  ],
+  [
+   345.94,
+   "action",
+   "the line draws on"
+  ],
+  [
+   346.25,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   346.44,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   346.56,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   347.25,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   347.38,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   348.13,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   348.75,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   348.88,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   349.38,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   350.29,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   350.29,
+   "action",
+   "confetti"
+  ],
+  [
+   350.29,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   350.59,
+   "action",
+   "the letters do a wave"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gbench",
+   "say": "How do our muscles help us move, Gizmo? My Robo-Arm won't move at all. It just flops!",
+   "t0": 0.0,
+   "t1": 6.5625,
+   "v0": 0.42,
+   "dur": 5.799041666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.2
+    ],
+    [
+     "do",
+     0.2,
+     0.34
+    ],
+    [
+     "our",
+     0.34,
+     0.45
+    ],
+    [
+     "muscles",
+     0.45,
+     0.86
+    ],
+    [
+     "help",
+     0.86,
+     1.12
+    ],
+    [
+     "us",
+     1.12,
+     1.27
+    ],
+    [
+     "move,",
+     1.27,
+     1.52
+    ],
+    [
+     "Gizmo?",
+     1.52,
+     2.07
+    ],
+    [
+     "My",
+     2.67,
+     2.81
+    ],
+    [
+     "Robo-Arm",
+     2.81,
+     3.48
+    ],
+    [
+     "won't",
+     3.48,
+     3.71
+    ],
+    [
+     "move",
+     3.71,
+     3.94
+    ],
+    [
+     "at",
+     3.94,
+     4.04
+    ],
+    [
+     "all.",
+     4.04,
+     4.37
+    ],
+    [
+     "It",
+     4.76,
+     4.86
+    ],
+    [
+     "just",
+     4.86,
+     5.16
+    ],
+    [
+     "flops!",
+     5.16,
+     5.799
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: how do muscles help us move?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "I'm Gizmo, and this is my little helper, Pal. Today, we learn how muscles move a body, and we fix that arm!",
+   "t0": 6.5625,
+   "t1": 15.0,
+   "v0": 6.759041666666667,
+   "dur": 7.860791666666667,
+   "words": [
+    [
+     "I'm",
+     0.07,
+     0.29
+    ],
+    [
+     "Gizmo,",
+     0.29,
+     0.85
+    ],
+    [
+     "and",
+     0.85,
+     1.18
+    ],
+    [
+     "this",
+     1.18,
+     1.44
+    ],
+    [
+     "is",
+     1.44,
+     1.59
+    ],
+    [
+     "my",
+     1.59,
+     1.78
+    ],
+    [
+     "little",
+     1.78,
+     2.02
+    ],
+    [
+     "helper,",
+     2.02,
+     2.5
+    ],
+    [
+     "Pal.",
+     2.5,
+     3.07
+    ],
+    [
+     "Today,",
+     3.65,
+     4.21
+    ],
+    [
+     "we",
+     4.57,
+     4.67
+    ],
+    [
+     "learn",
+     4.67,
+     4.94
+    ],
+    [
+     "how",
+     4.94,
+     5.14
+    ],
+    [
+     "muscles",
+     5.14,
+     5.66
+    ],
+    [
+     "move",
+     5.66,
+     5.94
+    ],
+    [
+     "a",
+     5.94,
+     5.98
+    ],
+    [
+     "body,",
+     5.98,
+     6.6
+    ],
+    [
+     "and",
+     6.6,
+     6.72
+    ],
+    [
+     "we",
+     6.72,
+     6.8
+    ],
+    [
+     "fix",
+     6.8,
+     7.2
+    ],
+    [
+     "that",
+     7.2,
+     7.41
+    ],
+    [
+     "arm!",
+     7.41,
+     7.86
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: Gizmo and Pal",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 15.0,
+   "t1": 18.4375,
+   "v0": 15.625,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 18.4375,
+   "t1": 21.5625,
+   "v0": 18.75,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 21.5625,
+   "t1": 26.875,
+   "v0": 21.875,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 26.875,
+   "t1": 29.6875,
+   "v0": 26.995,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pal built her arm just like a kid's: a bone on top, a bone below, and an elbow in the middle. But when she lets go... flop!",
+   "t0": 29.6875,
+   "t1": 39.6875,
+   "v0": 29.95666666666667,
+   "dur": 9.538416666666667,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.28
+    ],
+    [
+     "built",
+     0.28,
+     0.55
+    ],
+    [
+     "her",
+     0.55,
+     0.71
+    ],
+    [
+     "arm",
+     0.71,
+     1.12
+    ],
+    [
+     "just",
+     1.12,
+     1.42
+    ],
+    [
+     "like",
+     1.42,
+     1.61
+    ],
+    [
+     "a",
+     1.61,
+     1.64
+    ],
+    [
+     "kid's:",
+     1.64,
+     2.32
+    ],
+    [
+     "a",
+     2.63,
+     2.7
+    ],
+    [
+     "bone",
+     2.7,
+     3.2
+    ],
+    [
+     "on",
+     3.2,
+     3.38
+    ],
+    [
+     "top,",
+     3.38,
+     4.04
+    ],
+    [
+     "a",
+     4.04,
+     4.11
+    ],
+    [
+     "bone",
+     4.11,
+     4.63
+    ],
+    [
+     "below,",
+     4.63,
+     5.18
+    ],
+    [
+     "and",
+     5.18,
+     5.28
+    ],
+    [
+     "an",
+     5.28,
+     5.38
+    ],
+    [
+     "elbow",
+     5.38,
+     5.99
+    ],
+    [
+     "in",
+     5.99,
+     6.09
+    ],
+    [
+     "the",
+     6.09,
+     6.16
+    ],
+    [
+     "middle.",
+     6.16,
+     6.6
+    ],
+    [
+     "But",
+     7.08,
+     7.27
+    ],
+    [
+     "when",
+     7.27,
+     7.42
+    ],
+    [
+     "she",
+     7.42,
+     7.62
+    ],
+    [
+     "lets",
+     7.62,
+     7.88
+    ],
+    [
+     "go...",
+     7.88,
+     8.41
+    ],
+    [
+     "flop!",
+     8.92,
+     9.538
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the floppy arm",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pal tries again. Lift it up, and... flop! Lift it up, and... flop!",
+   "t0": 39.6875,
+   "t1": 44.6875,
+   "v0": 40.03508333333334,
+   "dur": 4.29325,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.26
+    ],
+    [
+     "tries",
+     0.26,
+     0.62
+    ],
+    [
+     "again.",
+     0.62,
+     1.03
+    ],
+    [
+     "Lift",
+     1.39,
+     1.63
+    ],
+    [
+     "it",
+     1.63,
+     1.73
+    ],
+    [
+     "up,",
+     1.73,
+     1.96
+    ],
+    [
+     "and...",
+     1.96,
+     2.33
+    ],
+    [
+     "flop!",
+     2.33,
+     2.81
+    ],
+    [
+     "Lift",
+     2.81,
+     3.05
+    ],
+    [
+     "it",
+     3.05,
+     3.14
+    ],
+    [
+     "up,",
+     3.14,
+     3.35
+    ],
+    [
+     "and...",
+     3.35,
+     3.77
+    ],
+    [
+     "flop!",
+     3.77,
+     4.29
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal tries again",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "A kid's arm doesn't flop like that! What does a kid's arm have, that my arm doesn't?",
+   "t0": 44.6875,
+   "t1": 50.3125,
+   "v0": 44.86833333333334,
+   "dur": 5.035291666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "kid's",
+     0.09,
+     0.44
+    ],
+    [
+     "arm",
+     0.44,
+     0.73
+    ],
+    [
+     "doesn't",
+     0.73,
+     1.01
+    ],
+    [
+     "flop",
+     1.01,
+     1.35
+    ],
+    [
+     "like",
+     1.35,
+     1.52
+    ],
+    [
+     "that!",
+     1.52,
+     1.97
+    ],
+    [
+     "What",
+     2.49,
+     2.6
+    ],
+    [
+     "does",
+     2.6,
+     2.73
+    ],
+    [
+     "a",
+     2.73,
+     2.76
+    ],
+    [
+     "kid's",
+     2.76,
+     3.09
+    ],
+    [
+     "arm",
+     3.09,
+     3.28
+    ],
+    [
+     "have,",
+     3.28,
+     3.75
+    ],
+    [
+     "that",
+     3.9,
+     4.07
+    ],
+    [
+     "my",
+     4.07,
+     4.28
+    ],
+    [
+     "arm",
+     4.28,
+     4.55
+    ],
+    [
+     "doesn't?",
+     4.55,
+     5.03
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: what does a kid's arm have?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Muscles! Robots like us move with motors. But kids move with muscles, and they have more than six hundred of them!",
+   "t0": 50.3125,
+   "t1": 59.0625,
+   "v0": 50.443625000000004,
+   "dur": 8.213791666666667,
+   "words": [
+    [
+     "Muscles!",
+     0.0,
+     0.77
+    ],
+    [
+     "Robots",
+     1.06,
+     1.7
+    ],
+    [
+     "like",
+     1.7,
+     1.93
+    ],
+    [
+     "us",
+     1.93,
+     2.1
+    ],
+    [
+     "move",
+     2.1,
+     2.48
+    ],
+    [
+     "with",
+     2.48,
+     2.62
+    ],
+    [
+     "motors.",
+     2.62,
+     3.37
+    ],
+    [
+     "But",
+     3.85,
+     4.06
+    ],
+    [
+     "kids",
+     4.06,
+     4.54
+    ],
+    [
+     "move",
+     4.54,
+     4.91
+    ],
+    [
+     "with",
+     4.91,
+     5.04
+    ],
+    [
+     "muscles,",
+     5.04,
+     5.71
+    ],
+    [
+     "and",
+     5.97,
+     6.1
+    ],
+    [
+     "they",
+     6.1,
+     6.22
+    ],
+    [
+     "have",
+     6.22,
+     6.52
+    ],
+    [
+     "more",
+     6.52,
+     6.8
+    ],
+    [
+     "than",
+     6.8,
+     7.01
+    ],
+    [
+     "six",
+     7.01,
+     7.4
+    ],
+    [
+     "hundred",
+     7.4,
+     7.81
+    ],
+    [
+     "of",
+     7.81,
+     7.95
+    ],
+    [
+     "them!",
+     7.95,
+     8.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: muscles!",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Muscles are all over a kid's body: in the arms and legs, in the tummy, and even in the face.",
+   "t0": 59.0625,
+   "t1": 66.5625,
+   "v0": 59.19741666666667,
+   "dur": 7.0805,
+   "words": [
+    [
+     "Muscles",
+     0.0,
+     0.63
+    ],
+    [
+     "are",
+     0.63,
+     0.79
+    ],
+    [
+     "all",
+     0.79,
+     1.23
+    ],
+    [
+     "over",
+     1.23,
+     1.48
+    ],
+    [
+     "a",
+     1.48,
+     1.51
+    ],
+    [
+     "kid's",
+     1.51,
+     1.84
+    ],
+    [
+     "body:",
+     1.84,
+     2.41
+    ],
+    [
+     "in",
+     2.9,
+     3.01
+    ],
+    [
+     "the",
+     3.01,
+     3.16
+    ],
+    [
+     "arms",
+     3.16,
+     3.78
+    ],
+    [
+     "and",
+     3.78,
+     3.91
+    ],
+    [
+     "legs,",
+     3.91,
+     4.56
+    ],
+    [
+     "in",
+     4.56,
+     4.69
+    ],
+    [
+     "the",
+     4.69,
+     4.77
+    ],
+    [
+     "tummy,",
+     4.77,
+     5.28
+    ],
+    [
+     "and",
+     5.64,
+     5.77
+    ],
+    [
+     "even",
+     5.77,
+     6.18
+    ],
+    [
+     "in",
+     6.18,
+     6.31
+    ],
+    [
+     "the",
+     6.31,
+     6.38
+    ],
+    [
+     "face.",
+     6.38,
+     7.08
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: muscles everywhere",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "More than six hundred! But how does a muscle make a bone move?",
+   "t0": 66.5625,
+   "t1": 70.9375,
+   "v0": 66.81791666666668,
+   "dur": 3.787916666666667,
+   "words": [
+    [
+     "More",
+     0.01,
+     0.27
+    ],
+    [
+     "than",
+     0.27,
+     0.45
+    ],
+    [
+     "six",
+     0.45,
+     0.8
+    ],
+    [
+     "hundred!",
+     0.8,
+     1.36
+    ],
+    [
+     "But",
+     1.77,
+     1.91
+    ],
+    [
+     "how",
+     1.91,
+     2.14
+    ],
+    [
+     "does",
+     2.14,
+     2.32
+    ],
+    [
+     "a",
+     2.32,
+     2.35
+    ],
+    [
+     "muscle",
+     2.35,
+     2.72
+    ],
+    [
+     "make",
+     2.72,
+     2.93
+    ],
+    [
+     "a",
+     2.93,
+     2.97
+    ],
+    [
+     "bone",
+     2.97,
+     3.29
+    ],
+    [
+     "move?",
+     3.29,
+     3.788
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: how does a muscle move a bone?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here's a kid's arm. On top is a muscle called the biceps. A strong cord, called a tendon, ties it to the bone.",
+   "t0": 70.9375,
+   "t1": 80.0,
+   "v0": 71.14583333333334,
+   "dur": 8.476791666666667,
+   "words": [
+    [
+     "Here's",
+     0.0,
+     0.29
+    ],
+    [
+     "a",
+     0.29,
+     0.33
+    ],
+    [
+     "kid's",
+     0.33,
+     0.75
+    ],
+    [
+     "arm.",
+     0.75,
+     1.23
+    ],
+    [
+     "On",
+     1.67,
+     1.86
+    ],
+    [
+     "top",
+     1.86,
+     2.34
+    ],
+    [
+     "is",
+     2.34,
+     2.47
+    ],
+    [
+     "a",
+     2.47,
+     2.52
+    ],
+    [
+     "muscle",
+     2.52,
+     2.94
+    ],
+    [
+     "called",
+     2.94,
+     3.24
+    ],
+    [
+     "the",
+     3.24,
+     3.31
+    ],
+    [
+     "biceps.",
+     3.31,
+     4.17
+    ],
+    [
+     "A",
+     4.7,
+     4.77
+    ],
+    [
+     "strong",
+     4.77,
+     5.31
+    ],
+    [
+     "cord,",
+     5.31,
+     5.83
+    ],
+    [
+     "called",
+     5.83,
+     6.19
+    ],
+    [
+     "a",
+     6.19,
+     6.22
+    ],
+    [
+     "tendon,",
+     6.22,
+     7.03
+    ],
+    [
+     "ties",
+     7.03,
+     7.54
+    ],
+    [
+     "it",
+     7.54,
+     7.64
+    ],
+    [
+     "to",
+     7.64,
+     7.75
+    ],
+    [
+     "the",
+     7.75,
+     7.86
+    ],
+    [
+     "bone.",
+     7.86,
+     8.477
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: biceps and tendon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Tendons are tough, like strong ropes. They tie muscles to bones all over the body: in the legs, the arms, and the face.",
+   "t0": 80.0,
+   "t1": 89.375,
+   "v0": 80.16262500000002,
+   "dur": 9.001,
+   "words": [
+    [
+     "Tendons",
+     0.0,
+     0.46
+    ],
+    [
+     "are",
+     0.46,
+     0.57
+    ],
+    [
+     "tough,",
+     0.57,
+     1.19
+    ],
+    [
+     "like",
+     1.19,
+     1.43
+    ],
+    [
+     "strong",
+     1.43,
+     1.99
+    ],
+    [
+     "ropes.",
+     1.99,
+     2.59
+    ],
+    [
+     "They",
+     3.15,
+     3.31
+    ],
+    [
+     "tie",
+     3.31,
+     3.69
+    ],
+    [
+     "muscles",
+     3.69,
+     4.21
+    ],
+    [
+     "to",
+     4.21,
+     4.33
+    ],
+    [
+     "bones",
+     4.33,
+     4.94
+    ],
+    [
+     "all",
+     4.94,
+     5.3
+    ],
+    [
+     "over",
+     5.3,
+     5.49
+    ],
+    [
+     "the",
+     5.49,
+     5.59
+    ],
+    [
+     "body:",
+     5.59,
+     6.18
+    ],
+    [
+     "in",
+     6.56,
+     6.67
+    ],
+    [
+     "the",
+     6.67,
+     6.74
+    ],
+    [
+     "legs,",
+     6.74,
+     7.38
+    ],
+    [
+     "the",
+     7.38,
+     7.55
+    ],
+    [
+     "arms,",
+     7.55,
+     8.16
+    ],
+    [
+     "and",
+     8.16,
+     8.28
+    ],
+    [
+     "the",
+     8.28,
+     8.34
+    ],
+    [
+     "face.",
+     8.34,
+     9.0
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: tendons everywhere",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When the biceps gets shorter, it pulls on the bone, and the elbow bends! That's how muscles move bones. They pull!",
+   "t0": 89.375,
+   "t1": 97.8125,
+   "v0": 89.70362500000003,
+   "dur": 7.736583333333333,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.19
+    ],
+    [
+     "biceps",
+     0.19,
+     0.82
+    ],
+    [
+     "gets",
+     0.82,
+     1.08
+    ],
+    [
+     "shorter,",
+     1.08,
+     1.66
+    ],
+    [
+     "it",
+     1.66,
+     1.78
+    ],
+    [
+     "pulls",
+     1.78,
+     2.26
+    ],
+    [
+     "on",
+     2.26,
+     2.4
+    ],
+    [
+     "the",
+     2.4,
+     2.47
+    ],
+    [
+     "bone,",
+     2.47,
+     2.99
+    ],
+    [
+     "and",
+     2.99,
+     3.1
+    ],
+    [
+     "the",
+     3.1,
+     3.25
+    ],
+    [
+     "elbow",
+     3.25,
+     3.62
+    ],
+    [
+     "bends!",
+     3.62,
+     4.27
+    ],
+    [
+     "That's",
+     4.73,
+     4.96
+    ],
+    [
+     "how",
+     4.96,
+     5.15
+    ],
+    [
+     "muscles",
+     5.15,
+     5.63
+    ],
+    [
+     "move",
+     5.63,
+     5.91
+    ],
+    [
+     "bones.",
+     5.91,
+     6.69
+    ],
+    [
+     "They",
+     7.05,
+     7.23
+    ],
+    [
+     "pull!",
+     7.23,
+     7.737
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the biceps pulls",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "A muscle that pulls! I can make one, with a stretchy band!",
+   "t0": 97.8125,
+   "t1": 101.875,
+   "v0": 97.98020833333337,
+   "dur": 3.666916666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "muscle",
+     0.07,
+     0.47
+    ],
+    [
+     "that",
+     0.47,
+     0.64
+    ],
+    [
+     "pulls!",
+     0.64,
+     1.24
+    ],
+    [
+     "I",
+     1.66,
+     1.75
+    ],
+    [
+     "can",
+     1.75,
+     1.9
+    ],
+    [
+     "make",
+     1.9,
+     2.19
+    ],
+    [
+     "one,",
+     2.19,
+     2.5
+    ],
+    [
+     "with",
+     2.5,
+     2.66
+    ],
+    [
+     "a",
+     2.66,
+     2.7
+    ],
+    [
+     "stretchy",
+     2.7,
+     3.17
+    ],
+    [
+     "band!",
+     3.17,
+     3.667
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: a stretchy band!",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pal ties a pink band from the top part to the lower part. Then she pulls it tight...",
+   "t0": 101.875,
+   "t1": 108.4375,
+   "v0": 102.18712500000004,
+   "dur": 5.810875,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.33
+    ],
+    [
+     "ties",
+     0.33,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.85
+    ],
+    [
+     "pink",
+     0.85,
+     1.26
+    ],
+    [
+     "band",
+     1.26,
+     1.71
+    ],
+    [
+     "from",
+     1.71,
+     1.89
+    ],
+    [
+     "the",
+     1.89,
+     1.98
+    ],
+    [
+     "top",
+     1.98,
+     2.36
+    ],
+    [
+     "part",
+     2.36,
+     2.74
+    ],
+    [
+     "to",
+     2.74,
+     2.85
+    ],
+    [
+     "the",
+     2.85,
+     2.94
+    ],
+    [
+     "lower",
+     2.94,
+     3.32
+    ],
+    [
+     "part.",
+     3.32,
+     3.84
+    ],
+    [
+     "Then",
+     4.29,
+     4.52
+    ],
+    [
+     "she",
+     4.52,
+     4.71
+    ],
+    [
+     "pulls",
+     4.71,
+     5.11
+    ],
+    [
+     "it",
+     5.11,
+     5.23
+    ],
+    [
+     "tight...",
+     5.23,
+     5.81
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the pink band",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "And up comes the arm! The band got short and fat, just like a real biceps.",
+   "t0": 108.4375,
+   "t1": 114.6875,
+   "v0": 108.53800000000004,
+   "dur": 5.661791666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "up",
+     0.13,
+     0.29
+    ],
+    [
+     "comes",
+     0.29,
+     0.63
+    ],
+    [
+     "the",
+     0.63,
+     0.78
+    ],
+    [
+     "arm!",
+     0.78,
+     1.36
+    ],
+    [
+     "The",
+     1.89,
+     1.97
+    ],
+    [
+     "band",
+     1.97,
+     2.34
+    ],
+    [
+     "got",
+     2.34,
+     2.56
+    ],
+    [
+     "short",
+     2.56,
+     3.05
+    ],
+    [
+     "and",
+     3.05,
+     3.19
+    ],
+    [
+     "fat,",
+     3.19,
+     3.79
+    ],
+    [
+     "just",
+     3.79,
+     4.09
+    ],
+    [
+     "like",
+     4.09,
+     4.27
+    ],
+    [
+     "a",
+     4.27,
+     4.32
+    ],
+    [
+     "real",
+     4.32,
+     4.78
+    ],
+    [
+     "biceps.",
+     4.78,
+     5.66
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the arm bends",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "It bends! My arm bends, just like a kid's! Gizmo, I made a muscle!",
+   "t0": 114.6875,
+   "t1": 119.375,
+   "v0": 114.73979166666672,
+   "dur": 4.351208333333333,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.12
+    ],
+    [
+     "bends!",
+     0.12,
+     0.62
+    ],
+    [
+     "My",
+     0.62,
+     0.84
+    ],
+    [
+     "arm",
+     0.84,
+     1.11
+    ],
+    [
+     "bends,",
+     1.11,
+     1.54
+    ],
+    [
+     "just",
+     1.54,
+     1.75
+    ],
+    [
+     "like",
+     1.75,
+     1.89
+    ],
+    [
+     "a",
+     1.89,
+     1.93
+    ],
+    [
+     "kid's!",
+     1.93,
+     2.45
+    ],
+    [
+     "Gizmo,",
+     2.97,
+     3.47
+    ],
+    [
+     "I",
+     3.47,
+     3.62
+    ],
+    [
+     "made",
+     3.62,
+     3.8
+    ],
+    [
+     "a",
+     3.8,
+     3.83
+    ],
+    [
+     "muscle!",
+     3.83,
+     4.35
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: it bends!",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Now Pal wants the arm back down. So she pushes on the band. But the band just goes wiggly, and the arm stays up!",
+   "t0": 119.375,
+   "t1": 128.75,
+   "v0": 119.63100000000006,
+   "dur": 8.71175,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.32
+    ],
+    [
+     "Pal",
+     0.32,
+     0.8
+    ],
+    [
+     "wants",
+     0.8,
+     1.24
+    ],
+    [
+     "the",
+     1.24,
+     1.38
+    ],
+    [
+     "arm",
+     1.38,
+     1.76
+    ],
+    [
+     "back",
+     1.76,
+     2.03
+    ],
+    [
+     "down.",
+     2.03,
+     2.59
+    ],
+    [
+     "So",
+     3.03,
+     3.2
+    ],
+    [
+     "she",
+     3.2,
+     3.4
+    ],
+    [
+     "pushes",
+     3.4,
+     3.94
+    ],
+    [
+     "on",
+     3.94,
+     4.1
+    ],
+    [
+     "the",
+     4.1,
+     4.17
+    ],
+    [
+     "band.",
+     4.17,
+     4.83
+    ],
+    [
+     "But",
+     5.34,
+     5.48
+    ],
+    [
+     "the",
+     5.48,
+     5.57
+    ],
+    [
+     "band",
+     5.57,
+     5.97
+    ],
+    [
+     "just",
+     5.97,
+     6.21
+    ],
+    [
+     "goes",
+     6.21,
+     6.56
+    ],
+    [
+     "wiggly,",
+     6.56,
+     7.24
+    ],
+    [
+     "and",
+     7.24,
+     7.4
+    ],
+    [
+     "the",
+     7.4,
+     7.53
+    ],
+    [
+     "arm",
+     7.53,
+     7.9
+    ],
+    [
+     "stays",
+     7.9,
+     8.39
+    ],
+    [
+     "up!",
+     8.39,
+     8.71
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal pushes the band",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Why won't my band push the arm, Gizmo?",
+   "t0": 128.75,
+   "t1": 131.25,
+   "v0": 128.88275000000004,
+   "dur": 2.174,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.18
+    ],
+    [
+     "won't",
+     0.18,
+     0.39
+    ],
+    [
+     "my",
+     0.39,
+     0.54
+    ],
+    [
+     "band",
+     0.54,
+     0.87
+    ],
+    [
+     "push",
+     0.87,
+     1.14
+    ],
+    [
+     "the",
+     1.14,
+     1.29
+    ],
+    [
+     "arm,",
+     1.29,
+     1.62
+    ],
+    [
+     "Gizmo?",
+     1.62,
+     2.17
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: why won't it push?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Because a band can only pull. And so can a muscle! Muscles pull bones, but they can't push them back.",
+   "t0": 131.25,
+   "t1": 139.0625,
+   "v0": 131.59675000000004,
+   "dur": 7.223291666666666,
+   "words": [
+    [
+     "Because",
+     0.0,
+     0.3
+    ],
+    [
+     "a",
+     0.3,
+     0.37
+    ],
+    [
+     "band",
+     0.37,
+     0.86
+    ],
+    [
+     "can",
+     0.86,
+     0.99
+    ],
+    [
+     "only",
+     0.99,
+     1.33
+    ],
+    [
+     "pull.",
+     1.33,
+     1.88
+    ],
+    [
+     "And",
+     2.29,
+     2.43
+    ],
+    [
+     "so",
+     2.43,
+     2.7
+    ],
+    [
+     "can",
+     2.7,
+     2.89
+    ],
+    [
+     "a",
+     2.89,
+     2.92
+    ],
+    [
+     "muscle!",
+     2.92,
+     3.61
+    ],
+    [
+     "Muscles",
+     4.07,
+     4.59
+    ],
+    [
+     "pull",
+     4.59,
+     4.92
+    ],
+    [
+     "bones,",
+     4.92,
+     5.55
+    ],
+    [
+     "but",
+     5.55,
+     5.71
+    ],
+    [
+     "they",
+     5.71,
+     5.85
+    ],
+    [
+     "can't",
+     5.85,
+     6.24
+    ],
+    [
+     "push",
+     6.24,
+     6.58
+    ],
+    [
+     "them",
+     6.58,
+     6.78
+    ],
+    [
+     "back.",
+     6.78,
+     7.22
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: only pull",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Try it! Bend your elbow, and feel the top of your arm. That's your biceps, pulling!",
+   "t0": 139.0625,
+   "t1": 145.0,
+   "v0": 139.3600416666667,
+   "dur": 5.413833333333334,
+   "words": [
+    [
+     "Try",
+     0.01,
+     0.36
+    ],
+    [
+     "it!",
+     0.36,
+     0.54
+    ],
+    [
+     "Bend",
+     0.54,
+     0.85
+    ],
+    [
+     "your",
+     0.85,
+     1.06
+    ],
+    [
+     "elbow,",
+     1.06,
+     1.59
+    ],
+    [
+     "and",
+     1.59,
+     1.7
+    ],
+    [
+     "feel",
+     1.7,
+     2.04
+    ],
+    [
+     "the",
+     2.04,
+     2.14
+    ],
+    [
+     "top",
+     2.14,
+     2.55
+    ],
+    [
+     "of",
+     2.55,
+     2.65
+    ],
+    [
+     "your",
+     2.65,
+     2.82
+    ],
+    [
+     "arm.",
+     2.82,
+     3.37
+    ],
+    [
+     "That's",
+     3.84,
+     4.06
+    ],
+    [
+     "your",
+     4.06,
+     4.17
+    ],
+    [
+     "biceps,",
+     4.17,
+     4.91
+    ],
+    [
+     "pulling!",
+     4.91,
+     5.41
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: feel your biceps",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Then how does a kid's arm ever get straight again?",
+   "t0": 145.0,
+   "t1": 148.125,
+   "v0": 145.31387500000002,
+   "dur": 2.5417916666666667,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.23
+    ],
+    [
+     "how",
+     0.23,
+     0.44
+    ],
+    [
+     "does",
+     0.44,
+     0.58
+    ],
+    [
+     "a",
+     0.58,
+     0.61
+    ],
+    [
+     "kid's",
+     0.61,
+     0.93
+    ],
+    [
+     "arm",
+     0.93,
+     1.24
+    ],
+    [
+     "ever",
+     1.41,
+     1.61
+    ],
+    [
+     "get",
+     1.61,
+     1.8
+    ],
+    [
+     "straight",
+     1.8,
+     2.1
+    ],
+    [
+     "again?",
+     2.1,
+     2.54
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: how does it get straight?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "With a second muscle! Under the arm is the triceps. The biceps rests, the triceps pulls, and the arm goes straight.",
+   "t0": 148.125,
+   "t1": 157.1875,
+   "v0": 148.39566666666667,
+   "dur": 8.44175,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.17
+    ],
+    [
+     "a",
+     0.17,
+     0.2
+    ],
+    [
+     "second",
+     0.2,
+     0.63
+    ],
+    [
+     "muscle!",
+     0.63,
+     1.15
+    ],
+    [
+     "Under",
+     1.55,
+     1.8
+    ],
+    [
+     "the",
+     1.8,
+     1.99
+    ],
+    [
+     "arm",
+     1.99,
+     2.41
+    ],
+    [
+     "is",
+     2.41,
+     2.57
+    ],
+    [
+     "the",
+     2.57,
+     2.66
+    ],
+    [
+     "triceps.",
+     2.66,
+     3.61
+    ],
+    [
+     "The",
+     4.11,
+     4.21
+    ],
+    [
+     "biceps",
+     4.21,
+     4.84
+    ],
+    [
+     "rests,",
+     4.84,
+     5.49
+    ],
+    [
+     "the",
+     5.49,
+     5.66
+    ],
+    [
+     "triceps",
+     5.66,
+     6.38
+    ],
+    [
+     "pulls,",
+     6.38,
+     7.04
+    ],
+    [
+     "and",
+     7.04,
+     7.17
+    ],
+    [
+     "the",
+     7.17,
+     7.29
+    ],
+    [
+     "arm",
+     7.29,
+     7.69
+    ],
+    [
+     "goes",
+     7.69,
+     7.93
+    ],
+    [
+     "straight.",
+     7.93,
+     8.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the triceps",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Biceps pulls to bend. Triceps pulls to straighten. Muscles work in pairs, like a team!",
+   "t0": 157.1875,
+   "t1": 164.6875,
+   "v0": 157.37741666666668,
+   "dur": 6.956916666666666,
+   "words": [
+    [
+     "Biceps",
+     0.0,
+     0.65
+    ],
+    [
+     "pulls",
+     0.65,
+     1.06
+    ],
+    [
+     "to",
+     1.06,
+     1.17
+    ],
+    [
+     "bend.",
+     1.17,
+     1.77
+    ],
+    [
+     "Triceps",
+     2.22,
+     2.8
+    ],
+    [
+     "pulls",
+     2.8,
+     3.23
+    ],
+    [
+     "to",
+     3.23,
+     3.34
+    ],
+    [
+     "straighten.",
+     3.34,
+     4.06
+    ],
+    [
+     "Muscles",
+     4.5,
+     5.0
+    ],
+    [
+     "work",
+     5.0,
+     5.32
+    ],
+    [
+     "in",
+     5.32,
+     5.47
+    ],
+    [
+     "pairs,",
+     5.47,
+     6.09
+    ],
+    [
+     "like",
+     6.09,
+     6.29
+    ],
+    [
+     "a",
+     6.29,
+     6.35
+    ],
+    [
+     "team!",
+     6.35,
+     6.957
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: a team",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "A team! My Robo-Arm needs a partner band!",
+   "t0": 164.6875,
+   "t1": 167.8125,
+   "v0": 164.87433333333334,
+   "dur": 2.7485,
+   "words": [
+    [
+     "A",
+     0.05,
+     0.13
+    ],
+    [
+     "team!",
+     0.13,
+     0.64
+    ],
+    [
+     "My",
+     0.85,
+     0.99
+    ],
+    [
+     "Robo-Arm",
+     0.99,
+     1.6
+    ],
+    [
+     "needs",
+     1.6,
+     1.81
+    ],
+    [
+     "a",
+     1.81,
+     1.85
+    ],
+    [
+     "partner",
+     1.85,
+     2.26
+    ],
+    [
+     "band!",
+     2.26,
+     2.748
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: a partner band!",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pal ties a blue band under the arm. Now the blue band pulls, and down comes the arm!",
+   "t0": 167.8125,
+   "t1": 174.6875,
+   "v0": 168.16283333333334,
+   "dur": 6.20325,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.29
+    ],
+    [
+     "ties",
+     0.29,
+     0.77
+    ],
+    [
+     "a",
+     0.77,
+     0.83
+    ],
+    [
+     "blue",
+     0.83,
+     1.18
+    ],
+    [
+     "band",
+     1.18,
+     1.56
+    ],
+    [
+     "under",
+     1.56,
+     1.78
+    ],
+    [
+     "the",
+     1.78,
+     1.95
+    ],
+    [
+     "arm.",
+     1.95,
+     2.48
+    ],
+    [
+     "Now",
+     3.03,
+     3.34
+    ],
+    [
+     "the",
+     3.34,
+     3.46
+    ],
+    [
+     "blue",
+     3.46,
+     3.78
+    ],
+    [
+     "band",
+     3.78,
+     4.13
+    ],
+    [
+     "pulls,",
+     4.13,
+     4.8
+    ],
+    [
+     "and",
+     4.8,
+     4.94
+    ],
+    [
+     "down",
+     4.94,
+     5.31
+    ],
+    [
+     "comes",
+     5.31,
+     5.66
+    ],
+    [
+     "the",
+     5.66,
+     5.8
+    ],
+    [
+     "arm!",
+     5.8,
+     6.2
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the blue band",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Hooray! Now my arm can go up, and down again!",
+   "t0": 174.6875,
+   "t1": 177.8125,
+   "v0": 174.90608333333333,
+   "dur": 2.5425,
+   "words": [
+    [
+     "Hooray!",
+     0.01,
+     0.65
+    ],
+    [
+     "Now",
+     0.65,
+     0.8
+    ],
+    [
+     "my",
+     0.8,
+     0.99
+    ],
+    [
+     "arm",
+     0.99,
+     1.2
+    ],
+    [
+     "can",
+     1.2,
+     1.33
+    ],
+    [
+     "go",
+     1.33,
+     1.54
+    ],
+    [
+     "up,",
+     1.54,
+     1.72
+    ],
+    [
+     "and",
+     1.72,
+     1.87
+    ],
+    [
+     "down",
+     1.87,
+     2.1
+    ],
+    [
+     "again!",
+     2.1,
+     2.54
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: hooray!",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pink pulls up, blue pulls down. Up, down, up, down! The Robo-Arm waves hello!",
+   "t0": 177.8125,
+   "t1": 184.375,
+   "v0": 177.9885833333333,
+   "dur": 6.169333333333333,
+   "words": [
+    [
+     "Pink",
+     0.0,
+     0.26
+    ],
+    [
+     "pulls",
+     0.26,
+     0.63
+    ],
+    [
+     "up,",
+     0.63,
+     0.79
+    ],
+    [
+     "blue",
+     0.79,
+     1.11
+    ],
+    [
+     "pulls",
+     1.11,
+     1.52
+    ],
+    [
+     "down.",
+     1.52,
+     2.02
+    ],
+    [
+     "Up,",
+     2.51,
+     2.71
+    ],
+    [
+     "down,",
+     2.71,
+     3.17
+    ],
+    [
+     "up,",
+     3.17,
+     3.43
+    ],
+    [
+     "down!",
+     3.43,
+     4.06
+    ],
+    [
+     "The",
+     4.31,
+     4.38
+    ],
+    [
+     "Robo-Arm",
+     4.38,
+     5.25
+    ],
+    [
+     "waves",
+     5.25,
+     5.61
+    ],
+    [
+     "hello!",
+     5.61,
+     6.169
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "up and down",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Legs have teams too. When you run, a muscle in front of the thigh and one behind it pull in turn, and the leg swings.",
+   "t0": 184.375,
+   "t1": 193.4375,
+   "v0": 184.69791666666663,
+   "dur": 8.251416666666668,
+   "words": [
+    [
+     "Legs",
+     0.01,
+     0.45
+    ],
+    [
+     "have",
+     0.45,
+     0.67
+    ],
+    [
+     "teams",
+     0.67,
+     1.23
+    ],
+    [
+     "too.",
+     1.23,
+     1.73
+    ],
+    [
+     "When",
+     2.28,
+     2.49
+    ],
+    [
+     "you",
+     2.49,
+     2.61
+    ],
+    [
+     "run,",
+     2.61,
+     3.16
+    ],
+    [
+     "a",
+     3.39,
+     3.46
+    ],
+    [
+     "muscle",
+     3.46,
+     3.97
+    ],
+    [
+     "in",
+     3.97,
+     4.08
+    ],
+    [
+     "front",
+     4.08,
+     4.31
+    ],
+    [
+     "of",
+     4.31,
+     4.38
+    ],
+    [
+     "the",
+     4.38,
+     4.45
+    ],
+    [
+     "thigh",
+     4.45,
+     5.07
+    ],
+    [
+     "and",
+     5.07,
+     5.25
+    ],
+    [
+     "one",
+     5.25,
+     5.44
+    ],
+    [
+     "behind",
+     5.44,
+     5.89
+    ],
+    [
+     "it",
+     5.89,
+     6.02
+    ],
+    [
+     "pull",
+     6.02,
+     6.31
+    ],
+    [
+     "in",
+     6.31,
+     6.43
+    ],
+    [
+     "turn,",
+     6.43,
+     7.01
+    ],
+    [
+     "and",
+     7.01,
+     7.15
+    ],
+    [
+     "the",
+     7.15,
+     7.21
+    ],
+    [
+     "leg",
+     7.21,
+     7.52
+    ],
+    [
+     "swings.",
+     7.52,
+     8.25
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the leg team",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Swing, pull, swing, pull! Every step you run, your leg muscles take turns.",
+   "t0": 193.4375,
+   "t1": 199.375,
+   "v0": 193.4893333333333,
+   "dur": 5.464625,
+   "words": [
+    [
+     "Swing,",
+     0.01,
+     0.49
+    ],
+    [
+     "pull,",
+     0.49,
+     0.85
+    ],
+    [
+     "swing,",
+     0.85,
+     1.39
+    ],
+    [
+     "pull!",
+     1.39,
+     1.88
+    ],
+    [
+     "Every",
+     2.48,
+     2.73
+    ],
+    [
+     "step",
+     2.73,
+     3.06
+    ],
+    [
+     "you",
+     3.06,
+     3.22
+    ],
+    [
+     "run,",
+     3.22,
+     3.61
+    ],
+    [
+     "your",
+     3.61,
+     3.8
+    ],
+    [
+     "leg",
+     3.8,
+     4.09
+    ],
+    [
+     "muscles",
+     4.09,
+     4.5
+    ],
+    [
+     "take",
+     4.5,
+     4.78
+    ],
+    [
+     "turns.",
+     4.78,
+     5.46
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: take turns",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "My arm can wave! But wait. I have to pull the bands myself. Who pulls a kid's muscles?",
+   "t0": 199.375,
+   "t1": 205.625,
+   "v0": 199.4939583333333,
+   "dur": 5.801833333333334,
+   "words": [
+    [
+     "My",
+     0.0,
+     0.24
+    ],
+    [
+     "arm",
+     0.24,
+     0.51
+    ],
+    [
+     "can",
+     0.51,
+     0.65
+    ],
+    [
+     "wave!",
+     0.65,
+     1.15
+    ],
+    [
+     "But",
+     1.52,
+     1.67
+    ],
+    [
+     "wait.",
+     1.67,
+     2.28
+    ],
+    [
+     "I",
+     2.28,
+     2.36
+    ],
+    [
+     "have",
+     2.36,
+     2.57
+    ],
+    [
+     "to",
+     2.57,
+     2.67
+    ],
+    [
+     "pull",
+     2.67,
+     2.93
+    ],
+    [
+     "the",
+     2.93,
+     3.01
+    ],
+    [
+     "bands",
+     3.01,
+     3.37
+    ],
+    [
+     "myself.",
+     3.37,
+     4.05
+    ],
+    [
+     "Who",
+     4.38,
+     4.47
+    ],
+    [
+     "pulls",
+     4.47,
+     4.8
+    ],
+    [
+     "a",
+     4.8,
+     4.84
+    ],
+    [
+     "kid's",
+     4.84,
+     5.18
+    ],
+    [
+     "muscles?",
+     5.18,
+     5.8
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: who pulls a kid's muscles?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "You do! Arm and leg muscles move when you think about moving. Think, wave, and the arm muscles pull!",
+   "t0": 205.625,
+   "t1": 213.4375,
+   "v0": 205.8357916666666,
+   "dur": 7.325916666666667,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.19
+    ],
+    [
+     "do!",
+     0.19,
+     0.8
+    ],
+    [
+     "Arm",
+     0.8,
+     1.16
+    ],
+    [
+     "and",
+     1.16,
+     1.27
+    ],
+    [
+     "leg",
+     1.27,
+     1.51
+    ],
+    [
+     "muscles",
+     1.51,
+     1.92
+    ],
+    [
+     "move",
+     1.92,
+     2.43
+    ],
+    [
+     "when",
+     2.43,
+     2.56
+    ],
+    [
+     "you",
+     2.56,
+     2.66
+    ],
+    [
+     "think",
+     2.66,
+     2.9
+    ],
+    [
+     "about",
+     2.9,
+     3.16
+    ],
+    [
+     "moving.",
+     3.16,
+     3.76
+    ],
+    [
+     "Think,",
+     4.27,
+     4.72
+    ],
+    [
+     "wave,",
+     5.12,
+     5.77
+    ],
+    [
+     "and",
+     5.77,
+     5.88
+    ],
+    [
+     "the",
+     5.88,
+     6.01
+    ],
+    [
+     "arm",
+     6.01,
+     6.42
+    ],
+    [
+     "muscles",
+     6.42,
+     6.81
+    ],
+    [
+     "pull!",
+     6.81,
+     7.326
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: you do!",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "So kids are the boss of their muscles?",
+   "t0": 213.4375,
+   "t1": 216.25,
+   "v0": 213.70170833333327,
+   "dur": 2.24125,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.24
+    ],
+    [
+     "kids",
+     0.24,
+     0.74
+    ],
+    [
+     "are",
+     0.74,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.94
+    ],
+    [
+     "boss",
+     0.94,
+     1.36
+    ],
+    [
+     "of",
+     1.36,
+     1.43
+    ],
+    [
+     "their",
+     1.43,
+     1.58
+    ],
+    [
+     "muscles?",
+     1.58,
+     2.24
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: the boss?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Of a lot of them! But some muscles work all on their own, without you thinking at all.",
+   "t0": 216.25,
+   "t1": 222.5,
+   "v0": 216.48295833333327,
+   "dur": 5.762375,
+   "words": [
+    [
+     "Of",
+     0.01,
+     0.11
+    ],
+    [
+     "a",
+     0.11,
+     0.16
+    ],
+    [
+     "lot",
+     0.16,
+     0.58
+    ],
+    [
+     "of",
+     0.58,
+     0.72
+    ],
+    [
+     "them!",
+     0.72,
+     1.01
+    ],
+    [
+     "But",
+     1.54,
+     1.7
+    ],
+    [
+     "some",
+     1.7,
+     2.02
+    ],
+    [
+     "muscles",
+     2.02,
+     2.49
+    ],
+    [
+     "work",
+     2.49,
+     2.77
+    ],
+    [
+     "all",
+     2.77,
+     3.09
+    ],
+    [
+     "on",
+     3.09,
+     3.25
+    ],
+    [
+     "their",
+     3.25,
+     3.47
+    ],
+    [
+     "own,",
+     3.47,
+     4.08
+    ],
+    [
+     "without",
+     4.08,
+     4.42
+    ],
+    [
+     "you",
+     4.42,
+     4.59
+    ],
+    [
+     "thinking",
+     4.59,
+     5.13
+    ],
+    [
+     "at",
+     5.13,
+     5.28
+    ],
+    [
+     "all.",
+     5.28,
+     5.76
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: some work on their own",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Your heart is a muscle! It beats on its own, all day and all night, and it never gets tired.",
+   "t0": 222.5,
+   "t1": 229.6875,
+   "v0": 222.78533333333326,
+   "dur": 6.638458333333333,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.16
+    ],
+    [
+     "heart",
+     0.16,
+     0.61
+    ],
+    [
+     "is",
+     0.61,
+     0.76
+    ],
+    [
+     "a",
+     0.76,
+     0.81
+    ],
+    [
+     "muscle!",
+     0.81,
+     1.46
+    ],
+    [
+     "It",
+     1.96,
+     2.08
+    ],
+    [
+     "beats",
+     2.08,
+     2.52
+    ],
+    [
+     "on",
+     2.52,
+     2.65
+    ],
+    [
+     "its",
+     2.65,
+     2.82
+    ],
+    [
+     "own,",
+     2.82,
+     3.28
+    ],
+    [
+     "all",
+     3.28,
+     3.69
+    ],
+    [
+     "day",
+     3.69,
+     4.14
+    ],
+    [
+     "and",
+     4.14,
+     4.24
+    ],
+    [
+     "all",
+     4.24,
+     4.44
+    ],
+    [
+     "night,",
+     4.44,
+     5.14
+    ],
+    [
+     "and",
+     5.14,
+     5.26
+    ],
+    [
+     "it",
+     5.26,
+     5.33
+    ],
+    [
+     "never",
+     5.33,
+     5.6
+    ],
+    [
+     "gets",
+     5.6,
+     5.92
+    ],
+    [
+     "tired.",
+     5.92,
+     6.638
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the heart",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "All night? Even when kids are fast asleep?",
+   "t0": 229.6875,
+   "t1": 233.125,
+   "v0": 229.9637916666666,
+   "dur": 2.702166666666667,
+   "words": [
+    [
+     "All",
+     0.0,
+     0.19
+    ],
+    [
+     "night?",
+     0.19,
+     0.64
+    ],
+    [
+     "Even",
+     0.89,
+     1.17
+    ],
+    [
+     "when",
+     1.17,
+     1.33
+    ],
+    [
+     "kids",
+     1.33,
+     1.62
+    ],
+    [
+     "are",
+     1.62,
+     1.69
+    ],
+    [
+     "fast",
+     1.69,
+     2.13
+    ],
+    [
+     "asleep?",
+     2.13,
+     2.7
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: even asleep?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Yes! Even then, your heart keeps on beating, all by itself.",
+   "t0": 233.125,
+   "t1": 237.8125,
+   "v0": 233.20595833333326,
+   "dur": 4.337541666666667,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.5
+    ],
+    [
+     "Even",
+     0.63,
+     0.95
+    ],
+    [
+     "then,",
+     0.95,
+     1.36
+    ],
+    [
+     "your",
+     1.62,
+     1.77
+    ],
+    [
+     "heart",
+     1.77,
+     2.09
+    ],
+    [
+     "keeps",
+     2.09,
+     2.42
+    ],
+    [
+     "on",
+     2.42,
+     2.64
+    ],
+    [
+     "beating,",
+     2.64,
+     3.12
+    ],
+    [
+     "all",
+     3.12,
+     3.37
+    ],
+    [
+     "by",
+     3.37,
+     3.64
+    ],
+    [
+     "itself.",
+     3.64,
+     4.338
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: even then",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The walls of your stomach have muscles too. They squeeze and work by themselves, while you play.",
+   "t0": 237.8125,
+   "t1": 245.0,
+   "v0": 238.08349999999993,
+   "dur": 6.446458333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "walls",
+     0.08,
+     0.65
+    ],
+    [
+     "of",
+     0.65,
+     0.75
+    ],
+    [
+     "your",
+     0.75,
+     0.86
+    ],
+    [
+     "stomach",
+     0.86,
+     1.37
+    ],
+    [
+     "have",
+     1.37,
+     1.6
+    ],
+    [
+     "muscles",
+     1.6,
+     2.18
+    ],
+    [
+     "too.",
+     2.18,
+     2.65
+    ],
+    [
+     "They",
+     3.17,
+     3.34
+    ],
+    [
+     "squeeze",
+     3.34,
+     4.11
+    ],
+    [
+     "and",
+     4.11,
+     4.3
+    ],
+    [
+     "work",
+     4.3,
+     4.51
+    ],
+    [
+     "by",
+     4.51,
+     4.77
+    ],
+    [
+     "themselves,",
+     4.77,
+     5.52
+    ],
+    [
+     "while",
+     5.52,
+     5.74
+    ],
+    [
+     "you",
+     5.74,
+     5.94
+    ],
+    [
+     "play.",
+     5.94,
+     6.446
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the stomach",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Muscles inside, muscles outside! Do muscles help with smiling too?",
+   "t0": 245.0,
+   "t1": 250.0,
+   "v0": 245.06995833333326,
+   "dur": 4.542041666666667,
+   "words": [
+    [
+     "Muscles",
+     0.01,
+     0.44
+    ],
+    [
+     "inside,",
+     0.44,
+     1.25
+    ],
+    [
+     "muscles",
+     1.25,
+     1.63
+    ],
+    [
+     "outside!",
+     1.63,
+     2.3
+    ],
+    [
+     "Do",
+     2.71,
+     2.85
+    ],
+    [
+     "muscles",
+     2.85,
+     3.22
+    ],
+    [
+     "help",
+     3.22,
+     3.5
+    ],
+    [
+     "with",
+     3.5,
+     3.64
+    ],
+    [
+     "smiling",
+     3.64,
+     4.14
+    ],
+    [
+     "too?",
+     4.14,
+     4.54
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: smiling too?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "They do! Muscles in your face pull, and up goes a big smile. They help you talk, too.",
+   "t0": 250.0,
+   "t1": 256.25,
+   "v0": 250.15199999999993,
+   "dur": 5.823916666666666,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.2
+    ],
+    [
+     "do!",
+     0.2,
+     0.72
+    ],
+    [
+     "Muscles",
+     0.72,
+     1.27
+    ],
+    [
+     "in",
+     1.27,
+     1.37
+    ],
+    [
+     "your",
+     1.37,
+     1.47
+    ],
+    [
+     "face",
+     1.47,
+     1.88
+    ],
+    [
+     "pull,",
+     1.88,
+     2.37
+    ],
+    [
+     "and",
+     2.37,
+     2.51
+    ],
+    [
+     "up",
+     2.51,
+     2.68
+    ],
+    [
+     "goes",
+     2.68,
+     2.93
+    ],
+    [
+     "a",
+     2.93,
+     2.98
+    ],
+    [
+     "big",
+     2.98,
+     3.27
+    ],
+    [
+     "smile.",
+     3.27,
+     4.01
+    ],
+    [
+     "They",
+     4.48,
+     4.61
+    ],
+    [
+     "help",
+     4.61,
+     4.86
+    ],
+    [
+     "you",
+     4.86,
+     4.96
+    ],
+    [
+     "talk,",
+     4.96,
+     5.34
+    ],
+    [
+     "too.",
+     5.34,
+     5.82
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the smile",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "I smile with my screen. Kids smile with muscles!",
+   "t0": 256.25,
+   "t1": 260.3125,
+   "v0": 256.5159166666666,
+   "dur": 3.4595416666666665,
+   "words": [
+    [
+     "I",
+     0.01,
+     0.12
+    ],
+    [
+     "smile",
+     0.12,
+     0.59
+    ],
+    [
+     "with",
+     0.59,
+     0.73
+    ],
+    [
+     "my",
+     0.73,
+     0.89
+    ],
+    [
+     "screen.",
+     0.89,
+     1.42
+    ],
+    [
+     "Kids",
+     1.83,
+     2.11
+    ],
+    [
+     "smile",
+     2.11,
+     2.64
+    ],
+    [
+     "with",
+     2.64,
+     2.81
+    ],
+    [
+     "muscles!",
+     2.81,
+     3.46
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: I smile with my screen",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Arm muscles can get tired quickly. So kids rest a little, then off they go again!",
+   "t0": 260.3125,
+   "t1": 266.875,
+   "v0": 260.5154583333333,
+   "dur": 6.103541666666667,
+   "words": [
+    [
+     "Arm",
+     0.0,
+     0.36
+    ],
+    [
+     "muscles",
+     0.36,
+     0.84
+    ],
+    [
+     "can",
+     0.84,
+     1.04
+    ],
+    [
+     "get",
+     1.04,
+     1.23
+    ],
+    [
+     "tired",
+     1.23,
+     1.78
+    ],
+    [
+     "quickly.",
+     1.78,
+     2.41
+    ],
+    [
+     "So",
+     2.93,
+     3.11
+    ],
+    [
+     "kids",
+     3.11,
+     3.57
+    ],
+    [
+     "rest",
+     3.57,
+     3.98
+    ],
+    [
+     "a",
+     3.98,
+     4.01
+    ],
+    [
+     "little,",
+     4.01,
+     4.43
+    ],
+    [
+     "then",
+     4.7,
+     4.86
+    ],
+    [
+     "off",
+     4.86,
+     5.21
+    ],
+    [
+     "they",
+     5.21,
+     5.37
+    ],
+    [
+     "go",
+     5.37,
+     5.62
+    ],
+    [
+     "again!",
+     5.62,
+     6.1
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: rest a little",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And running, jumping and playing, every day, help keep your muscles fit, healthy and strong!",
+   "t0": 266.875,
+   "t1": 273.125,
+   "v0": 267.159,
+   "dur": 5.741916666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "running,",
+     0.13,
+     0.69
+    ],
+    [
+     "jumping",
+     0.84,
+     1.37
+    ],
+    [
+     "and",
+     1.37,
+     1.49
+    ],
+    [
+     "playing,",
+     1.49,
+     2.0
+    ],
+    [
+     "every",
+     2.0,
+     2.3
+    ],
+    [
+     "day,",
+     2.3,
+     2.7
+    ],
+    [
+     "help",
+     3.02,
+     3.24
+    ],
+    [
+     "keep",
+     3.24,
+     3.51
+    ],
+    [
+     "your",
+     3.51,
+     3.61
+    ],
+    [
+     "muscles",
+     3.61,
+     4.04
+    ],
+    [
+     "fit,",
+     4.04,
+     4.58
+    ],
+    [
+     "healthy",
+     4.58,
+     5.08
+    ],
+    [
+     "and",
+     5.08,
+     5.19
+    ],
+    [
+     "strong!",
+     5.19,
+     5.74
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: play every day",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Out in the park, Pal tries her Robo-Arm one more time. Pink pulls, and up comes the ball!",
+   "t0": 273.125,
+   "t1": 280.625,
+   "v0": 273.4409166666667,
+   "dur": 6.700291666666667,
+   "words": [
+    [
+     "Out",
+     0.01,
+     0.23
+    ],
+    [
+     "in",
+     0.23,
+     0.33
+    ],
+    [
+     "the",
+     0.33,
+     0.41
+    ],
+    [
+     "park,",
+     0.41,
+     0.98
+    ],
+    [
+     "Pal",
+     1.16,
+     1.52
+    ],
+    [
+     "tries",
+     1.52,
+     1.95
+    ],
+    [
+     "her",
+     1.95,
+     2.03
+    ],
+    [
+     "Robo-Arm",
+     2.03,
+     2.93
+    ],
+    [
+     "one",
+     2.93,
+     3.08
+    ],
+    [
+     "more",
+     3.08,
+     3.33
+    ],
+    [
+     "time.",
+     3.33,
+     4.0
+    ],
+    [
+     "Pink",
+     4.49,
+     4.8
+    ],
+    [
+     "pulls,",
+     4.8,
+     5.47
+    ],
+    [
+     "and",
+     5.47,
+     5.58
+    ],
+    [
+     "up",
+     5.58,
+     5.75
+    ],
+    [
+     "comes",
+     5.75,
+     6.1
+    ],
+    [
+     "the",
+     6.1,
+     6.18
+    ],
+    [
+     "ball!",
+     6.18,
+     6.7
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the arm lifts the ball",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Blue pulls, and down it comes, gently. Up and down, like a team of muscles!",
+   "t0": 280.625,
+   "t1": 286.5625,
+   "v0": 280.68120833333336,
+   "dur": 5.386875,
+   "words": [
+    [
+     "Blue",
+     0.0,
+     0.26
+    ],
+    [
+     "pulls,",
+     0.26,
+     0.89
+    ],
+    [
+     "and",
+     0.89,
+     1.03
+    ],
+    [
+     "down",
+     1.03,
+     1.28
+    ],
+    [
+     "it",
+     1.28,
+     1.37
+    ],
+    [
+     "comes,",
+     1.37,
+     1.87
+    ],
+    [
+     "gently.",
+     1.87,
+     2.48
+    ],
+    [
+     "Up",
+     3.02,
+     3.23
+    ],
+    [
+     "and",
+     3.23,
+     3.41
+    ],
+    [
+     "down,",
+     3.41,
+     3.97
+    ],
+    [
+     "like",
+     3.97,
+     4.16
+    ],
+    [
+     "a",
+     4.16,
+     4.2
+    ],
+    [
+     "team",
+     4.2,
+     4.62
+    ],
+    [
+     "of",
+     4.62,
+     4.71
+    ],
+    [
+     "muscles!",
+     4.71,
+     5.387
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the arm puts the ball down",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Muscles pull, and bones move. Now I know how muscles help us move!",
+   "t0": 286.5625,
+   "t1": 291.5625,
+   "v0": 286.60808333333335,
+   "dur": 4.6105833333333335,
+   "words": [
+    [
+     "Muscles",
+     0.01,
+     0.46
+    ],
+    [
+     "pull,",
+     0.46,
+     0.87
+    ],
+    [
+     "and",
+     1.04,
+     1.18
+    ],
+    [
+     "bones",
+     1.18,
+     1.57
+    ],
+    [
+     "move.",
+     1.57,
+     1.98
+    ],
+    [
+     "Now",
+     2.54,
+     2.78
+    ],
+    [
+     "I",
+     2.78,
+     2.89
+    ],
+    [
+     "know",
+     2.89,
+     3.1
+    ],
+    [
+     "how",
+     3.1,
+     3.3
+    ],
+    [
+     "muscles",
+     3.3,
+     3.73
+    ],
+    [
+     "help",
+     3.73,
+     3.98
+    ],
+    [
+     "us",
+     3.98,
+     4.14
+    ],
+    [
+     "move!",
+     4.14,
+     4.61
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: now I know",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Quiz time! What do you remember about muscles?",
+   "t0": 291.5625,
+   "t1": 295.0,
+   "v0": 291.7586666666667,
+   "dur": 2.9999166666666666,
+   "words": [
+    [
+     "Quiz",
+     0.0,
+     0.27
+    ],
+    [
+     "time!",
+     0.27,
+     1.08
+    ],
+    [
+     "What",
+     1.08,
+     1.21
+    ],
+    [
+     "do",
+     1.21,
+     1.27
+    ],
+    [
+     "you",
+     1.27,
+     1.42
+    ],
+    [
+     "remember",
+     1.42,
+     1.95
+    ],
+    [
+     "about",
+     1.95,
+     2.24
+    ],
+    [
+     "muscles?",
+     2.24,
+     3.0
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz time",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How many muscles does your body have? More than six hundred, or just six?",
+   "t0": 295.0,
+   "t1": 303.75,
+   "v0": 295.2985833333334,
+   "dur": 5.0536666666666665,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.14
+    ],
+    [
+     "many",
+     0.14,
+     0.35
+    ],
+    [
+     "muscles",
+     0.35,
+     1.0
+    ],
+    [
+     "does",
+     1.0,
+     1.24
+    ],
+    [
+     "your",
+     1.24,
+     1.38
+    ],
+    [
+     "body",
+     1.38,
+     1.8
+    ],
+    [
+     "have?",
+     1.8,
+     2.37
+    ],
+    [
+     "More",
+     2.81,
+     3.04
+    ],
+    [
+     "than",
+     3.04,
+     3.23
+    ],
+    [
+     "six",
+     3.23,
+     3.58
+    ],
+    [
+     "hundred,",
+     3.58,
+     4.04
+    ],
+    [
+     "or",
+     4.04,
+     4.21
+    ],
+    [
+     "just",
+     4.21,
+     4.47
+    ],
+    [
+     "six?",
+     4.47,
+     5.05
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "quiz 1",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "More than six hundred! They're all over your body.",
+   "t0": 303.75,
+   "t1": 307.8125,
+   "v0": 304.0922500000001,
+   "dur": 3.260291666666667,
+   "words": [
+    [
+     "More",
+     0.0,
+     0.34
+    ],
+    [
+     "than",
+     0.34,
+     0.54
+    ],
+    [
+     "six",
+     0.54,
+     0.89
+    ],
+    [
+     "hundred!",
+     0.89,
+     1.44
+    ],
+    [
+     "They're",
+     1.78,
+     2.0
+    ],
+    [
+     "all",
+     2.0,
+     2.34
+    ],
+    [
+     "over",
+     2.34,
+     2.54
+    ],
+    [
+     "your",
+     2.54,
+     2.7
+    ],
+    [
+     "body.",
+     2.7,
+     3.26
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz 1: 600+",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "To bend and straighten an arm, do muscles work in pairs, or all alone?",
+   "t0": 307.8125,
+   "t1": 316.5625,
+   "v0": 307.8925416666668,
+   "dur": 5.043166666666667,
+   "words": [
+    [
+     "To",
+     0.01,
+     0.1
+    ],
+    [
+     "bend",
+     0.1,
+     0.62
+    ],
+    [
+     "and",
+     0.62,
+     0.75
+    ],
+    [
+     "straighten",
+     0.75,
+     1.26
+    ],
+    [
+     "an",
+     1.26,
+     1.36
+    ],
+    [
+     "arm,",
+     1.36,
+     1.93
+    ],
+    [
+     "do",
+     2.37,
+     2.49
+    ],
+    [
+     "muscles",
+     2.49,
+     2.92
+    ],
+    [
+     "work",
+     2.92,
+     3.21
+    ],
+    [
+     "in",
+     3.21,
+     3.35
+    ],
+    [
+     "pairs,",
+     3.35,
+     4.01
+    ],
+    [
+     "or",
+     4.01,
+     4.24
+    ],
+    [
+     "all",
+     4.24,
+     4.5
+    ],
+    [
+     "alone?",
+     4.5,
+     5.04
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "quiz 2",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In pairs! One pulls to bend, and one pulls to straighten.",
+   "t0": 316.5625,
+   "t1": 320.9375,
+   "v0": 316.67570833333343,
+   "dur": 4.051083333333334,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.16
+    ],
+    [
+     "pairs!",
+     0.16,
+     0.86
+    ],
+    [
+     "One",
+     1.19,
+     1.51
+    ],
+    [
+     "pulls",
+     1.51,
+     1.86
+    ],
+    [
+     "to",
+     1.86,
+     1.96
+    ],
+    [
+     "bend,",
+     1.96,
+     2.43
+    ],
+    [
+     "and",
+     2.43,
+     2.57
+    ],
+    [
+     "one",
+     2.57,
+     2.84
+    ],
+    [
+     "pulls",
+     2.84,
+     3.22
+    ],
+    [
+     "to",
+     3.22,
+     3.33
+    ],
+    [
+     "straighten.",
+     3.33,
+     4.05
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz 2: pairs",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Can a muscle push a bone, or can it only pull?",
+   "t0": 320.9375,
+   "t1": 328.125,
+   "v0": 321.2667916666668,
+   "dur": 3.163875,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.14
+    ],
+    [
+     "a",
+     0.14,
+     0.18
+    ],
+    [
+     "muscle",
+     0.18,
+     0.62
+    ],
+    [
+     "push",
+     0.62,
+     0.9
+    ],
+    [
+     "a",
+     0.9,
+     0.95
+    ],
+    [
+     "bone,",
+     0.95,
+     1.53
+    ],
+    [
+     "or",
+     1.82,
+     1.97
+    ],
+    [
+     "can",
+     1.97,
+     2.18
+    ],
+    [
+     "it",
+     2.18,
+     2.27
+    ],
+    [
+     "only",
+     2.27,
+     2.62
+    ],
+    [
+     "pull?",
+     2.62,
+     3.16
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "quiz 3",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Only pull! Muscles pull bones, but they can't push them back.",
+   "t0": 328.125,
+   "t1": 332.8125,
+   "v0": 328.1706666666668,
+   "dur": 4.298958333333333,
+   "words": [
+    [
+     "Only",
+     0.01,
+     0.33
+    ],
+    [
+     "pull!",
+     0.33,
+     0.89
+    ],
+    [
+     "Muscles",
+     1.35,
+     1.79
+    ],
+    [
+     "pull",
+     1.79,
+     2.1
+    ],
+    [
+     "bones,",
+     2.1,
+     2.67
+    ],
+    [
+     "but",
+     2.67,
+     2.83
+    ],
+    [
+     "they",
+     2.83,
+     2.97
+    ],
+    [
+     "can't",
+     2.97,
+     3.35
+    ],
+    [
+     "push",
+     3.35,
+     3.63
+    ],
+    [
+     "them",
+     3.63,
+     3.83
+    ],
+    [
+     "back.",
+     3.83,
+     4.299
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz 3: only pull",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Thanks for moving along with us, friends! See you soon!",
+   "t0": 332.8125,
+   "t1": 336.875,
+   "v0": 333.0096250000002,
+   "dur": 3.4444583333333334,
+   "words": [
+    [
+     "Thanks",
+     0.01,
+     0.25
+    ],
+    [
+     "for",
+     0.25,
+     0.39
+    ],
+    [
+     "moving",
+     0.39,
+     0.75
+    ],
+    [
+     "along",
+     0.75,
+     1.13
+    ],
+    [
+     "with",
+     1.13,
+     1.27
+    ],
+    [
+     "us,",
+     1.27,
+     1.48
+    ],
+    [
+     "friends!",
+     1.48,
+     2.1
+    ],
+    [
+     "See",
+     2.45,
+     2.62
+    ],
+    [
+     "you",
+     2.62,
+     2.82
+    ],
+    [
+     "soon!",
+     2.82,
+     3.44
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "goodbye",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 336.875,
+   "t1": 340.3125,
+   "v0": 337.5,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 340.3125,
+   "t1": 343.4375,
+   "v0": 340.625,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 343.4375,
+   "t1": 348.75,
+   "v0": 343.75,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 348.75,
+   "t1": 351.7116666666667,
+   "v0": 348.87,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

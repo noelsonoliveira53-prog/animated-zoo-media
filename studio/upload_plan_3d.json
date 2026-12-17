@@ -7746,13 +7746,13 @@
   "date": "2026-12-18",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Lives in a Hole in the Big Cactus?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 16 2026 about 7:50 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfYEgVrzUqxWUBB99GZ): Desert week, Sandy the baby camel and an elf owl in a saguaro hole. FLOW adventure (one story, one random quiz at the end). Finished Dec 16 2026 about 10:55 PM ET by that build (run note docs/cartoon/runs/za_ep61.md): facts read at the source today (Arizona-Sonora Desert Museum, All About Birds, Audubon, Audubon/BirdNote, Animal Diversity Web, Texas Parks and Wildlife), plan check (FLOW gate) exit 0, listen.py --episode before rendering, stills of every shot (r1-r6), 4K render 3 of 3 (render 1 failed pace_check in the subscribe shot and its frames found words cut and touching; render 2's corner sheet had the owl's face under the mark; fixed), pace 0 over 8 s, watermark and corner sheet, bookends, 112 frames of render 3 and 12 of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS, upload_guard OK TO UPLOAD. Nobody has heard the voices or the tune; the owner has not seen the new elf owl drawing.",
+  "note": "Claimed Dec 16 2026 about 7:50 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfYEgVrzUqxWUBB99GZ): Desert week, Sandy the baby camel and an elf owl in a saguaro hole. FLOW adventure (one story, one random quiz at the end). Finished Dec 16 2026 about 10:55 PM ET by that build (run note docs/cartoon/runs/za_ep61.md): facts read at the source today (Arizona-Sonora Desert Museum, All About Birds, Audubon, Audubon/BirdNote, Animal Diversity Web, Texas Parks and Wildlife), plan check (FLOW gate) exit 0, listen.py --episode before rendering, stills of every shot (r1-r6), 4K render 3 of 3 (render 1 failed pace_check in the subscribe shot and its frames found words cut and touching; render 2's corner sheet had the owl's face under the mark; fixed), pace 0 over 8 s, watermark and corner sheet, bookends, 112 frames of render 3 and 12 of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py PASS, upload_guard OK TO UPLOAD. Nobody has heard the voices or the tune; the owner has not seen the new elf owl drawing. Uploaded Dec 17 2026 about 7:20 AM ET by the scheduled daily run: review.py PASS and contact sheet looked at, upload_guard OK TO UPLOAD, zlive [] (30 rows), fetched size equal to the local file, custom thumbnail as data: image, made for kids, scheduled Dec 18 1:30 PM ET (Studio: 'will be set to public on December 18, 2026 at 1:30 PM').",
   "description": "Who lives in a hole in the big cactus? Two little yellow eyes blink out of a round hole high in the tall cactus by Sandy's camp, and Sandy the baby camel wants to meet whoever lives there. But the hole is much too high, it turns dark when Milo flies close, and the little beetle by the roots is not the one! A sleepy afternoon gives Sandy and Milo an idea. A gentle desert story for ages 2-6 about waiting quietly, with a little tune and a quiz at the end.\nKids see that the elf owl is one of the smallest owls in the world, about as big as a sparrow, that it lives in an old woodpecker hole in the tall saguaro cactus, that it rests quietly in the day and comes out in the evening, that it has pale yellow eyes, white eyebrows and no feather tufts, and that it eats bugs like moths, beetles and crickets.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nArizona-Sonora Desert Museum (elf owl fact sheet); Cornell Lab of Ornithology, All About Birds (elf owl); Audubon Guide to North American Birds (elf owl); Audubon and BirdNote (Meet the Tiniest Owl in the World); Animal Diversity Web, University of Michigan (elf owl); Texas Parks and Wildlife (elf owl).\n\n#TheAnimatedZoo #ElfOwl #DesertAnimals #KidsCartoon #KidsLearning",
   "tags": [
    "elf owl",
@@ -7785,6 +7785,8 @@
    "#DesertAnimals",
    "#KidsCartoon",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "FCtfF4msgfQ",
+  "thumb_set": true
  }
 ]

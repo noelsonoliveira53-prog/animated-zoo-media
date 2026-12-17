@@ -76,3 +76,18 @@ things a child could copy are bending an elbow, smiling and playing.
 - Motion (the arm bending, the bands swapping, the heart beating, the leg swinging) was looked at in still frames only.
 - review.py: no lesson spec for the word check, no --job (as for gc_ep01-23). No dub tracks (the 3-language rule waits for Noelson's yes).
 - The new drawings (Robo-Arm, muscles child, arm, leg, chest, face) have not been seen by Noelson.
+
+## Upload (built-in browser on the PC; no other commit in the 30 minutes before either session; Studio showed no sign-in page and no limit message)
+- Dec 16 about 10:25-10:40 PM ET, gc_ep23 (left "to_upload" by the last run): Studio was on The Animated Zoo; switched with avatar menu > Switch account
+  > Gizmo Explains; drawer name "Gizmo Explains" and URL id UCJaMYOrKCEA54kaOMyYNiKQ read before arming (zup refuses any other) and in zread before
+  every Schedule; window.__SHA = 120f734, __PLAN = upload_plan_gizmo_v3.json (studio-upload2.js helpers pasted with zmeta reading __PLAN and zup checking
+  Gizmo's name and id); upload_guard OK TO UPLOAD x4; zlive live = [] (Videos list 30 rows with gc_ep22 as control; Shorts list 30 rows with gc_ep22's
+  Shorts as control); file sizes matched. Scheduled: gc_ep23 0ktZNA06Z48 Dec 18 2:10 PM, short1 vtHSM-wnRy8 Dec 19 7:10 PM, short2 -fsuPeIsAok Dec 20
+  12:10 PM, short3 AfGYWCeeNeY Dec 21 8:10 AM. On short2 the first date entry did not take (the calendar had not opened; the typed date and time went
+  nowhere visible): opened again, set, and the description was read back on its edit page afterwards (unchanged). Commits 7570079, ee012a6, e4a7ac2, 77a6fa1.
+- Dec 17 about 12:45-1:05 AM ET, gc_ep24 (same checks, __SHA = 3613f1c; upload_guard OK x4, the explainer with --same-topic-ok): gc_ep24 1OQQwjqIUmc
+  Dec 19 2:10 PM, short1 TXMQZskOXhA Dec 20 7:10 PM, short2 3O2SpBULTXU Dec 21 12:10 PM, short3 GbiumMgbjj8 Dec 22 8:10 AM; made for kids, custom
+  thumbnail (data: image in the dialog). Commits c3d5ae6, 4083327, a25979f, 2d50910. The Shorts list then read the six new rows Scheduled Dec 19-22.
+- Studio switched back to The Animated Zoo after each session; drawer name and id (UC1YuY8nqnViTtm85qxE_M1w) read.
+- Uploads in the last 24 hours before gc_ep24 by upload_guard: 15 of 20 (the Zoo's 15 plus none counted yet for gc_ep23's commits at that moment);
+  Studio never showed "Daily upload limit reached".

@@ -700,3 +700,4 @@
 | 2026-12-16 | cartoon/zc_ep50_short2.mp4 | cartoon_short_90 | PASS | - | - | Every new 9:16 word placed clear of heads and ears; checked in the stills before render. |
 | 2026-12-16 | cartoon/zc_ep50_short3.mp4 | cartoon_short_90 | PASS | - | - | Every new 9:16 word placed clear of heads and ears; checked in the stills before render. |
 | 2026-12-16 | cartoon/zc_ep50.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | Every new 9:16 word placed clear of heads and ears; checked in the stills before render. |
+| 2026-12-16 | cartoon/za_ep61.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |

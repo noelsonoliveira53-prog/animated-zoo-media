@@ -706,3 +706,4 @@
 | 2026-12-17 | cartoon/gc_ep24_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-17 | cartoon/gc_ep24_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-17 | cartoon/za_ep61.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | Words beside a small character sit clear of its face in every close shot (za_ep61 owl corner) |
+| 2026-12-17 | cartoon/za_ep62.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |

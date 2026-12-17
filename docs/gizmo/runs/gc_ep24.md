@@ -2,7 +2,7 @@
 
 ## Result in one line
 The second FLOW explainer (one story, Gizmo and Pal talking, no signs or pauses inside it, one random quiz of 3 at the end) and its three Shorts were
-built and checked; entries "to_upload" (explainer Dec 19 2:10 PM; Shorts Dec 20 7:10 PM, Dec 21 12:10 PM, Dec 22 8:10 AM). gc_ep23's four entries,
+built, checked and scheduled in Studio (explainer Dec 19 2:10 PM; Shorts Dec 20 7:10 PM, Dec 21 12:10 PM, Dec 22 8:10 AM). gc_ep23's four entries,
 left "to_upload" by the last run, were uploaded and scheduled this run (see "Upload").
 
 `upload_guard.py --audit --channel gizmo` at the start: 88 live, 0 failures. `--next explainer --channel gizmo`: nothing unfinished, no Shorts missing,
@@ -89,5 +89,4 @@ things a child could copy are bending an elbow, smiling and playing.
   Dec 19 2:10 PM, short1 TXMQZskOXhA Dec 20 7:10 PM, short2 3O2SpBULTXU Dec 21 12:10 PM, short3 GbiumMgbjj8 Dec 22 8:10 AM; made for kids, custom
   thumbnail (data: image in the dialog). Commits c3d5ae6, 4083327, a25979f, 2d50910. The Shorts list then read the six new rows Scheduled Dec 19-22.
 - Studio switched back to The Animated Zoo after each session; drawer name and id (UC1YuY8nqnViTtm85qxE_M1w) read.
-- Uploads in the last 24 hours before gc_ep24 by upload_guard: 15 of 20 (the Zoo's 15 plus none counted yet for gc_ep23's commits at that moment);
-  Studio never showed "Daily upload limit reached".
+- upload_guard's count of uploads in the last 24 hours, printed before the gc_ep24 uploads: 15 of 20. Studio never showed "Daily upload limit reached".

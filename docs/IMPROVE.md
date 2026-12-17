@@ -577,3 +577,15 @@ Every review and every views check adds one concrete thing to do better. Before 
 - (gc_ep24) listen.py --episode before the render: CLASH E6 + F4 for 0.25 s at 29.9 s, where Gizmo's intro's last chord rings into the lesson bed (outside every tune shot); the bed's known E4 + F2 at 167 and 327 s. LEFT (the intro's tail is approved music; noted for the next intro change).
 - (gc_ep24) OPEN, as in every build: the short level dip where each intro joins (about 15 s and 337 s). New drawings Noelson has not seen: the Robo-Arm, the see-through child with muscles, the arm with biceps and triceps, the leg pair, the chest/tummy close-up, the smiling face.
 - 2026-12-17: Words beside a small character sit clear of its face in every close shot (za_ep61 owl corner) (why: review of cartoon/za_ep61.mp4)
+
+## 2026-12-17 (daily run): run notes zc_ep50 and za_ep61 folded (full lists in docs/cartoon/runs/<id>.md)
+- zc_ep50: a long animal seen from the side in a "head" close camera puts every word on its back; frame the head at about .34 of the width and words on the free side. FIXED before render.
+- zc_ep50: a 9:16 camera centred on the snout cut the animal in half and pushed a prop out of frame; centre a nose close-up on the whole animal plus the prop. FIXED.
+- zc_ep50: a prop popping up at the snout (worm) read as a tongue; place it clear of the mouth. FIXED.
+- za_ep61: actors drawn BEHIND a tall prop's arms (Milo behind the saguaro); keep actors clear of the arms. FIXED before render.
+- za_ep61: a prop flying to a perch must start at perch_y minus its flight dy (landing owl cut at the top). FIXED.
+- za_ep61: like-and-subscribe shot over 8 s with only a 10% pull-out (pace_check); give it a real push-in. Numeric words on a feet-fixed wide view: y over 300. FIXED, render 2.
+- za_ep61: a flight leaving the frame top-left passes under the watermark; end flights before that corner. FIXED, render 3.
+- za_ep61 LEFT OPEN: owl cut by the frame edge for a moment as it flies out; moth glow just under the mark at 3:45; quiz thinking dots on the cactus top.
+- OPEN (every build): the short level dip where an intro joins (about 23 s; toon.mix_parts).
+- 2026-12-17: Show the animal moving toward its goal in the first 2 seconds of every new adventure, before any line is spoken (why: Studio Dec 17: 'Which Way Is the Sea for a Baby Turtle?' 13% viewed in its first 11.5 h (32 views) while the 2D savanna run 'Who Is Zooming Across the Savanna?' leads the 2D videos in 48-hour views again (417))

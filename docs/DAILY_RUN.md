@@ -16,19 +16,12 @@ written, rendered, titled and uploaded.
 
 **CLONE LIGHT (Nov 27 2026): every run starts with the light clone of docs/CARTOON_RUN.md "Setup", never a full clone (the repo is 18 GB of videos; full clones made every scheduled run error from Nov 23 to Nov 27).**
 
-**3D SONGS ARE BACK (Noelson, Dec 17 2026, 11:33 AM, to "Should I bring 3D song Shorts back, one a day at 3:30 PM?": "Bring them back" / "Bring the m back buit not produced locally").** It overrides 2D ONLY below for songs only:
-- One 3D song a day at 3:30 PM (`upload_guard.py --next song`). New ones are vertical song Shorts (format 3d_song_short) built in the CLOUD by their own scheduled task
-  with Highfield and the Higgsfield sandbox: docs/song3d/SONG3D_CLOUD_RUN.md. Section B of this run builds NO song and puts NOTHING for a song on the PC.
-- Section C does the songs' part (C.1): the two held songs are "to_reschedule" (zoo3d_ep22 Giraffe Dec 19 3:30 PM, zoo3d_ep21 Monkey Dec 20 3:30 PM) and a song Short
-  that is "to_upload" is downloaded from its "source_url" and uploaded. The first cloud song Short is "hold_review" until he has watched it and said yes.
-- 3D lessons and 3D lesson Shorts stay "hold_2d_only". Adventures have two slots a day (5:30 AM, 1:30 PM); an adventure already claimed for 3:30 PM keeps it.
-
 **2D ONLY (Noelson, Nov 20 2026, 11:13 PM: "Let's keep just 2d cartons on the channel suspend all 3d uploads of songs and fill the spaces with the same carton model we have").** It overrides every rule below that builds, finishes or uploads something in 3D for The Animated Zoo:
 - Section B builds NOTHING in 3D: no song, no lesson, no Vids hook, no PC render job for the Zoo. `zoo3d_ep23y` (rendered on the PC Nov 20) is NOT finished; zoo3d_ep24 and
   ep25 are NOT built. Their specs, jobs and the PC's raw files stay where they are: nothing is deleted, nothing is cancelled that Gizmo Explains needs.
 - Section C uploads cartoon entries only. `upload_guard.py` refuses every 3D format (with `--replace` too) and its audit FAILS a 3D entry that is "to_upload" or
   "in_production": set such an entry to "hold_2d_only".
-- The grid: 5:30 AM adventure | 7:30 AM Short | 9:30 AM fact lesson | 11:30 AM Short | 1:30 PM adventure | 3:30 PM 3D song (again since Dec 17 2026, see above) | 5:30 PM fact lesson |
+- The grid: 5:30 AM adventure | 7:30 AM Short | 9:30 AM fact lesson | 11:30 AM Short | 1:30 PM adventure | 3:30 PM adventure (was the song) | 5:30 PM fact lesson |
   7:30 PM Short. FIVE daily builds fill it: "cartoon lesson + 3 Shorts" at 1:47 AM and 1:17 PM, "cartoon adventure" at 8:43 AM, 3:07 PM and 7:23 PM ET. A slot with
   no cartoon video ready STAYS EMPTY. If `list_triggers` shows one of the five disabled or failing twice in a row, tell Noelson.
 - On YouTube: the 3D videos that are public stay as they are (deleting one is Noelson's decision, never this run's). The seven 3D videos that were scheduled and not
@@ -249,13 +242,7 @@ number ("Limits may vary by country/region or channel history"), and the channel
    playlists the same day. `python3 studio/playlists.py <plan file>` prints them; tick them in the upload dialog's "Playlists" field or afterwards with "Add to playlist" on the
    content list; then `python3 studio/playlists.py --done <plan file>`. `python3 studio/playlists.py --todo` is empty at the end of the run. Never tick a playlist box that shows a
    DASH (it adds the videos already in a second time). Gizmo Explains has no playlists here.
-1. SONGS (back since Dec 17 2026, see 3D SONGS ARE BACK at the top; 3D lessons stay suspended):
-   a. "to_reschedule" in studio/upload_plan_3d.json: the video is on YouTube already (Private). Open studio.youtube.com/video/<video_id>/edit, Visibility box,
-      Schedule, the entry's date and time (PLAYBOOK "a reschedule of a scheduled video is the details page's Visibility box"), Made for kids stays yes, Save.
-      Read the content list back: the row shows Scheduled with that date. Then status "scheduled", a "rescheduled_note" with the time, commit, push. No new upload.
-   b. "to_upload" 3d_song_short in studio/upload_plan_shorts_zoo.json: `upload_guard.py <file>` must say OK. Download "source_url" and "thumb_url" on the PC
-      (curl into studio/song3d/, check the size is 2160x3840 with ffprobe). This is a download only: nothing is rendered or encoded for it here. Upload it as a
-      Short on its date at 3:30 PM with its thumbnail, playlists, Made for kids, then "scheduled" with its id. Never upload a "hold_review" one.
+1. [3D parts SUSPENDED Nov 20 11:13 PM, see 2D ONLY at the top: this run uploads cartoon entries only; no song and no 3D lesson is uploaded.]
    Episodes, TWO a day since Nov 15: the SONG = the soonest "to_upload" 3d_singalong Zoo entry in studio/upload_plan_3d.json
    at 3:30 PM ET (full Vids episodes 12:00 PM); the LESSONS = every "to_upload" 3d_lesson entry with lesson_version 3, each at
    the date and time in its plan entry (rule 5 THE DAILY GRID: 5:30 AM, 9:30 AM, 1:30 PM, 5:30 PM). Schedule each for its own

@@ -1,0 +1,1937 @@
+{
+ "id": "zc_ep51_short3",
+ "total": 91.40362500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.4,
+  "shots": 14,
+  "visual_changes": 72,
+  "mean_gap": 1.27,
+  "longest_gap": 4.68,
+  "longest_gap_at": 44.7,
+  "over_6s": [],
+  "places": [
+   "ledgenight",
+   "shore_night",
+   "ledgemorn",
+   "rainbowreef"
+  ],
+  "picture_boards": [
+   "paper_sea",
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.4,
+  "first_words_at": 0.42,
+  "shot_mean": 6.53,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "231/231",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 25.9,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "under Tula's rock at night hook: asleep under a rock?"
+  ],
+  [
+   0.2,
+   "action",
+   "Z's float up"
+  ],
+  [
+   2.38,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "under Tula's rock at night Tula tucks in"
+  ],
+  [
+   5.1,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   5.1,
+   "action",
+   "Tula slides under the ledge"
+  ],
+  [
+   7.27,
+   "action",
+   "Tula wiggles in"
+  ],
+  [
+   9.5,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   9.5,
+   "word",
+   "SNUG!"
+  ],
+  [
+   11.88,
+   "new shot",
+   "under Tula's rock at night Tula: just right"
+  ],
+  [
+   11.89,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   12.81,
+   "word",
+   "JUST RIGHT!"
+  ],
+  [
+   14.61,
+   "action",
+   "tula looks sleepy"
+  ],
+  [
+   17.19,
+   "new place",
+   "the picture board (air and water) fact: under rocks, or at the top"
+  ],
+  [
+   19.12,
+   "action",
+   "the rock"
+  ],
+  [
+   19.12,
+   "word",
+   "UNDER ROCKS"
+  ],
+  [
+   23.75,
+   "word",
+   "AT THE TOP"
+  ],
+  [
+   25.94,
+   "new place",
+   "the beach at night Milo: good night"
+  ],
+  [
+   25.96,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   26.24,
+   "word",
+   "GOOD NIGHT!"
+  ],
+  [
+   26.44,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   29.92,
+   "action",
+   "milo looks sleepy"
+  ],
+  [
+   31.88,
+   "new place",
+   "under Tula's rock at night Tula: good night, Milo"
+  ],
+  [
+   31.89,
+   "action",
+   "tula looks sleepy"
+  ],
+  [
+   32.44,
+   "word",
+   "NIGHT, NIGHT!"
+  ],
+  [
+   32.86,
+   "action",
+   "Tula yawns"
+  ],
+  [
+   34.82,
+   "action",
+   "Z's float up"
+  ],
+  [
+   35.62,
+   "new place",
+   "the picture board (blue) fact: a slow heart saves air"
+  ],
+  [
+   35.92,
+   "action",
+   "the dot travels along the slow heartbeat"
+  ],
+  [
+   35.92,
+   "action",
+   "the heart beats, slowly"
+  ],
+  [
+   38.39,
+   "word",
+   "SLOW, SLOW"
+  ],
+  [
+   40.02,
+   "action",
+   "the dot travels along the slow heartbeat"
+  ],
+  [
+   40.02,
+   "action",
+   "the heart beats, slowly"
+  ],
+  [
+   40.02,
+   "word",
+   "SAVES AIR"
+  ],
+  [
+   44.38,
+   "new place",
+   "under Tula's rock at night Tula sleeps on"
+  ],
+  [
+   44.67,
+   "action",
+   "Z's float up"
+  ],
+  [
+   49.35,
+   "action",
+   "Z's float up"
+  ],
+  [
+   49.35,
+   "word",
+   "SHH..."
+  ],
+  [
+   51.25,
+   "new place",
+   "the beach at night Milo asleep on his rock"
+  ],
+  [
+   51.27,
+   "action",
+   "Milo closes his eyes"
+  ],
+  [
+   51.27,
+   "action",
+   "milo looks sleepy"
+  ],
+  [
+   55.67,
+   "action",
+   "Milo breathes softly"
+  ],
+  [
+   55.67,
+   "word",
+   "HUSH, HUSH"
+  ],
+  [
+   58.75,
+   "new place",
+   "under Tula's rock at night a sleepy breath in the night"
+  ],
+  [
+   58.85,
+   "action",
+   "Tula opens her eyes"
+  ],
+  [
+   61.18,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   61.18,
+   "action",
+   "Tula swims up and back"
+  ],
+  [
+   62.14,
+   "word",
+   "A SLEEPY BREATH"
+  ],
+  [
+   66.25,
+   "new place",
+   "under Tula's rock in the morning morning: Tula wakes"
+  ],
+  [
+   66.76,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   67.15,
+   "action",
+   "Tula yawns"
+  ],
+  [
+   70.35,
+   "action",
+   "Tula opens her eyes"
+  ],
+  [
+   70.35,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   71.87,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   73.75,
+   "new place",
+   "the rainbow reef callback: a big morning breath"
+  ],
+  [
+   73.77,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   73.77,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   73.8,
+   "action",
+   "Tula comes up"
+  ],
+  [
+   77.76,
+   "picture",
+   "pf"
+  ],
+  [
+   77.76,
+   "word",
+   "POP!"
+  ],
+  [
+   78.76,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   79.69,
+   "new shot",
+   "the rainbow reef Milo: did you sleep well?"
+  ],
+  [
+   79.71,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   80.63,
+   "action",
+   "milo hops"
+  ],
+  [
+   81.8,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   81.8,
+   "word",
+   "SLEEP WELL?"
+  ],
+  [
+   83.75,
+   "new shot",
+   "the rainbow reef Tula: that's how a sea turtle sleeps"
+  ],
+  [
+   83.77,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   84.18,
+   "action",
+   "tula nods"
+  ],
+  [
+   84.99,
+   "word",
+   "BREATH"
+  ],
+  [
+   86.03,
+   "word",
+   "ROCK"
+  ],
+  [
+   87.6,
+   "word",
+   "SLOW HEART"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "ledgenight",
+   "say": "How can a sea turtle sleep under a rock, way down under the water?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.296833333333334,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.21
+    ],
+    [
+     "can",
+     0.21,
+     0.35
+    ],
+    [
+     "a",
+     0.35,
+     0.39
+    ],
+    [
+     "sea",
+     0.39,
+     0.72
+    ],
+    [
+     "turtle",
+     0.72,
+     1.24
+    ],
+    [
+     "sleep",
+     1.24,
+     1.65
+    ],
+    [
+     "under",
+     1.65,
+     1.93
+    ],
+    [
+     "a",
+     1.93,
+     1.96
+    ],
+    [
+     "rock,",
+     1.96,
+     2.54
+    ],
+    [
+     "way",
+     2.88,
+     3.24
+    ],
+    [
+     "down",
+     3.24,
+     3.53
+    ],
+    [
+     "under",
+     3.53,
+     3.66
+    ],
+    [
+     "the",
+     3.66,
+     3.76
+    ],
+    [
+     "water?",
+     3.76,
+     4.297
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: asleep under a rock?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ledgenight",
+   "say": "Tula slides under the ledge, and wiggles in, until her shell is snug and tucked under the rock.",
+   "t0": 5.0,
+   "t1": 11.875,
+   "v0": 5.256833333333334,
+   "dur": 6.307833333333333,
+   "words": [
+    [
+     "Tula",
+     0.01,
+     0.36
+    ],
+    [
+     "slides",
+     0.36,
+     0.97
+    ],
+    [
+     "under",
+     0.97,
+     1.13
+    ],
+    [
+     "the",
+     1.13,
+     1.23
+    ],
+    [
+     "ledge,",
+     1.23,
+     1.88
+    ],
+    [
+     "and",
+     1.88,
+     2.01
+    ],
+    [
+     "wiggles",
+     2.01,
+     2.49
+    ],
+    [
+     "in,",
+     2.49,
+     2.83
+    ],
+    [
+     "until",
+     3.33,
+     3.61
+    ],
+    [
+     "her",
+     3.61,
+     3.73
+    ],
+    [
+     "shell",
+     3.73,
+     4.12
+    ],
+    [
+     "is",
+     4.12,
+     4.24
+    ],
+    [
+     "snug",
+     4.24,
+     4.86
+    ],
+    [
+     "and",
+     4.86,
+     5.12
+    ],
+    [
+     "tucked",
+     5.12,
+     5.52
+    ],
+    [
+     "under",
+     5.52,
+     5.67
+    ],
+    [
+     "the",
+     5.67,
+     5.78
+    ],
+    [
+     "rock.",
+     5.78,
+     6.308
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula tucks in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ledgenight",
+   "say": "Ahh. Just right. My rock keeps me cosy, and here I won't drift away.",
+   "t0": 11.875,
+   "t1": 17.1875,
+   "v0": 12.104666666666667,
+   "dur": 4.892041666666667,
+   "words": [
+    [
+     "Ahh.",
+     0.01,
+     0.35
+    ],
+    [
+     "Just",
+     0.35,
+     0.71
+    ],
+    [
+     "right.",
+     0.71,
+     1.19
+    ],
+    [
+     "My",
+     1.57,
+     1.79
+    ],
+    [
+     "rock",
+     1.79,
+     2.1
+    ],
+    [
+     "keeps",
+     2.1,
+     2.38
+    ],
+    [
+     "me",
+     2.38,
+     2.51
+    ],
+    [
+     "cosy,",
+     2.51,
+     3.19
+    ],
+    [
+     "and",
+     3.19,
+     3.31
+    ],
+    [
+     "here",
+     3.31,
+     3.62
+    ],
+    [
+     "I",
+     3.62,
+     3.73
+    ],
+    [
+     "won't",
+     3.73,
+     4.04
+    ],
+    [
+     "drift",
+     4.04,
+     4.35
+    ],
+    [
+     "away.",
+     4.35,
+     4.89
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula: just right",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_sea",
+   "say": "Some sea turtles sleep wedged under rocks and ledges, like Tula. Others rest floating, at the top of the sea.",
+   "t0": 17.1875,
+   "t1": 25.9375,
+   "v0": 17.536708333333337,
+   "dur": 8.145291666666667,
+   "words": [
+    [
+     "Some",
+     0.0,
+     0.27
+    ],
+    [
+     "sea",
+     0.27,
+     0.57
+    ],
+    [
+     "turtles",
+     0.57,
+     1.07
+    ],
+    [
+     "sleep",
+     1.07,
+     1.58
+    ],
+    [
+     "wedged",
+     1.58,
+     2.08
+    ],
+    [
+     "under",
+     2.08,
+     2.3
+    ],
+    [
+     "rocks",
+     2.3,
+     2.86
+    ],
+    [
+     "and",
+     2.86,
+     2.97
+    ],
+    [
+     "ledges,",
+     2.97,
+     3.72
+    ],
+    [
+     "like",
+     3.85,
+     4.09
+    ],
+    [
+     "Tula.",
+     4.09,
+     4.66
+    ],
+    [
+     "Others",
+     5.39,
+     5.81
+    ],
+    [
+     "rest",
+     5.81,
+     6.21
+    ],
+    [
+     "floating,",
+     6.21,
+     6.84
+    ],
+    [
+     "at",
+     6.84,
+     6.98
+    ],
+    [
+     "the",
+     6.98,
+     7.05
+    ],
+    [
+     "top",
+     7.05,
+     7.46
+    ],
+    [
+     "of",
+     7.46,
+     7.58
+    ],
+    [
+     "the",
+     7.58,
+     7.67
+    ],
+    [
+     "sea.",
+     7.67,
+     8.14
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: under rocks, or at the top",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shore_night",
+   "say": "Good night, Tula! Sleep well under your rock. I'll rest right up here, on mine.",
+   "t0": 25.9375,
+   "t1": 31.875,
+   "v0": 26.222000000000005,
+   "dur": 5.4314583333333335,
+   "words": [
+    [
+     "Good",
+     0.02,
+     0.22
+    ],
+    [
+     "night,",
+     0.22,
+     0.61
+    ],
+    [
+     "Tula!",
+     0.61,
+     1.12
+    ],
+    [
+     "Sleep",
+     1.38,
+     1.87
+    ],
+    [
+     "well",
+     1.87,
+     2.15
+    ],
+    [
+     "under",
+     2.15,
+     2.32
+    ],
+    [
+     "your",
+     2.32,
+     2.49
+    ],
+    [
+     "rock.",
+     2.49,
+     3.08
+    ],
+    [
+     "I'll",
+     3.53,
+     3.7
+    ],
+    [
+     "rest",
+     3.7,
+     4.07
+    ],
+    [
+     "right",
+     4.07,
+     4.35
+    ],
+    [
+     "up",
+     4.35,
+     4.51
+    ],
+    [
+     "here,",
+     4.51,
+     4.76
+    ],
+    [
+     "on",
+     4.76,
+     4.92
+    ],
+    [
+     "mine.",
+     4.92,
+     5.43
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: good night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ledgenight",
+   "say": "Good night, Milo. See you when the sun comes up!",
+   "t0": 31.875,
+   "t1": 35.625,
+   "v0": 32.19345833333334,
+   "dur": 2.972583333333333,
+   "words": [
+    [
+     "Good",
+     0.02,
+     0.25
+    ],
+    [
+     "night,",
+     0.25,
+     0.67
+    ],
+    [
+     "Milo.",
+     0.67,
+     1.18
+    ],
+    [
+     "See",
+     1.3,
+     1.55
+    ],
+    [
+     "you",
+     1.55,
+     1.7
+    ],
+    [
+     "when",
+     1.7,
+     1.84
+    ],
+    [
+     "the",
+     1.84,
+     1.9
+    ],
+    [
+     "sun",
+     1.9,
+     2.25
+    ],
+    [
+     "comes",
+     2.25,
+     2.63
+    ],
+    [
+     "up!",
+     2.63,
+     2.97
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula: good night, Milo",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "While she sleeps, her heart beats very, very slowly. That saves her air, so one breath lasts a long, long time.",
+   "t0": 35.625,
+   "t1": 44.375,
+   "v0": 35.70604166666667,
+   "dur": 8.337583333333333,
+   "words": [
+    [
+     "While",
+     0.0,
+     0.1
+    ],
+    [
+     "she",
+     0.1,
+     0.29
+    ],
+    [
+     "sleeps,",
+     0.29,
+     0.88
+    ],
+    [
+     "her",
+     0.99,
+     1.1
+    ],
+    [
+     "heart",
+     1.1,
+     1.44
+    ],
+    [
+     "beats",
+     1.44,
+     1.78
+    ],
+    [
+     "very,",
+     1.78,
+     2.27
+    ],
+    [
+     "very",
+     2.27,
+     2.68
+    ],
+    [
+     "slowly.",
+     2.68,
+     3.39
+    ],
+    [
+     "That",
+     4.05,
+     4.31
+    ],
+    [
+     "saves",
+     4.31,
+     4.74
+    ],
+    [
+     "her",
+     4.74,
+     4.88
+    ],
+    [
+     "air,",
+     4.88,
+     5.27
+    ],
+    [
+     "so",
+     5.48,
+     5.67
+    ],
+    [
+     "one",
+     5.67,
+     5.98
+    ],
+    [
+     "breath",
+     5.98,
+     6.33
+    ],
+    [
+     "lasts",
+     6.33,
+     6.73
+    ],
+    [
+     "a",
+     6.73,
+     6.77
+    ],
+    [
+     "long,",
+     6.77,
+     7.4
+    ],
+    [
+     "long",
+     7.4,
+     7.77
+    ],
+    [
+     "time.",
+     7.77,
+     8.338
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: a slow heart saves air",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ledgenight",
+   "say": "The moon shines down into the sea. Tula sleeps on, still and quiet, under her rock.",
+   "t0": 44.375,
+   "t1": 51.25,
+   "v0": 44.583625000000005,
+   "dur": 6.328083333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "moon",
+     0.11,
+     0.5
+    ],
+    [
+     "shines",
+     0.5,
+     1.12
+    ],
+    [
+     "down",
+     1.12,
+     1.39
+    ],
+    [
+     "into",
+     1.39,
+     1.56
+    ],
+    [
+     "the",
+     1.56,
+     1.65
+    ],
+    [
+     "sea.",
+     1.65,
+     2.18
+    ],
+    [
+     "Tula",
+     2.77,
+     3.07
+    ],
+    [
+     "sleeps",
+     3.07,
+     3.53
+    ],
+    [
+     "on,",
+     3.53,
+     3.97
+    ],
+    [
+     "still",
+     4.2,
+     4.64
+    ],
+    [
+     "and",
+     4.64,
+     4.77
+    ],
+    [
+     "quiet,",
+     4.77,
+     5.37
+    ],
+    [
+     "under",
+     5.37,
+     5.59
+    ],
+    [
+     "her",
+     5.59,
+     5.77
+    ],
+    [
+     "rock.",
+     5.77,
+     6.328
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula sleeps on",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shore_night",
+   "say": "Up on his rock, Milo is fast asleep, too. The waves go hush, hush, and the whole sea is quiet.",
+   "t0": 51.25,
+   "t1": 58.75,
+   "v0": 51.451708333333336,
+   "dur": 7.0255833333333335,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.15
+    ],
+    [
+     "on",
+     0.15,
+     0.26
+    ],
+    [
+     "his",
+     0.26,
+     0.41
+    ],
+    [
+     "rock,",
+     0.41,
+     0.84
+    ],
+    [
+     "Milo",
+     0.84,
+     1.39
+    ],
+    [
+     "is",
+     1.39,
+     1.6
+    ],
+    [
+     "fast",
+     1.6,
+     2.01
+    ],
+    [
+     "asleep,",
+     2.01,
+     2.46
+    ],
+    [
+     "too.",
+     2.46,
+     2.89
+    ],
+    [
+     "The",
+     3.46,
+     3.56
+    ],
+    [
+     "waves",
+     3.56,
+     4.03
+    ],
+    [
+     "go",
+     4.03,
+     4.22
+    ],
+    [
+     "hush,",
+     4.22,
+     4.79
+    ],
+    [
+     "hush,",
+     4.79,
+     5.29
+    ],
+    [
+     "and",
+     5.29,
+     5.55
+    ],
+    [
+     "the",
+     5.55,
+     5.62
+    ],
+    [
+     "whole",
+     5.62,
+     5.95
+    ],
+    [
+     "sea",
+     5.95,
+     6.25
+    ],
+    [
+     "is",
+     6.25,
+     6.37
+    ],
+    [
+     "quiet.",
+     6.37,
+     7.02
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo asleep on his rock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ledgenight",
+   "say": "Once in the night, she wakes, swims up for a sleepy breath, and then comes right back down to her rock.",
+   "t0": 58.75,
+   "t1": 66.25,
+   "v0": 59.01729166666667,
+   "dur": 6.907541666666667,
+   "words": [
+    [
+     "Once",
+     0.0,
+     0.34
+    ],
+    [
+     "in",
+     0.34,
+     0.44
+    ],
+    [
+     "the",
+     0.44,
+     0.51
+    ],
+    [
+     "night,",
+     0.51,
+     1.02
+    ],
+    [
+     "she",
+     1.02,
+     1.25
+    ],
+    [
+     "wakes,",
+     1.25,
+     1.89
+    ],
+    [
+     "swims",
+     2.16,
+     2.7
+    ],
+    [
+     "up",
+     2.7,
+     2.88
+    ],
+    [
+     "for",
+     2.88,
+     3.09
+    ],
+    [
+     "a",
+     3.09,
+     3.12
+    ],
+    [
+     "sleepy",
+     3.12,
+     3.59
+    ],
+    [
+     "breath,",
+     3.59,
+     4.11
+    ],
+    [
+     "and",
+     4.48,
+     4.6
+    ],
+    [
+     "then",
+     4.6,
+     4.77
+    ],
+    [
+     "comes",
+     4.77,
+     5.16
+    ],
+    [
+     "right",
+     5.16,
+     5.52
+    ],
+    [
+     "back",
+     5.52,
+     5.88
+    ],
+    [
+     "down",
+     5.88,
+     6.15
+    ],
+    [
+     "to",
+     6.15,
+     6.24
+    ],
+    [
+     "her",
+     6.24,
+     6.38
+    ],
+    [
+     "rock.",
+     6.38,
+     6.908
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a sleepy breath in the night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ledgemorn",
+   "say": "Then the morning light comes shining into the sea. Tula opens her eyes, and stretches her flippers.",
+   "t0": 66.25,
+   "t1": 73.75,
+   "v0": 66.46483333333335,
+   "dur": 6.812416666666667,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.3
+    ],
+    [
+     "morning",
+     0.3,
+     0.69
+    ],
+    [
+     "light",
+     0.69,
+     1.0
+    ],
+    [
+     "comes",
+     1.0,
+     1.41
+    ],
+    [
+     "shining",
+     1.41,
+     2.01
+    ],
+    [
+     "into",
+     2.01,
+     2.2
+    ],
+    [
+     "the",
+     2.2,
+     2.29
+    ],
+    [
+     "sea.",
+     2.29,
+     2.81
+    ],
+    [
+     "Tula",
+     3.41,
+     3.89
+    ],
+    [
+     "opens",
+     3.89,
+     4.35
+    ],
+    [
+     "her",
+     4.35,
+     4.53
+    ],
+    [
+     "eyes,",
+     4.53,
+     5.08
+    ],
+    [
+     "and",
+     5.26,
+     5.41
+    ],
+    [
+     "stretches",
+     5.41,
+     5.98
+    ],
+    [
+     "her",
+     5.98,
+     6.07
+    ],
+    [
+     "flippers.",
+     6.07,
+     6.81
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "morning: Tula wakes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef",
+   "say": "Up she swims, for a big morning breath, just like last night. Pop! Good morning, Milo!",
+   "t0": 73.75,
+   "t1": 79.6875,
+   "v0": 73.81725000000002,
+   "dur": 5.596041666666666,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.24
+    ],
+    [
+     "she",
+     0.24,
+     0.41
+    ],
+    [
+     "swims,",
+     0.41,
+     1.0
+    ],
+    [
+     "for",
+     1.0,
+     1.12
+    ],
+    [
+     "a",
+     1.12,
+     1.17
+    ],
+    [
+     "big",
+     1.17,
+     1.44
+    ],
+    [
+     "morning",
+     1.44,
+     1.81
+    ],
+    [
+     "breath,",
+     1.81,
+     2.25
+    ],
+    [
+     "just",
+     2.25,
+     2.51
+    ],
+    [
+     "like",
+     2.51,
+     2.68
+    ],
+    [
+     "last",
+     2.68,
+     3.03
+    ],
+    [
+     "night.",
+     3.03,
+     3.52
+    ],
+    [
+     "Pop!",
+     3.94,
+     4.27
+    ],
+    [
+     "Good",
+     4.27,
+     4.49
+    ],
+    [
+     "morning,",
+     4.49,
+     4.94
+    ],
+    [
+     "Milo!",
+     4.94,
+     5.596
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "callback: a big morning breath",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef",
+   "say": "Good morning, Tula! Did you sleep well, under your rock?",
+   "t0": 79.6875,
+   "t1": 83.75,
+   "v0": 79.95329166666669,
+   "dur": 3.4891666666666667,
+   "words": [
+    [
+     "Good",
+     0.01,
+     0.22
+    ],
+    [
+     "morning,",
+     0.22,
+     0.68
+    ],
+    [
+     "Tula!",
+     0.68,
+     1.15
+    ],
+    [
+     "Did",
+     1.61,
+     1.77
+    ],
+    [
+     "you",
+     1.77,
+     1.85
+    ],
+    [
+     "sleep",
+     1.85,
+     2.23
+    ],
+    [
+     "well,",
+     2.23,
+     2.56
+    ],
+    [
+     "under",
+     2.56,
+     2.75
+    ],
+    [
+     "your",
+     2.75,
+     2.93
+    ],
+    [
+     "rock?",
+     2.93,
+     3.489
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: did you sleep well?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef",
+   "say": "I did! One big breath, a cosy rock, and a slow, sleepy heart. That's how a sea turtle sleeps!",
+   "t0": 83.75,
+   "t1": 91.00362500000003,
+   "v0": 83.98245833333335,
+   "dur": 6.601166666666667,
+   "words": [
+    [
+     "I",
+     0.0,
+     0.2
+    ],
+    [
+     "did!",
+     0.2,
+     0.52
+    ],
+    [
+     "One",
+     0.52,
+     0.79
+    ],
+    [
+     "big",
+     0.79,
+     1.01
+    ],
+    [
+     "breath,",
+     1.01,
+     1.43
+    ],
+    [
+     "a",
+     1.43,
+     1.49
+    ],
+    [
+     "cosy",
+     1.49,
+     2.05
+    ],
+    [
+     "rock,",
+     2.05,
+     2.45
+    ],
+    [
+     "and",
+     2.45,
+     2.54
+    ],
+    [
+     "a",
+     2.54,
+     2.58
+    ],
+    [
+     "slow,",
+     2.58,
+     3.08
+    ],
+    [
+     "sleepy",
+     3.08,
+     3.62
+    ],
+    [
+     "heart.",
+     3.62,
+     4.2
+    ],
+    [
+     "That's",
+     4.68,
+     4.91
+    ],
+    [
+     "how",
+     4.91,
+     5.03
+    ],
+    [
+     "a",
+     5.03,
+     5.08
+    ],
+    [
+     "sea",
+     5.08,
+     5.41
+    ],
+    [
+     "turtle",
+     5.41,
+     5.92
+    ],
+    [
+     "sleeps!",
+     5.92,
+     6.6
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula: that's how a sea turtle sleeps",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

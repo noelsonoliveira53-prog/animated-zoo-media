@@ -1,0 +1,1913 @@
+{
+ "id": "gc_ep25_short3",
+ "total": 87.9882916666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 88.0,
+  "shots": 14,
+  "visual_changes": 74,
+  "mean_gap": 1.19,
+  "longest_gap": 5.75,
+  "longest_gap_at": 21.6,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "gyard"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 88.0,
+  "first_words_at": 0.42,
+  "shot_mean": 6.28,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "226/226",
+  "sync": {
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 28.0,
+   "onset_err_max_ms": 120.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny park after the rain hook: why so low?"
+  ],
+  [
+   0.5,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   1.96,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new place",
+   "the sunny yard Pal finds the play ball"
+  ],
+  [
+   3.8,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   3.95,
+   "action",
+   "pal flies"
+  ],
+  [
+   3.99,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   5.54,
+   "action",
+   "pal points"
+  ],
+  [
+   5.54,
+   "word",
+   "PLAY BALL!"
+  ],
+  [
+   6.64,
+   "action",
+   "it pulses"
+  ],
+  [
+   9.06,
+   "new place",
+   "the sunny park after the rain plop"
+  ],
+  [
+   11.98,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   13.0,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   13.0,
+   "word",
+   "PLOP!"
+  ],
+  [
+   15.94,
+   "new shot",
+   "the sunny park after the rain Pal: why won't it bounce?"
+  ],
+  [
+   15.96,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   16.71,
+   "action",
+   "pal points"
+  ],
+  [
+   19.59,
+   "action",
+   "pal hops"
+  ],
+  [
+   19.59,
+   "word",
+   "WHY NOT?"
+  ],
+  [
+   20.62,
+   "new shot",
+   "the sunny park after the rain Gizmo squeezes the ball"
+  ],
+  [
+   21.55,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   21.55,
+   "action",
+   "the soft ball squishes"
+  ],
+  [
+   27.3,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   27.3,
+   "word",
+   "AIR!"
+  ],
+  [
+   28.12,
+   "new shot",
+   "the sunny park after the rain Pal: I can't see any air"
+  ],
+  [
+   28.14,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   29.17,
+   "action",
+   "pal hops"
+  ],
+  [
+   29.17,
+   "word",
+   "AIR?"
+  ],
+  [
+   30.62,
+   "new shot",
+   "the sunny park after the rain Gizmo: too little air"
+  ],
+  [
+   32.28,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   35.45,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   37.94,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   37.94,
+   "word",
+   "TOO LITTLE!"
+  ],
+  [
+   38.75,
+   "new place",
+   "the picture board (blueprint) board: the air inside"
+  ],
+  [
+   40.59,
+   "action",
+   "a ring around the air"
+  ],
+  [
+   45.2,
+   "action",
+   "the ball and the air squeeze"
+  ],
+  [
+   47.74,
+   "action",
+   "arrows push out"
+  ],
+  [
+   47.74,
+   "word",
+   "PUSH OUT!"
+  ],
+  [
+   49.54,
+   "action",
+   "the ball goes round"
+  ],
+  [
+   50.62,
+   "new shot",
+   "the picture board (blueprint) board: full and soft"
+  ],
+  [
+   50.99,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   50.99,
+   "word",
+   "FULL"
+  ],
+  [
+   55.82,
+   "action",
+   "the high bounce path"
+  ],
+  [
+   57.41,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   57.41,
+   "word",
+   "SOFT"
+  ],
+  [
+   58.91,
+   "action",
+   "the low bounce path"
+  ],
+  [
+   59.69,
+   "new place",
+   "the sunny park after the rain the pump"
+  ],
+  [
+   62.26,
+   "action",
+   "the pump's handle goes down and up"
+  ],
+  [
+   62.26,
+   "word",
+   "PUSH!"
+  ],
+  [
+   65.16,
+   "action",
+   "the ball grows round"
+  ],
+  [
+   65.16,
+   "action",
+   "the soft ball"
+  ],
+  [
+   66.12,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   66.12,
+   "word",
+   "ROUND!"
+  ],
+  [
+   67.19,
+   "new shot",
+   "the sunny park after the rain Pal: hard like a drum"
+  ],
+  [
+   67.21,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   68.59,
+   "action",
+   "pal hops"
+  ],
+  [
+   68.59,
+   "word",
+   "HARD!"
+  ],
+  [
+   69.71,
+   "action",
+   "pal points"
+  ],
+  [
+   70.62,
+   "new shot",
+   "the sunny park after the rain the full ball bounces"
+  ],
+  [
+   71.56,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   72.81,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   72.81,
+   "word",
+   "BOING!"
+  ],
+  [
+   74.93,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.88,
+   "new shot",
+   "the sunny park after the rain Gizmo: more air, more push"
+  ],
+  [
+   77.48,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   78.97,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   80.37,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.37,
+   "word",
+   "BIGGER!"
+  ],
+  [
+   81.88,
+   "new shot",
+   "the sunny park after the rain Pal: now I know"
+  ],
+  [
+   82.04,
+   "action",
+   "pal hops"
+  ],
+  [
+   84.33,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   84.33,
+   "word",
+   "NOW I KNOW!"
+  ],
+  [
+   86.16,
+   "action",
+   "Pal throws the ball to Gizmo"
+  ],
+  [
+   86.59,
+   "action",
+   "gizmo hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gpark",
+   "say": "Why does this big ball hardly bounce? Watch!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.02425,
+   "words": [
+    [
+     "Why",
+     0.03,
+     0.24
+    ],
+    [
+     "does",
+     0.24,
+     0.43
+    ],
+    [
+     "this",
+     0.43,
+     0.64
+    ],
+    [
+     "big",
+     0.64,
+     0.9
+    ],
+    [
+     "ball",
+     0.9,
+     1.15
+    ],
+    [
+     "hardly",
+     1.15,
+     1.54
+    ],
+    [
+     "bounce?",
+     1.54,
+     2.09
+    ],
+    [
+     "Watch!",
+     2.43,
+     3.02
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: why so low?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Look, Gizmo! The big play ball! It's perfect for a game of catch on the path!",
+   "t0": 3.75,
+   "t1": 9.0625,
+   "v0": 3.98425,
+   "dur": 4.854208333333333,
+   "words": [
+    [
+     "Look,",
+     0.01,
+     0.28
+    ],
+    [
+     "Gizmo!",
+     0.28,
+     0.86
+    ],
+    [
+     "The",
+     0.99,
+     1.08
+    ],
+    [
+     "big",
+     1.08,
+     1.31
+    ],
+    [
+     "play",
+     1.31,
+     1.56
+    ],
+    [
+     "ball!",
+     1.56,
+     2.03
+    ],
+    [
+     "It's",
+     2.5,
+     2.66
+    ],
+    [
+     "perfect",
+     2.66,
+     3.2
+    ],
+    [
+     "for",
+     3.2,
+     3.35
+    ],
+    [
+     "a",
+     3.35,
+     3.39
+    ],
+    [
+     "game",
+     3.39,
+     3.66
+    ],
+    [
+     "of",
+     3.66,
+     3.76
+    ],
+    [
+     "catch",
+     3.76,
+     4.15
+    ],
+    [
+     "on",
+     4.15,
+     4.26
+    ],
+    [
+     "the",
+     4.26,
+     4.34
+    ],
+    [
+     "path!",
+     4.34,
+     4.85
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal finds the play ball",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "On the hard path, Pal lets the big ball fall. Plop! It hardly bounces at all.",
+   "t0": 9.0625,
+   "t1": 15.9375,
+   "v0": 9.378458333333333,
+   "dur": 6.095375,
+   "words": [
+    [
+     "On",
+     0.03,
+     0.24
+    ],
+    [
+     "the",
+     0.24,
+     0.3
+    ],
+    [
+     "hard",
+     0.3,
+     0.71
+    ],
+    [
+     "path,",
+     0.71,
+     1.21
+    ],
+    [
+     "Pal",
+     1.21,
+     1.62
+    ],
+    [
+     "lets",
+     1.62,
+     1.92
+    ],
+    [
+     "the",
+     1.92,
+     2.02
+    ],
+    [
+     "big",
+     2.02,
+     2.31
+    ],
+    [
+     "ball",
+     2.31,
+     2.6
+    ],
+    [
+     "fall.",
+     2.6,
+     3.16
+    ],
+    [
+     "Plop!",
+     3.62,
+     4.18
+    ],
+    [
+     "It",
+     4.47,
+     4.57
+    ],
+    [
+     "hardly",
+     4.57,
+     4.95
+    ],
+    [
+     "bounces",
+     4.95,
+     5.56
+    ],
+    [
+     "at",
+     5.56,
+     5.67
+    ],
+    [
+     "all.",
+     5.67,
+     6.09
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "plop",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "But the path is hard, and the ball is rubber! Why won't this one bounce?",
+   "t0": 15.9375,
+   "t1": 20.625,
+   "v0": 16.01383333333333,
+   "dur": 4.165,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.1
+    ],
+    [
+     "the",
+     0.1,
+     0.18
+    ],
+    [
+     "path",
+     0.18,
+     0.54
+    ],
+    [
+     "is",
+     0.54,
+     0.7
+    ],
+    [
+     "hard,",
+     0.7,
+     1.18
+    ],
+    [
+     "and",
+     1.18,
+     1.33
+    ],
+    [
+     "the",
+     1.33,
+     1.4
+    ],
+    [
+     "ball",
+     1.4,
+     1.69
+    ],
+    [
+     "is",
+     1.69,
+     1.86
+    ],
+    [
+     "rubber!",
+     1.86,
+     2.27
+    ],
+    [
+     "Why",
+     2.78,
+     2.96
+    ],
+    [
+     "won't",
+     2.96,
+     3.22
+    ],
+    [
+     "this",
+     3.22,
+     3.41
+    ],
+    [
+     "one",
+     3.41,
+     3.58
+    ],
+    [
+     "bounce?",
+     3.58,
+     4.16
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: why won't it bounce?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Gizmo gives it a squeeze. It's soft and squishy, and it sags. This ball is missing something: air!",
+   "t0": 20.625,
+   "t1": 28.125,
+   "v0": 20.718833333333333,
+   "dur": 7.004291666666667,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.48
+    ],
+    [
+     "gives",
+     0.48,
+     0.71
+    ],
+    [
+     "it",
+     0.71,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.83
+    ],
+    [
+     "squeeze.",
+     0.83,
+     1.6
+    ],
+    [
+     "It's",
+     1.8,
+     2.02
+    ],
+    [
+     "soft",
+     2.02,
+     2.51
+    ],
+    [
+     "and",
+     2.51,
+     2.65
+    ],
+    [
+     "squishy,",
+     2.65,
+     3.25
+    ],
+    [
+     "and",
+     3.25,
+     3.36
+    ],
+    [
+     "it",
+     3.36,
+     3.47
+    ],
+    [
+     "sags.",
+     3.47,
+     4.19
+    ],
+    [
+     "This",
+     4.56,
+     4.76
+    ],
+    [
+     "ball",
+     4.76,
+     5.25
+    ],
+    [
+     "is",
+     5.25,
+     5.38
+    ],
+    [
+     "missing",
+     5.38,
+     5.76
+    ],
+    [
+     "something:",
+     5.76,
+     6.33
+    ],
+    [
+     "air!",
+     6.58,
+     7.0
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo squeezes the ball",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Air? But I can't see any air in there!",
+   "t0": 28.125,
+   "t1": 30.625,
+   "v0": 28.263125000000002,
+   "dur": 2.031083333333333,
+   "words": [
+    [
+     "Air?",
+     0.01,
+     0.42
+    ],
+    [
+     "But",
+     0.42,
+     0.55
+    ],
+    [
+     "I",
+     0.55,
+     0.61
+    ],
+    [
+     "can't",
+     0.61,
+     0.91
+    ],
+    [
+     "see",
+     0.91,
+     1.1
+    ],
+    [
+     "any",
+     1.1,
+     1.3
+    ],
+    [
+     "air",
+     1.3,
+     1.52
+    ],
+    [
+     "in",
+     1.52,
+     1.66
+    ],
+    [
+     "there!",
+     1.66,
+     2.03
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: I can't see any air",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "You can't see air, but it fills a ball like this one, the way it fills a balloon. This ball has too little.",
+   "t0": 30.625,
+   "t1": 38.75,
+   "v0": 30.83420833333334,
+   "dur": 7.4812916666666665,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.12
+    ],
+    [
+     "can't",
+     0.12,
+     0.43
+    ],
+    [
+     "see",
+     0.43,
+     0.76
+    ],
+    [
+     "air,",
+     0.76,
+     1.13
+    ],
+    [
+     "but",
+     1.13,
+     1.34
+    ],
+    [
+     "it",
+     1.34,
+     1.45
+    ],
+    [
+     "fills",
+     1.45,
+     1.9
+    ],
+    [
+     "a",
+     1.9,
+     1.96
+    ],
+    [
+     "ball",
+     1.96,
+     2.46
+    ],
+    [
+     "like",
+     2.46,
+     2.81
+    ],
+    [
+     "this",
+     2.81,
+     3.07
+    ],
+    [
+     "one,",
+     3.07,
+     3.38
+    ],
+    [
+     "the",
+     3.64,
+     3.75
+    ],
+    [
+     "way",
+     3.75,
+     3.98
+    ],
+    [
+     "it",
+     3.98,
+     4.13
+    ],
+    [
+     "fills",
+     4.13,
+     4.57
+    ],
+    [
+     "a",
+     4.57,
+     4.62
+    ],
+    [
+     "balloon.",
+     4.62,
+     5.36
+    ],
+    [
+     "This",
+     5.91,
+     6.13
+    ],
+    [
+     "ball",
+     6.13,
+     6.56
+    ],
+    [
+     "has",
+     6.56,
+     6.85
+    ],
+    [
+     "too",
+     6.85,
+     7.11
+    ],
+    [
+     "little.",
+     7.11,
+     7.48
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: too little air",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A ball like this is full of air. When it hits the ground, the ball and the air inside get squeezed. The squeezed air pushes out, and the ball goes round again.",
+   "t0": 38.75,
+   "t1": 50.625,
+   "v0": 38.855500000000006,
+   "dur": 11.432,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "ball",
+     0.06,
+     0.5
+    ],
+    [
+     "like",
+     0.5,
+     0.77
+    ],
+    [
+     "this",
+     0.77,
+     1.01
+    ],
+    [
+     "is",
+     1.01,
+     1.23
+    ],
+    [
+     "full",
+     1.23,
+     1.55
+    ],
+    [
+     "of",
+     1.55,
+     1.73
+    ],
+    [
+     "air.",
+     1.73,
+     2.23
+    ],
+    [
+     "When",
+     2.82,
+     2.93
+    ],
+    [
+     "it",
+     2.93,
+     3.02
+    ],
+    [
+     "hits",
+     3.02,
+     3.28
+    ],
+    [
+     "the",
+     3.28,
+     3.37
+    ],
+    [
+     "ground,",
+     3.37,
+     3.99
+    ],
+    [
+     "the",
+     3.99,
+     4.19
+    ],
+    [
+     "ball",
+     4.19,
+     4.73
+    ],
+    [
+     "and",
+     4.73,
+     4.84
+    ],
+    [
+     "the",
+     4.84,
+     5.1
+    ],
+    [
+     "air",
+     5.1,
+     5.4
+    ],
+    [
+     "inside",
+     5.4,
+     6.12
+    ],
+    [
+     "get",
+     6.12,
+     6.34
+    ],
+    [
+     "squeezed.",
+     6.34,
+     7.26
+    ],
+    [
+     "The",
+     7.79,
+     7.86
+    ],
+    [
+     "squeezed",
+     7.86,
+     8.54
+    ],
+    [
+     "air",
+     8.54,
+     8.88
+    ],
+    [
+     "pushes",
+     8.88,
+     9.43
+    ],
+    [
+     "out,",
+     9.43,
+     9.74
+    ],
+    [
+     "and",
+     9.74,
+     9.89
+    ],
+    [
+     "the",
+     9.89,
+     9.95
+    ],
+    [
+     "ball",
+     9.95,
+     10.39
+    ],
+    [
+     "goes",
+     10.39,
+     10.68
+    ],
+    [
+     "round",
+     10.68,
+     11.04
+    ],
+    [
+     "again.",
+     11.04,
+     11.43
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the air inside",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "With lots of air, a ball squashes less, pushes back harder, and bounces higher. With too little air, the bounce is low.",
+   "t0": 50.625,
+   "t1": 59.6875,
+   "v0": 50.82750000000001,
+   "dur": 8.551583333333333,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.16
+    ],
+    [
+     "lots",
+     0.16,
+     0.55
+    ],
+    [
+     "of",
+     0.55,
+     0.71
+    ],
+    [
+     "air,",
+     0.71,
+     1.18
+    ],
+    [
+     "a",
+     1.18,
+     1.24
+    ],
+    [
+     "ball",
+     1.24,
+     1.63
+    ],
+    [
+     "squashes",
+     1.63,
+     2.31
+    ],
+    [
+     "less,",
+     2.31,
+     2.79
+    ],
+    [
+     "pushes",
+     3.01,
+     3.47
+    ],
+    [
+     "back",
+     3.47,
+     3.76
+    ],
+    [
+     "harder,",
+     3.76,
+     4.32
+    ],
+    [
+     "and",
+     4.32,
+     4.45
+    ],
+    [
+     "bounces",
+     4.45,
+     4.99
+    ],
+    [
+     "higher.",
+     4.99,
+     5.6
+    ],
+    [
+     "With",
+     6.18,
+     6.34
+    ],
+    [
+     "too",
+     6.34,
+     6.58
+    ],
+    [
+     "little",
+     6.58,
+     6.86
+    ],
+    [
+     "air,",
+     6.86,
+     7.31
+    ],
+    [
+     "the",
+     7.31,
+     7.45
+    ],
+    [
+     "bounce",
+     7.45,
+     7.92
+    ],
+    [
+     "is",
+     7.92,
+     8.08
+    ],
+    [
+     "low.",
+     8.08,
+     8.55
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: full and soft",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "So Gizmo brings the ball pump. Push, push, push, push! The ball grows round and firm.",
+   "t0": 59.6875,
+   "t1": 67.1875,
+   "v0": 59.91908333333334,
+   "dur": 6.780833333333334,
+   "words": [
+    [
+     "So",
+     0.0,
+     0.18
+    ],
+    [
+     "Gizmo",
+     0.18,
+     0.64
+    ],
+    [
+     "brings",
+     0.64,
+     1.0
+    ],
+    [
+     "the",
+     1.0,
+     1.08
+    ],
+    [
+     "ball",
+     1.08,
+     1.4
+    ],
+    [
+     "pump.",
+     1.4,
+     1.87
+    ],
+    [
+     "Push,",
+     2.34,
+     2.76
+    ],
+    [
+     "push,",
+     2.76,
+     3.28
+    ],
+    [
+     "push,",
+     3.28,
+     3.73
+    ],
+    [
+     "push!",
+     3.73,
+     4.35
+    ],
+    [
+     "The",
+     4.75,
+     4.85
+    ],
+    [
+     "ball",
+     4.85,
+     5.24
+    ],
+    [
+     "grows",
+     5.24,
+     5.59
+    ],
+    [
+     "round",
+     5.59,
+     6.08
+    ],
+    [
+     "and",
+     6.08,
+     6.2
+    ],
+    [
+     "firm.",
+     6.2,
+     6.78
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the pump",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "It feels hard now, like a drum! Can I drop it?",
+   "t0": 67.1875,
+   "t1": 70.625,
+   "v0": 67.23991666666667,
+   "dur": 3.1417916666666668,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.13
+    ],
+    [
+     "feels",
+     0.13,
+     0.47
+    ],
+    [
+     "hard",
+     0.47,
+     0.75
+    ],
+    [
+     "now,",
+     0.75,
+     1.16
+    ],
+    [
+     "like",
+     1.16,
+     1.31
+    ],
+    [
+     "a",
+     1.31,
+     1.35
+    ],
+    [
+     "drum!",
+     1.35,
+     1.8
+    ],
+    [
+     "Can",
+     2.19,
+     2.36
+    ],
+    [
+     "I",
+     2.36,
+     2.47
+    ],
+    [
+     "drop",
+     2.47,
+     2.84
+    ],
+    [
+     "it?",
+     2.84,
+     3.14
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: hard like a drum",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Pal lets it fall again. Boing! Up it comes, nearly as high as Gizmo's screen!",
+   "t0": 70.625,
+   "t1": 76.875,
+   "v0": 70.92170833333334,
+   "dur": 5.696625,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.29
+    ],
+    [
+     "lets",
+     0.29,
+     0.55
+    ],
+    [
+     "it",
+     0.55,
+     0.64
+    ],
+    [
+     "fall",
+     0.64,
+     1.04
+    ],
+    [
+     "again.",
+     1.04,
+     1.48
+    ],
+    [
+     "Boing!",
+     1.89,
+     2.59
+    ],
+    [
+     "Up",
+     2.59,
+     2.74
+    ],
+    [
+     "it",
+     2.74,
+     2.82
+    ],
+    [
+     "comes,",
+     2.82,
+     3.49
+    ],
+    [
+     "nearly",
+     3.49,
+     3.88
+    ],
+    [
+     "as",
+     3.88,
+     4.01
+    ],
+    [
+     "high",
+     4.01,
+     4.42
+    ],
+    [
+     "as",
+     4.42,
+     4.59
+    ],
+    [
+     "Gizmo's",
+     4.59,
+     5.07
+    ],
+    [
+     "screen!",
+     5.07,
+     5.697
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the full ball bounces",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "More air inside means more push, and a much bigger bounce!",
+   "t0": 76.875,
+   "t1": 81.875,
+   "v0": 77.15833333333335,
+   "dur": 4.329375,
+   "words": [
+    [
+     "More",
+     0.0,
+     0.32
+    ],
+    [
+     "air",
+     0.32,
+     0.65
+    ],
+    [
+     "inside",
+     0.65,
+     1.27
+    ],
+    [
+     "means",
+     1.27,
+     1.59
+    ],
+    [
+     "more",
+     1.59,
+     1.81
+    ],
+    [
+     "push,",
+     1.81,
+     2.39
+    ],
+    [
+     "and",
+     2.77,
+     2.89
+    ],
+    [
+     "a",
+     2.89,
+     2.92
+    ],
+    [
+     "much",
+     2.92,
+     3.21
+    ],
+    [
+     "bigger",
+     3.21,
+     3.62
+    ],
+    [
+     "bounce!",
+     3.62,
+     4.329
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: more air, more push",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Squash, spring back, and boing! Now I know why a ball bounces. Catch, Gizmo!",
+   "t0": 81.875,
+   "t1": 87.58829166666669,
+   "v0": 82.02770833333335,
+   "dur": 5.140583333333334,
+   "words": [
+    [
+     "Squash,",
+     0.01,
+     0.49
+    ],
+    [
+     "spring",
+     0.49,
+     0.87
+    ],
+    [
+     "back,",
+     0.87,
+     1.17
+    ],
+    [
+     "and",
+     1.17,
+     1.29
+    ],
+    [
+     "boing!",
+     1.29,
+     1.76
+    ],
+    [
+     "Now",
+     2.01,
+     2.21
+    ],
+    [
+     "I",
+     2.21,
+     2.3
+    ],
+    [
+     "know",
+     2.3,
+     2.5
+    ],
+    [
+     "why",
+     2.5,
+     2.71
+    ],
+    [
+     "a",
+     2.71,
+     2.76
+    ],
+    [
+     "ball",
+     2.76,
+     2.99
+    ],
+    [
+     "bounces.",
+     2.99,
+     3.69
+    ],
+    [
+     "Catch,",
+     4.13,
+     4.56
+    ],
+    [
+     "Gizmo!",
+     4.56,
+     5.14
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: now I know",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

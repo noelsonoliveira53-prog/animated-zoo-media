@@ -1,0 +1,1903 @@
+{
+ "id": "gc_ep25_short1",
+ "total": 89.06083333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.1,
+  "shots": 13,
+  "visual_changes": 69,
+  "mean_gap": 1.29,
+  "longest_gap": 4.35,
+  "longest_gap_at": 53.7,
+  "over_6s": [],
+  "places": [
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 89.1,
+  "first_words_at": 0.42,
+  "shot_mean": 6.85,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "232/232",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 18.4,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's work bench hook: why no bounce?"
+  ],
+  [
+   0.6,
+   "action",
+   "it lands flat: splat"
+  ],
+  [
+   0.6,
+   "action",
+   "the clay ball falls"
+  ],
+  [
+   1.68,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "Gizmo's work bench the clay ball"
+  ],
+  [
+   6.56,
+   "action",
+   "it pulses"
+  ],
+  [
+   6.56,
+   "word",
+   "CLAY"
+  ],
+  [
+   9.1,
+   "action",
+   "it lands flat: splat"
+  ],
+  [
+   9.1,
+   "action",
+   "the clay ball falls"
+  ],
+  [
+   12.59,
+   "word",
+   "FLAT!"
+  ],
+  [
+   13.75,
+   "new shot",
+   "Gizmo's work bench Pal: what does a bouncy ball have?"
+  ],
+  [
+   13.77,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   14.56,
+   "action",
+   "pal hops"
+  ],
+  [
+   16.64,
+   "action",
+   "pal points"
+  ],
+  [
+   16.64,
+   "word",
+   "WHAT?"
+  ],
+  [
+   19.06,
+   "new shot",
+   "Gizmo's work bench Gizmo: a rubber ball"
+  ],
+  [
+   19.58,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   19.58,
+   "word",
+   "RUBBER"
+  ],
+  [
+   21.22,
+   "action",
+   "gizmo points"
+  ],
+  [
+   25.54,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   26.56,
+   "new shot",
+   "Gizmo's work bench the rubber ball bounces"
+  ],
+  [
+   26.89,
+   "word",
+   "GRAVITY"
+  ],
+  [
+   27.85,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   29.08,
+   "word",
+   "BOING!"
+  ],
+  [
+   32.19,
+   "new shot",
+   "Gizmo's work bench Pal: what was different?"
+  ],
+  [
+   32.21,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   32.8,
+   "action",
+   "pal hops"
+  ],
+  [
+   36.16,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   36.16,
+   "word",
+   "WHY?"
+  ],
+  [
+   37.19,
+   "new shot",
+   "Gizmo's work bench Gizmo: nice and slow"
+  ],
+  [
+   38.11,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   41.41,
+   "action",
+   "gizmo points"
+  ],
+  [
+   42.84,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   42.84,
+   "word",
+   "SLOW!"
+  ],
+  [
+   43.75,
+   "new place",
+   "the picture board (blueprint) board: it squashes"
+  ],
+  [
+   46.87,
+   "action",
+   "gravity's arrow"
+  ],
+  [
+   47.41,
+   "action",
+   "the ball falls slowly"
+  ],
+  [
+   50.95,
+   "action",
+   "the ball squashes on the floor"
+  ],
+  [
+   50.95,
+   "word",
+   "SQUASH!"
+  ],
+  [
+   52.81,
+   "new shot",
+   "the picture board (blueprint) board: it springs back"
+  ],
+  [
+   53.72,
+   "action",
+   "the ball springs back round"
+  ],
+  [
+   58.07,
+   "action",
+   "the floor's push, arrows up"
+  ],
+  [
+   58.52,
+   "action",
+   "it pulses"
+  ],
+  [
+   59.12,
+   "action",
+   "the ball rises"
+  ],
+  [
+   59.12,
+   "word",
+   "PUSH!"
+  ],
+  [
+   61.88,
+   "new shot",
+   "the picture board (blueprint) board: clay stays squashed"
+  ],
+  [
+   62.22,
+   "action",
+   "it lands flat: splat"
+  ],
+  [
+   62.22,
+   "action",
+   "the clay ball falls"
+  ],
+  [
+   64.72,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   64.72,
+   "word",
+   "SPRING BACK"
+  ],
+  [
+   66.43,
+   "action",
+   "it pulses"
+  ],
+  [
+   66.43,
+   "word",
+   "NO BOUNCE"
+  ],
+  [
+   69.69,
+   "new place",
+   "Gizmo's work bench Gizmo: rubber is stretchy"
+  ],
+  [
+   70.38,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   70.38,
+   "word",
+   "STRETCHY!"
+  ],
+  [
+   73.39,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.57,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   77.5,
+   "new shot",
+   "Gizmo's work bench Pal: can I play with it?"
+  ],
+  [
+   77.52,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   79.02,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   79.02,
+   "word",
+   "SPRING!"
+  ],
+  [
+   81.31,
+   "action",
+   "pal hops"
+  ],
+  [
+   82.81,
+   "new shot",
+   "Gizmo's work bench Pal bounces the ball"
+  ],
+  [
+   82.83,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   83.01,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   84.48,
+   "action",
+   "pal hops"
+  ],
+  [
+   84.48,
+   "word",
+   "IT BOUNCES!"
+  ],
+  [
+   85.98,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   87.38,
+   "action",
+   "gizmo hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gbench",
+   "say": "Why doesn't my clay ball bounce? Watch!",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.6231666666666666,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.26
+    ],
+    [
+     "doesn't",
+     0.26,
+     0.52
+    ],
+    [
+     "my",
+     0.52,
+     0.68
+    ],
+    [
+     "clay",
+     0.68,
+     0.98
+    ],
+    [
+     "ball",
+     0.98,
+     1.26
+    ],
+    [
+     "bounce?",
+     1.26,
+     1.8
+    ],
+    [
+     "Watch!",
+     2.04,
+     2.62
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why no bounce?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pal rolled her ball from soft clay, nice and round. She lets it go. Down it falls, and splat! Now it's as flat as a pancake.",
+   "t0": 3.4375,
+   "t1": 13.75,
+   "v0": 3.5831666666666666,
+   "dur": 9.83125,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.34
+    ],
+    [
+     "rolled",
+     0.34,
+     0.66
+    ],
+    [
+     "her",
+     0.66,
+     0.76
+    ],
+    [
+     "ball",
+     0.76,
+     1.14
+    ],
+    [
+     "from",
+     1.14,
+     1.35
+    ],
+    [
+     "soft",
+     1.35,
+     1.81
+    ],
+    [
+     "clay,",
+     1.81,
+     2.29
+    ],
+    [
+     "nice",
+     2.29,
+     2.82
+    ],
+    [
+     "and",
+     2.82,
+     2.98
+    ],
+    [
+     "round.",
+     2.98,
+     3.58
+    ],
+    [
+     "She",
+     3.92,
+     4.07
+    ],
+    [
+     "lets",
+     4.07,
+     4.35
+    ],
+    [
+     "it",
+     4.35,
+     4.44
+    ],
+    [
+     "go.",
+     4.44,
+     5.0
+    ],
+    [
+     "Down",
+     5.52,
+     5.85
+    ],
+    [
+     "it",
+     5.85,
+     5.95
+    ],
+    [
+     "falls,",
+     5.95,
+     6.65
+    ],
+    [
+     "and",
+     6.65,
+     6.77
+    ],
+    [
+     "splat!",
+     6.77,
+     7.37
+    ],
+    [
+     "Now",
+     7.81,
+     8.19
+    ],
+    [
+     "it's",
+     8.19,
+     8.35
+    ],
+    [
+     "as",
+     8.35,
+     8.49
+    ],
+    [
+     "flat",
+     8.49,
+     8.85
+    ],
+    [
+     "as",
+     8.85,
+     8.97
+    ],
+    [
+     "a",
+     8.97,
+     9.01
+    ],
+    [
+     "pancake.",
+     9.01,
+     9.83
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the clay ball",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "A ball should bounce! What does a bouncy ball have, that my clay ball doesn't?",
+   "t0": 13.75,
+   "t1": 19.0625,
+   "v0": 13.954416666666667,
+   "dur": 4.634875,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "ball",
+     0.08,
+     0.38
+    ],
+    [
+     "should",
+     0.38,
+     0.61
+    ],
+    [
+     "bounce!",
+     0.61,
+     1.24
+    ],
+    [
+     "What",
+     1.73,
+     1.84
+    ],
+    [
+     "does",
+     1.84,
+     1.98
+    ],
+    [
+     "a",
+     1.98,
+     2.02
+    ],
+    [
+     "bouncy",
+     2.02,
+     2.46
+    ],
+    [
+     "ball",
+     2.46,
+     2.69
+    ],
+    [
+     "have,",
+     2.69,
+     3.15
+    ],
+    [
+     "that",
+     3.28,
+     3.43
+    ],
+    [
+     "my",
+     3.43,
+     3.58
+    ],
+    [
+     "clay",
+     3.58,
+     3.88
+    ],
+    [
+     "ball",
+     3.88,
+     4.13
+    ],
+    [
+     "doesn't?",
+     4.13,
+     4.63
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: what does a bouncy ball have?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Here's a rubber ball. I'll drop it right next to yours, from just as high, and we'll watch both of them.",
+   "t0": 19.0625,
+   "t1": 26.5625,
+   "v0": 19.12929166666667,
+   "dur": 7.211458333333334,
+   "words": [
+    [
+     "Here's",
+     0.01,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.45
+    ],
+    [
+     "rubber",
+     0.45,
+     0.87
+    ],
+    [
+     "ball.",
+     0.87,
+     1.35
+    ],
+    [
+     "I'll",
+     1.91,
+     2.09
+    ],
+    [
+     "drop",
+     2.09,
+     2.5
+    ],
+    [
+     "it",
+     2.5,
+     2.61
+    ],
+    [
+     "right",
+     2.61,
+     2.92
+    ],
+    [
+     "next",
+     2.92,
+     3.21
+    ],
+    [
+     "to",
+     3.21,
+     3.32
+    ],
+    [
+     "yours,",
+     3.32,
+     4.02
+    ],
+    [
+     "from",
+     4.02,
+     4.21
+    ],
+    [
+     "just",
+     4.21,
+     4.55
+    ],
+    [
+     "as",
+     4.55,
+     4.69
+    ],
+    [
+     "high,",
+     4.69,
+     5.28
+    ],
+    [
+     "and",
+     5.67,
+     5.83
+    ],
+    [
+     "we'll",
+     5.83,
+     5.98
+    ],
+    [
+     "watch",
+     5.98,
+     6.41
+    ],
+    [
+     "both",
+     6.41,
+     6.8
+    ],
+    [
+     "of",
+     6.8,
+     6.96
+    ],
+    [
+     "them.",
+     6.96,
+     7.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: a rubber ball",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Gravity pulls it down to the bench, and boing! Up it comes again, and again!",
+   "t0": 26.5625,
+   "t1": 32.1875,
+   "v0": 26.880750000000006,
+   "dur": 5.066,
+   "words": [
+    [
+     "Gravity",
+     0.01,
+     0.52
+    ],
+    [
+     "pulls",
+     0.52,
+     0.9
+    ],
+    [
+     "it",
+     0.9,
+     0.97
+    ],
+    [
+     "down",
+     0.97,
+     1.31
+    ],
+    [
+     "to",
+     1.31,
+     1.4
+    ],
+    [
+     "the",
+     1.4,
+     1.49
+    ],
+    [
+     "bench,",
+     1.49,
+     1.97
+    ],
+    [
+     "and",
+     1.97,
+     2.2
+    ],
+    [
+     "boing!",
+     2.2,
+     2.8
+    ],
+    [
+     "Up",
+     3.36,
+     3.48
+    ],
+    [
+     "it",
+     3.48,
+     3.57
+    ],
+    [
+     "comes",
+     3.57,
+     3.89
+    ],
+    [
+     "again,",
+     3.89,
+     4.38
+    ],
+    [
+     "and",
+     4.38,
+     4.51
+    ],
+    [
+     "again!",
+     4.51,
+     5.066
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the rubber ball bounces",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "It went up! But it hit the bench just like mine did. So what was different?",
+   "t0": 32.1875,
+   "t1": 37.1875,
+   "v0": 32.48675,
+   "dur": 4.210166666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.12
+    ],
+    [
+     "went",
+     0.12,
+     0.31
+    ],
+    [
+     "up!",
+     0.31,
+     0.61
+    ],
+    [
+     "But",
+     0.61,
+     0.79
+    ],
+    [
+     "it",
+     0.79,
+     0.89
+    ],
+    [
+     "hit",
+     0.89,
+     1.1
+    ],
+    [
+     "the",
+     1.1,
+     1.2
+    ],
+    [
+     "bench",
+     1.2,
+     1.59
+    ],
+    [
+     "just",
+     1.59,
+     1.8
+    ],
+    [
+     "like",
+     1.8,
+     1.99
+    ],
+    [
+     "mine",
+     1.99,
+     2.32
+    ],
+    [
+     "did.",
+     2.32,
+     2.71
+    ],
+    [
+     "So",
+     3.16,
+     3.33
+    ],
+    [
+     "what",
+     3.33,
+     3.49
+    ],
+    [
+     "was",
+     3.49,
+     3.67
+    ],
+    [
+     "different?",
+     3.67,
+     4.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: what was different?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "It happens too fast to see. So I'll play it back on my picture board, nice and slow.",
+   "t0": 37.1875,
+   "t1": 43.75,
+   "v0": 37.236916666666666,
+   "dur": 6.235458333333334,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.1
+    ],
+    [
+     "happens",
+     0.1,
+     0.64
+    ],
+    [
+     "too",
+     0.64,
+     0.87
+    ],
+    [
+     "fast",
+     0.87,
+     1.35
+    ],
+    [
+     "to",
+     1.35,
+     1.43
+    ],
+    [
+     "see.",
+     1.43,
+     1.94
+    ],
+    [
+     "So",
+     2.47,
+     2.64
+    ],
+    [
+     "I'll",
+     2.64,
+     2.8
+    ],
+    [
+     "play",
+     2.8,
+     3.09
+    ],
+    [
+     "it",
+     3.09,
+     3.19
+    ],
+    [
+     "back",
+     3.19,
+     3.5
+    ],
+    [
+     "on",
+     3.5,
+     3.57
+    ],
+    [
+     "my",
+     3.57,
+     3.74
+    ],
+    [
+     "picture",
+     3.74,
+     4.17
+    ],
+    [
+     "board,",
+     4.17,
+     4.86
+    ],
+    [
+     "nice",
+     4.86,
+     5.41
+    ],
+    [
+     "and",
+     5.41,
+     5.6
+    ],
+    [
+     "slow.",
+     5.6,
+     6.23
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: nice and slow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here it is, slowed way down. Gravity pulls the ball to the floor. When it hits, the ball squashes a little bit.",
+   "t0": 43.75,
+   "t1": 52.8125,
+   "v0": 44.012375,
+   "dur": 8.389916666666666,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.35
+    ],
+    [
+     "is,",
+     0.35,
+     0.82
+    ],
+    [
+     "slowed",
+     0.82,
+     1.47
+    ],
+    [
+     "way",
+     1.47,
+     1.74
+    ],
+    [
+     "down.",
+     1.74,
+     2.35
+    ],
+    [
+     "Gravity",
+     2.86,
+     3.4
+    ],
+    [
+     "pulls",
+     3.4,
+     3.84
+    ],
+    [
+     "the",
+     3.84,
+     3.93
+    ],
+    [
+     "ball",
+     3.93,
+     4.32
+    ],
+    [
+     "to",
+     4.32,
+     4.44
+    ],
+    [
+     "the",
+     4.44,
+     4.55
+    ],
+    [
+     "floor.",
+     4.55,
+     5.21
+    ],
+    [
+     "When",
+     5.67,
+     5.8
+    ],
+    [
+     "it",
+     5.8,
+     5.91
+    ],
+    [
+     "hits,",
+     5.91,
+     6.44
+    ],
+    [
+     "the",
+     6.44,
+     6.58
+    ],
+    [
+     "ball",
+     6.58,
+     6.94
+    ],
+    [
+     "squashes",
+     6.94,
+     7.68
+    ],
+    [
+     "a",
+     7.68,
+     7.73
+    ],
+    [
+     "little",
+     7.73,
+     8.0
+    ],
+    [
+     "bit.",
+     8.0,
+     8.39
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: it squashes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Then the rubber springs back to its round shape. It pushes on the floor, and the floor pushes it up! That push is the bounce.",
+   "t0": 52.8125,
+   "t1": 61.875,
+   "v0": 52.94229166666666,
+   "dur": 8.732791666666667,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.28
+    ],
+    [
+     "the",
+     0.28,
+     0.35
+    ],
+    [
+     "rubber",
+     0.35,
+     0.78
+    ],
+    [
+     "springs",
+     0.78,
+     1.25
+    ],
+    [
+     "back",
+     1.25,
+     1.57
+    ],
+    [
+     "to",
+     1.57,
+     1.77
+    ],
+    [
+     "its",
+     1.77,
+     1.92
+    ],
+    [
+     "round",
+     1.92,
+     2.4
+    ],
+    [
+     "shape.",
+     2.4,
+     2.98
+    ],
+    [
+     "It",
+     3.44,
+     3.58
+    ],
+    [
+     "pushes",
+     3.58,
+     4.08
+    ],
+    [
+     "on",
+     4.08,
+     4.25
+    ],
+    [
+     "the",
+     4.25,
+     4.31
+    ],
+    [
+     "floor,",
+     4.31,
+     4.96
+    ],
+    [
+     "and",
+     4.96,
+     5.07
+    ],
+    [
+     "the",
+     5.07,
+     5.13
+    ],
+    [
+     "floor",
+     5.13,
+     5.58
+    ],
+    [
+     "pushes",
+     5.58,
+     6.05
+    ],
+    [
+     "it",
+     6.05,
+     6.18
+    ],
+    [
+     "up!",
+     6.18,
+     6.5
+    ],
+    [
+     "That",
+     6.95,
+     7.25
+    ],
+    [
+     "push",
+     7.25,
+     7.69
+    ],
+    [
+     "is",
+     7.69,
+     7.92
+    ],
+    [
+     "the",
+     7.92,
+     8.01
+    ],
+    [
+     "bounce.",
+     8.01,
+     8.73
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: it springs back",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Clay squashes too. But clay doesn't spring back. It stays squashed, so there's no push, and no bounce.",
+   "t0": 61.875,
+   "t1": 69.6875,
+   "v0": 62.21508333333333,
+   "dur": 7.094291666666667,
+   "words": [
+    [
+     "Clay",
+     0.0,
+     0.23
+    ],
+    [
+     "squashes",
+     0.23,
+     0.92
+    ],
+    [
+     "too.",
+     0.92,
+     1.41
+    ],
+    [
+     "But",
+     1.75,
+     1.91
+    ],
+    [
+     "clay",
+     1.91,
+     2.17
+    ],
+    [
+     "doesn't",
+     2.17,
+     2.5
+    ],
+    [
+     "spring",
+     2.5,
+     2.88
+    ],
+    [
+     "back.",
+     2.88,
+     3.35
+    ],
+    [
+     "It",
+     3.73,
+     3.86
+    ],
+    [
+     "stays",
+     3.86,
+     4.21
+    ],
+    [
+     "squashed,",
+     4.21,
+     4.91
+    ],
+    [
+     "so",
+     4.91,
+     5.1
+    ],
+    [
+     "there's",
+     5.1,
+     5.32
+    ],
+    [
+     "no",
+     5.32,
+     5.52
+    ],
+    [
+     "push,",
+     5.52,
+     6.05
+    ],
+    [
+     "and",
+     6.05,
+     6.21
+    ],
+    [
+     "no",
+     6.21,
+     6.4
+    ],
+    [
+     "bounce.",
+     6.4,
+     7.09
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: clay stays squashed",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Rubber is stretchy, like a spring. Squash it, and it pops right back. That's what your clay ball is missing.",
+   "t0": 69.6875,
+   "t1": 77.5,
+   "v0": 69.84937500000001,
+   "dur": 7.264166666666667,
+   "words": [
+    [
+     "Rubber",
+     0.01,
+     0.43
+    ],
+    [
+     "is",
+     0.43,
+     0.53
+    ],
+    [
+     "stretchy,",
+     0.53,
+     1.16
+    ],
+    [
+     "like",
+     1.16,
+     1.37
+    ],
+    [
+     "a",
+     1.37,
+     1.42
+    ],
+    [
+     "spring.",
+     1.42,
+     2.1
+    ],
+    [
+     "Squash",
+     2.54,
+     3.16
+    ],
+    [
+     "it,",
+     3.16,
+     3.33
+    ],
+    [
+     "and",
+     3.33,
+     3.44
+    ],
+    [
+     "it",
+     3.44,
+     3.54
+    ],
+    [
+     "pops",
+     3.54,
+     3.97
+    ],
+    [
+     "right",
+     3.97,
+     4.24
+    ],
+    [
+     "back.",
+     4.24,
+     4.75
+    ],
+    [
+     "That's",
+     5.17,
+     5.4
+    ],
+    [
+     "what",
+     5.4,
+     5.59
+    ],
+    [
+     "your",
+     5.59,
+     5.73
+    ],
+    [
+     "clay",
+     5.73,
+     6.1
+    ],
+    [
+     "ball",
+     6.1,
+     6.6
+    ],
+    [
+     "is",
+     6.6,
+     6.72
+    ],
+    [
+     "missing.",
+     6.72,
+     7.26
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: rubber is stretchy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "So a bouncy ball has to spring back! Gizmo, can I play with your rubber ball?",
+   "t0": 77.5,
+   "t1": 82.8125,
+   "v0": 77.65354166666668,
+   "dur": 4.933541666666667,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.18
+    ],
+    [
+     "a",
+     0.18,
+     0.23
+    ],
+    [
+     "bouncy",
+     0.23,
+     0.74
+    ],
+    [
+     "ball",
+     0.74,
+     1.05
+    ],
+    [
+     "has",
+     1.05,
+     1.27
+    ],
+    [
+     "to",
+     1.27,
+     1.37
+    ],
+    [
+     "spring",
+     1.37,
+     1.76
+    ],
+    [
+     "back!",
+     1.76,
+     2.22
+    ],
+    [
+     "Gizmo,",
+     2.78,
+     3.3
+    ],
+    [
+     "can",
+     3.3,
+     3.54
+    ],
+    [
+     "I",
+     3.54,
+     3.66
+    ],
+    [
+     "play",
+     3.66,
+     3.94
+    ],
+    [
+     "with",
+     3.94,
+     4.1
+    ],
+    [
+     "your",
+     4.1,
+     4.22
+    ],
+    [
+     "rubber",
+     4.22,
+     4.52
+    ],
+    [
+     "ball?",
+     4.52,
+     4.93
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: can I play with it?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Boing, boing, boing! It bounces! Now my ball game can start. Ready, Gizmo?",
+   "t0": 82.8125,
+   "t1": 88.66083333333336,
+   "v0": 83.12708333333336,
+   "dur": 5.11375,
+   "words": [
+    [
+     "Boing,",
+     0.0,
+     0.43
+    ],
+    [
+     "boing,",
+     0.43,
+     0.81
+    ],
+    [
+     "boing!",
+     0.81,
+     1.27
+    ],
+    [
+     "It",
+     1.27,
+     1.35
+    ],
+    [
+     "bounces!",
+     1.35,
+     2.09
+    ],
+    [
+     "Now",
+     2.23,
+     2.43
+    ],
+    [
+     "my",
+     2.43,
+     2.61
+    ],
+    [
+     "ball",
+     2.61,
+     2.85
+    ],
+    [
+     "game",
+     2.85,
+     3.05
+    ],
+    [
+     "can",
+     3.05,
+     3.2
+    ],
+    [
+     "start.",
+     3.2,
+     3.75
+    ],
+    [
+     "Ready,",
+     4.25,
+     4.56
+    ],
+    [
+     "Gizmo?",
+     4.56,
+     5.11
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal bounces the ball",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

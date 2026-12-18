@@ -1,0 +1,1974 @@
+{
+ "id": "gc_ep25_short2",
+ "total": 92.17591666666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875
+ ],
+ "plan": {
+  "length": 92.2,
+  "shots": 13,
+  "visual_changes": 72,
+  "mean_gap": 1.28,
+  "longest_gap": 4.49,
+  "longest_gap_at": 4.9,
+  "over_6s": [],
+  "places": [
+   "glab",
+   "gtrack"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 92.2,
+  "first_words_at": 0.42,
+  "shot_mean": 7.09,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "242/242",
+  "sync": {
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 23.5,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's lab hook: why not on a rug?"
+  ],
+  [
+   0.5,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   1.96,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "Gizmo's lab the ball on the rug"
+  ],
+  [
+   4.94,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   9.43,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   9.43,
+   "word",
+   "HIGH!"
+  ],
+  [
+   12.28,
+   "action",
+   "it pulses"
+  ],
+  [
+   12.78,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   12.78,
+   "word",
+   "RUG"
+  ],
+  [
+   13.75,
+   "new shot",
+   "Gizmo's lab thud"
+  ],
+  [
+   13.8,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   13.85,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   13.86,
+   "word",
+   "THUD."
+  ],
+  [
+   17.63,
+   "action",
+   "it pulses"
+  ],
+  [
+   19.38,
+   "new shot",
+   "Gizmo's lab Pal: is it broken?"
+  ],
+  [
+   19.39,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   20.63,
+   "action",
+   "pal hops"
+  ],
+  [
+   22.8,
+   "action",
+   "pal points"
+  ],
+  [
+   22.8,
+   "word",
+   "BROKEN?"
+  ],
+  [
+   23.75,
+   "new shot",
+   "Gizmo's lab Gizmo: the rug soaks it up"
+  ],
+  [
+   24.65,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   25.62,
+   "action",
+   "gizmo points"
+  ],
+  [
+   29.59,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   29.59,
+   "word",
+   "SOAKS IT UP!"
+  ],
+  [
+   31.25,
+   "new place",
+   "the picture board (blueprint) board: hard and soft"
+  ],
+  [
+   31.59,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   31.59,
+   "word",
+   "HARD"
+  ],
+  [
+   35.91,
+   "action",
+   "the high bounce path"
+  ],
+  [
+   37.27,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   37.27,
+   "word",
+   "SOFT"
+  ],
+  [
+   41.3,
+   "action",
+   "the low bounce path"
+  ],
+  [
+   42.19,
+   "new place",
+   "Gizmo's lab Gizmo: see it at home"
+  ],
+  [
+   43.11,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   45.71,
+   "action",
+   "gizmo points"
+  ],
+  [
+   48.9,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   48.9,
+   "word",
+   "HIGHER?"
+  ],
+  [
+   50.0,
+   "new shot",
+   "Gizmo's lab Pal: the bike path!"
+  ],
+  [
+   50.02,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   50.93,
+   "action",
+   "pal hops"
+  ],
+  [
+   52.71,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   52.71,
+   "word",
+   "THE PATH!"
+  ],
+  [
+   55.31,
+   "new place",
+   "the bike path in the park each bounce lower"
+  ],
+  [
+   55.36,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   55.51,
+   "action",
+   "pal flies"
+  ],
+  [
+   57.61,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   59.82,
+   "word",
+   "BIG!"
+  ],
+  [
+   60.81,
+   "word",
+   "SMALLER"
+  ],
+  [
+   63.84,
+   "action",
+   "the ball rolls on"
+  ],
+  [
+   65.0,
+   "new shot",
+   "the bike path in the park Pal: where does the bounce go?"
+  ],
+  [
+   65.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   66.38,
+   "action",
+   "pal hops"
+  ],
+  [
+   67.91,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   67.91,
+   "word",
+   "WHERE?"
+  ],
+  [
+   68.75,
+   "new place",
+   "the picture board (blueprint) board: sound and warmth"
+  ],
+  [
+   68.95,
+   "action",
+   "the ball bounces along, each bounce lower"
+  ],
+  [
+   72.76,
+   "action",
+   "sound lines"
+  ],
+  [
+   72.76,
+   "word",
+   "SOUND"
+  ],
+  [
+   75.41,
+   "action",
+   "warm marks"
+  ],
+  [
+   75.41,
+   "word",
+   "WARMTH"
+  ],
+  [
+   77.94,
+   "action",
+   "it pulses"
+  ],
+  [
+   78.75,
+   "new place",
+   "the bike path in the park Gizmo: a new drop"
+  ],
+  [
+   82.58,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   85.26,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   85.52,
+   "action",
+   "gizmo points"
+  ],
+  [
+   85.52,
+   "word",
+   "A NEW DROP!"
+  ],
+  [
+   86.56,
+   "new shot",
+   "the bike path in the park Pal plays on the path"
+  ],
+  [
+   86.58,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   86.76,
+   "action",
+   "the ball falls, squashes, and bounces up"
+  ],
+  [
+   90.35,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   90.85,
+   "action",
+   "pal hops"
+  ],
+  [
+   90.85,
+   "word",
+   "THE BEST!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "glab",
+   "say": "Why won't my ball bounce on this rug? Look!",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.8027083333333334,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.22
+    ],
+    [
+     "won't",
+     0.22,
+     0.46
+    ],
+    [
+     "my",
+     0.46,
+     0.63
+    ],
+    [
+     "ball",
+     0.63,
+     0.92
+    ],
+    [
+     "bounce",
+     0.92,
+     1.3
+    ],
+    [
+     "on",
+     1.3,
+     1.37
+    ],
+    [
+     "this",
+     1.37,
+     1.54
+    ],
+    [
+     "rug?",
+     1.54,
+     1.95
+    ],
+    [
+     "Look!",
+     2.35,
+     2.8
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: why not on a rug?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "In the lab, Pal bounces the ball on the hard floor. Boing! Higher than her head! But then it lands on Gizmo's fluffy rug.",
+   "t0": 3.4375,
+   "t1": 13.75,
+   "v0": 3.7627083333333333,
+   "dur": 9.545041666666666,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.22
+    ],
+    [
+     "lab,",
+     0.22,
+     0.77
+    ],
+    [
+     "Pal",
+     0.77,
+     1.18
+    ],
+    [
+     "bounces",
+     1.18,
+     1.75
+    ],
+    [
+     "the",
+     1.75,
+     1.84
+    ],
+    [
+     "ball",
+     1.84,
+     2.28
+    ],
+    [
+     "on",
+     2.28,
+     2.41
+    ],
+    [
+     "the",
+     2.41,
+     2.47
+    ],
+    [
+     "hard",
+     2.47,
+     2.86
+    ],
+    [
+     "floor.",
+     2.86,
+     3.48
+    ],
+    [
+     "Boing!",
+     4.0,
+     4.59
+    ],
+    [
+     "Higher",
+     4.9,
+     5.35
+    ],
+    [
+     "than",
+     5.35,
+     5.52
+    ],
+    [
+     "her",
+     5.52,
+     5.67
+    ],
+    [
+     "head!",
+     5.67,
+     6.22
+    ],
+    [
+     "But",
+     6.65,
+     6.84
+    ],
+    [
+     "then",
+     6.84,
+     7.02
+    ],
+    [
+     "it",
+     7.02,
+     7.14
+    ],
+    [
+     "lands",
+     7.14,
+     7.72
+    ],
+    [
+     "on",
+     7.72,
+     7.88
+    ],
+    [
+     "Gizmo's",
+     7.88,
+     8.52
+    ],
+    [
+     "fluffy",
+     8.52,
+     9.02
+    ],
+    [
+     "rug.",
+     9.02,
+     9.54
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the ball on the rug",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Thud. The ball hardly bounces at all, and then it just sits there on the rug.",
+   "t0": 13.75,
+   "t1": 19.375,
+   "v0": 13.847749999999998,
+   "dur": 5.130625,
+   "words": [
+    [
+     "Thud.",
+     0.01,
+     0.51
+    ],
+    [
+     "The",
+     0.51,
+     0.76
+    ],
+    [
+     "ball",
+     0.76,
+     1.16
+    ],
+    [
+     "hardly",
+     1.16,
+     1.67
+    ],
+    [
+     "bounces",
+     1.67,
+     2.28
+    ],
+    [
+     "at",
+     2.28,
+     2.39
+    ],
+    [
+     "all,",
+     2.39,
+     2.87
+    ],
+    [
+     "and",
+     3.26,
+     3.39
+    ],
+    [
+     "then",
+     3.39,
+     3.5
+    ],
+    [
+     "it",
+     3.5,
+     3.58
+    ],
+    [
+     "just",
+     3.58,
+     3.78
+    ],
+    [
+     "sits",
+     3.78,
+     4.18
+    ],
+    [
+     "there",
+     4.18,
+     4.38
+    ],
+    [
+     "on",
+     4.38,
+     4.54
+    ],
+    [
+     "the",
+     4.54,
+     4.6
+    ],
+    [
+     "rug.",
+     4.6,
+     5.13
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "thud",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Thud? It bounced so high a moment ago! Is my ball broken?",
+   "t0": 19.375,
+   "t1": 23.75,
+   "v0": 19.518375000000002,
+   "dur": 3.8847916666666666,
+   "words": [
+    [
+     "Thud?",
+     0.01,
+     0.47
+    ],
+    [
+     "It",
+     0.47,
+     0.59
+    ],
+    [
+     "bounced",
+     0.59,
+     0.98
+    ],
+    [
+     "so",
+     0.98,
+     1.11
+    ],
+    [
+     "high",
+     1.11,
+     1.36
+    ],
+    [
+     "a",
+     1.36,
+     1.44
+    ],
+    [
+     "moment",
+     1.44,
+     1.78
+    ],
+    [
+     "ago!",
+     1.78,
+     2.18
+    ],
+    [
+     "Is",
+     2.67,
+     2.82
+    ],
+    [
+     "my",
+     2.82,
+     3.0
+    ],
+    [
+     "ball",
+     3.0,
+     3.28
+    ],
+    [
+     "broken?",
+     3.28,
+     3.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: is it broken?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Your ball is fine. It's the rug! The rug is soft, so it squashes too, and it soaks up the bounce.",
+   "t0": 23.75,
+   "t1": 31.25,
+   "v0": 23.943166666666674,
+   "dur": 6.906916666666667,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.16
+    ],
+    [
+     "ball",
+     0.16,
+     0.56
+    ],
+    [
+     "is",
+     0.56,
+     0.71
+    ],
+    [
+     "fine.",
+     0.71,
+     1.4
+    ],
+    [
+     "It's",
+     1.4,
+     1.59
+    ],
+    [
+     "the",
+     1.59,
+     1.68
+    ],
+    [
+     "rug!",
+     1.68,
+     2.28
+    ],
+    [
+     "The",
+     2.79,
+     2.86
+    ],
+    [
+     "rug",
+     2.86,
+     3.22
+    ],
+    [
+     "is",
+     3.22,
+     3.33
+    ],
+    [
+     "soft,",
+     3.33,
+     3.96
+    ],
+    [
+     "so",
+     3.96,
+     4.13
+    ],
+    [
+     "it",
+     4.13,
+     4.2
+    ],
+    [
+     "squashes",
+     4.2,
+     4.91
+    ],
+    [
+     "too,",
+     4.91,
+     5.43
+    ],
+    [
+     "and",
+     5.43,
+     5.54
+    ],
+    [
+     "it",
+     5.54,
+     5.65
+    ],
+    [
+     "soaks",
+     5.65,
+     6.04
+    ],
+    [
+     "up",
+     6.04,
+     6.17
+    ],
+    [
+     "the",
+     6.17,
+     6.26
+    ],
+    [
+     "bounce.",
+     6.26,
+     6.907
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: the rug soaks it up",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "On a hard floor, only the ball squashes, and it springs back up high. On a soft carpet, the carpet squashes too, and the bounce is low.",
+   "t0": 31.25,
+   "t1": 42.1875,
+   "v0": 31.390083333333344,
+   "dur": 10.456166666666666,
+   "words": [
+    [
+     "On",
+     0.02,
+     0.17
+    ],
+    [
+     "a",
+     0.17,
+     0.2
+    ],
+    [
+     "hard",
+     0.2,
+     0.64
+    ],
+    [
+     "floor,",
+     0.64,
+     1.33
+    ],
+    [
+     "only",
+     1.33,
+     1.67
+    ],
+    [
+     "the",
+     1.67,
+     1.76
+    ],
+    [
+     "ball",
+     1.76,
+     2.16
+    ],
+    [
+     "squashes,",
+     2.16,
+     3.04
+    ],
+    [
+     "and",
+     3.38,
+     3.51
+    ],
+    [
+     "it",
+     3.51,
+     3.59
+    ],
+    [
+     "springs",
+     3.59,
+     4.02
+    ],
+    [
+     "back",
+     4.02,
+     4.35
+    ],
+    [
+     "up",
+     4.35,
+     4.52
+    ],
+    [
+     "high.",
+     4.52,
+     5.09
+    ],
+    [
+     "On",
+     5.73,
+     5.84
+    ],
+    [
+     "a",
+     5.84,
+     5.88
+    ],
+    [
+     "soft",
+     5.88,
+     6.4
+    ],
+    [
+     "carpet,",
+     6.4,
+     6.95
+    ],
+    [
+     "the",
+     6.95,
+     7.08
+    ],
+    [
+     "carpet",
+     7.08,
+     7.57
+    ],
+    [
+     "squashes",
+     7.57,
+     8.29
+    ],
+    [
+     "too,",
+     8.29,
+     8.85
+    ],
+    [
+     "and",
+     9.06,
+     9.2
+    ],
+    [
+     "the",
+     9.2,
+     9.26
+    ],
+    [
+     "bounce",
+     9.26,
+     9.76
+    ],
+    [
+     "is",
+     9.76,
+     9.91
+    ],
+    [
+     "low.",
+     9.91,
+     10.456
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: hard and soft",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "You can see it at home, too. Drop a ball on the floor, then on a rug, and watch which bounce is higher.",
+   "t0": 42.1875,
+   "t1": 50.0,
+   "v0": 42.38625000000001,
+   "dur": 7.114458333333333,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.12
+    ],
+    [
+     "can",
+     0.12,
+     0.27
+    ],
+    [
+     "see",
+     0.27,
+     0.56
+    ],
+    [
+     "it",
+     0.56,
+     0.65
+    ],
+    [
+     "at",
+     0.65,
+     0.72
+    ],
+    [
+     "home,",
+     0.72,
+     1.15
+    ],
+    [
+     "too.",
+     1.15,
+     1.66
+    ],
+    [
+     "Drop",
+     2.27,
+     2.61
+    ],
+    [
+     "a",
+     2.61,
+     2.66
+    ],
+    [
+     "ball",
+     2.66,
+     3.12
+    ],
+    [
+     "on",
+     3.12,
+     3.26
+    ],
+    [
+     "the",
+     3.26,
+     3.32
+    ],
+    [
+     "floor,",
+     3.32,
+     3.99
+    ],
+    [
+     "then",
+     3.99,
+     4.21
+    ],
+    [
+     "on",
+     4.21,
+     4.39
+    ],
+    [
+     "a",
+     4.39,
+     4.42
+    ],
+    [
+     "rug,",
+     4.42,
+     5.1
+    ],
+    [
+     "and",
+     5.1,
+     5.31
+    ],
+    [
+     "watch",
+     5.31,
+     5.69
+    ],
+    [
+     "which",
+     5.69,
+     5.95
+    ],
+    [
+     "bounce",
+     5.95,
+     6.38
+    ],
+    [
+     "is",
+     6.38,
+     6.51
+    ],
+    [
+     "higher.",
+     6.51,
+     7.11
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: see it at home",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Then my game needs hard ground! The bike path outside is nice and hard!",
+   "t0": 50.0,
+   "t1": 55.3125,
+   "v0": 50.04070833333334,
+   "dur": 4.982333333333333,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.14
+    ],
+    [
+     "my",
+     0.14,
+     0.29
+    ],
+    [
+     "game",
+     0.29,
+     0.6
+    ],
+    [
+     "needs",
+     0.6,
+     0.89
+    ],
+    [
+     "hard",
+     0.89,
+     1.17
+    ],
+    [
+     "ground!",
+     1.17,
+     1.75
+    ],
+    [
+     "The",
+     2.29,
+     2.37
+    ],
+    [
+     "bike",
+     2.37,
+     2.67
+    ],
+    [
+     "path",
+     2.67,
+     3.04
+    ],
+    [
+     "outside",
+     3.04,
+     3.67
+    ],
+    [
+     "is",
+     3.67,
+     3.82
+    ],
+    [
+     "nice",
+     3.82,
+     4.3
+    ],
+    [
+     "and",
+     4.3,
+     4.45
+    ],
+    [
+     "hard!",
+     4.45,
+     4.98
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: the bike path!",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "Out on the path, Pal lets the ball go. Boing! A big bounce, then a smaller one, then smaller still, until it just rolls.",
+   "t0": 55.3125,
+   "t1": 65.0,
+   "v0": 55.56304166666667,
+   "dur": 8.976041666666667,
+   "words": [
+    [
+     "Out",
+     0.01,
+     0.19
+    ],
+    [
+     "on",
+     0.19,
+     0.3
+    ],
+    [
+     "the",
+     0.3,
+     0.38
+    ],
+    [
+     "path,",
+     0.38,
+     0.91
+    ],
+    [
+     "Pal",
+     0.91,
+     1.29
+    ],
+    [
+     "lets",
+     1.29,
+     1.58
+    ],
+    [
+     "the",
+     1.58,
+     1.67
+    ],
+    [
+     "ball",
+     1.67,
+     2.05
+    ],
+    [
+     "go.",
+     2.05,
+     2.56
+    ],
+    [
+     "Boing!",
+     3.14,
+     3.78
+    ],
+    [
+     "A",
+     4.19,
+     4.26
+    ],
+    [
+     "big",
+     4.26,
+     4.56
+    ],
+    [
+     "bounce,",
+     4.56,
+     5.07
+    ],
+    [
+     "then",
+     5.07,
+     5.22
+    ],
+    [
+     "a",
+     5.22,
+     5.25
+    ],
+    [
+     "smaller",
+     5.25,
+     5.84
+    ],
+    [
+     "one,",
+     5.84,
+     6.13
+    ],
+    [
+     "then",
+     6.13,
+     6.32
+    ],
+    [
+     "smaller",
+     6.32,
+     6.91
+    ],
+    [
+     "still,",
+     6.91,
+     7.6
+    ],
+    [
+     "until",
+     7.6,
+     7.91
+    ],
+    [
+     "it",
+     7.91,
+     7.99
+    ],
+    [
+     "just",
+     7.99,
+     8.28
+    ],
+    [
+     "rolls.",
+     8.28,
+     8.976
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "each bounce lower",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "Why does every bounce get lower? Where does the bounce go?",
+   "t0": 65.0,
+   "t1": 68.75,
+   "v0": 65.07908333333334,
+   "dur": 3.270583333333333,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.23
+    ],
+    [
+     "does",
+     0.23,
+     0.45
+    ],
+    [
+     "every",
+     0.45,
+     0.76
+    ],
+    [
+     "bounce",
+     0.76,
+     1.14
+    ],
+    [
+     "get",
+     1.14,
+     1.3
+    ],
+    [
+     "lower?",
+     1.3,
+     1.75
+    ],
+    [
+     "Where",
+     2.12,
+     2.22
+    ],
+    [
+     "does",
+     2.22,
+     2.36
+    ],
+    [
+     "the",
+     2.36,
+     2.45
+    ],
+    [
+     "bounce",
+     2.45,
+     2.83
+    ],
+    [
+     "go?",
+     2.83,
+     3.27
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: where does the bounce go?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Each time the ball hits, a bit of the bounce turns into the sound you hear, and a bit turns into warmth. So the next bounce is lower.",
+   "t0": 68.75,
+   "t1": 78.75,
+   "v0": 68.88966666666668,
+   "dur": 9.644916666666667,
+   "words": [
+    [
+     "Each",
+     0.01,
+     0.26
+    ],
+    [
+     "time",
+     0.26,
+     0.67
+    ],
+    [
+     "the",
+     0.67,
+     0.76
+    ],
+    [
+     "ball",
+     0.76,
+     1.19
+    ],
+    [
+     "hits,",
+     1.19,
+     1.7
+    ],
+    [
+     "a",
+     2.08,
+     2.15
+    ],
+    [
+     "bit",
+     2.15,
+     2.36
+    ],
+    [
+     "of",
+     2.36,
+     2.47
+    ],
+    [
+     "the",
+     2.47,
+     2.55
+    ],
+    [
+     "bounce",
+     2.55,
+     3.09
+    ],
+    [
+     "turns",
+     3.09,
+     3.58
+    ],
+    [
+     "into",
+     3.58,
+     3.76
+    ],
+    [
+     "the",
+     3.76,
+     3.87
+    ],
+    [
+     "sound",
+     3.87,
+     4.4
+    ],
+    [
+     "you",
+     4.4,
+     4.58
+    ],
+    [
+     "hear,",
+     4.58,
+     5.04
+    ],
+    [
+     "and",
+     5.37,
+     5.5
+    ],
+    [
+     "a",
+     5.5,
+     5.53
+    ],
+    [
+     "bit",
+     5.53,
+     5.77
+    ],
+    [
+     "turns",
+     5.77,
+     6.3
+    ],
+    [
+     "into",
+     6.3,
+     6.52
+    ],
+    [
+     "warmth.",
+     6.52,
+     7.25
+    ],
+    [
+     "So",
+     7.78,
+     7.95
+    ],
+    [
+     "the",
+     7.95,
+     8.05
+    ],
+    [
+     "next",
+     8.05,
+     8.38
+    ],
+    [
+     "bounce",
+     8.38,
+     8.84
+    ],
+    [
+     "is",
+     8.84,
+     9.05
+    ],
+    [
+     "lower.",
+     9.05,
+     9.64
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: sound and warmth",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "Bounce by bounce, it gets smaller, until the ball stops. To keep playing, give it a new drop!",
+   "t0": 78.75,
+   "t1": 86.5625,
+   "v0": 79.07458333333336,
+   "dur": 7.044083333333333,
+   "words": [
+    [
+     "Bounce",
+     0.0,
+     0.44
+    ],
+    [
+     "by",
+     0.44,
+     0.65
+    ],
+    [
+     "bounce,",
+     0.65,
+     1.27
+    ],
+    [
+     "it",
+     1.39,
+     1.53
+    ],
+    [
+     "gets",
+     1.53,
+     1.8
+    ],
+    [
+     "smaller,",
+     1.8,
+     2.45
+    ],
+    [
+     "until",
+     2.67,
+     3.02
+    ],
+    [
+     "the",
+     3.02,
+     3.1
+    ],
+    [
+     "ball",
+     3.1,
+     3.51
+    ],
+    [
+     "stops.",
+     3.51,
+     4.28
+    ],
+    [
+     "To",
+     4.77,
+     4.85
+    ],
+    [
+     "keep",
+     4.85,
+     5.16
+    ],
+    [
+     "playing,",
+     5.16,
+     5.76
+    ],
+    [
+     "give",
+     5.76,
+     5.98
+    ],
+    [
+     "it",
+     5.98,
+     6.11
+    ],
+    [
+     "a",
+     6.11,
+     6.19
+    ],
+    [
+     "new",
+     6.19,
+     6.45
+    ],
+    [
+     "drop!",
+     6.45,
+     7.04
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: a new drop",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "A new drop, a new bounce! Hard path, rubber ball. This game is the best!",
+   "t0": 86.5625,
+   "t1": 91.7759166666667,
+   "v0": 86.6586666666667,
+   "dur": 4.69725,
+   "words": [
+    [
+     "A",
+     0.04,
+     0.1
+    ],
+    [
+     "new",
+     0.1,
+     0.28
+    ],
+    [
+     "drop,",
+     0.28,
+     0.75
+    ],
+    [
+     "a",
+     0.75,
+     0.79
+    ],
+    [
+     "new",
+     0.79,
+     0.97
+    ],
+    [
+     "bounce!",
+     0.97,
+     1.52
+    ],
+    [
+     "Hard",
+     2.04,
+     2.3
+    ],
+    [
+     "path,",
+     2.3,
+     2.76
+    ],
+    [
+     "rubber",
+     2.76,
+     3.06
+    ],
+    [
+     "ball.",
+     3.06,
+     3.42
+    ],
+    [
+     "This",
+     3.42,
+     3.69
+    ],
+    [
+     "game",
+     3.69,
+     3.94
+    ],
+    [
+     "is",
+     3.94,
+     4.1
+    ],
+    [
+     "the",
+     4.1,
+     4.19
+    ],
+    [
+     "best!",
+     4.19,
+     4.697
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal plays on the path",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

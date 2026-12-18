@@ -8010,12 +8010,47 @@
   "date": "2026-12-22",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Wears a Mask in the Night Forest?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 18 2026 about 9:10 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfYaoE9CeDsoBcUYa): Night forest week, Hazel the hedgehog and a raccoon. FLOW adventure (one story, one random quiz at the end)."
+  "note": "Claimed Dec 18 2026 about 9:10 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfZ59JSJCn2seKH6EoJ; the claim commit named another session's link by mistake): Night forest week, Hazel the hedgehog and a raccoon. FLOW adventure (one story, one random quiz at the end). Finished Dec 18 2026 about 10:50 AM ET by that build (run note docs/cartoon/runs/za_ep64.md): facts read at the source today (PBS Nature, BioKIDS, Animal Diversity Web, Missouri MDC, SUNY ESF, Iowa DNR, MSU Extension, Forest Preserve District of Will County), plan check (FLOW gate) exit 0, listen.py --episode before rendering (no click, no clash inside the tune), stills of every shot (r1-r3, end and middle), 4K render, check4k, pace_check (longest 7.5 s), MARK and BOOKENDS yes, corner sheet, 84 frames of the render and 32 of the AV1 file looked at (both quiz reveals), listen.py on the file, AV1 encode, thumbnail at full size and 168x94, review.py PASS. Nobody has heard the voices or the tune; the owner has not seen the new raccoon drawing.",
+  "description": "Who wears a mask in the night forest? In the night somebody opens the pinecone basket by Hazel's log and leaves little prints that look like tiny hands, and Hazel the hedgehog wants to know who. The prints are not hers and not Milo's, a stripy tail keeps slipping round the trees, and at the pond the prints stop! Then Hazel has a quiet, clever idea. A gentle night forest story for ages 2-6 about noticing and waiting, with a little tune and a quiz at the end.\nKids see that a raccoon has a black mask of fur across its eyes and a bushy tail with dark rings, that raccoons come out at night, that their front paws work like little hands with five long fingers and a very good sense of touch, that a raccoon dips its paws in the water to feel for food and holds an acorn in both hands, that raccoon prints look like little hands, and that in the day a raccoon rests in its den, often in a hollow tree.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nPBS Nature (Raccoon Facts); BioKIDS, University of Michigan (Raccoon); Animal Diversity Web (Procyon lotor); Missouri Department of Conservation (Raccoon); SUNY ESF (Raccoon); Iowa DNR (Iowa Wildlife Tracks); Mississippi State University Extension (Raccoon and Opossum Tracks); Forest Preserve District of Will County (Five fast facts about raccoons).\n\n#TheAnimatedZoo #Raccoon #NightAnimals #ForestAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "raccoon for kids",
+   "raccoon cartoon",
+   "raccoon facts for kids",
+   "raccoon mask",
+   "animal tracks for kids",
+   "night animals for kids",
+   "nocturnal animals for kids",
+   "hedgehog for kids",
+   "hedgehog cartoon",
+   "forest animals for kids",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep64.jpg",
+  "thumb_text": "PEEKABOO!",
+  "seconds": 352.2,
+  "hashtags_topic": [
+   "#Raccoon",
+   "#NightAnimals",
+   "#ForestAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Raccoon",
+   "#NightAnimals",
+   "#ForestAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

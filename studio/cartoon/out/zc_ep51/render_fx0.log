@@ -1,0 +1,54 @@
+{
+ "length": 91.8,
+ "shots": 14,
+ "visual_changes": 72,
+ "mean_gap": 1.28,
+ "longest_gap": 5.55,
+ "longest_gap_at": 16.8,
+ "over_6s": [],
+ "places": [
+  "opensea_eve",
+  "rainbowreef_eve"
+ ],
+ "picture_boards": [
+  "paper_sea",
+  "paper_blue"
+ ],
+ "questions": 1,
+ "longest_without_question": 91.8,
+ "first_words_at": 0.42,
+ "shot_mean": 6.56,
+ "main_intro": {
+  "at": [],
+  "seconds": 0
+ },
+ "fails": [],
+ "words_placed": "248/248",
+ "sync": {
+  "pauses_checked": 20,
+  "onset_err_mean_ms": 25.0,
+  "onset_err_max_ms": 60.0,
+  "suspect_words": [],
+  "cuts": 13,
+  "cuts_on_the_half_beat": 13,
+  "songs_entering_on_a_beat": "0/0",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (121ms)
+[Browser:WARN] GSAP target #s8c1,#s8c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s11c1,#s11c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] GSAP proxy flush complete (260ms)
+[initSession:screenshot] pollHfReady complete (268ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (272ms)
+[initSession:screenshot] applyVideoMetadataHints complete (272ms)
+[initSession:screenshot] media + fonts + tailwind ready (277ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (294ms)
+4K 2160x3840 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep51/zc_ep51_short1.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep51/zc_ep51_short1.mp4 91.8 s
+EXIT 0

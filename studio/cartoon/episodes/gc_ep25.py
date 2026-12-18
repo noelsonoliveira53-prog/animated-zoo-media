@@ -215,7 +215,7 @@ TB = (920, 960, .62); TRACKW = (1100, 640, 1800); PTRACK = (1100, 640, 1900)
 TX = [0, 420, 760, 1020, 1200, 1300]                    # landings of the ball on the path (prop units, from its start)
 # the park: the big play ball, the pump
 BIG = (1200, 985, .9); PUMPAT = (1530, 985, .62)
-PARKW = (1060, 640, 1700); PPARK = (1110, 640, 1900)
+PARKW = (1060, 640, 1700); PPARK = (1060, 640, 1900)
 # the board
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 b_bounce = lambda: prop("bb", lambda p: A.bd_bounce(p, 420), 960, 760, .72, p=(960, 700, .6))
@@ -344,7 +344,7 @@ SHOTS = [
       cam2=GC("gtrack", 840), pcam=GP("gtrack"), pcam2=W(GP("gtrack"), .95), hide=["pal"], fx=[HOP("w:stops."), *IDEA("w:new"), *POINT("w:drop!")],
       words=[("w:drop!", "A NEW DROP!", .82, .26, .7, "sun", (.5, .32), .7)]),
     S("gtrack", TRACKW, "A new drop, a new bounce! Hard path, rubber ball. This game is the best!", who="pal", part=2, tag="Pal plays on the path",
-      cam2=W(TRACKW, .96), pcam=TWO("gtrack", hmin=1900), pcam2=W(TWO("gtrack", hmin=1900), .97), props=[rub(300, (1000, 960, .62), "tb")],
+      cam2=W(TRACKW, .96), pcam=(700, 640, 2000), pcam2=W((700, 640, 2000), .97), props=[rub(300, (1000, 960, .62), "tb")],
       fx=[FACE(0.02, "pal", "happy"), *BOUNCE(0.2, "#{p}tb", 300, (250, 200, 150, 100), sq=.76), HOP("w:best!", "pal", 2), WAVE("w:game", "gizmo", 2)],
       words=[("w:best!", "THE BEST!", .62, .26, .9, "sun", (.5, .32), .9)]),
     # ---------------------------------------------------------------- PART 3: plop
@@ -353,7 +353,7 @@ SHOTS = [
       move={"gizmo": (200, 700), "pal": (470, 720)}, fx=[FLY(0.05, "gizmo", 520, 960, 1.6), FLY(0.2, "pal", 840, 965, 1.6), FACE("w:Look,", "pal", "happy"), *POINTL("w:ball!"), PULSE("w:perfect", "#{p}yb", 1, 1.03)],
       words=[("w:ball!", "PLAY BALL!", .78, .26, .8, "sun", (.5, .32), .8)]),
     S("gpark", PARKW, "On the hard path, Pal lets the big ball fall. Plop! It hardly bounces at all.", part=3, trans="iris", tag="plop",
-      cam2=W(PARKW, .95), pcam=PPARK, pcam2=W(PPARK, .96), props=[prop("pb", lambda p: A.ball(p, "big", 110, 300, soft=1), *BIG, False, p=BIG)],
+      cam2=W(PARKW, .95), pcam=PPARK, pcam2=W(PPARK, .96), props=[prop("pb", lambda p: A.ball(p, "big", 110, 300, soft=1), *BIG, False, p=BIG)], hide=["gizmo"],
       fx=[*BOUNCE("w:fall.", "#{p}pb", 300, (40,), sq=.55), FACE("w:Plop!", "pal", "sad")],
       words=[("w:Plop!", "PLOP!", .74, .3, 1.0, "sun", (.6, .32), .9)]),
     S("gpark", PC("gpark", 700), "But the path is hard, and the ball is rubber! Why won't this one bounce?", who="pal", part=3, tag="Pal: why won't it bounce?",
@@ -379,14 +379,14 @@ SHOTS = [
       pcam=PBOARD, props=[b_full(400)], cam2=W(BOARD, .92), fx=[*BOUNCE("w:lots", "#{p}bf-l", 400, (330, 220, 130), slow=1.2, sq=.8), ON("w:higher.", "#{p}bf-al", "the high bounce path"), *BOUNCE("w:little", "#{p}bf-r", 400, (80,), slow=1.2, sq=.55), ON("w:low.", "#{p}bf-ar", "the low bounce path")],
       words=[("w:lots", "FULL", .3, .3, .8, "pill", (.28, .36), .8), ("w:little", "SOFT", .72, .3, .8, "pill", (.72, .36), .8)]),
     S("gpark", PARKW, "So Gizmo brings the ball pump. Push, push, push, push! The ball grows round and firm.", part=3, tag="the pump",
-      cam2=W(PARKW, .96), pcam=(1350, 640, 1900), pcam2=W((1350, 640, 1900), .97), props=[prop("pb", lambda p: A.ball(p, "big", 110, 0, soft=1), *BIG, False, p=BIG), prop("pm", A.pump, *PUMPAT, False, p=PUMPAT)],
+      cam2=W(PARKW, .96), pcam=(1380, 640, 1900), pcam2=W((1380, 640, 1900), .97), props=[prop("pb", lambda p: A.ball(p, "big", 110, 0, soft=1), *BIG, False, p=BIG), prop("pm", A.pump, *PUMPAT, False, p=PUMPAT)],
       hide=["pal"], move={"gizmo": (1700, 960)}, fx=[PUMPS("w:Push,:1", "#{p}pm", 4), OFF("w:grows", "#{p}pb-soft", "the soft ball"), ON("w:grows", "#{p}pb-full", "the ball grows round"), HOP("w:firm.", "gizmo")],
       words=[("w:Push,:1", "PUSH!", .3, .3, .9, "sun", (.3, .32), .9), ("w:firm.", "ROUND!", .66, .22, .9, "sun", (.6, .4), .9)]),
     S("gpark", PC("gpark", 700), "It feels hard now, like a drum! Can I drop it?", who="pal", part=3, tag="Pal: hard like a drum",
       cam2=PC("gpark", 650), pcam=PP("gpark"), pcam2=W(PP("gpark"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), HOP("w:drum!", "pal"), *POINTL("w:drop")],
       words=[("w:drum!", "HARD!", .82, .26, 1.0, "sun", (.5, .32), .9)]),
     S("gpark", PARKW, "Pal lets it fall again. Boing! Up it comes, nearly as high as Gizmo's screen!", part=3, tag="the full ball bounces",
-      cam2=W(PARKW, .95), pcam=(1300, 640, 1900), pcam2=W((1300, 640, 1900), .96), props=[prop("pb", lambda p: A.ball(p, "big", 110, 300), *BIG, False, p=BIG)], move={"gizmo": (1650, 960), "pal": (960, 965)},
+      cam2=W(PARKW, .95), pcam=(1335, 640, 1900), pcam2=W((1335, 640, 1900), .96), props=[prop("pb", lambda p: A.ball(p, "big", 110, 300), *BIG, False, p=BIG)], move={"gizmo": (1650, 960), "pal": (960, 965)},
       fx=[*BOUNCE("w:fall", "#{p}pb", 300, (270, 200, 130), sq=.78), FACE("w:Boing!", "pal", "happy"), HOP("w:high", "gizmo")],
       words=[("w:Boing!", "BOING!", .3, .3, 1.0, "sun", (.3, .32), .9)]),
     S("gpark", GC("gpark", 900), "More air inside means more push, and a much bigger bounce!", part=3, tag="Gizmo: more air, more push",
@@ -453,22 +453,22 @@ SHORTS = [
                        words=[("w:rug?", "?", .5, .26, 1.4, "sun", (.5, .32), 1.4)])]},
     {"id": "gc_ep25_short3", "title": "Why Does a Soft Ball Bounce Low? Gizmo Explains", "band": ("WHY SO", "LOW?"), "thumb_text": "PUMP IT!", "part": 3,
      "extra_first": [S("gpark", PARKW, "Why does this big ball hardly bounce? Watch!", who="pal", part=3, q=True, tag="hook: why so low?", cam2=W(PARKW, .93),
-                       pcam=PPARK, pcam2=W(PPARK, .93), props=[prop("pb", lambda p: A.ball(p, "big", 110, 300, soft=1), *BIG, False, p=BIG)], fx=[*BOUNCE(0.5, "#{p}pb", 300, (40,), sq=.55)],
+                       pcam=PPARK, pcam2=W(PPARK, .93), props=[prop("pb", lambda p: A.ball(p, "big", 110, 300, soft=1), *BIG, False, p=BIG)], hide=["gizmo"], fx=[*BOUNCE(0.5, "#{p}pb", 300, (40,), sq=.55)],
                        words=[("w:bounce?", "?", .74, .26, 1.4, "sun", (.6, .32), 1.4)])]},
 ]
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "gc_ep25": {"place": "gtrack", "cam": (1200, 600, 1300), "actors": [],
+    "gc_ep25": {"place": "gtrack", "cam": (1200, 690, 1300), "actors": [],
                 "props": [(lambda p: A.ball(p, "rubber", 100, 0), 1300, 960, 1.6)],
                 "words": [("BOING!", 900, 230, 190, "sun")]},
-    "gc_ep25_short1": {"place": "gbench", "cam": (1250, 560, 1100), "actors": [],
+    "gc_ep25_short1": {"place": "gbench", "cam": (1250, 720, 900), "actors": [],
                        "props": [(lambda p: A.ball(p, "clay", 100, 0, flat=1), 1250, 760, 1.3)],
                        "words": [("SPLAT!", 540, 1640, 180, "sun")]},
     "gc_ep25_short2": {"place": "glab", "cam": (1500, 760, 1100), "actors": [],
                        "props": [(A.rug, 1500, 980, 1.1), (lambda p: A.ball(p, "rubber", 100, 0), 1500, 985, 1.1)],
                        "words": [("THUD!", 540, 1640, 190, "sun")]},
-    "gc_ep25_short3": {"place": "gpark", "cam": (1300, 700, 1100), "actors": [],
+    "gc_ep25_short3": {"place": "gpark", "cam": (1330, 760, 1300), "actors": [],
                        "props": [(lambda p: A.ball(p, "big", 110, 0, soft=1), 1200, 990, 1.3), (A.pump, 1560, 990, .9)],
                        "words": [("PUMP IT!", 540, 1640, 170, "sun")]},
 }

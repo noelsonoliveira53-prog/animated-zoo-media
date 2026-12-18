@@ -722,3 +722,13 @@
 | 2026-12-18 | cartoon/zc_ep52_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-18 | cartoon/zc_ep52_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-18 | cartoon/zc_ep52_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-18 | cartoon/za_ep62.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-18 | cartoon/za_ep63.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-18 | cartoon/zc_ep51.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-18 | cartoon/zc_ep51_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-18 | cartoon/zc_ep51_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-18 | cartoon/zc_ep51_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-18 | cartoon/zc_ep52.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-18 | cartoon/zc_ep52_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-18 | cartoon/zc_ep52_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-18 | cartoon/zc_ep52_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

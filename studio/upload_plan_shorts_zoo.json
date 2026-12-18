@@ -6819,12 +6819,12 @@
   "date": "2027-01-10",
   "time": "7:30 AM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_short_90",
   "from": "zc_ep51",
   "res": "2160x3840",
   "watermark": "top",
-  "note": "Claimed and built Dec 17 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfYaoE9CeDsoBcUYa): Ocean week, how sea turtles sleep, a FLOW lesson (one story without stops, one random quiz at the end): one evening, night and morning with Tula the green sea turtle and Milo: sea turtles cannot breathe under the water (reptiles, they breathe air), so she swims up for one big breath before bed; a resting sea turtle can hold its breath for hours; the open water is too wobbly, the kelp forest too busy, a hole too small; green sea turtles often go back to rest in the same spot each night; she tucks under her rock's ledge (some sea turtles sleep wedged under rocks, others rest at the top); her heart beats slowly and saves air; in the night she swims up for a breath and comes back; a big morning breath. Facts read at the source that day (Smithsonian Ocean, Olive Ridley Project x2, SWOT, Scuba Diving / Shiffman, SeaWorld; quotes in the episode docstring). New places ledgenight / ledgemorn and props (art_zc_ep51.py), not seen by the owner yet. Run note docs/cartoon/runs/zc_ep51.md. NOT uploaded: the daily run schedules it.",
+  "note": "Claimed and built Dec 17 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfYaoE9CeDsoBcUYa): Ocean week, how sea turtles sleep, a FLOW lesson (one story without stops, one random quiz at the end): one evening, night and morning with Tula the green sea turtle and Milo: sea turtles cannot breathe under the water (reptiles, they breathe air), so she swims up for one big breath before bed; a resting sea turtle can hold its breath for hours; the open water is too wobbly, the kelp forest too busy, a hole too small; green sea turtles often go back to rest in the same spot each night; she tucks under her rock's ledge (some sea turtles sleep wedged under rocks, others rest at the top); her heart beats slowly and saves air; in the night she swims up for a breath and comes back; a big morning breath. Facts read at the source that day (Smithsonian Ocean, Olive Ridley Project x2, SWOT, Scuba Diving / Shiffman, SeaWorld; quotes in the episode docstring). New places ledgenight / ledgemorn and props (art_zc_ep51.py), not seen by the owner yet. Run note docs/cartoon/runs/zc_ep51.md. NOT uploaded: the daily run schedules it. | Uploaded by the Dec 18 2026 daily run: scheduled 2027-01-10 7:30 AM ET, video id bmcSRJCahtg, custom thumbnail set (data: image), made for kids, Studio confirmation read.",
   "description": "How can a sea turtle sleep under a rock, way down under the water? Tula tucks in under her ledge. Some sea turtles sleep wedged under rocks, others rest at the top of the sea, and while they sleep their heart beats very slowly, which saves air.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSmithsonian Ocean (Sea Turtles); Olive Ridley Project (Can sea turtles breathe underwater?; How long can sea turtles hold their breath?); The State of the World's Sea Turtles (How long can sea turtles hold their breath?); Scuba Diving, Ask a Marine Biologist (How do sea turtles breathe?); SeaWorld (All about sea turtles: behavior).\n\n#TheAnimatedZoo #SeaTurtle #OceanAnimals #AnimalFacts #KidsLearning #Shorts",
   "tags": [
    "how do sea turtles sleep",
@@ -6853,7 +6853,9 @@
    "#AnimalFacts",
    "#KidsLearning",
    "#Shorts"
-  ]
+  ],
+  "video_id": "bmcSRJCahtg",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep52_short1.mp4",

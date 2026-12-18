@@ -24,19 +24,32 @@ def _clip(p):
 
 
 def furry_paw(p):
-    """The bottom of a fennec's foot, about 360 wide: a round soft foot covered in fur tufts, four small pink pads peeking out. Centre at 0 0."""
+    """The bottom of a fennec's foot, about 440 wide and 470 tall, centre at 0 0: a paw shape (four toe pads and the big pad) in a shaggy
+    outline of fur, the pink pads only peeking out between the fur tufts."""
+    import math
     c = A12.FOX
-    tufts = "".join(f'<path d="M{x} {y} q{dx} {-18} {2 * dx} 0" stroke="{c["shade"]}" stroke-width="7" fill="none" stroke-linecap="round"/>'
-                    for x, y, dx in ((-120, -40, 16), (-80, 10, 14), (-130, 60, 15), (60, -50, 15), (100, 20, 14), (70, 80, 16), (-30, 100, 14),
-                                     (-20, -110, 13), (20, 40, 13), (-60, -70, 12), (120, -100, 12), (-150, -100, 12)))
-    pads = ('<ellipse cx="0" cy="30" rx="58" ry="40" fill="#e8a0a8" opacity=".8"/>'
-            + "".join(f'<ellipse cx="{x}" cy="{y}" rx="24" ry="20" fill="#e8a0a8" opacity=".8"/>' for x, y in ((-80, -60), (-28, -96), (28, -96), (80, -60))))
-    fur = "".join(f'<path d="M{x} {y} l{dx} {dy}" stroke="{c["fur"]}" stroke-width="10" stroke-linecap="round"/>'
-                  for x, y, dx, dy in ((-40, 0, 26, -12), (40, 0, -26, -12), (-90, -40, 20, -6), (90, -40, -20, -6), (0, 60, 0, -26), (-50, -100, 24, 4),
-                                       (50, -100, -24, 4), (-110, 20, 26, -4), (110, 20, -26, -4)))
-    return (f'<g id="{p}"><ellipse cx="0" cy="0" rx="190" ry="170" fill="{c["line"]}"/>'
-            f'<ellipse cx="0" cy="0" rx="180" ry="160" fill="{c["fill"]}"/>{pads}{fur}{tufts}'
-            f'<path d="M-150 -60 C-120 -140 120 -140 150 -60" stroke="{c["light"]}" stroke-width="14" fill="none" stroke-linecap="round" opacity=".7"/></g>')
+    def shag(cx, cy, rx, ry, n, bump, col, ln):
+        pts = []
+        for k in range(n):
+            a0 = 2 * math.pi * k / n; a1 = 2 * math.pi * (k + .5) / n
+            x0, y0 = cx + rx * math.cos(a0), cy + ry * math.sin(a0)
+            x1, y1 = cx + (rx + bump) * math.cos(a1), cy + (ry + bump) * math.sin(a1)
+            pts.append(f"{x0:.0f} {y0:.0f} Q{x1:.0f} {y1:.0f}")
+        d = "M" + " ".join(pts[:1]) + " " + " ".join(f"{q.split(' Q')[1]} {q.split(' Q')[0]}" if False else "" for q in pts)
+        d = "M" + f"{cx + rx:.0f} {cy:.0f}"
+        for k in range(n):
+            a1 = 2 * math.pi * (k + .5) / n; a2 = 2 * math.pi * (k + 1) / n
+            d += f" Q{cx + (rx + bump) * math.cos(a1):.0f} {cy + (ry + bump) * math.sin(a1):.0f} {cx + rx * math.cos(a2):.0f} {cy + ry * math.sin(a2):.0f}"
+        return f'<path d="{d}Z" fill="{col}" stroke="{ln}" stroke-width="9" stroke-linejoin="round"/>'
+    out = shag(0, 70, 150, 130, 18, 30, c["fill"], c["line"])                 # the big pad's fur
+    out += "".join(shag(x, y, 62, 66, 10, 20, c["fill"], c["line"]) for x, y in ((-150, -110), (-55, -175), (55, -175), (150, -110)))   # the toes' fur
+    pads = ('<path d="M-80 90 C-90 20 -40 0 0 30 C40 0 90 20 80 90 C70 140 -70 140 -80 90Z" fill="#e8a0a8"/>'
+            + "".join(f'<ellipse cx="{x}" cy="{y}" rx="30" ry="34" fill="#e8a0a8"/>' for x, y in ((-150, -110), (-55, -175), (55, -175), (150, -110))))
+    fur = "".join(f'<path d="M{x} {y} q{dx} {dy} {2 * dx} {2 * dy}" stroke="{c["fur"]}" stroke-width="12" fill="none" stroke-linecap="round"/>'
+                  for x, y, dx, dy in ((-70, 40, 18, 14), (70, 40, -18, 14), (-40, 110, 14, -16), (40, 110, -14, -16), (0, 20, 0, 22), (-70, 120, 22, 4), (70, 120, -22, 4),
+                                       (-170, -90, 14, -18), (-130, -130, 10, 18), (-75, -160, 16, -6), (-35, -195, 8, 18), (35, -195, -8, 18), (75, -160, -16, -6),
+                                       (130, -130, -10, 18), (170, -90, -14, -18)))
+    return f'<g id="{p}">{out}{pads}{fur}</g>'
 
 
 def feetboard(p):
@@ -45,8 +58,8 @@ def feetboard(p):
             f'<path d="M{-W / 2} 230 C-200 210 200 260 {W / 2} 220" stroke="#dda552" stroke-width="16" fill="none"/>')
     heat = (f'<g id="{p}-heat">' + "".join(f'<path d="M{x} 110 q20 -26 0 -52 q-20 -26 0 -52" stroke="#ff7a2a" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/>'
                                            for x in (-560, -470, -380, 380, 470, 560)) + '</g>')
-    fox = f'<g id="{p}-fox" transform="translate(-380 250) scale(.42)">{A12.fennec(p + "fx")}</g>'
-    paw = f'<g id="{p}-paw" transform="translate(180 -60) rotate(-8)">{furry_paw(p + "pw")}</g>'
+    fox = f'<g id="{p}-fox" transform="translate(-430 330) scale(.5)">{A12.fennec(p + "fx")}</g>'
+    paw = f'<g id="{p}-paw" transform="translate(170 -10) rotate(-6) scale(1.12)">{furry_paw(p + "pw")}</g>'
     sun = f'<g transform="translate(-520 -270)">{_sun(56)}</g>'
     return f'<g id="{p}">{_clip(p)}<g clip-path="url(#{p}cl)">{sky}{sun}{sand}{heat}{fox}{paw}</g>{_frame()}</g>'
 

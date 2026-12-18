@@ -166,7 +166,7 @@ def horn_thumb(p):
 def horntops(p, left=True):
     """only what shows ABOVE a dune's crest: the two horns (and the ear tips), cut flat at y 0; anchored at the horns' foot on the crest.
     -in is the oryx behind the crest: tween its y up to +420 and the horns sink away behind the dune. About 330 tall at scale 1."""
-    inner = f'<g transform="translate(-246 548)">{_headneck(p + "h", OX)}</g>'
+    inner = f'<g transform="translate(-246 586)">{_headneck(p + "h", OX)}</g>'
     if left: inner = _mirror(inner)
     return (f'<g id="{p}"><defs><clipPath id="{p}cl"><rect x="-700" y="-1200" width="1400" height="1200"/></clipPath></defs>'
             f'<g clip-path="url(#{p}cl)"><g id="{p}-in">{inner}</g></g></g>')
@@ -175,10 +175,11 @@ def horntops(p, left=True):
 def horntops_r(p): return horntops(p, left=False)
 
 
-def hill(p, col="#d08a60", light="#eeb080", dark="#b87048"):
-    """a dune standing on the ground BEHIND which the oryx walks: crest at (0, 0), 1800 wide, its flat foot on y 340. Drawn AFTER the oryx."""
-    d = "M-900 340 C-600 330 -380 0 0 0 C380 0 600 330 900 340Z"
-    return (f'<g id="{p}"><path d="{d}" fill="{col}"/><path d="M-520 200 C-380 60 -200 0 0 0 C200 0 380 60 520 200" stroke="{light}" stroke-width="14" fill="none" stroke-linecap="round" opacity=".8"/>'
+def hill(p, col="#d68f64", light="#eeb080", dark="#b87048", foot="#c97f55"):      # foot = art_za_ep27.bg_dusk's ground colour: the dune's foot melts into the sand
+    """a dune standing on the ground BEHIND which the oryx walks: crest at (0, 0), 1800 wide, its foot from y 340 down to y 430 (in front of the oryx's feet). Drawn AFTER the oryx."""
+    d = "M-900 340 C-600 330 -380 0 0 0 C380 0 600 330 900 340 L900 430 L-900 430Z"
+    grad = f'<defs><linearGradient id="{p}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{col}"/><stop offset=".72" stop-color="{foot}"/><stop offset="1" stop-color="{foot}"/></linearGradient></defs>'
+    return (f'<g id="{p}">{grad}<path d="{d}" fill="url(#{p}g)"/><path d="M-520 200 C-380 60 -200 0 0 0 C200 0 380 60 520 200" stroke="{light}" stroke-width="14" fill="none" stroke-linecap="round" opacity=".8"/>'
             + "".join(f'<path d="M{x} {y} q60 -14 120 0" stroke="{dark}" stroke-width="7" fill="none" stroke-linecap="round" opacity=".5"/>' for x, y in ((-420, 250), (-120, 150), (200, 220), (420, 290)))
             + '</g>')
 

@@ -131,7 +131,10 @@ def figs(p):
     return f'<g id="{p}">{base}{fr}</g>'
 
 
-def oneleaf(p):
+def oneleaf(p, col="#3f9e5c"):
     """one big green leaf on a little stalk, hanging down from a branch (the stalk's top is the anchor)"""
     return (f'<g id="{p}"><path d="M0 0 C6 20 -4 40 2 60" stroke="#2f7a44" stroke-width="9" fill="none" stroke-linecap="round"/>'
-            + _leaf(2, 58, 1.0, 80, "#3f9e5c") + f'<path d="M2 58 L10 210" stroke="#2f7a44" stroke-width="5" opacity=".6"/></g>')
+            + _leaf(2, 58, 1.0, 80, col) + f'<path d="M2 58 L10 210" stroke="#2f7a44" stroke-width="5" opacity=".6"/></g>')
+
+
+def brightleaf(p): return oneleaf(p, "#9be15d")

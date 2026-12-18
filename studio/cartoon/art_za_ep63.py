@@ -112,10 +112,10 @@ def cutaway(p):
 
 
 def thumb_hole(p):
-    hip = f'<g transform="translate(160 330) scale(1.15)">{_hippo(p + "h")}</g>'
-    water = (f'<rect x="-1200" y="-110" width="2400" height="900" fill="{WATER}"/>'
-             + "".join(f'<path d="M{x} {y} q40 -14 80 0 q40 14 80 0" stroke="{WATER_L}" stroke-width="10" fill="none" stroke-linecap="round"/>' for x, y in ((-700, 60), (300, 120), (-200, 220), (600, -20))))
-    bub = (f'<g transform="translate(-420 -70) scale(2.0)">{bubbles(p + "x", 6)}</g>')
+    hip = f'<g transform="translate(200 520) scale(1.6)">{_hippo(p + "h")}</g>'
+    water = (f'<rect x="-1200" y="70" width="2600" height="900" fill="{WATER}"/>'
+             + "".join(f'<path d="M{x} {y} q40 -14 80 0 q40 14 80 0" stroke="{WATER_L}" stroke-width="10" fill="none" stroke-linecap="round"/>' for x, y in ((-500, 200), (300, 260), (-100, 360), (560, 150))))
+    bub = (f'<g transform="translate(-660 76) scale(1.25)">{bubbles(p + "x", 6)}</g>')
     return f'<g id="{p}">{hip}{water}{bub}</g>'
 
 

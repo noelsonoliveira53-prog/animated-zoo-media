@@ -217,8 +217,8 @@ SHOTS = [
       words=[("w:middle", "IN THE MIDDLE!", .74, .26, .55, "sun"), ("w:meet", "WHO IS IT?", .74, .42, .55, "pill")]),
     S("bubblehole", MB("bubblehole", 820, stage=BANK_T), "I'm Milo the bluebird, and Tumble the baby elephant is my friend. It's a hot, hot day, and somebody is making bubbles!", beat="hook", tag="hook: Milo",
       cam2=(MB("bubblehole", 820, stage=BANK_T)[0], MB("bubblehole", 820, stage=BANK_T)[1], 700), actors=BANK_T, hide=["tumble"],
-      fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Milo", "milo"), ("hop", "w:friend.", "milo"), ("flap", "w:hot,", "milo", 4), ("hop", "w:bubbles!", "milo")],
-      words=[("w:Milo", "MILO!", .3, .3, .8, "sun"), ("w:hot,", "A HOT DAY", .3, .46, .5, "pill")]),
+      fx=[("face", 0.02, "milo", "happy"), ("hop", "w:Milo", "milo"), ("fly", "w:elephant", "milo", 800, 450, 1.0), ("flap", "w:hot,", "milo", 4), ("fly", "w:somebody", "milo", 800, 540, 1.0), ("hop", "w:bubbles!", "milo")],
+      words=[("w:Milo", "MILO!", .3, .3, .8, "sun"), ("w:elephant", "TUMBLE!", .8, .3, .6, "pill"), ("w:hot,", "A HOT DAY", .22, .46, .5, "pill"), ("w:bubbles!", "BUBBLES!", .8, .46, .6, "sun")]),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # the main intro, right after the hook, entering on a cut
     # ------------------------------------------------------------ GOAL, then OBSTACLE 1: wrong guesses: not Tumble's own tiny bubbles, not the rain
     S("bubblehole", WIDE, "So Tumble walks right to the edge of the water, dips the tip of his trunk in, and blows. Blub, blub!", trans="iris", beat="goal", tag="Tumble blows bubbles with his trunk",
@@ -306,11 +306,16 @@ SHOTS = [
       cam2=(HX - 60, WL - 120, 880), actors=PERCH, hide=["tumble", "milo"], props=[HIPPO("up"), WF()],
       fx=[HBOB(0.1, 7), HBLINK("w:day"), *RING("w:water."), EARS("w:cool.", 2)],
       words=[("w:hot", "HOT DAY", .56, .2, .5, "sun"), ("w:cool.", "KEEP COOL!", .82, .2, .5, "pill")]),
-    S("bubblehole", (HX - 200, WL - 60, 760), "Look at the top of her head. Her eyes, her ears, and her nose are all up on top. So she can see, hear and breathe, while her body stays under the water!", beat="fact", tag="fact: eyes, ears and nose on top",
+    S("bubblehole", (HX - 200, WL - 60, 760), "Look at the top of her head. Her eyes, her ears, and her nose are all up on top.", beat="fact", tag="fact: eyes, ears and nose on top",
       cam2=(HX - 200, WL - 60, 700), actors=PERCH, hide=["tumble", "milo"], props=[HIPPO("nose"), WF()],
       fx=[HBOB(0.1, 9), ("to", "w:eyes,", "#{p}hp-lids", {"opacity": 0, "duration": .1}, ""), HBLINK("w:eyes,"), EARS("w:ears,", 3),
-          ("to", "w:nose", "#{p}hp-nos", {"scale": 1.4, "transformOrigin": "50% 50%", "duration": .25, "yoyo": True, "repeat": 3}, "the hippo's nose pulses"), EARS("w:hear", 2)],
+          ("to", "w:nose", "#{p}hp-nos", {"scale": 1.4, "transformOrigin": "50% 50%", "duration": .25, "yoyo": True, "repeat": 3}, "the hippo's nose pulses"), EARS("w:top.", 2)],
       words=[("w:eyes,", "EYES", .36, .22, .5, "sun"), ("w:ears,", "EARS", .58, .22, .5, "sun"), ("w:nose", "NOSE", .16, .46, .5, "sun"), ("w:top.", "ON TOP!", .84, .24, .5, "pill")]),
+    S("bubblehole", (HX - 40, WL - 140, 1200), "So she can see, hear and breathe, while her big body stays under the water!", beat="fact", tag="fact: see, hear and breathe",
+      cam2=(HX - 60, WL - 120, 1060), actors=PERCH, hide=["tumble", "milo"], props=[HIPPO("nose"), WF()],
+      fx=[HBOB(0.1, 6), HBLINK("w:see,"), EARS("w:hear", 2), ("to", "w:breathe,", "#{p}hp-nos", {"scale": 1.4, "transformOrigin": "50% 50%", "duration": .25, "yoyo": True, "repeat": 3}, "the hippo's nose pulses"),
+          ("to", "w:body", "#{p}wf-ring", {"opacity": 1, "duration": .3}, "ripples ring round the hippo")],
+      words=[("w:see,", "SEE, HEAR, BREATHE!", .5, .2, .5, "sun"), ("w:under", "UNDER THE WATER", .5, .72, .45, "pill")]),
     S("bubblehole", (HX - 100, WL - 40, 900), "Now she sinks down. Under the water, her nose and ears close up tight, to keep the water out.", beat="fact", tag="fact: nose and ears close",
       cam2=(HX - 100, WL - 30, 800), actors=PERCH, hide=["tumble", "milo"], props=[HIPPO("nose"), BUB(HX - 220, WL + 4, .7), WF()],
       fx=[NOSE("w:sinks", True), ("to", "w:sinks", "#{p}hp-el,#{p}hp-er", {"scaleY": .5, "transformOrigin": "50% 100%", "duration": .3}, "the hippo's ears fold shut"), SINK("w:down.", 1.6), *BUBBLE("w:Under", "bb", 5, 2), *RING("w:tight,")],
@@ -394,9 +399,9 @@ SHOTS += QUIZ + [
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # the main intro again as the last shots, entering on a cut
 ]
 
-# thumbnail (thumb.py): one object: big bubbles on the water with a hippo's ears and eyes just above, Tumble peeking; 2 words, none of the title's words
+# thumbnail (thumb.py): one object: big bubbles on the water by a hippo's head just above it (ears, eyes, nose); 2 words, none of the title's words
 THUMBS = {
-    "za_ep63": {"place": "bubblehole", "cam": (1200, 760, 1300), "actors": [("tumble", 640, 925, .5, False)],
+    "za_ep63": {"place": "bubblehole", "cam": (1200, 760, 1300), "actors": [],
                 "props": [(A.thumb_hole, 1300, 880, .9)],
                 "words": [("BLUB, BLUB!", 980, 190, 150, "sun", -4)]},
 }

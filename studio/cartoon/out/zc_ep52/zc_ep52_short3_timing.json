@@ -1,0 +1,1870 @@
+{
+ "id": "zc_ep52_short3",
+ "total": 91.72008333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.7,
+  "shots": 13,
+  "visual_changes": 82,
+  "mean_gap": 1.12,
+  "longest_gap": 5.12,
+  "longest_gap_at": 5.4,
+  "over_6s": [],
+  "places": [
+   "jungleriver",
+   "figtree",
+   "canopy_eve",
+   "canopy_night"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.7,
+  "first_words_at": 0.42,
+  "shot_mean": 7.06,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "211/211",
+  "sync": {
+   "pauses_checked": 23,
+   "onset_err_mean_ms": 27.4,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the jungle river hook: can a sloth swim?"
+  ],
+  [
+   0.1,
+   "action",
+   "Sunny paddles"
+  ],
+  [
+   0.1,
+   "action",
+   "Sunny swims"
+  ],
+  [
+   3.91,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the jungle river Sunny goes into the river"
+  ],
+  [
+   5.37,
+   "action",
+   "Sunny lowers herself into the water"
+  ],
+  [
+   10.49,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   10.49,
+   "action",
+   "splash!"
+  ],
+  [
+   10.49,
+   "picture",
+   "sp"
+  ],
+  [
+   10.49,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the jungle river Sunny swims"
+  ],
+  [
+   11.58,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   11.58,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   11.66,
+   "action",
+   "Sunny paddles"
+  ],
+  [
+   11.66,
+   "action",
+   "Sunny swims"
+  ],
+  [
+   12.86,
+   "action",
+   "mango hops"
+  ],
+  [
+   12.86,
+   "word",
+   "SWIMMING!"
+  ],
+  [
+   16.33,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   18.12,
+   "new shot",
+   "the jungle river Milo: you're a great swimmer!"
+  ],
+  [
+   18.14,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   18.19,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   18.23,
+   "action",
+   "Sunny paddles"
+  ],
+  [
+   18.23,
+   "action",
+   "Sunny swims"
+  ],
+  [
+   22.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   22.69,
+   "word",
+   "GREAT SWIMMER!"
+  ],
+  [
+   23.75,
+   "new shot",
+   "the jungle river Mango swings across on the vines"
+  ],
+  [
+   23.77,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   23.85,
+   "action",
+   "Mango swings"
+  ],
+  [
+   23.85,
+   "action",
+   "Mango swings along"
+  ],
+  [
+   23.85,
+   "action",
+   "Sunny paddles"
+  ],
+  [
+   24.05,
+   "action",
+   "milo flies"
+  ],
+  [
+   28.51,
+   "word",
+   "WHEEE!"
+  ],
+  [
+   32.19,
+   "new place",
+   "the picture board (blue) fact: strong swimmers"
+  ],
+  [
+   32.39,
+   "action",
+   "Sunny paddles"
+  ],
+  [
+   32.39,
+   "action",
+   "Sunny swims"
+  ],
+  [
+   33.15,
+   "word",
+   "STRONG SWIMMERS!"
+  ],
+  [
+   36.24,
+   "word",
+   "TREE..."
+  ],
+  [
+   39.1,
+   "word",
+   "...ACROSS!"
+  ],
+  [
+   40.0,
+   "new place",
+   "the jungle river Sunny reaches the other side"
+  ],
+  [
+   40.02,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   40.1,
+   "action",
+   "Sunny paddles"
+  ],
+  [
+   40.1,
+   "action",
+   "Sunny swims"
+  ],
+  [
+   43.01,
+   "word",
+   "THE OTHER SIDE!"
+  ],
+  [
+   46.55,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   46.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   46.55,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   47.5,
+   "new place",
+   "the fruit tree the party in the fig tree"
+  ],
+  [
+   47.52,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   47.52,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   49.34,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   49.34,
+   "word",
+   "PARTY TIME!"
+  ],
+  [
+   49.85,
+   "action",
+   "mango hops"
+  ],
+  [
+   51.64,
+   "action",
+   "Mango swishes her tail"
+  ],
+  [
+   53.98,
+   "action",
+   "Sunny moves one arm, very slowly"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the fruit tree Mango: you made it!"
+  ],
+  [
+   55.96,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   56.36,
+   "word",
+   "YOU MADE IT!"
+  ],
+  [
+   56.7,
+   "action",
+   "mango hops"
+  ],
+  [
+   57.94,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   58.87,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   59.69,
+   "new shot",
+   "the fruit tree Sunny: thank you for waiting"
+  ],
+  [
+   59.71,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   61.46,
+   "action",
+   "Sunny nods, slowly"
+  ],
+  [
+   64.28,
+   "action",
+   "Sunny moves one arm, very slowly"
+  ],
+  [
+   64.28,
+   "word",
+   "PATIENT FRIEND"
+  ],
+  [
+   65.94,
+   "new place",
+   "the treetops at sunset sunset: one last leaf (callback)"
+  ],
+  [
+   65.96,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   66.37,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   70.05,
+   "action",
+   "Sunny moves one arm, very slowly"
+  ],
+  [
+   70.98,
+   "word",
+   "ONE LAST LEAF"
+  ],
+  [
+   74.48,
+   "action",
+   "Sunny nods, slowly"
+  ],
+  [
+   75.31,
+   "new shot",
+   "the treetops at sunset Sunny: slow is just right"
+  ],
+  [
+   75.33,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   76.7,
+   "action",
+   "Sunny nods, slowly"
+  ],
+  [
+   76.7,
+   "word",
+   "JUST RIGHT!"
+  ],
+  [
+   79.23,
+   "action",
+   "sunny looks sleepy"
+  ],
+  [
+   81.06,
+   "action",
+   "Sunny closes her eyes"
+  ],
+  [
+   82.19,
+   "new place",
+   "the treetops at night Sunny asleep under the moon"
+  ],
+  [
+   82.21,
+   "action",
+   "mango looks sleepy"
+  ],
+  [
+   82.39,
+   "action",
+   "the z's float"
+  ],
+  [
+   84.42,
+   "word",
+   "SHH..."
+  ],
+  [
+   87.55,
+   "action",
+   "Mango breathes softly"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "jungleriver",
+   "say": "Can a slow, sleepy sloth swim all the way across a river?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 4.006666666666667,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.15
+    ],
+    [
+     "a",
+     0.15,
+     0.19
+    ],
+    [
+     "slow,",
+     0.19,
+     0.82
+    ],
+    [
+     "sleepy",
+     1.03,
+     1.51
+    ],
+    [
+     "sloth",
+     1.51,
+     2.07
+    ],
+    [
+     "swim",
+     2.07,
+     2.47
+    ],
+    [
+     "all",
+     2.47,
+     2.72
+    ],
+    [
+     "the",
+     2.72,
+     2.8
+    ],
+    [
+     "way",
+     2.8,
+     3.04
+    ],
+    [
+     "across",
+     3.04,
+     3.46
+    ],
+    [
+     "a",
+     3.46,
+     3.49
+    ],
+    [
+     "river?",
+     3.49,
+     4.007
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: can a sloth swim?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "jungleriver",
+   "say": "Sunny lowers herself, slowly, from the low branch, right down into the river. Splash!",
+   "t0": 4.6875,
+   "t1": 11.5625,
+   "v0": 4.966666666666667,
+   "dur": 6.200833333333334,
+   "words": [
+    [
+     "Sunny",
+     0.01,
+     0.4
+    ],
+    [
+     "lowers",
+     0.4,
+     0.79
+    ],
+    [
+     "herself,",
+     0.79,
+     1.29
+    ],
+    [
+     "slowly,",
+     1.29,
+     2.06
+    ],
+    [
+     "from",
+     2.06,
+     2.26
+    ],
+    [
+     "the",
+     2.26,
+     2.33
+    ],
+    [
+     "low",
+     2.33,
+     2.63
+    ],
+    [
+     "branch,",
+     2.63,
+     3.19
+    ],
+    [
+     "right",
+     3.43,
+     3.75
+    ],
+    [
+     "down",
+     3.75,
+     4.04
+    ],
+    [
+     "into",
+     4.04,
+     4.21
+    ],
+    [
+     "the",
+     4.21,
+     4.3
+    ],
+    [
+     "river.",
+     4.3,
+     4.8
+    ],
+    [
+     "Splash!",
+     5.52,
+     6.2
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sunny goes into the river",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "jungleriver",
+   "say": "And look! Sunny is swimming! Her long arms pull through the water, one stroke, then the next.",
+   "t0": 11.5625,
+   "t1": 18.125,
+   "v0": 11.7075,
+   "dur": 5.940291666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.16
+    ],
+    [
+     "look!",
+     0.16,
+     0.63
+    ],
+    [
+     "Sunny",
+     0.63,
+     1.05
+    ],
+    [
+     "is",
+     1.05,
+     1.15
+    ],
+    [
+     "swimming!",
+     1.15,
+     1.79
+    ],
+    [
+     "Her",
+     2.24,
+     2.34
+    ],
+    [
+     "long",
+     2.34,
+     2.77
+    ],
+    [
+     "arms",
+     2.77,
+     3.24
+    ],
+    [
+     "pull",
+     3.24,
+     3.48
+    ],
+    [
+     "through",
+     3.48,
+     3.68
+    ],
+    [
+     "the",
+     3.68,
+     3.77
+    ],
+    [
+     "water,",
+     3.77,
+     4.41
+    ],
+    [
+     "one",
+     4.41,
+     4.62
+    ],
+    [
+     "stroke,",
+     4.62,
+     5.13
+    ],
+    [
+     "then",
+     5.13,
+     5.29
+    ],
+    [
+     "the",
+     5.29,
+     5.36
+    ],
+    [
+     "next.",
+     5.36,
+     5.94
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sunny swims",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "jungleriver",
+   "say": "Wow, Sunny! You're so slow up in the trees, but in the water, you're a great swimmer!",
+   "t0": 18.125,
+   "t1": 23.75,
+   "v0": 18.18779166666667,
+   "dur": 5.097583333333334,
+   "words": [
+    [
+     "Wow,",
+     0.0,
+     0.33
+    ],
+    [
+     "Sunny!",
+     0.33,
+     0.91
+    ],
+    [
+     "You're",
+     1.17,
+     1.27
+    ],
+    [
+     "so",
+     1.27,
+     1.49
+    ],
+    [
+     "slow",
+     1.49,
+     1.9
+    ],
+    [
+     "up",
+     1.9,
+     2.04
+    ],
+    [
+     "in",
+     2.04,
+     2.13
+    ],
+    [
+     "the",
+     2.13,
+     2.2
+    ],
+    [
+     "trees,",
+     2.2,
+     2.85
+    ],
+    [
+     "but",
+     3.03,
+     3.17
+    ],
+    [
+     "in",
+     3.17,
+     3.26
+    ],
+    [
+     "the",
+     3.26,
+     3.33
+    ],
+    [
+     "water,",
+     3.33,
+     3.95
+    ],
+    [
+     "you're",
+     3.95,
+     4.1
+    ],
+    [
+     "a",
+     4.1,
+     4.13
+    ],
+    [
+     "great",
+     4.13,
+     4.5
+    ],
+    [
+     "swimmer!",
+     4.5,
+     5.098
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: you're a great swimmer!",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "jungleriver",
+   "say": "High above the water, Mango swings across on the long, hanging vines, and Milo flies along beside her.",
+   "t0": 23.75,
+   "t1": 32.1875,
+   "v0": 23.825375000000005,
+   "dur": 8.038166666666667,
+   "words": [
+    [
+     "High",
+     0.01,
+     0.38
+    ],
+    [
+     "above",
+     0.38,
+     0.64
+    ],
+    [
+     "the",
+     0.64,
+     0.73
+    ],
+    [
+     "water,",
+     0.73,
+     1.29
+    ],
+    [
+     "Mango",
+     1.68,
+     2.11
+    ],
+    [
+     "swings",
+     2.11,
+     2.58
+    ],
+    [
+     "across",
+     2.58,
+     3.14
+    ],
+    [
+     "on",
+     3.14,
+     3.29
+    ],
+    [
+     "the",
+     3.29,
+     3.35
+    ],
+    [
+     "long,",
+     3.35,
+     3.98
+    ],
+    [
+     "hanging",
+     4.23,
+     4.68
+    ],
+    [
+     "vines,",
+     4.68,
+     5.34
+    ],
+    [
+     "and",
+     5.75,
+     5.91
+    ],
+    [
+     "Milo",
+     5.91,
+     6.38
+    ],
+    [
+     "flies",
+     6.38,
+     6.93
+    ],
+    [
+     "along",
+     6.93,
+     7.33
+    ],
+    [
+     "beside",
+     7.33,
+     7.81
+    ],
+    [
+     "her.",
+     7.81,
+     8.038
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango swings across on the vines",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Sloths are strong swimmers. A sloth can go from a tree into a river, and swim all the way across.",
+   "t0": 32.1875,
+   "t1": 40.0,
+   "v0": 32.40354166666667,
+   "dur": 7.358,
+   "words": [
+    [
+     "Sloths",
+     0.01,
+     0.61
+    ],
+    [
+     "are",
+     0.61,
+     0.75
+    ],
+    [
+     "strong",
+     0.75,
+     1.27
+    ],
+    [
+     "swimmers.",
+     1.27,
+     1.97
+    ],
+    [
+     "A",
+     2.58,
+     2.63
+    ],
+    [
+     "sloth",
+     2.63,
+     3.23
+    ],
+    [
+     "can",
+     3.23,
+     3.43
+    ],
+    [
+     "go",
+     3.43,
+     3.62
+    ],
+    [
+     "from",
+     3.62,
+     3.8
+    ],
+    [
+     "a",
+     3.8,
+     3.84
+    ],
+    [
+     "tree",
+     3.84,
+     4.21
+    ],
+    [
+     "into",
+     4.21,
+     4.5
+    ],
+    [
+     "a",
+     4.5,
+     4.55
+    ],
+    [
+     "river,",
+     4.55,
+     5.06
+    ],
+    [
+     "and",
+     5.06,
+     5.53
+    ],
+    [
+     "swim",
+     5.53,
+     6.06
+    ],
+    [
+     "all",
+     6.06,
+     6.39
+    ],
+    [
+     "the",
+     6.39,
+     6.46
+    ],
+    [
+     "way",
+     6.46,
+     6.7
+    ],
+    [
+     "across.",
+     6.7,
+     7.358
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: strong swimmers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "jungleriver",
+   "say": "Swish, swish! Sunny reaches the other side, and climbs out, dripping. Mango and Milo cheer!",
+   "t0": 40.0,
+   "t1": 47.5,
+   "v0": 40.301541666666665,
+   "dur": 6.820333333333333,
+   "words": [
+    [
+     "Swish,",
+     0.01,
+     0.45
+    ],
+    [
+     "swish!",
+     0.45,
+     1.14
+    ],
+    [
+     "Sunny",
+     1.64,
+     2.01
+    ],
+    [
+     "reaches",
+     2.01,
+     2.41
+    ],
+    [
+     "the",
+     2.41,
+     2.52
+    ],
+    [
+     "other",
+     2.52,
+     2.71
+    ],
+    [
+     "side,",
+     2.71,
+     3.16
+    ],
+    [
+     "and",
+     3.16,
+     3.29
+    ],
+    [
+     "climbs",
+     3.29,
+     3.73
+    ],
+    [
+     "out,",
+     3.73,
+     3.98
+    ],
+    [
+     "dripping.",
+     3.98,
+     4.56
+    ],
+    [
+     "Mango",
+     5.02,
+     5.6
+    ],
+    [
+     "and",
+     5.6,
+     5.73
+    ],
+    [
+     "Milo",
+     5.73,
+     6.25
+    ],
+    [
+     "cheer!",
+     6.25,
+     6.82
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sunny reaches the other side",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Up in the big fig tree, the party begins! Mango shares sweet figs, and Sunny munches her favourite leaves.",
+   "t0": 47.5,
+   "t1": 55.9375,
+   "v0": 47.661874999999995,
+   "dur": 8.049125,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.22
+    ],
+    [
+     "in",
+     0.22,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.44
+    ],
+    [
+     "big",
+     0.44,
+     0.68
+    ],
+    [
+     "fig",
+     0.68,
+     0.99
+    ],
+    [
+     "tree,",
+     0.99,
+     1.47
+    ],
+    [
+     "the",
+     1.47,
+     1.68
+    ],
+    [
+     "party",
+     1.68,
+     2.19
+    ],
+    [
+     "begins!",
+     2.19,
+     2.9
+    ],
+    [
+     "Mango",
+     3.49,
+     3.98
+    ],
+    [
+     "shares",
+     3.98,
+     4.41
+    ],
+    [
+     "sweet",
+     4.41,
+     4.88
+    ],
+    [
+     "figs,",
+     4.88,
+     5.49
+    ],
+    [
+     "and",
+     5.74,
+     5.92
+    ],
+    [
+     "Sunny",
+     5.92,
+     6.32
+    ],
+    [
+     "munches",
+     6.32,
+     6.84
+    ],
+    [
+     "her",
+     6.84,
+     6.93
+    ],
+    [
+     "favourite",
+     6.93,
+     7.46
+    ],
+    [
+     "leaves.",
+     7.46,
+     8.049
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the party in the fig tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "You made it, Sunny! Slow and steady, all the way here.",
+   "t0": 55.9375,
+   "t1": 59.6875,
+   "v0": 56.251,
+   "dur": 2.9595,
+   "words": [
+    [
+     "You",
+     0.01,
+     0.11
+    ],
+    [
+     "made",
+     0.11,
+     0.32
+    ],
+    [
+     "it,",
+     0.32,
+     0.45
+    ],
+    [
+     "Sunny!",
+     0.45,
+     0.88
+    ],
+    [
+     "Slow",
+     1.26,
+     1.58
+    ],
+    [
+     "and",
+     1.58,
+     1.69
+    ],
+    [
+     "steady,",
+     1.69,
+     2.2
+    ],
+    [
+     "all",
+     2.2,
+     2.36
+    ],
+    [
+     "the",
+     2.36,
+     2.43
+    ],
+    [
+     "way",
+     2.43,
+     2.62
+    ],
+    [
+     "here.",
+     2.62,
+     2.959
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: you made it!",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Thank you for waiting for me, Mango. A slow friend loves a patient friend.",
+   "t0": 59.6875,
+   "t1": 65.9375,
+   "v0": 59.750499999999995,
+   "dur": 5.804,
+   "words": [
+    [
+     "Thank",
+     0.05,
+     0.47
+    ],
+    [
+     "you",
+     0.47,
+     0.59
+    ],
+    [
+     "for",
+     0.59,
+     0.71
+    ],
+    [
+     "waiting",
+     0.71,
+     1.36
+    ],
+    [
+     "for",
+     1.36,
+     1.52
+    ],
+    [
+     "me,",
+     1.52,
+     1.71
+    ],
+    [
+     "Mango.",
+     1.71,
+     2.34
+    ],
+    [
+     "A",
+     2.94,
+     3.03
+    ],
+    [
+     "slow",
+     3.03,
+     3.53
+    ],
+    [
+     "friend",
+     3.53,
+     4.08
+    ],
+    [
+     "loves",
+     4.08,
+     4.48
+    ],
+    [
+     "a",
+     4.48,
+     4.53
+    ],
+    [
+     "patient",
+     4.53,
+     5.17
+    ],
+    [
+     "friend.",
+     5.17,
+     5.8
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sunny: thank you for waiting",
+   "who": "sunny",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Then the sun goes down, orange and gold. Sunny reaches for one last leaf, slowly, slowly, just like this morning.",
+   "t0": 65.9375,
+   "t1": 75.3125,
+   "v0": 66.0945,
+   "dur": 8.938083333333333,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.21
+    ],
+    [
+     "the",
+     0.21,
+     0.28
+    ],
+    [
+     "sun",
+     0.28,
+     0.62
+    ],
+    [
+     "goes",
+     0.62,
+     0.92
+    ],
+    [
+     "down,",
+     0.92,
+     1.45
+    ],
+    [
+     "orange",
+     1.62,
+     2.18
+    ],
+    [
+     "and",
+     2.18,
+     2.3
+    ],
+    [
+     "gold.",
+     2.3,
+     2.89
+    ],
+    [
+     "Sunny",
+     3.57,
+     3.96
+    ],
+    [
+     "reaches",
+     3.96,
+     4.48
+    ],
+    [
+     "for",
+     4.48,
+     4.6
+    ],
+    [
+     "one",
+     4.6,
+     4.89
+    ],
+    [
+     "last",
+     4.89,
+     5.3
+    ],
+    [
+     "leaf,",
+     5.3,
+     5.71
+    ],
+    [
+     "slowly,",
+     5.91,
+     6.75
+    ],
+    [
+     "slowly,",
+     6.75,
+     7.5
+    ],
+    [
+     "just",
+     7.7,
+     8.0
+    ],
+    [
+     "like",
+     8.0,
+     8.18
+    ],
+    [
+     "this",
+     8.18,
+     8.39
+    ],
+    [
+     "morning.",
+     8.39,
+     8.938
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sunset: one last leaf (callback)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Slow is just right for a sloth. Now, it's bedtime. Good night, my friends.",
+   "t0": 75.3125,
+   "t1": 82.1875,
+   "v0": 75.57258333333334,
+   "dur": 6.424416666666667,
+   "words": [
+    [
+     "Slow",
+     0.13,
+     0.58
+    ],
+    [
+     "is",
+     0.58,
+     0.77
+    ],
+    [
+     "just",
+     0.77,
+     1.13
+    ],
+    [
+     "right",
+     1.13,
+     1.54
+    ],
+    [
+     "for",
+     1.54,
+     1.7
+    ],
+    [
+     "a",
+     1.7,
+     1.74
+    ],
+    [
+     "sloth.",
+     1.74,
+     2.45
+    ],
+    [
+     "Now,",
+     3.05,
+     3.41
+    ],
+    [
+     "it's",
+     3.41,
+     3.66
+    ],
+    [
+     "bedtime.",
+     3.66,
+     4.55
+    ],
+    [
+     "Good",
+     4.55,
+     4.81
+    ],
+    [
+     "night,",
+     4.81,
+     5.26
+    ],
+    [
+     "my",
+     5.26,
+     5.49
+    ],
+    [
+     "friends.",
+     5.49,
+     6.42
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sunny: slow is just right",
+   "who": "sunny",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "Under the moon, Sunny falls asleep, hanging from her branch. Mango curls up close by, and the jungle is quiet.",
+   "t0": 82.1875,
+   "t1": 91.32008333333336,
+   "v0": 82.53700000000002,
+   "dur": 8.363083333333334,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.24
+    ],
+    [
+     "the",
+     0.24,
+     0.33
+    ],
+    [
+     "moon,",
+     0.33,
+     0.88
+    ],
+    [
+     "Sunny",
+     1.08,
+     1.47
+    ],
+    [
+     "falls",
+     1.47,
+     1.88
+    ],
+    [
+     "asleep,",
+     1.88,
+     2.61
+    ],
+    [
+     "hanging",
+     2.61,
+     3.06
+    ],
+    [
+     "from",
+     3.06,
+     3.22
+    ],
+    [
+     "her",
+     3.22,
+     3.33
+    ],
+    [
+     "branch.",
+     3.33,
+     3.91
+    ],
+    [
+     "Mango",
+     4.55,
+     5.01
+    ],
+    [
+     "curls",
+     5.01,
+     5.45
+    ],
+    [
+     "up",
+     5.45,
+     5.62
+    ],
+    [
+     "close",
+     5.62,
+     6.05
+    ],
+    [
+     "by,",
+     6.05,
+     6.55
+    ],
+    [
+     "and",
+     6.55,
+     6.93
+    ],
+    [
+     "the",
+     6.93,
+     6.99
+    ],
+    [
+     "jungle",
+     6.99,
+     7.53
+    ],
+    [
+     "is",
+     7.53,
+     7.7
+    ],
+    [
+     "quiet.",
+     7.7,
+     8.36
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sunny asleep under the moon",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

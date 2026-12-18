@@ -589,3 +589,14 @@ Every review and every views check adds one concrete thing to do better. Before 
 - za_ep61 LEFT OPEN: owl cut by the frame edge for a moment as it flies out; moth glow just under the mark at 3:45; quiz thinking dots on the cactus top.
 - OPEN (every build): the short level dip where an intro joins (about 23 s; toon.mix_parts).
 - 2026-12-17: Show the animal moving toward its goal in the first 2 seconds of every new adventure, before any line is spoken (why: Studio Dec 17: 'Which Way Is the Sea for a Baby Turtle?' 13% viewed in its first 11.5 h (32 views) while the 2D savanna run 'Who Is Zooming Across the Savanna?' leads the 2D videos in 48-hour views again (417))
+
+## 2026-12-18 (Gizmo daily run): gc_ep25 "Why Does a Ball Bounce?" (full list in docs/gizmo/runs/gc_ep25.md)
+- gc_ep25 stills r1: the hook camera wide and high (the bench screen filled the top, the clay ball small); balls on the bench at scale .62 too small to read. FIXED (tighter cameras, balls at .9).
+- gc_ep25 stills r1: Gizmo cut by the left edge in the lab, bike-path and park wide shots; Gizmo standing inside Pal in the squeeze shot. FIXED (cameras moved, Pal hidden there).
+- gc_ep25 stills r1: bounces higher than the drop on the bench, in the lab and in the park (the story says each bounce is lower). FIXED (every bounce lower than the one before).
+- gc_ep25 stills r1-r2: words touching in pairs (BIG!/SMALLER, PUSH!/ROUND!, CLAY/FLAT!, GRAVITY/BOING!, SOUND/WARMTH in 9:16); IT BOUNCES! cut at the right edge. FIXED.
+- gc_ep25 9:16: Pal half out of frame at the left in the lab and park shots, Gizmo's arm cut at the right in the pump and bounce shots, the ball cut in "Pal plays on the path". Short 2 and Short 3 rendered again after the fix (frames of the new files looked at). FIXED.
+- gc_ep25: the thumbnail cut the ball at the bottom; Short 3's thumbnail had the soft ball at the left edge. FIXED.
+- Process: running stills.sh for a Short while another Short renders writes into the same out/<id>/proj_p folder; the render finished clean this time, but stills and renders must not run together.
+- gc_ep25 LEFT (engine, as before): the iris transition's blue disc with a yellow middle shows for a moment at a few cuts (on Pal at 2:46, beside Gizmo at 3:22). OPEN.
+- OPEN (every build): the short level dip where an intro joins (about 15 s).

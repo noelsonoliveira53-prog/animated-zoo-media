@@ -1,0 +1,2121 @@
+{
+ "id": "zc_ep53_short1",
+ "total": 90.23087500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.2,
+  "shots": 13,
+  "visual_changes": 91,
+  "mean_gap": 0.99,
+  "longest_gap": 4.63,
+  "longest_gap_at": 44.3,
+  "over_6s": [],
+  "places": [
+   "hotdunes"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.2,
+  "first_words_at": 0.42,
+  "shot_mean": 6.94,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "253/253",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 42.9,
+   "onset_err_max_ms": 180.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the hot dunes at midday hook: furry feet?"
+  ],
+  [
+   0.05,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   0.1,
+   "action",
+   "the heat rises"
+  ],
+  [
+   2.56,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   2.56,
+   "word",
+   "?"
+  ],
+  [
+   5.62,
+   "new shot",
+   "the hot dunes at midday noon: Sandy trots over"
+  ],
+  [
+   5.67,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   5.72,
+   "action",
+   "the heat rises"
+  ],
+  [
+   5.92,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   5.92,
+   "action",
+   "sandy walks"
+  ],
+  [
+   6.13,
+   "word",
+   "NOON!"
+  ],
+  [
+   10.62,
+   "word",
+   "HOT, HOT, HOT!"
+  ],
+  [
+   14.65,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   15.62,
+   "new shot",
+   "the hot dunes at midday Sandy: let's play chase"
+  ],
+  [
+   15.64,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   15.73,
+   "action",
+   "sandy hops"
+  ],
+  [
+   17.85,
+   "action",
+   "sandy looks"
+  ],
+  [
+   18.11,
+   "action",
+   "sandy hops"
+  ],
+  [
+   18.11,
+   "word",
+   "PLAY CHASE?"
+  ],
+  [
+   19.05,
+   "action",
+   "sandy looks"
+  ],
+  [
+   19.69,
+   "new shot",
+   "the hot dunes at midday Finn: special feet"
+  ],
+  [
+   19.74,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   20.53,
+   "action",
+   "finn hops"
+  ],
+  [
+   21.69,
+   "action",
+   "finn looks wow"
+  ],
+  [
+   23.05,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   23.85,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   25.24,
+   "action",
+   "finn nods"
+  ],
+  [
+   25.24,
+   "word",
+   "SPECIAL FEET!"
+  ],
+  [
+   25.94,
+   "new shot",
+   "the hot dunes at midday Finn trots over the hot sand"
+  ],
+  [
+   25.99,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   26.14,
+   "action",
+   "finn walks"
+  ],
+  [
+   26.26,
+   "word",
+   "PAT, PAT, PAT!"
+  ],
+  [
+   30.82,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   32.81,
+   "new shot",
+   "the hot dunes at midday Sandy: don't your paws feel hot?"
+  ],
+  [
+   32.83,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   34.39,
+   "action",
+   "sandy looks"
+  ],
+  [
+   34.85,
+   "action",
+   "sandy hops"
+  ],
+  [
+   34.85,
+   "word",
+   "HOT PAWS?"
+  ],
+  [
+   35.14,
+   "action",
+   "sandy looks"
+  ],
+  [
+   36.36,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   37.81,
+   "new shot",
+   "the hot dunes at midday Finn: my feet are furry"
+  ],
+  [
+   37.86,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   38.46,
+   "action",
+   "finn hops"
+  ],
+  [
+   38.93,
+   "action",
+   "Finn lifts a front paw"
+  ],
+  [
+   40.6,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   40.6,
+   "word",
+   "FURRY FEET!"
+  ],
+  [
+   41.7,
+   "action",
+   "and puts it down"
+  ],
+  [
+   42.81,
+   "new place",
+   "the picture board fact: furry feet"
+  ],
+  [
+   44.27,
+   "action",
+   "the furry paw pulses"
+  ],
+  [
+   44.27,
+   "word",
+   "FURRY FEET!"
+  ],
+  [
+   48.9,
+   "word",
+   "SAFE PAWS"
+  ],
+  [
+   49.61,
+   "action",
+   "the heat rises off the sand"
+  ],
+  [
+   51.93,
+   "action",
+   "the little fox trots"
+  ],
+  [
+   53.12,
+   "new place",
+   "the hot dunes at midday Milo: what are the ears for?"
+  ],
+  [
+   53.15,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   53.17,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   53.19,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   56.45,
+   "action",
+   "milo hops"
+  ],
+  [
+   56.45,
+   "word",
+   "SO TALL!"
+  ],
+  [
+   59.11,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   60.0,
+   "new shot",
+   "the hot dunes at midday Finn: my ears keep me cool"
+  ],
+  [
+   60.05,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   61.37,
+   "action",
+   "finn nods"
+  ],
+  [
+   61.37,
+   "word",
+   "STAY COOL!"
+  ],
+  [
+   63.33,
+   "action",
+   "the heat rises"
+  ],
+  [
+   64.45,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   65.22,
+   "word",
+   "UP AND AWAY!"
+  ],
+  [
+   65.94,
+   "new place",
+   "the picture board (blue) fact: big ears let heat out"
+  ],
+  [
+   67.65,
+   "action",
+   "the little fox"
+  ],
+  [
+   67.65,
+   "word",
+   "THE SMALLEST FOX"
+  ],
+  [
+   71.4,
+   "action",
+   "the ears pulse"
+  ],
+  [
+   74.08,
+   "action",
+   "heat goes up out of the ears"
+  ],
+  [
+   74.08,
+   "word",
+   "HEAT OUT!"
+  ],
+  [
+   77.19,
+   "new place",
+   "the hot dunes at midday Sandy: a clever trick"
+  ],
+  [
+   77.21,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   77.66,
+   "action",
+   "sandy hops"
+  ],
+  [
+   78.5,
+   "action",
+   "sandy looks"
+  ],
+  [
+   80.09,
+   "action",
+   "sandy hops"
+  ],
+  [
+   80.09,
+   "word",
+   "CLEVER!"
+  ],
+  [
+   80.37,
+   "action",
+   "sandy looks"
+  ],
+  [
+   82.5,
+   "new shot",
+   "the hot dunes at midday Finn: come see my cool place"
+  ],
+  [
+   82.52,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   82.55,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   83.59,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   84.07,
+   "action",
+   "finn looks wow"
+  ],
+  [
+   86.11,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   86.66,
+   "action",
+   "sandy looks"
+  ],
+  [
+   87.57,
+   "action",
+   "finn walks"
+  ],
+  [
+   87.89,
+   "action",
+   "milo flies"
+  ],
+  [
+   88.51,
+   "word",
+   "A COOL PLACE!"
+  ],
+  [
+   88.9,
+   "action",
+   "sandy walks"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "hotdunes",
+   "say": "Why does a fennec fox have fur on its feet, out on the hot, hot sand?",
+   "t0": 0.0,
+   "t1": 5.625,
+   "v0": 0.42,
+   "dur": 4.865541666666667,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.27
+    ],
+    [
+     "does",
+     0.27,
+     0.44
+    ],
+    [
+     "a",
+     0.44,
+     0.47
+    ],
+    [
+     "fennec",
+     0.47,
+     0.92
+    ],
+    [
+     "fox",
+     0.92,
+     1.36
+    ],
+    [
+     "have",
+     1.36,
+     1.52
+    ],
+    [
+     "fur",
+     1.52,
+     1.84
+    ],
+    [
+     "on",
+     1.84,
+     1.96
+    ],
+    [
+     "its",
+     1.96,
+     2.14
+    ],
+    [
+     "feet,",
+     2.14,
+     2.6
+    ],
+    [
+     "out",
+     2.99,
+     3.22
+    ],
+    [
+     "on",
+     3.22,
+     3.32
+    ],
+    [
+     "the",
+     3.32,
+     3.39
+    ],
+    [
+     "hot,",
+     3.39,
+     3.91
+    ],
+    [
+     "hot",
+     3.91,
+     4.32
+    ],
+    [
+     "sand?",
+     4.32,
+     4.86
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: furry feet?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "It's noon in the desert. The sun is high, and the sand is hot, hot, hot. Sandy trots over the dunes, to find her friend.",
+   "t0": 5.625,
+   "t1": 15.625,
+   "v0": 5.825541666666667,
+   "dur": 9.352291666666666,
+   "words": [
+    [
+     "It's",
+     0.01,
+     0.3
+    ],
+    [
+     "noon",
+     0.3,
+     0.73
+    ],
+    [
+     "in",
+     0.73,
+     0.86
+    ],
+    [
+     "the",
+     0.86,
+     0.93
+    ],
+    [
+     "desert.",
+     0.93,
+     1.61
+    ],
+    [
+     "The",
+     2.05,
+     2.16
+    ],
+    [
+     "sun",
+     2.16,
+     2.51
+    ],
+    [
+     "is",
+     2.51,
+     2.66
+    ],
+    [
+     "high,",
+     2.66,
+     3.16
+    ],
+    [
+     "and",
+     3.16,
+     3.51
+    ],
+    [
+     "the",
+     3.51,
+     3.57
+    ],
+    [
+     "sand",
+     3.57,
+     4.02
+    ],
+    [
+     "is",
+     4.02,
+     4.17
+    ],
+    [
+     "hot,",
+     4.17,
+     4.79
+    ],
+    [
+     "hot,",
+     4.79,
+     5.3
+    ],
+    [
+     "hot.",
+     5.3,
+     5.85
+    ],
+    [
+     "Sandy",
+     6.42,
+     6.9
+    ],
+    [
+     "trots",
+     6.9,
+     7.36
+    ],
+    [
+     "over",
+     7.36,
+     7.53
+    ],
+    [
+     "the",
+     7.53,
+     7.64
+    ],
+    [
+     "dunes,",
+     7.64,
+     8.27
+    ],
+    [
+     "to",
+     8.27,
+     8.39
+    ],
+    [
+     "find",
+     8.39,
+     8.74
+    ],
+    [
+     "her",
+     8.74,
+     8.82
+    ],
+    [
+     "friend.",
+     8.82,
+     9.35
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "noon: Sandy trots over",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Finn! There you are! Do you want to play chase with me, right now?",
+   "t0": 15.625,
+   "t1": 19.6875,
+   "v0": 15.717833333333331,
+   "dur": 3.741,
+   "words": [
+    [
+     "Finn!",
+     0.01,
+     0.43
+    ],
+    [
+     "There",
+     0.43,
+     0.73
+    ],
+    [
+     "you",
+     0.73,
+     0.94
+    ],
+    [
+     "are!",
+     0.94,
+     1.3
+    ],
+    [
+     "Do",
+     1.67,
+     1.77
+    ],
+    [
+     "you",
+     1.77,
+     1.89
+    ],
+    [
+     "want",
+     1.89,
+     2.07
+    ],
+    [
+     "to",
+     2.07,
+     2.13
+    ],
+    [
+     "play",
+     2.13,
+     2.39
+    ],
+    [
+     "chase",
+     2.39,
+     2.78
+    ],
+    [
+     "with",
+     2.78,
+     2.93
+    ],
+    [
+     "me,",
+     2.93,
+     3.07
+    ],
+    [
+     "right",
+     3.07,
+     3.33
+    ],
+    [
+     "now?",
+     3.33,
+     3.74
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sandy: let's play chase",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Chase? I love chase! But at noon, the sand is so very hot. Lucky for me, I have special feet.",
+   "t0": 19.6875,
+   "t1": 25.9375,
+   "v0": 19.998833333333334,
+   "dur": 5.717208333333334,
+   "words": [
+    [
+     "Chase?",
+     0.01,
+     0.39
+    ],
+    [
+     "I",
+     0.39,
+     0.53
+    ],
+    [
+     "love",
+     0.53,
+     0.76
+    ],
+    [
+     "chase!",
+     0.76,
+     1.3
+    ],
+    [
+     "But",
+     1.48,
+     1.61
+    ],
+    [
+     "at",
+     1.61,
+     1.69
+    ],
+    [
+     "noon,",
+     1.69,
+     2.12
+    ],
+    [
+     "the",
+     2.12,
+     2.2
+    ],
+    [
+     "sand",
+     2.2,
+     2.56
+    ],
+    [
+     "is",
+     2.56,
+     2.63
+    ],
+    [
+     "so",
+     2.63,
+     2.78
+    ],
+    [
+     "very",
+     2.78,
+     3.05
+    ],
+    [
+     "hot.",
+     3.05,
+     3.53
+    ],
+    [
+     "Lucky",
+     3.85,
+     4.14
+    ],
+    [
+     "for",
+     4.14,
+     4.28
+    ],
+    [
+     "me,",
+     4.28,
+     4.53
+    ],
+    [
+     "I",
+     4.53,
+     4.62
+    ],
+    [
+     "have",
+     4.62,
+     4.82
+    ],
+    [
+     "special",
+     4.82,
+     5.24
+    ],
+    [
+     "feet.",
+     5.24,
+     5.717
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Finn: special feet",
+   "who": "finn",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Pat, pat, pat! Finn trots right over the hot sand, and his paws don't mind one bit.",
+   "t0": 25.9375,
+   "t1": 32.8125,
+   "v0": 26.256041666666672,
+   "dur": 6.318375,
+   "words": [
+    [
+     "Pat,",
+     0.0,
+     0.31
+    ],
+    [
+     "pat,",
+     0.31,
+     0.61
+    ],
+    [
+     "pat!",
+     0.61,
+     1.12
+    ],
+    [
+     "Finn",
+     1.54,
+     1.92
+    ],
+    [
+     "trots",
+     1.92,
+     2.37
+    ],
+    [
+     "right",
+     2.37,
+     2.75
+    ],
+    [
+     "over",
+     2.75,
+     2.91
+    ],
+    [
+     "the",
+     2.91,
+     3.0
+    ],
+    [
+     "hot",
+     3.0,
+     3.39
+    ],
+    [
+     "sand,",
+     3.39,
+     3.94
+    ],
+    [
+     "and",
+     4.27,
+     4.41
+    ],
+    [
+     "his",
+     4.41,
+     4.56
+    ],
+    [
+     "paws",
+     4.56,
+     5.06
+    ],
+    [
+     "don't",
+     5.06,
+     5.28
+    ],
+    [
+     "mind",
+     5.28,
+     5.64
+    ],
+    [
+     "one",
+     5.64,
+     5.92
+    ],
+    [
+     "bit.",
+     5.92,
+     6.318
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Finn trots over the hot sand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Wow, Finn! How can you walk on that hot sand? Don't your paws feel hot?",
+   "t0": 32.8125,
+   "t1": 37.8125,
+   "v0": 33.11441666666667,
+   "dur": 4.288666666666667,
+   "words": [
+    [
+     "Wow,",
+     0.01,
+     0.3
+    ],
+    [
+     "Finn!",
+     0.3,
+     0.76
+    ],
+    [
+     "How",
+     0.9,
+     1.04
+    ],
+    [
+     "can",
+     1.04,
+     1.17
+    ],
+    [
+     "you",
+     1.17,
+     1.28
+    ],
+    [
+     "walk",
+     1.28,
+     1.52
+    ],
+    [
+     "on",
+     1.52,
+     1.6
+    ],
+    [
+     "that",
+     1.6,
+     1.74
+    ],
+    [
+     "hot",
+     1.74,
+     2.03
+    ],
+    [
+     "sand?",
+     2.03,
+     2.54
+    ],
+    [
+     "Don't",
+     2.94,
+     3.16
+    ],
+    [
+     "your",
+     3.16,
+     3.25
+    ],
+    [
+     "paws",
+     3.25,
+     3.6
+    ],
+    [
+     "feel",
+     3.6,
+     3.81
+    ],
+    [
+     "hot?",
+     3.81,
+     4.289
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sandy: don't your paws feel hot?",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Not one bit! Look underneath. My feet are all furry, even on the bottoms!",
+   "t0": 37.8125,
+   "t1": 42.8125,
+   "v0": 37.943083333333334,
+   "dur": 4.456791666666667,
+   "words": [
+    [
+     "Not",
+     0.0,
+     0.27
+    ],
+    [
+     "one",
+     0.27,
+     0.52
+    ],
+    [
+     "bit!",
+     0.52,
+     0.79
+    ],
+    [
+     "Look",
+     0.79,
+     0.99
+    ],
+    [
+     "underneath.",
+     0.99,
+     1.66
+    ],
+    [
+     "My",
+     1.96,
+     2.1
+    ],
+    [
+     "feet",
+     2.1,
+     2.36
+    ],
+    [
+     "are",
+     2.36,
+     2.47
+    ],
+    [
+     "all",
+     2.47,
+     2.66
+    ],
+    [
+     "furry,",
+     2.66,
+     3.29
+    ],
+    [
+     "even",
+     3.29,
+     3.55
+    ],
+    [
+     "on",
+     3.55,
+     3.69
+    ],
+    [
+     "the",
+     3.69,
+     3.76
+    ],
+    [
+     "bottoms!",
+     3.76,
+     4.457
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Finn: my feet are furry",
+   "who": "finn",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "A fennec fox has fur on the bottoms of its feet. The soft fur keeps its paws safe from the hot sand, like cozy little slippers.",
+   "t0": 42.8125,
+   "t1": 53.125,
+   "v0": 42.939875,
+   "dur": 9.70625,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "fennec",
+     0.07,
+     0.55
+    ],
+    [
+     "fox",
+     0.55,
+     1.04
+    ],
+    [
+     "has",
+     1.04,
+     1.33
+    ],
+    [
+     "fur",
+     1.33,
+     1.78
+    ],
+    [
+     "on",
+     1.78,
+     1.94
+    ],
+    [
+     "the",
+     1.94,
+     2.02
+    ],
+    [
+     "bottoms",
+     2.02,
+     2.67
+    ],
+    [
+     "of",
+     2.67,
+     2.74
+    ],
+    [
+     "its",
+     2.74,
+     2.93
+    ],
+    [
+     "feet.",
+     2.93,
+     3.37
+    ],
+    [
+     "The",
+     4.0,
+     4.1
+    ],
+    [
+     "soft",
+     4.1,
+     4.65
+    ],
+    [
+     "fur",
+     4.65,
+     4.97
+    ],
+    [
+     "keeps",
+     4.97,
+     5.32
+    ],
+    [
+     "its",
+     5.32,
+     5.48
+    ],
+    [
+     "paws",
+     5.48,
+     5.96
+    ],
+    [
+     "safe",
+     5.96,
+     6.39
+    ],
+    [
+     "from",
+     6.39,
+     6.59
+    ],
+    [
+     "the",
+     6.59,
+     6.67
+    ],
+    [
+     "hot",
+     6.67,
+     7.03
+    ],
+    [
+     "sand,",
+     7.03,
+     7.58
+    ],
+    [
+     "like",
+     7.94,
+     8.19
+    ],
+    [
+     "cozy",
+     8.19,
+     8.76
+    ],
+    [
+     "little",
+     8.76,
+     8.99
+    ],
+    [
+     "slippers.",
+     8.99,
+     9.706
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: furry feet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Furry feet! And Finn, your ears stand up so tall, like two big leaves. What are they for?",
+   "t0": 53.125,
+   "t1": 60.0,
+   "v0": 53.186125,
+   "dur": 6.375916666666667,
+   "words": [
+    [
+     "Furry",
+     0.0,
+     0.46
+    ],
+    [
+     "feet!",
+     0.46,
+     0.98
+    ],
+    [
+     "And",
+     1.19,
+     1.36
+    ],
+    [
+     "Finn,",
+     1.36,
+     1.97
+    ],
+    [
+     "your",
+     1.97,
+     2.13
+    ],
+    [
+     "ears",
+     2.13,
+     2.53
+    ],
+    [
+     "stand",
+     2.53,
+     2.91
+    ],
+    [
+     "up",
+     2.91,
+     3.03
+    ],
+    [
+     "so",
+     3.03,
+     3.26
+    ],
+    [
+     "tall,",
+     3.26,
+     3.8
+    ],
+    [
+     "like",
+     3.8,
+     4.04
+    ],
+    [
+     "two",
+     4.04,
+     4.28
+    ],
+    [
+     "big",
+     4.28,
+     4.51
+    ],
+    [
+     "leaves.",
+     4.51,
+     5.07
+    ],
+    [
+     "What",
+     5.51,
+     5.67
+    ],
+    [
+     "are",
+     5.67,
+     5.73
+    ],
+    [
+     "they",
+     5.73,
+     5.92
+    ],
+    [
+     "for?",
+     5.92,
+     6.376
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: what are the ears for?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "My big ears help me stay cool, all day long. The heat goes out of them, up, up, and away!",
+   "t0": 60.0,
+   "t1": 65.9375,
+   "v0": 60.102041666666665,
+   "dur": 5.595,
+   "words": [
+    [
+     "My",
+     0.0,
+     0.16
+    ],
+    [
+     "big",
+     0.16,
+     0.4
+    ],
+    [
+     "ears",
+     0.4,
+     0.73
+    ],
+    [
+     "help",
+     0.73,
+     0.9
+    ],
+    [
+     "me",
+     0.9,
+     1.02
+    ],
+    [
+     "stay",
+     1.02,
+     1.27
+    ],
+    [
+     "cool,",
+     1.27,
+     1.78
+    ],
+    [
+     "all",
+     1.78,
+     2.02
+    ],
+    [
+     "day",
+     2.02,
+     2.23
+    ],
+    [
+     "long.",
+     2.23,
+     2.7
+    ],
+    [
+     "The",
+     3.16,
+     3.23
+    ],
+    [
+     "heat",
+     3.23,
+     3.51
+    ],
+    [
+     "goes",
+     3.51,
+     3.82
+    ],
+    [
+     "out",
+     3.82,
+     3.95
+    ],
+    [
+     "of",
+     3.95,
+     4.05
+    ],
+    [
+     "them,",
+     4.05,
+     4.35
+    ],
+    [
+     "up,",
+     4.35,
+     4.7
+    ],
+    [
+     "up,",
+     4.7,
+     4.94
+    ],
+    [
+     "and",
+     4.94,
+     5.12
+    ],
+    [
+     "away!",
+     5.12,
+     5.59
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Finn: my ears keep me cool",
+   "who": "finn",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A fennec fox is the smallest fox in the world, but its ears are very big. The big ears let body heat out, and help the fox stay cool.",
+   "t0": 65.9375,
+   "t1": 77.1875,
+   "v0": 66.23704166666667,
+   "dur": 10.6015,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "fennec",
+     0.07,
+     0.6
+    ],
+    [
+     "fox",
+     0.6,
+     1.14
+    ],
+    [
+     "is",
+     1.14,
+     1.33
+    ],
+    [
+     "the",
+     1.33,
+     1.41
+    ],
+    [
+     "smallest",
+     1.41,
+     2.23
+    ],
+    [
+     "fox",
+     2.23,
+     2.69
+    ],
+    [
+     "in",
+     2.69,
+     2.78
+    ],
+    [
+     "the",
+     2.78,
+     2.86
+    ],
+    [
+     "world,",
+     2.86,
+     3.38
+    ],
+    [
+     "but",
+     3.63,
+     3.89
+    ],
+    [
+     "its",
+     3.89,
+     4.04
+    ],
+    [
+     "ears",
+     4.04,
+     4.61
+    ],
+    [
+     "are",
+     4.61,
+     4.75
+    ],
+    [
+     "very",
+     4.75,
+     5.16
+    ],
+    [
+     "big.",
+     5.16,
+     5.58
+    ],
+    [
+     "The",
+     6.34,
+     6.43
+    ],
+    [
+     "big",
+     6.43,
+     6.76
+    ],
+    [
+     "ears",
+     6.76,
+     7.25
+    ],
+    [
+     "let",
+     7.25,
+     7.46
+    ],
+    [
+     "body",
+     7.46,
+     7.84
+    ],
+    [
+     "heat",
+     7.84,
+     8.13
+    ],
+    [
+     "out,",
+     8.13,
+     8.53
+    ],
+    [
+     "and",
+     8.82,
+     8.97
+    ],
+    [
+     "help",
+     8.97,
+     9.27
+    ],
+    [
+     "the",
+     9.27,
+     9.35
+    ],
+    [
+     "fox",
+     9.35,
+     9.85
+    ],
+    [
+     "stay",
+     9.85,
+     10.08
+    ],
+    [
+     "cool.",
+     10.08,
+     10.6
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: big ears let heat out",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Big ears, to let the heat out. What a clever trick, Finn! My ears are little.",
+   "t0": 77.1875,
+   "t1": 82.5,
+   "v0": 77.37854166666668,
+   "dur": 4.7244166666666665,
+   "words": [
+    [
+     "Big",
+     0.01,
+     0.28
+    ],
+    [
+     "ears,",
+     0.28,
+     0.71
+    ],
+    [
+     "to",
+     0.71,
+     0.84
+    ],
+    [
+     "let",
+     0.84,
+     1.05
+    ],
+    [
+     "the",
+     1.05,
+     1.12
+    ],
+    [
+     "heat",
+     1.12,
+     1.35
+    ],
+    [
+     "out.",
+     1.35,
+     1.77
+    ],
+    [
+     "What",
+     2.25,
+     2.36
+    ],
+    [
+     "a",
+     2.36,
+     2.39
+    ],
+    [
+     "clever",
+     2.39,
+     2.71
+    ],
+    [
+     "trick,",
+     2.71,
+     2.99
+    ],
+    [
+     "Finn!",
+     2.99,
+     3.49
+    ],
+    [
+     "My",
+     3.66,
+     3.81
+    ],
+    [
+     "ears",
+     3.81,
+     4.21
+    ],
+    [
+     "are",
+     4.21,
+     4.3
+    ],
+    [
+     "little.",
+     4.3,
+     4.72
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sandy: a clever trick",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "But even with my big ears, noon is too hot for running. So, no chase yet. Come and see my cool hiding place!",
+   "t0": 82.5,
+   "t1": 89.83087500000002,
+   "v0": 82.64295833333335,
+   "dur": 6.767916666666666,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.09
+    ],
+    [
+     "even",
+     0.09,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.52
+    ],
+    [
+     "my",
+     0.52,
+     0.72
+    ],
+    [
+     "big",
+     0.72,
+     0.95
+    ],
+    [
+     "ears,",
+     0.95,
+     1.43
+    ],
+    [
+     "noon",
+     1.43,
+     1.8
+    ],
+    [
+     "is",
+     1.8,
+     1.96
+    ],
+    [
+     "too",
+     1.96,
+     2.13
+    ],
+    [
+     "hot",
+     2.13,
+     2.43
+    ],
+    [
+     "for",
+     2.43,
+     2.58
+    ],
+    [
+     "running.",
+     2.58,
+     3.07
+    ],
+    [
+     "So,",
+     3.47,
+     3.8
+    ],
+    [
+     "no",
+     3.8,
+     4.02
+    ],
+    [
+     "chase",
+     4.02,
+     4.42
+    ],
+    [
+     "yet.",
+     4.42,
+     4.68
+    ],
+    [
+     "Come",
+     4.93,
+     5.16
+    ],
+    [
+     "and",
+     5.16,
+     5.25
+    ],
+    [
+     "see",
+     5.25,
+     5.4
+    ],
+    [
+     "my",
+     5.4,
+     5.55
+    ],
+    [
+     "cool",
+     5.55,
+     5.87
+    ],
+    [
+     "hiding",
+     5.87,
+     6.26
+    ],
+    [
+     "place!",
+     6.26,
+     6.768
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Finn: come see my cool place",
+   "who": "finn",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

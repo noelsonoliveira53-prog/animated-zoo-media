@@ -306,7 +306,7 @@ SHOTS = [
     S("oasis", BC("oasis", [MI(700, 420)], 760), "Sandy, wake up! The sun is going down. It's time!", part=2, tag="Milo: wake up, it's time!",
       actors=[SA(560, 915, .52), MI(700, 420)], pcam=BV("oasis", [MI(700, 420)]), cam2=BC("oasis", [MI(700, 420)], 680), pcam2=BV("oasis", [MI(700, 420)], 820), hide=["sandy", "mama"],
       fx=[("face", 0.02, "milo", "happy"), MFLAP("w:wake", 7), ("hop", "w:down,", "milo"), ("hop", "w:time!", "milo")],
-      words=[("w:wake", "WAKE UP!", .7, .3, .8, "sun", (.5, .32), .8)]),
+      words=[("w:wake", "WAKE UP!", .3, .3, .8, "sun", (.5, .32), .8)]),
     S("dusk", (H4, 640, 1300), "At last, the sun goes low, and the air gets cooler. Over the den hill come two tall ears, then a little face. Finn is awake!", part=2, trans="iris", tag="sunset: the ears come up",
       actors=[FX(H4 - 76, GND)], pcam=(H4, 660, 1300), cam2=(H4, 640, 1120), pcam2=(H4, 660, 1200), props=[DEN(H4, "dusk")],
       fx=[NOFLICK, RISE("w:ears,", 2.4), ("hop", "w:awake!", "finn")] + WIGGLE("w:face.", 2) + WIGGLE("w:awake!", 2),
@@ -427,9 +427,9 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep53": {"place": "hotdunes", "cam": (1240, 720, 700), "actors": [("fennec", 1200, GND, .5, False, "")],
+    "zc_ep53": {"place": "hotdunes", "cam": (1100, 790, 600), "actors": [("fennec", 1200, GND, .5, False, "")],
                 "props": [(lambda q: A12.heat_waves(q), 1205, 712, .42), (lambda q: A12.heat_waves(q + "b"), 1298, 708, .42)],
-                "words": [("BIG EARS!", 640, 860, 200, "sun", -5)]},
+                "words": [("BIG EARS!", 560, 200, 190, "sun", -5)]},
     "zc_ep53_short1": {"place": "paper", "cam": (960, 560, 1500), "actors": [], "props": [(A.feetboard, 960, 560, .76)],
                        "words": [("SOFT PAWS!", 540, 1640, 150, "sun")]},
     "zc_ep53_short2": {"place": "sandflat", "cam": (1060, 720, 900), "actors": [("fennec", 1300, GND, .5, True, "")], "props": [(lambda q: A33.denhill(q, "day"), HD, GND + 26, 1.0)],

@@ -600,3 +600,15 @@ Every review and every views check adds one concrete thing to do better. Before 
 - Process: running stills.sh for a Short while another Short renders writes into the same out/<id>/proj_p folder; the render finished clean this time, but stills and renders must not run together.
 - gc_ep25 LEFT (engine, as before): the iris transition's blue disc with a yellow middle shows for a moment at a few cuts (on Pal at 2:46, beside Gizmo at 3:22). OPEN.
 - OPEN (every build): the short level dip where an intro joins (about 15 s).
+
+## 2026-12-18 (daily run): run notes za_ep62, za_ep63 and zc_ep51 folded (full lists in docs/cartoon/runs/<id>.md)
+- za_ep62 / za_ep63: a prop that MOVES must face the way it moves (ducks swam and walked backwards, the hippo walked backwards up the bank); draw a facing version and check every move's direction in the stills. FIXED before render.
+- za_ep62: a wide band prop scaled as a whole shrinks its width too (tall grass ended mid-frame); scale its height inside the drawing. FIXED.
+- za_ep62: a prop helper called with its arguments in the wrong order drew nothing; the render log's "GSAP target not found" shows it: compare selectors with ids before rendering. FIXED, render 2.
+- za_ep62 / za_ep63 / zc_ep51: long board, talking or dark night shots with small motion fail pace_check (8.2-9.0 s); split the line or give it a word or camera move mid-line. FIXED (re-renders).
+- za_ep62: narration naming a pose the rig does not have ("Clover sits down"); write what the picture shows. FIXED for that line.
+- za_ep63: things IN water need the water drawn again in front (wfront) and bubbles listed after it; a perched actor moved down needs its own stage spot in front. FIXED.
+- za_ep63: the story gate wants the hook line within 1.0 s, so "moving before any line" is the first 0.8-0.9 s only. LEFT as the engine's rule.
+- zc_ep51: a "to" tween on -eye-lid does not keep eyes shut (idle blinks reopen them): use ("asleep", at, who), plus Milo's -eyeL-lid / -eyeR-lid tweens. A 9:16 still near a shot's end shows pcam2: fix pcam and pcam2 together.
+- LEFT OPEN: za_ep62 duck prints read a little like arrows, ducklings' feet in the water after leaving it; za_ep63 CAN'T SEE! touches Milo's beak for a moment, a tiny blue ring by Tumble's trunk tip; zc_ep51 SAVES AIR touches the heart, Milo and Tula cross the 9:16 edge for a moment in Short 2.
+- OPEN (every build): the iris transition's blue-and-yellow circle at a few cuts; the short level dip where an intro joins (toon.mix_parts).

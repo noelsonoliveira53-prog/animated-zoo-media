@@ -7894,13 +7894,13 @@
   "date": "2026-12-19",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "to_upload",
+  "status": "scheduled",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Blowing Bubbles in the Water Hole?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 17 2026 about 7:45 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfUdv8JnpWyUTdkEAZf): Savanna week, Tumble the baby elephant and a hippo in the water hole. FLOW adventure (one story, one random quiz at the end). Finished Dec 17 2026 about 10:30 PM ET by that build (run note docs/cartoon/runs/za_ep63.md): facts read at the source today (National Geographic, National Geographic Kids, PBS Nature, IFAW, San Diego Zoo Wildlife Alliance Library, Dublin Zoo), plan check (FLOW gate) exit 0, listen.py --episode before rendering, stills of every shot (r1-r5), 4K render 2 of 2 (render 1 failed pace_check in two shots: fixed), pace 0 over 8 s, watermark and corner sheet, bookends, 102 frames of render 2 and 24 of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py and upload_guard below. Nobody has heard the voices or the tune; the owner has not seen the new hippo drawing.",
+  "note": "Claimed Dec 17 2026 about 7:45 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfUdv8JnpWyUTdkEAZf): Savanna week, Tumble the baby elephant and a hippo in the water hole. FLOW adventure (one story, one random quiz at the end). Finished Dec 17 2026 about 10:30 PM ET by that build (run note docs/cartoon/runs/za_ep63.md): facts read at the source today (National Geographic, National Geographic Kids, PBS Nature, IFAW, San Diego Zoo Wildlife Alliance Library, Dublin Zoo), plan check (FLOW gate) exit 0, listen.py --episode before rendering, stills of every shot (r1-r5), 4K render 2 of 2 (render 1 failed pace_check in two shots: fixed), pace 0 over 8 s, watermark and corner sheet, bookends, 102 frames of render 2 and 24 of the AV1 file, listen.py on the file (measures, does not hear), thumbnail at 168x94, review.py and upload_guard below. Nobody has heard the voices or the tune; the owner has not seen the new hippo drawing. | Uploaded by the Dec 18 2026 daily run: scheduled 2026-12-19 1:30 PM ET, video id jzkkBRGiJK0, custom thumbnail set (data: image), made for kids, Studio confirmation read.",
   "description": "Who is blowing bubbles in the water hole? On a hot day on the savanna, big round bubbles keep popping up in the middle of Tumble's water hole, and Tumble the baby elephant wants to meet whoever is making them. His own trunk only makes tiny bubbles, there is not one cloud in the sky, the water is too muddy to see through, and then the bubbles stop! Then Tumble has a clever idea. A gentle savanna story for ages 2-6 about thinking it through and waiting, with a little tune and a quiz at the end.\nKids see that hippos spend most of the hot day in the water to keep cool, that a hippo's eyes, ears and nose are on top of its head, that its nose and ears close under the water, that it can hold its breath for up to five minutes and then comes up to breathe, that hippos walk along the bottom, and that at sunset they leave the water to eat grass.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic (Hippopotamus); National Geographic Kids (Hippopotamus); PBS Nature (Hippo Fact Sheet); IFAW (Hippopotamus facts); San Diego Zoo Wildlife Alliance Library (Hippopotamus fact sheet); Dublin Zoo (Common hippopotamus).\n\n#TheAnimatedZoo #Hippo #Hippopotamus #SavannaAnimals #KidsCartoon #KidsLearning",
   "tags": [
    "hippo for kids",
@@ -7934,7 +7934,9 @@
    "#SavannaAnimals",
    "#KidsCartoon",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "jzkkBRGiJK0",
+  "thumb_set": true
  },
  {
   "file": "cartoon/zc_ep52.mp4",

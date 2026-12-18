@@ -8105,12 +8105,47 @@
   "date": "2026-12-19",
   "time": "3:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Has Two Long Horns in the Desert?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 18 2026 about 4:35 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfZLZFY37MRCSXPwAvn): Desert week, Sandy the baby camel and an Arabian oryx. FLOW adventure (one story, one random quiz at the end)."
+  "note": "Claimed Dec 18 2026 about 4:35 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfZLZFY37MRCSXPwAvn): Desert week, Sandy the baby camel and an Arabian oryx. FLOW adventure (one story, one random quiz at the end). Finished Dec 18 2026 about 6:45 PM ET by that build (run note docs/cartoon/runs/za_ep65.md): facts read at the source today (San Diego Zoo Wildlife Explorers, Animal Diversity Web, Al Ain Zoo, Fossil Rim Wildlife Center), plan check (FLOW gate) exit 0, listen.py --episode before rendering (no click, no clash inside the tune), stills of every shot (r1-r8: end, middle, early), 4K render, check4k, pace_check (longest 8.0 s), MARK and BOOKENDS yes, corner sheet, 106 frames of the render looked at (both quiz questions and reveals), listen.py on the file, AV1 encode, 36 frames of the AV1 file looked at, thumbnail at full size and 168x94, review.py PASS. Nobody has heard the voices or the tune; the owner has not seen the new oryx drawing.",
+  "description": "Who has two long horns in the desert? Two long, straight sticks walk along the top of the big dune, and Sandy the baby camel wants to meet whoever is under them. But the dune is too slippery, the morning sand is too bright to see across, and by midday it is much too hot! Then Sandy thinks about where a hot friend would go. A gentle desert story for ages 2-6 about thinking it through, with a little tune and a quiz at the end.\nKids see that an oryx has two long, straight horns, mamas and papas both, that it scrapes a shallow bed in the sand with its front hooves and rests on the cooler sand in the shade, that its white coat sends the hot sunshine away, that it can smell rain from far away, and that it gets water from the juicy plants it eats.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Explorers (Arabian oryx); Animal Diversity Web, University of Michigan (Oryx leucoryx); Al Ain Zoo (Arabian oryx); Fossil Rim Wildlife Center (Arabian oryx).\n\n#TheAnimatedZoo #Oryx #DesertAnimals #AnimalsWithHorns #KidsCartoon #KidsLearning",
+  "tags": [
+   "oryx",
+   "oryx for kids",
+   "arabian oryx",
+   "desert animals for kids",
+   "animals with horns",
+   "antelope for kids",
+   "desert cartoon",
+   "baby camel",
+   "camel cartoon",
+   "how animals stay cool",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep65.jpg",
+  "thumb_text": "STICKS?",
+  "seconds": 386.6,
+  "hashtags_topic": [
+   "#Oryx",
+   "#DesertAnimals",
+   "#AnimalsWithHorns"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Oryx",
+   "#DesertAnimals",
+   "#AnimalsWithHorns",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

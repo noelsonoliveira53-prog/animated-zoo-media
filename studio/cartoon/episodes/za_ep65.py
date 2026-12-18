@@ -440,6 +440,6 @@ SHOTS += QUIZ + [
 # thumbnail (thumb.py): one object: two long straight horns poking up behind a golden dune; 1 word, none of the title's words
 THUMBS = {
     "za_ep65": {"place": "sandflat", "cam": (960, 540, 1920), "actors": [],
-                "props": [(A.horn_thumb, 1180, 640, .95), (A.ridge, 1100, 620, 1.0)],
-                "words": [("STICKS?", 520, 250, 150, "sun", -5)]},
+                "props": [(A.horn_thumb, 1240, 668, 1.0), (A.ridge, 1100, 700, 1.0)],
+                "words": [("STICKS?", 500, 300, 190, "sun", -5)]},
 }

@@ -1,0 +1,2251 @@
+{
+ "id": "zc_ep55_short2",
+ "total": 88.81679166666669,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 88.8,
+  "shots": 15,
+  "visual_changes": 103,
+  "mean_gap": 0.86,
+  "longest_gap": 4.63,
+  "longest_gap_at": 7.6,
+  "over_6s": [],
+  "places": [
+   "darkwood",
+   "glidewood"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 88.8,
+  "first_words_at": 0.42,
+  "shot_mean": 5.92,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "261/261",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 32.7,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "under the tall trees hook: no bumps?"
+  ],
+  [
+   0.02,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   0.02,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   0.4,
+   "action",
+   "Puff calls: the sound goes out"
+  ],
+  [
+   4.19,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "under the tall trees Puff calls: the sound hits the tree"
+  ],
+  [
+   5.02,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   5.02,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   7.56,
+   "action",
+   "Puff calls: the sound goes out"
+  ],
+  [
+   7.56,
+   "word",
+   "A CALL!"
+  ],
+  [
+   12.19,
+   "action",
+   "the sound reaches the tree"
+  ],
+  [
+   12.19,
+   "word",
+   "BUMP!"
+  ],
+  [
+   13.12,
+   "new place",
+   "the picture board fact: call and echo"
+  ],
+  [
+   14.22,
+   "action",
+   "the call goes out"
+  ],
+  [
+   14.22,
+   "word",
+   "CALL"
+  ],
+  [
+   18.19,
+   "action",
+   "the echo comes back"
+  ],
+  [
+   21.01,
+   "word",
+   "ECHO"
+  ],
+  [
+   22.58,
+   "action",
+   "the bat listens"
+  ],
+  [
+   23.75,
+   "new place",
+   "under the tall trees Milo: like an echo by a rock"
+  ],
+  [
+   23.77,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   25.62,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   25.62,
+   "word",
+   "HELLO!"
+  ],
+  [
+   26.69,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   28.24,
+   "word",
+   "...HELLO!"
+  ],
+  [
+   29.05,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.69,
+   "new shot",
+   "under the tall trees Puff: just like that"
+  ],
+  [
+   29.71,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   29.71,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   29.82,
+   "action",
+   "puff hops"
+  ],
+  [
+   31.27,
+   "word",
+   "LISTEN!"
+  ],
+  [
+   31.88,
+   "action",
+   "puff nods"
+  ],
+  [
+   33.83,
+   "action",
+   "puff looks wow"
+  ],
+  [
+   34.69,
+   "new shot",
+   "under the tall trees Puff: my echo says tree"
+  ],
+  [
+   34.71,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   34.71,
+   "action",
+   "puff looks wow"
+  ],
+  [
+   34.99,
+   "action",
+   "the echo comes back"
+  ],
+  [
+   35.38,
+   "word",
+   "MY ECHO!"
+  ],
+  [
+   37.24,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   38.09,
+   "action",
+   "puff hops"
+  ],
+  [
+   40.94,
+   "new shot",
+   "under the tall trees around the tree"
+  ],
+  [
+   40.96,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   40.96,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   41.24,
+   "action",
+   "puff flies"
+  ],
+  [
+   42.84,
+   "action",
+   "puff flies"
+  ],
+  [
+   43.25,
+   "word",
+   "NO BUMPS!"
+  ],
+  [
+   45.22,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   45.22,
+   "action",
+   "hazel walks"
+  ],
+  [
+   45.22,
+   "action",
+   "milo flies"
+  ],
+  [
+   47.81,
+   "new shot",
+   "under the tall trees Hazel: I follow your voice"
+  ],
+  [
+   47.83,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   49.0,
+   "action",
+   "hazel walks"
+  ],
+  [
+   50.13,
+   "action",
+   "hazel nods"
+  ],
+  [
+   51.33,
+   "action",
+   "hazel hops"
+  ],
+  [
+   51.33,
+   "word",
+   "SNIFF, SNIFF!"
+  ],
+  [
+   53.44,
+   "new shot",
+   "under the tall trees Milo: I didn't hear it"
+  ],
+  [
+   53.46,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   54.36,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   55.49,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   55.86,
+   "word",
+   "NOT A PEEP!"
+  ],
+  [
+   56.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.5,
+   "new shot",
+   "under the tall trees Puff: too high to hear"
+  ],
+  [
+   57.52,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   57.52,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   59.52,
+   "action",
+   "puff hops"
+  ],
+  [
+   59.52,
+   "word",
+   "SO HIGH!"
+  ],
+  [
+   60.27,
+   "action",
+   "Puff calls: the sound goes out"
+  ],
+  [
+   62.31,
+   "word",
+   "TOO HIGH TO HEAR"
+  ],
+  [
+   63.12,
+   "new shot",
+   "under the tall trees Hazel: can you see?"
+  ],
+  [
+   63.15,
+   "action",
+   "hazel looks"
+  ],
+  [
+   63.15,
+   "action",
+   "hazel looks wow"
+  ],
+  [
+   65.19,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   66.22,
+   "action",
+   "hazel nods"
+  ],
+  [
+   66.22,
+   "word",
+   "SEE?"
+  ],
+  [
+   67.19,
+   "new shot",
+   "under the tall trees Puff: bats are not blind"
+  ],
+  [
+   67.21,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   67.21,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   67.51,
+   "action",
+   "puff hops"
+  ],
+  [
+   68.41,
+   "word",
+   "NOT BLIND!"
+  ],
+  [
+   69.2,
+   "action",
+   "her eyes shine"
+  ],
+  [
+   72.04,
+   "action",
+   "puff hops"
+  ],
+  [
+   72.81,
+   "new place",
+   "between the night trees between the trees"
+  ],
+  [
+   72.83,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   72.83,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   72.97,
+   "word",
+   "CALL..."
+  ],
+  [
+   73.01,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   73.01,
+   "action",
+   "hazel walks"
+  ],
+  [
+   73.01,
+   "action",
+   "milo flies"
+  ],
+  [
+   73.01,
+   "action",
+   "puff flies"
+  ],
+  [
+   73.11,
+   "action",
+   "Puff calls: the sound goes out"
+  ],
+  [
+   73.63,
+   "word",
+   "...LISTEN!"
+  ],
+  [
+   76.66,
+   "action",
+   "hazel hops"
+  ],
+  [
+   78.7,
+   "action",
+   "hazel hops"
+  ],
+  [
+   80.0,
+   "new shot",
+   "between the night trees Milo: the moon again"
+  ],
+  [
+   80.02,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   80.2,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   83.2,
+   "action",
+   "milo hops"
+  ],
+  [
+   83.2,
+   "word",
+   "THE MOON!"
+  ],
+  [
+   84.38,
+   "new shot",
+   "between the night trees Puff: where is my supper?"
+  ],
+  [
+   84.39,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   84.39,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   85.34,
+   "action",
+   "puff hops"
+  ],
+  [
+   86.59,
+   "action",
+   "puff looks wow"
+  ],
+  [
+   87.06,
+   "word",
+   "SUPPER?"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "darkwood",
+   "say": "How does a little bat fly in the dark, and never bump into a tree?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.315833333333333,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.25
+    ],
+    [
+     "does",
+     0.25,
+     0.39
+    ],
+    [
+     "a",
+     0.39,
+     0.43
+    ],
+    [
+     "little",
+     0.43,
+     0.63
+    ],
+    [
+     "bat",
+     0.63,
+     1.03
+    ],
+    [
+     "fly",
+     1.03,
+     1.46
+    ],
+    [
+     "in",
+     1.46,
+     1.61
+    ],
+    [
+     "the",
+     1.61,
+     1.68
+    ],
+    [
+     "dark,",
+     1.68,
+     2.23
+    ],
+    [
+     "and",
+     2.55,
+     2.7
+    ],
+    [
+     "never",
+     2.7,
+     3.06
+    ],
+    [
+     "bump",
+     3.06,
+     3.44
+    ],
+    [
+     "into",
+     3.44,
+     3.71
+    ],
+    [
+     "a",
+     3.71,
+     3.77
+    ],
+    [
+     "tree?",
+     3.77,
+     4.316
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: no bumps?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Puff opens her mouth, and sends out a call. The sound flies into the dark, and bumps into a big tree.",
+   "t0": 5.0,
+   "t1": 13.125,
+   "v0": 5.275833333333333,
+   "dur": 7.459125,
+   "words": [
+    [
+     "Puff",
+     0.0,
+     0.33
+    ],
+    [
+     "opens",
+     0.33,
+     0.86
+    ],
+    [
+     "her",
+     0.86,
+     0.96
+    ],
+    [
+     "mouth,",
+     0.96,
+     1.64
+    ],
+    [
+     "and",
+     1.64,
+     1.81
+    ],
+    [
+     "sends",
+     1.81,
+     2.11
+    ],
+    [
+     "out",
+     2.11,
+     2.24
+    ],
+    [
+     "a",
+     2.24,
+     2.28
+    ],
+    [
+     "call.",
+     2.28,
+     2.83
+    ],
+    [
+     "The",
+     3.52,
+     3.59
+    ],
+    [
+     "sound",
+     3.59,
+     4.15
+    ],
+    [
+     "flies",
+     4.15,
+     4.71
+    ],
+    [
+     "into",
+     4.71,
+     4.9
+    ],
+    [
+     "the",
+     4.9,
+     4.99
+    ],
+    [
+     "dark,",
+     4.99,
+     5.52
+    ],
+    [
+     "and",
+     5.52,
+     5.82
+    ],
+    [
+     "bumps",
+     5.82,
+     6.22
+    ],
+    [
+     "into",
+     6.22,
+     6.5
+    ],
+    [
+     "a",
+     6.5,
+     6.57
+    ],
+    [
+     "big",
+     6.57,
+     6.91
+    ],
+    [
+     "tree.",
+     6.91,
+     7.459
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Puff calls: the sound hits the tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "A bat sends out calls, from its mouth, or its nose. The sound bounces off things, and comes back, like an echo. And the bat listens.",
+   "t0": 13.125,
+   "t1": 23.75,
+   "v0": 13.274958333333332,
+   "dur": 10.020916666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "bat",
+     0.07,
+     0.47
+    ],
+    [
+     "sends",
+     0.47,
+     0.76
+    ],
+    [
+     "out",
+     0.76,
+     0.95
+    ],
+    [
+     "calls,",
+     0.95,
+     1.58
+    ],
+    [
+     "from",
+     1.58,
+     1.74
+    ],
+    [
+     "its",
+     1.74,
+     1.91
+    ],
+    [
+     "mouth,",
+     1.91,
+     2.55
+    ],
+    [
+     "or",
+     2.55,
+     2.79
+    ],
+    [
+     "its",
+     2.79,
+     2.99
+    ],
+    [
+     "nose.",
+     2.99,
+     3.63
+    ],
+    [
+     "The",
+     4.25,
+     4.34
+    ],
+    [
+     "sound",
+     4.34,
+     4.92
+    ],
+    [
+     "bounces",
+     4.92,
+     5.5
+    ],
+    [
+     "off",
+     5.5,
+     5.8
+    ],
+    [
+     "things,",
+     5.8,
+     6.37
+    ],
+    [
+     "and",
+     6.37,
+     6.53
+    ],
+    [
+     "comes",
+     6.53,
+     6.96
+    ],
+    [
+     "back,",
+     6.96,
+     7.44
+    ],
+    [
+     "like",
+     7.44,
+     7.67
+    ],
+    [
+     "an",
+     7.67,
+     7.74
+    ],
+    [
+     "echo.",
+     7.74,
+     8.32
+    ],
+    [
+     "And",
+     8.84,
+     8.95
+    ],
+    [
+     "the",
+     8.95,
+     9.01
+    ],
+    [
+     "bat",
+     9.01,
+     9.31
+    ],
+    [
+     "listens.",
+     9.31,
+     10.02
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: call and echo",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "An echo? Like when I sing hello near a big rock, and the hello comes back to me?",
+   "t0": 23.75,
+   "t1": 29.6875,
+   "v0": 23.835875,
+   "dur": 5.443083333333333,
+   "words": [
+    [
+     "An",
+     0.01,
+     0.12
+    ],
+    [
+     "echo?",
+     0.12,
+     0.72
+    ],
+    [
+     "Like",
+     1.01,
+     1.24
+    ],
+    [
+     "when",
+     1.24,
+     1.36
+    ],
+    [
+     "I",
+     1.36,
+     1.46
+    ],
+    [
+     "sing",
+     1.46,
+     1.78
+    ],
+    [
+     "hello",
+     1.78,
+     2.18
+    ],
+    [
+     "near",
+     2.18,
+     2.46
+    ],
+    [
+     "a",
+     2.46,
+     2.51
+    ],
+    [
+     "big",
+     2.51,
+     2.85
+    ],
+    [
+     "rock,",
+     2.85,
+     3.43
+    ],
+    [
+     "and",
+     3.74,
+     3.87
+    ],
+    [
+     "the",
+     3.87,
+     3.93
+    ],
+    [
+     "hello",
+     3.93,
+     4.4
+    ],
+    [
+     "comes",
+     4.4,
+     4.79
+    ],
+    [
+     "back",
+     4.79,
+     5.07
+    ],
+    [
+     "to",
+     5.07,
+     5.21
+    ],
+    [
+     "me?",
+     5.21,
+     5.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: like an echo by a rock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Yes, just like that! But I listen very closely, and my echo tells me what is out there.",
+   "t0": 29.6875,
+   "t1": 34.6875,
+   "v0": 29.818958333333338,
+   "dur": 4.605583333333334,
+   "words": [
+    [
+     "Yes,",
+     0.0,
+     0.35
+    ],
+    [
+     "just",
+     0.35,
+     0.56
+    ],
+    [
+     "like",
+     0.56,
+     0.74
+    ],
+    [
+     "that!",
+     0.74,
+     1.15
+    ],
+    [
+     "But",
+     1.15,
+     1.32
+    ],
+    [
+     "I",
+     1.32,
+     1.45
+    ],
+    [
+     "listen",
+     1.45,
+     1.81
+    ],
+    [
+     "very",
+     1.81,
+     2.06
+    ],
+    [
+     "closely,",
+     2.06,
+     2.66
+    ],
+    [
+     "and",
+     2.66,
+     2.77
+    ],
+    [
+     "my",
+     2.77,
+     2.89
+    ],
+    [
+     "echo",
+     2.89,
+     3.27
+    ],
+    [
+     "tells",
+     3.27,
+     3.6
+    ],
+    [
+     "me",
+     3.6,
+     3.71
+    ],
+    [
+     "what",
+     3.71,
+     3.84
+    ],
+    [
+     "is",
+     3.84,
+     4.01
+    ],
+    [
+     "out",
+     4.01,
+     4.21
+    ],
+    [
+     "there.",
+     4.21,
+     4.6
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Puff: just like that",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "There's my echo, back in my ears! It tells me there's a big tree, right in front of me. So I fly around it.",
+   "t0": 34.6875,
+   "t1": 40.9375,
+   "v0": 34.96454166666667,
+   "dur": 5.595625,
+   "words": [
+    [
+     "There's",
+     0.0,
+     0.25
+    ],
+    [
+     "my",
+     0.25,
+     0.42
+    ],
+    [
+     "echo,",
+     0.42,
+     0.87
+    ],
+    [
+     "back",
+     0.87,
+     1.15
+    ],
+    [
+     "in",
+     1.15,
+     1.21
+    ],
+    [
+     "my",
+     1.21,
+     1.35
+    ],
+    [
+     "ears!",
+     1.35,
+     1.98
+    ],
+    [
+     "It",
+     2.15,
+     2.28
+    ],
+    [
+     "tells",
+     2.28,
+     2.58
+    ],
+    [
+     "me",
+     2.58,
+     2.69
+    ],
+    [
+     "there's",
+     2.69,
+     2.88
+    ],
+    [
+     "a",
+     2.88,
+     2.92
+    ],
+    [
+     "big",
+     2.92,
+     3.13
+    ],
+    [
+     "tree,",
+     3.13,
+     3.53
+    ],
+    [
+     "right",
+     3.53,
+     3.76
+    ],
+    [
+     "in",
+     3.76,
+     3.86
+    ],
+    [
+     "front",
+     3.86,
+     4.07
+    ],
+    [
+     "of",
+     4.07,
+     4.14
+    ],
+    [
+     "me.",
+     4.14,
+     4.35
+    ],
+    [
+     "So",
+     4.35,
+     4.5
+    ],
+    [
+     "I",
+     4.5,
+     4.59
+    ],
+    [
+     "fly",
+     4.59,
+     4.96
+    ],
+    [
+     "around",
+     4.96,
+     5.3
+    ],
+    [
+     "it.",
+     5.3,
+     5.596
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Puff: my echo says tree",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Puff swoops around the big trunk, and never bumps it. Hazel follows her voice, step by step.",
+   "t0": 40.9375,
+   "t1": 47.8125,
+   "v0": 41.10016666666667,
+   "dur": 6.485416666666667,
+   "words": [
+    [
+     "Puff",
+     0.0,
+     0.33
+    ],
+    [
+     "swoops",
+     0.33,
+     0.83
+    ],
+    [
+     "around",
+     0.83,
+     1.15
+    ],
+    [
+     "the",
+     1.15,
+     1.21
+    ],
+    [
+     "big",
+     1.21,
+     1.49
+    ],
+    [
+     "trunk,",
+     1.49,
+     1.99
+    ],
+    [
+     "and",
+     1.99,
+     2.15
+    ],
+    [
+     "never",
+     2.15,
+     2.44
+    ],
+    [
+     "bumps",
+     2.44,
+     2.85
+    ],
+    [
+     "it.",
+     2.85,
+     3.12
+    ],
+    [
+     "Hazel",
+     3.68,
+     4.12
+    ],
+    [
+     "follows",
+     4.12,
+     4.62
+    ],
+    [
+     "her",
+     4.62,
+     4.72
+    ],
+    [
+     "voice,",
+     4.72,
+     5.38
+    ],
+    [
+     "step",
+     5.38,
+     5.72
+    ],
+    [
+     "by",
+     5.72,
+     5.98
+    ],
+    [
+     "step.",
+     5.98,
+     6.48
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "around the tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "I can't see much in here, but I can follow your voice, Puff. Sniff, sniff, here I come!",
+   "t0": 47.8125,
+   "t1": 53.4375,
+   "v0": 48.12558333333333,
+   "dur": 4.955916666666667,
+   "words": [
+    [
+     "I",
+     0.0,
+     0.08
+    ],
+    [
+     "can't",
+     0.08,
+     0.4
+    ],
+    [
+     "see",
+     0.4,
+     0.53
+    ],
+    [
+     "much",
+     0.53,
+     0.78
+    ],
+    [
+     "in",
+     0.78,
+     0.87
+    ],
+    [
+     "here,",
+     0.87,
+     1.16
+    ],
+    [
+     "but",
+     1.16,
+     1.29
+    ],
+    [
+     "I",
+     1.29,
+     1.36
+    ],
+    [
+     "can",
+     1.36,
+     1.54
+    ],
+    [
+     "follow",
+     1.54,
+     1.87
+    ],
+    [
+     "your",
+     1.87,
+     2.0
+    ],
+    [
+     "voice,",
+     2.0,
+     2.33
+    ],
+    [
+     "Puff.",
+     2.33,
+     2.81
+    ],
+    [
+     "Sniff,",
+     3.2,
+     3.72
+    ],
+    [
+     "sniff,",
+     3.72,
+     4.13
+    ],
+    [
+     "here",
+     4.13,
+     4.38
+    ],
+    [
+     "I",
+     4.38,
+     4.45
+    ],
+    [
+     "come!",
+     4.45,
+     4.956
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Hazel: I follow your voice",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Puff, that's amazing! But I didn't hear your call at all.",
+   "t0": 53.4375,
+   "t1": 57.5,
+   "v0": 53.6215,
+   "dur": 3.420125,
+   "words": [
+    [
+     "Puff,",
+     0.0,
+     0.41
+    ],
+    [
+     "that's",
+     0.41,
+     0.74
+    ],
+    [
+     "amazing!",
+     0.74,
+     1.53
+    ],
+    [
+     "But",
+     1.87,
+     1.98
+    ],
+    [
+     "I",
+     1.98,
+     2.06
+    ],
+    [
+     "didn't",
+     2.06,
+     2.24
+    ],
+    [
+     "hear",
+     2.24,
+     2.43
+    ],
+    [
+     "your",
+     2.43,
+     2.56
+    ],
+    [
+     "call",
+     2.56,
+     2.96
+    ],
+    [
+     "at",
+     2.96,
+     3.07
+    ],
+    [
+     "all.",
+     3.07,
+     3.42
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: I didn't hear it",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "That's because my calls are very, very high. Most bat calls are too high for people to hear.",
+   "t0": 57.5,
+   "t1": 63.125,
+   "v0": 57.581624999999995,
+   "dur": 5.164875,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.29
+    ],
+    [
+     "because",
+     0.29,
+     0.58
+    ],
+    [
+     "my",
+     0.58,
+     0.75
+    ],
+    [
+     "calls",
+     0.75,
+     1.14
+    ],
+    [
+     "are",
+     1.14,
+     1.2
+    ],
+    [
+     "very,",
+     1.2,
+     1.64
+    ],
+    [
+     "very",
+     1.64,
+     1.94
+    ],
+    [
+     "high.",
+     1.94,
+     2.46
+    ],
+    [
+     "Most",
+     2.69,
+     2.93
+    ],
+    [
+     "bat",
+     2.93,
+     3.15
+    ],
+    [
+     "calls",
+     3.15,
+     3.51
+    ],
+    [
+     "are",
+     3.51,
+     3.58
+    ],
+    [
+     "too",
+     3.58,
+     3.84
+    ],
+    [
+     "high",
+     3.84,
+     4.11
+    ],
+    [
+     "for",
+     4.11,
+     4.27
+    ],
+    [
+     "people",
+     4.27,
+     4.62
+    ],
+    [
+     "to",
+     4.62,
+     4.73
+    ],
+    [
+     "hear.",
+     4.73,
+     5.16
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Puff: too high to hear",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "So you can hear the trees in the dark! But Puff, can you see, too?",
+   "t0": 63.125,
+   "t1": 67.1875,
+   "v0": 63.2865,
+   "dur": 3.6782083333333335,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.15
+    ],
+    [
+     "you",
+     0.15,
+     0.29
+    ],
+    [
+     "can",
+     0.29,
+     0.43
+    ],
+    [
+     "hear",
+     0.43,
+     0.66
+    ],
+    [
+     "the",
+     0.66,
+     0.76
+    ],
+    [
+     "trees",
+     0.76,
+     1.17
+    ],
+    [
+     "in",
+     1.17,
+     1.29
+    ],
+    [
+     "the",
+     1.29,
+     1.36
+    ],
+    [
+     "dark!",
+     1.36,
+     1.9
+    ],
+    [
+     "But",
+     1.9,
+     2.25
+    ],
+    [
+     "Puff,",
+     2.25,
+     2.66
+    ],
+    [
+     "can",
+     2.66,
+     2.84
+    ],
+    [
+     "you",
+     2.84,
+     2.93
+    ],
+    [
+     "see,",
+     2.93,
+     3.19
+    ],
+    [
+     "too?",
+     3.19,
+     3.678
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Hazel: can you see?",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Yes! Bats are not blind. We can see, too. But in the deep dark, echoes help me find the way.",
+   "t0": 67.1875,
+   "t1": 72.8125,
+   "v0": 67.50470833333334,
+   "dur": 4.929458333333334,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.35
+    ],
+    [
+     "Bats",
+     0.35,
+     0.66
+    ],
+    [
+     "are",
+     0.66,
+     0.72
+    ],
+    [
+     "not",
+     0.72,
+     0.91
+    ],
+    [
+     "blind.",
+     0.91,
+     1.42
+    ],
+    [
+     "We",
+     1.42,
+     1.53
+    ],
+    [
+     "can",
+     1.53,
+     1.7
+    ],
+    [
+     "see,",
+     1.7,
+     1.95
+    ],
+    [
+     "too.",
+     1.95,
+     2.38
+    ],
+    [
+     "But",
+     2.54,
+     2.66
+    ],
+    [
+     "in",
+     2.66,
+     2.75
+    ],
+    [
+     "the",
+     2.75,
+     2.81
+    ],
+    [
+     "deep",
+     2.81,
+     3.08
+    ],
+    [
+     "dark,",
+     3.08,
+     3.42
+    ],
+    [
+     "echoes",
+     3.42,
+     3.88
+    ],
+    [
+     "help",
+     3.88,
+     4.06
+    ],
+    [
+     "me",
+     4.06,
+     4.18
+    ],
+    [
+     "find",
+     4.18,
+     4.47
+    ],
+    [
+     "the",
+     4.47,
+     4.54
+    ],
+    [
+     "way.",
+     4.54,
+     4.929
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Puff: bats are not blind",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glidewood",
+   "say": "Call, and listen. Call, and listen. Puff zips between the trees, and leads her friends along.",
+   "t0": 72.8125,
+   "t1": 80.0,
+   "v0": 72.97416666666668,
+   "dur": 6.6805,
+   "words": [
+    [
+     "Call,",
+     0.0,
+     0.49
+    ],
+    [
+     "and",
+     0.49,
+     0.66
+    ],
+    [
+     "listen.",
+     0.66,
+     1.2
+    ],
+    [
+     "Call,",
+     1.63,
+     2.17
+    ],
+    [
+     "and",
+     2.17,
+     2.36
+    ],
+    [
+     "listen.",
+     2.36,
+     2.9
+    ],
+    [
+     "Puff",
+     3.4,
+     3.69
+    ],
+    [
+     "zips",
+     3.69,
+     4.1
+    ],
+    [
+     "between",
+     4.1,
+     4.44
+    ],
+    [
+     "the",
+     4.44,
+     4.52
+    ],
+    [
+     "trees,",
+     4.52,
+     5.16
+    ],
+    [
+     "and",
+     5.16,
+     5.33
+    ],
+    [
+     "leads",
+     5.33,
+     5.64
+    ],
+    [
+     "her",
+     5.64,
+     5.73
+    ],
+    [
+     "friends",
+     5.73,
+     6.15
+    ],
+    [
+     "along.",
+     6.15,
+     6.68
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "between the trees",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glidewood",
+   "say": "Look, the trees are opening up! I can see the moon again.",
+   "t0": 80.0,
+   "t1": 84.375,
+   "v0": 80.19466666666668,
+   "dur": 3.8785416666666666,
+   "words": [
+    [
+     "Look,",
+     0.01,
+     0.43
+    ],
+    [
+     "the",
+     0.43,
+     0.54
+    ],
+    [
+     "trees",
+     0.54,
+     1.03
+    ],
+    [
+     "are",
+     1.03,
+     1.14
+    ],
+    [
+     "opening",
+     1.14,
+     1.65
+    ],
+    [
+     "up!",
+     1.65,
+     1.96
+    ],
+    [
+     "I",
+     2.35,
+     2.49
+    ],
+    [
+     "can",
+     2.49,
+     2.69
+    ],
+    [
+     "see",
+     2.69,
+     2.93
+    ],
+    [
+     "the",
+     2.93,
+     3.01
+    ],
+    [
+     "moon",
+     3.01,
+     3.35
+    ],
+    [
+     "again.",
+     3.35,
+     3.879
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: the moon again",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glidewood",
+   "say": "And there's the moon pond, shining! Now, where is my supper hiding?",
+   "t0": 84.375,
+   "t1": 88.41679166666668,
+   "v0": 84.61320833333335,
+   "dur": 3.383583333333333,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.15
+    ],
+    [
+     "there's",
+     0.15,
+     0.37
+    ],
+    [
+     "the",
+     0.37,
+     0.45
+    ],
+    [
+     "moon",
+     0.45,
+     0.73
+    ],
+    [
+     "pond,",
+     0.73,
+     1.21
+    ],
+    [
+     "shining!",
+     1.21,
+     1.7
+    ],
+    [
+     "Now,",
+     1.7,
+     1.98
+    ],
+    [
+     "where",
+     1.98,
+     2.16
+    ],
+    [
+     "is",
+     2.16,
+     2.29
+    ],
+    [
+     "my",
+     2.29,
+     2.45
+    ],
+    [
+     "supper",
+     2.45,
+     2.8
+    ],
+    [
+     "hiding?",
+     2.8,
+     3.38
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Puff: where is my supper?",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

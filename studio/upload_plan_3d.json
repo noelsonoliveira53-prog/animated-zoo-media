@@ -8272,13 +8272,44 @@
   "date": "2026-12-23",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "How Do Bats Find Their Way in the Dark?",
-  "note": "Claimed Dec 19 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfW9Co2o254z3xRLpPy): Night forest week, how bats find their way in the dark, a FLOW lesson. in_production.",
-  "series": "Animal Facts with Milo"
+  "note": "Claimed and built Dec 19 2026 by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfW9Co2o254z3xRLpPy): Night forest week, how bats find their way in the dark, a FLOW lesson (one story without stops, one random quiz at the end): one night in the wood with Puff the little bat, Hazel the hedgehog and Milo: Puff wakes at dusk, hanging upside down (so she can just let go and fly); she wants a moth for supper at the moon pond; under the tall trees it is too dark for Milo; Puff calls and listens for the echo, flies round the big tree; most bat calls are too high for people to hear; bats are not blind; at the pond the echo finds a moth, her calls come quick, quick, quick, snap; a bat can eat over a thousand tiny insects in one night; at dawn she hangs upside down to sleep. Facts read at the source that day (NPS, Maryland DNR, Ask A Biologist, Field Museum, IFAW, Children's Museum of Indianapolis; quotes in the episode docstring). New pictures in art_zc_ep55.py (Puff asleep, the branch tree, sound rings, three boards), not seen by the owner yet; Puff speaks for the first time (voice af_jessica with Poppy's settings). Run note docs/cartoon/runs/zc_ep55.md. NOT uploaded: the daily run schedules it.",
+  "series": "Animal Facts with Milo",
+  "description": "How do bats find their way in the dark? When the moon comes up, Puff the little bat wakes up hungry, and the way to the moon pond goes under the tall, dark trees. Spend one night in the wood with Puff, Hazel the hedgehog and Milo the bluebird: a gentle night forest animal story for ages 2-6, with a little quiz at the end.\nKids see that bats rest in the daytime, hanging upside down, and fly at night; that hanging upside down, a bat can just let go and fly; that a bat sends out calls from its mouth or nose and listens for the echo that bounces back; that the echo tells it where things are, how big they are and their shape, so it flies around trees and finds insects like moths; that most bat calls are too high for people to hear; that bats are not blind; and that a bat can eat over a thousand tiny insects in one night.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Park Service (Echolocation - Bats; Pipe Spring National Monument, Bats); Maryland Department of Natural Resources (Bat Echolocation); Ask A Biologist, Arizona State University (Echolocation); Field Museum (Do All Bats Echolocate?); International Fund for Animal Welfare (Facts About Bats); The Children's Museum of Indianapolis (Why Do Bats Sleep Upside Down?).\n\n#TheAnimatedZoo #Bats #NightAnimals #AnimalFacts #KidsLearning",
+  "tags": [
+   "how do bats find their way in the dark",
+   "bats for kids",
+   "bat facts for kids",
+   "echolocation for kids",
+   "bat echolocation",
+   "nocturnal animals for kids",
+   "night animals for kids",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Puff the bat",
+   "Hazel the hedgehog",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep55.jpg",
+  "thumb_text": "ECHO!",
+  "seconds": 342.1,
+  "hashtags_topic": [
+   "#Bats",
+   "#NightAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Bats",
+   "#NightAnimals",
+   "#AnimalFacts",
+   "#KidsLearning"
+  ]
  },
  {
   "file": "cartoon/za_ep67.mp4",

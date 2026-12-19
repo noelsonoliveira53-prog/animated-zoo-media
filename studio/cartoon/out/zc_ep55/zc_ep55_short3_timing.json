@@ -1,0 +1,2112 @@
+{
+ "id": "zc_ep55_short3",
+ "total": 89.90208333333335,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.9,
+  "shots": 15,
+  "visual_changes": 97,
+  "mean_gap": 0.93,
+  "longest_gap": 5.14,
+  "longest_gap_at": 62.7,
+  "over_6s": [],
+  "places": [
+   "moonpond",
+   "dawn_wood"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 89.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.99,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "239/239",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 28.4,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the moonlit pond hook: find a moth?"
+  ],
+  [
+   0.02,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   0.02,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   0.02,
+   "action",
+   "the moth flutters"
+  ],
+  [
+   0.02,
+   "action",
+   "the moth flutters"
+  ],
+  [
+   4.17,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "the moonlit pond the moon pond: a moth"
+  ],
+  [
+   5.02,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   5.02,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   5.02,
+   "action",
+   "the moth flutters"
+  ],
+  [
+   5.02,
+   "action",
+   "the moth flutters about"
+  ],
+  [
+   5.2,
+   "action",
+   "hazel walks"
+  ],
+  [
+   5.2,
+   "action",
+   "puff flies"
+  ],
+  [
+   8.55,
+   "word",
+   "A MOTH!"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the moonlit pond Puff: I'll listen for the moth"
+  ],
+  [
+   11.89,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   11.89,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   12.75,
+   "action",
+   "puff nods"
+  ],
+  [
+   12.75,
+   "word",
+   "SHH!"
+  ],
+  [
+   14.87,
+   "action",
+   "puff looks wow"
+  ],
+  [
+   15.62,
+   "new place",
+   "the picture board (pink) fact: the echo finds the moth"
+  ],
+  [
+   15.82,
+   "action",
+   "the calls go out"
+  ],
+  [
+   15.82,
+   "action",
+   "the moth flutters"
+  ],
+  [
+   17.32,
+   "action",
+   "the echo comes back"
+  ],
+  [
+   19.02,
+   "word",
+   "HOW BIG?"
+  ],
+  [
+   20.38,
+   "word",
+   "WHAT SHAPE?"
+  ],
+  [
+   25.31,
+   "new place",
+   "the moonlit pond quick calls, closer"
+  ],
+  [
+   25.33,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   25.33,
+   "action",
+   "the moth flutters"
+  ],
+  [
+   25.51,
+   "action",
+   "Puff flies closer"
+  ],
+  [
+   25.61,
+   "action",
+   "Puff calls: the sound goes out"
+  ],
+  [
+   28.77,
+   "action",
+   "the calls come quick"
+  ],
+  [
+   28.77,
+   "word",
+   "QUICK, QUICK!"
+  ],
+  [
+   32.5,
+   "new shot",
+   "the moonlit pond snap: supper"
+  ],
+  [
+   32.52,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   32.52,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   32.52,
+   "action",
+   "the moth flutters"
+  ],
+  [
+   32.93,
+   "action",
+   "Puff darts"
+  ],
+  [
+   32.93,
+   "action",
+   "the moth is caught"
+  ],
+  [
+   32.93,
+   "word",
+   "SNAP!"
+  ],
+  [
+   36.24,
+   "action",
+   "puff hops"
+  ],
+  [
+   37.19,
+   "new shot",
+   "the moonlit pond Milo: you found it"
+  ],
+  [
+   37.21,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   37.7,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   38.54,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   39.07,
+   "word",
+   "ONE TINY MOTH"
+  ],
+  [
+   40.13,
+   "action",
+   "milo hops"
+  ],
+  [
+   40.94,
+   "new shot",
+   "the moonlit pond Puff: a thousand insects"
+  ],
+  [
+   40.96,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   40.96,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   41.42,
+   "action",
+   "puff hops"
+  ],
+  [
+   44.58,
+   "action",
+   "puff hops"
+  ],
+  [
+   44.58,
+   "word",
+   "OVER 1,000!"
+  ],
+  [
+   47.19,
+   "new shot",
+   "the moonlit pond Hazel: the trick works"
+  ],
+  [
+   47.21,
+   "action",
+   "hazel looks wow"
+  ],
+  [
+   47.55,
+   "action",
+   "hazel hops"
+  ],
+  [
+   48.29,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   51.06,
+   "action",
+   "hazel nods"
+  ],
+  [
+   51.06,
+   "word",
+   "IT WORKS!"
+  ],
+  [
+   51.88,
+   "new shot",
+   "the moonlit pond Milo: call, then listen"
+  ],
+  [
+   51.9,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   53.87,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   55.48,
+   "action",
+   "milo hops"
+  ],
+  [
+   55.48,
+   "word",
+   "CALL"
+  ],
+  [
+   57.57,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.57,
+   "word",
+   "ECHO!"
+  ],
+  [
+   58.44,
+   "new shot",
+   "the moonlit pond Puff: home before the sun"
+  ],
+  [
+   58.46,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   58.46,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   59.49,
+   "action",
+   "puff nods"
+  ],
+  [
+   60.37,
+   "action",
+   "puff hops"
+  ],
+  [
+   60.37,
+   "word",
+   "HOME!"
+  ],
+  [
+   62.5,
+   "new place",
+   "the edge of the wood at dawn dawn"
+  ],
+  [
+   62.52,
+   "action",
+   "hazel looks sleepy"
+  ],
+  [
+   62.52,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   62.7,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   62.7,
+   "action",
+   "hazel walks"
+  ],
+  [
+   62.7,
+   "action",
+   "milo flies"
+  ],
+  [
+   62.7,
+   "action",
+   "puff flies"
+  ],
+  [
+   67.84,
+   "word",
+   "MORNING!"
+  ],
+  [
+   70.0,
+   "new shot",
+   "the edge of the wood at dawn Puff home upside down"
+  ],
+  [
+   70.02,
+   "action",
+   "puffb flaps her wings"
+  ],
+  [
+   70.2,
+   "action",
+   "puffb flies"
+  ],
+  [
+   72.47,
+   "action",
+   "Puff grabs the branch"
+  ],
+  [
+   74.1,
+   "action",
+   "puff sways on her branch"
+  ],
+  [
+   74.6,
+   "word",
+   "COZY!"
+  ],
+  [
+   77.5,
+   "new shot",
+   "the edge of the wood at dawn Puff: my bedtime"
+  ],
+  [
+   77.52,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   77.7,
+   "action",
+   "puff sways on her branch"
+  ],
+  [
+   80.07,
+   "action",
+   "puff looks sleepy"
+  ],
+  [
+   80.07,
+   "word",
+   "BEDTIME!"
+  ],
+  [
+   81.88,
+   "new shot",
+   "the edge of the wood at dawn asleep again (callback)"
+  ],
+  [
+   81.89,
+   "action",
+   "hazel looks sleepy"
+  ],
+  [
+   82.08,
+   "action",
+   "hazel walks"
+  ],
+  [
+   82.08,
+   "action",
+   "puff sways on her branch"
+  ],
+  [
+   84.86,
+   "action",
+   "zzz"
+  ],
+  [
+   85.76,
+   "word",
+   "SLEEP TIGHT!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "moonpond",
+   "say": "How does a little bat find one tiny moth, in the middle of the night?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.242041666666666,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.21
+    ],
+    [
+     "does",
+     0.21,
+     0.35
+    ],
+    [
+     "a",
+     0.35,
+     0.38
+    ],
+    [
+     "little",
+     0.38,
+     0.6
+    ],
+    [
+     "bat",
+     0.6,
+     0.94
+    ],
+    [
+     "find",
+     0.94,
+     1.36
+    ],
+    [
+     "one",
+     1.36,
+     1.72
+    ],
+    [
+     "tiny",
+     1.72,
+     2.23
+    ],
+    [
+     "moth,",
+     2.23,
+     2.8
+    ],
+    [
+     "in",
+     3.09,
+     3.21
+    ],
+    [
+     "the",
+     3.21,
+     3.27
+    ],
+    [
+     "middle",
+     3.27,
+     3.57
+    ],
+    [
+     "of",
+     3.57,
+     3.66
+    ],
+    [
+     "the",
+     3.66,
+     3.75
+    ],
+    [
+     "night?",
+     3.75,
+     4.24
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: find a moth?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "At the moon pond, the water shines. A little moth flutters in the moonlight, over the water.",
+   "t0": 5.0,
+   "t1": 11.875,
+   "v0": 5.202041666666666,
+   "dur": 6.314291666666667,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.21
+    ],
+    [
+     "moon",
+     0.21,
+     0.59
+    ],
+    [
+     "pond,",
+     0.59,
+     1.16
+    ],
+    [
+     "the",
+     1.16,
+     1.31
+    ],
+    [
+     "water",
+     1.31,
+     1.66
+    ],
+    [
+     "shines.",
+     1.66,
+     2.44
+    ],
+    [
+     "A",
+     3.05,
+     3.1
+    ],
+    [
+     "little",
+     3.1,
+     3.35
+    ],
+    [
+     "moth",
+     3.35,
+     3.77
+    ],
+    [
+     "flutters",
+     3.77,
+     4.34
+    ],
+    [
+     "in",
+     4.34,
+     4.45
+    ],
+    [
+     "the",
+     4.45,
+     4.51
+    ],
+    [
+     "moonlight,",
+     4.51,
+     5.21
+    ],
+    [
+     "over",
+     5.39,
+     5.64
+    ],
+    [
+     "the",
+     5.64,
+     5.75
+    ],
+    [
+     "water.",
+     5.75,
+     6.31
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the moon pond: a moth",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "Shh. I'll call, and listen for an echo from that moth.",
+   "t0": 11.875,
+   "t1": 15.625,
+   "v0": 12.056333333333331,
+   "dur": 3.3749583333333333,
+   "words": [
+    [
+     "Shh.",
+     0.69,
+     0.81
+    ],
+    [
+     "I'll",
+     0.81,
+     1.0
+    ],
+    [
+     "call,",
+     1.0,
+     1.35
+    ],
+    [
+     "and",
+     1.35,
+     1.46
+    ],
+    [
+     "listen",
+     1.46,
+     1.79
+    ],
+    [
+     "for",
+     1.79,
+     1.98
+    ],
+    [
+     "an",
+     1.98,
+     2.07
+    ],
+    [
+     "echo",
+     2.07,
+     2.45
+    ],
+    [
+     "from",
+     2.45,
+     2.64
+    ],
+    [
+     "that",
+     2.64,
+     2.81
+    ],
+    [
+     "moth.",
+     2.81,
+     3.37
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Puff: I'll listen for the moth",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "The echo tells a bat where something is, how big it is, and what shape it is. That's how many bats find insects, like moths.",
+   "t0": 15.625,
+   "t1": 25.3125,
+   "v0": 15.971291666666664,
+   "dur": 8.900958333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.19
+    ],
+    [
+     "echo",
+     0.19,
+     0.64
+    ],
+    [
+     "tells",
+     0.64,
+     1.0
+    ],
+    [
+     "a",
+     1.0,
+     1.05
+    ],
+    [
+     "bat",
+     1.05,
+     1.35
+    ],
+    [
+     "where",
+     1.35,
+     1.48
+    ],
+    [
+     "something",
+     1.48,
+     2.04
+    ],
+    [
+     "is,",
+     2.04,
+     2.46
+    ],
+    [
+     "how",
+     2.77,
+     3.05
+    ],
+    [
+     "big",
+     3.05,
+     3.38
+    ],
+    [
+     "it",
+     3.38,
+     3.45
+    ],
+    [
+     "is,",
+     3.45,
+     3.98
+    ],
+    [
+     "and",
+     3.98,
+     4.13
+    ],
+    [
+     "what",
+     4.13,
+     4.41
+    ],
+    [
+     "shape",
+     4.41,
+     4.77
+    ],
+    [
+     "it",
+     4.77,
+     4.87
+    ],
+    [
+     "is.",
+     4.87,
+     5.29
+    ],
+    [
+     "That's",
+     5.91,
+     6.23
+    ],
+    [
+     "how",
+     6.23,
+     6.37
+    ],
+    [
+     "many",
+     6.37,
+     6.58
+    ],
+    [
+     "bats",
+     6.58,
+     7.01
+    ],
+    [
+     "find",
+     7.01,
+     7.33
+    ],
+    [
+     "insects,",
+     7.33,
+     8.02
+    ],
+    [
+     "like",
+     8.02,
+     8.21
+    ],
+    [
+     "moths.",
+     8.21,
+     8.9
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: the echo finds the moth",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "As Puff gets close, her calls come faster. Quick, quick, quick! She finds just the right spot.",
+   "t0": 25.3125,
+   "t1": 32.5,
+   "v0": 25.41225,
+   "dur": 6.731625,
+   "words": [
+    [
+     "As",
+     0.0,
+     0.28
+    ],
+    [
+     "Puff",
+     0.28,
+     0.6
+    ],
+    [
+     "gets",
+     0.6,
+     0.87
+    ],
+    [
+     "close,",
+     0.87,
+     1.34
+    ],
+    [
+     "her",
+     1.34,
+     1.47
+    ],
+    [
+     "calls",
+     1.47,
+     1.94
+    ],
+    [
+     "come",
+     1.94,
+     2.16
+    ],
+    [
+     "faster.",
+     2.16,
+     2.91
+    ],
+    [
+     "Quick,",
+     3.36,
+     3.74
+    ],
+    [
+     "quick,",
+     3.74,
+     4.14
+    ],
+    [
+     "quick!",
+     4.14,
+     4.56
+    ],
+    [
+     "She",
+     4.88,
+     5.04
+    ],
+    [
+     "finds",
+     5.04,
+     5.47
+    ],
+    [
+     "just",
+     5.47,
+     5.71
+    ],
+    [
+     "the",
+     5.71,
+     5.79
+    ],
+    [
+     "right",
+     5.79,
+     6.1
+    ],
+    [
+     "spot.",
+     6.1,
+     6.73
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "quick calls, closer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "And, snap! Puff catches her moth, right out of the air. Supper!",
+   "t0": 32.5,
+   "t1": 37.1875,
+   "v0": 32.683875,
+   "dur": 4.149375,
+   "words": [
+    [
+     "And,",
+     0.01,
+     0.25
+    ],
+    [
+     "snap!",
+     0.25,
+     0.79
+    ],
+    [
+     "Puff",
+     0.79,
+     1.12
+    ],
+    [
+     "catches",
+     1.12,
+     1.58
+    ],
+    [
+     "her",
+     1.58,
+     1.66
+    ],
+    [
+     "moth,",
+     1.66,
+     2.16
+    ],
+    [
+     "right",
+     2.16,
+     2.47
+    ],
+    [
+     "out",
+     2.47,
+     2.58
+    ],
+    [
+     "of",
+     2.58,
+     2.65
+    ],
+    [
+     "the",
+     2.65,
+     2.87
+    ],
+    [
+     "air.",
+     2.87,
+     3.15
+    ],
+    [
+     "Supper!",
+     3.56,
+     4.149
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "snap: supper",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "Wow, Puff! You found one tiny moth, in the dark!",
+   "t0": 37.1875,
+   "t1": 40.9375,
+   "v0": 37.37325,
+   "dur": 3.3413333333333335,
+   "words": [
+    [
+     "Wow,",
+     0.01,
+     0.33
+    ],
+    [
+     "Puff!",
+     0.33,
+     0.86
+    ],
+    [
+     "You",
+     1.08,
+     1.17
+    ],
+    [
+     "found",
+     1.17,
+     1.49
+    ],
+    [
+     "one",
+     1.49,
+     1.7
+    ],
+    [
+     "tiny",
+     1.7,
+     2.14
+    ],
+    [
+     "moth,",
+     2.14,
+     2.55
+    ],
+    [
+     "in",
+     2.55,
+     2.69
+    ],
+    [
+     "the",
+     2.69,
+     2.76
+    ],
+    [
+     "dark!",
+     2.76,
+     3.34
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: you found it",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "Mmm, yummy! And there are lots more. A bat can eat over a thousand tiny insects in one night!",
+   "t0": 40.9375,
+   "t1": 47.1875,
+   "v0": 41.25458333333333,
+   "dur": 5.471416666666666,
+   "words": [
+    [
+     "Mmm,",
+     0.1,
+     0.17
+    ],
+    [
+     "yummy!",
+     0.17,
+     0.37
+    ],
+    [
+     "And",
+     0.37,
+     0.86
+    ],
+    [
+     "there",
+     0.86,
+     1.28
+    ],
+    [
+     "are",
+     1.28,
+     1.36
+    ],
+    [
+     "lots",
+     1.36,
+     1.77
+    ],
+    [
+     "more.",
+     1.77,
+     2.19
+    ],
+    [
+     "A",
+     2.51,
+     2.6
+    ],
+    [
+     "bat",
+     2.6,
+     2.84
+    ],
+    [
+     "can",
+     2.84,
+     2.97
+    ],
+    [
+     "eat",
+     2.97,
+     3.13
+    ],
+    [
+     "over",
+     3.13,
+     3.3
+    ],
+    [
+     "a",
+     3.3,
+     3.33
+    ],
+    [
+     "thousand",
+     3.33,
+     3.91
+    ],
+    [
+     "tiny",
+     3.91,
+     4.27
+    ],
+    [
+     "insects",
+     4.27,
+     4.69
+    ],
+    [
+     "in",
+     4.69,
+     4.77
+    ],
+    [
+     "one",
+     4.77,
+     4.96
+    ],
+    [
+     "night!",
+     4.96,
+     5.47
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Puff: a thousand insects",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "Over a thousand! That's a lot of supper, Puff. Your echo trick really works!",
+   "t0": 47.1875,
+   "t1": 51.875,
+   "v0": 47.266,
+   "dur": 4.307791666666667,
+   "words": [
+    [
+     "Over",
+     0.0,
+     0.25
+    ],
+    [
+     "a",
+     0.25,
+     0.28
+    ],
+    [
+     "thousand!",
+     0.28,
+     1.02
+    ],
+    [
+     "That's",
+     1.02,
+     1.31
+    ],
+    [
+     "a",
+     1.31,
+     1.34
+    ],
+    [
+     "lot",
+     1.34,
+     1.56
+    ],
+    [
+     "of",
+     1.56,
+     1.63
+    ],
+    [
+     "supper,",
+     1.63,
+     2.04
+    ],
+    [
+     "Puff.",
+     2.04,
+     2.5
+    ],
+    [
+     "Your",
+     2.74,
+     2.91
+    ],
+    [
+     "echo",
+     2.91,
+     3.21
+    ],
+    [
+     "trick",
+     3.21,
+     3.51
+    ],
+    [
+     "really",
+     3.51,
+     3.79
+    ],
+    [
+     "works!",
+     3.79,
+     4.308
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Hazel: the trick works",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "So that's how a bat finds its way in the dark: it calls, then listens for the echo.",
+   "t0": 51.875,
+   "t1": 58.4375,
+   "v0": 52.113791666666664,
+   "dur": 6.0449166666666665,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.2
+    ],
+    [
+     "that's",
+     0.2,
+     0.57
+    ],
+    [
+     "how",
+     0.57,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.83
+    ],
+    [
+     "bat",
+     0.83,
+     1.22
+    ],
+    [
+     "finds",
+     1.22,
+     1.62
+    ],
+    [
+     "its",
+     1.62,
+     1.76
+    ],
+    [
+     "way",
+     1.76,
+     2.0
+    ],
+    [
+     "in",
+     2.0,
+     2.1
+    ],
+    [
+     "the",
+     2.1,
+     2.18
+    ],
+    [
+     "dark:",
+     2.18,
+     2.72
+    ],
+    [
+     "it",
+     3.23,
+     3.37
+    ],
+    [
+     "calls,",
+     3.37,
+     4.03
+    ],
+    [
+     "then",
+     4.27,
+     4.5
+    ],
+    [
+     "listens",
+     4.5,
+     5.12
+    ],
+    [
+     "for",
+     5.12,
+     5.28
+    ],
+    [
+     "the",
+     5.28,
+     5.46
+    ],
+    [
+     "echo.",
+     5.46,
+     6.04
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: call, then listen",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "I'll catch a few more, and then fly home, before the sun comes up.",
+   "t0": 58.4375,
+   "t1": 62.5,
+   "v0": 58.69870833333333,
+   "dur": 3.404875,
+   "words": [
+    [
+     "I'll",
+     0.03,
+     0.22
+    ],
+    [
+     "catch",
+     0.22,
+     0.55
+    ],
+    [
+     "a",
+     0.55,
+     0.58
+    ],
+    [
+     "few",
+     0.58,
+     0.79
+    ],
+    [
+     "more,",
+     0.79,
+     1.07
+    ],
+    [
+     "and",
+     1.07,
+     1.2
+    ],
+    [
+     "then",
+     1.2,
+     1.34
+    ],
+    [
+     "fly",
+     1.34,
+     1.67
+    ],
+    [
+     "home,",
+     1.67,
+     2.13
+    ],
+    [
+     "before",
+     2.13,
+     2.36
+    ],
+    [
+     "the",
+     2.36,
+     2.46
+    ],
+    [
+     "sun",
+     2.46,
+     2.73
+    ],
+    [
+     "comes",
+     2.73,
+     3.04
+    ],
+    [
+     "up.",
+     3.04,
+     3.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Puff: home before the sun",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dawn_wood",
+   "say": "All night long, Puff flies, and calls, and listens. Then the sky turns pink, and the sun peeps up.",
+   "t0": 62.5,
+   "t1": 70.0,
+   "v0": 62.643583333333325,
+   "dur": 7.1001666666666665,
+   "words": [
+    [
+     "All",
+     0.0,
+     0.22
+    ],
+    [
+     "night",
+     0.22,
+     0.48
+    ],
+    [
+     "long,",
+     0.48,
+     0.92
+    ],
+    [
+     "Puff",
+     0.92,
+     1.25
+    ],
+    [
+     "flies,",
+     1.25,
+     1.95
+    ],
+    [
+     "and",
+     1.95,
+     2.09
+    ],
+    [
+     "calls,",
+     2.09,
+     2.68
+    ],
+    [
+     "and",
+     2.68,
+     2.78
+    ],
+    [
+     "listens.",
+     2.78,
+     3.42
+    ],
+    [
+     "Then",
+     4.01,
+     4.24
+    ],
+    [
+     "the",
+     4.24,
+     4.31
+    ],
+    [
+     "sky",
+     4.31,
+     4.75
+    ],
+    [
+     "turns",
+     4.75,
+     5.2
+    ],
+    [
+     "pink,",
+     5.2,
+     5.68
+    ],
+    [
+     "and",
+     5.68,
+     6.01
+    ],
+    [
+     "the",
+     6.01,
+     6.07
+    ],
+    [
+     "sun",
+     6.07,
+     6.41
+    ],
+    [
+     "peeps",
+     6.41,
+     6.79
+    ],
+    [
+     "up.",
+     6.79,
+     7.1
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "dawn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dawn_wood",
+   "say": "Puff flies home to her branch, holds on with her feet, and hangs upside down, cozy and full.",
+   "t0": 70.0,
+   "t1": 77.5,
+   "v0": 70.28375,
+   "dur": 6.990708333333333,
+   "words": [
+    [
+     "Puff",
+     0.0,
+     0.22
+    ],
+    [
+     "flies",
+     0.22,
+     0.78
+    ],
+    [
+     "home",
+     0.78,
+     1.04
+    ],
+    [
+     "to",
+     1.04,
+     1.14
+    ],
+    [
+     "her",
+     1.14,
+     1.25
+    ],
+    [
+     "branch,",
+     1.25,
+     1.83
+    ],
+    [
+     "holds",
+     2.19,
+     2.56
+    ],
+    [
+     "on",
+     2.56,
+     2.76
+    ],
+    [
+     "with",
+     2.76,
+     2.9
+    ],
+    [
+     "her",
+     2.9,
+     2.99
+    ],
+    [
+     "feet,",
+     2.99,
+     3.5
+    ],
+    [
+     "and",
+     3.69,
+     3.82
+    ],
+    [
+     "hangs",
+     3.82,
+     4.32
+    ],
+    [
+     "upside",
+     4.32,
+     4.84
+    ],
+    [
+     "down,",
+     4.84,
+     5.4
+    ],
+    [
+     "cozy",
+     5.65,
+     6.34
+    ],
+    [
+     "and",
+     6.34,
+     6.51
+    ],
+    [
+     "full.",
+     6.51,
+     6.99
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Puff home upside down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dawn_wood",
+   "say": "Good morning, Hazel! Good morning, Milo! Now it's my bedtime. Sleep tight!",
+   "t0": 77.5,
+   "t1": 81.875,
+   "v0": 77.81445833333333,
+   "dur": 3.7115,
+   "words": [
+    [
+     "Good",
+     0.02,
+     0.16
+    ],
+    [
+     "morning,",
+     0.16,
+     0.48
+    ],
+    [
+     "Hazel!",
+     0.48,
+     0.94
+    ],
+    [
+     "Good",
+     0.94,
+     1.1
+    ],
+    [
+     "morning,",
+     1.1,
+     1.4
+    ],
+    [
+     "Milo!",
+     1.4,
+     1.77
+    ],
+    [
+     "Now",
+     1.77,
+     1.98
+    ],
+    [
+     "it's",
+     1.98,
+     2.12
+    ],
+    [
+     "my",
+     2.12,
+     2.26
+    ],
+    [
+     "bedtime.",
+     2.26,
+     2.86
+    ],
+    [
+     "Sleep",
+     2.86,
+     3.19
+    ],
+    [
+     "tight!",
+     3.19,
+     3.71
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Puff: my bedtime",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dawn_wood",
+   "say": "Hazel curls up in her leafy nest, and Puff shuts her eyes, upside down, just like last night.",
+   "t0": 81.875,
+   "t1": 89.50208333333335,
+   "v0": 82.06595833333334,
+   "dur": 7.016125,
+   "words": [
+    [
+     "Hazel",
+     0.01,
+     0.45
+    ],
+    [
+     "curls",
+     0.45,
+     0.89
+    ],
+    [
+     "up",
+     0.89,
+     1.05
+    ],
+    [
+     "in",
+     1.05,
+     1.13
+    ],
+    [
+     "her",
+     1.13,
+     1.24
+    ],
+    [
+     "leafy",
+     1.24,
+     1.69
+    ],
+    [
+     "nest,",
+     1.69,
+     2.23
+    ],
+    [
+     "and",
+     2.61,
+     2.79
+    ],
+    [
+     "Puff",
+     2.79,
+     3.17
+    ],
+    [
+     "shuts",
+     3.17,
+     3.51
+    ],
+    [
+     "her",
+     3.51,
+     3.69
+    ],
+    [
+     "eyes,",
+     3.69,
+     4.28
+    ],
+    [
+     "upside",
+     4.53,
+     5.1
+    ],
+    [
+     "down,",
+     5.1,
+     5.69
+    ],
+    [
+     "just",
+     5.84,
+     6.09
+    ],
+    [
+     "like",
+     6.09,
+     6.25
+    ],
+    [
+     "last",
+     6.25,
+     6.59
+    ],
+    [
+     "night.",
+     6.59,
+     7.016
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "asleep again (callback)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

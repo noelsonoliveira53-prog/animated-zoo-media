@@ -1,0 +1,2143 @@
+{
+ "id": "zc_ep55_short1",
+ "total": 87.27220833333335,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.3,
+  "shots": 15,
+  "visual_changes": 98,
+  "mean_gap": 0.89,
+  "longest_gap": 4.85,
+  "longest_gap_at": 69.6,
+  "over_6s": [],
+  "places": [
+   "dusk_wood",
+   "darkwood"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 87.3,
+  "first_words_at": 0.42,
+  "shot_mean": 5.82,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "245/245",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 37.1,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the edge of the wood at dusk hook: why hang?"
+  ],
+  [
+   0.2,
+   "action",
+   "puff sways on her branch"
+  ],
+  [
+   0.2,
+   "action",
+   "zzz"
+  ],
+  [
+   2.15,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the edge of the wood at dusk dusk: Hazel comes out"
+  ],
+  [
+   4.08,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   4.26,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   4.26,
+   "action",
+   "milo flies"
+  ],
+  [
+   5.92,
+   "word",
+   "THE MOON!"
+  ],
+  [
+   8.77,
+   "action",
+   "hazel walks"
+  ],
+  [
+   11.48,
+   "action",
+   "hazel hops"
+  ],
+  [
+   11.48,
+   "word",
+   "NIGHT TIME!"
+  ],
+  [
+   12.19,
+   "new shot",
+   "the edge of the wood at dusk Hazel: somebody is asleep"
+  ],
+  [
+   12.21,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   13.16,
+   "action",
+   "hazel nods"
+  ],
+  [
+   14.11,
+   "action",
+   "hazel looks"
+  ],
+  [
+   14.79,
+   "word",
+   "UP THERE!"
+  ],
+  [
+   16.94,
+   "action",
+   "hazel nods"
+  ],
+  [
+   17.81,
+   "new shot",
+   "the edge of the wood at dusk Puff asleep upside down"
+  ],
+  [
+   18.01,
+   "action",
+   "puff sways on her branch"
+  ],
+  [
+   18.01,
+   "action",
+   "zzz"
+  ],
+  [
+   20.09,
+   "word",
+   "UPSIDE DOWN"
+  ],
+  [
+   23.67,
+   "word",
+   "SO SLEEPY"
+  ],
+  [
+   24.71,
+   "word",
+   "ALL DAY"
+  ],
+  [
+   25.94,
+   "new shot",
+   "the edge of the wood at dusk Puff wakes up"
+  ],
+  [
+   25.96,
+   "action",
+   "puff looks wow"
+  ],
+  [
+   26.14,
+   "action",
+   "puff sways on her branch"
+  ],
+  [
+   26.22,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   28.41,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   28.41,
+   "word",
+   "NIGHT!"
+  ],
+  [
+   30.22,
+   "action",
+   "puff hops"
+  ],
+  [
+   31.25,
+   "new place",
+   "the picture board (blue) fact: rest by day, fly by night"
+  ],
+  [
+   31.45,
+   "action",
+   "zzz in the day"
+  ],
+  [
+   32.31,
+   "word",
+   "DAY: REST"
+  ],
+  [
+   36.55,
+   "action",
+   "the night bat flaps"
+  ],
+  [
+   36.55,
+   "word",
+   "NIGHT: FLY"
+  ],
+  [
+   37.77,
+   "action",
+   "the night bat flies up"
+  ],
+  [
+   38.75,
+   "new place",
+   "the edge of the wood at dusk Hazel: why upside down?"
+  ],
+  [
+   38.77,
+   "action",
+   "hazel looks"
+  ],
+  [
+   38.77,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   38.77,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   39.99,
+   "action",
+   "hazel nods"
+  ],
+  [
+   39.99,
+   "word",
+   "WHY?"
+  ],
+  [
+   41.64,
+   "action",
+   "puff sways on her branch"
+  ],
+  [
+   42.5,
+   "new shot",
+   "the edge of the wood at dusk Puff: I can just let go"
+  ],
+  [
+   42.52,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   43.51,
+   "action",
+   "puff sways on her branch"
+  ],
+  [
+   45.14,
+   "word",
+   "LET GO!"
+  ],
+  [
+   46.02,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   47.81,
+   "new shot",
+   "the edge of the wood at dusk Puff drops and flies"
+  ],
+  [
+   47.83,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   49.92,
+   "action",
+   "Puff drops"
+  ],
+  [
+   50.34,
+   "word",
+   "DROP!"
+  ],
+  [
+   51.06,
+   "action",
+   "her wings open"
+  ],
+  [
+   51.06,
+   "action",
+   "puffb flaps her wings"
+  ],
+  [
+   52.75,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   52.75,
+   "action",
+   "puffb flies"
+  ],
+  [
+   52.75,
+   "word",
+   "FLAP, FLAP!"
+  ],
+  [
+   54.69,
+   "new shot",
+   "the edge of the wood at dusk Hazel: down and up"
+  ],
+  [
+   54.71,
+   "action",
+   "hazel looks wow"
+  ],
+  [
+   55.72,
+   "action",
+   "hazel looks"
+  ],
+  [
+   56.89,
+   "action",
+   "hazel looks"
+  ],
+  [
+   56.89,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   57.14,
+   "action",
+   "hazel hops"
+  ],
+  [
+   57.14,
+   "word",
+   "UP, UP!"
+  ],
+  [
+   58.12,
+   "new shot",
+   "the edge of the wood at dusk Puff: a moth for supper (the goal)"
+  ],
+  [
+   58.15,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   58.15,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   58.58,
+   "action",
+   "puff hops"
+  ],
+  [
+   59.47,
+   "action",
+   "puff hops"
+  ],
+  [
+   59.47,
+   "word",
+   "A MOTH!"
+  ],
+  [
+   64.06,
+   "new shot",
+   "the edge of the wood at dusk Milo: we'll come too"
+  ],
+  [
+   64.08,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   64.36,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   67.25,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.37,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   68.37,
+   "word",
+   "TOGETHER!"
+  ],
+  [
+   69.38,
+   "new place",
+   "under the tall trees into the dark wood"
+  ],
+  [
+   69.39,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   69.58,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   69.58,
+   "action",
+   "hazel walks"
+  ],
+  [
+   69.58,
+   "action",
+   "milo flies"
+  ],
+  [
+   69.58,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   69.58,
+   "action",
+   "puff flies"
+  ],
+  [
+   74.43,
+   "word",
+   "DARKER..."
+  ],
+  [
+   76.25,
+   "new shot",
+   "under the tall trees Milo: I can't see the path"
+  ],
+  [
+   76.27,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   77.51,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   79.21,
+   "action",
+   "milo hops"
+  ],
+  [
+   80.54,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   80.79,
+   "word",
+   "WHICH WAY?"
+  ],
+  [
+   81.88,
+   "new shot",
+   "under the tall trees Puff: I have a bat trick"
+  ],
+  [
+   81.89,
+   "action",
+   "puff flaps her wings"
+  ],
+  [
+   81.89,
+   "action",
+   "puff looks happy"
+  ],
+  [
+   82.44,
+   "action",
+   "puff hops"
+  ],
+  [
+   85.1,
+   "action",
+   "puff hops"
+  ],
+  [
+   85.1,
+   "word",
+   "A BAT TRICK!"
+  ],
+  [
+   85.83,
+   "action",
+   "puff looks wow"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "dusk_wood",
+   "say": "Why does a little bat hang upside down, all day long?",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.366875,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.25
+    ],
+    [
+     "does",
+     0.25,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.43
+    ],
+    [
+     "little",
+     0.43,
+     0.61
+    ],
+    [
+     "bat",
+     0.61,
+     0.93
+    ],
+    [
+     "hang",
+     0.93,
+     1.22
+    ],
+    [
+     "upside",
+     1.22,
+     1.73
+    ],
+    [
+     "down,",
+     1.73,
+     2.23
+    ],
+    [
+     "all",
+     2.49,
+     2.7
+    ],
+    [
+     "day",
+     2.7,
+     2.94
+    ],
+    [
+     "long?",
+     2.94,
+     3.367
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why hang?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "The sun is down, and the moon comes up over the wood. Hazel trots out of her leafy nest, ready for the night.",
+   "t0": 4.0625,
+   "t1": 12.1875,
+   "v0": 4.326875,
+   "dur": 7.651291666666666,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "sun",
+     0.09,
+     0.47
+    ],
+    [
+     "is",
+     0.47,
+     0.66
+    ],
+    [
+     "down,",
+     0.66,
+     1.26
+    ],
+    [
+     "and",
+     1.39,
+     1.53
+    ],
+    [
+     "the",
+     1.53,
+     1.59
+    ],
+    [
+     "moon",
+     1.59,
+     2.01
+    ],
+    [
+     "comes",
+     2.01,
+     2.36
+    ],
+    [
+     "up",
+     2.36,
+     2.52
+    ],
+    [
+     "over",
+     2.52,
+     2.72
+    ],
+    [
+     "the",
+     2.72,
+     2.82
+    ],
+    [
+     "wood.",
+     2.82,
+     3.27
+    ],
+    [
+     "Hazel",
+     3.95,
+     4.44
+    ],
+    [
+     "trots",
+     4.44,
+     4.91
+    ],
+    [
+     "out",
+     4.91,
+     5.0
+    ],
+    [
+     "of",
+     5.0,
+     5.08
+    ],
+    [
+     "her",
+     5.08,
+     5.18
+    ],
+    [
+     "leafy",
+     5.18,
+     5.63
+    ],
+    [
+     "nest,",
+     5.63,
+     6.21
+    ],
+    [
+     "ready",
+     6.44,
+     6.81
+    ],
+    [
+     "for",
+     6.81,
+     7.04
+    ],
+    [
+     "the",
+     7.04,
+     7.15
+    ],
+    [
+     "night.",
+     7.15,
+     7.65
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "dusk: Hazel comes out",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Good evening, Milo! Look up there, on that branch. Somebody is still fast asleep.",
+   "t0": 12.1875,
+   "t1": 17.8125,
+   "v0": 12.518166666666666,
+   "dur": 4.918416666666666,
+   "words": [
+    [
+     "Good",
+     0.0,
+     0.12
+    ],
+    [
+     "evening,",
+     0.12,
+     0.64
+    ],
+    [
+     "Milo!",
+     0.64,
+     1.27
+    ],
+    [
+     "Look",
+     1.41,
+     1.59
+    ],
+    [
+     "up",
+     1.59,
+     1.76
+    ],
+    [
+     "there,",
+     1.76,
+     1.98
+    ],
+    [
+     "on",
+     1.98,
+     2.09
+    ],
+    [
+     "that",
+     2.09,
+     2.27
+    ],
+    [
+     "branch.",
+     2.27,
+     2.82
+    ],
+    [
+     "Somebody",
+     3.17,
+     3.65
+    ],
+    [
+     "is",
+     3.65,
+     3.73
+    ],
+    [
+     "still",
+     3.73,
+     4.01
+    ],
+    [
+     "fast",
+     4.01,
+     4.42
+    ],
+    [
+     "asleep.",
+     4.42,
+     4.918
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Hazel: somebody is asleep",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "It's Puff the little bat, hanging upside down, holding on with her feet. She has slept there all day long.",
+   "t0": 17.8125,
+   "t1": 25.9375,
+   "v0": 17.976583333333334,
+   "dur": 7.47325,
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.23
+    ],
+    [
+     "Puff",
+     0.23,
+     0.57
+    ],
+    [
+     "the",
+     0.57,
+     0.68
+    ],
+    [
+     "little",
+     0.68,
+     0.89
+    ],
+    [
+     "bat,",
+     0.89,
+     1.37
+    ],
+    [
+     "hanging",
+     1.6,
+     2.11
+    ],
+    [
+     "upside",
+     2.11,
+     2.67
+    ],
+    [
+     "down,",
+     2.67,
+     3.39
+    ],
+    [
+     "holding",
+     3.39,
+     3.82
+    ],
+    [
+     "on",
+     3.82,
+     4.05
+    ],
+    [
+     "with",
+     4.05,
+     4.19
+    ],
+    [
+     "her",
+     4.19,
+     4.29
+    ],
+    [
+     "feet.",
+     4.29,
+     4.82
+    ],
+    [
+     "She",
+     5.41,
+     5.59
+    ],
+    [
+     "has",
+     5.59,
+     5.69
+    ],
+    [
+     "slept",
+     5.69,
+     6.1
+    ],
+    [
+     "there",
+     6.1,
+     6.38
+    ],
+    [
+     "all",
+     6.38,
+     6.73
+    ],
+    [
+     "day",
+     6.73,
+     7.01
+    ],
+    [
+     "long.",
+     7.01,
+     7.47
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Puff asleep upside down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Oh! Good evening, Hazel! Good evening, Milo! Is it night already? Then it's my time to wake up!",
+   "t0": 25.9375,
+   "t1": 31.25,
+   "v0": 25.989833333333337,
+   "dur": 4.825583333333333,
+   "words": [
+    [
+     "Oh!",
+     0.01,
+     0.23
+    ],
+    [
+     "Good",
+     0.23,
+     0.41
+    ],
+    [
+     "evening,",
+     0.41,
+     0.73
+    ],
+    [
+     "Hazel!",
+     0.73,
+     1.23
+    ],
+    [
+     "Good",
+     1.23,
+     1.4
+    ],
+    [
+     "evening,",
+     1.4,
+     1.67
+    ],
+    [
+     "Milo!",
+     1.67,
+     2.2
+    ],
+    [
+     "Is",
+     2.2,
+     2.36
+    ],
+    [
+     "it",
+     2.36,
+     2.42
+    ],
+    [
+     "night",
+     2.42,
+     2.69
+    ],
+    [
+     "already?",
+     2.69,
+     3.21
+    ],
+    [
+     "Then",
+     3.33,
+     3.5
+    ],
+    [
+     "it's",
+     3.5,
+     3.66
+    ],
+    [
+     "my",
+     3.66,
+     3.83
+    ],
+    [
+     "time",
+     3.83,
+     4.14
+    ],
+    [
+     "to",
+     4.14,
+     4.23
+    ],
+    [
+     "wake",
+     4.23,
+     4.45
+    ],
+    [
+     "up!",
+     4.45,
+     4.82
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Puff wakes up",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Bats rest in the daytime, often hanging upside down. Then, when night comes, out they fly!",
+   "t0": 31.25,
+   "t1": 38.75,
+   "v0": 31.355416666666674,
+   "dur": 7.011416666666666,
+   "words": [
+    [
+     "Bats",
+     0.0,
+     0.44
+    ],
+    [
+     "rest",
+     0.44,
+     0.79
+    ],
+    [
+     "in",
+     0.79,
+     0.87
+    ],
+    [
+     "the",
+     0.87,
+     0.95
+    ],
+    [
+     "daytime,",
+     0.95,
+     1.7
+    ],
+    [
+     "often",
+     1.99,
+     2.36
+    ],
+    [
+     "hanging",
+     2.36,
+     2.84
+    ],
+    [
+     "upside",
+     2.84,
+     3.37
+    ],
+    [
+     "down.",
+     3.37,
+     3.87
+    ],
+    [
+     "Then,",
+     4.45,
+     4.94
+    ],
+    [
+     "when",
+     5.05,
+     5.19
+    ],
+    [
+     "night",
+     5.19,
+     5.45
+    ],
+    [
+     "comes,",
+     5.45,
+     6.04
+    ],
+    [
+     "out",
+     6.04,
+     6.26
+    ],
+    [
+     "they",
+     6.26,
+     6.41
+    ],
+    [
+     "fly!",
+     6.41,
+     7.01
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: rest by day, fly by night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Puff, why do you sleep upside down? Doesn't it feel funny?",
+   "t0": 38.75,
+   "t1": 42.5,
+   "v0": 38.90683333333334,
+   "dur": 3.2729583333333334,
+   "words": [
+    [
+     "Puff,",
+     0.0,
+     0.37
+    ],
+    [
+     "why",
+     0.37,
+     0.57
+    ],
+    [
+     "do",
+     0.57,
+     0.67
+    ],
+    [
+     "you",
+     0.67,
+     0.78
+    ],
+    [
+     "sleep",
+     0.78,
+     1.08
+    ],
+    [
+     "upside",
+     1.08,
+     1.52
+    ],
+    [
+     "down?",
+     1.52,
+     1.99
+    ],
+    [
+     "Doesn't",
+     2.2,
+     2.42
+    ],
+    [
+     "it",
+     2.42,
+     2.5
+    ],
+    [
+     "feel",
+     2.5,
+     2.73
+    ],
+    [
+     "funny?",
+     2.73,
+     3.27
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Hazel: why upside down?",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Not for a bat! Hanging upside down, I can just let go, and drop, and fly away. Watch me!",
+   "t0": 42.5,
+   "t1": 47.8125,
+   "v0": 42.71979166666667,
+   "dur": 4.7035,
+   "words": [
+    [
+     "Not",
+     0.0,
+     0.2
+    ],
+    [
+     "for",
+     0.2,
+     0.33
+    ],
+    [
+     "a",
+     0.33,
+     0.36
+    ],
+    [
+     "bat!",
+     0.36,
+     0.79
+    ],
+    [
+     "Hanging",
+     0.79,
+     1.11
+    ],
+    [
+     "upside",
+     1.11,
+     1.5
+    ],
+    [
+     "down,",
+     1.5,
+     1.87
+    ],
+    [
+     "I",
+     1.87,
+     1.94
+    ],
+    [
+     "can",
+     1.94,
+     2.08
+    ],
+    [
+     "just",
+     2.08,
+     2.27
+    ],
+    [
+     "let",
+     2.27,
+     2.42
+    ],
+    [
+     "go,",
+     2.42,
+     2.68
+    ],
+    [
+     "and",
+     2.68,
+     2.82
+    ],
+    [
+     "drop,",
+     2.82,
+     3.18
+    ],
+    [
+     "and",
+     3.18,
+     3.3
+    ],
+    [
+     "fly",
+     3.3,
+     3.58
+    ],
+    [
+     "away.",
+     3.58,
+     4.03
+    ],
+    [
+     "Watch",
+     4.12,
+     4.4
+    ],
+    [
+     "me!",
+     4.4,
+     4.7
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Puff: I can just let go",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Puff lets go of the branch. Down she drops, and out go her wings. Flap, flap, flap!",
+   "t0": 47.8125,
+   "t1": 54.6875,
+   "v0": 47.96329166666667,
+   "dur": 6.4282916666666665,
+   "words": [
+    [
+     "Puff",
+     0.02,
+     0.37
+    ],
+    [
+     "lets",
+     0.37,
+     0.64
+    ],
+    [
+     "go",
+     0.64,
+     0.84
+    ],
+    [
+     "of",
+     0.84,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.02
+    ],
+    [
+     "branch.",
+     1.02,
+     1.61
+    ],
+    [
+     "Down",
+     1.96,
+     2.21
+    ],
+    [
+     "she",
+     2.21,
+     2.38
+    ],
+    [
+     "drops,",
+     2.38,
+     2.9
+    ],
+    [
+     "and",
+     2.9,
+     3.1
+    ],
+    [
+     "out",
+     3.1,
+     3.32
+    ],
+    [
+     "go",
+     3.32,
+     3.53
+    ],
+    [
+     "her",
+     3.53,
+     3.68
+    ],
+    [
+     "wings.",
+     3.68,
+     4.3
+    ],
+    [
+     "Flap,",
+     4.79,
+     5.35
+    ],
+    [
+     "flap,",
+     5.35,
+     5.85
+    ],
+    [
+     "flap!",
+     5.85,
+     6.428
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Puff drops and flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Wow, Puff! Down you dropped, and then up you flew!",
+   "t0": 54.6875,
+   "t1": 58.125,
+   "v0": 54.931583333333336,
+   "dur": 2.698958333333333,
+   "words": [
+    [
+     "Wow,",
+     0.0,
+     0.28
+    ],
+    [
+     "Puff!",
+     0.28,
+     0.79
+    ],
+    [
+     "Down",
+     0.79,
+     1.06
+    ],
+    [
+     "you",
+     1.06,
+     1.17
+    ],
+    [
+     "dropped,",
+     1.17,
+     1.68
+    ],
+    [
+     "and",
+     1.68,
+     1.83
+    ],
+    [
+     "then",
+     1.83,
+     1.96
+    ],
+    [
+     "up",
+     1.96,
+     2.09
+    ],
+    [
+     "you",
+     2.09,
+     2.21
+    ],
+    [
+     "flew!",
+     2.21,
+     2.699
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Hazel: down and up",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "I'm so hungry! I want a moth for supper. The best moths are at the moon pond, past the tall trees.",
+   "t0": 58.125,
+   "t1": 64.0625,
+   "v0": 58.170541666666665,
+   "dur": 5.534875,
+   "words": [
+    [
+     "I'm",
+     0.01,
+     0.16
+    ],
+    [
+     "so",
+     0.16,
+     0.41
+    ],
+    [
+     "hungry!",
+     0.41,
+     0.93
+    ],
+    [
+     "I",
+     0.93,
+     1.05
+    ],
+    [
+     "want",
+     1.05,
+     1.27
+    ],
+    [
+     "a",
+     1.27,
+     1.3
+    ],
+    [
+     "moth",
+     1.3,
+     1.66
+    ],
+    [
+     "for",
+     1.66,
+     1.78
+    ],
+    [
+     "supper.",
+     1.78,
+     2.27
+    ],
+    [
+     "The",
+     2.56,
+     2.65
+    ],
+    [
+     "best",
+     2.65,
+     2.94
+    ],
+    [
+     "moths",
+     2.94,
+     3.28
+    ],
+    [
+     "are",
+     3.28,
+     3.36
+    ],
+    [
+     "at",
+     3.36,
+     3.44
+    ],
+    [
+     "the",
+     3.44,
+     3.52
+    ],
+    [
+     "moon",
+     3.52,
+     3.77
+    ],
+    [
+     "pond,",
+     3.77,
+     4.21
+    ],
+    [
+     "past",
+     4.21,
+     4.51
+    ],
+    [
+     "the",
+     4.51,
+     4.59
+    ],
+    [
+     "tall",
+     4.59,
+     4.84
+    ],
+    [
+     "trees.",
+     4.84,
+     5.53
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Puff: a moth for supper (the goal)",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "The moon pond? Hazel and I will come with you! Let's all go together.",
+   "t0": 64.0625,
+   "t1": 69.375,
+   "v0": 64.24541666666667,
+   "dur": 4.737791666666666,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "moon",
+     0.11,
+     0.51
+    ],
+    [
+     "pond?",
+     0.51,
+     1.11
+    ],
+    [
+     "Hazel",
+     1.43,
+     1.98
+    ],
+    [
+     "and",
+     1.98,
+     2.11
+    ],
+    [
+     "I",
+     2.11,
+     2.31
+    ],
+    [
+     "will",
+     2.31,
+     2.48
+    ],
+    [
+     "come",
+     2.48,
+     2.79
+    ],
+    [
+     "with",
+     2.79,
+     3.0
+    ],
+    [
+     "you!",
+     3.0,
+     3.27
+    ],
+    [
+     "Let's",
+     3.53,
+     3.8
+    ],
+    [
+     "all",
+     3.8,
+     3.96
+    ],
+    [
+     "go",
+     3.96,
+     4.12
+    ],
+    [
+     "together.",
+     4.12,
+     4.738
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: we'll come too",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "So the three friends head into the wood. But under the tall trees, it gets darker, and darker.",
+   "t0": 69.375,
+   "t1": 76.25,
+   "v0": 69.52320833333334,
+   "dur": 6.534875,
+   "words": [
+    [
+     "So",
+     0.0,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.27
+    ],
+    [
+     "three",
+     0.27,
+     0.62
+    ],
+    [
+     "friends",
+     0.62,
+     1.13
+    ],
+    [
+     "head",
+     1.13,
+     1.38
+    ],
+    [
+     "into",
+     1.38,
+     1.6
+    ],
+    [
+     "the",
+     1.6,
+     1.69
+    ],
+    [
+     "wood.",
+     1.69,
+     2.15
+    ],
+    [
+     "But",
+     2.72,
+     2.91
+    ],
+    [
+     "under",
+     2.91,
+     3.15
+    ],
+    [
+     "the",
+     3.15,
+     3.26
+    ],
+    [
+     "tall",
+     3.26,
+     3.65
+    ],
+    [
+     "trees,",
+     3.65,
+     4.31
+    ],
+    [
+     "it",
+     4.44,
+     4.59
+    ],
+    [
+     "gets",
+     4.59,
+     4.91
+    ],
+    [
+     "darker,",
+     4.91,
+     5.58
+    ],
+    [
+     "and",
+     5.7,
+     5.92
+    ],
+    [
+     "darker.",
+     5.92,
+     6.53
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "into the dark wood",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Oh! It's so dark in here, I can't see the path at all. Which way do we go?",
+   "t0": 76.25,
+   "t1": 81.875,
+   "v0": 76.59808333333335,
+   "dur": 5.0735,
+   "words": [
+    [
+     "Oh!",
+     0.1,
+     0.5
+    ],
+    [
+     "It's",
+     0.61,
+     0.76
+    ],
+    [
+     "so",
+     0.76,
+     0.91
+    ],
+    [
+     "dark",
+     0.91,
+     1.36
+    ],
+    [
+     "in",
+     1.36,
+     1.48
+    ],
+    [
+     "here,",
+     1.48,
+     1.91
+    ],
+    [
+     "I",
+     1.91,
+     2.0
+    ],
+    [
+     "can't",
+     2.0,
+     2.35
+    ],
+    [
+     "see",
+     2.35,
+     2.53
+    ],
+    [
+     "the",
+     2.53,
+     2.61
+    ],
+    [
+     "path",
+     2.61,
+     2.99
+    ],
+    [
+     "at",
+     2.99,
+     3.08
+    ],
+    [
+     "all.",
+     3.08,
+     3.44
+    ],
+    [
+     "Which",
+     3.94,
+     4.19
+    ],
+    [
+     "way",
+     4.19,
+     4.4
+    ],
+    [
+     "do",
+     4.4,
+     4.53
+    ],
+    [
+     "we",
+     4.53,
+     4.63
+    ],
+    [
+     "go?",
+     4.63,
+     5.07
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: I can't see the path",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Don't worry, Milo. I don't need much light. I have a special bat trick. Listen!",
+   "t0": 81.875,
+   "t1": 86.87220833333335,
+   "v0": 82.21158333333335,
+   "dur": 4.240625,
+   "words": [
+    [
+     "Don't",
+     0.01,
+     0.23
+    ],
+    [
+     "worry,",
+     0.23,
+     0.46
+    ],
+    [
+     "Milo.",
+     0.46,
+     0.92
+    ],
+    [
+     "I",
+     0.92,
+     1.04
+    ],
+    [
+     "don't",
+     1.04,
+     1.21
+    ],
+    [
+     "need",
+     1.21,
+     1.36
+    ],
+    [
+     "much",
+     1.36,
+     1.58
+    ],
+    [
+     "light.",
+     1.58,
+     1.92
+    ],
+    [
+     "I",
+     1.92,
+     1.99
+    ],
+    [
+     "have",
+     1.99,
+     2.2
+    ],
+    [
+     "a",
+     2.2,
+     2.25
+    ],
+    [
+     "special",
+     2.25,
+     2.65
+    ],
+    [
+     "bat",
+     2.65,
+     2.89
+    ],
+    [
+     "trick.",
+     2.89,
+     3.4
+    ],
+    [
+     "Listen!",
+     3.62,
+     4.24
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Puff: I have a bat trick",
+   "who": "puff",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

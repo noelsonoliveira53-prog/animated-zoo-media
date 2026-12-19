@@ -1,0 +1,2029 @@
+{
+ "id": "zc_ep54_short3",
+ "total": 90.74933333333334,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625
+ ],
+ "plan": {
+  "length": 90.7,
+  "shots": 14,
+  "visual_changes": 95,
+  "mean_gap": 0.96,
+  "longest_gap": 4.05,
+  "longest_gap_at": 22.1,
+  "over_6s": [],
+  "places": [
+   "snowbottom",
+   "snowhill",
+   "arctic_eve"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.7,
+  "first_words_at": 0.42,
+  "shot_mean": 6.48,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "227/227",
+  "sync": {
+   "pauses_checked": 22,
+   "onset_err_mean_ms": 19.1,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the bottom of the snowy hill hook: how to dry off?"
+  ],
+  [
+   0.02,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   0.3,
+   "action",
+   "paws kick"
+  ],
+  [
+   0.3,
+   "action",
+   "poppy wriggles on her back"
+  ],
+  [
+   2.05,
+   "word",
+   "?"
+  ],
+  [
+   3.04,
+   "action",
+   "snow puffs"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the bottom of the snowy hill the snow: no towel"
+  ],
+  [
+   4.39,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   4.58,
+   "action",
+   "poppy walks"
+  ],
+  [
+   5.65,
+   "action",
+   "poppy looks"
+  ],
+  [
+   7.18,
+   "action",
+   "poppy looks"
+  ],
+  [
+   10.18,
+   "action",
+   "poppy looks"
+  ],
+  [
+   10.18,
+   "word",
+   "SOFT SNOW"
+  ],
+  [
+   12.5,
+   "new shot",
+   "the bottom of the snowy hill Poppy: where's the towel?"
+  ],
+  [
+   12.52,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   12.88,
+   "action",
+   "poppy looks"
+  ],
+  [
+   12.88,
+   "word",
+   "WHERE?"
+  ],
+  [
+   13.36,
+   "action",
+   "poppy looks"
+  ],
+  [
+   14.5,
+   "action",
+   "poppy hops"
+  ],
+  [
+   15.31,
+   "new shot",
+   "the bottom of the snowy hill Mama rolls in the snow"
+  ],
+  [
+   15.33,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   17.0,
+   "word",
+   "SNOW TOWEL!"
+  ],
+  [
+   18.02,
+   "action",
+   "mama wriggles on her back"
+  ],
+  [
+   18.02,
+   "action",
+   "paws kick"
+  ],
+  [
+   18.81,
+   "action",
+   "snow puffs"
+  ],
+  [
+   20.0,
+   "new place",
+   "the picture board (pink) fact: rolling in the snow"
+  ],
+  [
+   20.3,
+   "action",
+   "the cub rolls"
+  ],
+  [
+   21.2,
+   "action",
+   "the water leaves the fur"
+  ],
+  [
+   22.08,
+   "word",
+   "ROLL, ROLL!"
+  ],
+  [
+   26.13,
+   "action",
+   "snow puffs"
+  ],
+  [
+   26.13,
+   "word",
+   "A SNOW TOWEL"
+  ],
+  [
+   29.38,
+   "new place",
+   "the bottom of the snowy hill Poppy rolls in the snow"
+  ],
+  [
+   29.39,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   30.22,
+   "word",
+   "FLOP!"
+  ],
+  [
+   31.31,
+   "action",
+   "paws kick"
+  ],
+  [
+   31.31,
+   "action",
+   "poppy wriggles on her back"
+  ],
+  [
+   33.22,
+   "action",
+   "snow puffs"
+  ],
+  [
+   34.42,
+   "word",
+   "ROLL!"
+  ],
+  [
+   35.31,
+   "new shot",
+   "the bottom of the snowy hill Poppy: the snow tickles"
+  ],
+  [
+   35.33,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   35.51,
+   "action",
+   "paws kick"
+  ],
+  [
+   35.51,
+   "action",
+   "poppy wriggles on her back"
+  ],
+  [
+   36.96,
+   "action",
+   "snow puffs"
+  ],
+  [
+   36.96,
+   "word",
+   "TICKLY!"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the bottom of the snowy hill Milo: dry and fluffy"
+  ],
+  [
+   39.4,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   39.96,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   41.81,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   42.64,
+   "action",
+   "milo hops"
+  ],
+  [
+   42.64,
+   "word",
+   "SO FLUFFY!"
+  ],
+  [
+   44.94,
+   "action",
+   "milo hops"
+  ],
+  [
+   45.94,
+   "new shot",
+   "the bottom of the snowy hill Mama licks Poppy's ears"
+  ],
+  [
+   45.96,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   45.96,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   48.8,
+   "action",
+   "mama nods"
+  ],
+  [
+   48.8,
+   "action",
+   "poppy nods"
+  ],
+  [
+   48.8,
+   "word",
+   "A MAMA LICK"
+  ],
+  [
+   51.38,
+   "action",
+   "mama nods"
+  ],
+  [
+   52.73,
+   "action",
+   "sparkles"
+  ],
+  [
+   53.75,
+   "new shot",
+   "the bottom of the snowy hill Poppy: can we slide now?"
+  ],
+  [
+   53.77,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   54.26,
+   "action",
+   "poppy nods"
+  ],
+  [
+   54.66,
+   "action",
+   "poppy hops"
+  ],
+  [
+   55.92,
+   "action",
+   "poppy hops"
+  ],
+  [
+   55.92,
+   "word",
+   "CLEAN AND WARM"
+  ],
+  [
+   58.12,
+   "new place",
+   "the big snowy hill the top of the hill: ready"
+  ],
+  [
+   58.15,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   58.42,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   58.42,
+   "action",
+   "milo flies"
+  ],
+  [
+   62.23,
+   "action",
+   "milo hops"
+  ],
+  [
+   62.23,
+   "word",
+   "READY?"
+  ],
+  [
+   64.78,
+   "action",
+   "poppy nods"
+  ],
+  [
+   65.62,
+   "new shot",
+   "the big snowy hill the slide down the hill"
+  ],
+  [
+   65.64,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   65.92,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   65.92,
+   "action",
+   "Poppy slides down"
+  ],
+  [
+   65.92,
+   "action",
+   "milo flies"
+  ],
+  [
+   69.7,
+   "action",
+   "snow sprays"
+  ],
+  [
+   69.7,
+   "word",
+   "WHEEE!"
+  ],
+  [
+   73.12,
+   "new place",
+   "the bottom of the snowy hill the bottom: snowy, not messy"
+  ],
+  [
+   73.14,
+   "action",
+   "Poppy slides in"
+  ],
+  [
+   73.14,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   73.53,
+   "action",
+   "snow puff"
+  ],
+  [
+   75.93,
+   "action",
+   "milo hops"
+  ],
+  [
+   77.2,
+   "word",
+   "SNOWY!"
+  ],
+  [
+   78.24,
+   "action",
+   "poppy hops"
+  ],
+  [
+   78.97,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   80.94,
+   "new place",
+   "the Arctic shore in the evening evening: clean and cozy (callback)"
+  ],
+  [
+   80.96,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   80.96,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   81.14,
+   "action",
+   "poppy walks"
+  ],
+  [
+   83.28,
+   "word",
+   "SNUGGLE!"
+  ],
+  [
+   84.18,
+   "action",
+   "mama nods"
+  ],
+  [
+   86.83,
+   "action",
+   "poppy nods"
+  ],
+  [
+   89.15,
+   "action",
+   "poppy looks sleepy"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "snowbottom",
+   "say": "How does a polar bear dry off, with no towel anywhere?",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.7408333333333332,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.21
+    ],
+    [
+     "does",
+     0.21,
+     0.35
+    ],
+    [
+     "a",
+     0.35,
+     0.39
+    ],
+    [
+     "polar",
+     0.39,
+     0.88
+    ],
+    [
+     "bear",
+     0.88,
+     1.21
+    ],
+    [
+     "dry",
+     1.21,
+     1.63
+    ],
+    [
+     "off,",
+     1.63,
+     2.05
+    ],
+    [
+     "with",
+     2.25,
+     2.41
+    ],
+    [
+     "no",
+     2.41,
+     2.62
+    ],
+    [
+     "towel",
+     2.62,
+     3.15
+    ],
+    [
+     "anywhere?",
+     3.15,
+     3.74
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: how to dry off?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Poppy looks all around. There's no towel anywhere, only soft, fluffy snow, as far as she can see.",
+   "t0": 4.375,
+   "t1": 12.5,
+   "v0": 4.700833333333334,
+   "dur": 7.503583333333333,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.42
+    ],
+    [
+     "looks",
+     0.42,
+     0.68
+    ],
+    [
+     "all",
+     0.68,
+     0.95
+    ],
+    [
+     "around.",
+     0.95,
+     1.5
+    ],
+    [
+     "There's",
+     2.03,
+     2.24
+    ],
+    [
+     "no",
+     2.24,
+     2.48
+    ],
+    [
+     "towel",
+     2.48,
+     2.97
+    ],
+    [
+     "anywhere,",
+     2.97,
+     3.62
+    ],
+    [
+     "only",
+     3.97,
+     4.33
+    ],
+    [
+     "soft,",
+     4.33,
+     4.97
+    ],
+    [
+     "fluffy",
+     4.97,
+     5.48
+    ],
+    [
+     "snow,",
+     5.48,
+     6.13
+    ],
+    [
+     "as",
+     6.13,
+     6.32
+    ],
+    [
+     "far",
+     6.32,
+     6.59
+    ],
+    [
+     "as",
+     6.59,
+     6.66
+    ],
+    [
+     "she",
+     6.66,
+     6.82
+    ],
+    [
+     "can",
+     6.82,
+     7.02
+    ],
+    [
+     "see.",
+     7.02,
+     7.5
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the snow: no towel",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "A towel? Mama, I can't see one anywhere!",
+   "t0": 12.5,
+   "t1": 15.3125,
+   "v0": 12.744416666666666,
+   "dur": 2.3705833333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.14
+    ],
+    [
+     "towel?",
+     0.14,
+     0.62
+    ],
+    [
+     "Mama,",
+     0.62,
+     1.02
+    ],
+    [
+     "I",
+     1.02,
+     1.12
+    ],
+    [
+     "can't",
+     1.12,
+     1.42
+    ],
+    [
+     "see",
+     1.42,
+     1.59
+    ],
+    [
+     "one",
+     1.59,
+     1.76
+    ],
+    [
+     "anywhere!",
+     1.76,
+     2.37
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Poppy: where's the towel?",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Right here! The snow is our towel. Watch me roll! Wiggle, wiggle!",
+   "t0": 15.3125,
+   "t1": 20.0,
+   "v0": 15.654999999999998,
+   "dur": 4.081708333333333,
+   "words": [
+    [
+     "Right",
+     0.08,
+     0.37
+    ],
+    [
+     "here!",
+     0.37,
+     0.61
+    ],
+    [
+     "The",
+     0.61,
+     0.73
+    ],
+    [
+     "snow",
+     0.73,
+     1.11
+    ],
+    [
+     "is",
+     1.11,
+     1.25
+    ],
+    [
+     "our",
+     1.25,
+     1.35
+    ],
+    [
+     "towel.",
+     1.35,
+     1.9
+    ],
+    [
+     "Watch",
+     1.9,
+     2.23
+    ],
+    [
+     "me",
+     2.23,
+     2.37
+    ],
+    [
+     "roll!",
+     2.37,
+     2.8
+    ],
+    [
+     "Wiggle,",
+     3.16,
+     3.54
+    ],
+    [
+     "wiggle!",
+     3.54,
+     4.08
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama rolls in the snow",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Polar bears dry off by rolling in the snow. Snow is like a big, soft towel, and it helps to clean their fur, too.",
+   "t0": 20.0,
+   "t1": 29.375,
+   "v0": 20.276708333333335,
+   "dur": 8.787708333333333,
+   "words": [
+    [
+     "Polar",
+     0.0,
+     0.43
+    ],
+    [
+     "bears",
+     0.43,
+     0.92
+    ],
+    [
+     "dry",
+     0.92,
+     1.33
+    ],
+    [
+     "off",
+     1.33,
+     1.62
+    ],
+    [
+     "by",
+     1.62,
+     1.8
+    ],
+    [
+     "rolling",
+     1.8,
+     2.37
+    ],
+    [
+     "in",
+     2.37,
+     2.49
+    ],
+    [
+     "the",
+     2.49,
+     2.55
+    ],
+    [
+     "snow.",
+     2.55,
+     3.14
+    ],
+    [
+     "Snow",
+     3.85,
+     4.36
+    ],
+    [
+     "is",
+     4.36,
+     4.52
+    ],
+    [
+     "like",
+     4.52,
+     4.69
+    ],
+    [
+     "a",
+     4.69,
+     4.74
+    ],
+    [
+     "big,",
+     4.74,
+     5.31
+    ],
+    [
+     "soft",
+     5.31,
+     5.85
+    ],
+    [
+     "towel,",
+     5.85,
+     6.43
+    ],
+    [
+     "and",
+     6.77,
+     6.89
+    ],
+    [
+     "it",
+     6.89,
+     6.96
+    ],
+    [
+     "helps",
+     6.96,
+     7.34
+    ],
+    [
+     "to",
+     7.34,
+     7.44
+    ],
+    [
+     "clean",
+     7.44,
+     7.83
+    ],
+    [
+     "their",
+     7.83,
+     7.96
+    ],
+    [
+     "fur,",
+     7.96,
+     8.31
+    ],
+    [
+     "too.",
+     8.31,
+     8.788
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: rolling in the snow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "So Poppy flops down, and rolls on her back, too. Wiggle, wiggle, roll!",
+   "t0": 29.375,
+   "t1": 35.3125,
+   "v0": 29.60441666666667,
+   "dur": 5.296791666666667,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.18
+    ],
+    [
+     "Poppy",
+     0.18,
+     0.62
+    ],
+    [
+     "flops",
+     0.62,
+     1.07
+    ],
+    [
+     "down,",
+     1.07,
+     1.54
+    ],
+    [
+     "and",
+     1.54,
+     1.71
+    ],
+    [
+     "rolls",
+     1.71,
+     2.08
+    ],
+    [
+     "on",
+     2.08,
+     2.16
+    ],
+    [
+     "her",
+     2.16,
+     2.27
+    ],
+    [
+     "back,",
+     2.27,
+     2.6
+    ],
+    [
+     "too.",
+     2.6,
+     3.02
+    ],
+    [
+     "Wiggle,",
+     3.62,
+     4.15
+    ],
+    [
+     "wiggle,",
+     4.33,
+     4.82
+    ],
+    [
+     "roll!",
+     4.82,
+     5.297
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Poppy rolls in the snow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Hee, hee! The snow is cold, and tickly! I love my snow towel!",
+   "t0": 35.3125,
+   "t1": 39.375,
+   "v0": 35.441208333333336,
+   "dur": 3.4859166666666668,
+   "words": [
+    [
+     "Hee,",
+     0.01,
+     0.22
+    ],
+    [
+     "hee!",
+     0.22,
+     0.47
+    ],
+    [
+     "The",
+     0.47,
+     0.56
+    ],
+    [
+     "snow",
+     0.56,
+     0.87
+    ],
+    [
+     "is",
+     0.87,
+     1.01
+    ],
+    [
+     "cold,",
+     1.01,
+     1.37
+    ],
+    [
+     "and",
+     1.37,
+     1.52
+    ],
+    [
+     "tickly!",
+     1.52,
+     2.0
+    ],
+    [
+     "I",
+     2.0,
+     2.15
+    ],
+    [
+     "love",
+     2.15,
+     2.37
+    ],
+    [
+     "my",
+     2.37,
+     2.56
+    ],
+    [
+     "snow",
+     2.56,
+     2.88
+    ],
+    [
+     "towel!",
+     2.88,
+     3.486
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Poppy: the snow tickles",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Poppy, look at you! Your fur is dry, and fluffy, and clean, and bright as the snow.",
+   "t0": 39.375,
+   "t1": 45.9375,
+   "v0": 39.467125,
+   "dur": 6.0709583333333335,
+   "words": [
+    [
+     "Poppy,",
+     0.0,
+     0.49
+    ],
+    [
+     "look",
+     0.49,
+     0.72
+    ],
+    [
+     "at",
+     0.72,
+     0.81
+    ],
+    [
+     "you!",
+     0.81,
+     1.16
+    ],
+    [
+     "Your",
+     1.67,
+     1.82
+    ],
+    [
+     "fur",
+     1.82,
+     2.15
+    ],
+    [
+     "is",
+     2.15,
+     2.34
+    ],
+    [
+     "dry,",
+     2.34,
+     2.92
+    ],
+    [
+     "and",
+     2.92,
+     3.17
+    ],
+    [
+     "fluffy,",
+     3.17,
+     3.85
+    ],
+    [
+     "and",
+     3.85,
+     4.02
+    ],
+    [
+     "clean,",
+     4.02,
+     4.61
+    ],
+    [
+     "and",
+     4.61,
+     4.85
+    ],
+    [
+     "bright",
+     4.85,
+     5.25
+    ],
+    [
+     "as",
+     5.25,
+     5.39
+    ],
+    [
+     "the",
+     5.39,
+     5.47
+    ],
+    [
+     "snow.",
+     5.47,
+     6.07
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: dry and fluffy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Then Mama gives Poppy's ears one last lick. Mama polar bears lick their cubs, to keep them clean.",
+   "t0": 45.9375,
+   "t1": 53.75,
+   "v0": 46.07808333333333,
+   "dur": 7.245416666666666,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.21
+    ],
+    [
+     "Mama",
+     0.21,
+     0.66
+    ],
+    [
+     "gives",
+     0.66,
+     0.98
+    ],
+    [
+     "Poppy's",
+     0.98,
+     1.58
+    ],
+    [
+     "ears",
+     1.58,
+     2.03
+    ],
+    [
+     "one",
+     2.03,
+     2.27
+    ],
+    [
+     "last",
+     2.27,
+     2.72
+    ],
+    [
+     "lick.",
+     2.72,
+     3.11
+    ],
+    [
+     "Mama",
+     3.64,
+     3.99
+    ],
+    [
+     "polar",
+     3.99,
+     4.46
+    ],
+    [
+     "bears",
+     4.46,
+     4.95
+    ],
+    [
+     "lick",
+     4.95,
+     5.16
+    ],
+    [
+     "their",
+     5.16,
+     5.3
+    ],
+    [
+     "cubs,",
+     5.3,
+     5.93
+    ],
+    [
+     "to",
+     6.09,
+     6.2
+    ],
+    [
+     "keep",
+     6.2,
+     6.47
+    ],
+    [
+     "them",
+     6.47,
+     6.65
+    ],
+    [
+     "clean.",
+     6.65,
+     7.24
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama licks Poppy's ears",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Thank you, Mama! Now I'm clean, and dry, and warm. Can we go sliding now?",
+   "t0": 53.75,
+   "t1": 58.125,
+   "v0": 53.863499999999995,
+   "dur": 3.799875,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.29
+    ],
+    [
+     "you,",
+     0.29,
+     0.4
+    ],
+    [
+     "Mama!",
+     0.4,
+     0.8
+    ],
+    [
+     "Now",
+     0.8,
+     0.98
+    ],
+    [
+     "I'm",
+     0.98,
+     1.13
+    ],
+    [
+     "clean,",
+     1.13,
+     1.45
+    ],
+    [
+     "and",
+     1.45,
+     1.57
+    ],
+    [
+     "dry,",
+     1.57,
+     1.95
+    ],
+    [
+     "and",
+     1.95,
+     2.06
+    ],
+    [
+     "warm.",
+     2.06,
+     2.46
+    ],
+    [
+     "Can",
+     2.46,
+     2.63
+    ],
+    [
+     "we",
+     2.63,
+     2.72
+    ],
+    [
+     "go",
+     2.72,
+     2.87
+    ],
+    [
+     "sliding",
+     2.87,
+     3.33
+    ],
+    [
+     "now?",
+     3.33,
+     3.8
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Poppy: can we slide now?",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowhill",
+   "say": "At the top of the snow hill, Poppy lies down on her tummy. Ready, Milo? One, two, three, go!",
+   "t0": 58.125,
+   "t1": 65.625,
+   "v0": 58.203374999999994,
+   "dur": 7.021958333333333,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.21
+    ],
+    [
+     "top",
+     0.21,
+     0.56
+    ],
+    [
+     "of",
+     0.56,
+     0.66
+    ],
+    [
+     "the",
+     0.66,
+     0.73
+    ],
+    [
+     "snow",
+     0.73,
+     1.11
+    ],
+    [
+     "hill,",
+     1.11,
+     1.54
+    ],
+    [
+     "Poppy",
+     1.54,
+     1.98
+    ],
+    [
+     "lies",
+     1.98,
+     2.37
+    ],
+    [
+     "down",
+     2.37,
+     2.69
+    ],
+    [
+     "on",
+     2.69,
+     2.78
+    ],
+    [
+     "her",
+     2.78,
+     2.89
+    ],
+    [
+     "tummy.",
+     2.89,
+     3.46
+    ],
+    [
+     "Ready,",
+     4.03,
+     4.45
+    ],
+    [
+     "Milo?",
+     4.45,
+     5.09
+    ],
+    [
+     "One,",
+     5.46,
+     5.78
+    ],
+    [
+     "two,",
+     5.78,
+     6.16
+    ],
+    [
+     "three,",
+     6.16,
+     6.58
+    ],
+    [
+     "go!",
+     6.58,
+     7.02
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the top of the hill: ready",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowhill",
+   "say": "Down the big snow hill slides Poppy, on her tummy. Wheee! And Milo flies right beside her.",
+   "t0": 65.625,
+   "t1": 73.125,
+   "v0": 65.76533333333333,
+   "dur": 7.017416666666667,
+   "words": [
+    [
+     "Down",
+     0.02,
+     0.27
+    ],
+    [
+     "the",
+     0.27,
+     0.36
+    ],
+    [
+     "big",
+     0.36,
+     0.59
+    ],
+    [
+     "snow",
+     0.59,
+     1.0
+    ],
+    [
+     "hill",
+     1.0,
+     1.32
+    ],
+    [
+     "slides",
+     1.32,
+     1.9
+    ],
+    [
+     "Poppy,",
+     1.9,
+     2.52
+    ],
+    [
+     "on",
+     2.52,
+     2.64
+    ],
+    [
+     "her",
+     2.64,
+     2.74
+    ],
+    [
+     "tummy.",
+     2.74,
+     3.31
+    ],
+    [
+     "Wheee!",
+     3.93,
+     4.12
+    ],
+    [
+     "And",
+     4.78,
+     4.9
+    ],
+    [
+     "Milo",
+     4.9,
+     5.36
+    ],
+    [
+     "flies",
+     5.36,
+     5.94
+    ],
+    [
+     "right",
+     5.94,
+     6.28
+    ],
+    [
+     "beside",
+     6.28,
+     6.76
+    ],
+    [
+     "her.",
+     6.76,
+     7.017
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the slide down the hill",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Poppy lands at the bottom in a puff of snow, laughing. Snowy? Yes! But messy? Not one bit.",
+   "t0": 73.125,
+   "t1": 80.9375,
+   "v0": 73.32275,
+   "dur": 7.353791666666667,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.4
+    ],
+    [
+     "lands",
+     0.4,
+     0.73
+    ],
+    [
+     "at",
+     0.73,
+     0.81
+    ],
+    [
+     "the",
+     0.81,
+     0.88
+    ],
+    [
+     "bottom",
+     0.88,
+     1.36
+    ],
+    [
+     "in",
+     1.36,
+     1.48
+    ],
+    [
+     "a",
+     1.48,
+     1.52
+    ],
+    [
+     "puff",
+     1.52,
+     1.83
+    ],
+    [
+     "of",
+     1.83,
+     1.91
+    ],
+    [
+     "snow,",
+     1.91,
+     2.61
+    ],
+    [
+     "laughing.",
+     2.61,
+     3.27
+    ],
+    [
+     "Snowy?",
+     3.88,
+     4.66
+    ],
+    [
+     "Yes!",
+     4.92,
+     5.52
+    ],
+    [
+     "But",
+     5.52,
+     5.65
+    ],
+    [
+     "messy?",
+     5.65,
+     6.24
+    ],
+    [
+     "Not",
+     6.47,
+     6.73
+    ],
+    [
+     "one",
+     6.73,
+     6.97
+    ],
+    [
+     "bit.",
+     6.97,
+     7.35
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the bottom: snowy, not messy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "When the sun goes low, Poppy snuggles up to Mama, clean, and dry, and warm, just the way a polar bear likes to be.",
+   "t0": 80.9375,
+   "t1": 90.34933333333333,
+   "v0": 81.21654166666667,
+   "dur": 8.712791666666666,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.19
+    ],
+    [
+     "sun",
+     0.19,
+     0.52
+    ],
+    [
+     "goes",
+     0.52,
+     0.81
+    ],
+    [
+     "low,",
+     0.81,
+     1.27
+    ],
+    [
+     "Poppy",
+     1.57,
+     2.06
+    ],
+    [
+     "snuggles",
+     2.06,
+     2.65
+    ],
+    [
+     "up",
+     2.65,
+     2.82
+    ],
+    [
+     "to",
+     2.82,
+     2.96
+    ],
+    [
+     "Mama,",
+     2.96,
+     3.54
+    ],
+    [
+     "clean,",
+     3.76,
+     4.3
+    ],
+    [
+     "and",
+     4.3,
+     4.47
+    ],
+    [
+     "dry,",
+     4.47,
+     5.08
+    ],
+    [
+     "and",
+     5.44,
+     5.61
+    ],
+    [
+     "warm,",
+     5.61,
+     6.07
+    ],
+    [
+     "just",
+     6.46,
+     6.78
+    ],
+    [
+     "the",
+     6.78,
+     6.86
+    ],
+    [
+     "way",
+     6.86,
+     7.1
+    ],
+    [
+     "a",
+     7.1,
+     7.14
+    ],
+    [
+     "polar",
+     7.14,
+     7.64
+    ],
+    [
+     "bear",
+     7.64,
+     7.93
+    ],
+    [
+     "likes",
+     7.93,
+     8.26
+    ],
+    [
+     "to",
+     8.26,
+     8.38
+    ],
+    [
+     "be.",
+     8.38,
+     8.71
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "evening: clean and cozy (callback)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

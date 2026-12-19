@@ -8154,12 +8154,42 @@
   "date": "2026-12-22",
   "time": "9:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_lesson",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "How Does a Polar Bear Keep Its Fur Clean?",
-  "note": "Claimed Dec 19 2026 by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfZC7FgQPHwWRSkQFpj): Arctic week, how a polar bear keeps its fur clean, a FLOW lesson. in_production.",
-  "series": "Animal Facts with Milo"
+  "note": "Claimed and built Dec 19 2026 by the scheduled 1:47 AM lesson build (https://claude.ai/code/session_014CFVfZC7FgQPHwWRSkQFpj): Arctic week, how a polar bear keeps its fur clean, a FLOW lesson (one story without stops, one random quiz at the end): one afternoon with Poppy the polar bear cub and Mama, from a messy lunch to a clean, dry, warm cub: Poppy wants to go sliding; Mama: first we get clean, because clean, dry fur keeps a polar bear warm; Poppy licks her paws, chest and muzzle; the spot on her back is too far, so a swim in the calm sea washes it off; dripping wet, she shakes the water off (Milo gets a shower); Mama shows her the snow towel: rolling in the snow dries and cleans the fur; Mama licks her ears; the slide down the snow hill; the evening snuggle. Facts read at the source that day (Polar Bears International, WWF, San Diego Zoo Wildlife Alliance, PBS Nature, Burke Museum; quotes in the episode docstring). New poses and boards (the messy cub, the cub on its back, four picture boards) in art_zc_ep54.py, not seen by the owner yet. Run note docs/cartoon/runs/zc_ep54.md. NOT uploaded: the daily run schedules it.",
+  "series": "Animal Facts with Milo",
+  "description": "How does a polar bear keep its fur clean? After a messy lunch on the sea ice, Poppy the polar bear cub wants to go sliding, but Mama says: first, we get clean! Spend one afternoon with Poppy, Mama and Milo the bluebird: a gentle Arctic animal story for ages 2-6, with a little quiz at the end.\nKids see that polar bears like to keep their fur clean and dry, because messy, wet fur does not keep them warm; that a polar bear washes by licking its paws, its chest and its muzzle; that after eating, polar bears often wash by taking a swim; that they shake the water off; that they dry off by rolling in the snow, which works like a towel and cleans their fur too; and that mother polar bears lick their cubs to keep them clean.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nPolar Bears International (Polar bear behavior); World Wildlife Fund (Polar bear facts); San Diego Zoo Wildlife Alliance (21 Cool Polar Bear Facts); PBS Nature (How Polar Bears Dry Off); Burke Museum (The Last Polar Bear).\n\n#TheAnimatedZoo #PolarBear #ArcticAnimals #AnimalFacts #KidsLearning",
+  "tags": [
+   "how does a polar bear keep its fur clean",
+   "polar bear for kids",
+   "polar bear facts for kids",
+   "polar bear cub",
+   "polar bear",
+   "arctic animals for kids",
+   "how animals keep clean",
+   "animal facts for kids",
+   "learning videos for toddlers",
+   "preschool",
+   "Poppy the polar bear",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_zc_ep54.jpg",
+  "thumb_text": "ROLL!",
+  "seconds": 350.2,
+  "hashtags_topic": [
+   "#PolarBear",
+   "#ArcticAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#PolarBear",
+   "#ArcticAnimals",
+   "#AnimalFacts",
+   "#KidsLearning"
+  ]
  }
 ]

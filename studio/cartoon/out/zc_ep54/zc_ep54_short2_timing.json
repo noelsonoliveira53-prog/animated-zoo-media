@@ -1,0 +1,2205 @@
+{
+ "id": "zc_ep54_short2",
+ "total": 90.95320833333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625
+ ],
+ "plan": {
+  "length": 91.0,
+  "shots": 16,
+  "visual_changes": 110,
+  "mean_gap": 0.83,
+  "longest_gap": 5.21,
+  "longest_gap_at": 22.8,
+  "over_6s": [],
+  "places": [
+   "arctic_sea",
+   "iceedge"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.0,
+  "first_words_at": 0.42,
+  "shot_mean": 5.68,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "241/241",
+  "sync": {
+   "pauses_checked": 13,
+   "onset_err_mean_ms": 31.5,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the Arctic sea, above and under the water hook: why swim?"
+  ],
+  [
+   0.02,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   0.2,
+   "action",
+   "poppy bobs"
+  ],
+  [
+   0.3,
+   "action",
+   "poppy's front paw paddles"
+  ],
+  [
+   2.38,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new place",
+   "the edge of the sea ice, the open sea beside it the ice edge: Mama slides in"
+  ],
+  [
+   4.71,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   4.89,
+   "action",
+   "poppy walks"
+  ],
+  [
+   6.92,
+   "word",
+   "CALM SEA"
+  ],
+  [
+   9.48,
+   "action",
+   "Mama slides in"
+  ],
+  [
+   10.36,
+   "action",
+   "mama bobs"
+  ],
+  [
+   11.71,
+   "action",
+   "splash"
+  ],
+  [
+   11.71,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   12.81,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Mama: come on in"
+  ],
+  [
+   12.83,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   13.11,
+   "action",
+   "mama bobs"
+  ],
+  [
+   13.65,
+   "action",
+   "mama nods"
+  ],
+  [
+   15.44,
+   "word",
+   "A SWIM!"
+  ],
+  [
+   17.4,
+   "action",
+   "mama nods"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Poppy jumps in"
+  ],
+  [
+   18.46,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   18.83,
+   "action",
+   "poppy hops"
+  ],
+  [
+   19.53,
+   "action",
+   "poppy walks"
+  ],
+  [
+   20.71,
+   "action",
+   "Poppy hops into the sea"
+  ],
+  [
+   21.15,
+   "action",
+   "splash"
+  ],
+  [
+   21.15,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   22.19,
+   "new place",
+   "the Arctic sea, above and under the water Poppy swims, the spot washes off"
+  ],
+  [
+   22.21,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   22.39,
+   "action",
+   "poppy swims forward"
+  ],
+  [
+   22.39,
+   "action",
+   "poppy's front paw paddles"
+  ],
+  [
+   22.49,
+   "action",
+   "mama bobs"
+  ],
+  [
+   22.82,
+   "word",
+   "PADDLE!"
+  ],
+  [
+   28.03,
+   "action",
+   "the messy spot washes off"
+  ],
+  [
+   28.03,
+   "word",
+   "SWISH, SWISH!"
+  ],
+  [
+   29.69,
+   "new place",
+   "the picture board (blue) fact: a swim washes clean"
+  ],
+  [
+   29.89,
+   "action",
+   "the cub bobs"
+  ],
+  [
+   34.0,
+   "word",
+   "A SWIM!"
+  ],
+  [
+   35.75,
+   "action",
+   "the messy bits float away"
+  ],
+  [
+   38.08,
+   "action",
+   "it shines"
+  ],
+  [
+   38.08,
+   "word",
+   "CLEAN FUR"
+  ],
+  [
+   39.06,
+   "new place",
+   "the Arctic sea, above and under the water Milo: the spot is gone"
+  ],
+  [
+   39.08,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   39.64,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   41.84,
+   "action",
+   "milo hops"
+  ],
+  [
+   41.84,
+   "word",
+   "ALL GONE!"
+  ],
+  [
+   42.81,
+   "action",
+   "milo hops"
+  ],
+  [
+   43.75,
+   "new shot",
+   "the Arctic sea, above and under the water Poppy: all clean!"
+  ],
+  [
+   43.77,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   43.95,
+   "action",
+   "poppy bobs"
+  ],
+  [
+   44.56,
+   "action",
+   "poppy nods"
+  ],
+  [
+   44.56,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   46.19,
+   "action",
+   "poppy's front paw paddles"
+  ],
+  [
+   47.19,
+   "new shot",
+   "the Arctic sea, above and under the water swimming back side by side"
+  ],
+  [
+   47.21,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   47.39,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   47.39,
+   "action",
+   "mama swims forward"
+  ],
+  [
+   47.39,
+   "action",
+   "mama's front paw paddles"
+  ],
+  [
+   47.39,
+   "action",
+   "milo flies"
+  ],
+  [
+   47.39,
+   "action",
+   "poppy swims forward"
+  ],
+  [
+   47.39,
+   "action",
+   "poppy's front paw paddles"
+  ],
+  [
+   47.54,
+   "word",
+   "SIDE BY SIDE"
+  ],
+  [
+   50.7,
+   "action",
+   "mama nods"
+  ],
+  [
+   51.76,
+   "word",
+   "PADDLE, PADDLE!"
+  ],
+  [
+   54.01,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   54.69,
+   "new place",
+   "the edge of the sea ice, the open sea beside it out of the sea: dripping wet"
+  ],
+  [
+   54.71,
+   "action",
+   "Poppy climbs out"
+  ],
+  [
+   57.56,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   58.31,
+   "action",
+   "drops drip off her fur"
+  ],
+  [
+   58.31,
+   "word",
+   "DRIP, DRIP!"
+  ],
+  [
+   61.05,
+   "word",
+   "SO WET!"
+  ],
+  [
+   61.88,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Poppy: my fur is wet"
+  ],
+  [
+   61.9,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   63.13,
+   "action",
+   "poppy looks"
+  ],
+  [
+   64.11,
+   "action",
+   "drops drip"
+  ],
+  [
+   64.11,
+   "word",
+   "HEAVY!"
+  ],
+  [
+   65.05,
+   "action",
+   "poppy looks"
+  ],
+  [
+   65.94,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Mama: shake it off"
+  ],
+  [
+   65.96,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   67.48,
+   "action",
+   "mama nods"
+  ],
+  [
+   69.73,
+   "action",
+   "mama shakes"
+  ],
+  [
+   69.73,
+   "action",
+   "the water flies off"
+  ],
+  [
+   69.73,
+   "word",
+   "SHAKE!"
+  ],
+  [
+   71.88,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Poppy: my turn"
+  ],
+  [
+   71.89,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   72.23,
+   "action",
+   "poppy hops"
+  ],
+  [
+   72.23,
+   "word",
+   "MY TURN!"
+  ],
+  [
+   72.95,
+   "action",
+   "poppy nods"
+  ],
+  [
+   74.17,
+   "action",
+   "poppy shakes"
+  ],
+  [
+   75.62,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Poppy shakes, Milo gets a shower"
+  ],
+  [
+   75.64,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   75.64,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   75.76,
+   "action",
+   "drops fly"
+  ],
+  [
+   75.76,
+   "action",
+   "poppy shakes"
+  ],
+  [
+   75.76,
+   "word",
+   "SHAKE, SHAKE!"
+  ],
+  [
+   77.97,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   77.97,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   78.64,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   79.69,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Milo: a shower for me"
+  ],
+  [
+   79.71,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   79.84,
+   "action",
+   "milo hops"
+  ],
+  [
+   80.59,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   80.59,
+   "action",
+   "drops drip off Milo"
+  ],
+  [
+   80.59,
+   "word",
+   "A SHOWER!"
+  ],
+  [
+   84.67,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   85.31,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Mama: the best towel"
+  ],
+  [
+   85.33,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   85.33,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   87.16,
+   "action",
+   "mama nods"
+  ],
+  [
+   87.16,
+   "word",
+   "A TOWEL?"
+  ],
+  [
+   89.29,
+   "action",
+   "mama walks"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "arctic_sea",
+   "say": "Why does a little polar bear go for a swim, right after lunch?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 4.0640833333333335,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.27
+    ],
+    [
+     "does",
+     0.27,
+     0.44
+    ],
+    [
+     "a",
+     0.44,
+     0.47
+    ],
+    [
+     "little",
+     0.47,
+     0.66
+    ],
+    [
+     "polar",
+     0.66,
+     1.16
+    ],
+    [
+     "bear",
+     1.16,
+     1.47
+    ],
+    [
+     "go",
+     1.47,
+     1.68
+    ],
+    [
+     "for",
+     1.68,
+     1.92
+    ],
+    [
+     "a",
+     1.92,
+     1.96
+    ],
+    [
+     "swim,",
+     1.96,
+     2.56
+    ],
+    [
+     "right",
+     2.9,
+     3.22
+    ],
+    [
+     "after",
+     3.22,
+     3.57
+    ],
+    [
+     "lunch?",
+     3.57,
+     4.06
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: why swim?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "At the edge of the ice, the sea is calm, and blue. Mama slides into the water, with a gentle splash.",
+   "t0": 4.6875,
+   "t1": 12.8125,
+   "v0": 5.0240833333333335,
+   "dur": 7.404625,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.12
+    ],
+    [
+     "the",
+     0.12,
+     0.26
+    ],
+    [
+     "edge",
+     0.26,
+     0.55
+    ],
+    [
+     "of",
+     0.55,
+     0.64
+    ],
+    [
+     "the",
+     0.64,
+     0.79
+    ],
+    [
+     "ice,",
+     0.79,
+     1.24
+    ],
+    [
+     "the",
+     1.24,
+     1.34
+    ],
+    [
+     "sea",
+     1.34,
+     1.74
+    ],
+    [
+     "is",
+     1.74,
+     1.9
+    ],
+    [
+     "calm,",
+     1.9,
+     2.53
+    ],
+    [
+     "and",
+     2.53,
+     2.83
+    ],
+    [
+     "blue.",
+     2.83,
+     3.26
+    ],
+    [
+     "Mama",
+     4.0,
+     4.46
+    ],
+    [
+     "slides",
+     4.46,
+     5.08
+    ],
+    [
+     "into",
+     5.08,
+     5.25
+    ],
+    [
+     "the",
+     5.25,
+     5.34
+    ],
+    [
+     "water,",
+     5.34,
+     6.04
+    ],
+    [
+     "with",
+     6.04,
+     6.17
+    ],
+    [
+     "a",
+     6.17,
+     6.21
+    ],
+    [
+     "gentle",
+     6.21,
+     6.69
+    ],
+    [
+     "splash.",
+     6.69,
+     7.4
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the ice edge: Mama slides in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Come on in, Poppy! After a meal, a swim washes our fur nice and clean.",
+   "t0": 12.8125,
+   "t1": 18.4375,
+   "v0": 12.968708333333332,
+   "dur": 4.976833333333333,
+   "words": [
+    [
+     "Come",
+     0.02,
+     0.28
+    ],
+    [
+     "on",
+     0.28,
+     0.42
+    ],
+    [
+     "in,",
+     0.42,
+     0.68
+    ],
+    [
+     "Poppy!",
+     0.68,
+     1.28
+    ],
+    [
+     "After",
+     1.76,
+     2.05
+    ],
+    [
+     "a",
+     2.05,
+     2.08
+    ],
+    [
+     "meal,",
+     2.08,
+     2.4
+    ],
+    [
+     "a",
+     2.4,
+     2.47
+    ],
+    [
+     "swim",
+     2.47,
+     2.93
+    ],
+    [
+     "washes",
+     2.93,
+     3.37
+    ],
+    [
+     "our",
+     3.37,
+     3.47
+    ],
+    [
+     "fur",
+     3.47,
+     3.81
+    ],
+    [
+     "nice",
+     3.81,
+     4.3
+    ],
+    [
+     "and",
+     4.3,
+     4.43
+    ],
+    [
+     "clean.",
+     4.43,
+     4.977
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: come on in",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Here I come, Mama! Reach and push, just like you showed me. Splash!",
+   "t0": 18.4375,
+   "t1": 22.1875,
+   "v0": 18.485541666666666,
+   "dur": 3.3761666666666668,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.22
+    ],
+    [
+     "I",
+     0.22,
+     0.34
+    ],
+    [
+     "come,",
+     0.34,
+     0.6
+    ],
+    [
+     "Mama!",
+     0.6,
+     1.04
+    ],
+    [
+     "Reach",
+     1.04,
+     1.29
+    ],
+    [
+     "and",
+     1.29,
+     1.42
+    ],
+    [
+     "push,",
+     1.42,
+     1.76
+    ],
+    [
+     "just",
+     1.76,
+     1.97
+    ],
+    [
+     "like",
+     1.97,
+     2.12
+    ],
+    [
+     "you",
+     2.12,
+     2.22
+    ],
+    [
+     "showed",
+     2.22,
+     2.51
+    ],
+    [
+     "me.",
+     2.51,
+     2.66
+    ],
+    [
+     "Splash!",
+     2.66,
+     3.376
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy jumps in",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Poppy paddles with her big front paws, and the cool water swishes over her back. Swish, swish!",
+   "t0": 22.1875,
+   "t1": 29.6875,
+   "v0": 22.401708333333335,
+   "dur": 6.987833333333334,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.42
+    ],
+    [
+     "paddles",
+     0.42,
+     0.99
+    ],
+    [
+     "with",
+     0.99,
+     1.12
+    ],
+    [
+     "her",
+     1.12,
+     1.22
+    ],
+    [
+     "big",
+     1.22,
+     1.5
+    ],
+    [
+     "front",
+     1.5,
+     1.8
+    ],
+    [
+     "paws,",
+     1.8,
+     2.41
+    ],
+    [
+     "and",
+     2.68,
+     2.82
+    ],
+    [
+     "the",
+     2.82,
+     2.88
+    ],
+    [
+     "cool",
+     2.88,
+     3.27
+    ],
+    [
+     "water",
+     3.27,
+     3.7
+    ],
+    [
+     "swishes",
+     3.7,
+     4.29
+    ],
+    [
+     "over",
+     4.29,
+     4.47
+    ],
+    [
+     "her",
+     4.47,
+     4.57
+    ],
+    [
+     "back.",
+     4.57,
+     5.07
+    ],
+    [
+     "Swish,",
+     5.63,
+     6.37
+    ],
+    [
+     "swish!",
+     6.37,
+     6.988
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy swims, the spot washes off",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "After eating, polar bears often wash, by taking a swim. The water washes the messy bits right off their fur.",
+   "t0": 29.6875,
+   "t1": 39.0625,
+   "v0": 29.929541666666672,
+   "dur": 8.660125,
+   "words": [
+    [
+     "After",
+     0.01,
+     0.35
+    ],
+    [
+     "eating,",
+     0.35,
+     0.91
+    ],
+    [
+     "polar",
+     0.91,
+     1.47
+    ],
+    [
+     "bears",
+     1.47,
+     1.96
+    ],
+    [
+     "often",
+     1.96,
+     2.43
+    ],
+    [
+     "wash,",
+     2.43,
+     3.03
+    ],
+    [
+     "by",
+     3.36,
+     3.55
+    ],
+    [
+     "taking",
+     3.55,
+     4.04
+    ],
+    [
+     "a",
+     4.04,
+     4.07
+    ],
+    [
+     "swim.",
+     4.07,
+     4.65
+    ],
+    [
+     "The",
+     5.31,
+     5.39
+    ],
+    [
+     "water",
+     5.39,
+     5.82
+    ],
+    [
+     "washes",
+     5.82,
+     6.45
+    ],
+    [
+     "the",
+     6.45,
+     6.53
+    ],
+    [
+     "messy",
+     6.53,
+     6.98
+    ],
+    [
+     "bits",
+     6.98,
+     7.38
+    ],
+    [
+     "right",
+     7.38,
+     7.76
+    ],
+    [
+     "off",
+     7.76,
+     7.97
+    ],
+    [
+     "their",
+     7.97,
+     8.15
+    ],
+    [
+     "fur.",
+     8.15,
+     8.66
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: a swim washes clean",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Poppy, look at your back! The messy spot is gone. You're all clean!",
+   "t0": 39.0625,
+   "t1": 43.75,
+   "v0": 39.12966666666667,
+   "dur": 4.308875,
+   "words": [
+    [
+     "Poppy,",
+     0.0,
+     0.51
+    ],
+    [
+     "look",
+     0.51,
+     0.71
+    ],
+    [
+     "at",
+     0.71,
+     0.77
+    ],
+    [
+     "your",
+     0.77,
+     0.88
+    ],
+    [
+     "back!",
+     0.88,
+     1.35
+    ],
+    [
+     "The",
+     1.68,
+     1.77
+    ],
+    [
+     "messy",
+     1.77,
+     2.16
+    ],
+    [
+     "spot",
+     2.16,
+     2.56
+    ],
+    [
+     "is",
+     2.56,
+     2.71
+    ],
+    [
+     "gone.",
+     2.71,
+     3.34
+    ],
+    [
+     "You're",
+     3.34,
+     3.49
+    ],
+    [
+     "all",
+     3.49,
+     3.68
+    ],
+    [
+     "clean!",
+     3.68,
+     4.309
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: the spot is gone",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "All clean! Hooray! Thank you, sea! Now let's go to the snow hill!",
+   "t0": 43.75,
+   "t1": 47.1875,
+   "v0": 43.97854166666667,
+   "dur": 3.012166666666667,
+   "words": [
+    [
+     "All",
+     0.03,
+     0.21
+    ],
+    [
+     "clean!",
+     0.21,
+     0.58
+    ],
+    [
+     "Hooray!",
+     0.58,
+     1.07
+    ],
+    [
+     "Thank",
+     1.07,
+     1.31
+    ],
+    [
+     "you,",
+     1.31,
+     1.4
+    ],
+    [
+     "sea!",
+     1.4,
+     1.63
+    ],
+    [
+     "Now",
+     1.63,
+     1.77
+    ],
+    [
+     "let's",
+     1.77,
+     1.94
+    ],
+    [
+     "go",
+     1.94,
+     2.05
+    ],
+    [
+     "to",
+     2.05,
+     2.13
+    ],
+    [
+     "the",
+     2.13,
+     2.21
+    ],
+    [
+     "snow",
+     2.21,
+     2.52
+    ],
+    [
+     "hill!",
+     2.52,
+     3.01
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy: all clean!",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Side by side, Mama and Poppy swim back to the ice. Paddle, paddle, paddle, all the way.",
+   "t0": 47.1875,
+   "t1": 54.6875,
+   "v0": 47.53070833333334,
+   "dur": 6.872125,
+   "words": [
+    [
+     "Side",
+     0.01,
+     0.4
+    ],
+    [
+     "by",
+     0.4,
+     0.62
+    ],
+    [
+     "side,",
+     0.62,
+     1.28
+    ],
+    [
+     "Mama",
+     1.28,
+     1.64
+    ],
+    [
+     "and",
+     1.64,
+     1.82
+    ],
+    [
+     "Poppy",
+     1.82,
+     2.29
+    ],
+    [
+     "swim",
+     2.29,
+     2.65
+    ],
+    [
+     "back",
+     2.65,
+     2.9
+    ],
+    [
+     "to",
+     2.9,
+     3.01
+    ],
+    [
+     "the",
+     3.01,
+     3.17
+    ],
+    [
+     "ice.",
+     3.17,
+     3.63
+    ],
+    [
+     "Paddle,",
+     4.23,
+     4.82
+    ],
+    [
+     "paddle,",
+     4.95,
+     5.49
+    ],
+    [
+     "paddle,",
+     5.49,
+     6.15
+    ],
+    [
+     "all",
+     6.15,
+     6.39
+    ],
+    [
+     "the",
+     6.39,
+     6.48
+    ],
+    [
+     "way.",
+     6.48,
+     6.87
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "swimming back side by side",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Poppy climbs out, onto the ice. But oh! Drip, drip, drip. Her fur is soaking wet.",
+   "t0": 54.6875,
+   "t1": 61.875,
+   "v0": 54.94283333333333,
+   "dur": 6.496208333333334,
+   "words": [
+    [
+     "Poppy",
+     0.01,
+     0.46
+    ],
+    [
+     "climbs",
+     0.46,
+     0.93
+    ],
+    [
+     "out,",
+     0.93,
+     1.13
+    ],
+    [
+     "onto",
+     1.13,
+     1.35
+    ],
+    [
+     "the",
+     1.35,
+     1.49
+    ],
+    [
+     "ice.",
+     1.49,
+     1.99
+    ],
+    [
+     "But",
+     2.48,
+     2.62
+    ],
+    [
+     "oh!",
+     2.62,
+     3.07
+    ],
+    [
+     "Drip,",
+     3.37,
+     3.79
+    ],
+    [
+     "drip,",
+     3.79,
+     4.21
+    ],
+    [
+     "drip.",
+     4.21,
+     4.87
+    ],
+    [
+     "Her",
+     4.87,
+     4.99
+    ],
+    [
+     "fur",
+     4.99,
+     5.39
+    ],
+    [
+     "is",
+     5.39,
+     5.52
+    ],
+    [
+     "soaking",
+     5.52,
+     6.11
+    ],
+    [
+     "wet.",
+     6.11,
+     6.496
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "out of the sea: dripping wet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Mama, my fur is all wet. It feels so heavy, and so very drippy!",
+   "t0": 61.875,
+   "t1": 65.9375,
+   "v0": 61.97904166666667,
+   "dur": 3.627291666666667,
+   "words": [
+    [
+     "Mama,",
+     0.01,
+     0.38
+    ],
+    [
+     "my",
+     0.38,
+     0.55
+    ],
+    [
+     "fur",
+     0.55,
+     0.84
+    ],
+    [
+     "is",
+     0.84,
+     0.97
+    ],
+    [
+     "all",
+     0.97,
+     1.15
+    ],
+    [
+     "wet.",
+     1.15,
+     1.6
+    ],
+    [
+     "It",
+     1.6,
+     1.72
+    ],
+    [
+     "feels",
+     1.72,
+     1.97
+    ],
+    [
+     "so",
+     1.97,
+     2.13
+    ],
+    [
+     "heavy,",
+     2.13,
+     2.5
+    ],
+    [
+     "and",
+     2.5,
+     2.63
+    ],
+    [
+     "so",
+     2.63,
+     2.77
+    ],
+    [
+     "very",
+     2.77,
+     3.07
+    ],
+    [
+     "drippy!",
+     3.07,
+     3.627
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy: my fur is wet",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Wet fur won't keep you warm, little one. So first, shake the water off, like this!",
+   "t0": 65.9375,
+   "t1": 71.875,
+   "v0": 66.14633333333335,
+   "dur": 5.333208333333333,
+   "words": [
+    [
+     "Wet",
+     0.01,
+     0.33
+    ],
+    [
+     "fur",
+     0.33,
+     0.67
+    ],
+    [
+     "won't",
+     0.67,
+     0.92
+    ],
+    [
+     "keep",
+     0.92,
+     1.18
+    ],
+    [
+     "you",
+     1.18,
+     1.33
+    ],
+    [
+     "warm,",
+     1.33,
+     1.69
+    ],
+    [
+     "little",
+     1.69,
+     1.96
+    ],
+    [
+     "one.",
+     1.96,
+     2.35
+    ],
+    [
+     "So",
+     2.81,
+     3.06
+    ],
+    [
+     "first,",
+     3.06,
+     3.58
+    ],
+    [
+     "shake",
+     3.58,
+     3.86
+    ],
+    [
+     "the",
+     3.86,
+     3.96
+    ],
+    [
+     "water",
+     3.96,
+     4.4
+    ],
+    [
+     "off,",
+     4.4,
+     4.65
+    ],
+    [
+     "like",
+     4.65,
+     4.88
+    ],
+    [
+     "this!",
+     4.88,
+     5.33
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: shake it off",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "My turn! From my nose, to my little tail, wiggle it all off!",
+   "t0": 71.875,
+   "t1": 75.625,
+   "v0": 72.01954166666668,
+   "dur": 3.1908333333333334,
+   "words": [
+    [
+     "My",
+     0.01,
+     0.21
+    ],
+    [
+     "turn!",
+     0.21,
+     0.6
+    ],
+    [
+     "From",
+     0.6,
+     0.77
+    ],
+    [
+     "my",
+     0.77,
+     0.93
+    ],
+    [
+     "nose,",
+     0.93,
+     1.37
+    ],
+    [
+     "to",
+     1.37,
+     1.46
+    ],
+    [
+     "my",
+     1.46,
+     1.62
+    ],
+    [
+     "little",
+     1.62,
+     1.81
+    ],
+    [
+     "tail,",
+     1.81,
+     2.15
+    ],
+    [
+     "wiggle",
+     2.15,
+     2.42
+    ],
+    [
+     "it",
+     2.42,
+     2.53
+    ],
+    [
+     "all",
+     2.53,
+     2.7
+    ],
+    [
+     "off!",
+     2.7,
+     3.19
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy: my turn",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Shake, shake, shake! The drops fly everywhere! Oops! Sorry, Milo!",
+   "t0": 75.625,
+   "t1": 79.6875,
+   "v0": 75.75037500000002,
+   "dur": 3.552416666666667,
+   "words": [
+    [
+     "Shake,",
+     0.01,
+     0.31
+    ],
+    [
+     "shake,",
+     0.31,
+     0.59
+    ],
+    [
+     "shake!",
+     0.59,
+     0.93
+    ],
+    [
+     "The",
+     0.93,
+     1.01
+    ],
+    [
+     "drops",
+     1.01,
+     1.37
+    ],
+    [
+     "fly",
+     1.37,
+     1.63
+    ],
+    [
+     "everywhere!",
+     1.63,
+     2.22
+    ],
+    [
+     "Oops!",
+     2.22,
+     2.54
+    ],
+    [
+     "Sorry,",
+     2.54,
+     2.89
+    ],
+    [
+     "Milo!",
+     2.89,
+     3.55
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy shakes, Milo gets a shower",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Ha, ha! A shower for me, too! But Poppy, your fur is still a little bit damp.",
+   "t0": 79.6875,
+   "t1": 85.3125,
+   "v0": 79.8427916666667,
+   "dur": 5.266666666666667,
+   "words": [
+    [
+     "Ha,",
+     0.0,
+     0.29
+    ],
+    [
+     "ha!",
+     0.29,
+     0.67
+    ],
+    [
+     "A",
+     0.67,
+     0.75
+    ],
+    [
+     "shower",
+     0.75,
+     1.26
+    ],
+    [
+     "for",
+     1.26,
+     1.42
+    ],
+    [
+     "me,",
+     1.42,
+     1.57
+    ],
+    [
+     "too!",
+     1.57,
+     2.01
+    ],
+    [
+     "But",
+     2.5,
+     2.64
+    ],
+    [
+     "Poppy,",
+     2.64,
+     3.39
+    ],
+    [
+     "your",
+     3.39,
+     3.54
+    ],
+    [
+     "fur",
+     3.54,
+     3.94
+    ],
+    [
+     "is",
+     3.94,
+     4.08
+    ],
+    [
+     "still",
+     4.08,
+     4.34
+    ],
+    [
+     "a",
+     4.34,
+     4.37
+    ],
+    [
+     "little",
+     4.37,
+     4.61
+    ],
+    [
+     "bit",
+     4.61,
+     4.83
+    ],
+    [
+     "damp.",
+     4.83,
+     5.267
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: a shower for me",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Then it's time for the best towel in the whole Arctic. Follow me!",
+   "t0": 85.3125,
+   "t1": 90.55320833333337,
+   "v0": 85.64945833333337,
+   "dur": 4.48375,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.29
+    ],
+    [
+     "it's",
+     0.29,
+     0.5
+    ],
+    [
+     "time",
+     0.5,
+     0.94
+    ],
+    [
+     "for",
+     0.94,
+     1.05
+    ],
+    [
+     "the",
+     1.05,
+     1.16
+    ],
+    [
+     "best",
+     1.16,
+     1.51
+    ],
+    [
+     "towel",
+     1.51,
+     1.96
+    ],
+    [
+     "in",
+     1.96,
+     2.11
+    ],
+    [
+     "the",
+     2.11,
+     2.17
+    ],
+    [
+     "whole",
+     2.17,
+     2.53
+    ],
+    [
+     "Arctic.",
+     2.53,
+     3.24
+    ],
+    [
+     "Follow",
+     3.64,
+     4.0
+    ],
+    [
+     "me!",
+     4.0,
+     4.48
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: the best towel",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

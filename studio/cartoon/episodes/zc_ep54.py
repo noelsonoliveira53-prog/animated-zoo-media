@@ -261,7 +261,7 @@ SHOTS = [
       actors=[PB(620, GND, .6, False, "bear_messback"), MB(1360), MI(360, 520)], pcam=(1000, 660, 1650), cam2=(1080, 640, 1380), pcam2=(1000, 660, 1600),
       fx=[("face", 0.02, "mama", "happy"), ("nod", "w:me,", "mama"), ("face", 0.02, "poppy", "happy"), ("hop", "w:way", "poppy"),
           ("walk", "w:edge", "mama", 300, 3.2), ("walk", "w:way", "poppy", 300, 2.6), ("fly", "w:me,", "milo", 820, 560, 2.0)],
-      words=[("w:better", "A BETTER WAY!", .58, .22, .7, "sun", (.6, .74), .6)]),
+      words=[("w:better", "A BETTER WAY!", .58, .22, .7, "sun", (.72, .3), .45)]),
     # ---------------------------------------------------------------- PART 2: the sea: a swim washes the spot off; dripping wet; shake it off
     S("iceedge", WIDE, "At the edge of the ice, the sea is calm, and blue. Mama slides into the water, with a gentle splash.", part=2, trans="iris", tag="the ice edge: Mama slides in",
       actors=[PB(500, EG, .6, False, "bear_messback"), MS(1440, IS + 215, 1.0, True), MI(300, 560)], hide=["milo"], pcam=(1000, 720, 1800), cam2=(1000, 600, 1760), pcam2=(1000, 720, 1820),
@@ -443,10 +443,10 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep54": {"place": "snowbottom", "cam": (1180, 760, 760), "actors": [("bear_back", 1150, SB, .6, False, "")],
-                "props": [(A.snowpuff, 1110, 880, .6)],
+    "zc_ep54": {"place": "arctic", "cam": (1180, 720, 760), "actors": [("bear_back", 1150, 905, .6, False, "")],
+                "props": [(A.snowpuff, 1110, 850, .6)],
                 "words": [("ROLL!", 560, 200, 190, "sun", -5)]},
-    "zc_ep54_short1": {"place": "arctic", "cam": (760, 700, 700), "actors": [("bear_mess", 620, GND, .6, False, "")],
+    "zc_ep54_short1": {"place": "arctic", "cam": (660, 760, 720), "actors": [("bear_mess", 620, GND, .6, False, "")],
                        "words": [("SO MESSY!", 540, 1640, 150, "sun")]},
     "zc_ep54_short2": {"place": "paper", "cam": (960, 560, 1500), "actors": [], "props": [(A.swimboard, 960, 560, .76)],
                        "words": [("SPLASH!", 540, 1640, 160, "sun")]},

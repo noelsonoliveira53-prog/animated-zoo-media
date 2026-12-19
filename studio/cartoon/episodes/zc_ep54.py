@@ -300,8 +300,8 @@ SHOTS = [
       fx=[("face", 0.02, "poppy", "happy"), BOB(0.2, 5), ("nod", "w:Hooray!", "poppy")] + PADDLE("w:snow", 2),
       words=[("w:Hooray!", "HOORAY!", .3, .3, .8, "sun", (.5, .32), .8)]),
     S("arctic_sea", WIDE, "Side by side, Mama and Poppy swim back to the ice. Paddle, paddle, paddle, all the way.", part=2, tag="swimming back side by side",
-      actors=[PS(260), MS(-160), MI(600, 260)], pcam=(860, 700, 1800), cam2=(940, 620, 1700), pcam2=(860, 700, 1820),
-      fx=PADDLE(0.2, 8) + PADDLE(0.2, 8, "mama") + [GLIDE(0.2, 760, 6.4), GLIDE(0.2, 560, 6.4, "mama"), ("fly", 0.2, "milo", 1380, 420, 6.4), MFLAP(0.2, 15), ("face", 0.02, "poppy", "happy"), ("face", "w:way.", "mama", "happy"), ("nod", "w:ice.", "mama")],
+      actors=[PS(260), MS(-320), MI(600, 260)], pcam=(860, 700, 1800), cam2=(940, 620, 1700), pcam2=(860, 700, 1820),
+      fx=PADDLE(0.2, 8) + PADDLE(0.2, 8, "mama") + [GLIDE(0.2, 760, 6.4), GLIDE(0.2, 620, 6.4, "mama"), ("fly", 0.2, "milo", 1380, 420, 6.4), MFLAP(0.2, 15), ("face", 0.02, "poppy", "happy"), ("face", "w:way.", "mama", "happy"), ("nod", "w:ice.", "mama")],
       words=[("w:Side", "SIDE BY SIDE", .3, .3, .7, "pill", (.5, .32), .7), ("w:Paddle,", "PADDLE, PADDLE!", .62, .74, .7, "sun", (.5, .7), .7)]),
     S("iceedge", (820, 640, 1200), "Poppy climbs out, onto the ice. But oh! Drip, drip, drip. Her fur is soaking wet.", part=2, trans="iris", tag="out of the sea: dripping wet",
       actors=[PB(760, EG), MI(1180, 560)], hide=["milo"], props=[WATER(), DRIPS(800, 760, .45)], pcam=(820, 700, 1300), cam2=(800, 640, 1080), pcam2=(820, 700, 1220),
@@ -354,11 +354,11 @@ SHOTS = [
     S("snowbottom", (1180, 720, 1000), "So Poppy flops down, and rolls on her back, too. Wiggle, wiggle, roll!", part=3, tag="Poppy rolls in the snow",
       actors=[PK(1150)], props=[PUFF(1110, 880, .6)], pcam=(1180, 740, 1150), cam2=(1170, 720, 880), pcam2=(1180, 740, 1080),
       fx=[("face", 0.02, "poppy", "happy")] + WRIGGLE("w:rolls", "poppy", 13, 9) + [POP("w:Wiggle,", "pf", 4, "snow puffs")],
-      words=[("w:roll!", "ROLL!", .3, .3, .9, "sun", (.5, .32), .9)]),
-    S("snowbottom", (1220, 700, 1200), "Hee, hee! The snow is cold, and tickly! I love my snow towel!", who="poppy", part=3, tag="Poppy: the snow tickles",
-      actors=[PK(1150)], props=[PUFF(1180, 900, .5, "pf2")], pcam=(1200, 720, 1250), cam2=(1200, 700, 1080), pcam2=(1200, 720, 1180),
+      words=[("w:flops", "FLOP!", .3, .3, .8, "pill", (.5, .32), .8), ("w:roll!", "ROLL!", .7, .3, .9, "sun", (.5, .42), .85)]),
+    S("snowbottom", (1260, 780, 760), "Hee, hee! The snow is cold, and tickly! I love my snow towel!", who="poppy", part=3, tag="Poppy: the snow tickles",
+      actors=[PK(1150)], props=[PUFF(1180, 900, .5, "pf2")], pcam=(1240, 760, 1000), cam2=(1270, 790, 680), pcam2=(1240, 760, 940),
       fx=[("face", 0.02, "poppy", "happy")] + WRIGGLE(0.2, "poppy", 9, 7) + [POP("w:tickly!", "pf2", 3, "snow puffs")],
-      words=[("w:tickly!", "TICKLY!", .3, .3, .8, "sun", (.5, .32), .8)]),
+      words=[("w:tickly!", "TICKLY!", .78, .22, .7, "sun", (.5, .32), .8)]),
     S("snowbottom", BC("snowbottom", SNOW, 760), "Poppy, look at you! Your fur is dry, and fluffy, and clean, and bright as the snow.", part=3, tag="Milo: dry and fluffy",
       actors=SNOW, pcam=BV("snowbottom", SNOW), cam2=BC("snowbottom", SNOW, 680), pcam2=BV("snowbottom", SNOW, 820), hide=["poppy", "mama"],
       fx=[("face", 0.02, "milo", "wow"), MFLAP("w:look", 7), ("face", "w:dry,", "milo", "happy"), ("hop", "w:fluffy,", "milo"), ("hop", "w:snow.", "milo")],
@@ -403,7 +403,7 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
     place, board, bfx = QB[kind]
     right = options[correct]
     last = question.rstrip("?").split()[-1] + "?"
-    QUIZ.append(S(place, (960, 480, 1500), question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, pcam=(960, 560, 1900), props=[board()],
+    QUIZ.append(S(place, (960, 560, 1500), question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, pcam=(960, 560, 1900), props=[board()],
                   fx=bfx + [("signs", f"w:{last}", options, correct, "wait:2.0")]))
     QUIZ.append(S(place, (960, 560, 1600), line, beat="quiz", tag=f"quiz {n}: {right.lower()}", pcam=(960, 560, 1900), cam2=(960, 560, 1680), pcam2=(960, 560, 1980),
                   props=[board()], fx=bfx, words=[(f"w:{line.split()[0]}", word, .5, .2, .9, "sun", (.5, .3), .8)]))

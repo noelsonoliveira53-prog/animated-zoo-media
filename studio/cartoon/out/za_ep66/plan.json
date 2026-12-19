@@ -1,0 +1,67 @@
+{
+ "length": 388.5,
+ "shots": 55,
+ "visual_changes": 544,
+ "mean_gap": 0.71,
+ "longest_gap": 4.51,
+ "longest_gap_at": 0.0,
+ "over_6s": [],
+ "places": [
+  "riverbend",
+  "intro_gate",
+  "intro_logo",
+  "shallows",
+  "reedbed",
+  "grassbank",
+  "river_eve",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue"
+ ],
+ "questions": 4,
+ "longest_without_question": 318.8,
+ "first_words_at": 0.42,
+ "shot_mean": 7.06,
+ "main_intro": {
+  "at": [
+   25.0,
+   372.8
+  ],
+  "seconds": 30.4
+ },
+ "beats": {
+  "hook": 3,
+  "song": 7,
+  "goal": 1,
+  "obstacle1": 3,
+  "obstacle2": 6,
+  "obstacle3": 3,
+  "low": 2,
+  "solution": 12,
+  "fact": 4,
+  "ending": 5,
+  "quiz": 7
+ },
+ "quiz": {
+  "questions": 3,
+  "at": [
+   318.8,
+   330.3,
+   344.4
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "880/880",
+ "sync": {
+  "pauses_checked": 91,
+  "onset_err_mean_ms": 30.7,
+  "onset_err_max_ms": 260.0,
+  "suspect_words": [],
+  "cuts": 54,
+  "cuts_on_the_half_beat": 54,
+  "songs_entering_on_a_beat": "7/7",
+  "process": "3D (beat)"
+ }
+}

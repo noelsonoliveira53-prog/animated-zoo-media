@@ -8223,12 +8223,47 @@
   "date": "2026-12-21",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Swimming in the Jungle River?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 19 2026 about 9:10 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfVE9uxbKi1Pw1sY6Ca; run note docs/cartoon/runs/za_ep66.md): Jungle week, Mango the spider monkey and a capybara. FLOW adventure."
+  "note": "Claimed Dec 19 2026 about 9:10 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfVE9uxbKi1Pw1sY6Ca): Jungle week, Mango the spider monkey and a capybara. FLOW adventure (one story, one random quiz at the end). Finished Dec 19 2026 about 12:30 PM ET by that build (run note docs/cartoon/runs/za_ep66.md): facts read at the source today (San Diego Zoo Wildlife Alliance, Rainforest Alliance, Natural History Museum London, WWF, National Geographic, PBS Nature), plan check (FLOW gate) exit 0, listen.py --episode before rendering (no click, no clash inside the tune), stills of every shot (r1-r9), 4K render, check4k, pace_check (longest 6.8 s), MARK and BOOKENDS yes, corner sheet, 102 frames of the render looked at (all three quiz questions and reveals), listen.py on the file, AV1 encode (check4k, MARK, BOOKENDS yes; 26 frames looked at), thumbnail at full size and 168x94, review.py PASS and its contact sheet looked at. Nobody has heard the voices or the tune; the owner has not seen the new capybara drawing or the river places.",
+  "description": "Who is swimming in the jungle river? Mango's ripest mango plops into the slow river and floats away, and two eyes, two ears and a little nose keep gliding along the water beside it. But the mango is too far out to reach, the water is too deep to walk in, and then the mango drifts into the tall reeds! Then Mango has an idea: ask the swimmer. A gentle jungle story for ages 2-6 about asking a friend for help, with a little tune and a quiz at the end.\nKids see that the capybara is the biggest rodent in the world, that its eyes, ears and nose are on top of its head so it can swim with almost all of its body under the water, that its toes are partly webbed to help it paddle, and that capybaras eat grasses and water plants.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nSan Diego Zoo Wildlife Alliance (Capybara); Rainforest Alliance (Capybara); Natural History Museum, London (Things you might not know about capybaras); World Wildlife Fund (Capybara facts); National Geographic (Capybara); PBS Nature (Capybara fact sheet).\n\n#TheAnimatedZoo #Capybara #JungleAnimals #RiverAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "capybara",
+   "capybara for kids",
+   "capybara cartoon",
+   "capybara facts for kids",
+   "biggest rodent",
+   "jungle river",
+   "river animals for kids",
+   "jungle animals for kids",
+   "spider monkey",
+   "monkey cartoon",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep66.jpg",
+  "thumb_text": "PEEK!",
+  "seconds": 388.5,
+  "hashtags_topic": [
+   "#Capybara",
+   "#JungleAnimals",
+   "#RiverAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Capybara",
+   "#JungleAnimals",
+   "#RiverAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

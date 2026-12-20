@@ -442,15 +442,16 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
         q = dict(props=[b_two()], fx=[BOARD0(0, "#{p}bt-bd", BPIV), ("to", 0.3, "#{p}bt-bd", {"rotation": 3, "svgOrigin": BPIV, "duration": .9, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "the board rocks a little")])
         r = dict(props=[b_two()], fx=[BOARD0(6, "#{p}bt-bd", BPIV), ("to", 0.2, "#{p}bt-bd", {"rotation": 0, "svgOrigin": BPIV, "duration": 1.0, "ease": "back.out(1.6)"}, "level"), ON(0.6, "#{p}bt-m1"), ON(0.8, "#{p}bt-m2")])
     else:
-        q = dict(props=[b_trade()], fx=[BOARD0(-6, "#{p}br-bd", TPIV), ("to", 0.3, "#{p}br-bd", {"rotation": 4, "svgOrigin": TPIV, "duration": .9, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "the board rocks")])
+        q = dict(props=[b_trade()], fx=[BOARD0(-6, "#{p}br-bd", TPIV), ("to", 0.3, "#{p}br-bd", {"rotation": 4, "svgOrigin": TPIV, "duration": .9, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "the board rocks"),
+                                        ON("w:push?", "#{p}br-push", "the push arrow comes on"), ON("w:long", "#{p}br-ar", "the long end's path"), ON("w:short", "#{p}br-al", "the short end's path")])
         r = dict(props=[b_trade()], fx=[BOARD0(-6, "#{p}br-bd", TPIV), ON(0.2, "#{p}br-push"), ("to", 0.4, "#{p}br-bd", {"rotation": 12, "svgOrigin": TPIV, "duration": 1.0}, "a small push, a big lift")])
     qp, qc, qpc = q.get("place", "paper_gz"), q.get("cam", QCAM), q.get("pc", PQ)
     hid = ["gizmo", "pal"] if qp != "paper_gz" else []
     QUIZ.append(S(qp, qc, question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, props=q["props"], cam2=W(qc, 1.04), pcam=qpc, pcam2=W(qpc, 1.04), hide=hid,
                   fx=q["fx"] + [("signs", f"w:{last}", options, correct, "wait:2.0")]))
-    rc = W(qc, .84)          # the reveal on a closer camera: a cut the eye (and pace_check) sees
+    rc = (qc[0] + 120, qc[1] + 40, round(qc[2] * .72))          # the reveal on a closer camera: a cut the eye (and pace_check) sees
     QUIZ.append(S(qp, rc, b["rev"], beat="quiz", tag=f"quiz {n}: {b['right'].lower()}", props=r["props"], cam2=W(rc, 1.04), pcam=qpc, pcam2=W(qpc, 1.04), hide=hid,
-                  fx=r["fx"], words=[(f"w:{b['rev'].split()[0]}", b["word"], .8, .26, .8, "sun", (.5, .3), .8)]))
+                  fx=r["fx"], words=[(f"w:{b['rev'].split()[0]}", b["word"], .58, .24, .8, "sun", (.5, .3), .8)]))
 
 SHOTS += QUIZ + [
     # ---------------------------------------------------------------- GOODBYE + Gizmo's main intro again (no like-and-subscribe on Gizmo)
@@ -492,7 +493,7 @@ THUMBS = {
     "gc_ep26_short2": {"place": "gbench", "cam": (1300, 600, 1500), "actors": [],
                        "props": [(lambda p: A.lever(p, 420, 70, box_x=-200, blk_x=390).replace(f'id="p0-bd"', f'id="p0-bd" transform="rotate({LVT} 0 -70)"'), 1290, 742, 1.0)],
                        "words": [("FAR OUT!", 540, 1640, 160, "sun")]},
-    "gc_ep26_short3": {"place": "gpark", "cam": (1250, 720, 1600),
+    "gc_ep26_short3": {"place": "gpark", "cam": (1370, 720, 1600),
                        "actors": [("gizmo", *RIDE(GIN, 11), .6), ("pal", *RIDE(R, 11), .42)],
                        "props": [(lambda p: A.seesaw(p, 11), SSX, SSY, 1.0)],
                        "words": [("LONG WAY", 540, 1640, 150, "sun")]},

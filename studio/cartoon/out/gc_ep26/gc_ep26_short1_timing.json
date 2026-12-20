@@ -1,0 +1,1958 @@
+{
+ "id": "gc_ep26_short1",
+ "total": 88.33170833333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.3,
+  "shots": 14,
+  "visual_changes": 77,
+  "mean_gap": 1.15,
+  "longest_gap": 4.85,
+  "longest_gap_at": 53.1,
+  "over_6s": [],
+  "places": [
+   "gpark"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 88.3,
+  "first_words_at": 0.42,
+  "shot_mean": 6.31,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "232/232",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 21.1,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny park after the rain hook: why won't it go up?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   2.1,
+   "word",
+   "?"
+  ],
+  [
+   2.8,
+   "action",
+   "Pal wiggles"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the sunny park after the rain Gizmo hops off"
+  ],
+  [
+   4.74,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   8.38,
+   "action",
+   "Pal's end comes down"
+  ],
+  [
+   8.85,
+   "word",
+   "DOWN"
+  ],
+  [
+   12.4,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   12.4,
+   "word",
+   "UP!"
+  ],
+  [
+   13.12,
+   "new shot",
+   "the sunny park after the rain Pal: what makes it tip?"
+  ],
+  [
+   13.14,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   14.25,
+   "action",
+   "pal hops"
+  ],
+  [
+   16.01,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   16.01,
+   "word",
+   "TIP?"
+  ],
+  [
+   17.19,
+   "new shot",
+   "the sunny park after the rain the turning point"
+  ],
+  [
+   20.85,
+   "action",
+   "a ring around the turning point"
+  ],
+  [
+   20.85,
+   "action",
+   "the seesaw tips"
+  ],
+  [
+   21.38,
+   "action",
+   "it pulses"
+  ],
+  [
+   21.38,
+   "word",
+   "THE MIDDLE"
+  ],
+  [
+   23.2,
+   "action",
+   "the board turns a little"
+  ],
+  [
+   25.0,
+   "new place",
+   "the picture board (blueprint) board: a lever"
+  ],
+  [
+   26.46,
+   "action",
+   "the board turns"
+  ],
+  [
+   26.46,
+   "word",
+   "LEVER"
+  ],
+  [
+   30.44,
+   "action",
+   "a ring around the turning point"
+  ],
+  [
+   31.35,
+   "action",
+   "it pulses"
+  ],
+  [
+   31.35,
+   "word",
+   "FULCRUM"
+  ],
+  [
+   32.5,
+   "new shot",
+   "the picture board (blueprint) board: push down, lift up"
+  ],
+  [
+   32.55,
+   "action",
+   "the push, an arrow down"
+  ],
+  [
+   33.33,
+   "action",
+   "the right end goes down"
+  ],
+  [
+   33.33,
+   "word",
+   "DOWN"
+  ],
+  [
+   34.91,
+   "action",
+   "the other end goes up"
+  ],
+  [
+   34.91,
+   "word",
+   "UP!"
+  ],
+  [
+   37.36,
+   "action",
+   "it pulses"
+  ],
+  [
+   38.12,
+   "new place",
+   "the sunny park after the rain Gizmo presses his end"
+  ],
+  [
+   38.62,
+   "action",
+   "pal flies"
+  ],
+  [
+   40.29,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   41.18,
+   "action",
+   "Gizmo's end goes down"
+  ],
+  [
+   44.53,
+   "action",
+   "pal hops"
+  ],
+  [
+   44.53,
+   "word",
+   "UP!"
+  ],
+  [
+   45.62,
+   "new shot",
+   "the sunny park after the rain Pal: a lifting machine"
+  ],
+  [
+   45.65,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   46.96,
+   "action",
+   "pal points"
+  ],
+  [
+   49.96,
+   "action",
+   "pal hops"
+  ],
+  [
+   49.96,
+   "word",
+   "LIFTING!"
+  ],
+  [
+   50.94,
+   "new shot",
+   "the sunny park after the rain Gizmo: levers lift"
+  ],
+  [
+   51.23,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   53.14,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   53.14,
+   "word",
+   "HEAVY THINGS"
+  ],
+  [
+   57.99,
+   "action",
+   "gizmo points"
+  ],
+  [
+   59.06,
+   "new shot",
+   "the sunny park after the rain they sit: bump"
+  ],
+  [
+   59.26,
+   "action",
+   "Pal pulls her end down"
+  ],
+  [
+   59.81,
+   "action",
+   "pal flies"
+  ],
+  [
+   60.94,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   62.97,
+   "action",
+   "bump: Gizmo's end goes down"
+  ],
+  [
+   62.97,
+   "word",
+   "BUMP!"
+  ],
+  [
+   66.37,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   67.19,
+   "new shot",
+   "the sunny park after the rain Pal: you won't go up"
+  ],
+  [
+   67.21,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   67.61,
+   "action",
+   "Pal bounces on her seat"
+  ],
+  [
+   70.29,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   70.29,
+   "word",
+   "WON'T GO!"
+  ],
+  [
+   70.94,
+   "new shot",
+   "the sunny park after the rain Gizmo: I'm heavier"
+  ],
+  [
+   72.5,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   74.04,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   74.04,
+   "word",
+   "HEAVY!"
+  ],
+  [
+   77.4,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.44,
+   "new shot",
+   "the sunny park after the rain Pal: how can little lift big?"
+  ],
+  [
+   78.46,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   79.23,
+   "word",
+   "LITTLE"
+  ],
+  [
+   81.08,
+   "word",
+   "BIG?"
+  ],
+  [
+   82.09,
+   "action",
+   "pal points"
+  ],
+  [
+   82.81,
+   "new shot",
+   "the sunny park after the rain Gizmo: my work bench"
+  ],
+  [
+   82.99,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   84.47,
+   "action",
+   "gizmo points"
+  ],
+  [
+   84.47,
+   "word",
+   "A LITTLE SEESAW"
+  ],
+  [
+   87.0,
+   "action",
+   "gizmo hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gpark",
+   "say": "Why won't this seesaw lift Gizmo up? I stay up high!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.30575,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.21
+    ],
+    [
+     "won't",
+     0.21,
+     0.45
+    ],
+    [
+     "this",
+     0.45,
+     0.66
+    ],
+    [
+     "seesaw",
+     0.66,
+     0.97
+    ],
+    [
+     "lift",
+     0.97,
+     1.28
+    ],
+    [
+     "Gizmo",
+     1.28,
+     1.68
+    ],
+    [
+     "up?",
+     1.68,
+     1.91
+    ],
+    [
+     "I",
+     2.28,
+     2.38
+    ],
+    [
+     "stay",
+     2.38,
+     2.68
+    ],
+    [
+     "up",
+     2.68,
+     2.8
+    ],
+    [
+     "high!",
+     2.8,
+     3.306
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why won't it go up?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Gizmo hops off. Without him, Pal's end comes gently down to the grass, and Gizmo's empty seat goes up.",
+   "t0": 4.0625,
+   "t1": 13.125,
+   "v0": 4.265750000000001,
+   "dur": 8.430125,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.47
+    ],
+    [
+     "hops",
+     0.47,
+     0.93
+    ],
+    [
+     "off.",
+     0.93,
+     1.42
+    ],
+    [
+     "Without",
+     1.93,
+     2.39
+    ],
+    [
+     "him,",
+     2.39,
+     2.81
+    ],
+    [
+     "Pal's",
+     2.81,
+     3.37
+    ],
+    [
+     "end",
+     3.37,
+     3.73
+    ],
+    [
+     "comes",
+     3.73,
+     4.11
+    ],
+    [
+     "gently",
+     4.11,
+     4.58
+    ],
+    [
+     "down",
+     4.58,
+     4.97
+    ],
+    [
+     "to",
+     4.97,
+     5.06
+    ],
+    [
+     "the",
+     5.06,
+     5.16
+    ],
+    [
+     "grass,",
+     5.16,
+     5.88
+    ],
+    [
+     "and",
+     6.21,
+     6.38
+    ],
+    [
+     "Gizmo's",
+     6.38,
+     6.95
+    ],
+    [
+     "empty",
+     6.95,
+     7.42
+    ],
+    [
+     "seat",
+     7.42,
+     7.75
+    ],
+    [
+     "goes",
+     7.75,
+     8.13
+    ],
+    [
+     "up.",
+     8.13,
+     8.43
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo hops off",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Now my end went down! What makes a seesaw tip, like that?",
+   "t0": 13.125,
+   "t1": 17.1875,
+   "v0": 13.235875,
+   "dur": 3.703291666666667,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.3
+    ],
+    [
+     "my",
+     0.3,
+     0.48
+    ],
+    [
+     "end",
+     0.48,
+     0.8
+    ],
+    [
+     "went",
+     0.8,
+     1.01
+    ],
+    [
+     "down!",
+     1.01,
+     1.51
+    ],
+    [
+     "What",
+     1.93,
+     2.06
+    ],
+    [
+     "makes",
+     2.06,
+     2.3
+    ],
+    [
+     "a",
+     2.3,
+     2.33
+    ],
+    [
+     "seesaw",
+     2.33,
+     2.77
+    ],
+    [
+     "tip,",
+     2.77,
+     3.07
+    ],
+    [
+     "like",
+     3.07,
+     3.29
+    ],
+    [
+     "that?",
+     3.29,
+     3.7
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: what makes it tip?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "A seesaw is a long board, resting on one point in the middle. The whole board turns on that point.",
+   "t0": 17.1875,
+   "t1": 25.0,
+   "v0": 17.479166666666668,
+   "dur": 7.103625,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "seesaw",
+     0.05,
+     0.78
+    ],
+    [
+     "is",
+     0.78,
+     0.98
+    ],
+    [
+     "a",
+     0.98,
+     1.04
+    ],
+    [
+     "long",
+     1.04,
+     1.63
+    ],
+    [
+     "board,",
+     1.63,
+     2.15
+    ],
+    [
+     "resting",
+     2.48,
+     2.91
+    ],
+    [
+     "on",
+     2.91,
+     3.05
+    ],
+    [
+     "one",
+     3.05,
+     3.37
+    ],
+    [
+     "point",
+     3.37,
+     3.74
+    ],
+    [
+     "in",
+     3.74,
+     3.84
+    ],
+    [
+     "the",
+     3.84,
+     3.9
+    ],
+    [
+     "middle.",
+     3.9,
+     4.31
+    ],
+    [
+     "The",
+     4.91,
+     4.99
+    ],
+    [
+     "whole",
+     4.99,
+     5.31
+    ],
+    [
+     "board",
+     5.31,
+     5.72
+    ],
+    [
+     "turns",
+     5.72,
+     6.22
+    ],
+    [
+     "on",
+     6.22,
+     6.37
+    ],
+    [
+     "that",
+     6.37,
+     6.61
+    ],
+    [
+     "point.",
+     6.61,
+     7.1
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the turning point",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "That makes a seesaw a lever. A lever is a long board that turns on one point, called the fulcrum.",
+   "t0": 25.0,
+   "t1": 32.5,
+   "v0": 25.12279166666667,
+   "dur": 6.886875,
+   "words": [
+    [
+     "That",
+     0.0,
+     0.18
+    ],
+    [
+     "makes",
+     0.18,
+     0.49
+    ],
+    [
+     "a",
+     0.49,
+     0.53
+    ],
+    [
+     "seesaw",
+     0.53,
+     1.24
+    ],
+    [
+     "a",
+     1.24,
+     1.34
+    ],
+    [
+     "lever.",
+     1.34,
+     1.85
+    ],
+    [
+     "A",
+     2.42,
+     2.49
+    ],
+    [
+     "lever",
+     2.49,
+     2.9
+    ],
+    [
+     "is",
+     2.9,
+     3.06
+    ],
+    [
+     "a",
+     3.06,
+     3.11
+    ],
+    [
+     "long",
+     3.11,
+     3.72
+    ],
+    [
+     "board",
+     3.72,
+     4.16
+    ],
+    [
+     "that",
+     4.16,
+     4.35
+    ],
+    [
+     "turns",
+     4.35,
+     4.87
+    ],
+    [
+     "on",
+     4.87,
+     5.0
+    ],
+    [
+     "one",
+     5.0,
+     5.32
+    ],
+    [
+     "point,",
+     5.32,
+     5.86
+    ],
+    [
+     "called",
+     5.86,
+     6.15
+    ],
+    [
+     "the",
+     6.15,
+     6.23
+    ],
+    [
+     "fulcrum.",
+     6.23,
+     6.887
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: a lever",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Push one end down, and the other end goes up. Push down here, lift up there!",
+   "t0": 32.5,
+   "t1": 38.125,
+   "v0": 32.549666666666674,
+   "dur": 5.228833333333333,
+   "words": [
+    [
+     "Push",
+     0.0,
+     0.23
+    ],
+    [
+     "one",
+     0.23,
+     0.51
+    ],
+    [
+     "end",
+     0.51,
+     0.78
+    ],
+    [
+     "down,",
+     0.78,
+     1.28
+    ],
+    [
+     "and",
+     1.28,
+     1.38
+    ],
+    [
+     "the",
+     1.38,
+     1.5
+    ],
+    [
+     "other",
+     1.5,
+     1.79
+    ],
+    [
+     "end",
+     1.79,
+     2.03
+    ],
+    [
+     "goes",
+     2.03,
+     2.36
+    ],
+    [
+     "up.",
+     2.36,
+     2.67
+    ],
+    [
+     "Push",
+     3.16,
+     3.46
+    ],
+    [
+     "down",
+     3.46,
+     3.81
+    ],
+    [
+     "here,",
+     3.81,
+     4.32
+    ],
+    [
+     "lift",
+     4.32,
+     4.66
+    ],
+    [
+     "up",
+     4.66,
+     4.81
+    ],
+    [
+     "there!",
+     4.81,
+     5.229
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: push down, lift up",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Pal hops off too, and Gizmo presses his end down. Down goes his end, and up goes Pal's!",
+   "t0": 38.125,
+   "t1": 45.625,
+   "v0": 38.31850000000001,
+   "dur": 6.991875,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.3
+    ],
+    [
+     "hops",
+     0.3,
+     0.65
+    ],
+    [
+     "off",
+     0.65,
+     0.91
+    ],
+    [
+     "too,",
+     0.91,
+     1.35
+    ],
+    [
+     "and",
+     1.35,
+     1.48
+    ],
+    [
+     "Gizmo",
+     1.48,
+     1.97
+    ],
+    [
+     "presses",
+     1.97,
+     2.36
+    ],
+    [
+     "his",
+     2.36,
+     2.55
+    ],
+    [
+     "end",
+     2.55,
+     2.86
+    ],
+    [
+     "down.",
+     2.86,
+     3.43
+    ],
+    [
+     "Down",
+     4.02,
+     4.38
+    ],
+    [
+     "goes",
+     4.38,
+     4.66
+    ],
+    [
+     "his",
+     4.66,
+     4.85
+    ],
+    [
+     "end,",
+     4.85,
+     5.56
+    ],
+    [
+     "and",
+     5.56,
+     5.72
+    ],
+    [
+     "up",
+     5.72,
+     5.89
+    ],
+    [
+     "goes",
+     5.89,
+     6.21
+    ],
+    [
+     "Pal's!",
+     6.21,
+     6.99
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo presses his end",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Push down here, and it lifts up over there! So a seesaw is a lifting machine!",
+   "t0": 45.625,
+   "t1": 50.9375,
+   "v0": 45.85037500000001,
+   "dur": 4.667,
+   "words": [
+    [
+     "Push",
+     0.0,
+     0.28
+    ],
+    [
+     "down",
+     0.28,
+     0.55
+    ],
+    [
+     "here,",
+     0.55,
+     0.85
+    ],
+    [
+     "and",
+     0.85,
+     1.04
+    ],
+    [
+     "it",
+     1.04,
+     1.11
+    ],
+    [
+     "lifts",
+     1.11,
+     1.42
+    ],
+    [
+     "up",
+     1.42,
+     1.57
+    ],
+    [
+     "over",
+     1.57,
+     1.78
+    ],
+    [
+     "there!",
+     1.78,
+     2.14
+    ],
+    [
+     "So",
+     2.73,
+     2.89
+    ],
+    [
+     "a",
+     2.89,
+     2.94
+    ],
+    [
+     "seesaw",
+     2.94,
+     3.48
+    ],
+    [
+     "is",
+     3.48,
+     3.69
+    ],
+    [
+     "a",
+     3.69,
+     3.73
+    ],
+    [
+     "lifting",
+     3.73,
+     4.11
+    ],
+    [
+     "machine!",
+     4.11,
+     4.667
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: a lifting machine",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "It is! Levers help us lift heavy things, with a smaller push. A seesaw lifts whoever sits on the other end.",
+   "t0": 50.9375,
+   "t1": 59.0625,
+   "v0": 51.05737500000001,
+   "dur": 7.644083333333334,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.17
+    ],
+    [
+     "is!",
+     0.17,
+     0.67
+    ],
+    [
+     "Levers",
+     0.94,
+     1.31
+    ],
+    [
+     "help",
+     1.31,
+     1.59
+    ],
+    [
+     "us",
+     1.59,
+     1.77
+    ],
+    [
+     "lift",
+     1.77,
+     2.08
+    ],
+    [
+     "heavy",
+     2.08,
+     2.39
+    ],
+    [
+     "things,",
+     2.39,
+     2.98
+    ],
+    [
+     "with",
+     2.98,
+     3.16
+    ],
+    [
+     "a",
+     3.16,
+     3.19
+    ],
+    [
+     "smaller",
+     3.19,
+     3.73
+    ],
+    [
+     "push.",
+     3.73,
+     4.3
+    ],
+    [
+     "A",
+     4.85,
+     4.92
+    ],
+    [
+     "seesaw",
+     4.92,
+     5.46
+    ],
+    [
+     "lifts",
+     5.46,
+     5.83
+    ],
+    [
+     "whoever",
+     5.83,
+     6.19
+    ],
+    [
+     "sits",
+     6.19,
+     6.64
+    ],
+    [
+     "on",
+     6.64,
+     6.81
+    ],
+    [
+     "the",
+     6.81,
+     6.93
+    ],
+    [
+     "other",
+     6.93,
+     7.23
+    ],
+    [
+     "end.",
+     7.23,
+     7.64
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: levers lift",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "So Pal sits on her end, and Gizmo sits on his. Bump! Down goes Gizmo, and up goes Pal, again.",
+   "t0": 59.0625,
+   "t1": 67.1875,
+   "v0": 59.24145833333334,
+   "dur": 7.6197083333333335,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.18
+    ],
+    [
+     "Pal",
+     0.18,
+     0.57
+    ],
+    [
+     "sits",
+     0.57,
+     0.93
+    ],
+    [
+     "on",
+     0.93,
+     1.06
+    ],
+    [
+     "her",
+     1.06,
+     1.23
+    ],
+    [
+     "end,",
+     1.23,
+     1.57
+    ],
+    [
+     "and",
+     1.57,
+     1.7
+    ],
+    [
+     "Gizmo",
+     1.7,
+     2.18
+    ],
+    [
+     "sits",
+     2.18,
+     2.55
+    ],
+    [
+     "on",
+     2.55,
+     2.68
+    ],
+    [
+     "his.",
+     2.68,
+     3.23
+    ],
+    [
+     "Bump!",
+     3.73,
+     4.27
+    ],
+    [
+     "Down",
+     4.66,
+     5.03
+    ],
+    [
+     "goes",
+     5.03,
+     5.33
+    ],
+    [
+     "Gizmo,",
+     5.33,
+     6.0
+    ],
+    [
+     "and",
+     6.0,
+     6.14
+    ],
+    [
+     "up",
+     6.14,
+     6.34
+    ],
+    [
+     "goes",
+     6.34,
+     6.6
+    ],
+    [
+     "Pal,",
+     6.6,
+     7.13
+    ],
+    [
+     "again.",
+     7.13,
+     7.62
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "they sit: bump",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "I'm pushing down as hard as I can, but you won't go up!",
+   "t0": 67.1875,
+   "t1": 70.9375,
+   "v0": 67.40116666666668,
+   "dur": 3.198375,
+   "words": [
+    [
+     "I'm",
+     0.01,
+     0.21
+    ],
+    [
+     "pushing",
+     0.21,
+     0.6
+    ],
+    [
+     "down",
+     0.6,
+     0.9
+    ],
+    [
+     "as",
+     0.9,
+     1.04
+    ],
+    [
+     "hard",
+     1.04,
+     1.28
+    ],
+    [
+     "as",
+     1.28,
+     1.4
+    ],
+    [
+     "I",
+     1.4,
+     1.48
+    ],
+    [
+     "can,",
+     1.48,
+     1.96
+    ],
+    [
+     "but",
+     2.17,
+     2.31
+    ],
+    [
+     "you",
+     2.31,
+     2.44
+    ],
+    [
+     "won't",
+     2.44,
+     2.69
+    ],
+    [
+     "go",
+     2.69,
+     2.89
+    ],
+    [
+     "up!",
+     2.89,
+     3.198
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: you won't go up",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "That's because I'm made of metal. I'm much heavier than you, Pal, so my end pushes down harder.",
+   "t0": 70.9375,
+   "t1": 78.4375,
+   "v0": 71.13954166666669,
+   "dur": 6.864833333333333,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.31
+    ],
+    [
+     "because",
+     0.31,
+     0.75
+    ],
+    [
+     "I'm",
+     0.75,
+     0.96
+    ],
+    [
+     "made",
+     0.96,
+     1.23
+    ],
+    [
+     "of",
+     1.23,
+     1.36
+    ],
+    [
+     "metal.",
+     1.36,
+     1.95
+    ],
+    [
+     "I'm",
+     2.45,
+     2.63
+    ],
+    [
+     "much",
+     2.63,
+     2.9
+    ],
+    [
+     "heavier",
+     2.9,
+     3.35
+    ],
+    [
+     "than",
+     3.35,
+     3.56
+    ],
+    [
+     "you,",
+     3.56,
+     3.81
+    ],
+    [
+     "Pal,",
+     3.81,
+     4.34
+    ],
+    [
+     "so",
+     4.7,
+     4.86
+    ],
+    [
+     "my",
+     4.86,
+     5.11
+    ],
+    [
+     "end",
+     5.22,
+     5.52
+    ],
+    [
+     "pushes",
+     5.52,
+     5.97
+    ],
+    [
+     "down",
+     5.97,
+     6.26
+    ],
+    [
+     "harder.",
+     6.26,
+     6.86
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: I'm heavier",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Then how can a little robot like me lift a big robot like you?",
+   "t0": 78.4375,
+   "t1": 82.8125,
+   "v0": 78.54437500000003,
+   "dur": 3.852125,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.24
+    ],
+    [
+     "how",
+     0.24,
+     0.49
+    ],
+    [
+     "can",
+     0.49,
+     0.66
+    ],
+    [
+     "a",
+     0.66,
+     0.69
+    ],
+    [
+     "little",
+     0.69,
+     0.91
+    ],
+    [
+     "robot",
+     0.91,
+     1.42
+    ],
+    [
+     "like",
+     1.42,
+     1.65
+    ],
+    [
+     "me",
+     1.65,
+     1.91
+    ],
+    [
+     "lift",
+     2.22,
+     2.49
+    ],
+    [
+     "a",
+     2.49,
+     2.54
+    ],
+    [
+     "big",
+     2.54,
+     2.82
+    ],
+    [
+     "robot",
+     2.82,
+     3.28
+    ],
+    [
+     "like",
+     3.28,
+     3.55
+    ],
+    [
+     "you?",
+     3.55,
+     3.85
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: how can little lift big?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "A little seesaw on my work bench can show us how. Come on, Pal!",
+   "t0": 82.8125,
+   "t1": 87.93170833333338,
+   "v0": 82.93650000000004,
+   "dur": 4.575208333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "little",
+     0.05,
+     0.29
+    ],
+    [
+     "seesaw",
+     0.29,
+     0.79
+    ],
+    [
+     "on",
+     0.79,
+     1.06
+    ],
+    [
+     "my",
+     1.06,
+     1.21
+    ],
+    [
+     "work",
+     1.21,
+     1.53
+    ],
+    [
+     "bench",
+     1.53,
+     1.9
+    ],
+    [
+     "can",
+     1.9,
+     2.08
+    ],
+    [
+     "show",
+     2.08,
+     2.43
+    ],
+    [
+     "us",
+     2.43,
+     2.54
+    ],
+    [
+     "how.",
+     2.54,
+     3.03
+    ],
+    [
+     "Come",
+     3.47,
+     3.71
+    ],
+    [
+     "on,",
+     3.71,
+     4.06
+    ],
+    [
+     "Pal!",
+     4.06,
+     4.57
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: my work bench",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

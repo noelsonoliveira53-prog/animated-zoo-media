@@ -364,7 +364,7 @@ SHOTS = [
     S("gpark", WIDE, "Pal gives a little push, and up goes Gizmo! Down comes Pal. Up and down, up and down!", part=2, tag="up and down",
       cam2=W(WIDE, .96), pcam=PWIDE, pcam2=W(PWIDE, .97), props=[SEESAW()], move=ON_SEESAW(GIN, R, 0),
       fx=[BOARD0(0), *SWAY("w:push,", [10, -10, 10, -10, 0], 1.0, {"gizmo": GIN, "pal": R}), FACE("w:Gizmo!", "pal", "happy")],
-      words=[("w:Gizmo!", "UP!", .2, .36, .9, "sun", (.3, .36), .9), ("w:Pal.", "DOWN!", .8, .5, .9, "pill", (.74, .36), .8)]),
+      words=[("w:Gizmo!", "UP!", .2, .36, .9, "sun", (.3, .36), .9), ("w:Pal.", "DOWN!", .62, .3, .9, "pill", (.74, .36), .8)]),
     S("gpark", RC("pal", R, 0, 720), "I lifted you, Gizmo! Sitting far out made my little push strong!", who="pal", part=2, tag="Pal: I lifted you",
       cam2=RC("pal", R, 0, 660), pcam=RV("pal", R, 0), pcam2=W(RV("pal", R, 0), .95), props=[SEESAW()], move=ON_SEESAW(GIN, R, 0), hide=["gizmo"],
       fx=[BOARD0(0), *SWAY(0.1, [6, -6, 6, 0], .9, {"pal": R}), FACE(0.02, "pal", "happy"), HOP("w:strong!", "pal")],
@@ -419,7 +419,7 @@ SHOTS = [
     S("gpark", WIDE, "Gizmo close in, Pal far out. Push down here, lift up there. Up and down, all afternoon!", part=3, tag="the last ride",
       cam2=W(WIDE, .96), pcam=PWIDE, pcam2=W(PWIDE, .97), props=[SEESAW()], move=ON_SEESAW(GIN, R, 0),
       fx=[BOARD0(0), *SWAY(0.1, [12, -12, 12, -12, 12, -12, 0], 1.0, {"gizmo": GIN, "pal": R}), FACE(0.1, "pal", "happy"), FACE(0.1, "gizmo", "happy")],
-      words=[("w:up:1", "UP!", .2, .36, .9, "sun", (.3, .36), .9), ("w:down:2", "DOWN!", .82, .5, .9, "pill", (.74, .36), .8)]),
+      words=[("w:up:1", "UP!", .2, .36, .9, "sun", (.3, .36), .9), ("w:down:2", "DOWN!", .62, .3, .9, "pill", (.74, .36), .8)]),
 ]
 
 # ---------------------------------------------------------------- QUIZ (drawn from BANK by quiz.pick, seeded by the id; part 0: never in a Short)
@@ -432,7 +432,7 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
     b = _bank[question]; last = question.rstrip("?").split()[-1] + "?"
     sh = b["show"]
     if sh in ("lever", "push"):
-        q = dict(props=[b_lever()], fx=[BOARD0(-12, "#{p}bl-bd", BPIV), ("to", 0.3, "#{p}bl-bd", {"rotation": -4, "svgOrigin": BPIV, "duration": .9, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "the board rocks")])
+        q = dict(props=[b_lever()], fx=[BOARD0(-12, "#{p}bl-bd", BPIV), ("to", 0.3, "#{p}bl-bd", {"rotation": 2, "svgOrigin": BPIV, "duration": .9, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "the board rocks")])
         r = dict(props=[b_lever()], fx=[BOARD0(-12, "#{p}bl-bd", BPIV)] + ([ON(0.2, "#{p}bl-g0"), PULSE(0.6, "#{p}bl-g0", 2, 1.08)] if sh == "lever" else
                                                                            [ON(0.2, "#{p}bl-dn"), ("to", 0.4, "#{p}bl-bd", {"rotation": 12, "svgOrigin": BPIV, "duration": 1.0}, "push down, lift up"), ON(0.9, "#{p}bl-up")]))
     elif sh == "block":
@@ -442,13 +442,14 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
         q = dict(props=[b_two()], fx=[BOARD0(0, "#{p}bt-bd", BPIV), ("to", 0.3, "#{p}bt-bd", {"rotation": 3, "svgOrigin": BPIV, "duration": .9, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "the board rocks a little")])
         r = dict(props=[b_two()], fx=[BOARD0(6, "#{p}bt-bd", BPIV), ("to", 0.2, "#{p}bt-bd", {"rotation": 0, "svgOrigin": BPIV, "duration": 1.0, "ease": "back.out(1.6)"}, "level"), ON(0.6, "#{p}bt-m1"), ON(0.8, "#{p}bt-m2")])
     else:
-        q = dict(props=[b_trade()], fx=[BOARD0(-6, "#{p}br-bd", TPIV), ("to", 0.3, "#{p}br-bd", {"rotation": -2, "svgOrigin": TPIV, "duration": .9, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "the board rocks")])
+        q = dict(props=[b_trade()], fx=[BOARD0(-6, "#{p}br-bd", TPIV), ("to", 0.3, "#{p}br-bd", {"rotation": 4, "svgOrigin": TPIV, "duration": .9, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "the board rocks")])
         r = dict(props=[b_trade()], fx=[BOARD0(-6, "#{p}br-bd", TPIV), ON(0.2, "#{p}br-push"), ("to", 0.4, "#{p}br-bd", {"rotation": 12, "svgOrigin": TPIV, "duration": 1.0}, "a small push, a big lift")])
     qp, qc, qpc = q.get("place", "paper_gz"), q.get("cam", QCAM), q.get("pc", PQ)
     hid = ["gizmo", "pal"] if qp != "paper_gz" else []
     QUIZ.append(S(qp, qc, question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, props=q["props"], cam2=W(qc, 1.04), pcam=qpc, pcam2=W(qpc, 1.04), hide=hid,
                   fx=q["fx"] + [("signs", f"w:{last}", options, correct, "wait:2.0")]))
-    QUIZ.append(S(qp, qc, b["rev"], beat="quiz", tag=f"quiz {n}: {b['right'].lower()}", props=r["props"], cam2=W(qc, 1.04), pcam=qpc, pcam2=W(qpc, 1.04), hide=hid,
+    rc = W(qc, .84)          # the reveal on a closer camera: a cut the eye (and pace_check) sees
+    QUIZ.append(S(qp, rc, b["rev"], beat="quiz", tag=f"quiz {n}: {b['right'].lower()}", props=r["props"], cam2=W(rc, 1.04), pcam=qpc, pcam2=W(qpc, 1.04), hide=hid,
                   fx=r["fx"], words=[(f"w:{b['rev'].split()[0]}", b["word"], .8, .26, .8, "sun", (.5, .3), .8)]))
 
 SHOTS += QUIZ + [

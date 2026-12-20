@@ -448,13 +448,13 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep56": {"place": "hollow", "cam": (1260, 560, 820), "actors": [("tapir", 1100, 930, .5, False, "")],
-                "props": [(A.lowbranch, 1380, 500, .8)],
+    "zc_ep56": {"place": "hollow", "cam": (1230, 770, 720), "actors": [("tapir", 1080, 930, .5, False, "")],
+                "props": [(A.lowbranch, 1350, 680, .7)],
                 "words": [("WIGGLE!", 560, 200, 180, "sun", -5)]},
-    "zc_ep56_short1": {"place": "hollow", "cam": (1200, 700, 760), "actors": [("tapir", 1120, 930, .5, False, "")], "props": [],
+    "zc_ep56_short1": {"place": "hollow", "cam": (1150, 720, 760), "actors": [("tapir", 1120, 930, .5, False, "")], "props": [],
                        "words": [("SO SPOTTY!", 540, 1640, 140, "sun")]},
-    "zc_ep56_short2": {"place": "paper", "cam": (960, 560, 1400), "actors": [], "props": [(A.swimboard, 960, 560, 1.0)],
+    "zc_ep56_short2": {"place": "paper", "cam": (960, 560, 1400), "actors": [], "props": [(A.swimboard, 960, 520, .5)],
                        "words": [("SNORKEL!", 540, 1640, 150, "sun")]},
-    "zc_ep56_short3": {"place": "grassbank", "cam": (900, 700, 900), "actors": [("tapir", 760, 930, .5, False, "")], "props": [(A.fruitpile, 1060, 940, .9)],
+    "zc_ep56_short3": {"place": "paper_pink", "cam": (960, 560, 1400), "actors": [], "props": [(A.seedboard, 960, 520, .5)],
                        "words": [("SEEDS!", 540, 1640, 170, "sun")]},
 }

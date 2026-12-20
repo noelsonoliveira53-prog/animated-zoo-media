@@ -1,0 +1,93 @@
+{
+ "length": 373.5,
+ "shots": 55,
+ "visual_changes": 511,
+ "mean_gap": 0.73,
+ "longest_gap": 5.84,
+ "longest_gap_at": 160.4,
+ "over_6s": [],
+ "places": [
+  "iceedge",
+  "intro_gate",
+  "intro_logo",
+  "puffcliff",
+  "arctic_sea",
+  "iceedge_eve",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue"
+ ],
+ "questions": 4,
+ "longest_without_question": 305.3,
+ "first_words_at": 0.42,
+ "shot_mean": 6.79,
+ "main_intro": {
+  "at": [
+   15.9,
+   357.5
+  ],
+  "seconds": 30.4
+ },
+ "beats": {
+  "hook": 2,
+  "song": 7,
+  "goal": 2,
+  "obstacle1": 4,
+  "obstacle2": 5,
+  "obstacle3": 4,
+  "low": 2,
+  "solution": 10,
+  "fact": 5,
+  "ending": 5,
+  "quiz": 7
+ },
+ "quiz": {
+  "questions": 3,
+  "at": [
+   305.3,
+   318.1,
+   329.7
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "918/918",
+ "sync": {
+  "pauses_checked": 73,
+  "onset_err_mean_ms": 23.3,
+  "onset_err_max_ms": 110.0,
+  "suspect_words": [],
+  "cuts": 54,
+  "cuts_on_the_half_beat": 54,
+  "songs_entering_on_a_beat": "7/7",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (259ms)
+[initSession:screenshot] GSAP proxy flush complete (261ms)
+[Browser:WARN] GSAP target #s4c1,#s4c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s20_milo-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s32_milo-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s34c1,#s34c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s35c1,#s35c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s53c1,#s53c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s54c1,#s54c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (1490ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1494ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1495ms)
+[initSession:screenshot] media + fonts + tailwind ready (1498ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1538ms)
+
+  This project pins hyperframes@0.8.231 (latest 0.10.56).
+  Bump it: npx hyperframes@latest upgrade --project
+
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/za_ep68/za_ep68.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/za_ep68/za_ep68.mp4 373.5 s
+EXIT 0

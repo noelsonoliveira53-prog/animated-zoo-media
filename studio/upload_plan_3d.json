@@ -8436,12 +8436,48 @@
   "date": "2026-12-23",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Is Flying Under the Icy Sea?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 20 2026 about 9:12 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfJcC48GTSM87cJt7v4): Arctic week, Poppy the polar bear cub and a puffin. FLOW adventure (one story, one random quiz at the end)."
+  "note": "Claimed Dec 20 2026 about 9:12 AM ET by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfJcC48GTSM87cJt7v4): Arctic week, Poppy the polar bear cub and a puffin. FLOW adventure (one story, one random quiz at the end). Finished Dec 20 2026 about 11:20 AM ET by that build (run note docs/cartoon/runs/za_ep68.md): facts read at the source today (National Geographic Kids, National Geographic, All About Birds, Audubon, PBS Nature, Canadian Geographic, Mass.gov), plan check (FLOW gate) exit 0, listen.py --episode before rendering (no click, no clash inside the tune), stills of every shot in 5 rounds (r1-r5), 4K render, check4k, pace_check (longest 7.5 s), MARK and BOOKENDS yes, corner sheet, 114 frames of the render looked at (all three quiz questions and reveals, rhyme and tune shots), listen.py on the file, AV1 encode (check4k, MARK, BOOKENDS yes; 21 frames looked at), thumbnail at full size and 168x94, review.py PASS and its contact sheet looked at. Nobody has heard the voices or the tune; the owner has not seen the new puffin, puffling or cliff drawings.",
+  "description": "Who is flying under the icy sea? A little black-and-white bird hops off the ice, splash, and does not come up, and Poppy the polar bear cub wants to see where it went. But the water only shines the sky back at her, the bird pops up far away every time she gets close, and its home is at the top of a cliff much too high to climb! Then Poppy has an idea: lie down and keep very still. A gentle Arctic story for ages 2-6 about patience and looking closely, with a little tune and a quiz at the end.\nKids see that a puffin flaps its wings to swim under the water and steers with its orange feet, that it can carry lots of little fish lined up in its beak at once, and that puffins nest in burrows at the top of sea cliffs, where they bring the fish to their chick, called a puffling.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNational Geographic Kids (Atlantic puffin); National Geographic (Atlantic puffin); Cornell Lab of Ornithology, All About Birds (Atlantic Puffin life history); Audubon Guide to North American Birds (Atlantic Puffin); PBS Nature (Puffin fact sheet); Canadian Geographic (Animal facts: Atlantic puffin); Mass.gov (Atlantic puffin).\n\n#TheAnimatedZoo #Puffin #SeaBirds #PolarBear #KidsCartoon #KidsLearning",
+  "tags": [
+   "puffin",
+   "puffin for kids",
+   "puffin cartoon",
+   "puffin facts for kids",
+   "puffling",
+   "atlantic puffin",
+   "seabirds for kids",
+   "polar bear cub",
+   "polar bear for kids",
+   "arctic animals for kids",
+   "sea birds",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep68.jpg",
+  "thumb_text": "SPLASH!",
+  "seconds": 373.5,
+  "hashtags_topic": [
+   "#Puffin",
+   "#SeaBirds",
+   "#PolarBear"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#Puffin",
+   "#SeaBirds",
+   "#PolarBear",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

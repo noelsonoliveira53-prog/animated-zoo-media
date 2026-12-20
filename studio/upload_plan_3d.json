@@ -8317,12 +8317,48 @@
   "date": "2026-12-22",
   "time": "1:30 PM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "cartoon_adventure",
   "res": "3840x2160",
   "watermark": "tl",
   "theme_title": "Who Has Five Arms on the Sea Floor?",
   "series": "Milo's Zoo Adventures",
-  "note": "Claimed Dec 19 2026 about 3:45 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfZABfH6tC4wWEZr3Ah; run note docs/cartoon/runs/za_ep67.md): Ocean week, Tula the sea turtle and a sea star. FLOW adventure. Taken over Dec 19 2026 about 7:50 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVnEUUyeeN64ZMo6i5): written and committed 3:58 PM, then no commit or run note for almost 4 hours; this build renders and finishes it."
+  "note": "Claimed Dec 19 2026 about 3:45 PM ET by the scheduled 3:07 PM adventure build (https://claude.ai/code/session_014CFVfZABfH6tC4wWEZr3Ah; run note docs/cartoon/runs/za_ep67.md): Ocean week, Tula the sea turtle and a sea star. FLOW adventure. Taken over Dec 19 2026 about 7:50 PM ET by the scheduled 7:23 PM adventure build (https://claude.ai/code/session_014CFVfVnEUUyeeN64ZMo6i5): written and committed 3:58 PM, then no commit or run note for almost 4 hours; this build renders and finishes it. Finished Dec 19 2026 about 9:30 PM ET by the 7:23 PM build (run note docs/cartoon/runs/za_ep67.md): facts as read at the source at 3:50 PM today by the 3:07 PM build (NOAA, NG Kids, NG, Smithsonian Ocean, National Aquarium, Ocean Conservancy, AMNH), plan check (FLOW gate) exit 0, stills of every shot looked at (one fix: Milo's flight lowered in 'back they hurry'), listen.py --episode before rendering (no click, no clash inside the tune), 4K render, check4k, pace_check (longest 7.2 s), MARK and BOOKENDS yes, corner sheet, 100 frames of the render looked at (all three quiz reveals), listen.py on the file, AV1 encode (check4k, MARK, BOOKENDS yes; 23 frames looked at), thumbnail at full size and 168x94, review.py PASS and its contact sheet looked at. Nobody has heard the voices or the tune; the owner has not seen the new sea star drawing.",
+  "description": "Who has five arms on the sea floor? Tula the sea turtle finds a little orange star on the sand at the bottom of her reef, and she is sure it fell out of the sky. But the star will not say a word, and when Tula comes back with Milo, it is not where she left it! Then the water clears, and a trail of tiny dots shows the way. A gentle ocean story for ages 2-6 about slowing down and looking closely, with a little tune and a quiz at the end.\nKids see that most sea stars have five arms, that a sea star walks on rows of tiny tube feet under its arms, that the tip of each tube foot holds on like a little sucker, and that a sea star is not a fish: it has no fins, no scales and no gills.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nNOAA National Ocean Service (Are starfish really fish?); National Geographic Kids (Sea star); National Geographic (Starfish); Smithsonian Ocean (Sea stars, urchins and relatives); National Aquarium (Sea stars); Ocean Conservancy (7 facts about sea stars); American Museum of Natural History (OLogy: Starfish).\n\n#TheAnimatedZoo #SeaStar #Starfish #OceanAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "sea star",
+   "starfish",
+   "starfish for kids",
+   "sea star for kids",
+   "sea star facts for kids",
+   "tube feet",
+   "is a starfish a fish",
+   "sea turtle for kids",
+   "ocean animals for kids",
+   "sea animals for kids",
+   "under the sea",
+   "animal stories for kids",
+   "kids adventure cartoon",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_za_ep67.jpg",
+  "thumb_text": "A STAR?",
+  "seconds": 353.5,
+  "hashtags_topic": [
+   "#SeaStar",
+   "#Starfish",
+   "#OceanAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#SeaStar",
+   "#Starfish",
+   "#OceanAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

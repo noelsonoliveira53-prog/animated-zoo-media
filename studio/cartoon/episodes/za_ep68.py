@@ -439,5 +439,5 @@ SHOTS += QUIZ + [
 THUMBS = {
     "za_ep68": {"place": "arctic_sea", "cam": (980, 820, 1300), "actors": [],
                 "props": [(A.puffin_thumb, 1040, 860, 1.6)],
-                "words": [("SPLASH!", 700, 560, 190, "sun", -5)]},
+                "words": [("SPLASH!", 560, 905, 190, "sun", -5)]},
 }

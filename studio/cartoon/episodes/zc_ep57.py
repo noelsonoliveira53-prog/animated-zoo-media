@@ -452,7 +452,7 @@ for _s in SHOTS:        # a picture board never drifts closer: it only pulls out
 
 # Shorts: each part whole, after its own mystery shot (a close camera, the question band), never the quiz
 SHORTS = [
-    {"id": "zc_ep57_short1", "title": "How Can an Octopus Squeeze So Small?", "band": ("SQUEEZE", "SO SMALL?"), "thumb_text": "SO SOFT!", "part": 1,
+    {"id": "zc_ep57_short1", "title": "How Can an Octopus Squeeze So Small?", "band": ("SQUEEZE", "SO SMALL?"), "thumb_text": "NO BONES!", "part": 1,
      "extra_first": [S("starreef", (760, 800, 1000), "How can a whole octopus fit through a hole this small?", part=1, q=True, tag="hook: through a tiny hole?",
                        actors=[O(OUT)], props=[DEN(), PEEK()], pcam=(760, 760, 1250), cam2=(780, 800, 900), pcam2=(780, 760, 1150), hide=["ollie"],
                        fx=[PEEKWAVE(0.02, 6)],
@@ -473,11 +473,11 @@ SHORTS = [
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
     "zc_ep57": {"place": "starreef", "cam": (700, 800, 760), "actors": [], "props": [(A.den, DENX, DENY, DS), (A.armpeek, HX + 20, HY + 20, 1.2)],
-                "words": [("SQUISH!", 1300, 200, 180, "sun", -5)]},
+                "words": [("SQUISH!", 1440, 640, 170, "sun", -5)]},
     "zc_ep57_short1": {"place": "starreef", "cam": (1060, 760, 700), "actors": [("octopus", OUT, SY, .4, False, "")], "props": [],
-                       "words": [("SO SOFT!", 540, 1640, 150, "sun")]},
-    "zc_ep57_short2": {"place": "paper_pink", "cam": (960, 560, 1400), "actors": [], "props": [(A35.suckerboard, 960, 520, .5)],
+                       "words": [("NO BONES!", 540, 1640, 140, "sun")]},
+    "zc_ep57_short2": {"place": "paper_pink", "cam": (960, 560, 1400), "actors": [], "props": [(A35.suckerboard, 960, 520, .7)],
                        "words": [("SUCKERS!", 540, 1640, 150, "sun")]},
-    "zc_ep57_short3": {"place": "paper", "cam": (960, 560, 1400), "actors": [], "props": [(A.jetboard, 960, 520, .5)],
+    "zc_ep57_short3": {"place": "paper", "cam": (960, 560, 1400), "actors": [], "props": [(A.jetboard, 960, 520, .7)],
                        "words": [("WHOOSH!", 540, 1640, 160, "sun")]},
 }

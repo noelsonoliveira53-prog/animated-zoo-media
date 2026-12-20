@@ -1,0 +1,2175 @@
+{
+ "id": "zc_ep57_short1",
+ "total": 91.8092916666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.8,
+  "shots": 14,
+  "visual_changes": 90,
+  "mean_gap": 1.02,
+  "longest_gap": 4.26,
+  "longest_gap_at": 71.1,
+  "over_6s": [],
+  "places": [
+   "starreef",
+   "rainbowreef"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.8,
+  "first_words_at": 0.42,
+  "shot_mean": 6.56,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "261/261",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 25.8,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Tula's reef and Milo's rock hook: through a tiny hole?"
+  ],
+  [
+   0.02,
+   "action",
+   "the arm curls and waves"
+  ],
+  [
+   2.94,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "Tula's reef and Milo's rock morning: Tula visits"
+  ],
+  [
+   3.77,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   3.95,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   3.95,
+   "action",
+   "Tula swims"
+  ],
+  [
+   4.19,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   4.19,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   5.98,
+   "word",
+   "TULA"
+  ],
+  [
+   8.44,
+   "action",
+   "an arm peeks out of the hole"
+  ],
+  [
+   8.44,
+   "action",
+   "the arm curls and waves"
+  ],
+  [
+   10.44,
+   "action",
+   "milo hops"
+  ],
+  [
+   10.44,
+   "word",
+   "HOME"
+  ],
+  [
+   11.88,
+   "new shot",
+   "Tula's reef and Milo's rock Tula: such a tiny door"
+  ],
+  [
+   11.89,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   12.07,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   14.95,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   14.95,
+   "word",
+   "SO TINY!"
+  ],
+  [
+   17.81,
+   "new shot",
+   "Tula's reef and Milo's rock Ollie squeezes out"
+  ],
+  [
+   17.83,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   19.13,
+   "action",
+   "the arm curls and waves"
+  ],
+  [
+   20.59,
+   "action",
+   "Ollie squeezes out"
+  ],
+  [
+   20.59,
+   "action",
+   "the arm slips out of sight"
+  ],
+  [
+   21.12,
+   "word",
+   "SQUISH!"
+  ],
+  [
+   21.97,
+   "action",
+   "ollie hops"
+  ],
+  [
+   21.97,
+   "word",
+   "POP!"
+  ],
+  [
+   22.81,
+   "new shot",
+   "Tula's reef and Milo's rock Milo: how do you fit?"
+  ],
+  [
+   22.83,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   23.78,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   25.07,
+   "word",
+   "HOW?"
+  ],
+  [
+   25.95,
+   "action",
+   "milo hops"
+  ],
+  [
+   27.81,
+   "new shot",
+   "Tula's reef and Milo's rock Ollie: no bones"
+  ],
+  [
+   27.83,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   28.88,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   28.88,
+   "word",
+   "NO BONES!"
+  ],
+  [
+   30.76,
+   "action",
+   "Ollie wobbles"
+  ],
+  [
+   31.6,
+   "action",
+   "Ollie pops back to his round shape"
+  ],
+  [
+   32.62,
+   "action",
+   "ollie hops"
+  ],
+  [
+   33.44,
+   "new place",
+   "the picture board fact: no bones, the beak"
+  ],
+  [
+   33.74,
+   "action",
+   "the thin octopus slides through the slab"
+  ],
+  [
+   35.2,
+   "word",
+   "NO BONES!"
+  ],
+  [
+   38.31,
+   "action",
+   "the magnifier on the beak"
+  ],
+  [
+   38.31,
+   "word",
+   "BEAK"
+  ],
+  [
+   40.93,
+   "action",
+   "the magnifier pulses"
+  ],
+  [
+   43.05,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   44.69,
+   "new place",
+   "the picture board (blue) fact: arm first, then the head"
+  ],
+  [
+   44.71,
+   "action",
+   "panel 1"
+  ],
+  [
+   45.77,
+   "word",
+   "1 ARM"
+  ],
+  [
+   47.5,
+   "action",
+   "panel 2: more arms"
+  ],
+  [
+   47.5,
+   "word",
+   "MORE ARMS"
+  ],
+  [
+   51.22,
+   "action",
+   "panel 3: all the way through"
+  ],
+  [
+   51.22,
+   "word",
+   "HEAD!"
+  ],
+  [
+   52.81,
+   "new place",
+   "Tula's reef and Milo's rock Ollie: I need a door (the goal)"
+  ],
+  [
+   52.83,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   54.12,
+   "action",
+   "Ollie points at his door"
+  ],
+  [
+   54.12,
+   "word",
+   "A DOOR!"
+  ],
+  [
+   56.07,
+   "action",
+   "Ollie waves"
+  ],
+  [
+   57.38,
+   "action",
+   "ollie hops"
+  ],
+  [
+   58.12,
+   "new shot",
+   "Tula's reef and Milo's rock Milo: a rock door (fact)"
+  ],
+  [
+   58.15,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   59.3,
+   "action",
+   "milo hops"
+  ],
+  [
+   61.36,
+   "word",
+   "ROCK DOOR!"
+  ],
+  [
+   62.82,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   65.31,
+   "new shot",
+   "Tula's reef and Milo's rock Tula: off we go"
+  ],
+  [
+   65.33,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   65.51,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   67.75,
+   "action",
+   "tula nods"
+  ],
+  [
+   68.53,
+   "word",
+   "ROUND!"
+  ],
+  [
+   70.94,
+   "new place",
+   "the rainbow reef the coral wall"
+  ],
+  [
+   70.96,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   71.14,
+   "action",
+   "Ollie creeps along"
+  ],
+  [
+   71.14,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   71.14,
+   "action",
+   "Tula swims"
+  ],
+  [
+   75.4,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   78.29,
+   "word",
+   "TEENY GAP!"
+  ],
+  [
+   79.69,
+   "new shot",
+   "the rainbow reef Tula: my shell won't fit"
+  ],
+  [
+   79.71,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   79.89,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   80.96,
+   "word",
+   "TOO BIG!"
+  ],
+  [
+   83.35,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   85.02,
+   "action",
+   "tula nods"
+  ],
+  [
+   86.25,
+   "new shot",
+   "the rainbow reef Ollie squeezes under the wall"
+  ],
+  [
+   86.27,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   87.42,
+   "action",
+   "one arm reaches out"
+  ],
+  [
+   88.16,
+   "action",
+   "Ollie slides under the wall"
+  ],
+  [
+   88.16,
+   "action",
+   "Ollie squishes flat and thin"
+  ],
+  [
+   89.84,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   90.57,
+   "action",
+   "Ollie pops back to his round shape"
+  ],
+  [
+   90.57,
+   "action",
+   "ollie hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "starreef",
+   "say": "How can a whole octopus fit through a hole this small?",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.009916666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.23
+    ],
+    [
+     "can",
+     0.23,
+     0.38
+    ],
+    [
+     "a",
+     0.38,
+     0.44
+    ],
+    [
+     "whole",
+     0.44,
+     0.73
+    ],
+    [
+     "octopus",
+     0.73,
+     1.46
+    ],
+    [
+     "fit",
+     1.46,
+     1.68
+    ],
+    [
+     "through",
+     1.68,
+     1.92
+    ],
+    [
+     "a",
+     1.92,
+     1.97
+    ],
+    [
+     "hole",
+     1.97,
+     2.27
+    ],
+    [
+     "this",
+     2.27,
+     2.52
+    ],
+    [
+     "small?",
+     2.52,
+     3.01
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: through a tiny hole?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef",
+   "say": "Good morning, reef! Tula the sea turtle swims down to visit Ollie, at his home in a little hole in a rock.",
+   "t0": 3.75,
+   "t1": 11.875,
+   "v0": 3.9699166666666668,
+   "dur": 7.695041666666667,
+   "words": [
+    [
+     "Good",
+     0.01,
+     0.22
+    ],
+    [
+     "morning,",
+     0.22,
+     0.94
+    ],
+    [
+     "reef!",
+     0.94,
+     1.46
+    ],
+    [
+     "Tula",
+     2.01,
+     2.43
+    ],
+    [
+     "the",
+     2.43,
+     2.52
+    ],
+    [
+     "sea",
+     2.52,
+     2.83
+    ],
+    [
+     "turtle",
+     2.83,
+     3.23
+    ],
+    [
+     "swims",
+     3.23,
+     3.77
+    ],
+    [
+     "down",
+     3.77,
+     4.04
+    ],
+    [
+     "to",
+     4.04,
+     4.13
+    ],
+    [
+     "visit",
+     4.13,
+     4.47
+    ],
+    [
+     "Ollie,",
+     4.47,
+     4.99
+    ],
+    [
+     "at",
+     5.26,
+     5.4
+    ],
+    [
+     "his",
+     5.4,
+     5.56
+    ],
+    [
+     "home",
+     5.56,
+     5.98
+    ],
+    [
+     "in",
+     5.98,
+     6.11
+    ],
+    [
+     "a",
+     6.11,
+     6.16
+    ],
+    [
+     "little",
+     6.16,
+     6.47
+    ],
+    [
+     "hole",
+     6.47,
+     6.91
+    ],
+    [
+     "in",
+     6.91,
+     7.05
+    ],
+    [
+     "a",
+     7.05,
+     7.1
+    ],
+    [
+     "rock.",
+     7.1,
+     7.69
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "morning: Tula visits",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef",
+   "say": "Ollie! Are you home? Your front door is so tiny, only my nose would fit in there!",
+   "t0": 11.875,
+   "t1": 17.8125,
+   "v0": 12.204958333333332,
+   "dur": 5.351,
+   "words": [
+    [
+     "Ollie!",
+     0.08,
+     0.49
+    ],
+    [
+     "Are",
+     0.49,
+     0.61
+    ],
+    [
+     "you",
+     0.61,
+     0.76
+    ],
+    [
+     "home?",
+     0.76,
+     1.21
+    ],
+    [
+     "Your",
+     1.72,
+     1.82
+    ],
+    [
+     "front",
+     1.82,
+     2.15
+    ],
+    [
+     "door",
+     2.15,
+     2.42
+    ],
+    [
+     "is",
+     2.42,
+     2.49
+    ],
+    [
+     "so",
+     2.49,
+     2.75
+    ],
+    [
+     "tiny,",
+     2.75,
+     3.48
+    ],
+    [
+     "only",
+     3.48,
+     3.72
+    ],
+    [
+     "my",
+     3.72,
+     3.93
+    ],
+    [
+     "nose",
+     3.93,
+     4.36
+    ],
+    [
+     "would",
+     4.36,
+     4.49
+    ],
+    [
+     "fit",
+     4.49,
+     4.8
+    ],
+    [
+     "in",
+     4.8,
+     4.95
+    ],
+    [
+     "there!",
+     4.95,
+     5.35
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: such a tiny door",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef",
+   "say": "Here I come! First one arm, then more arms, then my head. Squish, squeeze, pop!",
+   "t0": 17.8125,
+   "t1": 22.8125,
+   "v0": 18.095958333333336,
+   "dur": 4.384458333333333,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.23
+    ],
+    [
+     "I",
+     0.23,
+     0.34
+    ],
+    [
+     "come!",
+     0.34,
+     0.68
+    ],
+    [
+     "First",
+     0.68,
+     1.03
+    ],
+    [
+     "one",
+     1.03,
+     1.23
+    ],
+    [
+     "arm,",
+     1.23,
+     1.49
+    ],
+    [
+     "then",
+     1.49,
+     1.62
+    ],
+    [
+     "more",
+     1.62,
+     1.88
+    ],
+    [
+     "arms,",
+     1.88,
+     2.24
+    ],
+    [
+     "then",
+     2.24,
+     2.36
+    ],
+    [
+     "my",
+     2.36,
+     2.49
+    ],
+    [
+     "head.",
+     2.49,
+     2.87
+    ],
+    [
+     "Squish,",
+     3.02,
+     3.42
+    ],
+    [
+     "squeeze,",
+     3.42,
+     3.87
+    ],
+    [
+     "pop!",
+     3.87,
+     4.38
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Ollie squeezes out",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef",
+   "say": "Good morning, Ollie! How do you fit through such a teeny tiny hole?",
+   "t0": 22.8125,
+   "t1": 27.8125,
+   "v0": 23.020416666666673,
+   "dur": 4.395791666666667,
+   "words": [
+    [
+     "Good",
+     0.02,
+     0.25
+    ],
+    [
+     "morning,",
+     0.25,
+     0.76
+    ],
+    [
+     "Ollie!",
+     0.76,
+     1.32
+    ],
+    [
+     "How",
+     1.72,
+     1.83
+    ],
+    [
+     "do",
+     1.83,
+     1.91
+    ],
+    [
+     "you",
+     1.91,
+     2.05
+    ],
+    [
+     "fit",
+     2.05,
+     2.3
+    ],
+    [
+     "through",
+     2.3,
+     2.59
+    ],
+    [
+     "such",
+     2.59,
+     2.89
+    ],
+    [
+     "a",
+     2.89,
+     2.93
+    ],
+    [
+     "teeny",
+     2.93,
+     3.45
+    ],
+    [
+     "tiny",
+     3.45,
+     3.91
+    ],
+    [
+     "hole?",
+     3.91,
+     4.396
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: how do you fit?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef",
+   "say": "Easy! I have no bones at all. I'm soft and squishy, from my head to the tips of my arms!",
+   "t0": 27.8125,
+   "t1": 33.4375,
+   "v0": 27.956208333333343,
+   "dur": 5.157166666666667,
+   "words": [
+    [
+     "Easy!",
+     0.0,
+     0.41
+    ],
+    [
+     "I",
+     0.41,
+     0.5
+    ],
+    [
+     "have",
+     0.5,
+     0.72
+    ],
+    [
+     "no",
+     0.72,
+     0.92
+    ],
+    [
+     "bones",
+     0.92,
+     1.32
+    ],
+    [
+     "at",
+     1.32,
+     1.42
+    ],
+    [
+     "all.",
+     1.42,
+     1.74
+    ],
+    [
+     "I'm",
+     2.03,
+     2.17
+    ],
+    [
+     "soft",
+     2.17,
+     2.69
+    ],
+    [
+     "and",
+     2.69,
+     2.8
+    ],
+    [
+     "squishy,",
+     2.8,
+     3.34
+    ],
+    [
+     "from",
+     3.34,
+     3.52
+    ],
+    [
+     "my",
+     3.52,
+     3.64
+    ],
+    [
+     "head",
+     3.64,
+     3.94
+    ],
+    [
+     "to",
+     3.94,
+     4.03
+    ],
+    [
+     "the",
+     4.03,
+     4.11
+    ],
+    [
+     "tips",
+     4.11,
+     4.4
+    ],
+    [
+     "of",
+     4.4,
+     4.46
+    ],
+    [
+     "my",
+     4.46,
+     4.66
+    ],
+    [
+     "arms!",
+     4.66,
+     5.157
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Ollie: no bones",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "An octopus has no bones. Its only hard part is a little beak. If the beak can fit through a gap, the whole octopus can squeeze through too!",
+   "t0": 33.4375,
+   "t1": 44.6875,
+   "v0": 33.65337500000001,
+   "dur": 10.797666666666666,
+   "words": [
+    [
+     "An",
+     0.0,
+     0.12
+    ],
+    [
+     "octopus",
+     0.12,
+     0.9
+    ],
+    [
+     "has",
+     0.9,
+     1.2
+    ],
+    [
+     "no",
+     1.2,
+     1.55
+    ],
+    [
+     "bones.",
+     1.55,
+     2.32
+    ],
+    [
+     "Its",
+     2.73,
+     2.89
+    ],
+    [
+     "only",
+     2.89,
+     3.2
+    ],
+    [
+     "hard",
+     3.2,
+     3.65
+    ],
+    [
+     "part",
+     3.65,
+     4.2
+    ],
+    [
+     "is",
+     4.2,
+     4.36
+    ],
+    [
+     "a",
+     4.36,
+     4.39
+    ],
+    [
+     "little",
+     4.39,
+     4.66
+    ],
+    [
+     "beak.",
+     4.66,
+     5.19
+    ],
+    [
+     "If",
+     5.79,
+     5.95
+    ],
+    [
+     "the",
+     5.95,
+     6.05
+    ],
+    [
+     "beak",
+     6.05,
+     6.47
+    ],
+    [
+     "can",
+     6.47,
+     6.67
+    ],
+    [
+     "fit",
+     6.67,
+     6.95
+    ],
+    [
+     "through",
+     6.95,
+     7.22
+    ],
+    [
+     "a",
+     7.22,
+     7.28
+    ],
+    [
+     "gap,",
+     7.28,
+     7.79
+    ],
+    [
+     "the",
+     8.01,
+     8.12
+    ],
+    [
+     "whole",
+     8.12,
+     8.5
+    ],
+    [
+     "octopus",
+     8.5,
+     9.19
+    ],
+    [
+     "can",
+     9.19,
+     9.4
+    ],
+    [
+     "squeeze",
+     9.4,
+     9.99
+    ],
+    [
+     "through",
+     9.99,
+     10.29
+    ],
+    [
+     "too!",
+     10.29,
+     10.798
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: no bones, the beak",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "It goes through one arm first. Then more arms follow. Last of all, it pulls its head and body through.",
+   "t0": 44.6875,
+   "t1": 52.8125,
+   "v0": 44.991041666666675,
+   "dur": 7.630708333333334,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.12
+    ],
+    [
+     "goes",
+     0.12,
+     0.49
+    ],
+    [
+     "through",
+     0.49,
+     0.78
+    ],
+    [
+     "one",
+     0.78,
+     1.05
+    ],
+    [
+     "arm",
+     1.05,
+     1.36
+    ],
+    [
+     "first.",
+     1.36,
+     1.98
+    ],
+    [
+     "Then",
+     2.27,
+     2.51
+    ],
+    [
+     "more",
+     2.51,
+     2.94
+    ],
+    [
+     "arms",
+     2.94,
+     3.49
+    ],
+    [
+     "follow.",
+     3.49,
+     4.06
+    ],
+    [
+     "Last",
+     4.63,
+     5.02
+    ],
+    [
+     "of",
+     5.02,
+     5.12
+    ],
+    [
+     "all,",
+     5.12,
+     5.47
+    ],
+    [
+     "it",
+     5.6,
+     5.7
+    ],
+    [
+     "pulls",
+     5.7,
+     6.07
+    ],
+    [
+     "its",
+     6.07,
+     6.23
+    ],
+    [
+     "head",
+     6.23,
+     6.61
+    ],
+    [
+     "and",
+     6.61,
+     6.79
+    ],
+    [
+     "body",
+     6.79,
+     7.15
+    ],
+    [
+     "through.",
+     7.15,
+     7.63
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: arm first, then the head",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef",
+   "say": "And today, I need a door for my home. A round stone, to close it up at night!",
+   "t0": 52.8125,
+   "t1": 58.125,
+   "v0": 53.161750000000005,
+   "dur": 4.680166666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.12
+    ],
+    [
+     "today,",
+     0.12,
+     0.55
+    ],
+    [
+     "I",
+     0.55,
+     0.67
+    ],
+    [
+     "need",
+     0.67,
+     0.92
+    ],
+    [
+     "a",
+     0.92,
+     0.96
+    ],
+    [
+     "door",
+     0.96,
+     1.3
+    ],
+    [
+     "for",
+     1.3,
+     1.46
+    ],
+    [
+     "my",
+     1.46,
+     1.62
+    ],
+    [
+     "home.",
+     1.62,
+     2.07
+    ],
+    [
+     "A",
+     2.45,
+     2.54
+    ],
+    [
+     "round",
+     2.54,
+     2.91
+    ],
+    [
+     "stone,",
+     2.91,
+     3.44
+    ],
+    [
+     "to",
+     3.44,
+     3.56
+    ],
+    [
+     "close",
+     3.56,
+     3.89
+    ],
+    [
+     "it",
+     3.89,
+     3.97
+    ],
+    [
+     "up",
+     3.97,
+     4.12
+    ],
+    [
+     "at",
+     4.12,
+     4.22
+    ],
+    [
+     "night!",
+     4.22,
+     4.68
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Ollie: I need a door (the goal)",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef",
+   "say": "Octopuses really do that! Some pull a rock into place, like a door, when they're tucked in at home.",
+   "t0": 58.125,
+   "t1": 65.3125,
+   "v0": 58.38191666666667,
+   "dur": 6.600208333333334,
+   "words": [
+    [
+     "Octopuses",
+     0.01,
+     0.92
+    ],
+    [
+     "really",
+     0.92,
+     1.37
+    ],
+    [
+     "do",
+     1.37,
+     1.54
+    ],
+    [
+     "that!",
+     1.54,
+     1.95
+    ],
+    [
+     "Some",
+     2.44,
+     2.67
+    ],
+    [
+     "pull",
+     2.67,
+     2.92
+    ],
+    [
+     "a",
+     2.92,
+     2.98
+    ],
+    [
+     "rock",
+     2.98,
+     3.41
+    ],
+    [
+     "into",
+     3.41,
+     3.57
+    ],
+    [
+     "place,",
+     3.57,
+     4.19
+    ],
+    [
+     "like",
+     4.19,
+     4.39
+    ],
+    [
+     "a",
+     4.39,
+     4.44
+    ],
+    [
+     "door,",
+     4.44,
+     4.99
+    ],
+    [
+     "when",
+     5.17,
+     5.34
+    ],
+    [
+     "they're",
+     5.34,
+     5.53
+    ],
+    [
+     "tucked",
+     5.53,
+     5.94
+    ],
+    [
+     "in",
+     5.94,
+     6.06
+    ],
+    [
+     "at",
+     6.06,
+     6.14
+    ],
+    [
+     "home.",
+     6.14,
+     6.6
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: a rock door (fact)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef",
+   "say": "Then off we go, Ollie. We'll look for the roundest, smoothest stone on the whole reef!",
+   "t0": 65.3125,
+   "t1": 70.9375,
+   "v0": 65.522125,
+   "dur": 5.148666666666666,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.24
+    ],
+    [
+     "off",
+     0.24,
+     0.41
+    ],
+    [
+     "we",
+     0.41,
+     0.51
+    ],
+    [
+     "go,",
+     0.51,
+     0.84
+    ],
+    [
+     "Ollie.",
+     0.84,
+     1.28
+    ],
+    [
+     "We'll",
+     1.69,
+     1.82
+    ],
+    [
+     "look",
+     1.82,
+     2.02
+    ],
+    [
+     "for",
+     2.02,
+     2.11
+    ],
+    [
+     "the",
+     2.11,
+     2.23
+    ],
+    [
+     "roundest,",
+     2.23,
+     3.01
+    ],
+    [
+     "smoothest",
+     3.01,
+     3.63
+    ],
+    [
+     "stone",
+     3.63,
+     4.08
+    ],
+    [
+     "on",
+     4.08,
+     4.23
+    ],
+    [
+     "the",
+     4.23,
+     4.29
+    ],
+    [
+     "whole",
+     4.29,
+     4.65
+    ],
+    [
+     "reef!",
+     4.65,
+     5.149
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: off we go",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef",
+   "say": "So off they go, across the reef. But a tall coral wall stands in the way, with only a teeny gap at the bottom.",
+   "t0": 70.9375,
+   "t1": 79.6875,
+   "v0": 71.21079166666668,
+   "dur": 8.235,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.28
+    ],
+    [
+     "off",
+     0.28,
+     0.58
+    ],
+    [
+     "they",
+     0.58,
+     0.73
+    ],
+    [
+     "go,",
+     0.73,
+     1.25
+    ],
+    [
+     "across",
+     1.42,
+     1.88
+    ],
+    [
+     "the",
+     1.88,
+     1.99
+    ],
+    [
+     "reef.",
+     1.99,
+     2.43
+    ],
+    [
+     "But",
+     3.05,
+     3.17
+    ],
+    [
+     "a",
+     3.17,
+     3.22
+    ],
+    [
+     "tall",
+     3.22,
+     3.7
+    ],
+    [
+     "coral",
+     3.7,
+     4.19
+    ],
+    [
+     "wall",
+     4.19,
+     4.57
+    ],
+    [
+     "stands",
+     4.57,
+     5.06
+    ],
+    [
+     "in",
+     5.06,
+     5.16
+    ],
+    [
+     "the",
+     5.16,
+     5.25
+    ],
+    [
+     "way,",
+     5.25,
+     5.72
+    ],
+    [
+     "with",
+     6.0,
+     6.2
+    ],
+    [
+     "only",
+     6.2,
+     6.53
+    ],
+    [
+     "a",
+     6.53,
+     6.57
+    ],
+    [
+     "teeny",
+     6.57,
+     7.08
+    ],
+    [
+     "gap",
+     7.08,
+     7.46
+    ],
+    [
+     "at",
+     7.46,
+     7.55
+    ],
+    [
+     "the",
+     7.55,
+     7.63
+    ],
+    [
+     "bottom.",
+     7.63,
+     8.23
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the coral wall",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef",
+   "say": "Oh! My shell is hard, and much too big for that. I'll swim the long way round, and meet you there.",
+   "t0": 79.6875,
+   "t1": 86.25,
+   "v0": 79.98579166666669,
+   "dur": 5.778333333333333,
+   "words": [
+    [
+     "Oh!",
+     0.06,
+     0.32
+    ],
+    [
+     "My",
+     0.32,
+     0.53
+    ],
+    [
+     "shell",
+     0.53,
+     0.82
+    ],
+    [
+     "is",
+     0.82,
+     0.97
+    ],
+    [
+     "hard,",
+     0.97,
+     1.45
+    ],
+    [
+     "and",
+     1.45,
+     1.6
+    ],
+    [
+     "much",
+     1.6,
+     1.87
+    ],
+    [
+     "too",
+     1.87,
+     2.05
+    ],
+    [
+     "big",
+     2.05,
+     2.26
+    ],
+    [
+     "for",
+     2.26,
+     2.38
+    ],
+    [
+     "that.",
+     2.38,
+     2.86
+    ],
+    [
+     "I'll",
+     3.36,
+     3.52
+    ],
+    [
+     "swim",
+     3.52,
+     3.88
+    ],
+    [
+     "the",
+     3.88,
+     3.95
+    ],
+    [
+     "long",
+     3.95,
+     4.32
+    ],
+    [
+     "way",
+     4.32,
+     4.51
+    ],
+    [
+     "round,",
+     4.51,
+     4.91
+    ],
+    [
+     "and",
+     4.91,
+     5.03
+    ],
+    [
+     "meet",
+     5.03,
+     5.31
+    ],
+    [
+     "you",
+     5.31,
+     5.4
+    ],
+    [
+     "there.",
+     5.4,
+     5.778
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: my shell won't fit",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef",
+   "say": "Watch me, Tula! One arm goes in, then more arms, and now my head. Squeeze! I'm through!",
+   "t0": 86.25,
+   "t1": 91.40929166666669,
+   "v0": 86.30412500000003,
+   "dur": 4.6851666666666665,
+   "words": [
+    [
+     "Watch",
+     0.0,
+     0.29
+    ],
+    [
+     "me,",
+     0.29,
+     0.41
+    ],
+    [
+     "Tula!",
+     0.41,
+     0.94
+    ],
+    [
+     "One",
+     0.94,
+     1.12
+    ],
+    [
+     "arm",
+     1.12,
+     1.3
+    ],
+    [
+     "goes",
+     1.3,
+     1.58
+    ],
+    [
+     "in,",
+     1.58,
+     1.74
+    ],
+    [
+     "then",
+     1.74,
+     1.86
+    ],
+    [
+     "more",
+     1.86,
+     2.12
+    ],
+    [
+     "arms,",
+     2.12,
+     2.52
+    ],
+    [
+     "and",
+     2.52,
+     2.61
+    ],
+    [
+     "now",
+     2.61,
+     2.78
+    ],
+    [
+     "my",
+     2.78,
+     2.96
+    ],
+    [
+     "head.",
+     2.96,
+     3.32
+    ],
+    [
+     "Squeeze!",
+     3.54,
+     4.11
+    ],
+    [
+     "I'm",
+     4.11,
+     4.27
+    ],
+    [
+     "through!",
+     4.27,
+     4.68
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Ollie squeezes under the wall",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

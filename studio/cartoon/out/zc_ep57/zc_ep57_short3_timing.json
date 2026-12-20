@@ -1,0 +1,2179 @@
+{
+ "id": "zc_ep57_short3",
+ "total": 93.26537500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.3,
+  "shots": 16,
+  "visual_changes": 97,
+  "mean_gap": 0.96,
+  "longest_gap": 5.43,
+  "longest_gap_at": 77.6,
+  "over_6s": [],
+  "places": [
+   "sandy_sea",
+   "starreef_eve"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.3,
+  "first_words_at": 0.42,
+  "shot_mean": 5.83,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "248/248",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 30.6,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sandy shallow water hook: zoom along?"
+  ],
+  [
+   0.02,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   0.1,
+   "action",
+   "Ollie leans forward"
+  ],
+  [
+   0.3,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   0.3,
+   "action",
+   "Ollie zooms"
+  ],
+  [
+   0.3,
+   "action",
+   "bubbles rise"
+  ],
+  [
+   4.01,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "the sandy shallow water the long way home"
+  ],
+  [
+   5.02,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   5.2,
+   "action",
+   "Ollie crawls along slowly"
+  ],
+  [
+   5.2,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   5.2,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   5.2,
+   "action",
+   "Tula swims"
+  ],
+  [
+   5.2,
+   "action",
+   "the stone goes along"
+  ],
+  [
+   9.16,
+   "word",
+   "CREEP!"
+  ],
+  [
+   12.06,
+   "action",
+   "ollie looks wow"
+  ],
+  [
+   12.06,
+   "word",
+   "SO FAR!"
+  ],
+  [
+   15.0,
+   "new shot",
+   "the sandy shallow water Ollie: slow work"
+  ],
+  [
+   15.02,
+   "action",
+   "ollie looks sleepy"
+  ],
+  [
+   15.2,
+   "action",
+   "Ollie sags a little"
+  ],
+  [
+   16.32,
+   "word",
+   "SLOW!"
+  ],
+  [
+   18.85,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   19.69,
+   "new shot",
+   "the sandy shallow water Tula: a faster way?"
+  ],
+  [
+   19.71,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   19.89,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   23.19,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   23.19,
+   "word",
+   "FASTER?"
+  ],
+  [
+   25.31,
+   "new shot",
+   "the sandy shallow water Ollie: watch me zoom"
+  ],
+  [
+   25.33,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   25.75,
+   "action",
+   "ollie hops"
+  ],
+  [
+   28.13,
+   "action",
+   "Ollie gets ready"
+  ],
+  [
+   28.13,
+   "word",
+   "ZOOM!"
+  ],
+  [
+   28.75,
+   "new shot",
+   "the sandy shallow water Ollie zooms"
+  ],
+  [
+   28.77,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   29.49,
+   "action",
+   "bubbles rise"
+  ],
+  [
+   32.44,
+   "action",
+   "Ollie leans forward"
+  ],
+  [
+   32.44,
+   "action",
+   "Ollie shoots forward"
+  ],
+  [
+   32.44,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   32.44,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   32.44,
+   "action",
+   "Tula swims"
+  ],
+  [
+   32.44,
+   "action",
+   "bubbles follow"
+  ],
+  [
+   32.44,
+   "action",
+   "the stone goes along"
+  ],
+  [
+   32.44,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   36.56,
+   "new place",
+   "the picture board fact: the siphon"
+  ],
+  [
+   36.86,
+   "action",
+   "the water squirts out"
+  ],
+  [
+   41.48,
+   "word",
+   "SIPHON"
+  ],
+  [
+   43.27,
+   "action",
+   "Ollie zips"
+  ],
+  [
+   43.27,
+   "word",
+   "ZIP!"
+  ],
+  [
+   44.06,
+   "new place",
+   "the sandy shallow water Ollie: water out, zoom"
+  ],
+  [
+   44.08,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   44.38,
+   "action",
+   "bubbles rise"
+  ],
+  [
+   45.35,
+   "action",
+   "Ollie points back"
+  ],
+  [
+   45.81,
+   "action",
+   "Ollie points ahead"
+  ],
+  [
+   45.81,
+   "word",
+   "ZOOM!"
+  ],
+  [
+   47.63,
+   "action",
+   "ollie hops"
+  ],
+  [
+   48.75,
+   "new shot",
+   "the sandy shallow water Milo: wait for me"
+  ],
+  [
+   48.77,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   48.85,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   48.85,
+   "action",
+   "milo flies"
+  ],
+  [
+   49.06,
+   "word",
+   "WAIT!"
+  ],
+  [
+   52.77,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.75,
+   "new place",
+   "the reef at night home at starlight"
+  ],
+  [
+   53.77,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   53.77,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   53.95,
+   "action",
+   "Ollie comes home"
+  ],
+  [
+   53.95,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   53.95,
+   "action",
+   "Tula swims"
+  ],
+  [
+   53.95,
+   "action",
+   "the stone goes along"
+  ],
+  [
+   56.71,
+   "word",
+   "HOME!"
+  ],
+  [
+   60.0,
+   "new shot",
+   "the reef at night Ollie: home sweet home"
+  ],
+  [
+   60.02,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   60.18,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   60.18,
+   "word",
+   "HOME!"
+  ],
+  [
+   62.72,
+   "action",
+   "ollie looks sleepy"
+  ],
+  [
+   63.44,
+   "new shot",
+   "the reef at night Ollie squeezes back in (callback)"
+  ],
+  [
+   63.46,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   64.43,
+   "action",
+   "an arm reaches for the door"
+  ],
+  [
+   65.11,
+   "action",
+   "Ollie slips in"
+  ],
+  [
+   65.11,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   69.69,
+   "new shot",
+   "the reef at night the stone door"
+  ],
+  [
+   71.1,
+   "action",
+   "the arm curls and waves"
+  ],
+  [
+   71.71,
+   "action",
+   "the stone rolls into the doorway"
+  ],
+  [
+   74.6,
+   "word",
+   "CLUNK!"
+  ],
+  [
+   75.51,
+   "word",
+   "A DOOR!"
+  ],
+  [
+   77.19,
+   "new shot",
+   "the reef at night Milo: what a clever octopus"
+  ],
+  [
+   77.21,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   77.56,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   77.56,
+   "word",
+   "CLEVER!"
+  ],
+  [
+   82.99,
+   "action",
+   "milo hops"
+  ],
+  [
+   83.75,
+   "new shot",
+   "the reef at night Tula: goodnight"
+  ],
+  [
+   83.77,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   83.95,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   84.04,
+   "word",
+   "GOODNIGHT!"
+  ],
+  [
+   87.09,
+   "action",
+   "tula looks sleepy"
+  ],
+  [
+   88.44,
+   "new shot",
+   "the reef at night Ollie's arm waves goodnight"
+  ],
+  [
+   88.54,
+   "action",
+   "the arm curls and waves"
+  ],
+  [
+   90.95,
+   "word",
+   "SEE YOU!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "sandy_sea",
+   "say": "How can a little octopus zoom along, faster than it can crawl?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.110166666666666,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.25
+    ],
+    [
+     "can",
+     0.25,
+     0.43
+    ],
+    [
+     "a",
+     0.43,
+     0.47
+    ],
+    [
+     "little",
+     0.47,
+     0.73
+    ],
+    [
+     "octopus",
+     0.73,
+     1.45
+    ],
+    [
+     "zoom",
+     1.45,
+     1.73
+    ],
+    [
+     "along,",
+     1.73,
+     2.36
+    ],
+    [
+     "faster",
+     2.7,
+     3.19
+    ],
+    [
+     "than",
+     3.19,
+     3.32
+    ],
+    [
+     "it",
+     3.32,
+     3.41
+    ],
+    [
+     "can",
+     3.41,
+     3.59
+    ],
+    [
+     "crawl?",
+     3.59,
+     4.11
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: zoom along?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandy_sea",
+   "say": "Ollie crawls along the sandy sea floor on his arms. Creep, creep, creep. But home is far away, and the sun is going down.",
+   "t0": 5.0,
+   "t1": 15.0,
+   "v0": 5.070166666666666,
+   "dur": 9.627333333333333,
+   "words": [
+    [
+     "Ollie",
+     0.1,
+     0.46
+    ],
+    [
+     "crawls",
+     0.46,
+     0.96
+    ],
+    [
+     "along",
+     0.96,
+     1.34
+    ],
+    [
+     "the",
+     1.34,
+     1.4
+    ],
+    [
+     "sandy",
+     1.4,
+     1.92
+    ],
+    [
+     "sea",
+     1.92,
+     2.24
+    ],
+    [
+     "floor",
+     2.24,
+     2.68
+    ],
+    [
+     "on",
+     2.68,
+     2.81
+    ],
+    [
+     "his",
+     2.81,
+     2.96
+    ],
+    [
+     "arms.",
+     2.96,
+     3.52
+    ],
+    [
+     "Creep,",
+     4.09,
+     4.69
+    ],
+    [
+     "creep,",
+     4.69,
+     5.12
+    ],
+    [
+     "creep.",
+     5.12,
+     5.67
+    ],
+    [
+     "But",
+     6.18,
+     6.31
+    ],
+    [
+     "home",
+     6.31,
+     6.73
+    ],
+    [
+     "is",
+     6.73,
+     6.99
+    ],
+    [
+     "far",
+     6.99,
+     7.36
+    ],
+    [
+     "away,",
+     7.36,
+     7.9
+    ],
+    [
+     "and",
+     7.9,
+     8.17
+    ],
+    [
+     "the",
+     8.17,
+     8.23
+    ],
+    [
+     "sun",
+     8.23,
+     8.58
+    ],
+    [
+     "is",
+     8.58,
+     8.74
+    ],
+    [
+     "going",
+     8.74,
+     9.09
+    ],
+    [
+     "down.",
+     9.09,
+     9.627
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the long way home",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandy_sea",
+   "say": "Crawling with a stone is slow, slow work. My arms are getting sleepy!",
+   "t0": 15.0,
+   "t1": 19.6875,
+   "v0": 15.237499999999997,
+   "dur": 4.163875,
+   "words": [
+    [
+     "Crawling",
+     0.0,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.5
+    ],
+    [
+     "a",
+     0.5,
+     0.53
+    ],
+    [
+     "stone",
+     0.53,
+     0.96
+    ],
+    [
+     "is",
+     0.96,
+     1.08
+    ],
+    [
+     "slow,",
+     1.08,
+     1.58
+    ],
+    [
+     "slow",
+     1.58,
+     2.0
+    ],
+    [
+     "work.",
+     2.0,
+     2.44
+    ],
+    [
+     "My",
+     2.68,
+     2.91
+    ],
+    [
+     "arms",
+     2.91,
+     3.22
+    ],
+    [
+     "are",
+     3.22,
+     3.27
+    ],
+    [
+     "getting",
+     3.27,
+     3.61
+    ],
+    [
+     "sleepy!",
+     3.61,
+     4.16
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Ollie: slow work",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandy_sea",
+   "say": "The stars will be out before we get there! Is there a faster way to go, Ollie?",
+   "t0": 19.6875,
+   "t1": 25.3125,
+   "v0": 19.941375,
+   "dur": 5.103125,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.14
+    ],
+    [
+     "stars",
+     0.14,
+     0.71
+    ],
+    [
+     "will",
+     0.71,
+     0.83
+    ],
+    [
+     "be",
+     0.83,
+     0.99
+    ],
+    [
+     "out",
+     0.99,
+     1.25
+    ],
+    [
+     "before",
+     1.25,
+     1.53
+    ],
+    [
+     "we",
+     1.53,
+     1.64
+    ],
+    [
+     "get",
+     1.64,
+     1.85
+    ],
+    [
+     "there!",
+     1.85,
+     2.28
+    ],
+    [
+     "Is",
+     2.79,
+     3.0
+    ],
+    [
+     "there",
+     3.0,
+     3.22
+    ],
+    [
+     "a",
+     3.22,
+     3.25
+    ],
+    [
+     "faster",
+     3.25,
+     3.8
+    ],
+    [
+     "way",
+     3.8,
+     4.08
+    ],
+    [
+     "to",
+     4.08,
+     4.22
+    ],
+    [
+     "go,",
+     4.22,
+     4.61
+    ],
+    [
+     "Ollie?",
+     4.61,
+     5.1
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula: a faster way?",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandy_sea",
+   "say": "There is! Hold on tight, little stone. Now watch me zoom!",
+   "t0": 25.3125,
+   "t1": 28.75,
+   "v0": 25.584500000000002,
+   "dur": 2.9684166666666667,
+   "words": [
+    [
+     "There",
+     0.0,
+     0.17
+    ],
+    [
+     "is!",
+     0.17,
+     0.45
+    ],
+    [
+     "Hold",
+     0.45,
+     0.77
+    ],
+    [
+     "on",
+     0.77,
+     0.95
+    ],
+    [
+     "tight,",
+     0.95,
+     1.26
+    ],
+    [
+     "little",
+     1.26,
+     1.45
+    ],
+    [
+     "stone.",
+     1.45,
+     1.92
+    ],
+    [
+     "Now",
+     1.92,
+     2.11
+    ],
+    [
+     "watch",
+     2.11,
+     2.43
+    ],
+    [
+     "me",
+     2.43,
+     2.55
+    ],
+    [
+     "zoom!",
+     2.55,
+     2.968
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Ollie: watch me zoom",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandy_sea",
+   "say": "Ollie squirts water out of a little tube on his body, and whoosh! He shoots forward, fast as a fish.",
+   "t0": 28.75,
+   "t1": 36.5625,
+   "v0": 29.09291666666667,
+   "dur": 7.050791666666667,
+   "words": [
+    [
+     "Ollie",
+     0.01,
+     0.4
+    ],
+    [
+     "squirts",
+     0.4,
+     0.89
+    ],
+    [
+     "water",
+     0.89,
+     1.37
+    ],
+    [
+     "out",
+     1.37,
+     1.48
+    ],
+    [
+     "of",
+     1.48,
+     1.56
+    ],
+    [
+     "a",
+     1.56,
+     1.6
+    ],
+    [
+     "little",
+     1.6,
+     1.81
+    ],
+    [
+     "tube",
+     1.81,
+     2.21
+    ],
+    [
+     "on",
+     2.21,
+     2.32
+    ],
+    [
+     "his",
+     2.32,
+     2.47
+    ],
+    [
+     "body,",
+     2.47,
+     3.15
+    ],
+    [
+     "and",
+     3.15,
+     3.35
+    ],
+    [
+     "whoosh!",
+     3.35,
+     3.93
+    ],
+    [
+     "He",
+     4.54,
+     4.64
+    ],
+    [
+     "shoots",
+     4.64,
+     5.06
+    ],
+    [
+     "forward,",
+     5.06,
+     5.85
+    ],
+    [
+     "fast",
+     5.85,
+     6.3
+    ],
+    [
+     "as",
+     6.3,
+     6.46
+    ],
+    [
+     "a",
+     6.46,
+     6.5
+    ],
+    [
+     "fish.",
+     6.5,
+     7.05
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Ollie zooms",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "When an octopus needs to go fast, it shoots water out of a tube called a siphon, and off it zips!",
+   "t0": 36.5625,
+   "t1": 44.0625,
+   "v0": 36.683708333333335,
+   "dur": 7.1515,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.14
+    ],
+    [
+     "an",
+     0.14,
+     0.23
+    ],
+    [
+     "octopus",
+     0.23,
+     0.96
+    ],
+    [
+     "needs",
+     0.96,
+     1.29
+    ],
+    [
+     "to",
+     1.29,
+     1.38
+    ],
+    [
+     "go",
+     1.38,
+     1.57
+    ],
+    [
+     "fast,",
+     1.57,
+     2.31
+    ],
+    [
+     "it",
+     2.69,
+     2.83
+    ],
+    [
+     "shoots",
+     2.83,
+     3.27
+    ],
+    [
+     "water",
+     3.27,
+     3.78
+    ],
+    [
+     "out",
+     3.78,
+     3.91
+    ],
+    [
+     "of",
+     3.91,
+     3.99
+    ],
+    [
+     "a",
+     3.99,
+     4.04
+    ],
+    [
+     "tube",
+     4.04,
+     4.53
+    ],
+    [
+     "called",
+     4.53,
+     4.77
+    ],
+    [
+     "a",
+     4.77,
+     4.8
+    ],
+    [
+     "siphon,",
+     4.8,
+     5.62
+    ],
+    [
+     "and",
+     5.98,
+     6.17
+    ],
+    [
+     "off",
+     6.17,
+     6.45
+    ],
+    [
+     "it",
+     6.45,
+     6.59
+    ],
+    [
+     "zips!",
+     6.59,
+     7.15
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: the siphon",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandy_sea",
+   "say": "Water goes out this way, and I zoom off that way. Isn't that fun, Tula?",
+   "t0": 44.0625,
+   "t1": 48.75,
+   "v0": 44.37520833333333,
+   "dur": 4.14125,
+   "words": [
+    [
+     "Water",
+     0.0,
+     0.3
+    ],
+    [
+     "goes",
+     0.3,
+     0.55
+    ],
+    [
+     "out",
+     0.55,
+     0.74
+    ],
+    [
+     "this",
+     0.74,
+     0.97
+    ],
+    [
+     "way,",
+     0.97,
+     1.19
+    ],
+    [
+     "and",
+     1.19,
+     1.31
+    ],
+    [
+     "I",
+     1.31,
+     1.43
+    ],
+    [
+     "zoom",
+     1.43,
+     1.75
+    ],
+    [
+     "off",
+     1.75,
+     1.98
+    ],
+    [
+     "that",
+     1.98,
+     2.17
+    ],
+    [
+     "way.",
+     2.17,
+     2.51
+    ],
+    [
+     "Isn't",
+     2.83,
+     3.07
+    ],
+    [
+     "that",
+     3.07,
+     3.25
+    ],
+    [
+     "fun,",
+     3.25,
+     3.63
+    ],
+    [
+     "Tula?",
+     3.63,
+     4.14
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Ollie: water out, zoom",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandy_sea",
+   "say": "Wait for me, Ollie! Even with my wings, I can hardly keep up!",
+   "t0": 48.75,
+   "t1": 53.75,
+   "v0": 49.05645833333333,
+   "dur": 4.398333333333333,
+   "words": [
+    [
+     "Wait",
+     0.0,
+     0.32
+    ],
+    [
+     "for",
+     0.32,
+     0.46
+    ],
+    [
+     "me,",
+     0.46,
+     0.65
+    ],
+    [
+     "Ollie!",
+     0.65,
+     1.16
+    ],
+    [
+     "Even",
+     1.65,
+     1.99
+    ],
+    [
+     "with",
+     1.99,
+     2.14
+    ],
+    [
+     "my",
+     2.14,
+     2.39
+    ],
+    [
+     "wings,",
+     2.39,
+     3.05
+    ],
+    [
+     "I",
+     3.05,
+     3.16
+    ],
+    [
+     "can",
+     3.16,
+     3.3
+    ],
+    [
+     "hardly",
+     3.3,
+     3.71
+    ],
+    [
+     "keep",
+     3.71,
+     4.03
+    ],
+    [
+     "up!",
+     4.03,
+     4.398
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: wait for me",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef_eve",
+   "say": "Just as the first stars come out, they're home again, at the little hole in the rock.",
+   "t0": 53.75,
+   "t1": 60.0,
+   "v0": 53.994791666666664,
+   "dur": 5.63075,
+   "words": [
+    [
+     "Just",
+     0.03,
+     0.46
+    ],
+    [
+     "as",
+     0.46,
+     0.67
+    ],
+    [
+     "the",
+     0.67,
+     0.75
+    ],
+    [
+     "first",
+     0.75,
+     1.2
+    ],
+    [
+     "stars",
+     1.2,
+     1.67
+    ],
+    [
+     "come",
+     1.67,
+     1.92
+    ],
+    [
+     "out,",
+     1.92,
+     2.28
+    ],
+    [
+     "they're",
+     2.55,
+     2.72
+    ],
+    [
+     "home",
+     2.72,
+     3.07
+    ],
+    [
+     "again,",
+     3.07,
+     3.61
+    ],
+    [
+     "at",
+     3.93,
+     4.07
+    ],
+    [
+     "the",
+     4.07,
+     4.15
+    ],
+    [
+     "little",
+     4.15,
+     4.42
+    ],
+    [
+     "hole",
+     4.42,
+     4.83
+    ],
+    [
+     "in",
+     4.83,
+     4.96
+    ],
+    [
+     "the",
+     4.96,
+     5.05
+    ],
+    [
+     "rock.",
+     5.05,
+     5.63
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "home at starlight",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef_eve",
+   "say": "Home, sweet home! And not one bit late for bed.",
+   "t0": 60.0,
+   "t1": 63.4375,
+   "v0": 60.16554166666666,
+   "dur": 2.9534583333333333,
+   "words": [
+    [
+     "Home,",
+     0.01,
+     0.42
+    ],
+    [
+     "sweet",
+     0.42,
+     0.84
+    ],
+    [
+     "home!",
+     0.84,
+     1.28
+    ],
+    [
+     "And",
+     1.28,
+     1.43
+    ],
+    [
+     "not",
+     1.43,
+     1.66
+    ],
+    [
+     "one",
+     1.66,
+     1.98
+    ],
+    [
+     "bit",
+     1.98,
+     2.14
+    ],
+    [
+     "late",
+     2.14,
+     2.41
+    ],
+    [
+     "for",
+     2.41,
+     2.55
+    ],
+    [
+     "bed.",
+     2.55,
+     2.95
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Ollie: home sweet home",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef_eve",
+   "say": "Then Ollie squeezes back into his home, the very same way he came out this morning.",
+   "t0": 63.4375,
+   "t1": 69.6875,
+   "v0": 63.65899999999999,
+   "dur": 5.73125,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.3
+    ],
+    [
+     "Ollie",
+     0.4,
+     0.77
+    ],
+    [
+     "squeezes",
+     0.77,
+     1.45
+    ],
+    [
+     "back",
+     1.45,
+     1.78
+    ],
+    [
+     "into",
+     1.78,
+     2.01
+    ],
+    [
+     "his",
+     2.01,
+     2.17
+    ],
+    [
+     "home,",
+     2.17,
+     2.62
+    ],
+    [
+     "the",
+     3.04,
+     3.12
+    ],
+    [
+     "very",
+     3.12,
+     3.57
+    ],
+    [
+     "same",
+     3.57,
+     4.03
+    ],
+    [
+     "way",
+     4.03,
+     4.3
+    ],
+    [
+     "he",
+     4.3,
+     4.46
+    ],
+    [
+     "came",
+     4.46,
+     4.77
+    ],
+    [
+     "out",
+     4.77,
+     4.97
+    ],
+    [
+     "this",
+     4.97,
+     5.22
+    ],
+    [
+     "morning.",
+     5.22,
+     5.73
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Ollie squeezes back in (callback)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef_eve",
+   "say": "Then out pops one arm, and pulls the round stone into the doorway. Clunk! A door, just right.",
+   "t0": 69.6875,
+   "t1": 77.1875,
+   "v0": 69.93025,
+   "dur": 6.858208333333334,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.25
+    ],
+    [
+     "out",
+     0.25,
+     0.5
+    ],
+    [
+     "pops",
+     0.5,
+     0.93
+    ],
+    [
+     "one",
+     0.93,
+     1.17
+    ],
+    [
+     "arm,",
+     1.17,
+     1.56
+    ],
+    [
+     "and",
+     1.56,
+     1.78
+    ],
+    [
+     "pulls",
+     1.78,
+     2.17
+    ],
+    [
+     "the",
+     2.17,
+     2.26
+    ],
+    [
+     "round",
+     2.26,
+     2.72
+    ],
+    [
+     "stone",
+     2.72,
+     3.21
+    ],
+    [
+     "into",
+     3.21,
+     3.37
+    ],
+    [
+     "the",
+     3.37,
+     3.45
+    ],
+    [
+     "doorway.",
+     3.45,
+     4.1
+    ],
+    [
+     "Clunk!",
+     4.67,
+     5.26
+    ],
+    [
+     "A",
+     5.51,
+     5.58
+    ],
+    [
+     "door,",
+     5.58,
+     6.07
+    ],
+    [
+     "just",
+     6.07,
+     6.4
+    ],
+    [
+     "right.",
+     6.4,
+     6.858
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the stone door",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef_eve",
+   "say": "What a clever octopus! A squeezy body to get in, and a stone to close the door.",
+   "t0": 77.1875,
+   "t1": 83.75,
+   "v0": 77.32845833333334,
+   "dur": 6.15725,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.18
+    ],
+    [
+     "a",
+     0.18,
+     0.23
+    ],
+    [
+     "clever",
+     0.23,
+     0.7
+    ],
+    [
+     "octopus!",
+     0.7,
+     1.53
+    ],
+    [
+     "A",
+     2.08,
+     2.13
+    ],
+    [
+     "squeezy",
+     2.13,
+     2.83
+    ],
+    [
+     "body",
+     2.83,
+     3.24
+    ],
+    [
+     "to",
+     3.24,
+     3.36
+    ],
+    [
+     "get",
+     3.36,
+     3.57
+    ],
+    [
+     "in,",
+     3.57,
+     3.92
+    ],
+    [
+     "and",
+     3.92,
+     4.34
+    ],
+    [
+     "a",
+     4.34,
+     4.37
+    ],
+    [
+     "stone",
+     4.37,
+     4.94
+    ],
+    [
+     "to",
+     4.94,
+     5.04
+    ],
+    [
+     "close",
+     5.04,
+     5.56
+    ],
+    [
+     "the",
+     5.56,
+     5.66
+    ],
+    [
+     "door.",
+     5.66,
+     6.157
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: what a clever octopus",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef_eve",
+   "say": "Goodnight, Ollie! What a squeezy, creepy, zoomy day it was.",
+   "t0": 83.75,
+   "t1": 88.4375,
+   "v0": 84.02570833333336,
+   "dur": 4.022333333333333,
+   "words": [
+    [
+     "Goodnight,",
+     0.01,
+     0.66
+    ],
+    [
+     "Ollie!",
+     0.66,
+     1.04
+    ],
+    [
+     "What",
+     1.28,
+     1.41
+    ],
+    [
+     "a",
+     1.41,
+     1.44
+    ],
+    [
+     "squeezy,",
+     1.44,
+     2.15
+    ],
+    [
+     "creepy,",
+     2.15,
+     2.69
+    ],
+    [
+     "zoomy",
+     2.69,
+     3.06
+    ],
+    [
+     "day",
+     3.06,
+     3.38
+    ],
+    [
+     "it",
+     3.38,
+     3.47
+    ],
+    [
+     "was.",
+     3.47,
+     4.02
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula: goodnight",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starreef_eve",
+   "say": "Goodnight, Tula! Goodnight, Milo! See you in the morning, at my brand new door.",
+   "t0": 88.4375,
+   "t1": 92.86537500000003,
+   "v0": 88.5880416666667,
+   "dur": 3.8573333333333335,
+   "words": [
+    [
+     "Goodnight,",
+     0.0,
+     0.38
+    ],
+    [
+     "Tula!",
+     0.38,
+     0.83
+    ],
+    [
+     "Goodnight,",
+     0.93,
+     1.32
+    ],
+    [
+     "Milo!",
+     1.32,
+     1.87
+    ],
+    [
+     "See",
+     1.87,
+     2.08
+    ],
+    [
+     "you",
+     2.08,
+     2.22
+    ],
+    [
+     "in",
+     2.22,
+     2.3
+    ],
+    [
+     "the",
+     2.3,
+     2.36
+    ],
+    [
+     "morning,",
+     2.36,
+     2.73
+    ],
+    [
+     "at",
+     2.73,
+     2.83
+    ],
+    [
+     "my",
+     2.83,
+     2.98
+    ],
+    [
+     "brand",
+     2.98,
+     3.35
+    ],
+    [
+     "new",
+     3.35,
+     3.5
+    ],
+    [
+     "door.",
+     3.5,
+     3.857
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Ollie's arm waves goodnight",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

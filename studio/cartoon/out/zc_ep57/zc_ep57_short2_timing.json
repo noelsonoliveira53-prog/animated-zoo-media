@@ -1,0 +1,2067 @@
+{
+ "id": "zc_ep57_short2",
+ "total": 89.62554166666669,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.6,
+  "shots": 15,
+  "visual_changes": 85,
+  "mean_gap": 1.05,
+  "longest_gap": 5.97,
+  "longest_gap_at": 54.5,
+  "over_6s": [],
+  "places": [
+   "starrock",
+   "rocks"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 89.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.98,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "242/242",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 30.6,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the big grey rock on the sea floor hook: hold on to a rock?"
+  ],
+  [
+   0.02,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   0.2,
+   "action",
+   "Ollie climbs"
+  ],
+  [
+   0.2,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   4.01,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new place",
+   "the big rocks the stones"
+  ],
+  [
+   5.02,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   5.02,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   5.2,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   7.96,
+   "word",
+   "STONES!"
+  ],
+  [
+   11.64,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   11.64,
+   "action",
+   "Tula swims"
+  ],
+  [
+   15.0,
+   "new shot",
+   "the big rocks Ollie: which stone?"
+  ],
+  [
+   15.02,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   15.2,
+   "action",
+   "Ollie waves"
+  ],
+  [
+   17.69,
+   "action",
+   "ollie looks"
+  ],
+  [
+   18.95,
+   "action",
+   "ollie hops"
+  ],
+  [
+   18.95,
+   "word",
+   "THE BEST?"
+  ],
+  [
+   20.0,
+   "new shot",
+   "the big rocks Ollie: too big, too tiny"
+  ],
+  [
+   20.02,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   21.18,
+   "action",
+   "Ollie points left"
+  ],
+  [
+   21.18,
+   "word",
+   "TOO BIG!"
+  ],
+  [
+   22.47,
+   "action",
+   "Ollie points at the tiny stone"
+  ],
+  [
+   22.47,
+   "word",
+   "TOO TINY!"
+  ],
+  [
+   23.19,
+   "action",
+   "ollie looks wow"
+  ],
+  [
+   24.38,
+   "new shot",
+   "the big rocks Tula: look up there"
+  ],
+  [
+   24.39,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   24.57,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   24.92,
+   "action",
+   "tula looks"
+  ],
+  [
+   26.36,
+   "word",
+   "LOOK!"
+  ],
+  [
+   26.84,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   29.69,
+   "new place",
+   "the big grey rock on the sea floor the steep rock"
+  ],
+  [
+   29.71,
+   "action",
+   "ollie looks wow"
+  ],
+  [
+   29.89,
+   "action",
+   "bubbles rise"
+  ],
+  [
+   30.96,
+   "word",
+   "SO STEEP!"
+  ],
+  [
+   32.12,
+   "action",
+   "the water rocks Ollie"
+  ],
+  [
+   33.95,
+   "word",
+   "SWOOSH!"
+  ],
+  [
+   35.0,
+   "new shot",
+   "the big grey rock on the sea floor Ollie: my suckers hold on"
+  ],
+  [
+   35.02,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   37.07,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   37.07,
+   "word",
+   "SUCKERS!"
+  ],
+  [
+   38.32,
+   "action",
+   "ollie hops"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the big grey rock on the sea floor Ollie climbs"
+  ],
+  [
+   39.4,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   39.58,
+   "action",
+   "Ollie climbs up the rock"
+  ],
+  [
+   39.58,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   44.46,
+   "word",
+   "GRIP!"
+  ],
+  [
+   46.3,
+   "action",
+   "ollie hops"
+  ],
+  [
+   47.19,
+   "new shot",
+   "the big grey rock on the sea floor Tula: almost at the top"
+  ],
+  [
+   47.21,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   47.39,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   47.91,
+   "word",
+   "HOLD ON!"
+  ],
+  [
+   50.07,
+   "action",
+   "tula looks"
+  ],
+  [
+   50.94,
+   "new place",
+   "the picture board (pink) fact: suckers hold and taste"
+  ],
+  [
+   52.45,
+   "word",
+   "8 ARMS"
+  ],
+  [
+   54.54,
+   "action",
+   "the magnifier on the suckers"
+  ],
+  [
+   60.51,
+   "action",
+   "the magnifier moves along the suckers"
+  ],
+  [
+   60.51,
+   "word",
+   "TASTE!"
+  ],
+  [
+   61.88,
+   "new place",
+   "the big grey rock on the sea floor Tula: what does it taste like?"
+  ],
+  [
+   61.9,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   62.08,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   62.43,
+   "word",
+   "TASTE?"
+  ],
+  [
+   65.06,
+   "action",
+   "tula looks"
+  ],
+  [
+   65.97,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   66.88,
+   "new shot",
+   "the big grey rock on the sea floor Ollie tastes the stone"
+  ],
+  [
+   66.89,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   67.09,
+   "action",
+   "Ollie touches the stone"
+  ],
+  [
+   67.63,
+   "word",
+   "SALTY!"
+  ],
+  [
+   70.14,
+   "action",
+   "ollie hops"
+  ],
+  [
+   70.94,
+   "new shot",
+   "the big grey rock on the sea floor Ollie: just the right size"
+  ],
+  [
+   70.96,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   71.66,
+   "word",
+   "JUST RIGHT!"
+  ],
+  [
+   71.94,
+   "action",
+   "Ollie waves his arms"
+  ],
+  [
+   74.55,
+   "action",
+   "ollie hops"
+  ],
+  [
+   75.31,
+   "new shot",
+   "the big grey rock on the sea floor Ollie carries the stone down"
+  ],
+  [
+   75.33,
+   "action",
+   "ollie looks happy"
+  ],
+  [
+   75.51,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   75.51,
+   "action",
+   "the stone comes into Ollie's arms"
+  ],
+  [
+   78.61,
+   "action",
+   "Ollie creeps down"
+  ],
+  [
+   82.37,
+   "word",
+   "DOWN!"
+  ],
+  [
+   83.44,
+   "new shot",
+   "the big grey rock on the sea floor Tula: you did it"
+  ],
+  [
+   83.46,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   83.64,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   83.69,
+   "word",
+   "YOU DID IT!"
+  ],
+  [
+   88.36,
+   "action",
+   "tula nods"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "starrock",
+   "say": "How can an octopus hold on to a steep rock, and never slip?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.0815,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.27
+    ],
+    [
+     "can",
+     0.27,
+     0.42
+    ],
+    [
+     "an",
+     0.42,
+     0.5
+    ],
+    [
+     "octopus",
+     0.5,
+     1.21
+    ],
+    [
+     "hold",
+     1.21,
+     1.51
+    ],
+    [
+     "on",
+     1.51,
+     1.7
+    ],
+    [
+     "to",
+     1.7,
+     1.84
+    ],
+    [
+     "a",
+     1.84,
+     1.89
+    ],
+    [
+     "steep",
+     1.89,
+     2.31
+    ],
+    [
+     "rock,",
+     2.31,
+     2.82
+    ],
+    [
+     "and",
+     3.13,
+     3.26
+    ],
+    [
+     "never",
+     3.26,
+     3.59
+    ],
+    [
+     "slip?",
+     3.59,
+     4.08
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: hold on to a rock?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rocks",
+   "say": "On the other side of the wall lie stones of every size, big and small. And here comes Tula, round the corner, just in time.",
+   "t0": 5.0,
+   "t1": 15.0,
+   "v0": 5.0415,
+   "dur": 9.622291666666667,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.28
+    ],
+    [
+     "other",
+     0.28,
+     0.53
+    ],
+    [
+     "side",
+     0.53,
+     0.86
+    ],
+    [
+     "of",
+     0.86,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.02
+    ],
+    [
+     "wall",
+     1.02,
+     1.52
+    ],
+    [
+     "lie",
+     1.52,
+     1.77
+    ],
+    [
+     "stones",
+     1.77,
+     2.44
+    ],
+    [
+     "of",
+     2.44,
+     2.51
+    ],
+    [
+     "every",
+     2.51,
+     2.92
+    ],
+    [
+     "size,",
+     2.92,
+     3.61
+    ],
+    [
+     "big",
+     3.84,
+     4.25
+    ],
+    [
+     "and",
+     4.25,
+     4.44
+    ],
+    [
+     "small.",
+     4.44,
+     5.01
+    ],
+    [
+     "And",
+     5.74,
+     5.88
+    ],
+    [
+     "here",
+     5.88,
+     6.2
+    ],
+    [
+     "comes",
+     6.2,
+     6.6
+    ],
+    [
+     "Tula,",
+     6.6,
+     7.15
+    ],
+    [
+     "round",
+     7.53,
+     7.82
+    ],
+    [
+     "the",
+     7.82,
+     7.88
+    ],
+    [
+     "corner,",
+     7.88,
+     8.42
+    ],
+    [
+     "just",
+     8.54,
+     8.93
+    ],
+    [
+     "in",
+     8.93,
+     9.07
+    ],
+    [
+     "time.",
+     9.07,
+     9.62
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the stones",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rocks",
+   "say": "Tula! You made it all the way round. Now, which stone will make the very best door?",
+   "t0": 15.0,
+   "t1": 20.0,
+   "v0": 15.203791666666667,
+   "dur": 4.385,
+   "words": [
+    [
+     "Tula!",
+     0.0,
+     0.4
+    ],
+    [
+     "You",
+     0.4,
+     0.57
+    ],
+    [
+     "made",
+     0.57,
+     0.77
+    ],
+    [
+     "it",
+     0.77,
+     0.91
+    ],
+    [
+     "all",
+     0.91,
+     1.14
+    ],
+    [
+     "the",
+     1.14,
+     1.23
+    ],
+    [
+     "way",
+     1.23,
+     1.45
+    ],
+    [
+     "round.",
+     1.45,
+     1.92
+    ],
+    [
+     "Now,",
+     2.18,
+     2.49
+    ],
+    [
+     "which",
+     2.49,
+     2.68
+    ],
+    [
+     "stone",
+     2.68,
+     3.05
+    ],
+    [
+     "will",
+     3.05,
+     3.15
+    ],
+    [
+     "make",
+     3.15,
+     3.39
+    ],
+    [
+     "the",
+     3.39,
+     3.47
+    ],
+    [
+     "very",
+     3.47,
+     3.75
+    ],
+    [
+     "best",
+     3.75,
+     4.05
+    ],
+    [
+     "door?",
+     4.05,
+     4.38
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Ollie: which stone?",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rocks",
+   "say": "This one is much too big. And that one is so tiny, it would fall right in!",
+   "t0": 20.0,
+   "t1": 24.375,
+   "v0": 20.128791666666668,
+   "dur": 3.9814166666666666,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.21
+    ],
+    [
+     "one",
+     0.21,
+     0.41
+    ],
+    [
+     "is",
+     0.41,
+     0.57
+    ],
+    [
+     "much",
+     0.57,
+     0.85
+    ],
+    [
+     "too",
+     0.85,
+     1.05
+    ],
+    [
+     "big.",
+     1.05,
+     1.58
+    ],
+    [
+     "And",
+     1.58,
+     1.73
+    ],
+    [
+     "that",
+     1.73,
+     1.92
+    ],
+    [
+     "one",
+     1.92,
+     2.05
+    ],
+    [
+     "is",
+     2.05,
+     2.13
+    ],
+    [
+     "so",
+     2.13,
+     2.34
+    ],
+    [
+     "tiny,",
+     2.34,
+     2.87
+    ],
+    [
+     "it",
+     2.87,
+     2.94
+    ],
+    [
+     "would",
+     2.94,
+     3.06
+    ],
+    [
+     "fall",
+     3.06,
+     3.42
+    ],
+    [
+     "right",
+     3.42,
+     3.69
+    ],
+    [
+     "in!",
+     3.69,
+     3.98
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Ollie: too big, too tiny",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rocks",
+   "say": "Look up there, Ollie! A round, smooth stone, right on top of the big rock.",
+   "t0": 24.375,
+   "t1": 29.6875,
+   "v0": 24.65020833333334,
+   "dur": 4.821625,
+   "words": [
+    [
+     "Look",
+     0.02,
+     0.27
+    ],
+    [
+     "up",
+     0.27,
+     0.44
+    ],
+    [
+     "there,",
+     0.44,
+     0.73
+    ],
+    [
+     "Ollie!",
+     0.73,
+     1.21
+    ],
+    [
+     "A",
+     1.63,
+     1.71
+    ],
+    [
+     "round,",
+     1.71,
+     2.19
+    ],
+    [
+     "smooth",
+     2.19,
+     2.58
+    ],
+    [
+     "stone,",
+     2.58,
+     3.15
+    ],
+    [
+     "right",
+     3.15,
+     3.42
+    ],
+    [
+     "on",
+     3.42,
+     3.54
+    ],
+    [
+     "top",
+     3.54,
+     3.87
+    ],
+    [
+     "of",
+     3.87,
+     3.95
+    ],
+    [
+     "the",
+     3.95,
+     4.04
+    ],
+    [
+     "big",
+     4.04,
+     4.32
+    ],
+    [
+     "rock.",
+     4.32,
+     4.82
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tula: look up there",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "But the big rock is steep, and the water pushes, and pulls. Swoosh!",
+   "t0": 29.6875,
+   "t1": 35.0,
+   "v0": 30.011833333333342,
+   "dur": 4.642083333333333,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.15
+    ],
+    [
+     "the",
+     0.15,
+     0.23
+    ],
+    [
+     "big",
+     0.23,
+     0.51
+    ],
+    [
+     "rock",
+     0.51,
+     0.84
+    ],
+    [
+     "is",
+     0.84,
+     0.95
+    ],
+    [
+     "steep,",
+     0.95,
+     1.44
+    ],
+    [
+     "and",
+     1.44,
+     1.7
+    ],
+    [
+     "the",
+     1.7,
+     1.77
+    ],
+    [
+     "water",
+     1.77,
+     2.11
+    ],
+    [
+     "pushes,",
+     2.11,
+     2.71
+    ],
+    [
+     "and",
+     2.71,
+     2.85
+    ],
+    [
+     "pulls.",
+     2.85,
+     3.46
+    ],
+    [
+     "Swoosh!",
+     3.94,
+     4.64
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the steep rock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "No problem! My arms are covered in suckers. Watch them hold on!",
+   "t0": 35.0,
+   "t1": 39.375,
+   "v0": 35.193916666666674,
+   "dur": 3.7435416666666668,
+   "words": [
+    [
+     "No",
+     0.0,
+     0.21
+    ],
+    [
+     "problem!",
+     0.21,
+     0.79
+    ],
+    [
+     "My",
+     0.79,
+     0.98
+    ],
+    [
+     "arms",
+     0.98,
+     1.32
+    ],
+    [
+     "are",
+     1.32,
+     1.37
+    ],
+    [
+     "covered",
+     1.37,
+     1.76
+    ],
+    [
+     "in",
+     1.76,
+     1.88
+    ],
+    [
+     "suckers.",
+     1.88,
+     2.56
+    ],
+    [
+     "Watch",
+     2.7,
+     3.01
+    ],
+    [
+     "them",
+     3.01,
+     3.13
+    ],
+    [
+     "hold",
+     3.13,
+     3.41
+    ],
+    [
+     "on!",
+     3.41,
+     3.74
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Ollie: my suckers hold on",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "Ollie climbs the steep rock, one arm after another. His suckers grip tight, and he does not slip.",
+   "t0": 39.375,
+   "t1": 47.1875,
+   "v0": 39.47745833333334,
+   "dur": 7.346583333333333,
+   "words": [
+    [
+     "Ollie",
+     0.01,
+     0.4
+    ],
+    [
+     "climbs",
+     0.4,
+     0.93
+    ],
+    [
+     "the",
+     0.93,
+     1.01
+    ],
+    [
+     "steep",
+     1.01,
+     1.41
+    ],
+    [
+     "rock,",
+     1.41,
+     2.04
+    ],
+    [
+     "one",
+     2.04,
+     2.33
+    ],
+    [
+     "arm",
+     2.33,
+     2.63
+    ],
+    [
+     "after",
+     2.63,
+     3.02
+    ],
+    [
+     "another.",
+     3.02,
+     3.54
+    ],
+    [
+     "His",
+     4.19,
+     4.37
+    ],
+    [
+     "suckers",
+     4.37,
+     4.98
+    ],
+    [
+     "grip",
+     4.98,
+     5.31
+    ],
+    [
+     "tight,",
+     5.31,
+     5.83
+    ],
+    [
+     "and",
+     6.06,
+     6.19
+    ],
+    [
+     "he",
+     6.19,
+     6.29
+    ],
+    [
+     "does",
+     6.29,
+     6.51
+    ],
+    [
+     "not",
+     6.51,
+     6.82
+    ],
+    [
+     "slip.",
+     6.82,
+     7.347
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Ollie climbs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "Hold on tight, Ollie! You're almost at the very top!",
+   "t0": 47.1875,
+   "t1": 50.9375,
+   "v0": 47.36404166666667,
+   "dur": 3.284,
+   "words": [
+    [
+     "Hold",
+     0.01,
+     0.39
+    ],
+    [
+     "on",
+     0.39,
+     0.55
+    ],
+    [
+     "tight,",
+     0.55,
+     1.01
+    ],
+    [
+     "Ollie!",
+     1.01,
+     1.65
+    ],
+    [
+     "You're",
+     1.65,
+     1.8
+    ],
+    [
+     "almost",
+     1.8,
+     2.22
+    ],
+    [
+     "at",
+     2.22,
+     2.3
+    ],
+    [
+     "the",
+     2.3,
+     2.36
+    ],
+    [
+     "very",
+     2.36,
+     2.71
+    ],
+    [
+     "top!",
+     2.71,
+     3.28
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tula: almost at the top",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "An octopus has eight long arms, lined with suckers. Suckers hold on to rocks and coral, and an octopus can even taste with them!",
+   "t0": 50.9375,
+   "t1": 61.875,
+   "v0": 51.18804166666667,
+   "dur": 10.302791666666666,
+   "words": [
+    [
+     "An",
+     0.01,
+     0.12
+    ],
+    [
+     "octopus",
+     0.12,
+     0.88
+    ],
+    [
+     "has",
+     0.88,
+     1.26
+    ],
+    [
+     "eight",
+     1.26,
+     1.54
+    ],
+    [
+     "long",
+     1.54,
+     1.95
+    ],
+    [
+     "arms,",
+     1.95,
+     2.52
+    ],
+    [
+     "lined",
+     2.78,
+     3.2
+    ],
+    [
+     "with",
+     3.2,
+     3.35
+    ],
+    [
+     "suckers.",
+     3.35,
+     4.08
+    ],
+    [
+     "Suckers",
+     4.78,
+     5.43
+    ],
+    [
+     "hold",
+     5.43,
+     5.81
+    ],
+    [
+     "on",
+     5.81,
+     6.06
+    ],
+    [
+     "to",
+     6.06,
+     6.18
+    ],
+    [
+     "rocks",
+     6.18,
+     6.78
+    ],
+    [
+     "and",
+     6.78,
+     6.94
+    ],
+    [
+     "coral,",
+     6.94,
+     7.52
+    ],
+    [
+     "and",
+     7.84,
+     7.96
+    ],
+    [
+     "an",
+     7.96,
+     8.05
+    ],
+    [
+     "octopus",
+     8.05,
+     8.75
+    ],
+    [
+     "can",
+     8.75,
+     8.93
+    ],
+    [
+     "even",
+     8.93,
+     9.32
+    ],
+    [
+     "taste",
+     9.32,
+     9.81
+    ],
+    [
+     "with",
+     9.81,
+     9.92
+    ],
+    [
+     "them!",
+     9.92,
+     10.3
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: suckers hold and taste",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "You can taste with your arms? Ollie, what does the stone taste like?",
+   "t0": 61.875,
+   "t1": 66.875,
+   "v0": 62.030833333333334,
+   "dur": 4.44475,
+   "words": [
+    [
+     "You",
+     0.01,
+     0.19
+    ],
+    [
+     "can",
+     0.19,
+     0.4
+    ],
+    [
+     "taste",
+     0.4,
+     0.84
+    ],
+    [
+     "with",
+     0.84,
+     0.96
+    ],
+    [
+     "your",
+     0.96,
+     1.13
+    ],
+    [
+     "arms?",
+     1.13,
+     1.8
+    ],
+    [
+     "Ollie,",
+     2.2,
+     2.57
+    ],
+    [
+     "what",
+     2.57,
+     2.79
+    ],
+    [
+     "does",
+     2.79,
+     2.95
+    ],
+    [
+     "the",
+     2.95,
+     3.03
+    ],
+    [
+     "stone",
+     3.03,
+     3.52
+    ],
+    [
+     "taste",
+     3.52,
+     3.94
+    ],
+    [
+     "like?",
+     3.94,
+     4.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tula: what does it taste like?",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "Mmm! Salty, and smooth. This stone tastes just like a door!",
+   "t0": 66.875,
+   "t1": 70.9375,
+   "v0": 67.01558333333334,
+   "dur": 3.56725,
+   "words": [
+    [
+     "Mmm!",
+     0.07,
+     0.61
+    ],
+    [
+     "Salty,",
+     0.61,
+     1.08
+    ],
+    [
+     "and",
+     1.08,
+     1.2
+    ],
+    [
+     "smooth.",
+     1.2,
+     1.69
+    ],
+    [
+     "This",
+     1.69,
+     1.9
+    ],
+    [
+     "stone",
+     1.9,
+     2.22
+    ],
+    [
+     "tastes",
+     2.22,
+     2.62
+    ],
+    [
+     "just",
+     2.62,
+     2.89
+    ],
+    [
+     "like",
+     2.89,
+     3.08
+    ],
+    [
+     "a",
+     3.08,
+     3.12
+    ],
+    [
+     "door!",
+     3.12,
+     3.567
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Ollie tastes the stone",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "And it's just the right size for my door. Not too big, and not too tiny!",
+   "t0": 70.9375,
+   "t1": 75.3125,
+   "v0": 71.12283333333335,
+   "dur": 3.9005833333333335,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.11
+    ],
+    [
+     "it's",
+     0.11,
+     0.24
+    ],
+    [
+     "just",
+     0.24,
+     0.44
+    ],
+    [
+     "the",
+     0.44,
+     0.54
+    ],
+    [
+     "right",
+     0.54,
+     0.82
+    ],
+    [
+     "size",
+     0.82,
+     1.26
+    ],
+    [
+     "for",
+     1.26,
+     1.36
+    ],
+    [
+     "my",
+     1.36,
+     1.55
+    ],
+    [
+     "door.",
+     1.55,
+     1.98
+    ],
+    [
+     "Not",
+     2.12,
+     2.35
+    ],
+    [
+     "too",
+     2.35,
+     2.61
+    ],
+    [
+     "big,",
+     2.61,
+     2.92
+    ],
+    [
+     "and",
+     2.92,
+     3.01
+    ],
+    [
+     "not",
+     3.01,
+     3.22
+    ],
+    [
+     "too",
+     3.22,
+     3.43
+    ],
+    [
+     "tiny!",
+     3.43,
+     3.9
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Ollie: just the right size",
+   "who": "ollie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "Ollie wraps two arms round the stone. Then, holding on tight with the others, he creeps all the way down.",
+   "t0": 75.3125,
+   "t1": 83.4375,
+   "v0": 75.56341666666668,
+   "dur": 7.37875,
+   "words": [
+    [
+     "Ollie",
+     0.05,
+     0.4
+    ],
+    [
+     "wraps",
+     0.4,
+     0.85
+    ],
+    [
+     "two",
+     0.85,
+     1.15
+    ],
+    [
+     "arms",
+     1.15,
+     1.63
+    ],
+    [
+     "round",
+     1.63,
+     1.84
+    ],
+    [
+     "the",
+     1.84,
+     1.9
+    ],
+    [
+     "stone.",
+     1.9,
+     2.48
+    ],
+    [
+     "Then,",
+     3.05,
+     3.47
+    ],
+    [
+     "holding",
+     3.75,
+     4.19
+    ],
+    [
+     "on",
+     4.19,
+     4.34
+    ],
+    [
+     "tight",
+     4.34,
+     4.7
+    ],
+    [
+     "with",
+     4.7,
+     4.84
+    ],
+    [
+     "the",
+     4.84,
+     4.99
+    ],
+    [
+     "others,",
+     4.99,
+     5.5
+    ],
+    [
+     "he",
+     5.5,
+     5.75
+    ],
+    [
+     "creeps",
+     5.75,
+     6.18
+    ],
+    [
+     "all",
+     6.18,
+     6.48
+    ],
+    [
+     "the",
+     6.48,
+     6.56
+    ],
+    [
+     "way",
+     6.56,
+     6.81
+    ],
+    [
+     "down.",
+     6.81,
+     7.379
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Ollie carries the stone down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starrock",
+   "say": "You did it, Ollie! Two arms to carry, and six more to walk. Now let's take it home!",
+   "t0": 83.4375,
+   "t1": 89.22554166666669,
+   "v0": 83.48216666666669,
+   "dur": 5.323375,
+   "words": [
+    [
+     "You",
+     0.02,
+     0.21
+    ],
+    [
+     "did",
+     0.21,
+     0.4
+    ],
+    [
+     "it,",
+     0.4,
+     0.58
+    ],
+    [
+     "Ollie!",
+     0.58,
+     1.03
+    ],
+    [
+     "Two",
+     1.03,
+     1.26
+    ],
+    [
+     "arms",
+     1.26,
+     1.58
+    ],
+    [
+     "to",
+     1.58,
+     1.69
+    ],
+    [
+     "carry,",
+     1.69,
+     2.18
+    ],
+    [
+     "and",
+     2.18,
+     2.29
+    ],
+    [
+     "six",
+     2.29,
+     2.65
+    ],
+    [
+     "more",
+     2.65,
+     2.83
+    ],
+    [
+     "to",
+     2.83,
+     2.96
+    ],
+    [
+     "walk.",
+     2.96,
+     3.48
+    ],
+    [
+     "Now",
+     3.95,
+     4.21
+    ],
+    [
+     "let's",
+     4.21,
+     4.5
+    ],
+    [
+     "take",
+     4.5,
+     4.76
+    ],
+    [
+     "it",
+     4.76,
+     4.88
+    ],
+    [
+     "home!",
+     4.88,
+     5.32
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tula: you did it",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

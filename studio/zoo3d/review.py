@@ -21,6 +21,7 @@ CTA = ["subscribe", "like this video", "hit the bell", "smash", "comment below",
 RANGE = {"gizmo_explainer": (300, 390), "gizmo_short_90": (85, 95), "3d_singalong": (120, 200), "3d_singalong_vids_hook": (120, 200), "vids_full": (120, 200), "3d_lesson": (270, 390), "3d_short_cut": (15, 60),
          "3d_lesson_v3": (300, 390), "lesson_fact_short_90": (85, 95),
          "cartoon_lesson": (300, 390), "cartoon_adventure": (300, 390), "cartoon_short_90": (85, 95),
+         "compilation": (1200, 3900),      # 90-day plan: 20-40 min, 40+ in the Dec 20-Jan 3 holiday window
          "cartoon_song": (120, 300)}      # cartoon_song: the 2D sing-along series (Dec 11 2026): as long as the song needs, plus the hook, the goodbye and the main intro twice   # cartoon formats approved by Noelson Nov 16 3:36 PM   # Noelson, Nov 14 5:12 PM: lessons at least 5 minutes, Shorts a minute and a half
 arg = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
 
@@ -112,7 +113,8 @@ def review(fname):
         if _v3 and os.path.exists(os.path.join(HERE, "jobs", os.path.splitext(os.path.basename(fname))[0] + "_problems.json")):
             for pr in json.load(open(os.path.join(HERE, "jobs", os.path.splitext(os.path.basename(fname))[0] + "_problems.json"))): fails.append("teach.py: " + pr)
         if "short" not in fmt and (w, h) != (3840, 2160): fails.append(f"video is {w}x{h}, expected 3840x2160")
-        if os.path.getsize(path) >= 100e6: fails.append("file is over 100 MB")
+        if os.path.getsize(path) >= 100e6:      # GitHub's limit for one file; a 20-60 minute 4K compilation cannot fit in it (Dec 21 2026) and is uploaded in pieces joined in the page (docs/COMPILATIONS.md)
+            (warns if fmt == "compilation" else fails).append("file is over 100 MB" + (": upload it in pieces, docs/COMPILATIONS.md" if fmt == "compilation" else ""))
         au = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=codec_name", "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip()
         if not au: fails.append("video has NO SOUND (no audio stream)")
         else:
@@ -129,7 +131,7 @@ def review(fname):
         # Not a fix of a video that is already live (the entry has a video id), not Gizmo, not a Short. The length rule is for the video's own
         # content: a song may be 30 s longer with them; a cartoon's own content stays 5:00 or more and the whole file 6:30 or less.
         # Gizmo Explains (owner, Nov 21 2026 12:18 PM: "amazing emplement on every new video"): its own intro (intro_gizmo.py, cartoon/gzintro.mp4) on every new long cartoon.
-        if (fmt == "cartoon_lesson" if gz else fmt in ("3d_singalong", "cartoon_lesson", "cartoon_adventure", "cartoon_song")) and not entry.get("video_id") and not entry.get("replaced_video_ids") and entry.get("bookends") is not False:
+        if (fmt == "cartoon_lesson" if gz else fmt in ("3d_singalong", "cartoon_lesson", "cartoon_adventure", "cartoon_song", "compilation")) and not entry.get("video_id") and not entry.get("replaced_video_ids") and entry.get("bookends") is not False:
             sys.path.insert(0, os.path.dirname(HERE)); import bookends
             if gz: bookends.use("gizmo")
             _b, _e = bookends.check(path); _id = bookends.dur(bookends.INTRO)

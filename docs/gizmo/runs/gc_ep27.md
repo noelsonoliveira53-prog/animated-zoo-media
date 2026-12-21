@@ -44,3 +44,13 @@ The episode teaches front to back.
 ## Not checked
 How the voices and music sound to a person (listen.py measures, it does not hear); motion was looked at in frames only; review.py had no lesson spec or --job. No dub tracks
 (the rule waits for Noelson's yes). Noelson has not seen the new drawings.
+
+## Upload
+- Dec 21 about 1:05-1:12 AM ET, built-in browser on the PC; no Zoo upload commit in the 30 minutes before; no sign-in page, no limit message. Uploads in the last 24 hours
+  before these four: 10 by upload_guard's count.
+- Channel name "Gizmo Explains" and id UCJaMYOrKCEA54kaOMyYNiKQ read before arming each file and before each Schedule click; window.__SHA = 92fb252, __PLAN = upload_plan_gizmo_v3.json;
+  no row with any of the four titles on the content lists before (30 rows read on each, gc_ep26 and its Shorts there as control); armed file sizes equal the local files.
+- "We're still checking your content" came for the explainer and Shorts 2 and 3 (a notice, Got it). Confirmations read the planned dates and times; read back on the lists as Scheduled.
+- Scheduled: gc_ep27 D9FJRYL3tWI Dec 22 2:10 PM; short1 8-_U3DQgz8g Dec 23 7:10 PM; short2 mGqRFvUJC3U Dec 24 12:10 PM; short3 eHQXA9bh5Q0 Dec 25 8:10 AM; made for kids, custom
+  thumbnails. Each id recorded, committed and pushed right after its confirmation.
+- Studio switched back to The Animated Zoo at the end; its name read.

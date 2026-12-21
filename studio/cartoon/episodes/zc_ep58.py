@@ -425,12 +425,12 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep58": {"place": "rh_sav", "cam": (1040, 560, 900), "actors": [("rhino", 700, G, 1.0, False, ""), ("milo", 1142, 500, .4, False, "")], "props": [],
-                "words": [("POINTY!", 1480, 860, 190, "sun", -5)]},
-    "zc_ep58_short1": {"place": "rh_sav", "cam": (1040, 660, 1150), "actors": [("rhino", 700, G, 1.0, False, "")], "props": [],
+    "zc_ep58": {"place": "rh_sav", "cam": (1130, 560, 900), "actors": [("rhino", 700, G, 1.0, False, ""), ("milo", 1142, 500, .4, False, "")], "props": [],
+                "words": [("POINTY!", 1470, 880, 185, "sun", -5)]},
+    "zc_ep58_short1": {"place": "rh_sav", "cam": (960, 640, 1080), "actors": [("rhino", 700, G, 1.0, False, "")], "props": [],
                        "words": [("SO POINTY!", 540, 1600, 160, "sun")]},
-    "zc_ep58_short2": {"place": "rh_mud", "cam": (1010, 800, 1250), "actors": [("rhino_mud", 960, 1120, .85, False, "")], "props": [(A.mudfront, 960, 960, 1)],
+    "zc_ep58_short2": {"place": "rh_mud", "cam": (1024, 800, 1340), "actors": [("rhino_mud", 960, 1120, .85, False, "")], "props": [(A.mudfront, 960, 960, 1)],
                        "words": [("SPLAT!", 540, 1500, 210, "sun")]},
-    "zc_ep58_short3": {"place": "rh_bush", "cam": (1120, 760, 1500), "actors": [("rhino", 830, G, .85, False, "gsap.set('#P-neck',{rotation:50,y:40,svgOrigin:'180 -380'});")], "props": [(A.mound, 1320, 940, .95)],
+    "zc_ep58_short3": {"place": "rh_bush", "cam": (1050, 640, 1880), "actors": [("rhino", 830, G, .85, False, "gsap.set('#P-neck',{rotation:50,y:40,svgOrigin:'180 -380'});")], "props": [(A.mound, 1320, 940, .95)],
                        "words": [("DIG!", 540, 1600, 240, "sun")]},
 }

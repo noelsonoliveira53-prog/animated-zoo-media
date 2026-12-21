@@ -1,0 +1,2001 @@
+{
+ "id": "gc_ep27_short1",
+ "total": 91.54541666666668,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.5,
+  "shots": 14,
+  "visual_changes": 71,
+  "mean_gap": 1.29,
+  "longest_gap": 3.86,
+  "longest_gap_at": 51.5,
+  "over_6s": [],
+  "places": [
+   "gbench",
+   "gmirror",
+   "glab",
+   "gkitchen"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.5,
+  "first_words_at": 0.42,
+  "shot_mean": 6.54,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "245/245",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 30.0,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's work bench hook: why not paper?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   1.93,
+   "action",
+   "pal points"
+  ],
+  [
+   1.93,
+   "word",
+   "?"
+  ],
+  [
+   3.69,
+   "action",
+   "pal hops"
+  ],
+  [
+   4.38,
+   "new place",
+   "the lab's big mirror Pal hops, she hops"
+  ],
+  [
+   4.79,
+   "action",
+   "pal hops"
+  ],
+  [
+   4.79,
+   "action",
+   "pal hops"
+  ],
+  [
+   8.27,
+   "action",
+   "pal leans"
+  ],
+  [
+   9.68,
+   "action",
+   "refl looks happy"
+  ],
+  [
+   11.1,
+   "word",
+   "THE SAME!"
+  ],
+  [
+   12.5,
+   "new shot",
+   "the lab's big mirror Pal: how did I get in there?"
+  ],
+  [
+   12.52,
+   "action",
+   "refl looks wow"
+  ],
+  [
+   14.32,
+   "action",
+   "refl's antenna lights up"
+  ],
+  [
+   15.5,
+   "action",
+   "refl moves the arms"
+  ],
+  [
+   16.31,
+   "word",
+   "HOW?"
+  ],
+  [
+   16.88,
+   "new shot",
+   "the lab's big mirror Gizmo: it's light"
+  ],
+  [
+   19.43,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   20.3,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   20.3,
+   "word",
+   "LIGHT!"
+  ],
+  [
+   22.5,
+   "new place",
+   "the picture board (blueprint) board: the path of the light"
+  ],
+  [
+   23.65,
+   "action",
+   "light lands on Pal"
+  ],
+  [
+   26.73,
+   "action",
+   "light goes to the mirror"
+  ],
+  [
+   29.7,
+   "action",
+   "it bounces back to her eyes"
+  ],
+  [
+   29.7,
+   "word",
+   "BOUNCE!"
+  ],
+  [
+   32.19,
+   "new place",
+   "Gizmo's lab Pal: a mirror by my bed"
+  ],
+  [
+   32.21,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   33.14,
+   "action",
+   "pal hops"
+  ],
+  [
+   34.8,
+   "word",
+   "MY MIRROR!"
+  ],
+  [
+   36.73,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   38.12,
+   "new place",
+   "Gizmo's work bench the paper: no Pal"
+  ],
+  [
+   38.68,
+   "action",
+   "the paper stands up"
+  ],
+  [
+   39.96,
+   "action",
+   "pal points"
+  ],
+  [
+   43.04,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   43.04,
+   "word",
+   "NO PAL?"
+  ],
+  [
+   45.62,
+   "new shot",
+   "Gizmo's work bench Pal: where did my picture go?"
+  ],
+  [
+   45.65,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   45.78,
+   "action",
+   "pal points"
+  ],
+  [
+   49.01,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   49.87,
+   "word",
+   "WHERE?"
+  ],
+  [
+   50.62,
+   "new shot",
+   "Gizmo's work bench Gizmo: tiny bumps"
+  ],
+  [
+   51.51,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   55.37,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   55.88,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   55.88,
+   "word",
+   "TINY BUMPS!"
+  ],
+  [
+   56.88,
+   "new place",
+   "the picture board (blueprint) board: bumpy paper"
+  ],
+  [
+   57.38,
+   "action",
+   "light comes in"
+  ],
+  [
+   58.51,
+   "action",
+   "it scatters"
+  ],
+  [
+   62.32,
+   "word",
+   "MIXED UP!"
+  ],
+  [
+   63.44,
+   "new shot",
+   "the picture board (blueprint) board: a smooth mirror"
+  ],
+  [
+   64.81,
+   "action",
+   "light comes in"
+  ],
+  [
+   64.81,
+   "word",
+   "SMOOTH"
+  ],
+  [
+   67.61,
+   "action",
+   "neat lines out"
+  ],
+  [
+   70.62,
+   "new shot",
+   "the picture board (blueprint) board: glass and metal"
+  ],
+  [
+   72.14,
+   "action",
+   "the glass"
+  ],
+  [
+   72.14,
+   "word",
+   "GLASS"
+  ],
+  [
+   73.86,
+   "action",
+   "the metal behind it"
+  ],
+  [
+   74.43,
+   "word",
+   "METAL"
+  ],
+  [
+   76.42,
+   "action",
+   "it pulses"
+  ],
+  [
+   79.06,
+   "new place",
+   "Gizmo's kitchen Pal: the shiny tray"
+  ],
+  [
+   79.08,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   81.14,
+   "action",
+   "pal points"
+  ],
+  [
+   81.99,
+   "action",
+   "a blurry Pal in the tray"
+  ],
+  [
+   83.85,
+   "action",
+   "pal hops"
+  ],
+  [
+   83.85,
+   "word",
+   "IT'S ME!"
+  ],
+  [
+   84.38,
+   "new place",
+   "Gizmo's lab Gizmo: metal can be a mirror"
+  ],
+  [
+   86.24,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   87.04,
+   "word",
+   "A MIRROR, TOO!"
+  ],
+  [
+   88.72,
+   "action",
+   "gizmo points"
+  ],
+  [
+   90.24,
+   "action",
+   "pal hops"
+  ],
+  [
+   90.24,
+   "action",
+   "pal looks happy"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gbench",
+   "say": "Why can't I see myself in this paper? A mirror shows me!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.5250833333333333,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.22
+    ],
+    [
+     "can't",
+     0.22,
+     0.51
+    ],
+    [
+     "I",
+     0.51,
+     0.62
+    ],
+    [
+     "see",
+     0.62,
+     0.81
+    ],
+    [
+     "myself",
+     0.81,
+     1.28
+    ],
+    [
+     "in",
+     1.28,
+     1.36
+    ],
+    [
+     "this",
+     1.36,
+     1.51
+    ],
+    [
+     "paper?",
+     1.51,
+     2.05
+    ],
+    [
+     "A",
+     2.45,
+     2.51
+    ],
+    [
+     "mirror",
+     2.51,
+     2.85
+    ],
+    [
+     "shows",
+     2.85,
+     3.27
+    ],
+    [
+     "me!",
+     3.27,
+     3.52
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why not paper?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "Pal hops, and the robot in the mirror hops. Pal leans, and she leans along, at the very same time.",
+   "t0": 4.375,
+   "t1": 12.5,
+   "v0": 4.485083333333334,
+   "dur": 7.556375,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.3
+    ],
+    [
+     "hops,",
+     0.3,
+     0.82
+    ],
+    [
+     "and",
+     0.82,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.0
+    ],
+    [
+     "robot",
+     1.0,
+     1.69
+    ],
+    [
+     "in",
+     1.69,
+     1.81
+    ],
+    [
+     "the",
+     1.81,
+     1.87
+    ],
+    [
+     "mirror",
+     1.87,
+     2.2
+    ],
+    [
+     "hops.",
+     2.2,
+     2.86
+    ],
+    [
+     "Pal",
+     3.43,
+     3.78
+    ],
+    [
+     "leans,",
+     3.78,
+     4.5
+    ],
+    [
+     "and",
+     4.5,
+     4.63
+    ],
+    [
+     "she",
+     4.63,
+     4.8
+    ],
+    [
+     "leans",
+     4.8,
+     5.19
+    ],
+    [
+     "along,",
+     5.19,
+     5.76
+    ],
+    [
+     "at",
+     6.0,
+     6.15
+    ],
+    [
+     "the",
+     6.15,
+     6.23
+    ],
+    [
+     "very",
+     6.23,
+     6.61
+    ],
+    [
+     "same",
+     6.61,
+     7.04
+    ],
+    [
+     "time.",
+     7.04,
+     7.556
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal hops, she hops",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "She has my heart, and my yellow light! But how did I get in there?",
+   "t0": 12.5,
+   "t1": 16.875,
+   "v0": 12.581458333333334,
+   "dur": 4.090333333333334,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.19
+    ],
+    [
+     "has",
+     0.19,
+     0.4
+    ],
+    [
+     "my",
+     0.4,
+     0.56
+    ],
+    [
+     "heart,",
+     0.56,
+     1.12
+    ],
+    [
+     "and",
+     1.12,
+     1.27
+    ],
+    [
+     "my",
+     1.27,
+     1.39
+    ],
+    [
+     "yellow",
+     1.39,
+     1.74
+    ],
+    [
+     "light!",
+     1.74,
+     2.26
+    ],
+    [
+     "But",
+     2.79,
+     2.92
+    ],
+    [
+     "how",
+     2.92,
+     3.13
+    ],
+    [
+     "did",
+     3.13,
+     3.28
+    ],
+    [
+     "I",
+     3.28,
+     3.38
+    ],
+    [
+     "get",
+     3.38,
+     3.6
+    ],
+    [
+     "in",
+     3.6,
+     3.73
+    ],
+    [
+     "there?",
+     3.73,
+     4.09
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: how did I get in there?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "You're still out here, Pal. What you see in there is light, bouncing back to you.",
+   "t0": 16.875,
+   "t1": 22.5,
+   "v0": 17.21179166666667,
+   "dur": 4.902458333333334,
+   "words": [
+    [
+     "You're",
+     0.0,
+     0.16
+    ],
+    [
+     "still",
+     0.16,
+     0.5
+    ],
+    [
+     "out",
+     0.5,
+     0.76
+    ],
+    [
+     "here,",
+     0.76,
+     0.98
+    ],
+    [
+     "Pal.",
+     0.98,
+     1.56
+    ],
+    [
+     "What",
+     2.06,
+     2.22
+    ],
+    [
+     "you",
+     2.22,
+     2.32
+    ],
+    [
+     "see",
+     2.32,
+     2.62
+    ],
+    [
+     "in",
+     2.62,
+     2.75
+    ],
+    [
+     "there",
+     2.75,
+     2.96
+    ],
+    [
+     "is",
+     2.96,
+     3.09
+    ],
+    [
+     "light,",
+     3.09,
+     3.53
+    ],
+    [
+     "bouncing",
+     3.53,
+     4.15
+    ],
+    [
+     "back",
+     4.15,
+     4.41
+    ],
+    [
+     "to",
+     4.41,
+     4.56
+    ],
+    [
+     "you.",
+     4.56,
+     4.87
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: it's light",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Light from the lamp lands on Pal, and bounces off. Some goes to the mirror. The mirror bounces it back, right into her eyes.",
+   "t0": 22.5,
+   "t1": 32.1875,
+   "v0": 22.654250000000008,
+   "dur": 9.270958333333333,
+   "words": [
+    [
+     "Light",
+     0.0,
+     0.31
+    ],
+    [
+     "from",
+     0.31,
+     0.51
+    ],
+    [
+     "the",
+     0.51,
+     0.57
+    ],
+    [
+     "lamp",
+     0.57,
+     1.0
+    ],
+    [
+     "lands",
+     1.0,
+     1.4
+    ],
+    [
+     "on",
+     1.4,
+     1.62
+    ],
+    [
+     "Pal,",
+     1.62,
+     2.12
+    ],
+    [
+     "and",
+     2.12,
+     2.26
+    ],
+    [
+     "bounces",
+     2.26,
+     2.83
+    ],
+    [
+     "off.",
+     2.83,
+     3.3
+    ],
+    [
+     "Some",
+     3.69,
+     4.08
+    ],
+    [
+     "goes",
+     4.08,
+     4.42
+    ],
+    [
+     "to",
+     4.42,
+     4.54
+    ],
+    [
+     "the",
+     4.54,
+     4.65
+    ],
+    [
+     "mirror.",
+     4.65,
+     5.27
+    ],
+    [
+     "The",
+     5.82,
+     5.91
+    ],
+    [
+     "mirror",
+     5.91,
+     6.36
+    ],
+    [
+     "bounces",
+     6.36,
+     6.95
+    ],
+    [
+     "it",
+     6.95,
+     7.05
+    ],
+    [
+     "back,",
+     7.05,
+     7.53
+    ],
+    [
+     "right",
+     7.86,
+     8.11
+    ],
+    [
+     "into",
+     8.11,
+     8.34
+    ],
+    [
+     "her",
+     8.34,
+     8.61
+    ],
+    [
+     "eyes.",
+     8.61,
+     9.27
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the path of the light",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "My very own light! I want a mirror by my bed. This nice white paper could be one!",
+   "t0": 32.1875,
+   "t1": 38.125,
+   "v0": 32.46520833333334,
+   "dur": 5.382083333333333,
+   "words": [
+    [
+     "My",
+     0.01,
+     0.19
+    ],
+    [
+     "very",
+     0.19,
+     0.51
+    ],
+    [
+     "own",
+     0.51,
+     0.67
+    ],
+    [
+     "light!",
+     0.67,
+     1.1
+    ],
+    [
+     "I",
+     1.32,
+     1.41
+    ],
+    [
+     "want",
+     1.41,
+     1.63
+    ],
+    [
+     "a",
+     1.63,
+     1.66
+    ],
+    [
+     "mirror",
+     1.66,
+     1.97
+    ],
+    [
+     "by",
+     1.97,
+     2.14
+    ],
+    [
+     "my",
+     2.14,
+     2.33
+    ],
+    [
+     "bed.",
+     2.33,
+     2.78
+    ],
+    [
+     "This",
+     3.36,
+     3.58
+    ],
+    [
+     "nice",
+     3.58,
+     3.95
+    ],
+    [
+     "white",
+     3.95,
+     4.26
+    ],
+    [
+     "paper",
+     4.26,
+     4.63
+    ],
+    [
+     "could",
+     4.63,
+     4.83
+    ],
+    [
+     "be",
+     4.83,
+     4.96
+    ],
+    [
+     "one!",
+     4.96,
+     5.38
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: a mirror by my bed",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pal stands the paper up, and looks. The lamp shines on it. But there's no Pal. Just white paper.",
+   "t0": 38.125,
+   "t1": 45.625,
+   "v0": 38.38729166666667,
+   "dur": 6.763375,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.29
+    ],
+    [
+     "stands",
+     0.29,
+     0.71
+    ],
+    [
+     "the",
+     0.71,
+     0.78
+    ],
+    [
+     "paper",
+     0.78,
+     1.23
+    ],
+    [
+     "up,",
+     1.23,
+     1.44
+    ],
+    [
+     "and",
+     1.44,
+     1.57
+    ],
+    [
+     "looks.",
+     1.57,
+     2.07
+    ],
+    [
+     "The",
+     2.55,
+     2.63
+    ],
+    [
+     "lamp",
+     2.63,
+     2.98
+    ],
+    [
+     "shines",
+     2.98,
+     3.6
+    ],
+    [
+     "on",
+     3.6,
+     3.83
+    ],
+    [
+     "it.",
+     3.83,
+     3.99
+    ],
+    [
+     "But",
+     4.23,
+     4.4
+    ],
+    [
+     "there's",
+     4.4,
+     4.65
+    ],
+    [
+     "no",
+     4.65,
+     4.87
+    ],
+    [
+     "Pal.",
+     4.87,
+     5.53
+    ],
+    [
+     "Just",
+     5.53,
+     5.84
+    ],
+    [
+     "white",
+     5.84,
+     6.19
+    ],
+    [
+     "paper.",
+     6.19,
+     6.76
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the paper: no Pal",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "The lamp shines on me, and on the paper, too. So where did my picture go?",
+   "t0": 45.625,
+   "t1": 50.625,
+   "v0": 45.690666666666665,
+   "dur": 4.625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "lamp",
+     0.09,
+     0.42
+    ],
+    [
+     "shines",
+     0.42,
+     0.91
+    ],
+    [
+     "on",
+     0.91,
+     1.05
+    ],
+    [
+     "me,",
+     1.05,
+     1.37
+    ],
+    [
+     "and",
+     1.37,
+     1.54
+    ],
+    [
+     "on",
+     1.54,
+     1.66
+    ],
+    [
+     "the",
+     1.66,
+     1.73
+    ],
+    [
+     "paper,",
+     1.73,
+     2.18
+    ],
+    [
+     "too.",
+     2.18,
+     2.61
+    ],
+    [
+     "So",
+     3.13,
+     3.32
+    ],
+    [
+     "where",
+     3.32,
+     3.46
+    ],
+    [
+     "did",
+     3.46,
+     3.61
+    ],
+    [
+     "my",
+     3.61,
+     3.76
+    ],
+    [
+     "picture",
+     3.76,
+     4.18
+    ],
+    [
+     "go?",
+     4.18,
+     4.62
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: where did my picture go?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Paper feels smooth. But if you get very, very close, it's full of tiny bumps!",
+   "t0": 50.625,
+   "t1": 56.875,
+   "v0": 50.855666666666664,
+   "dur": 5.648083333333333,
+   "words": [
+    [
+     "Paper",
+     0.0,
+     0.33
+    ],
+    [
+     "feels",
+     0.33,
+     0.65
+    ],
+    [
+     "smooth.",
+     0.65,
+     1.4
+    ],
+    [
+     "But",
+     1.9,
+     2.01
+    ],
+    [
+     "if",
+     2.01,
+     2.14
+    ],
+    [
+     "you",
+     2.14,
+     2.28
+    ],
+    [
+     "get",
+     2.28,
+     2.48
+    ],
+    [
+     "very,",
+     2.48,
+     2.98
+    ],
+    [
+     "very",
+     2.98,
+     3.29
+    ],
+    [
+     "close,",
+     3.29,
+     3.83
+    ],
+    [
+     "it's",
+     3.83,
+     4.05
+    ],
+    [
+     "full",
+     4.05,
+     4.41
+    ],
+    [
+     "of",
+     4.41,
+     4.51
+    ],
+    [
+     "tiny",
+     4.51,
+     5.02
+    ],
+    [
+     "bumps!",
+     5.02,
+     5.648
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: tiny bumps",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Light hits the bumps, and bounces off every which way. So the picture gets all mixed up.",
+   "t0": 56.875,
+   "t1": 63.4375,
+   "v0": 57.043749999999996,
+   "dur": 6.025416666666667,
+   "words": [
+    [
+     "Light",
+     0.01,
+     0.34
+    ],
+    [
+     "hits",
+     0.34,
+     0.66
+    ],
+    [
+     "the",
+     0.66,
+     0.76
+    ],
+    [
+     "bumps,",
+     0.76,
+     1.3
+    ],
+    [
+     "and",
+     1.3,
+     1.47
+    ],
+    [
+     "bounces",
+     1.47,
+     2.05
+    ],
+    [
+     "off",
+     2.05,
+     2.35
+    ],
+    [
+     "every",
+     2.35,
+     2.68
+    ],
+    [
+     "which",
+     2.68,
+     2.94
+    ],
+    [
+     "way.",
+     2.94,
+     3.42
+    ],
+    [
+     "So",
+     3.96,
+     4.1
+    ],
+    [
+     "the",
+     4.1,
+     4.18
+    ],
+    [
+     "picture",
+     4.18,
+     4.62
+    ],
+    [
+     "gets",
+     4.62,
+     4.93
+    ],
+    [
+     "all",
+     4.93,
+     5.28
+    ],
+    [
+     "mixed",
+     5.28,
+     5.71
+    ],
+    [
+     "up.",
+     5.71,
+     6.02
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: bumpy paper",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A mirror is super smooth. The light bounces back in neat lines, and the picture stays whole.",
+   "t0": 63.4375,
+   "t1": 70.625,
+   "v0": 63.60916666666666,
+   "dur": 6.582666666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "mirror",
+     0.07,
+     0.65
+    ],
+    [
+     "is",
+     0.65,
+     0.76
+    ],
+    [
+     "super",
+     0.76,
+     1.2
+    ],
+    [
+     "smooth.",
+     1.2,
+     1.94
+    ],
+    [
+     "The",
+     2.49,
+     2.58
+    ],
+    [
+     "light",
+     2.58,
+     2.94
+    ],
+    [
+     "bounces",
+     2.94,
+     3.53
+    ],
+    [
+     "back",
+     3.53,
+     3.9
+    ],
+    [
+     "in",
+     3.9,
+     4.0
+    ],
+    [
+     "neat",
+     4.0,
+     4.32
+    ],
+    [
+     "lines,",
+     4.32,
+     4.94
+    ],
+    [
+     "and",
+     5.06,
+     5.19
+    ],
+    [
+     "the",
+     5.19,
+     5.25
+    ],
+    [
+     "picture",
+     5.25,
+     5.66
+    ],
+    [
+     "stays",
+     5.66,
+     6.03
+    ],
+    [
+     "whole.",
+     6.03,
+     6.58
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: a smooth mirror",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Most mirrors are made of glass, with a thin layer of metal on the back. The shiny metal bounces the light.",
+   "t0": 70.625,
+   "t1": 79.0625,
+   "v0": 70.73183333333333,
+   "dur": 7.929083333333334,
+   "words": [
+    [
+     "Most",
+     0.0,
+     0.32
+    ],
+    [
+     "mirrors",
+     0.32,
+     0.96
+    ],
+    [
+     "are",
+     0.96,
+     1.04
+    ],
+    [
+     "made",
+     1.04,
+     1.31
+    ],
+    [
+     "of",
+     1.31,
+     1.41
+    ],
+    [
+     "glass,",
+     1.41,
+     2.11
+    ],
+    [
+     "with",
+     2.46,
+     2.6
+    ],
+    [
+     "a",
+     2.6,
+     2.65
+    ],
+    [
+     "thin",
+     2.65,
+     3.13
+    ],
+    [
+     "layer",
+     3.13,
+     3.59
+    ],
+    [
+     "of",
+     3.59,
+     3.7
+    ],
+    [
+     "metal",
+     3.7,
+     4.27
+    ],
+    [
+     "on",
+     4.27,
+     4.4
+    ],
+    [
+     "the",
+     4.4,
+     4.47
+    ],
+    [
+     "back.",
+     4.47,
+     5.05
+    ],
+    [
+     "The",
+     5.62,
+     5.69
+    ],
+    [
+     "shiny",
+     5.69,
+     6.21
+    ],
+    [
+     "metal",
+     6.21,
+     6.73
+    ],
+    [
+     "bounces",
+     6.73,
+     7.32
+    ],
+    [
+     "the",
+     7.32,
+     7.4
+    ],
+    [
+     "light.",
+     7.4,
+     7.929
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: glass and metal",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Smooth, and shiny? The kitchen tray! Look, there I am! A bit blurry, but it's me!",
+   "t0": 79.0625,
+   "t1": 84.375,
+   "v0": 79.20091666666667,
+   "dur": 4.986541666666667,
+   "words": [
+    [
+     "Smooth,",
+     0.01,
+     0.51
+    ],
+    [
+     "and",
+     0.51,
+     0.65
+    ],
+    [
+     "shiny?",
+     0.65,
+     1.16
+    ],
+    [
+     "The",
+     1.48,
+     1.57
+    ],
+    [
+     "kitchen",
+     1.57,
+     1.94
+    ],
+    [
+     "tray!",
+     1.94,
+     2.41
+    ],
+    [
+     "Look,",
+     2.56,
+     2.79
+    ],
+    [
+     "there",
+     2.79,
+     2.97
+    ],
+    [
+     "I",
+     2.97,
+     3.13
+    ],
+    [
+     "am!",
+     3.13,
+     3.62
+    ],
+    [
+     "A",
+     3.62,
+     3.67
+    ],
+    [
+     "bit",
+     3.67,
+     3.88
+    ],
+    [
+     "blurry,",
+     3.88,
+     4.34
+    ],
+    [
+     "but",
+     4.34,
+     4.47
+    ],
+    [
+     "it's",
+     4.47,
+     4.65
+    ],
+    [
+     "me!",
+     4.65,
+     4.987
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: the shiny tray",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "A flat, shiny piece of metal can be a mirror, too. And this one fits right by your bed!",
+   "t0": 84.375,
+   "t1": 91.14541666666668,
+   "v0": 84.72745833333335,
+   "dur": 5.997958333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "flat,",
+     0.05,
+     0.58
+    ],
+    [
+     "shiny",
+     0.58,
+     1.13
+    ],
+    [
+     "piece",
+     1.13,
+     1.41
+    ],
+    [
+     "of",
+     1.41,
+     1.51
+    ],
+    [
+     "metal",
+     1.51,
+     1.94
+    ],
+    [
+     "can",
+     1.94,
+     2.13
+    ],
+    [
+     "be",
+     2.13,
+     2.27
+    ],
+    [
+     "a",
+     2.27,
+     2.31
+    ],
+    [
+     "mirror,",
+     2.31,
+     2.78
+    ],
+    [
+     "too.",
+     2.78,
+     3.28
+    ],
+    [
+     "And",
+     3.79,
+     3.99
+    ],
+    [
+     "this",
+     3.99,
+     4.19
+    ],
+    [
+     "one",
+     4.19,
+     4.41
+    ],
+    [
+     "fits",
+     4.41,
+     4.76
+    ],
+    [
+     "right",
+     4.76,
+     5.12
+    ],
+    [
+     "by",
+     5.12,
+     5.33
+    ],
+    [
+     "your",
+     5.33,
+     5.51
+    ],
+    [
+     "bed!",
+     5.51,
+     5.998
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: metal can be a mirror",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

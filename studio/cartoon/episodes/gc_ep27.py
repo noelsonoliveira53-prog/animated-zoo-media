@@ -385,10 +385,10 @@ SHORTS = [
 ]
 
 THUMBS = {
-    "gc_ep27": {"place": "gmirror", "cam": (930, 640, 1240),
+    "gc_ep27": {"place": "gmirror", "cam": (930, 600, 1300),
                 "actors": [("pal", RX, RY, RS * 1.35, False, 'gsap.set("#P-ar",{rotation:-70,svgOrigin:"120 120"});'), ("pal_b", 560, 1050, .62, False, 'gsap.set("#P-ar",{rotation:-70,svgOrigin:"120 120"});')], "props": [],
-                "words": [("THAT'S ME!", 1100, 170, 190, "sun")]},
-    "gc_ep27_short1": {"place": "gbench", "cam": (1000, 600, 1400), "actors": [("pal", 780, 870, .5, False, 'gsap.set("#P-smile",{opacity:0});gsap.set("#P-frown",{opacity:1});')], "props": [(A.paper, 1180, 748, .95)],
+                "words": [("THAT'S ME!", 1100, 120, 165, "sun")]},
+    "gc_ep27_short1": {"place": "gbench", "cam": (1010, 600, 1560), "actors": [("pal", 740, 870, .5, False, 'gsap.set("#P-smile",{opacity:0});gsap.set("#P-frown",{opacity:1});')], "props": [(A.paper, 1160, 748, .95)],
                        "words": [("NO PAL!", 540, 1640, 180, "sun")]},
     "gc_ep27_short2": {"place": "gmirror", "cam": (RX + 40, 590, 1000), "actors": [("pal", RX, RY, RS, False, 'gsap.set("#P-ar",{rotation:-50,svgOrigin:"120 120"});')], "props": [(WR, RHX, RHY, RS)],
                        "words": [("HUH?", 540, 1640, 220, "sun")]},

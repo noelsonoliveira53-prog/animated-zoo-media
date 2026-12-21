@@ -1,0 +1,2073 @@
+{
+ "id": "gc_ep27_short2",
+ "total": 86.8459166666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25
+ ],
+ "plan": {
+  "length": 86.8,
+  "shots": 15,
+  "visual_changes": 83,
+  "mean_gap": 1.05,
+  "longest_gap": 3.33,
+  "longest_gap_at": 25.6,
+  "over_6s": [],
+  "places": [
+   "gmirror",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 86.8,
+  "first_words_at": 0.42,
+  "shot_mean": 5.79,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "246/246",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 27.6,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the lab's big mirror hook: why backwards?"
+  ],
+  [
+   0.02,
+   "action",
+   "refl looks wow"
+  ],
+  [
+   0.99,
+   "action",
+   "it pulses"
+  ],
+  [
+   2.24,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new place",
+   "Gizmo's lab Pal: a hello sign"
+  ],
+  [
+   3.15,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   3.91,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   4.79,
+   "action",
+   "pal points"
+  ],
+  [
+   6.11,
+   "action",
+   "pal hops"
+  ],
+  [
+   6.11,
+   "word",
+   "HELLO!"
+  ],
+  [
+   9.06,
+   "new place",
+   "the lab's big mirror the sign is backwards"
+  ],
+  [
+   9.41,
+   "action",
+   "Pal's sign goes up"
+  ],
+  [
+   12.73,
+   "action",
+   "it pulses"
+  ],
+  [
+   14.67,
+   "action",
+   "refl looks wow"
+  ],
+  [
+   14.67,
+   "word",
+   "BACKWARDS?"
+  ],
+  [
+   15.94,
+   "new shot",
+   "the lab's big mirror Pal: not how I wrote it"
+  ],
+  [
+   15.96,
+   "action",
+   "refl looks sad"
+  ],
+  [
+   17.97,
+   "action",
+   "refl moves the arms"
+  ],
+  [
+   19.13,
+   "word",
+   "HUH?"
+  ],
+  [
+   20.0,
+   "new shot",
+   "the lab's big mirror Gizmo: lift one arm"
+  ],
+  [
+   21.32,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   24.02,
+   "action",
+   "gizmo points"
+  ],
+  [
+   24.58,
+   "word",
+   "ONE ARM"
+  ],
+  [
+   25.31,
+   "new shot",
+   "the lab's big mirror the same side"
+  ],
+  [
+   25.58,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   25.58,
+   "action",
+   "refl moves the arms"
+  ],
+  [
+   28.91,
+   "action",
+   "it pulses"
+  ],
+  [
+   31.57,
+   "word",
+   "SAME SIDE!"
+  ],
+  [
+   32.05,
+   "action",
+   "pal hops"
+  ],
+  [
+   33.12,
+   "new shot",
+   "the lab's big mirror Pal: what did it flip?"
+  ],
+  [
+   33.47,
+   "action",
+   "refl's antenna lights up"
+  ],
+  [
+   35.05,
+   "action",
+   "refl moves the arms"
+  ],
+  [
+   37.46,
+   "action",
+   "refl looks wow"
+  ],
+  [
+   38.17,
+   "word",
+   "FLIP?"
+  ],
+  [
+   39.06,
+   "new place",
+   "the picture board (blueprint) board: front and back"
+  ],
+  [
+   39.19,
+   "word",
+   "FRONT"
+  ],
+  [
+   39.65,
+   "word",
+   "BACK"
+  ],
+  [
+   40.6,
+   "action",
+   "the toy arrow points at the mirror"
+  ],
+  [
+   43.12,
+   "action",
+   "its picture points back"
+  ],
+  [
+   46.25,
+   "new place",
+   "the lab's big mirror Gizmo: you turned it"
+  ],
+  [
+   48.64,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   48.64,
+   "word",
+   "YOU TURNED IT!"
+  ],
+  [
+   49.05,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   51.91,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   53.12,
+   "new shot",
+   "the lab's big mirror Pal: it was me"
+  ],
+  [
+   53.15,
+   "action",
+   "refl looks wow"
+  ],
+  [
+   53.85,
+   "action",
+   "refl moves the arms"
+  ],
+  [
+   56.28,
+   "action",
+   "refl looks happy"
+  ],
+  [
+   56.28,
+   "word",
+   "IT WAS ME!"
+  ],
+  [
+   56.76,
+   "action",
+   "Pal hops"
+  ],
+  [
+   57.5,
+   "new shot",
+   "the lab's big mirror the clear sheet"
+  ],
+  [
+   58.54,
+   "action",
+   "the clear sheet goes up"
+  ],
+  [
+   61.1,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   62.81,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   64.85,
+   "action",
+   "it pulses"
+  ],
+  [
+   65.81,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   65.81,
+   "action",
+   "refl looks happy"
+  ],
+  [
+   65.81,
+   "word",
+   "JUST RIGHT!"
+  ],
+  [
+   66.56,
+   "new place",
+   "Gizmo's work bench Pal: I know a trick"
+  ],
+  [
+   66.58,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   67.4,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   67.4,
+   "word",
+   "A TRICK!"
+  ],
+  [
+   70.68,
+   "action",
+   "pal hops"
+  ],
+  [
+   71.56,
+   "new place",
+   "the picture board (blueprint) writing it backwards"
+  ],
+  [
+   71.91,
+   "action",
+   "Pal's pencil writes"
+  ],
+  [
+   71.91,
+   "action",
+   "a backwards letter"
+  ],
+  [
+   72.66,
+   "action",
+   "a backwards letter"
+  ],
+  [
+   73.41,
+   "action",
+   "a backwards letter"
+  ],
+  [
+   74.16,
+   "action",
+   "a backwards letter"
+  ],
+  [
+   74.91,
+   "action",
+   "a backwards letter"
+  ],
+  [
+   75.32,
+   "word",
+   "SILLY!"
+  ],
+  [
+   76.25,
+   "new place",
+   "the lab's big mirror the mirror says hello"
+  ],
+  [
+   76.41,
+   "action",
+   "pal hops"
+  ],
+  [
+   77.19,
+   "action",
+   "the new sign goes up"
+  ],
+  [
+   80.33,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.33,
+   "action",
+   "it pulses"
+  ],
+  [
+   80.33,
+   "action",
+   "refl looks happy"
+  ],
+  [
+   80.33,
+   "word",
+   "IT WORKS!"
+  ],
+  [
+   81.56,
+   "new place",
+   "Gizmo's lab Pal: what else?"
+  ],
+  [
+   81.58,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   83.82,
+   "action",
+   "pal hops"
+  ],
+  [
+   84.93,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   84.93,
+   "word",
+   "WHAT ELSE?"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gmirror",
+   "say": "Why does my sign look backwards in here?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.2118333333333333,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.22
+    ],
+    [
+     "does",
+     0.22,
+     0.41
+    ],
+    [
+     "my",
+     0.41,
+     0.57
+    ],
+    [
+     "sign",
+     0.57,
+     1.01
+    ],
+    [
+     "look",
+     1.01,
+     1.2
+    ],
+    [
+     "backwards",
+     1.2,
+     1.72
+    ],
+    [
+     "in",
+     1.72,
+     1.82
+    ],
+    [
+     "here?",
+     1.82,
+     2.21
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: why backwards?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Now I'll make a sign for the big mirror. It says hello! Then the mirror can say hello to me.",
+   "t0": 3.125,
+   "t1": 9.0625,
+   "v0": 3.1718333333333333,
+   "dur": 5.686541666666667,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.37
+    ],
+    [
+     "I'll",
+     0.37,
+     0.51
+    ],
+    [
+     "make",
+     0.51,
+     0.71
+    ],
+    [
+     "a",
+     0.71,
+     0.74
+    ],
+    [
+     "sign",
+     0.74,
+     1.19
+    ],
+    [
+     "for",
+     1.19,
+     1.32
+    ],
+    [
+     "the",
+     1.32,
+     1.41
+    ],
+    [
+     "big",
+     1.41,
+     1.62
+    ],
+    [
+     "mirror.",
+     1.62,
+     2.05
+    ],
+    [
+     "It",
+     2.54,
+     2.66
+    ],
+    [
+     "says",
+     2.66,
+     2.94
+    ],
+    [
+     "hello!",
+     2.94,
+     3.45
+    ],
+    [
+     "Then",
+     3.89,
+     4.08
+    ],
+    [
+     "the",
+     4.08,
+     4.15
+    ],
+    [
+     "mirror",
+     4.15,
+     4.43
+    ],
+    [
+     "can",
+     4.43,
+     4.61
+    ],
+    [
+     "say",
+     4.61,
+     4.86
+    ],
+    [
+     "hello",
+     4.86,
+     5.23
+    ],
+    [
+     "to",
+     5.23,
+     5.37
+    ],
+    [
+     "me.",
+     5.37,
+     5.687
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: a hello sign",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "Up goes the sign, facing the mirror. But look at the letters in there. They're all backwards!",
+   "t0": 9.0625,
+   "t1": 15.9375,
+   "v0": 9.398375,
+   "dur": 6.159416666666667,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.17
+    ],
+    [
+     "goes",
+     0.17,
+     0.51
+    ],
+    [
+     "the",
+     0.51,
+     0.59
+    ],
+    [
+     "sign,",
+     0.59,
+     1.16
+    ],
+    [
+     "facing",
+     1.16,
+     1.73
+    ],
+    [
+     "the",
+     1.73,
+     1.8
+    ],
+    [
+     "mirror.",
+     1.8,
+     2.39
+    ],
+    [
+     "But",
+     2.81,
+     2.94
+    ],
+    [
+     "look",
+     2.94,
+     3.16
+    ],
+    [
+     "at",
+     3.16,
+     3.25
+    ],
+    [
+     "the",
+     3.25,
+     3.33
+    ],
+    [
+     "letters",
+     3.33,
+     3.87
+    ],
+    [
+     "in",
+     3.87,
+     4.03
+    ],
+    [
+     "there.",
+     4.03,
+     4.42
+    ],
+    [
+     "They're",
+     4.79,
+     5.01
+    ],
+    [
+     "all",
+     5.01,
+     5.27
+    ],
+    [
+     "backwards!",
+     5.27,
+     6.159
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the sign is backwards",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "That's not how I wrote it! Did the mirror mix up my letters?",
+   "t0": 15.9375,
+   "t1": 20.0,
+   "v0": 16.097791666666666,
+   "dur": 3.6379166666666665,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.34
+    ],
+    [
+     "not",
+     0.34,
+     0.56
+    ],
+    [
+     "how",
+     0.56,
+     0.79
+    ],
+    [
+     "I",
+     0.79,
+     0.89
+    ],
+    [
+     "wrote",
+     0.89,
+     1.23
+    ],
+    [
+     "it!",
+     1.23,
+     1.53
+    ],
+    [
+     "Did",
+     1.87,
+     2.0
+    ],
+    [
+     "the",
+     2.0,
+     2.07
+    ],
+    [
+     "mirror",
+     2.07,
+     2.4
+    ],
+    [
+     "mix",
+     2.4,
+     2.68
+    ],
+    [
+     "up",
+     2.68,
+     2.85
+    ],
+    [
+     "my",
+     2.85,
+     3.03
+    ],
+    [
+     "letters?",
+     3.03,
+     3.638
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: not how I wrote it",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "The mirror is playing fair, Pal. Put the sign down, and lift one arm.",
+   "t0": 20.0,
+   "t1": 25.3125,
+   "v0": 20.275708333333334,
+   "dur": 4.758291666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "mirror",
+     0.08,
+     0.54
+    ],
+    [
+     "is",
+     0.54,
+     0.67
+    ],
+    [
+     "playing",
+     0.67,
+     1.04
+    ],
+    [
+     "fair,",
+     1.04,
+     1.47
+    ],
+    [
+     "Pal.",
+     1.47,
+     2.0
+    ],
+    [
+     "Put",
+     2.44,
+     2.62
+    ],
+    [
+     "the",
+     2.62,
+     2.7
+    ],
+    [
+     "sign",
+     2.7,
+     3.19
+    ],
+    [
+     "down,",
+     3.19,
+     3.63
+    ],
+    [
+     "and",
+     3.63,
+     3.74
+    ],
+    [
+     "lift",
+     3.74,
+     4.02
+    ],
+    [
+     "one",
+     4.02,
+     4.3
+    ],
+    [
+     "arm.",
+     4.3,
+     4.758
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: lift one arm",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "Up goes Pal's arm. And up goes the arm right across from it. It stays on the very same side!",
+   "t0": 25.3125,
+   "t1": 33.125,
+   "v0": 25.574,
+   "dur": 7.145166666666666,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.17
+    ],
+    [
+     "goes",
+     0.17,
+     0.48
+    ],
+    [
+     "Pal's",
+     0.48,
+     1.04
+    ],
+    [
+     "arm.",
+     1.04,
+     1.55
+    ],
+    [
+     "And",
+     2.01,
+     2.13
+    ],
+    [
+     "up",
+     2.13,
+     2.3
+    ],
+    [
+     "goes",
+     2.3,
+     2.55
+    ],
+    [
+     "the",
+     2.55,
+     2.68
+    ],
+    [
+     "arm",
+     2.68,
+     3.14
+    ],
+    [
+     "right",
+     3.14,
+     3.34
+    ],
+    [
+     "across",
+     3.34,
+     3.86
+    ],
+    [
+     "from",
+     3.86,
+     4.11
+    ],
+    [
+     "it.",
+     4.11,
+     4.23
+    ],
+    [
+     "It",
+     4.62,
+     4.75
+    ],
+    [
+     "stays",
+     4.75,
+     5.36
+    ],
+    [
+     "on",
+     5.36,
+     5.47
+    ],
+    [
+     "the",
+     5.47,
+     5.54
+    ],
+    [
+     "very",
+     5.54,
+     6.0
+    ],
+    [
+     "same",
+     6.0,
+     6.48
+    ],
+    [
+     "side!",
+     6.48,
+     7.14
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the same side",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "My top is at the top, and my sides stay on their sides. So what did the mirror flip?",
+   "t0": 33.125,
+   "t1": 39.0625,
+   "v0": 33.259166666666665,
+   "dur": 5.390083333333333,
+   "words": [
+    [
+     "My",
+     0.0,
+     0.21
+    ],
+    [
+     "top",
+     0.21,
+     0.58
+    ],
+    [
+     "is",
+     0.58,
+     0.71
+    ],
+    [
+     "at",
+     0.71,
+     0.79
+    ],
+    [
+     "the",
+     0.79,
+     0.87
+    ],
+    [
+     "top,",
+     0.87,
+     1.34
+    ],
+    [
+     "and",
+     1.5,
+     1.64
+    ],
+    [
+     "my",
+     1.64,
+     1.79
+    ],
+    [
+     "sides",
+     1.79,
+     2.25
+    ],
+    [
+     "stay",
+     2.25,
+     2.54
+    ],
+    [
+     "on",
+     2.54,
+     2.62
+    ],
+    [
+     "their",
+     2.62,
+     2.74
+    ],
+    [
+     "sides.",
+     2.74,
+     3.41
+    ],
+    [
+     "So",
+     4.02,
+     4.2
+    ],
+    [
+     "what",
+     4.2,
+     4.4
+    ],
+    [
+     "did",
+     4.4,
+     4.55
+    ],
+    [
+     "the",
+     4.55,
+     4.61
+    ],
+    [
+     "mirror",
+     4.61,
+     4.91
+    ],
+    [
+     "flip?",
+     4.91,
+     5.39
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: what did it flip?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Front and back! Point a toy arrow at a mirror, and the arrow in the mirror points right back at you.",
+   "t0": 39.0625,
+   "t1": 46.25,
+   "v0": 39.189249999999994,
+   "dur": 6.634291666666667,
+   "words": [
+    [
+     "Front",
+     0.0,
+     0.33
+    ],
+    [
+     "and",
+     0.33,
+     0.46
+    ],
+    [
+     "back!",
+     0.46,
+     0.98
+    ],
+    [
+     "Point",
+     1.41,
+     1.65
+    ],
+    [
+     "a",
+     1.65,
+     1.7
+    ],
+    [
+     "toy",
+     1.7,
+     2.19
+    ],
+    [
+     "arrow",
+     2.19,
+     2.67
+    ],
+    [
+     "at",
+     2.67,
+     2.73
+    ],
+    [
+     "a",
+     2.73,
+     2.77
+    ],
+    [
+     "mirror,",
+     2.77,
+     3.35
+    ],
+    [
+     "and",
+     3.66,
+     3.78
+    ],
+    [
+     "the",
+     3.78,
+     3.93
+    ],
+    [
+     "arrow",
+     3.93,
+     4.45
+    ],
+    [
+     "in",
+     4.45,
+     4.56
+    ],
+    [
+     "the",
+     4.56,
+     4.63
+    ],
+    [
+     "mirror",
+     4.63,
+     5.08
+    ],
+    [
+     "points",
+     5.08,
+     5.55
+    ],
+    [
+     "right",
+     5.55,
+     5.86
+    ],
+    [
+     "back",
+     5.86,
+     6.22
+    ],
+    [
+     "at",
+     6.22,
+     6.31
+    ],
+    [
+     "you.",
+     6.31,
+     6.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: front and back",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "And to show the mirror your sign, you turned it around. That's why the letters came out backwards!",
+   "t0": 46.25,
+   "t1": 53.125,
+   "v0": 46.36354166666666,
+   "dur": 6.456583333333334,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.12
+    ],
+    [
+     "to",
+     0.12,
+     0.18
+    ],
+    [
+     "show",
+     0.18,
+     0.52
+    ],
+    [
+     "the",
+     0.52,
+     0.61
+    ],
+    [
+     "mirror",
+     0.61,
+     1.07
+    ],
+    [
+     "your",
+     1.07,
+     1.27
+    ],
+    [
+     "sign,",
+     1.27,
+     1.89
+    ],
+    [
+     "you",
+     2.16,
+     2.28
+    ],
+    [
+     "turned",
+     2.28,
+     2.61
+    ],
+    [
+     "it",
+     2.61,
+     2.69
+    ],
+    [
+     "around.",
+     2.69,
+     3.39
+    ],
+    [
+     "That's",
+     3.92,
+     4.17
+    ],
+    [
+     "why",
+     4.17,
+     4.55
+    ],
+    [
+     "the",
+     4.55,
+     4.65
+    ],
+    [
+     "letters",
+     4.65,
+     5.09
+    ],
+    [
+     "came",
+     5.09,
+     5.38
+    ],
+    [
+     "out",
+     5.38,
+     5.55
+    ],
+    [
+     "backwards!",
+     5.55,
+     6.457
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: you turned it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "Oh! I turned my own sign around! So it was me, all along!",
+   "t0": 53.125,
+   "t1": 57.5,
+   "v0": 53.360125,
+   "dur": 3.8659583333333334,
+   "words": [
+    [
+     "Oh!",
+     0.01,
+     0.35
+    ],
+    [
+     "I",
+     0.35,
+     0.49
+    ],
+    [
+     "turned",
+     0.49,
+     0.76
+    ],
+    [
+     "my",
+     0.76,
+     0.99
+    ],
+    [
+     "own",
+     0.99,
+     1.17
+    ],
+    [
+     "sign",
+     1.17,
+     1.51
+    ],
+    [
+     "around!",
+     1.51,
+     2.04
+    ],
+    [
+     "So",
+     2.45,
+     2.69
+    ],
+    [
+     "it",
+     2.69,
+     2.75
+    ],
+    [
+     "was",
+     2.75,
+     2.92
+    ],
+    [
+     "me,",
+     2.92,
+     3.18
+    ],
+    [
+     "all",
+     3.18,
+     3.4
+    ],
+    [
+     "along!",
+     3.4,
+     3.866
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: it was me",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "Pal tries a clear sheet. You can read it from both sides, so she doesn't turn it. And the mirror says hello, just right!",
+   "t0": 57.5,
+   "t1": 66.5625,
+   "v0": 57.76608333333333,
+   "dur": 8.522166666666667,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.33
+    ],
+    [
+     "tries",
+     0.33,
+     0.72
+    ],
+    [
+     "a",
+     0.72,
+     0.77
+    ],
+    [
+     "clear",
+     0.77,
+     1.29
+    ],
+    [
+     "sheet.",
+     1.29,
+     1.88
+    ],
+    [
+     "You",
+     2.34,
+     2.47
+    ],
+    [
+     "can",
+     2.47,
+     2.71
+    ],
+    [
+     "read",
+     2.71,
+     2.96
+    ],
+    [
+     "it",
+     2.96,
+     3.1
+    ],
+    [
+     "from",
+     3.1,
+     3.33
+    ],
+    [
+     "both",
+     3.33,
+     3.65
+    ],
+    [
+     "sides,",
+     3.65,
+     4.3
+    ],
+    [
+     "so",
+     4.3,
+     4.51
+    ],
+    [
+     "she",
+     4.51,
+     4.71
+    ],
+    [
+     "doesn't",
+     4.71,
+     5.04
+    ],
+    [
+     "turn",
+     5.04,
+     5.38
+    ],
+    [
+     "it.",
+     5.38,
+     5.59
+    ],
+    [
+     "And",
+     6.09,
+     6.22
+    ],
+    [
+     "the",
+     6.22,
+     6.28
+    ],
+    [
+     "mirror",
+     6.28,
+     6.72
+    ],
+    [
+     "says",
+     6.72,
+     7.08
+    ],
+    [
+     "hello,",
+     7.08,
+     7.7
+    ],
+    [
+     "just",
+     7.7,
+     8.04
+    ],
+    [
+     "right!",
+     8.04,
+     8.52
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the clear sheet",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Then I know a trick for my paper sign! I'll write it the wrong way around!",
+   "t0": 66.5625,
+   "t1": 71.5625,
+   "v0": 66.82825,
+   "dur": 4.374208333333334,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.24
+    ],
+    [
+     "I",
+     0.24,
+     0.36
+    ],
+    [
+     "know",
+     0.36,
+     0.52
+    ],
+    [
+     "a",
+     0.52,
+     0.57
+    ],
+    [
+     "trick",
+     0.57,
+     0.88
+    ],
+    [
+     "for",
+     0.88,
+     1.02
+    ],
+    [
+     "my",
+     1.02,
+     1.2
+    ],
+    [
+     "paper",
+     1.2,
+     1.58
+    ],
+    [
+     "sign!",
+     1.58,
+     2.06
+    ],
+    [
+     "I'll",
+     2.6,
+     2.78
+    ],
+    [
+     "write",
+     2.78,
+     3.05
+    ],
+    [
+     "it",
+     3.05,
+     3.14
+    ],
+    [
+     "the",
+     3.14,
+     3.23
+    ],
+    [
+     "wrong",
+     3.23,
+     3.61
+    ],
+    [
+     "way",
+     3.61,
+     3.85
+    ],
+    [
+     "around!",
+     3.85,
+     4.37
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: I know a trick",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "One letter at a time, every letter backwards. It looks so silly!",
+   "t0": 71.5625,
+   "t1": 76.25,
+   "v0": 71.74245833333333,
+   "dur": 4.131916666666666,
+   "words": [
+    [
+     "One",
+     0.09,
+     0.28
+    ],
+    [
+     "letter",
+     0.28,
+     0.61
+    ],
+    [
+     "at",
+     0.61,
+     0.68
+    ],
+    [
+     "a",
+     0.68,
+     0.74
+    ],
+    [
+     "time,",
+     0.74,
+     1.25
+    ],
+    [
+     "every",
+     1.25,
+     1.59
+    ],
+    [
+     "letter",
+     1.59,
+     1.88
+    ],
+    [
+     "backwards.",
+     1.88,
+     2.65
+    ],
+    [
+     "It",
+     3.01,
+     3.13
+    ],
+    [
+     "looks",
+     3.13,
+     3.38
+    ],
+    [
+     "so",
+     3.38,
+     3.58
+    ],
+    [
+     "silly!",
+     3.58,
+     4.13
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "writing it backwards",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmirror",
+   "say": "Pal holds her new sign up to the mirror. And the mirror says, hello, Pal!",
+   "t0": 76.25,
+   "t1": 81.5625,
+   "v0": 76.414375,
+   "dur": 4.951958333333334,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.3
+    ],
+    [
+     "holds",
+     0.3,
+     0.69
+    ],
+    [
+     "her",
+     0.69,
+     0.78
+    ],
+    [
+     "new",
+     0.78,
+     1.06
+    ],
+    [
+     "sign",
+     1.06,
+     1.52
+    ],
+    [
+     "up",
+     1.52,
+     1.67
+    ],
+    [
+     "to",
+     1.67,
+     1.78
+    ],
+    [
+     "the",
+     1.78,
+     1.88
+    ],
+    [
+     "mirror.",
+     1.88,
+     2.46
+    ],
+    [
+     "And",
+     2.91,
+     3.04
+    ],
+    [
+     "the",
+     3.04,
+     3.1
+    ],
+    [
+     "mirror",
+     3.1,
+     3.49
+    ],
+    [
+     "says,",
+     3.49,
+     3.92
+    ],
+    [
+     "hello,",
+     3.92,
+     4.4
+    ],
+    [
+     "Pal!",
+     4.4,
+     4.95
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the mirror says hello",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "I wrote it wrong, and the mirror made it right! What else can a mirror do?",
+   "t0": 81.5625,
+   "t1": 86.44591666666669,
+   "v0": 81.90633333333335,
+   "dur": 4.119583333333333,
+   "words": [
+    [
+     "I",
+     0.04,
+     0.17
+    ],
+    [
+     "wrote",
+     0.17,
+     0.42
+    ],
+    [
+     "it",
+     0.42,
+     0.52
+    ],
+    [
+     "wrong,",
+     0.52,
+     0.94
+    ],
+    [
+     "and",
+     0.94,
+     1.2
+    ],
+    [
+     "the",
+     1.2,
+     1.26
+    ],
+    [
+     "mirror",
+     1.26,
+     1.54
+    ],
+    [
+     "made",
+     1.54,
+     1.8
+    ],
+    [
+     "it",
+     1.8,
+     1.91
+    ],
+    [
+     "right!",
+     1.91,
+     2.38
+    ],
+    [
+     "What",
+     2.85,
+     3.02
+    ],
+    [
+     "else",
+     3.02,
+     3.26
+    ],
+    [
+     "can",
+     3.26,
+     3.42
+    ],
+    [
+     "a",
+     3.42,
+     3.45
+    ],
+    [
+     "mirror",
+     3.45,
+     3.75
+    ],
+    [
+     "do?",
+     3.75,
+     4.12
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: what else?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

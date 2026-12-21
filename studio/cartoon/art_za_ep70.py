@@ -27,7 +27,7 @@ Kind "monkey_up": Mango hanging by both long arms from a branch: (0, 0) is where
 (rotate round "0 -486" to swing). Same head, face and tail as "monkey".
 Places (feet on the banks stand at y 930):
   "lilypool"   a green jungle pool with a bank on the left (to about x 430) and on the right (from about x 1500), a long branch across the whole top
-               (its under side at y BR = 150), lily pads; what runs on the water runs at y WL = 900.
+               (its under side at y BR = 150), lily pads; what runs on the water runs at y WL = 868.
   "pool_eve"   the same at sunset.
   "puddlepath" a jungle path with one wide shallow puddle, middle (1180, 948), 330 half wide.
   "mosslog"    the near edge of the pool: soft moss at the left (to about x 760), a mossy log lying along the water's edge from x 760 to x 1420, its top at y LOG = 800;
@@ -42,7 +42,7 @@ from art2 import _leaf
 G, G_D, G_L, LN, BEL, BLU, YEL = "#5fce3e", "#3f9f33", "#a4ec6e", "#1d5230", "#e9f58c", "#bdf0ff", "#ffcf3a"
 WATER, WATER_D, WATER_L = "#3fb7a4", "#2b9483", "#d2f7ea"
 BANK, BANK_D, MOSS = "#4aa85a", "#3c9550", "#7cc95e"
-BR, WL, LOG = 150, 900, 800
+BR, WL, LOG = 150, 868, 800
 
 
 def _s(d, w, col, ow=16): return (f'<path d="{d}" stroke="{LN}" stroke-width="{w + ow}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -110,6 +110,12 @@ def sitter(p): return f'<g id="{p}">{_sit(p)}</g>'
 def sitter_l(p): return f'<g id="{p}"><g transform="scale(-1 1)">{_sit(p)}</g></g>'
 
 
+def peeker(p):
+    """the basilisk coming up out of the water, facing LEFT: only what is above the water line (y 0) shows; -up: y 380 = all under, 118 = head out"""
+    return (f'<g id="{p}"><clipPath id="{p}-pc"><rect x="-700" y="-700" width="1400" height="700"/></clipPath><g clip-path="url(#{p}-pc)"><g id="{p}-up" transform="translate(0 380)"><g transform="scale(-1 1)">{_sit(p)}</g></g></g>'
+            f'<path d="M-330 2 q50 -14 100 0 t100 0 t100 0 t100 0 t100 0" stroke="{WATER_L}" stroke-width="10" fill="none" stroke-linecap="round"/></g>')
+
+
 def splash(p):
     return (f'<g id="{p}"><g id="{p}-in"><path d="M-200 10 C-190 -70 -160 -120 -140 -60 C-130 -170 -90 -210 -70 -90 C-50 -230 0 -270 16 -110 C40 -220 90 -210 92 -80 C120 -160 160 -130 156 -50 C190 -90 210 -40 206 10 C100 40 -100 40 -200 10Z" fill="{WATER_L}" stroke="{WATER_D}" stroke-width="8" stroke-linejoin="round"/>'
             + "".join(f'<path d="M{x} {y} q-14 24 0 32 q14 -8 0 -32Z" fill="#fff" stroke="{WATER_D}" stroke-width="5"/>' for x, y in ((-230, -120), (-150, -220), (-30, -300), (100, -270), (200, -190), (260, -90))) + '</g></g>')
@@ -137,7 +143,7 @@ def wfront(p, x0, x1, top, h=700):
 
 def pfront(p):
     """a little of the puddle's water in FRONT of somebody who sits in it, anchored at its middle"""
-    return f'<g id="{p}"><path d="M-170 -6 C-120 -26 -60 -2 0 -10 S120 -26 170 -6 C170 40 100 52 0 52 S-170 40 -170 -6Z" fill="#6cc3dc"/><path d="M-170 -6 C-120 -26 -60 -2 0 -10 S120 -26 170 -6" stroke="#d9f4fb" stroke-width="8" fill="none" stroke-linecap="round"/></g>'
+    return f'<g id="{p}"><path d="M-170 -6 C-120 -26 -60 -2 0 -10 S120 -26 170 -6 C170 42 100 56 0 56 S-170 42 -170 -6Z" fill="#6cc3dc"/><path d="M-170 -6 C-120 -26 -60 -2 0 -10 S120 -26 170 -6" stroke="#d9f4fb" stroke-width="8" fill="none" stroke-linecap="round"/></g>'
 
 
 def drops(p):
@@ -250,7 +256,7 @@ def bg_puddlepath(p):
     far, mid, near = art2.bg_jungle(p)
     path = ('<path d="M-500 900 C200 880 900 890 1500 884 S2200 890 2420 896 L2420 1060 C1800 1080 900 1060 300 1076 S-300 1070 -500 1080Z" fill="#c99f68"/>'
             + "".join(f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="9" fill="#a9824e" opacity=".5"/>' for x, y, r in ((180, 1000, 70), (560, 1030, 90), (1720, 1010, 80), (300, 930, 50)))
-            + f'<ellipse cx="1180" cy="950" rx="350" ry="62" fill="#a9824e"/><ellipse cx="1180" cy="948" rx="330" ry="52" fill="#6cc3dc" stroke="#4a9fba" stroke-width="7"/><ellipse cx="1100" cy="936" rx="150" ry="15" fill="#fff" opacity=".45"/>')
+            + f'<ellipse cx="1180" cy="962" rx="350" ry="84" fill="#a9824e"/><ellipse cx="1180" cy="960" rx="330" ry="74" fill="#6cc3dc" stroke="#4a9fba" stroke-width="7"/><ellipse cx="1100" cy="936" rx="150" ry="15" fill="#fff" opacity=".45"/>')
     return far, mid, near + path
 
 
@@ -271,4 +277,7 @@ art.BG.update({"lilypool": bg_lilypool, "pool_eve": bg_pool_eve, "puddlepath": b
 art.PLACE.update({"lilypool": "the green jungle pool", "pool_eve": "the pool at sunset", "puddlepath": "the jungle path with a puddle", "mosslog": "the mossy log by the pool"})
 
 
-def thumb_runner(p): return f'<g id="{p}">{runner(p + "r")}</g>'
+def thumb_runner(p):
+    """the thumbnail: the runner in mid-stride, one leg out in front, one behind"""
+    r = runner(p + "r")
+    return f'<g id="{p}">' + r.replace(f'<g id="{p}r-lb">', f'<g id="{p}r-lb" transform="rotate(44 0 -190)">').replace(f'<g id="{p}r-lf">', f'<g id="{p}r-lf" transform="rotate(-40 0 -190)">') + '</g>'

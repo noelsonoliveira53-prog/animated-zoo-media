@@ -1,5 +1,73 @@
 # Weekly review (The Animated Zoo), Mondays
 
+## Week Dec 14 - 20, 2026 (read Mon Dec 21, daily run session_014CFVfWbUqiENJ72tQsHfiy)
+
+Source: Studio > Analytics > Advanced mode, "Last 7 days" = Dec 14 - 20: per-video table sorted by watch time (top 50 rows read: views, watch time, subscribers,
+impressions, CTR, average view duration, % viewed, likes) and the traffic-source table; each title matched to its plan entry's format. The retention curve of
+seven videos was read from the chart on their analytics page (100 points, since published). Every judgement is against the median of the 42 2D long rows read
+(CTR 2.5%, 11.5% viewed, AVD 0:41). Not read: traffic sources per video, videos below the top 50, retention of the other videos.
+
+Channel, 7 days: 67,893 views, 208.9 h watch time, 384,884 thumbnail impressions, CTR 2.4%, average view duration 0:25, 16.7% viewed, +69 subscribers, 213 likes
+(last week: 88,515 views, 261.2 h, 482,250 impressions, +93). Watch time is down 20%: the Lion Short fell from 60.5 to 42.6 h and the 2D lessons in the top 50 from
+47.3 to 33.7 h; the 2D adventures held (56.9 -> 56.3 h).
+
+Traffic (watch time): suggested videos 107.8 h (51.6%, 17.2% of views), Shorts feed 67.7 h (32.4%, 68.6% of views), channel pages 14.5 h, browse 4.3 h, YouTube
+search 3.8 h, playlists 2.4 h.
+
+### Pillars (only 2D pillars get slots; the 3D songs are "what came before")
+
+| Pillar | Videos in the top 50 | Views | Watch h | Seconds watched per view | Median CTR | Median % viewed | Subs | Likes |
+|---|---|---|---|---|---|---|---|---|
+| 2D adventures | 26 | 4,760 | 56.3 | 42.6 | 3.0% | 10.2% | +13 | 10 |
+| 2D fact lessons + Guess With Milo | 16 | 2,581 | 33.7 | 47.0 | 2.3% | 13.2% | +6 | 7 |
+| 2D lesson Shorts (cartoon_short_90) | 0 | - | - | - | - | - | - | - |
+| Compilations | 0 (none built yet) | - | - | - | - | - | - | - |
+| 3D songs and song Shorts (public, no slot) | Lion Short 31,419 / 42.6 h; Nest Short 15,617 / 24.3 h; 5 long songs 869 / 10.7 h | | | | | | | |
+
+Slot decision: lessons lead on watch time per view for the second week (47.0 vs 42.6 s; last week 44.6 vs 42.8 s), which is the condition last Monday's review set for
+moving the 3:30 PM slot to a lesson. NOT MOVED: the two lesson builds a day only fill 9:30 AM and 5:30 PM, so a third lesson slot would stay empty unless the 3:07 PM
+adventure build becomes a lesson build, and this run does not rewrite another scheduled task. Reported to Noelson. Against the move: adventures had the higher CTR
+(3.0% vs 2.3%), 1.8 times the views and twice the subscribers.
+
+### Top 3 (2D long videos by watch time)
+
+1. "Who Has a Long Swirly Tooth in the Sea?" (za_ep42, narwhal): 446 views, 7.8 h, CTR 3.6%, AVD 0:59 (16.7%), +2 subs. First for the second week.
+2. "Who Is Zooming Across the Savanna?": 551 views, 7.3 h, CTR 3.5%, AVD 0:46 (12.3%), 12,441 impressions, +1 sub.
+3. "Who Can Change Colour Under the Sea?": 501 views, 7.1 h, CTR 3.0%, AVD 0:46 (13.7%), 12,580 impressions (the most of any 2D video), +1 sub.
+What they share: a "Who ...?" title that names one thing the animal visibly does or has (a swirly tooth, zooming, changing colour), and no character's name in it.
+The best holds of the week: "Who Blows a Fountain Out of the Sea?" (AVD 1:05, 18.0%), "Why Do Meerkats Stand Up Tall?" (1:04), "How Do Baby Sea Turtles Find the Sea?" (1:03).
+
+### Bottom 3 (2D long videos in the top 50, by % viewed)
+
+1. "Who Is Rolling in the Mud on the Farm?" (za_ep45): 219 views, CTR 3.0%, AVD 0:20, 5.4%.
+2. "Who Has the Big Bright Beak in the Jungle?" (za_ep37): 147 views, CTR 3.0%, AVD 0:18, 5.4%.
+3. "Can Poppy Stay Awake to See the Dancing Sky?" (za_ep14): 152 views, CTR 2.3%, AVD 0:22, 6.0%.
+The first two are clicked above the median and lost in the first seconds: no packaging change; the fix goes to the next builds (docs/IMPROVE.md 2026-12-21 "views").
+Packaging change applied instead to the weakest CTR that has both reach and a good hold: "How Does a Hummingbird Hover?" (zc_ep46: CTR 1.7% on 9,822 impressions,
+13.0% viewed) retitled in Studio to "How Can a Hummingbird Stop in the Air?" (says "hover" in a child's words; the thumbnail's ZOOM! shares no word with it), saved
+and read back after a reload. Earlier retitles have not lifted CTR: "Is Poppy Too Shy to Slide Down the Snowy Hill?" (za_ep10) 1.2% -> 1.3%; "Can a Monkey Hang by
+Its Tail?" (zc_ep04) 0.5% on 2,203 impressions.
+
+### Where viewers leave (share of viewers still watching, read off the chart, about +/- 1 point)
+
+| Video | about 4 s | about 7 s | about 30 s | Main intro after the hook |
+|---|---|---|---|---|
+| za_ep42 narwhal | 85% | 72% | 40% | yes |
+| za_ep50 whale fountain | 77% | 60% | 36% | yes |
+| zc_ep46 hummingbird | 78% | 66% | 29% | yes |
+| zc_ep04 monkey tail | 83% | 67% | 23% | no (uploaded before the intro existed) |
+| za_ep37 toucan | 77% | 58% | 21% | yes |
+| za_ep10 Poppy's hill | 71% | 55% | 20% | yes |
+| za_ep45 pig in the mud | 72% | 46% | 17% | yes |
+
+A quarter to a half of the viewers are gone in the first 7 seconds, before the main intro starts. The narwhal opens on its tusk sticking out of the sea; the pig video
+opens on a plank fence with the pig hidden behind it and loses the most.
+
+### Main-intro test (CLAUDE.md, first-30-s retention)
+
+First reading, seven videos only: the six with the intro hold 17-40% at 30 s (middle value about 25%), the one without holds 23%. The curves show no extra drop where
+the intro plays. Seven videos, one without: too few to call the test.
+
 ## Week Dec 7 - 13, 2026 (read Mon Dec 14, daily run session_014CFVfWaSqZZg2FzidctEq8)
 
 Source: Studio > Analytics > Advanced mode (Content), "Last 7 days" = Dec 7 - 13, per-video table sorted by watch time (top 50 rows read: views, watch time,

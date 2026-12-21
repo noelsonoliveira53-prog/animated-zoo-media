@@ -38,7 +38,8 @@ def _ell(cx, cy, rx, ry, n, a0=0, a1=360): return [(cx + rx * math.cos(math.radi
 # ================================================================== the seal in its hole, from the front
 def _hole_back(pid): return (f'<ellipse cx="0" cy="8" rx="262" ry="88" fill="#d3e9fa"/><ellipse cx="0" cy="2" rx="236" ry="74" fill="#ffffff"/><ellipse cx="0" cy="0" rx="214" ry="64" fill="{WATER_D}"/>'
                              f'<ellipse cx="0" cy="12" rx="180" ry="42" fill="{WATER}" opacity=".6"/>')
-def _hole_front(): return '<path d="M-214 0 A214 64 0 0 0 214 0" stroke="#ffffff" stroke-width="20" fill="none"/><path d="M-226 14 A226 74 0 0 0 226 14" stroke="#bcdcf2" stroke-width="7" fill="none"/>'
+def _hole_front(): return ('<path d="M-226 0 C-222 84 -120 98 0 98 C120 98 222 84 226 0 L214 0 A214 52 0 0 1 -214 0Z" fill="#ffffff"/>'
+                            '<path d="M-200 56 Q0 118 200 56" stroke="#bcdcf2" stroke-width="7" fill="none" stroke-linecap="round"/>')
 
 
 def seal_pop(pid, baby=False, claws=False):

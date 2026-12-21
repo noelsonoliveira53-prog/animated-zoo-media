@@ -1,0 +1,2 @@
+# zc_ep59 "How Does a Seal Breathe Under the Ice?" (in production)
+Claimed Dec 21 2026 1:30 PM ET by the scheduled 1:17 PM lesson build (https://claude.ai/code/session_014CFVfUskaDJ8bomzgZwiBe). Facts read, script, art, plan check (passes), listen.py --episode, stills in 16:9 and 9:16 looked at and fixed, thumbnails made. State at this commit: the 4K render of the lesson is starting; then Shorts 1-3, checks, AV1, plan entries.

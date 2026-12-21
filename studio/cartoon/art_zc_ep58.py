@@ -212,3 +212,13 @@ def _tall(fn, col="#8fd6ff"):
 
 art.BG.update({"rh_hole": _tall(A21.bg_waterhole), "rh_sav": _tall(art2.bg_savanna), "rh_mud": _tall(art3.bg_mudhole), "rh_acacia": _tall(A21.bg_acacia), "rh_bush": _tall(A28.bg_bushland)})
 art.PLACE.update({"rh_hole": "the water hole", "rh_sav": "the golden savanna", "rh_mud": "the mud pool", "rh_acacia": "the tall acacia tree", "rh_bush": "the bushy savanna"})
+
+
+def mudfront(p):
+    """art3's mud in front of an animal, going on far below the frame for tall 9:16 views."""
+    return f'<g id="{p}"><rect x="-1460" y="380" width="3120" height="1600" fill="{MUD[0]}"/>{art3.mud_front(p + "f")}</g>'
+
+
+def oneroot(p):
+    """one single root (Juno's), anchored at its bottom; -in (all of it)."""
+    return f'<g id="{p}"><g id="{p}-in">{_root(0, -50, 12)}</g></g>'

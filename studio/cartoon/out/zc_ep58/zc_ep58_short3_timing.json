@@ -1,0 +1,2166 @@
+{
+ "id": "zc_ep58_short3",
+ "total": 91.86412500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.9,
+  "shots": 15,
+  "visual_changes": 106,
+  "mean_gap": 0.87,
+  "longest_gap": 4.19,
+  "longest_gap_at": 32.5,
+  "over_6s": [],
+  "places": [
+   "rh_bush",
+   "rh_acacia",
+   "savdusk"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.12,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "240/240",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 18.4,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the bushy savanna hook: what is she doing?"
+  ],
+  [
+   0.02,
+   "action",
+   "Mama puts her horn to the ground"
+  ],
+  [
+   0.4,
+   "action",
+   "clods of earth fly up"
+  ],
+  [
+   0.4,
+   "action",
+   "she digs"
+  ],
+  [
+   3.62,
+   "word",
+   "?"
+  ],
+  [
+   5.31,
+   "new place",
+   "the tall acacia tree Juno's tummy rumbles"
+  ],
+  [
+   5.33,
+   "action",
+   "juno looks wow"
+  ],
+  [
+   5.33,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   5.5,
+   "action",
+   "Juno's tummy wobbles"
+  ],
+  [
+   5.5,
+   "word",
+   "RUMBLE!"
+  ],
+  [
+   7.04,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   7.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   9.88,
+   "action",
+   "juno looks happy"
+  ],
+  [
+   10.94,
+   "new shot",
+   "the tall acacia tree Juno: what can we eat?"
+  ],
+  [
+   10.96,
+   "action",
+   "juno looks sad"
+  ],
+  [
+   11.59,
+   "action",
+   "Juno sniffs the dry grass"
+  ],
+  [
+   12.31,
+   "word",
+   "SO DRY!"
+  ],
+  [
+   13.87,
+   "action",
+   "Juno looks up"
+  ],
+  [
+   14.29,
+   "action",
+   "juno nods"
+  ],
+  [
+   15.0,
+   "new shot",
+   "the tall acacia tree Mama: under the ground"
+  ],
+  [
+   15.02,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   16.88,
+   "action",
+   "Mama looks down"
+  ],
+  [
+   16.88,
+   "word",
+   "UNDERGROUND?"
+  ],
+  [
+   18.64,
+   "action",
+   "Mama lifts her horn"
+  ],
+  [
+   20.02,
+   "action",
+   "mama nods"
+  ],
+  [
+   21.25,
+   "new place",
+   "the bushy savanna Mama digs up roots"
+  ],
+  [
+   21.3,
+   "action",
+   "Mama puts her horn to the ground"
+  ],
+  [
+   21.53,
+   "action",
+   "clods of earth fly up"
+  ],
+  [
+   21.53,
+   "action",
+   "dig, dig, dig"
+  ],
+  [
+   21.53,
+   "word",
+   "DIG!"
+  ],
+  [
+   25.02,
+   "action",
+   "one more push"
+  ],
+  [
+   26.25,
+   "action",
+   "the roots pop up"
+  ],
+  [
+   26.95,
+   "word",
+   "ROOTS!"
+  ],
+  [
+   27.81,
+   "new shot",
+   "the bushy savanna Juno: yummy roots"
+  ],
+  [
+   27.83,
+   "action",
+   "juno looks happy"
+  ],
+  [
+   28.07,
+   "action",
+   "juno hops"
+  ],
+  [
+   28.07,
+   "word",
+   "YUMMY!"
+  ],
+  [
+   28.61,
+   "action",
+   "Juno munches"
+  ],
+  [
+   28.61,
+   "action",
+   "the roots wiggle"
+  ],
+  [
+   31.25,
+   "new shot",
+   "the bushy savanna Milo: a horn is a digger"
+  ],
+  [
+   31.27,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   32.49,
+   "action",
+   "milo hops"
+  ],
+  [
+   32.49,
+   "word",
+   "A DIGGER!"
+  ],
+  [
+   36.68,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   37.5,
+   "new place",
+   "the tall acacia tree Tumble cannot reach the leaves"
+  ],
+  [
+   37.52,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   39.23,
+   "word",
+   "LEAVES?"
+  ],
+  [
+   40.73,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   41.3,
+   "action",
+   "Tumble stretches up on his toes"
+  ],
+  [
+   41.82,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   42.91,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   43.75,
+   "new shot",
+   "the tall acacia tree Mama brings the branch down"
+  ],
+  [
+   43.77,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   46.34,
+   "action",
+   "Mama hooks the branch with her horn"
+  ],
+  [
+   47.39,
+   "action",
+   "Mama pushes"
+  ],
+  [
+   47.39,
+   "action",
+   "the branch shakes"
+  ],
+  [
+   48.67,
+   "action",
+   "snap! the branch comes down"
+  ],
+  [
+   48.67,
+   "word",
+   "SNAP!"
+  ],
+  [
+   49.47,
+   "action",
+   "leaves on the ground"
+  ],
+  [
+   50.07,
+   "action",
+   "mama hops"
+  ],
+  [
+   50.94,
+   "new shot",
+   "the tall acacia tree Tumble munches the leaves"
+  ],
+  [
+   50.96,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   51.87,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   54.22,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   54.22,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   54.22,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   55.41,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   56.25,
+   "new place",
+   "the savanna at sunset Juno follows a butterfly"
+  ],
+  [
+   56.27,
+   "action",
+   "juno looks happy"
+  ],
+  [
+   56.35,
+   "action",
+   "mama walks"
+  ],
+  [
+   56.35,
+   "action",
+   "the butterfly flutters"
+  ],
+  [
+   57.05,
+   "action",
+   "the butterfly flutters away"
+  ],
+  [
+   58.01,
+   "action",
+   "juno walks"
+  ],
+  [
+   61.84,
+   "action",
+   "juno hops"
+  ],
+  [
+   61.84,
+   "word",
+   "BOING!"
+  ],
+  [
+   63.44,
+   "new shot",
+   "the savanna at sunset Mama steers Juno with her horn"
+  ],
+  [
+   63.46,
+   "action",
+   "juno looks happy"
+  ],
+  [
+   63.46,
+   "action",
+   "junob looks happy"
+  ],
+  [
+   63.54,
+   "action",
+   "mama walks"
+  ],
+  [
+   63.95,
+   "action",
+   "Mama lowers the side of her horn"
+  ],
+  [
+   65.99,
+   "action",
+   "one soft nudge"
+  ],
+  [
+   67.25,
+   "action",
+   "Juno turns around"
+  ],
+  [
+   68.98,
+   "action",
+   "Mama lifts her head"
+  ],
+  [
+   68.98,
+   "word",
+   "THIS WAY!"
+  ],
+  [
+   69.72,
+   "action",
+   "junob hops"
+  ],
+  [
+   70.94,
+   "new place",
+   "the picture board (blue) fact: three jobs of a horn"
+  ],
+  [
+   74.1,
+   "action",
+   "a horn digs"
+  ],
+  [
+   74.1,
+   "word",
+   "DIG!"
+  ],
+  [
+   75.96,
+   "action",
+   "a horn brings down branches"
+  ],
+  [
+   75.96,
+   "word",
+   "SNAP!"
+  ],
+  [
+   77.24,
+   "action",
+   "a horn guides a calf"
+  ],
+  [
+   77.24,
+   "word",
+   "GUIDE!"
+  ],
+  [
+   80.0,
+   "new place",
+   "the savanna at sunset Juno digs up a tiny root"
+  ],
+  [
+   80.02,
+   "action",
+   "juno looks happy"
+  ],
+  [
+   82.67,
+   "action",
+   "Juno puts her tiny horn to the ground"
+  ],
+  [
+   83.15,
+   "action",
+   "scratch, scratch"
+  ],
+  [
+   84.53,
+   "picture",
+   "rt"
+  ],
+  [
+   84.87,
+   "action",
+   "juno hops"
+  ],
+  [
+   84.87,
+   "word",
+   "ONE ROOT!"
+  ],
+  [
+   85.62,
+   "new shot",
+   "the savanna at sunset Tumble: the two best noses (callback)"
+  ],
+  [
+   85.64,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   87.28,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   88.84,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   89.17,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   89.17,
+   "word",
+   "BEST NOSES!"
+  ],
+  [
+   90.31,
+   "action",
+   "tumble hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "rh_bush",
+   "say": "Look at that dirt fly! What is this rhino doing with her big horn?",
+   "t0": 0.0,
+   "t1": 5.3125,
+   "v0": 0.42,
+   "dur": 4.518375,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.31
+    ],
+    [
+     "at",
+     0.31,
+     0.43
+    ],
+    [
+     "that",
+     0.43,
+     0.68
+    ],
+    [
+     "dirt",
+     0.68,
+     1.07
+    ],
+    [
+     "fly!",
+     1.07,
+     1.64
+    ],
+    [
+     "What",
+     2.05,
+     2.2
+    ],
+    [
+     "is",
+     2.2,
+     2.36
+    ],
+    [
+     "this",
+     2.36,
+     2.62
+    ],
+    [
+     "rhino",
+     2.62,
+     3.2
+    ],
+    [
+     "doing",
+     3.2,
+     3.51
+    ],
+    [
+     "with",
+     3.51,
+     3.65
+    ],
+    [
+     "her",
+     3.65,
+     3.75
+    ],
+    [
+     "big",
+     3.75,
+     4.02
+    ],
+    [
+     "horn?",
+     4.02,
+     4.518
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: what is she doing?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "Rumble, rumble! What's that funny noise? It's Juno's tummy. She's hungry!",
+   "t0": 5.3125,
+   "t1": 10.9375,
+   "v0": 5.478375,
+   "dur": 4.9682916666666666,
+   "words": [
+    [
+     "Rumble,",
+     0.02,
+     0.53
+    ],
+    [
+     "rumble!",
+     0.53,
+     1.06
+    ],
+    [
+     "What's",
+     1.18,
+     1.38
+    ],
+    [
+     "that",
+     1.38,
+     1.56
+    ],
+    [
+     "funny",
+     1.56,
+     1.9
+    ],
+    [
+     "noise?",
+     1.9,
+     2.46
+    ],
+    [
+     "It's",
+     2.72,
+     2.93
+    ],
+    [
+     "Juno's",
+     2.93,
+     3.43
+    ],
+    [
+     "tummy.",
+     3.43,
+     4.0
+    ],
+    [
+     "She's",
+     4.13,
+     4.4
+    ],
+    [
+     "hungry!",
+     4.4,
+     4.968
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Juno's tummy rumbles",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "Mama, the grass is all dry and crunchy here. What can we eat?",
+   "t0": 10.9375,
+   "t1": 15.0,
+   "v0": 10.986666666666665,
+   "dur": 3.736625,
+   "words": [
+    [
+     "Mama,",
+     0.0,
+     0.48
+    ],
+    [
+     "the",
+     0.48,
+     0.6
+    ],
+    [
+     "grass",
+     0.6,
+     0.98
+    ],
+    [
+     "is",
+     0.98,
+     1.13
+    ],
+    [
+     "all",
+     1.13,
+     1.32
+    ],
+    [
+     "dry",
+     1.32,
+     1.72
+    ],
+    [
+     "and",
+     1.72,
+     1.85
+    ],
+    [
+     "crunchy",
+     1.85,
+     2.21
+    ],
+    [
+     "here.",
+     2.21,
+     2.59
+    ],
+    [
+     "What",
+     2.88,
+     3.02
+    ],
+    [
+     "can",
+     3.02,
+     3.16
+    ],
+    [
+     "we",
+     3.16,
+     3.3
+    ],
+    [
+     "eat?",
+     3.3,
+     3.737
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Juno: what can we eat?",
+   "who": "juno",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "When the grass is dry, I look under the ground. Now, Tumble, watch what my horn can do!",
+   "t0": 15.0,
+   "t1": 21.25,
+   "v0": 15.263291666666664,
+   "dur": 5.711083333333334,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.2
+    ],
+    [
+     "grass",
+     0.2,
+     0.59
+    ],
+    [
+     "is",
+     0.59,
+     0.74
+    ],
+    [
+     "dry,",
+     0.74,
+     1.29
+    ],
+    [
+     "I",
+     1.29,
+     1.41
+    ],
+    [
+     "look",
+     1.41,
+     1.62
+    ],
+    [
+     "under",
+     1.62,
+     1.76
+    ],
+    [
+     "the",
+     1.76,
+     1.84
+    ],
+    [
+     "ground.",
+     1.84,
+     2.43
+    ],
+    [
+     "Now,",
+     3.07,
+     3.38
+    ],
+    [
+     "Tumble,",
+     3.38,
+     3.89
+    ],
+    [
+     "watch",
+     4.06,
+     4.46
+    ],
+    [
+     "what",
+     4.46,
+     4.61
+    ],
+    [
+     "my",
+     4.61,
+     4.76
+    ],
+    [
+     "horn",
+     4.76,
+     5.09
+    ],
+    [
+     "can",
+     5.09,
+     5.3
+    ],
+    [
+     "do!",
+     5.3,
+     5.71
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama: under the ground",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_bush",
+   "say": "Dig, dig, dig! Mama pushes her horn into the hard ground, and up pop the roots!",
+   "t0": 21.25,
+   "t1": 27.8125,
+   "v0": 21.514375,
+   "dur": 6.009791666666667,
+   "words": [
+    [
+     "Dig,",
+     0.02,
+     0.47
+    ],
+    [
+     "dig,",
+     0.47,
+     0.97
+    ],
+    [
+     "dig!",
+     0.97,
+     1.49
+    ],
+    [
+     "Mama",
+     1.98,
+     2.37
+    ],
+    [
+     "pushes",
+     2.37,
+     2.81
+    ],
+    [
+     "her",
+     2.81,
+     2.9
+    ],
+    [
+     "horn",
+     2.9,
+     3.28
+    ],
+    [
+     "into",
+     3.28,
+     3.44
+    ],
+    [
+     "the",
+     3.44,
+     3.51
+    ],
+    [
+     "hard",
+     3.51,
+     3.88
+    ],
+    [
+     "ground,",
+     3.88,
+     4.59
+    ],
+    [
+     "and",
+     4.59,
+     4.74
+    ],
+    [
+     "up",
+     4.74,
+     4.9
+    ],
+    [
+     "pop",
+     4.9,
+     5.33
+    ],
+    [
+     "the",
+     5.33,
+     5.44
+    ],
+    [
+     "roots!",
+     5.44,
+     6.01
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama digs up roots",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_bush",
+   "say": "Yummy! Crunchy, sweet roots, right under our feet!",
+   "t0": 27.8125,
+   "t1": 31.25,
+   "v0": 28.06416666666667,
+   "dur": 2.946,
+   "words": [
+    [
+     "Yummy!",
+     0.01,
+     0.55
+    ],
+    [
+     "Crunchy,",
+     0.55,
+     1.05
+    ],
+    [
+     "sweet",
+     1.05,
+     1.43
+    ],
+    [
+     "roots,",
+     1.43,
+     1.89
+    ],
+    [
+     "right",
+     1.89,
+     2.17
+    ],
+    [
+     "under",
+     2.17,
+     2.37
+    ],
+    [
+     "our",
+     2.37,
+     2.46
+    ],
+    [
+     "feet!",
+     2.46,
+     2.946
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Juno: yummy roots",
+   "who": "juno",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_bush",
+   "say": "So a horn is a digger! When a river dries out, rhinos even dig for water.",
+   "t0": 31.25,
+   "t1": 37.5,
+   "v0": 31.550166666666673,
+   "dur": 5.682166666666666,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.24
+    ],
+    [
+     "a",
+     0.24,
+     0.27
+    ],
+    [
+     "horn",
+     0.27,
+     0.74
+    ],
+    [
+     "is",
+     0.74,
+     0.9
+    ],
+    [
+     "a",
+     0.9,
+     0.94
+    ],
+    [
+     "digger!",
+     0.94,
+     1.49
+    ],
+    [
+     "When",
+     2.0,
+     2.12
+    ],
+    [
+     "a",
+     2.12,
+     2.17
+    ],
+    [
+     "river",
+     2.17,
+     2.56
+    ],
+    [
+     "dries",
+     2.56,
+     3.06
+    ],
+    [
+     "out,",
+     3.06,
+     3.42
+    ],
+    [
+     "rhinos",
+     3.65,
+     4.28
+    ],
+    [
+     "even",
+     4.28,
+     4.64
+    ],
+    [
+     "dig",
+     4.64,
+     4.96
+    ],
+    [
+     "for",
+     4.96,
+     5.13
+    ],
+    [
+     "water.",
+     5.13,
+     5.68
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: a horn is a digger",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "Now, how about some green leaves? I'll get them with my trunk. Stretch! Almost... but not quite.",
+   "t0": 37.5,
+   "t1": 43.75,
+   "v0": 37.772333333333336,
+   "dur": 5.685458333333333,
+   "words": [
+    [
+     "Now,",
+     0.01,
+     0.39
+    ],
+    [
+     "how",
+     0.39,
+     0.65
+    ],
+    [
+     "about",
+     0.65,
+     0.9
+    ],
+    [
+     "some",
+     0.9,
+     1.11
+    ],
+    [
+     "green",
+     1.11,
+     1.46
+    ],
+    [
+     "leaves?",
+     1.46,
+     2.05
+    ],
+    [
+     "I'll",
+     2.05,
+     2.23
+    ],
+    [
+     "get",
+     2.23,
+     2.44
+    ],
+    [
+     "them",
+     2.44,
+     2.62
+    ],
+    [
+     "with",
+     2.62,
+     2.77
+    ],
+    [
+     "my",
+     2.77,
+     2.96
+    ],
+    [
+     "trunk.",
+     2.96,
+     3.53
+    ],
+    [
+     "Stretch!",
+     3.53,
+     4.05
+    ],
+    [
+     "Almost...",
+     4.05,
+     4.73
+    ],
+    [
+     "but",
+     4.73,
+     4.89
+    ],
+    [
+     "not",
+     4.89,
+     5.14
+    ],
+    [
+     "quite.",
+     5.14,
+     5.68
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tumble cannot reach the leaves",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "But Mama's horn is taller! She hooks the branch, she pushes, and... snap! Leaves for everyone!",
+   "t0": 43.75,
+   "t1": 50.9375,
+   "v0": 43.997791666666664,
+   "dur": 6.731541666666667,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.13
+    ],
+    [
+     "Mama's",
+     0.13,
+     0.64
+    ],
+    [
+     "horn",
+     0.64,
+     0.94
+    ],
+    [
+     "is",
+     0.94,
+     1.09
+    ],
+    [
+     "taller!",
+     1.09,
+     1.7
+    ],
+    [
+     "She",
+     2.19,
+     2.34
+    ],
+    [
+     "hooks",
+     2.34,
+     2.65
+    ],
+    [
+     "the",
+     2.65,
+     2.74
+    ],
+    [
+     "branch,",
+     2.74,
+     3.17
+    ],
+    [
+     "she",
+     3.17,
+     3.39
+    ],
+    [
+     "pushes,",
+     3.39,
+     3.99
+    ],
+    [
+     "and...",
+     3.99,
+     4.32
+    ],
+    [
+     "snap!",
+     4.67,
+     5.47
+    ],
+    [
+     "Leaves",
+     5.47,
+     5.93
+    ],
+    [
+     "for",
+     5.93,
+     6.07
+    ],
+    [
+     "everyone!",
+     6.07,
+     6.73
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama brings the branch down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "Wow! Your horn is a digger and a branch snapper. Munch, munch, munch! Thank you!",
+   "t0": 50.9375,
+   "t1": 56.25,
+   "v0": 51.26933333333333,
+   "dur": 4.719625,
+   "words": [
+    [
+     "Wow!",
+     0.0,
+     0.38
+    ],
+    [
+     "Your",
+     0.38,
+     0.6
+    ],
+    [
+     "horn",
+     0.6,
+     0.92
+    ],
+    [
+     "is",
+     0.92,
+     1.06
+    ],
+    [
+     "a",
+     1.06,
+     1.11
+    ],
+    [
+     "digger",
+     1.11,
+     1.6
+    ],
+    [
+     "and",
+     1.6,
+     1.72
+    ],
+    [
+     "a",
+     1.72,
+     1.75
+    ],
+    [
+     "branch",
+     1.75,
+     2.12
+    ],
+    [
+     "snapper.",
+     2.12,
+     2.69
+    ],
+    [
+     "Munch,",
+     2.95,
+     3.33
+    ],
+    [
+     "munch,",
+     3.33,
+     3.73
+    ],
+    [
+     "munch!",
+     3.73,
+     4.14
+    ],
+    [
+     "Thank",
+     4.14,
+     4.45
+    ],
+    [
+     "you!",
+     4.45,
+     4.72
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tumble munches the leaves",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savdusk",
+   "say": "On the way home, Juno skips after a pretty butterfly, right off the path. Boing, boing!",
+   "t0": 56.25,
+   "t1": 63.4375,
+   "v0": 56.52895833333333,
+   "dur": 6.556708333333333,
+   "words": [
+    [
+     "On",
+     0.07,
+     0.21
+    ],
+    [
+     "the",
+     0.21,
+     0.29
+    ],
+    [
+     "way",
+     0.29,
+     0.5
+    ],
+    [
+     "home,",
+     0.5,
+     0.99
+    ],
+    [
+     "Juno",
+     1.16,
+     1.48
+    ],
+    [
+     "skips",
+     1.48,
+     1.93
+    ],
+    [
+     "after",
+     1.93,
+     2.24
+    ],
+    [
+     "a",
+     2.24,
+     2.27
+    ],
+    [
+     "pretty",
+     2.27,
+     2.66
+    ],
+    [
+     "butterfly,",
+     2.66,
+     3.64
+    ],
+    [
+     "right",
+     3.64,
+     3.96
+    ],
+    [
+     "off",
+     3.96,
+     4.16
+    ],
+    [
+     "the",
+     4.16,
+     4.26
+    ],
+    [
+     "path.",
+     4.26,
+     4.84
+    ],
+    [
+     "Boing,",
+     5.31,
+     5.93
+    ],
+    [
+     "boing!",
+     5.93,
+     6.557
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Juno follows a butterfly",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savdusk",
+   "say": "But with the side of her big horn, ever so gently, Mama turns her around. This way, sweet pea!",
+   "t0": 63.4375,
+   "t1": 70.9375,
+   "v0": 63.62566666666666,
+   "dur": 7.013416666666667,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.12
+    ],
+    [
+     "with",
+     0.12,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.32
+    ],
+    [
+     "side",
+     0.32,
+     0.73
+    ],
+    [
+     "of",
+     0.73,
+     0.8
+    ],
+    [
+     "her",
+     0.8,
+     0.9
+    ],
+    [
+     "big",
+     0.9,
+     1.13
+    ],
+    [
+     "horn,",
+     1.13,
+     1.72
+    ],
+    [
+     "ever",
+     1.91,
+     2.14
+    ],
+    [
+     "so",
+     2.14,
+     2.36
+    ],
+    [
+     "gently,",
+     2.36,
+     3.19
+    ],
+    [
+     "Mama",
+     3.19,
+     3.62
+    ],
+    [
+     "turns",
+     3.62,
+     4.01
+    ],
+    [
+     "her",
+     4.01,
+     4.2
+    ],
+    [
+     "around.",
+     4.2,
+     4.7
+    ],
+    [
+     "This",
+     5.35,
+     5.66
+    ],
+    [
+     "way,",
+     5.66,
+     6.09
+    ],
+    [
+     "sweet",
+     6.09,
+     6.53
+    ],
+    [
+     "pea!",
+     6.53,
+     7.01
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama steers Juno with her horn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "So that's why rhinos have horns! To dig up food, to bring down branches, and to guide a little calf, and keep her safe.",
+   "t0": 70.9375,
+   "t1": 80.0,
+   "v0": 71.17908333333334,
+   "dur": 8.374166666666667,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.16
+    ],
+    [
+     "that's",
+     0.16,
+     0.49
+    ],
+    [
+     "why",
+     0.49,
+     0.76
+    ],
+    [
+     "rhinos",
+     0.76,
+     1.44
+    ],
+    [
+     "have",
+     1.44,
+     1.67
+    ],
+    [
+     "horns!",
+     1.67,
+     2.36
+    ],
+    [
+     "To",
+     2.8,
+     2.92
+    ],
+    [
+     "dig",
+     2.92,
+     3.16
+    ],
+    [
+     "up",
+     3.16,
+     3.35
+    ],
+    [
+     "food,",
+     3.35,
+     4.04
+    ],
+    [
+     "to",
+     4.04,
+     4.15
+    ],
+    [
+     "bring",
+     4.15,
+     4.44
+    ],
+    [
+     "down",
+     4.44,
+     4.78
+    ],
+    [
+     "branches,",
+     4.78,
+     5.59
+    ],
+    [
+     "and",
+     5.85,
+     5.99
+    ],
+    [
+     "to",
+     5.99,
+     6.06
+    ],
+    [
+     "guide",
+     6.06,
+     6.48
+    ],
+    [
+     "a",
+     6.48,
+     6.52
+    ],
+    [
+     "little",
+     6.52,
+     6.75
+    ],
+    [
+     "calf,",
+     6.75,
+     7.27
+    ],
+    [
+     "and",
+     7.27,
+     7.47
+    ],
+    [
+     "keep",
+     7.47,
+     7.71
+    ],
+    [
+     "her",
+     7.71,
+     7.82
+    ],
+    [
+     "safe.",
+     7.82,
+     8.37
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: three jobs of a horn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savdusk",
+   "say": "One day, my horn will be big too. Look, I can already dig! Scratch, scratch... I found one!",
+   "t0": 80.0,
+   "t1": 85.625,
+   "v0": 80.09325000000001,
+   "dur": 5.060958333333334,
+   "words": [
+    [
+     "One",
+     0.0,
+     0.21
+    ],
+    [
+     "day,",
+     0.21,
+     0.36
+    ],
+    [
+     "my",
+     0.36,
+     0.53
+    ],
+    [
+     "horn",
+     0.53,
+     0.83
+    ],
+    [
+     "will",
+     0.83,
+     0.92
+    ],
+    [
+     "be",
+     0.92,
+     1.04
+    ],
+    [
+     "big",
+     1.04,
+     1.25
+    ],
+    [
+     "too.",
+     1.25,
+     1.64
+    ],
+    [
+     "Look,",
+     1.86,
+     2.06
+    ],
+    [
+     "I",
+     2.06,
+     2.17
+    ],
+    [
+     "can",
+     2.17,
+     2.33
+    ],
+    [
+     "already",
+     2.33,
+     2.58
+    ],
+    [
+     "dig!",
+     2.58,
+     3.06
+    ],
+    [
+     "Scratch,",
+     3.06,
+     3.58
+    ],
+    [
+     "scratch...",
+     3.58,
+     4.33
+    ],
+    [
+     "I",
+     4.33,
+     4.44
+    ],
+    [
+     "found",
+     4.44,
+     4.78
+    ],
+    [
+     "one!",
+     4.78,
+     5.06
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Juno digs up a tiny root",
+   "who": "juno",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savdusk",
+   "say": "You have a horn, and I have a trunk. We've got the two best noses on the whole savanna!",
+   "t0": 85.625,
+   "t1": 91.46412500000002,
+   "v0": 85.69420833333335,
+   "dur": 5.349916666666667,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.17
+    ],
+    [
+     "have",
+     0.17,
+     0.35
+    ],
+    [
+     "a",
+     0.35,
+     0.39
+    ],
+    [
+     "horn,",
+     0.39,
+     0.98
+    ],
+    [
+     "and",
+     0.98,
+     1.18
+    ],
+    [
+     "I",
+     1.18,
+     1.33
+    ],
+    [
+     "have",
+     1.33,
+     1.55
+    ],
+    [
+     "a",
+     1.55,
+     1.59
+    ],
+    [
+     "trunk.",
+     1.59,
+     2.22
+    ],
+    [
+     "We've",
+     2.37,
+     2.57
+    ],
+    [
+     "got",
+     2.57,
+     2.8
+    ],
+    [
+     "the",
+     2.8,
+     2.88
+    ],
+    [
+     "two",
+     2.88,
+     3.15
+    ],
+    [
+     "best",
+     3.15,
+     3.48
+    ],
+    [
+     "noses",
+     3.48,
+     4.09
+    ],
+    [
+     "on",
+     4.09,
+     4.25
+    ],
+    [
+     "the",
+     4.25,
+     4.32
+    ],
+    [
+     "whole",
+     4.32,
+     4.62
+    ],
+    [
+     "savanna!",
+     4.62,
+     5.35
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tumble: the two best noses (callback)",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

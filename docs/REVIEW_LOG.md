@@ -805,3 +805,4 @@
 | 2026-12-21 | cartoon/zc_ep58_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-21 | cartoon/zc_ep58_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-21 | cartoon/co_ep01.mp4 | compilation | PASS | - | NOT APPROVED YET (status hold_review): this result is a quality check only; do not upload until Noelson approves; file is over 100 MB: upload it in pieces, docs/COMPILATIONS.md; no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-21 | cartoon/za_ep70.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |

@@ -151,8 +151,8 @@ def HOLD(who, r=-50): return SET("#{p}%s-ar" % who, rotation=r, svgOrigin="120 1
 def RISE(at, n, what="up it goes"): return [SET("#{p}%s" % n, opacity=0, y=180), ("to", at, "#{p}%s" % n, {"opacity": 1, "y": 0, "duration": .5, "ease": "back.out(1.5)"}, what)]
 
 # ------------------------------------------------------------------ cameras
-GM = (1080, 575, 1780); PGM = (900, 610, 1620)                      # the big mirror, Pal from behind, her picture (Gizmo at the right in 16:9)
-GML = (900, 600, 1300)
+GM = (1080, 620, 1860); PGM = (885, 650, 1740)                      # the big mirror, Pal from behind, her picture (Gizmo at the right in 16:9)
+GML = (960, 655, 1640)
 RF = (RX, 650, 880); PRF = (RX, 640, 1080)                          # on the picture in the glass
 RFS = (RX + 50, 590, 1000); PRFS = (RX + 40, 560, 1250)             # the picture with its sign
 BENCHW = (1040, 600, 1500); PBENCHW = (1150, 560, 1500)
@@ -166,10 +166,10 @@ def SG(name, fn, who="pal"):
 BK = lambda p: A.sign(p, "back"); WR = lambda p: A.sign(p, "front", True); RT = lambda p: A.sign(p, "front", False)
 def B_(name, fn, y=800, k=.72, pk=.6, py=780): return prop(name, fn, 960, y, k, False, p=(960, py, pk))
 PAPERP = lambda: prop("pp", A.paper, 1180, 748, .95, False, p=(1180, 748, .95))
-YW = (1080, 690, 1750); PYW = (1180, 660, 1750)
+YW = (1080, 690, 1750); PYW = (975, 690, 2020)
 BOX = lambda: prop("bx", A.toybox, 1270, 985, .95, False, p=(1270, 985, .95))
 MIR = lambda x=1680: prop("mr", A.standmirror, x, 1000, .95, False, p=(x, 1000, .95))
-MC = (1680, 730, 900); PMC = (1680, 700, 1300)
+MC = (1560, 740, 1060); PMC = (1680, 700, 1300)
 
 # ------------------------------------------------------------------ the end quiz (quiz.py)
 BANK = [
@@ -190,9 +190,9 @@ SHOTS = [
     S("gmirror", GM, "Gizmo, how does a mirror work? There's a pink robot in there, and she does everything I do!", who="pal", also=["refl"], q=True, tag="hook: how does a mirror work?",
       cam2=W(GM, .95), pcam=PGM, pcam2=W(PGM, .96), props=[SHINE()], fx=[*BOTH(ARMS, 0.5, 0, -70, 1.2), *HOP2("w:pink"), *BOTH(ARMS, "w:everything", 60, 0, 1.2), FACE(0.02, "refl", "wow")],
       words=[("w:robot", "WHO'S THAT?", .2, .36, .7, "sun", (.5, .3), .8)]),
-    S("gmirror", (1230, 620, 1400), "I'm Gizmo, and this is my helper, Pal. And that, in the mirror, is Pal, too! Today, we learn how.", tag="hook: Gizmo and Pal",
-      cam2=(1230, 620, 1320), pcam=(1080, 610, 1900), pcam2=W((1080, 610, 1900), .97), props=[SHINE()], fx=[WAVE("w:Gizmo,"), *HOP2("w:Pal."), *ARMS("w:mirror,", "gizmo", 60, 0, 1.4, "Gizmo points at the mirror"), *IDEA("w:learn")],
-      words=[("w:Gizmo,", "GIZMO", .78, .3, .8, "pill", (.8, .36), .8), ("w:too!", "PAL, TOO!", .38, .24, .7, "sun", (.45, .3), .7)]),
+    S("gmirror", (1140, 630, 1760), "I'm Gizmo, and this is my helper, Pal. And that, in the mirror, is Pal, too! Today, we learn how.", tag="hook: Gizmo and Pal",
+      cam2=(1140, 630, 1690), pcam=(1080, 610, 1900), pcam2=W((1080, 610, 1900), .97), props=[SHINE()], fx=[WAVE("w:Gizmo,"), *HOP2("w:Pal."), *ARMS("w:mirror,", "gizmo", 60, 0, 1.4, "Gizmo points at the mirror"), *IDEA("w:learn")],
+      words=[("w:Gizmo,", "GIZMO", .77, .34, .7, "pill", (.8, .36), .8), ("w:too!", "PAL, TOO!", .44, .3, .6, "sun", (.45, .3), .7)]),
     *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],
     # ---------------------------------------------------------------- PART 1: what is a mirror?
     S("gmirror", GML, "Pal hops, and the robot in the mirror hops. Pal leans, and she leans along, at the very same time.", part=1, trans="iris", tag="Pal hops, she hops",
@@ -210,11 +210,14 @@ SHOTS = [
       words=[("w:back,", "BOUNCE!", .62, .3, .8, "sun", (.6, .4), .8)]),
     S("glab", PC("glab", 700), "My very own light! I want a mirror by my bed. This nice white paper could be one!", who="pal", part=1, trans="iris", tag="Pal: a mirror by my bed",
       cam2=PC("glab", 650), pcam=PP("glab"), pcam2=W(PP("glab"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), HOP("w:light!", "pal"), *IDEA("w:paper", "pal")],
-      words=[("w:bed.", "MY MIRROR!", .8, .26, .8, "sun", (.5, .32), .8)]),
+      words=[("w:bed.", "MY MIRROR!", .22, .36, .7, "sun", (.5, .32), .8)]),
     S("gbench", BENCHW, "Pal stands the paper up, and looks. The lamp shines on it. But there's no Pal. Just white paper.", part=1, tag="the paper: no Pal",
-      cam2=W(BENCHW, .95), pcam=(1000, 560, 1500), pcam2=W((1000, 560, 1500), .97), props=[PAPERP()], move={"pal": (760, 870)}, hide=["gizmo"],
+      cam2=W(BENCHW, .95), pcam=(1045, 580, 1620), pcam2=W((1045, 580, 1620), .97), props=[PAPERP()], move={"pal": (760, 870)}, hide=["gizmo"],
       fx=[*RISE("w:stands", "pp", "the paper stands up"), *POINT("w:looks.", "pal"), FACE("w:no", "pal", "sad")],
       words=[("w:no", "NO PAL?", .59, .42, .7, "sun", (.72, .38), .8)]),
+    S("gbench", PC("gbench", 700), "The lamp shines on me, and on the paper, too. So where did my picture go?", who="pal", part=1, tag="Pal: where did my picture go?",
+      cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "sad"), *POINT("w:lamp", "pal"), *ARMS("w:where", "pal", 45, -45, .9)],
+      words=[("w:go?", "WHERE?", .8, .26, .9, "sun", (.5, .32), .9)]),
     S("gbench", GC("gbench", 900), "Paper feels smooth. But if you get very, very close, it's full of tiny bumps!", part=1, tag="Gizmo: tiny bumps",
       cam2=GC("gbench", 840), pcam=GP("gbench"), pcam2=W(GP("gbench"), .95), hide=["pal"], fx=[*WIDEARMS("w:smooth."), *IDEA("w:tiny"), HOP("w:bumps!")],
       words=[("w:bumps!", "TINY BUMPS!", .8, .26, .7, "sun", (.5, .32), .7)]),
@@ -228,13 +231,16 @@ SHOTS = [
       pcam=PBOARD, props=[B_("bl", A.bd_layers, 850, .8, .62)], cam2=W(BOARD, .93), fx=[("to", "w:glass,", "#{p}bl-gl", {"x": -190, "duration": .8, "ease": "power2.out"}, "the glass"), ("to", "w:layer", "#{p}bl-mt", {"x": 150, "duration": .8, "ease": "power2.out"}, "the metal behind it"), PULSE("w:shiny", "#{p}bl-mt", 3, 1.04)],
       words=[("w:glass,", "GLASS", .3, .34, .8, "pill", (.3, .36), .8), ("w:metal:1", "METAL", .78, .34, .8, "sun", (.72, .36), .8)]),
     S("gkitchen", (900, 620, 1400), "Smooth, and shiny? The kitchen tray! Look, there I am! A bit blurry, but it's me!", who="pal", part=1, trans="iris", tag="Pal: the shiny tray",
-      cam2=(900, 620, 1330), pcam=(760, 600, 1500), pcam2=W((760, 600, 1500), .97), props=[prop("ty", A.tray, 1080, 748, .9, False, p=(930, 748, .72))],
+      cam2=(900, 620, 1330), pcam=(725, 610, 1720), pcam2=W((725, 610, 1720), .98), props=[prop("ty", A.tray, 1080, 748, .9, False, p=(930, 748, .72))],
       fx=[FACE(0.02, "pal", "happy"), *POINT("w:tray!", "pal"), ON("w:there", "#{p}ty-im", "a blurry Pal in the tray"), HOP("w:me!", "pal", 2)],
-      words=[("w:me!", "IT'S ME!", .32, .3, .7, "sun", (.45, .3), .8)]),
+      words=[("w:me!", "IT'S ME!", .26, .3, .65, "sun", (.45, .3), .8)]),
+    S("glab", PAIR("glab", 1300), "A flat, shiny piece of metal can be a mirror, too. And this one fits right by your bed!", part=1, trans="iris", tag="Gizmo: metal can be a mirror",
+      cam2=PAIR("glab", 1220), pcam=TWO("glab"), pcam2=W(TWO("glab"), .95), fx=[*IDEA("w:metal"), *POINT("w:this"), HOP("w:bed!", "pal", 2), FACE("w:bed!", "pal", "happy")],
+      words=[("w:mirror,", "A MIRROR, TOO!", .58, .2, .6, "sun", (.5, .32), .65)]),
     # ---------------------------------------------------------------- PART 2: backwards
     S("glab", PC("glab", 700), "Now I'll make a sign for the big mirror. It says hello! Then the mirror can say hello to me.", who="pal", part=2, trans="iris", tag="Pal: a hello sign",
       cam2=PC("glab", 660), pcam=PP("glab"), pcam2=W(PP("glab"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), *IDEA("w:sign", "pal"), HOP("w:hello!", "pal"), *POINTL("w:mirror", "pal")],
-      words=[("w:hello!", "HELLO!", .8, .26, .9, "sun", (.5, .32), .9)]),
+      words=[("w:hello!", "HELLO!", .22, .36, .9, "sun", (.5, .32), .9)]),
     S("gmirror", GM, "Up goes the sign, facing the mirror. But look at the letters in there. They're all backwards!", part=2, tag="the sign is backwards",
       cam2=W(GM, .95), pcam=PGM, pcam2=W(PGM, .96), props=[SHINE(), SG("sg", BK), SG("rs", WR, "refl")],
       fx=[HOLD("pal"), HOLD("refl"), *RISE("w:Up", "sg", "Pal's sign goes up"), *RISE("w:Up", "rs", ""), PULSE("w:letters", "#{p}rs", 3, 1.06), FACE("w:backwards!", "refl", "wow")],
@@ -257,10 +263,13 @@ SHOTS = [
       words=[("w:Front", "FRONT", .3, .28, .8, "pill", (.3, .36), .8), ("w:back!", "BACK", .72, .28, .8, "sun", (.7, .36), .8)]),
     S("gmirror", GC("gmirror", 900), "And to show the mirror your sign, you turned it around. That's why the letters came out backwards!", part=2, tag="Gizmo: you turned it",
       cam2=GC("gmirror", 840), pcam=GP("gmirror"), pcam2=W(GP("gmirror"), .95), hide=["pal", "refl"], fx=[*IDEA("w:turned"), *WIDEARMS("w:around."), HOP("w:backwards!")],
-      words=[("w:turned", "YOU TURNED IT!", .79, .3, .6, "sun", (.5, .32), .7)]),
+      words=[("w:turned", "YOU TURNED IT!", .82, .3, .5, "sun", (.5, .32), .7)]),
+    S("gmirror", RF, "Oh! I turned my own sign around! So it was me, all along!", who="pal", also=["refl"], part=2, tag="Pal: it was me",
+      cam2=W(RF, .93), pcam=PRF, pcam2=W(PRF, .95), props=[SHINE()], hide=["gizmo", "pal"], fx=[FACE(0.02, "refl", "wow"), *ARMS("w:turned", "refl", 45, -45, .9), FACE("w:me,", "refl", "happy"), ("to", "w:along!", "#{p}refl", {"y": "-=60", "duration": .2, "yoyo": True, "repeat": 1}, "Pal hops")],
+      words=[("w:me,", "IT WAS ME!", .22, .36, .7, "sun", (.5, .3), .8)]),
     S("gmirror", GM, "Pal tries a clear sheet. You can read it from both sides, so she doesn't turn it. And the mirror says hello, just right!", part=2, tag="the clear sheet",
       cam2=W(GM, .95), pcam=PGM, pcam2=W(PGM, .96), props=[SHINE(), SG("sg", A.clear), SG("rs", A.clear, "refl")],
-      fx=[HOLD("pal"), HOLD("refl"), *RISE("w:clear", "sg", "the clear sheet goes up"), *RISE("w:clear", "rs", ""), PULSE("w:hello,", "#{p}rs", 3, 1.08), FACE("w:right!", "refl", "happy"), WAVE("w:right!")],
+      fx=[HOLD("pal"), HOLD("refl"), *RISE("w:clear", "sg", "the clear sheet goes up"), *RISE("w:clear", "rs", ""), *WIDEARMS("w:both"), HOP("w:turn"), PULSE("w:hello,", "#{p}rs", 3, 1.08), FACE("w:right!", "refl", "happy"), WAVE("w:right!")],
       words=[("w:right!", "JUST RIGHT!", .2, .36, .7, "sun", (.5, .24), .8)]),
     S("gbench", PC("gbench", 700), "Then I know a trick for my paper sign! I'll write it the wrong way around!", who="pal", part=2, trans="iris", tag="Pal: I know a trick",
       cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), *IDEA("w:trick", "pal"), HOP("w:around!", "pal", 2)],
@@ -274,6 +283,9 @@ SHOTS = [
       cam2=W(GM, .95), pcam=PGM, pcam2=W(PGM, .96), props=[SHINE(), SG("sg", BK), SG("rs", RT, "refl")],
       fx=[HOLD("pal"), HOLD("refl"), *RISE("w:new", "sg", "the new sign goes up"), *RISE("w:new", "rs", ""), PULSE("w:hello,", "#{p}rs", 3, 1.08), *HOP2("w:Pal!", 2), FACE("w:hello,", "refl", "happy"), HOP("w:hello,")],
       words=[("w:hello,", "IT WORKS!", .2, .36, .7, "sun", (.5, .24), .8)]),
+    S("glab", PC("glab", 700), "I wrote it wrong, and the mirror made it right! What else can a mirror do?", who="pal", part=2, tag="Pal: what else?",
+      cam2=PC("glab", 660), pcam=PP("glab"), pcam2=W(PP("glab"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), HOP("w:right!", "pal", 2), *IDEA("w:else", "pal")],
+      words=[("w:else", "WHAT ELSE?", .22, .36, .7, "sun", (.5, .32), .8)]),
     # ---------------------------------------------------------------- PART 3: around the corner
     S("gyard", YW, "Outside, Pal rolls her red ball. It rolls, and rolls, right behind the big toy box.", part=3, trans="iris", tag="the ball rolls away",
       cam2=W(YW, .97), pcam=PYW, pcam2=W(PYW, .98), props=[prop("bl", A.ball, 760, 985, .9, False, p=(860, 985, .9)), BOX()], hide=["gizmo"], move={"pal": (560, 965)},
@@ -299,20 +311,20 @@ SHOTS = [
       cam2=W(MC, .92), pcam=PMC, pcam2=W(PMC, .95), props=[BOX(), MIR()], hide=["gizmo", "pal"],
       fx=[*RISE("w:sets", "mr", "the mirror stands by the corner"), ("to", "w:tilts", "#{p}mr-tm", {"rotation": -9, "svgOrigin": "0 -300", "duration": .7}, "the mirror tilts"), ("to", "w:more.", "#{p}mr-tm", {"rotation": 6, "svgOrigin": "0 -300", "duration": .7}, "it tilts more"),
           ON("w:There!", "#{p}mr-im", "the red ball shows in the mirror"), ON("w:There!", "#{p}mr-g0", ""), PULSE("w:ball!", "#{p}mr-g0", 3, 1.05)],
-      words=[("w:There!", "FOUND IT!", .3, .3, .8, "sun", (.5, .3), .8)]),
+      words=[("w:There!", "FOUND IT!", .26, .36, .62, "sun", (.5, .28), .8)]),
     S("paper_gz", BOARD, "From up above, it looks like this. Light leaves the ball, bounces off the mirror, and comes around the box to Pal.", part=3, tag="board: around the corner",
       pcam=PBOARD, props=[B_("bc", A.bd_corner, 800, .8, .64, 760)], cam2=W(BOARD, .95), fx=[ON("w:leaves", "#{p}bc-p1", "light from the ball"), ON("w:comes", "#{p}bc-p2", "around the box to Pal")],
-      words=[("w:mirror,", "BOUNCE!", .8, .24, .6, "sun", (.7, .34), .7)]),
+      words=[("w:mirror,", "BOUNCE!", .575, .505, .42, "sun", (.632, .556), .42)]),
     S("paper_gz", BOARD, "A periscope does that with two mirrors in a tube. So Pal can look right over a wall!", part=3, tag="board: a periscope",
       pcam=PBOARD, props=[B_("bq", A.bd_peri, 850, .82, .64, 790)], cam2=W(BOARD, .95), fx=[ON("w:does", "#{p}bq-p1", "light comes in at the top"), ON("w:mirrors", "#{p}bq-p2", "down the tube"), ON("w:Pal", "#{p}bq-p3", "out to Pal's eyes")],
       words=[("w:periscope", "PERISCOPE", .3, .3, .7, "pill", (.32, .36), .7)]),
     S("glake", (960, 640, 1450), "At the pond, the still water is smooth, too. Hello, upside down Pal! Then, plip! Ripples! She's all wobbly.", part=3, trans="iris", tag="the pond",
-      cam2=W((960, 640, 1450), .96), pcam=(960, 640, 1500), pcam2=W((960, 640, 1500), .97), props=[prop("rp", A.ripples, 960, 900, 1, False, p=(960, 900, 1))],
+      cam2=W((960, 640, 1450), .96), pcam=(960, 540, 1850), pcam2=W((960, 540, 1850), .98), props=[prop("rp", A.ripples, 960, 900, 1, False, p=(960, 900, 1))],
       fx=[*BOTH(ARMS, "w:Hello,", 0, -70, 1.0), *[ON("w:plip!" if k == 0 else "w:Ripples!", "#{p}rp-r%d" % k, "ripples") for k in range(3)], PULSE("w:Ripples!", "#{p}rp", 5, 1.12),
           ("to", "w:Ripples!", "#{p}refl", {"keyframes": [{"scaleX": q, "skewX": z, "svgOrigin": "0 0", "duration": .22} for q, z in ((1.1, 8), (.92, -8), (1.08, 7), (.94, -7), (1.06, 6), (.95, -6), (1, 0))]}, "the picture wobbles"), FACE("w:wobbly.", "pal", "wow")],
-      words=[("w:smooth,", "SMOOTH", .3, .3, .7, "pill", (.5, .22), .8), ("w:wobbly.", "WOBBLY!", .76, .3, .8, "sun", (.5, .3), .8)]),
-    S("gkitchen", (960, 520, 1300), "At home, try a shiny spoon. Look into the inside of it. You're upside down!", part=3, trans="iris", tag="at home: a spoon",
-      cam2=W((960, 520, 1300), .94), pcam=(960, 500, 1500), pcam2=W((960, 500, 1500), .96), props=[prop("sn", A.spoon, 960, 460, .95, False, p=(960, 520, .95))], hide=["pal"],
+      words=[("w:smooth,", "SMOOTH", .24, .38, .7, "pill", (.2, .46), .55), ("w:wobbly.", "WOBBLY!", .79, .36, .8, "sun", (.5, .3), .65)]),
+    S("gkitchen", (960, 520, 1300), "At home, try a shiny spoon. Look into the inside of it, where the soup goes. You're upside down!", part=3, trans="iris", tag="at home: a spoon",
+      cam2=W((960, 520, 1300), .94), pcam=(960, 500, 1500), pcam2=W((960, 500, 1500), .96), props=[prop("sn", A.spoon, 960, 460, .95, False, p=(960, 575, .95))], hide=["pal"],
       fx=[SET("#{p}sn-im", opacity=0), ON("w:inside", "#{p}sn-im", "Gizmo upside down in the spoon"), ("to", "w:You're", "#{p}sn", {"keyframes": [{"rotation": z, "svgOrigin": "0 0", "duration": .3} for z in (6, -6, 5, 0)]}, "the spoon wiggles")],
       words=[("w:upside", "UPSIDE DOWN!", .79, .4, .6, "sun", (.5, .3), .7)]),
     S("gmirror", GM, "That night, Pal waves to the pink robot. And her own light bounces back, and waves goodnight.", part=3, trans="iris", tag="Pal waves goodnight",
@@ -345,7 +357,7 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
                   fx=qfx + [("signs", f"w:{last}", options, correct, "wait:2.0")]))
     rc = (1000, 640, 1300)
     QUIZ.append(S("paper_gz", rc, b["rev"], beat="quiz", tag=f"quiz {n}: {b['right'].lower()}", props=PR(), cam2=W(rc, 1.04), pcam=PQ, pcam2=W(PQ, 1.04),
-                  fx=rfx, words=[(f"w:{b['rev'].split()[0]}", b["word"], .5, .2, .7, "sun", (.5, .3), .8)]))
+                  fx=rfx, words=[(f"w:{b['rev'].split()[0]}", b["word"], *((.562, .52, .42) if b["show"] == "corner" else (.5, .2, .7)), "sun", (.5, .3), .8)]))
 
 SHOTS += QUIZ + [
     S("gmeadow", PAIR("gmeadow", 1200), "Thanks for bouncing light with us, friends! Say hi to your mirror!", tag="goodbye", cam2=PAIR("gmeadow", 1140), pcam=TWO("gmeadow"), pcam2=W(TWO("gmeadow"), .96),
@@ -360,7 +372,7 @@ for _s in SHOTS:
 SHORTS = [
     {"id": "gc_ep27_short1", "title": "Why Can't You See Yourself in Paper? Gizmo Explains", "band": ("WHERE DID", "PAL GO?"), "thumb_text": "NO PAL!", "part": 1,
      "extra_first": [S("gbench", BENCHW, "Why can't I see myself in this paper? A mirror shows me!", who="pal", part=1, q=True, tag="hook: why not paper?", cam2=W(BENCHW, .95),
-                       pcam=(1000, 560, 1500), pcam2=W((1000, 560, 1500), .95), props=[PAPERP()], move={"pal": (760, 870)}, hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *POINT("w:paper?", "pal"), HOP("w:me!", "pal")],
+                       pcam=(1045, 580, 1620), pcam2=W((1045, 580, 1620), .95), props=[PAPERP()], move={"pal": (760, 870)}, hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *POINT("w:paper?", "pal"), HOP("w:me!", "pal")],
                        words=[("w:paper?", "?", .59, .42, 1.4, "sun", (.72, .4), 1.4)])]},
     {"id": "gc_ep27_short2", "title": "Why Are Words Backwards in a Mirror? Gizmo Explains", "band": ("WHY IS IT", "FLIPPED?"), "thumb_text": "HUH?", "part": 2,
      "extra_first": [S("gmirror", RFS, "Why does my sign look backwards in here?", who="pal", also=["refl"], part=2, q=True, tag="hook: why backwards?", cam2=W(RFS, .95),

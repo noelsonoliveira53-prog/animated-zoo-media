@@ -1,0 +1,221 @@
+{
+ "length": 380.4,
+ "shots": 56,
+ "visual_changes": 578,
+ "mean_gap": 0.66,
+ "longest_gap": 5.86,
+ "longest_gap_at": 209.6,
+ "over_6s": [],
+ "places": [
+  "sandflat",
+  "intro_gate",
+  "intro_logo",
+  "hotdunes",
+  "cactusspot",
+  "dusk",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue"
+ ],
+ "questions": 4,
+ "longest_without_question": 310.3,
+ "first_words_at": 0.42,
+ "shot_mean": 6.79,
+ "main_intro": {
+  "at": [
+   14.1,
+   364.7
+  ],
+  "seconds": 30.0
+ },
+ "beats": {
+  "hook": 2,
+  "song": 7,
+  "goal": 2,
+  "obstacle1": 3,
+  "obstacle2": 6,
+  "obstacle3": 3,
+  "low": 3,
+  "solution": 10,
+  "fact": 6,
+  "ending": 5,
+  "quiz": 7
+ },
+ "quiz": {
+  "questions": 3,
+  "at": [
+   310.3,
+   322.5,
+   335.6
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "874/874",
+ "sync": {
+  "pauses_checked": 85,
+  "onset_err_mean_ms": 26.8,
+  "onset_err_max_ms": 150.0,
+  "suspect_words": [],
+  "cuts": 55,
+  "cuts_on_the_half_beat": 55,
+  "songs_entering_on_a_beat": "7/7",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/159.0.8154.112, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (325ms)
+[initSession:screenshot] GSAP proxy flush complete (329ms)
+[Browser:WARN] GSAP target #s4c1,#s4c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s6_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s6_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s7_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s8_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s9_milo-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s9_milo-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s10_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s11_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s12_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s13_milo-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s14_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s15_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s15_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s15_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s15_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s16_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s17_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s19_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s19_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s19_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s19_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s19_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s19_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s20c1,#s20c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s20_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s20_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s20_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s20_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s21c1,#s21c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s21_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s21_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s21_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s21_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s22c1,#s22c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s22_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s22_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s23c1,#s23c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s23_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s23_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s23_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s23_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s23_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s23_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s24c1,#s24c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s24_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s24_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s24_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s24_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s25c1,#s25c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s25_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s26c1,#s26c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s27c1,#s27c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s27_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s27_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s28c1,#s28c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s29c1,#s29c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s30c1,#s30c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s31c1,#s31c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s31_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s31_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s32c1,#s32c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s33c1,#s33c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s33_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s33_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s33_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s33_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s34c1,#s34c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s34_milo-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s35c1,#s35c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s35_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s35_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s36c1,#s36c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s36_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s36_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s37c1,#s37c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s37_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s37_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s37_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s37_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s37_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s37_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s38c1,#s38c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s38_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s38_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s39c1,#s39c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s39_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s39_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s40c1,#s40c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s40_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s40_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s41c1,#s41c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s41_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s41_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s41_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s41_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s42c1,#s42c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s44c1,#s44c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s45_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s45_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s45_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s45_sandy-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s46c1,#s46c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s48c1,#s48c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s49c1,#s49c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s50c1,#s50c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s50_sandy-smile not found. https://gsap.com
+[Browser:WARN] GSAP target #s50_sandy-frown not found. https://gsap.com
+[Browser:WARN] GSAP target #s54c1,#s54c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s55c1,#s55c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (2147ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (2159ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2160ms)
+[initSession:screenshot] media + fonts + tailwind ready (2165ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (2248ms)
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/za_ep71/za_ep71.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/za_ep71/za_ep71.mp4 380.4 s
+EXIT 0

@@ -218,7 +218,7 @@ RHYME = "Wiggle like a wave, down under the sand you go! Smooth and shiny scales
 BANK = [
     {"q": "What is a sandfish, really? A fish, or a lizard?", "right": "LIZARD", "wrong": ["FISH"],
      "rev": ("A lizard! A little skink from the desert.", "A LIZARD!")},
-    {"q": "How does a sandfish swim through the sand? Does it wiggle like a wave, or hop like a frog?", "right": "WIGGLE", "wrong": ["HOP"],
+    {"q": "How does a sandfish swim? Does it wiggle, or hop?", "right": "WIGGLE", "wrong": ["HOP"],
      "rev": ("Wiggle, wiggle, like a wave, with its legs tucked in.", "WIGGLE!")},
     {"q": "What are a sandfish's scales like? Smooth and shiny, or soft and fluffy?", "right": "SHINY", "wrong": ["FLUFFY"],
      "rev": ("Smooth and shiny, and so slippery!", "SHINY!")},

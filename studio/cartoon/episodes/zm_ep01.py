@@ -133,8 +133,8 @@ SONG_SHOTS = [
     *chorus("zoo", ("Watch them go, one, two, three,", "What can you do? Come and show me!"), "SHOW ME!", "chorus 1"),
     # ---------------- verse 1: Tumble at the river, Mango in the treetop
     G("river", C("river", "tumble", "all", 1500, 120, -40), "Tumble's trunk goes in the pool,", tag="Tumble dips his trunk", who="tumble",
-      words=[("w:trunk", "TUMBLE!", .3, .2, 1.2, "sun")], fx=[TRUNK_DIP("w:goes"), *DANCE("tumble", amp=16), *FLAPW()]),
-    G("river", C("river", "tumble", "head", 1050, 90, 40), "Water up, a drink so cool!", tag="Tumble drinks", who="tumble",
+      words=[("w:trunk", "TUMBLE!", .3, .2, 1.2, "sun")], move={"milo": (1420, 560, .6)}, fx=[TRUNK_DIP("w:goes"), *DANCE("tumble", amp=16), *FLAPW()]),      # Milo lower here: his tuft left the picture (first render, Dec 22)
+    G("river", C("river", "tumble", "head", 1050, 90, 40), "Water up, a drink so cool!", tag="Tumble drinks", who="tumble", hide=["milo"],
       words=[("w:drink", "GLUG, GLUG!", .77, .26, .65, "note")], fx=[TRUNK_SET(0, 1.5), ("to", "w:up,", "#{p}tumble-trunk", {"scaleY": 1, "rotation": 58, "svgOrigin": TP, "duration": .5, "ease": "power2.inOut"}, "the trunk curls to his mouth"),
                                                                     ("nod", "w:drink", "tumble")]),
     G("canopy", (1020, 400, 1400), "Mango swings up in the tree,", tag="Mango in the treetop", who="mango",
@@ -202,9 +202,9 @@ SHOTS = [
       fx=[("hop", "w:Sing", "milo"), ("arm", "w:friends", "mango", "r", -120), TRUNK_UP("w:friends", -60)]),
     *intro_shots(),
     *SONG_SHOTS,
-    S("zoo_eve", C("zoo_eve", "milo", "body", 940), SUBSCRIBE_LINE, tag="goodbye: like and subscribe", hide=FRIENDS, cam2=C("zoo_eve", "milo", "body", 980),
-      fx=[("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo")], words=[("w:Thank", "THANK YOU!", .74, .2, .9, "sun")]),
-    *intro_shots(),
+    S("zoo_eve", C("zoo_eve", "milo", "body", 1080), SUBSCRIBE_LINE, tag="goodbye: like and subscribe", hide=FRIENDS, cam2=C("zoo_eve", "milo", "body", 890),
+      fx=[("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo"), ("hop", "w:See", "milo")], words=[("w:Thank", "THANK YOU!", .71, .25, .72, "sun"), ("w:See", "SEE YOU!", .27, .34, .66, "sun")]),
+    *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # entering on a cut: the iris opened on Milo's face (second render, Dec 22)
 ]
 SHORTS = []
 THUMBS = {

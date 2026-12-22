@@ -5,6 +5,30 @@ and uploaded on the channel daily, treat this as a new automation, an increase o
 Session: https://claude.ai/code/session_014CFVfVuQKcnZwKkabBsmrF. Nothing was uploaded; no browser was used. On the PC: three song jobs copied
 into `ZooBlender\jobs\`, a new `ZooBlender\zoo3d\worker.py` (below), log files read.
 
+## DEC 22: the song is sung, the video built and posted (session_014CFVfVuQKcnZwKkabBsmrF)
+Owner, Dec 22 11:46 AM: "create the new 2D carton singing video for animated zoo and post it this will be a seprated workflow to post 2D songs to
+the channel stating now".
+- **PC.** The render worker had not run since Dec 15, 10:54 PM (logs ended there). Started again at 11:54 AM from File Explorer
+  (START_RENDER_WORKER.bat). The new worker.py runs on Windows: it stopped the old engine, sang a take in about 1 minute, stopped the engine when no
+  song was waiting. Roblox Studio was open on the PC the whole time: the last step still ran on the graphics card.
+- **Takes.** a, b, c (Dec 11 jobs, 156 s) and d, e, f, g (140 s, seeds 1204/1307/1411/1523). song_timing.py: a, b, c one bad line each, d, e, g two;
+  **f none: 33 of 33 lines heard as written, nothing extra, heard_mean 0.962**. f is used.
+- **Cuts.** The engine played the same four bars twice in the break (84.3-101 s) and at the end: one repeat taken out of each with the new
+  song_cut.py (8.35 s and 8.32 s). Song 123.3 s, the last sound at about 122 s.
+- **Beat.** song_timing.py had said 115.69 bpm (a line through librosa's beats); the drums say 115.00 in every 9 s stretch. Now measured with one comb over
+  the drums (3 ms). 40 of 45 cuts are on the half beat; the other five sit where one line runs straight into the next.
+- **Episode.** 46 shots (dance break of two shots and an ending on the four last hits are new). Stills of every shot looked at with the real timing;
+  fixed: "GLUG, GLUG!" and "PADDLE!" on heads, "BIG WIDE FEET!" at the edge with Sandy's head at the top of the frame, Hazel cut in the new
+  dance shot. Looked at again: clean.
+
+- **Three renders.** 1st: Milo's tuft cut at the top in "Tumble dips his trunk", his feet at the top edge in "Tumble drinks", goodbye 8.2 s without a change. 2nd: those fixed; the iris
+  into the closing intro opened on Milo's face. 3rd: enters on a cut. Checked on the 3rd: 3840x2160, intro at both ends, review.py PASS, no Milo cut (topcut.py), longest stretch without
+  a change 6.5 s (measured on the 2nd), frames of every shot looked at on the 1st, of the changed shots on the 2nd and 3rd, seven on the encoded file.
+- **Sound, measured, not heard:** no clicks, no silences, -13.6 LUFS, true peak -1.3 dB, 115 bpm, G major. Nobody has heard how the song sounds; the owner's word after watching comes first.
+- **Upload:** Dec 22, 4:30 PM ET slot (plan entry has the id once it is up).
+
+(What follows is the note of Dec 11-12.)
+
 ## STATE (Dec 12, 7:30 AM ET): NOT FINISHED. The cartoon is built; the song is not sung.
 Plan entry `cartoon/zm_ep01.mp4`: "in_production", format `cartoon_song`. The series is not approved: when the file is finished it becomes
 "hold_review", and it is uploaded only after the owner has watched it and said yes (`studio/cartoon/SONG_SERIES_APPROVED`).

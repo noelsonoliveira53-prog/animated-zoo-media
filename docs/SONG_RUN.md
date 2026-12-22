@@ -34,7 +34,7 @@ Rules: CLAUDE.md (every line), docs/CARTOON_RUN.md (setup, stills, checks, viral
    `cartoon_song` entry (a build that ends after 4:00 PM moves its entry to the next free day), time "4:30 PM". Add the entry (format `cartoon_song`, "in_production", a note
    naming the session), commit, push.
 2. **Lyrics and facts.** Write the lyrics; read every fact at its source (WebSearch, then WebFetch the result's page); write
-   `studio/cartoon/songs/<id>.song.json`: {"style", "lyrics" with [Section] lines, "duration" (about 155), "bpm" 116, "key", "seed", "meta"}.
+   `studio/cartoon/songs/<id>.song.json`: {"style", "lyrics" with [Section] lines, "duration" 140, "bpm" 116, "key", "seed", "meta"}.
    Copy the style of songs/zm_ep01.song.json (the voice the owner heard) and change only the instruments that fit the theme.
 3. **Sing it on the PC.** Three takes, three seeds: write `<id>a/b/c.song.json` (same lyrics) to a new folder under /mnt/user-data/outputs and
    copy them to `C:\Users\Noels\Documents\ZooBlender\jobs\` (device_commit_files). The render worker there (START_RENDER_WORKER.bat; status.txt
@@ -54,6 +54,9 @@ Rules: CLAUDE.md (every line), docs/CARTOON_RUN.md (setup, stills, checks, viral
    Take the one with no "bad" line and the highest `heard_mean` (how many of the written words a listening model heard at their place);
    among equals the one whose `beat_fit_ms` is smallest. A take with a bad line is not used (a wrong word in a kids' song is a wrong fact);
    if all three are bad, sing three more seeds, and after that simplify the lines that fail and start again at step 3.
+   Ask for 140 s, not 156: the longer takes filled the time with repeats of the chorus (zm_ep01 a, b). A take is about a minute, so sing more seeds rather
+   than accept a bad line. A repeated instrumental phrase (over 8 s with nobody singing) comes out with `song_cut.py ... --cut A:B` (whole bars, then
+   run song_timing.py again on its files); `beat_fit_ms` should be under 20.
    Copy the chosen take to `studio/cartoon/songs/<id>.mp3` and its timing to `studio/cartoon/songs/<id>_timing.json`.
    `python3 studio/listen/listen.py studio/cartoon/songs/<id>.mp3` and LOOK at its picture (level, clicks, silences; it measures, it does not hear).
 5. **The episode.** `studio/cartoon/episodes/<id>.py` on the model of `zm_ep01.py`: EP "kind": "song", "song": {"audio", "timing"}; one
@@ -85,10 +88,18 @@ Rules: CLAUDE.md (every line), docs/CARTOON_RUN.md (setup, stills, checks, viral
 - A close view of half the row cuts the friends at its edge: hide the ones that are not whole in the view.
 - A pushed-in or drifting camera moves words near the edge out of the frame: keep a word's whole width between 8% and 92% of the view.
 - Feet at 78% of the height or higher, or the caption sits on them; a friend who stands in front of the row (Hazel) needs the view lower.
+- (Dec 22) A break with no singing gets its own "~" shots: friends dancing with "DANCE!", and the ending's last hits get a jump each ("b:N" counted from
+  the shot's first beat; read them from the timing file).
+- (Dec 22) A pill or word next to a head in a close view: put it on the empty side at k .65-.75, never over the head.
+- (Dec 22) After the render: `python3 topcut.py <mp4> out/<id>/<id>_timing.json` names the shots where Milo's tuft or feet are cut by the top edge (he hovers and hops: a still can
+  miss it); look at each one named, night shots read as hits by mistake. Goodbye shot: camera 1080 to 890 on Milo, "THANK YOU!" at (.71, .25, .72) and "SEE YOU!" on "See" at (.27, .34, .66);
+  with a still camera it stood 8.2 s without a change and failed pace_check. Words move outwards with a camera that goes in: look at the shot's LAST frame.
+  The closing intro enters on a cut, as in the lessons: `*[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())]` (with the iris a blue and yellow disc
+  opened on Milo's face for a tenth of a second). Look at the 20 frames around every "iris" too.
 - The PC could not sing while another program held the graphics card (Dec 11, 7:45-9 PM): 0.03 GB of 8 GB free at the last step (1.4-1.9 GB
   on Nov 16-20), the engine fell back to the processor for it and had not finished after more than an hour; takes b and c waited their 30
   minutes behind it and timed out, and the old worker would have queued them again for ever. `worker.py` (on the PC since Dec 11, 8:53 PM;
   it takes effect when the worker window is started again) now reads the engine's log, stops the engine when it falls back, writes
   WAITING_GPU and retries every 10 minutes, stops the engine after any timeout, and stops it when no song is waiting, so it no longer keeps
-  about 5 GB of the card between songs (it had been loaded since Nov 16). Tested with stand-in tools in the cloud, not on Windows: the
-  first night it runs, read worker.log.
+  about 5 GB of the card between songs (it had been loaded since Nov 16). On Windows since Dec 22 2026, 11:54 AM: seven takes at about
+  1 minute each, the engine stopped by itself when no song was waiting.

@@ -699,3 +699,10 @@ Every review and every views check adds one concrete thing to do better. Before 
 - zc_ep60 LEFT: Milo passes under the watermark corner as he flies in (about 0:45); the caption crosses Hazel's feet in wide night shots; on the Short sheets: the owl behind the title band (Short 3 "and makes no sound"), the owl cut at the right edge ("The owl glides round"), the iris disc over the title (Shorts 2 and 3).
 - co_ep02 (compilation): episodes built before Nov 27 (za_ep10, za_ep11, za_ep14) are NOT on main (archive branch only): pick compilation episodes with `git ls-tree HEAD cartoon/<ep>.mp4` first. Bridge words near the right edge are cut by the cam2 push-in: keep a bridge word's fx at .72 or less. FIXED in the build.
 - co_ep02 process: listen.py on a 43-minute file was killed for memory: use `ffmpeg -af ebur128,silencedetect` on the file and an 8 kHz RMS read 0.5 s each side of every join instead; review.py on it takes about 25 minutes (run it detached and poll).
+
+## 2026-12-22: Sing With Milo (2D), zm_ep01 finished (full note: docs/cartoon/runs/zm_ep01.md)
+- 2026-12-22: The PC's render worker had been stopped since Dec 15 and nobody was told: a song run reads worker.log's last time first and tells the owner when it is old (why: worker.log ended Dec 15 22:41, acestep.log 22:54)
+- 2026-12-22: song_timing.py's tempo drifted (115.69 for a 115.00 song): measured with one comb over the drums now, beat_fit_ms 3 (why: section by section check of take f). Fixed
+- 2026-12-22: Songs of 156 s are padded with repeats: ask for 140 s, cut a repeated phrase with song_cut.py (why: takes a and b sang the chorus again after the ending)
+- 2026-12-22: Stills with the REAL song moved every cut and showed five defects the stand-in timing had not: always look at every shot again after the song is in (why: stills of zm_ep01)
+- 2026-12-22: Finished file, first render: Milo's tuft left the picture when he hopped in "Tumble dips his trunk", his feet hung at the top edge in "Tumble drinks", the goodbye stood 8.2 s without a change. Fixed in the second render (studio/cartoon/topcut.py finds such frames) (why: frames of the finished video, pace_check)

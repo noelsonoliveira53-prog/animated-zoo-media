@@ -4747,11 +4747,11 @@
  {
   "channel": "gizmo",
   "topic": "What Makes the Wind Blow?",
-  "status": "to_upload",
+  "status": "scheduled",
   "watermark": "tl",
   "made_for_kids": true,
   "category": 27,
-  "note": "claimed by session_014CFVfXQfEtx811rDmHyb4T (Gizmo daily run, Dec 21 9:55 PM ET) ; finished and checked, to_upload (session_014CFVfXQfEtx811rDmHyb4T)",
+  "note": "claimed by session_014CFVfXQfEtx811rDmHyb4T (Gizmo daily run, Dec 21 9:55 PM ET) ; finished and checked, to_upload (session_014CFVfXQfEtx811rDmHyb4T) ; scheduled 1d-j5h0u42M by session_014CFVfXQfEtx811rDmHyb4T (Gizmo daily run, Dec 22) for Dec 23 2:10 PM",
   "file": "cartoon/gc_ep28.mp4",
   "date": "2026-12-23",
   "time": "2:10 PM",
@@ -4787,7 +4787,8 @@
    "#Weather",
    "#ScienceForKids",
    "#KidsLearning"
-  ]
+  ],
+  "video_id": "1d-j5h0u42M"
  },
  {
   "channel": "gizmo",

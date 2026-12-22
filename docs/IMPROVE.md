@@ -679,3 +679,16 @@ Every review and every views check adds one concrete thing to do better. Before 
 - AV1 encode beside a 4K render was killed for lack of memory: run the encode after the renders. (process)
 - LEFT (engine): iris wipe disc in the last frame before an iris cut; level dip at the closing-intro join.
 
+
+## 2026-12-22 (daily run): run notes za_ep70, za_ep71 and zc_ep59 folded (full lists in docs/cartoon/runs/<id>.md)
+- za_ep70: a runner on the water drawn at the near bank's height runs over the grass: its water line goes above the bank's top edge. FIXED.
+- za_ep70: a helper tween "x += 0" cancels the real x tweens on the same actor: leave it out when there is no move. FIXED.
+- za_ep70: an animal half under water needs its own clip at the water line (`art_za_ep70.peeker`), not a strip of water in front. FIXED.
+- za_ep70 / zc_ep59: picture boards: a camera centred at y 596-605 keeps the board's lower edge clear of the captions (the old open defect). FIXED, usable by every board shot.
+- zc_ep59: a stroke that starts at the side of an ellipse leaves a step at full size: draw a rim as one filled shape. FIXED.
+- za_ep71: a long quiz question (about 9.5 s with its pause) failed pace_check twice: keep a question's spoken part under about 4 s or give the shot a cut. FIXED (three extra renders).
+- za_ep71: a prop drawn rotated inside a clip needs its own pivot at its middle; close-ups of Sandy LYING need their own camera; a tree trunk at an actor's x covers her face (props draw in front). FIXED.
+- process: frames of an AV1 file decode slowly (about 7 min for 120): run that check in tmux; Bash sleeps sent in one message run at the same time.
+- LEFT OPEN: the basilisk's tail crosses Mango for 0.2 s and its tip is cut at the right edge (za_ep70 2:58); PANCAKES touches the thinking dots (za_ep70 5:16); DOWN! touches Selma's tail (zc_ep59 Short 1, 1:28); the numbers 1 and 3 near the 9:16 edges (zc_ep59 Short 2); "sandy_k" has no smile/frown/lid; the quiz "?" sits low at the left (za_ep71); the iris transition's disc (seen again on the contact sheets of zc_ep59 Shorts 2 and 3 today); the level dip at each intro join.
+- 2026-12-22: Keep the iris transition's disc out of the picture: on today's contact sheets of zc_ep59 Short 2 and Short 3 the blue-and-yellow disc sits on the seal's forehead and beside the pup; it is the oldest open engine defect and shows on every Short sheet. (why: contact sheets looked at in the Dec 22 daily run (review_zc_ep59_short2.png, short3.png))
+- 2026-12-22: Pair an unfamiliar animal with a familiar one in the title or first frame: the Dec 20 lessons read 145 views (Why Do Sloths Move So Slowly?) against 18 (How Does a Fennec Fox Stay Cool?) on the same day, and Dec 19's whale (228) and pig (195) led that day. (why: Studio content list, public videos, views read Dec 22 2026 about 8:45 AM ET (lifetime views, 2-3 days old))

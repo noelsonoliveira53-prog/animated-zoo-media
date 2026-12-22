@@ -19,4 +19,5 @@ APPROVED (Noelson, Dec 21 2026 about 8:05 PM ET, after watching co_ep01: "wqtche
 ## Upload (only after his yes)
 The file is over GitHub's 100 MB, so it is not committed: rebuild it with steps 2 and 3 (same input, same cuts). For the upload split it (`split -b 90M`), push the pieces to
 a branch of their own that is never merged into main, fetch the pieces in the Studio page at that commit and join them into one File (`new File([b1, b2, ...])`) before
-arming it; compare the joined size with the local file. NOT TRIED YET.
+arming it; compare the joined size with the local file. WORKED Dec 21 2026 for co_ep01: 7 pieces of 90 MB on the branch upload/co_ep01 (pushed with git plumbing, no checkout: hash-object, mktree, commit-tree, push <commit>:refs/heads/upload/<id>, 81 s), joined size 615,775,138 bytes = the local file; Studio took it (about 40 s to fetch and arm) and scheduled it. The page's armFile reads window.PIECES = {'cartoon/<id>.mp4': {sha, n}}.
+Playlists: a compilation goes into Every Episode only (studio/playlists.json).

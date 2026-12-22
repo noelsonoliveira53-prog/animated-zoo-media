@@ -833,3 +833,7 @@
 | 2026-12-22 | cartoon/zc_ep60.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2026-12-22 | cartoon/za_ep72.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2026-12-22 | cartoon/zm_ep01.mp4 | cartoon_song | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-22 | cartoon/zc_ep61.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-22 | cartoon/zc_ep61_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-22 | cartoon/zc_ep61_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-22 | cartoon/zc_ep61_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

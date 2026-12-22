@@ -395,12 +395,12 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep61": {"place": "rh_sav", "cam": (760, 520, 1100), "actors": [], "props": [(A.ost_thumb, 640, 960, .78)],
-                "words": [("FLAP, FLAP!", 1440, 300, 150, "sun", -5)]},
+    "zc_ep61": {"place": "rh_sav", "cam": (760, 520, 1100), "actors": [], "props": [(A.ost_thumb, 640, 1010, .72)],
+                "words": [("FLAP, FLAP!", 1500, 430, 150, "sun", -5)]},
     "zc_ep61_short1": {"place": "rh_hole", "cam": (960, 560, 1000), "actors": [("ostrich_mom", 960, 930, .62, True, "")],
                        "words": [("TOO HEAVY!", 540, 1640, 140, "sun")]},
-    "zc_ep61_short2": {"place": "rh_sav", "cam": (960, 560, 1000), "actors": [], "props": [(A57.runboard, 960, 900, .7)],
+    "zc_ep61_short2": {"place": "rh_sav", "cam": (960, 560, 1000), "actors": [], "props": [(A57.runboard, 900, 1000, .6)],
                        "words": [("ZOOM!", 540, 1640, 180, "sun")]},
-    "zc_ep61_short3": {"place": "rh_bush", "cam": (960, 560, 1000), "actors": [], "props": [(A.steerboard, 960, 560, .75)],
+    "zc_ep61_short3": {"place": "rh_bush", "cam": (960, 600, 1000), "actors": [("ostrich_mom", 990, 930, .6, False, 'gsap.set("#P-wing",{rotation:-32,svgOrigin:"-150 -600"});gsap.set("#P",{rotation:-6,svgOrigin:"0 0"});')], "props": [(A28.bush, 760, 940, .8)],
                        "words": [("SWOOSH!", 540, 1640, 170, "sun")]},
 }

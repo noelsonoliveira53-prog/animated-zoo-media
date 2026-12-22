@@ -25,7 +25,7 @@ the channel stating now".
   into the closing intro opened on Milo's face. 3rd: enters on a cut. Checked on the 3rd: 3840x2160, intro at both ends, review.py PASS, no Milo cut (topcut.py), longest stretch without
   a change 6.5 s (measured on the 2nd), frames of every shot looked at on the 1st, of the changed shots on the 2nd and 3rd, seven on the encoded file.
 - **Sound, measured, not heard:** no clicks, no silences, -13.6 LUFS, true peak -1.3 dB, 115 bpm, G major. Nobody has heard how the song sounds; the owner's word after watching comes first.
-- **Upload:** Dec 22, 4:30 PM ET slot (plan entry has the id once it is up).
+- **Upload:** kxzclZcx4Cg, scheduled for Dec 22, 4:30 PM ET, made for kids, custom thumbnail, playlists Every Episode and Sing With Milo (read back after a reload).
 
 (What follows is the note of Dec 11-12.)
 

@@ -1,8 +1,8 @@
 {
- "length": 382.9,
- "shots": 55,
- "visual_changes": 555,
- "mean_gap": 0.69,
+ "length": 383.5,
+ "shots": 56,
+ "visual_changes": 578,
+ "mean_gap": 0.66,
  "longest_gap": 5.86,
  "longest_gap_at": 209.6,
  "over_6s": [],
@@ -19,13 +19,13 @@
   "paper_blue"
  ],
  "questions": 4,
- "longest_without_question": 309.7,
+ "longest_without_question": 310.3,
  "first_words_at": 0.42,
- "shot_mean": 6.96,
+ "shot_mean": 6.85,
  "main_intro": {
   "at": [
    14.1,
-   366.9
+   367.5
   ],
   "seconds": 30.4
  },
@@ -37,7 +37,7 @@
   "obstacle2": 6,
   "obstacle3": 3,
   "low": 3,
-  "solution": 9,
+  "solution": 10,
   "fact": 6,
   "ending": 5,
   "quiz": 7
@@ -45,21 +45,21 @@
  "quiz": {
   "questions": 3,
   "at": [
-   309.7,
-   321.9,
-   335.0
+   310.3,
+   322.5,
+   335.6
   ]
  },
  "lines_from_earlier_episodes": [],
  "fails": [],
- "words_placed": "882/882",
+ "words_placed": "883/883",
  "sync": {
   "pauses_checked": 85,
-  "onset_err_mean_ms": 26.5,
+  "onset_err_mean_ms": 26.8,
   "onset_err_max_ms": 150.0,
   "suspect_words": [],
-  "cuts": 54,
-  "cuts_on_the_half_beat": 54,
+  "cuts": 55,
+  "cuts_on_the_half_beat": 55,
   "songs_entering_on_a_beat": "7/7",
   "process": "3D (beat)"
  }

@@ -671,3 +671,11 @@ Every review and every views check adds one concrete thing to do better. Before 
 - LEFT OPEN: sheet.py sorts frames by name, so more than 100 stills come out of time order; the iris transition's blue-and-yellow disc; the moth's wing tip at the frame top (za_ep69 3:47); the BANANAS sign on the thinking dots (za_ep69 5:38); captions over a board's lower edge; Ollie's arm drawn over the door stone in his "See you" shot (zc_ep57, seen on the contact sheet); Tula's tail at the left 9:16 edge (zc_ep57 Short 1).
 - 2026-12-21: Hook on the animal itself, not on the place where it hides: the first frame shows the odd thing (tusk, spout, wings) big and uncovered, and the 'who is it?' is asked over it. A fence, a tree hole or a far view as the first picture loses viewers before the first sentence ends (why: views, retention curves read Dec 21: 'Who Is Rolling in the Mud on the Farm?' (pig hidden behind a plank fence) kept 46% of viewers at 7 s and 17% at 30 s; 'Who Has a Long Swirly Tooth in the Sea?' (the tusk out of the water in frame one) kept 72% and 40%)
 - 2026-12-21: In a bridge or wide shot with Milo on the reef rock or flying at y 215-250, a push-in to a camera width under 1780 cuts his crest at the frame top: end the push-in at 1780 wide or centre it at y 505 (why: stills of co_ep01 (compilation bridges) round 1, Dec 21: crest cut in 3 of 8 shots; fixed in round 2)
+
+## 2026-12-22 (Gizmo daily run): gc_ep28 "What Makes the Wind Blow?" (full list in docs/gizmo/runs/gc_ep28.md)
+- Stills: words on Gizmo's head, the fan over Pal's face in a close-up, props cut by the frame (lab kite, leaves, windsock in 9:16), two 9:16 words stacked. FIXED (stills).
+- 9:16 wide views of two robots plus a prop at the side: the end camera (pcam2, .96) cut Gizmo at the left; recentre the wide pcam on the whole group. FIXED.
+- Short title band line 2 over 10 letters is refused by toon.py: write the band before the stills. FIXED.
+- AV1 encode beside a 4K render was killed for lack of memory: run the encode after the renders. (process)
+- LEFT (engine): iris wipe disc in the last frame before an iris cut; level dip at the closing-intro join.
+

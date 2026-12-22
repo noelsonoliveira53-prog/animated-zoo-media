@@ -1,0 +1,7168 @@
+{
+ "id": "gc_ep28",
+ "total": 340.2116666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625,
+  181.25,
+  181.875,
+  182.5,
+  183.125,
+  183.75,
+  184.375,
+  185.0,
+  185.625,
+  186.25,
+  186.875,
+  187.5,
+  188.125,
+  188.75,
+  189.375,
+  190.0,
+  190.625,
+  191.25,
+  191.875,
+  192.5,
+  193.125,
+  193.75,
+  194.375,
+  195.0,
+  195.625,
+  196.25,
+  196.875,
+  197.5,
+  198.125,
+  198.75,
+  199.375,
+  200.0,
+  200.625,
+  201.25,
+  201.875,
+  202.5,
+  203.125,
+  203.75,
+  204.375,
+  205.0,
+  205.625,
+  206.25,
+  206.875,
+  207.5,
+  208.125,
+  208.75,
+  209.375,
+  210.0,
+  210.625,
+  211.25,
+  211.875,
+  212.5,
+  213.125,
+  213.75,
+  214.375,
+  215.0,
+  215.625,
+  216.25,
+  216.875,
+  217.5,
+  218.125,
+  218.75,
+  219.375,
+  220.0,
+  220.625,
+  221.25,
+  221.875,
+  222.5,
+  223.125,
+  223.75,
+  224.375,
+  225.0,
+  225.625,
+  226.25,
+  226.875,
+  227.5,
+  228.125,
+  228.75,
+  229.375,
+  230.0,
+  230.625,
+  231.25,
+  231.875,
+  232.5,
+  233.125,
+  233.75,
+  234.375,
+  235.0,
+  235.625,
+  236.25,
+  236.875,
+  237.5,
+  238.125,
+  238.75,
+  239.375,
+  240.0,
+  240.625,
+  241.25,
+  241.875,
+  242.5,
+  243.125,
+  243.75,
+  244.375,
+  245.0,
+  245.625,
+  246.25,
+  246.875,
+  247.5,
+  248.125,
+  248.75,
+  249.375,
+  250.0,
+  250.625,
+  251.25,
+  251.875,
+  252.5,
+  253.125,
+  253.75,
+  254.375,
+  255.0,
+  255.625,
+  256.25,
+  256.875,
+  257.5,
+  258.125,
+  258.75,
+  259.375,
+  260.0,
+  260.625,
+  261.25,
+  261.875,
+  262.5,
+  263.125,
+  263.75,
+  264.375,
+  265.0,
+  265.625,
+  266.25,
+  266.875,
+  267.5,
+  268.125,
+  268.75,
+  269.375,
+  270.0,
+  270.625,
+  271.25,
+  271.875,
+  272.5,
+  273.125,
+  273.75,
+  274.375,
+  275.0,
+  275.625,
+  276.25,
+  276.875,
+  277.5,
+  278.125,
+  278.75,
+  279.375,
+  280.0,
+  280.625,
+  281.25,
+  281.875,
+  282.5,
+  283.125,
+  283.75,
+  284.375,
+  285.0,
+  285.625,
+  286.25,
+  286.875,
+  287.5,
+  288.125,
+  288.75,
+  289.375,
+  290.0,
+  290.625,
+  291.25,
+  291.875,
+  292.5,
+  293.125,
+  293.75,
+  294.375,
+  295.0,
+  295.625,
+  296.25,
+  296.875,
+  297.5,
+  298.125,
+  298.75,
+  299.375,
+  300.0,
+  300.625,
+  301.25,
+  301.875,
+  302.5,
+  303.125,
+  303.75,
+  304.375,
+  305.0,
+  305.625,
+  306.25,
+  306.875,
+  307.5,
+  308.125,
+  308.75,
+  309.375,
+  310.0,
+  310.625,
+  311.25,
+  311.875,
+  312.5,
+  313.125,
+  313.75,
+  314.375,
+  315.0,
+  315.625,
+  316.25,
+  316.875,
+  317.5,
+  318.125,
+  318.75,
+  319.375,
+  320.0,
+  320.625,
+  321.25,
+  321.875,
+  322.5,
+  323.125,
+  323.75,
+  324.375,
+  325.0,
+  325.625,
+  326.25,
+  326.875,
+  327.5,
+  328.125,
+  328.75,
+  329.375,
+  330.0,
+  330.625,
+  331.25,
+  331.875,
+  332.5,
+  333.125,
+  333.75,
+  334.375,
+  335.0,
+  335.625,
+  336.25,
+  336.875,
+  337.5,
+  338.125,
+  338.75,
+  339.375,
+  340.0
+ ],
+ "plan": {
+  "length": 340.2,
+  "shots": 55,
+  "visual_changes": 322,
+  "mean_gap": 1.06,
+  "longest_gap": 4.93,
+  "longest_gap_at": 225.3,
+  "over_6s": [],
+  "places": [
+   "gmeadow",
+   "gz_intro",
+   "gz_logo",
+   "glab",
+   "gyard",
+   "gbench",
+   "gbeach"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 3,
+  "longest_without_question": 290.0,
+  "first_words_at": 0.42,
+  "shot_mean": 6.19,
+  "main_intro": {
+   "at": [
+    14.1,
+    324.4
+   ],
+   "seconds": 30.2
+  },
+  "quiz": {
+   "questions": 2,
+   "at": [
+    290.0,
+    305.0
+   ]
+  },
+  "lines_from_earlier_episodes": [],
+  "fails": [],
+  "words_placed": "815/815",
+  "sync": {
+   "pauses_checked": 62,
+   "onset_err_mean_ms": 30.8,
+   "onset_err_max_ms": 110.0,
+   "suspect_words": [],
+   "cuts": 54,
+   "cuts_on_the_half_beat": 54,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the flower meadow hook: what makes the wind blow?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   4.03,
+   "action",
+   "pal points"
+  ],
+  [
+   5.27,
+   "action",
+   "the windsock hangs still"
+  ],
+  [
+   5.27,
+   "word",
+   "NO WIND?"
+  ],
+  [
+   6.25,
+   "new shot",
+   "the flower meadow hook: Gizmo and Pal"
+  ],
+  [
+   6.68,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   6.68,
+   "word",
+   "GIZMO"
+  ],
+  [
+   8.75,
+   "action",
+   "pal hops"
+  ],
+  [
+   11.06,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   11.06,
+   "word",
+   "WHERE IS IT?"
+  ],
+  [
+   14.06,
+   "action",
+   "the gears turn"
+  ],
+  [
+   14.06,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   14.11,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   14.88,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   15.19,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   15.5,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   16.25,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   16.25,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   16.25,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   17.19,
+   "action",
+   "the gears turn"
+  ],
+  [
+   17.19,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   17.38,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   19.06,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   19.69,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   20.0,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   20.31,
+   "action",
+   "out of the flash"
+  ],
+  [
+   20.31,
+   "action",
+   "the rays turn"
+  ],
+  [
+   20.31,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   20.76,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.07,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.38,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.69,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   22.01,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   22.2,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   22.81,
+   "action",
+   "confetti"
+  ],
+  [
+   22.81,
+   "action",
+   "the line draws on"
+  ],
+  [
+   23.12,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   23.32,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   23.44,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   24.12,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   24.25,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   25.0,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   25.62,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   25.76,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   26.26,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   27.17,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   27.17,
+   "action",
+   "confetti"
+  ],
+  [
+   27.17,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   27.47,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   28.44,
+   "new place",
+   "Gizmo's lab the kite lies still"
+  ],
+  [
+   28.46,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   30.23,
+   "action",
+   "pal points"
+  ],
+  [
+   34.87,
+   "action",
+   "pal leans"
+  ],
+  [
+   34.87,
+   "word",
+   "STILL"
+  ],
+  [
+   36.53,
+   "action",
+   "pal hops"
+  ],
+  [
+   37.81,
+   "new place",
+   "the sunny yard the leaves tumble"
+  ],
+  [
+   40.12,
+   "action",
+   "the leaves jump and tumble"
+  ],
+  [
+   43.35,
+   "action",
+   "pal hops"
+  ],
+  [
+   43.35,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   43.35,
+   "word",
+   "WHO DID THAT?"
+  ],
+  [
+   44.69,
+   "new shot",
+   "the sunny yard Pal: who is pushing?"
+  ],
+  [
+   44.71,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   44.97,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   46.95,
+   "action",
+   "pal leans"
+  ],
+  [
+   47.61,
+   "word",
+   "WHO?"
+  ],
+  [
+   48.44,
+   "new shot",
+   "the sunny yard Gizmo: wind is air on the move"
+  ],
+  [
+   50.49,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   52.26,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   52.92,
+   "action",
+   "gizmo points"
+  ],
+  [
+   52.92,
+   "word",
+   "MOVING AIR!"
+  ],
+  [
+   53.75,
+   "new shot",
+   "the sunny yard Pal: air is nothing"
+  ],
+  [
+   53.77,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   54.97,
+   "action",
+   "pal hops"
+  ],
+  [
+   57.24,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   57.24,
+   "word",
+   "GRAB IT?"
+  ],
+  [
+   58.12,
+   "new place",
+   "the picture board (blueprint) board: tiny bits of air"
+  ],
+  [
+   61.97,
+   "action",
+   "it pulses"
+  ],
+  [
+   61.97,
+   "word",
+   "TINY BITS"
+  ],
+  [
+   63.79,
+   "action",
+   "it pulses"
+  ],
+  [
+   65.31,
+   "new shot",
+   "the picture board (blueprint) board: they move: wind"
+  ],
+  [
+   66.44,
+   "action",
+   "the bits of air move along"
+  ],
+  [
+   69.99,
+   "action",
+   "an arrow: wind"
+  ],
+  [
+   69.99,
+   "word",
+   "WIND!"
+  ],
+  [
+   70.94,
+   "new place",
+   "the sunny yard Gizmo: see what it does"
+  ],
+  [
+   73.9,
+   "action",
+   "gizmo points"
+  ],
+  [
+   75.34,
+   "action",
+   "the leaves jump and tumble"
+  ],
+  [
+   76.11,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   76.11,
+   "word",
+   "LOOK!"
+  ],
+  [
+   78.12,
+   "new shot",
+   "the sunny yard Pal: my own wind"
+  ],
+  [
+   78.14,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   79.78,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   80.41,
+   "action",
+   "pal hops"
+  ],
+  [
+   80.41,
+   "word",
+   "MY OWN WIND!"
+  ],
+  [
+   81.25,
+   "new place",
+   "Gizmo's work bench the fan spins the pinwheel"
+  ],
+  [
+   81.27,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   82.51,
+   "action",
+   "Pal waves the fan"
+  ],
+  [
+   85.02,
+   "action",
+   "it spins"
+  ],
+  [
+   85.02,
+   "word",
+   "SWISH!"
+  ],
+  [
+   89.38,
+   "new shot",
+   "Gizmo's work bench Gizmo: a tiny wind"
+  ],
+  [
+   89.66,
+   "action",
+   "gizmo points"
+  ],
+  [
+   91.48,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   94.25,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   94.25,
+   "word",
+   "A TINY WIND!"
+  ],
+  [
+   95.62,
+   "new shot",
+   "Gizmo's work bench the kite stays down"
+  ],
+  [
+   96.25,
+   "action",
+   "Pal waves the fan"
+  ],
+  [
+   100.55,
+   "action",
+   "the kite's tail wiggles"
+  ],
+  [
+   102.56,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   102.56,
+   "word",
+   "TOO SMALL!"
+  ],
+  [
+   104.69,
+   "new shot",
+   "Gizmo's work bench Pal: who makes the big wind?"
+  ],
+  [
+   104.71,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   108.34,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   108.34,
+   "word",
+   "BIG WIND?"
+  ],
+  [
+   108.88,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   110.0,
+   "new shot",
+   "Gizmo's work bench Gizmo: to the beach"
+  ],
+  [
+   111.81,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   111.81,
+   "word",
+   "BIG AND BRIGHT"
+  ],
+  [
+   112.89,
+   "action",
+   "gizmo points"
+  ],
+  [
+   115.1,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   115.94,
+   "new place",
+   "the sunny beach with the big flat rock the beach and the breeze"
+  ],
+  [
+   117.53,
+   "action",
+   "the kite's tail dances"
+  ],
+  [
+   120.68,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   121.21,
+   "action",
+   "the kite bobs in the breeze"
+  ],
+  [
+   121.21,
+   "word",
+   "A BREEZE!"
+  ],
+  [
+   124.06,
+   "new shot",
+   "the sunny beach with the big flat rock Pal: warm sand, cool breeze"
+  ],
+  [
+   124.08,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   125.27,
+   "action",
+   "pal hops"
+  ],
+  [
+   125.27,
+   "word",
+   "WARM"
+  ],
+  [
+   126.98,
+   "action",
+   "pal leans"
+  ],
+  [
+   126.98,
+   "word",
+   "COOL"
+  ],
+  [
+   127.78,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   129.38,
+   "new shot",
+   "the sunny beach with the big flat rock Gizmo: the sun gets it going"
+  ],
+  [
+   129.76,
+   "action",
+   "gizmo points"
+  ],
+  [
+   131.16,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   131.16,
+   "word",
+   "THE SUN!"
+  ],
+  [
+   135.14,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   135.94,
+   "new place",
+   "the picture board (blueprint) board: the sun warms the ground"
+  ],
+  [
+   138.54,
+   "action",
+   "the ground gets warm"
+  ],
+  [
+   138.54,
+   "word",
+   "WARM GROUND"
+  ],
+  [
+   141.96,
+   "action",
+   "it pulses"
+  ],
+  [
+   143.44,
+   "new shot",
+   "the picture board (blueprint) board: warm air rises"
+  ],
+  [
+   144.62,
+   "word",
+   "LIGHTER"
+  ],
+  [
+   146.89,
+   "action",
+   "warm air rises"
+  ],
+  [
+   147.67,
+   "action",
+   "it pulses"
+  ],
+  [
+   147.67,
+   "word",
+   "UP IT GOES!"
+  ],
+  [
+   148.75,
+   "new shot",
+   "the picture board (blueprint) board: cool air rushes in"
+  ],
+  [
+   149.88,
+   "action",
+   "cool air rushes in"
+  ],
+  [
+   153.8,
+   "action",
+   "it pulses"
+  ],
+  [
+   153.8,
+   "action",
+   "it pulses"
+  ],
+  [
+   153.8,
+   "word",
+   "THAT'S WIND!"
+  ],
+  [
+   154.69,
+   "new place",
+   "the sunny beach with the big flat rock Pal: whoosh"
+  ],
+  [
+   154.71,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   155.21,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   160.13,
+   "action",
+   "pal hops"
+  ],
+  [
+   160.13,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   160.13,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   160.94,
+   "new place",
+   "the picture board (blueprint) board: the land warms faster"
+  ],
+  [
+   162.49,
+   "action",
+   "it pulses"
+  ],
+  [
+   163.62,
+   "word",
+   "FASTER"
+  ],
+  [
+   167.53,
+   "action",
+   "warm air rises over the sand"
+  ],
+  [
+   168.75,
+   "new shot",
+   "the picture board (blueprint) board: a sea breeze"
+  ],
+  [
+   170.4,
+   "action",
+   "cool sea air flows in"
+  ],
+  [
+   173.95,
+   "action",
+   "it pulses"
+  ],
+  [
+   173.95,
+   "word",
+   "SEA BREEZE!"
+  ],
+  [
+   175.0,
+   "new place",
+   "the sunny beach with the big flat rock Pal: up, kite"
+  ],
+  [
+   175.02,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   175.37,
+   "action",
+   "pal points"
+  ],
+  [
+   178.27,
+   "word",
+   "FROM THE SEA!"
+  ],
+  [
+   181.24,
+   "action",
+   "pal hops"
+  ],
+  [
+   182.5,
+   "new shot",
+   "the sunny beach with the big flat rock the kite bumps down"
+  ],
+  [
+   183.15,
+   "action",
+   "the kite's tail dances"
+  ],
+  [
+   186.3,
+   "action",
+   "the kite wobbles"
+  ],
+  [
+   188.06,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   188.06,
+   "action",
+   "the kite comes down"
+  ],
+  [
+   188.06,
+   "word",
+   "BUMP!"
+  ],
+  [
+   190.31,
+   "new shot",
+   "the sunny beach with the big flat rock Pal: how strong?"
+  ],
+  [
+   190.33,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   192.01,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   193.66,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   193.86,
+   "word",
+   "HOW STRONG?"
+  ],
+  [
+   195.94,
+   "new shot",
+   "the sunny beach with the big flat rock Gizmo: up on the hill"
+  ],
+  [
+   196.59,
+   "action",
+   "gizmo points"
+  ],
+  [
+   196.59,
+   "word",
+   "THE HILL!"
+  ],
+  [
+   199.81,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   201.35,
+   "action",
+   "pal hops"
+  ],
+  [
+   202.81,
+   "new place",
+   "the flower meadow the windsock droops"
+  ],
+  [
+   205.25,
+   "action",
+   "the windsock hangs and sways a little"
+  ],
+  [
+   207.61,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   207.61,
+   "word",
+   "DROOPY"
+  ],
+  [
+   212.5,
+   "new shot",
+   "the flower meadow Pal: a hat for a giant?"
+  ],
+  [
+   212.52,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   213.64,
+   "action",
+   "pal points"
+  ],
+  [
+   215.58,
+   "action",
+   "pal hops"
+  ],
+  [
+   215.58,
+   "word",
+   "A HAT?"
+  ],
+  [
+   216.56,
+   "new shot",
+   "the flower meadow Gizmo: a windsock"
+  ],
+  [
+   216.98,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   216.98,
+   "word",
+   "WINDSOCK"
+  ],
+  [
+   218.56,
+   "action",
+   "Gizmo shows it hanging"
+  ],
+  [
+   221.49,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   223.75,
+   "new place",
+   "the picture board (blueprint) board: a light breeze"
+  ],
+  [
+   223.98,
+   "action",
+   "a light breeze"
+  ],
+  [
+   225.29,
+   "word",
+   "BREEZE"
+  ],
+  [
+   230.22,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   231.25,
+   "new shot",
+   "the picture board (blueprint) board: a gentle breeze"
+  ],
+  [
+   231.61,
+   "action",
+   "a stronger breeze"
+  ],
+  [
+   235.73,
+   "action",
+   "it pulses"
+  ],
+  [
+   235.73,
+   "word",
+   "FLAGS OUT"
+  ],
+  [
+   237.19,
+   "new shot",
+   "the picture board (blueprint) board: small trees sway"
+  ],
+  [
+   237.52,
+   "action",
+   "a stronger wind"
+  ],
+  [
+   240.96,
+   "action",
+   "the small tree sways"
+  ],
+  [
+   240.96,
+   "word",
+   "SWAY!"
+  ],
+  [
+   244.06,
+   "new place",
+   "the flower meadow the windsock flies out"
+  ],
+  [
+   247.15,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   247.15,
+   "action",
+   "the windsock flies straight out"
+  ],
+  [
+   250.24,
+   "action",
+   "pal hops"
+  ],
+  [
+   250.24,
+   "word",
+   "STRAIGHT OUT!"
+  ],
+  [
+   251.25,
+   "new shot",
+   "the flower meadow Pal: up you go"
+  ],
+  [
+   251.27,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   251.99,
+   "action",
+   "pal hops"
+  ],
+  [
+   254.41,
+   "action",
+   "pal points"
+  ],
+  [
+   254.41,
+   "word",
+   "UP YOU GO!"
+  ],
+  [
+   255.62,
+   "new shot",
+   "the flower meadow the kite flies"
+  ],
+  [
+   257.86,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   257.86,
+   "action",
+   "the kite goes up"
+  ],
+  [
+   259.64,
+   "action",
+   "the kite's tail dances"
+  ],
+  [
+   259.64,
+   "word",
+   "HIGHER!"
+  ],
+  [
+   263.75,
+   "new shot",
+   "the flower meadow Pal: it's flying"
+  ],
+  [
+   263.77,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   264.05,
+   "action",
+   "pal hops"
+  ],
+  [
+   264.05,
+   "word",
+   "IT'S FLYING!"
+  ],
+  [
+   265.17,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   268.99,
+   "action",
+   "pal hops"
+  ],
+  [
+   270.0,
+   "new place",
+   "the picture board (blueprint) board: what wind can do"
+  ],
+  [
+   272.83,
+   "action",
+   "the sail fills"
+  ],
+  [
+   273.25,
+   "word",
+   "SAILS"
+  ],
+  [
+   274.07,
+   "action",
+   "the boat sails"
+  ],
+  [
+   276.65,
+   "action",
+   "the turbine turns"
+  ],
+  [
+   277.73,
+   "word",
+   "TURBINES"
+  ],
+  [
+   280.31,
+   "new place",
+   "the flower meadow Pal: thank you, sun"
+  ],
+  [
+   280.33,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   284.32,
+   "action",
+   "pal points"
+  ],
+  [
+   285.42,
+   "action",
+   "pal hops"
+  ],
+  [
+   285.84,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   285.84,
+   "word",
+   "THANK YOU, SUN!"
+  ],
+  [
+   286.56,
+   "new place",
+   "Gizmo's lab quiz time"
+  ],
+  [
+   286.84,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   286.84,
+   "word",
+   "QUIZ TIME!"
+  ],
+  [
+   288.29,
+   "action",
+   "pal hops"
+  ],
+  [
+   290.0,
+   "new place",
+   "the picture board (blueprint) quiz 1"
+  ],
+  [
+   290.4,
+   "action",
+   "it pulses"
+  ],
+  [
+   291.0,
+   "action",
+   "it pulses"
+  ],
+  [
+   295.34,
+   "action",
+   "it pulses"
+  ],
+  [
+   295.34,
+   "sign",
+   "THE SEA"
+  ],
+  [
+   295.69,
+   "sign",
+   "THE SAND"
+  ],
+  [
+   296.5,
+   "thinking dot",
+   "1"
+  ],
+  [
+   297.17,
+   "thinking dot",
+   "2"
+  ],
+  [
+   297.85,
+   "thinking dot",
+   "3"
+  ],
+  [
+   298.33,
+   "answer",
+   "THE SEA"
+  ],
+  [
+   299.69,
+   "new shot",
+   "the picture board (blueprint) quiz 1: the sea"
+  ],
+  [
+   299.75,
+   "word",
+   "SEA BREEZE!"
+  ],
+  [
+   299.89,
+   "action",
+   "warm air rises"
+  ],
+  [
+   300.69,
+   "action",
+   "the sea breeze"
+  ],
+  [
+   300.89,
+   "action",
+   "it pulses"
+  ],
+  [
+   305.0,
+   "new shot",
+   "the picture board (blueprint) quiz 2"
+  ],
+  [
+   305.4,
+   "action",
+   "it pulses"
+  ],
+  [
+   306.5,
+   "action",
+   "the bits of air drift"
+  ],
+  [
+   307.97,
+   "action",
+   "it pulses"
+  ],
+  [
+   307.97,
+   "sign",
+   "RAIN"
+  ],
+  [
+   308.32,
+   "sign",
+   "MOVING AIR"
+  ],
+  [
+   308.91,
+   "thinking dot",
+   "1"
+  ],
+  [
+   309.59,
+   "thinking dot",
+   "2"
+  ],
+  [
+   310.26,
+   "thinking dot",
+   "3"
+  ],
+  [
+   310.75,
+   "answer",
+   "MOVING AIR"
+  ],
+  [
+   311.88,
+   "new shot",
+   "the picture board (blueprint) quiz 2: moving air"
+  ],
+  [
+   312.07,
+   "action",
+   "the bits move along"
+  ],
+  [
+   312.17,
+   "word",
+   "AIR!"
+  ],
+  [
+   312.18,
+   "action",
+   "the wind arrow"
+  ],
+  [
+   313.07,
+   "action",
+   "it pulses"
+  ],
+  [
+   317.81,
+   "new place",
+   "the flower meadow goodbye"
+  ],
+  [
+   318.06,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   320.12,
+   "action",
+   "pal waves"
+  ],
+  [
+   322.72,
+   "action",
+   "pal hops"
+  ],
+  [
+   322.72,
+   "word",
+   "BYE-BYE!"
+  ],
+  [
+   324.38,
+   "action",
+   "the gears turn"
+  ],
+  [
+   324.38,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   324.43,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   325.19,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   325.5,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   325.82,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   326.56,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   326.56,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   326.56,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   327.81,
+   "action",
+   "the gears turn"
+  ],
+  [
+   327.81,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   328.0,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   329.69,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   330.31,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   330.62,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   330.94,
+   "action",
+   "out of the flash"
+  ],
+  [
+   330.94,
+   "action",
+   "the rays turn"
+  ],
+  [
+   330.94,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   331.38,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   331.7,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   332.01,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   332.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   332.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   332.83,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   333.44,
+   "action",
+   "confetti"
+  ],
+  [
+   333.44,
+   "action",
+   "the line draws on"
+  ],
+  [
+   333.75,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   333.94,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   334.06,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   334.75,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   334.88,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   335.63,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   336.25,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   336.38,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   336.88,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   337.79,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   337.79,
+   "action",
+   "confetti"
+  ],
+  [
+   337.79,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   338.09,
+   "action",
+   "the letters do a wave"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gmeadow",
+   "say": "Gizmo, what makes the wind blow? I want to fly my new kite, but the wind is nowhere!",
+   "t0": 0.0,
+   "t1": 6.25,
+   "v0": 0.42,
+   "dur": 5.43475,
+   "words": [
+    [
+     "Gizmo,",
+     0.01,
+     0.69
+    ],
+    [
+     "what",
+     0.69,
+     0.84
+    ],
+    [
+     "makes",
+     0.84,
+     1.1
+    ],
+    [
+     "the",
+     1.1,
+     1.2
+    ],
+    [
+     "wind",
+     1.2,
+     1.5
+    ],
+    [
+     "blow?",
+     1.5,
+     1.94
+    ],
+    [
+     "I",
+     2.57,
+     2.66
+    ],
+    [
+     "want",
+     2.66,
+     2.87
+    ],
+    [
+     "to",
+     2.87,
+     2.93
+    ],
+    [
+     "fly",
+     2.93,
+     3.22
+    ],
+    [
+     "my",
+     3.22,
+     3.42
+    ],
+    [
+     "new",
+     3.42,
+     3.61
+    ],
+    [
+     "kite,",
+     3.61,
+     4.12
+    ],
+    [
+     "but",
+     4.12,
+     4.3
+    ],
+    [
+     "the",
+     4.3,
+     4.38
+    ],
+    [
+     "wind",
+     4.38,
+     4.7
+    ],
+    [
+     "is",
+     4.7,
+     4.85
+    ],
+    [
+     "nowhere!",
+     4.85,
+     5.43
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: what makes the wind blow?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "I'm Gizmo, and this is my little helper, Pal. Today, we go looking for the wind, and what sets it blowing!",
+   "t0": 6.25,
+   "t1": 14.0625,
+   "v0": 6.39475,
+   "dur": 7.185583333333334,
+   "words": [
+    [
+     "I'm",
+     0.06,
+     0.29
+    ],
+    [
+     "Gizmo,",
+     0.29,
+     0.91
+    ],
+    [
+     "and",
+     0.91,
+     1.06
+    ],
+    [
+     "this",
+     1.06,
+     1.32
+    ],
+    [
+     "is",
+     1.32,
+     1.45
+    ],
+    [
+     "my",
+     1.45,
+     1.66
+    ],
+    [
+     "little",
+     1.66,
+     1.9
+    ],
+    [
+     "helper,",
+     1.9,
+     2.36
+    ],
+    [
+     "Pal.",
+     2.36,
+     2.91
+    ],
+    [
+     "Today,",
+     3.5,
+     4.04
+    ],
+    [
+     "we",
+     4.36,
+     4.46
+    ],
+    [
+     "go",
+     4.46,
+     4.67
+    ],
+    [
+     "looking",
+     4.67,
+     4.99
+    ],
+    [
+     "for",
+     4.99,
+     5.14
+    ],
+    [
+     "the",
+     5.14,
+     5.22
+    ],
+    [
+     "wind,",
+     5.22,
+     5.81
+    ],
+    [
+     "and",
+     5.81,
+     5.97
+    ],
+    [
+     "what",
+     5.97,
+     6.12
+    ],
+    [
+     "sets",
+     6.12,
+     6.44
+    ],
+    [
+     "it",
+     6.44,
+     6.51
+    ],
+    [
+     "blowing!",
+     6.51,
+     7.18
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: Gizmo and Pal",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 14.0625,
+   "t1": 17.1875,
+   "v0": 14.375,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 17.1875,
+   "t1": 20.3125,
+   "v0": 17.5,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 20.3125,
+   "t1": 25.625,
+   "v0": 20.625,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 25.625,
+   "t1": 28.4375,
+   "v0": 25.745,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Back in the lab, Pal's kite is ready, with a long, bright tail. But in here, the air is still, and the kite just lies there.",
+   "t0": 28.4375,
+   "t1": 37.8125,
+   "v0": 28.70666666666667,
+   "dur": 8.634791666666667,
+   "words": [
+    [
+     "Back",
+     0.0,
+     0.3
+    ],
+    [
+     "in",
+     0.3,
+     0.39
+    ],
+    [
+     "the",
+     0.39,
+     0.46
+    ],
+    [
+     "lab,",
+     0.46,
+     0.97
+    ],
+    [
+     "Pal's",
+     0.97,
+     1.52
+    ],
+    [
+     "kite",
+     1.52,
+     1.87
+    ],
+    [
+     "is",
+     1.87,
+     2.02
+    ],
+    [
+     "ready,",
+     2.02,
+     2.53
+    ],
+    [
+     "with",
+     2.53,
+     2.67
+    ],
+    [
+     "a",
+     2.67,
+     2.7
+    ],
+    [
+     "long,",
+     2.7,
+     3.35
+    ],
+    [
+     "bright",
+     3.35,
+     3.68
+    ],
+    [
+     "tail.",
+     3.68,
+     4.23
+    ],
+    [
+     "But",
+     4.84,
+     4.98
+    ],
+    [
+     "in",
+     4.98,
+     5.09
+    ],
+    [
+     "here,",
+     5.09,
+     5.5
+    ],
+    [
+     "the",
+     5.5,
+     5.77
+    ],
+    [
+     "air",
+     5.77,
+     6.09
+    ],
+    [
+     "is",
+     6.09,
+     6.16
+    ],
+    [
+     "still,",
+     6.16,
+     6.82
+    ],
+    [
+     "and",
+     6.82,
+     7.0
+    ],
+    [
+     "the",
+     7.0,
+     7.07
+    ],
+    [
+     "kite",
+     7.07,
+     7.48
+    ],
+    [
+     "just",
+     7.48,
+     7.82
+    ],
+    [
+     "lies",
+     7.82,
+     8.31
+    ],
+    [
+     "there.",
+     8.31,
+     8.63
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the kite lies still",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Then, out in the yard, the leaves jump up, and tumble across the grass! But there's nobody there.",
+   "t0": 37.8125,
+   "t1": 44.6875,
+   "v0": 37.881458333333335,
+   "dur": 6.539958333333334,
+   "words": [
+    [
+     "Then,",
+     0.0,
+     0.39
+    ],
+    [
+     "out",
+     0.39,
+     0.63
+    ],
+    [
+     "in",
+     0.63,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.82
+    ],
+    [
+     "yard,",
+     0.82,
+     1.6
+    ],
+    [
+     "the",
+     1.6,
+     1.7
+    ],
+    [
+     "leaves",
+     1.7,
+     2.24
+    ],
+    [
+     "jump",
+     2.24,
+     2.6
+    ],
+    [
+     "up,",
+     2.6,
+     2.88
+    ],
+    [
+     "and",
+     2.88,
+     3.05
+    ],
+    [
+     "tumble",
+     3.05,
+     3.48
+    ],
+    [
+     "across",
+     3.48,
+     3.85
+    ],
+    [
+     "the",
+     3.85,
+     3.92
+    ],
+    [
+     "grass!",
+     3.92,
+     4.56
+    ],
+    [
+     "But",
+     4.99,
+     5.21
+    ],
+    [
+     "there's",
+     5.21,
+     5.47
+    ],
+    [
+     "nobody",
+     5.47,
+     6.15
+    ],
+    [
+     "there.",
+     6.15,
+     6.54
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the leaves tumble",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Who is pushing the leaves? I can't see anyone at all!",
+   "t0": 44.6875,
+   "t1": 48.4375,
+   "v0": 44.961416666666665,
+   "dur": 3.027458333333333,
+   "words": [
+    [
+     "Who",
+     0.01,
+     0.16
+    ],
+    [
+     "is",
+     0.16,
+     0.29
+    ],
+    [
+     "pushing",
+     0.29,
+     0.66
+    ],
+    [
+     "the",
+     0.66,
+     0.74
+    ],
+    [
+     "leaves?",
+     0.74,
+     1.31
+    ],
+    [
+     "I",
+     1.59,
+     1.68
+    ],
+    [
+     "can't",
+     1.68,
+     1.99
+    ],
+    [
+     "see",
+     1.99,
+     2.2
+    ],
+    [
+     "anyone",
+     2.2,
+     2.5
+    ],
+    [
+     "at",
+     2.5,
+     2.65
+    ],
+    [
+     "all!",
+     2.65,
+     3.027
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: who is pushing?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Nobody you can see, Pal. That's the wind. And wind is air, on the move.",
+   "t0": 48.4375,
+   "t1": 53.75,
+   "v0": 48.528875,
+   "dur": 4.978291666666666,
+   "words": [
+    [
+     "Nobody",
+     0.0,
+     0.5
+    ],
+    [
+     "you",
+     0.5,
+     0.64
+    ],
+    [
+     "can",
+     0.64,
+     0.8
+    ],
+    [
+     "see,",
+     0.8,
+     1.07
+    ],
+    [
+     "Pal.",
+     1.07,
+     1.64
+    ],
+    [
+     "That's",
+     1.64,
+     1.88
+    ],
+    [
+     "the",
+     1.88,
+     1.96
+    ],
+    [
+     "wind.",
+     1.96,
+     2.57
+    ],
+    [
+     "And",
+     2.93,
+     3.15
+    ],
+    [
+     "wind",
+     3.15,
+     3.48
+    ],
+    [
+     "is",
+     3.48,
+     3.73
+    ],
+    [
+     "air,",
+     3.73,
+     4.16
+    ],
+    [
+     "on",
+     4.16,
+     4.32
+    ],
+    [
+     "the",
+     4.32,
+     4.39
+    ],
+    [
+     "move.",
+     4.39,
+     4.978
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: wind is air on the move",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Air? But air is nothing! I can't see it, and I can't grab it.",
+   "t0": 53.75,
+   "t1": 58.125,
+   "v0": 54.04716666666666,
+   "dur": 3.8042083333333334,
+   "words": [
+    [
+     "Air?",
+     0.01,
+     0.35
+    ],
+    [
+     "But",
+     0.35,
+     0.55
+    ],
+    [
+     "air",
+     0.55,
+     0.78
+    ],
+    [
+     "is",
+     0.78,
+     0.92
+    ],
+    [
+     "nothing!",
+     0.92,
+     1.42
+    ],
+    [
+     "I",
+     1.86,
+     1.94
+    ],
+    [
+     "can't",
+     1.94,
+     2.25
+    ],
+    [
+     "see",
+     2.25,
+     2.5
+    ],
+    [
+     "it,",
+     2.5,
+     2.69
+    ],
+    [
+     "and",
+     2.69,
+     2.81
+    ],
+    [
+     "I",
+     2.81,
+     2.88
+    ],
+    [
+     "can't",
+     2.88,
+     3.19
+    ],
+    [
+     "grab",
+     3.19,
+     3.52
+    ],
+    [
+     "it.",
+     3.52,
+     3.8
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: air is nothing",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Air is all around us. It's made of billions of tiny bits, much too small to see.",
+   "t0": 58.125,
+   "t1": 65.3125,
+   "v0": 58.391375,
+   "dur": 6.437208333333333,
+   "words": [
+    [
+     "Air",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.51
+    ],
+    [
+     "all",
+     0.51,
+     0.91
+    ],
+    [
+     "around",
+     0.91,
+     1.39
+    ],
+    [
+     "us.",
+     1.39,
+     1.69
+    ],
+    [
+     "It's",
+     2.21,
+     2.38
+    ],
+    [
+     "made",
+     2.38,
+     2.64
+    ],
+    [
+     "of",
+     2.64,
+     2.75
+    ],
+    [
+     "billions",
+     2.75,
+     3.45
+    ],
+    [
+     "of",
+     3.45,
+     3.58
+    ],
+    [
+     "tiny",
+     3.58,
+     4.11
+    ],
+    [
+     "bits,",
+     4.11,
+     4.61
+    ],
+    [
+     "much",
+     4.87,
+     5.15
+    ],
+    [
+     "too",
+     5.15,
+     5.4
+    ],
+    [
+     "small",
+     5.4,
+     5.83
+    ],
+    [
+     "to",
+     5.83,
+     5.94
+    ],
+    [
+     "see.",
+     5.94,
+     6.437
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: tiny bits of air",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When all those bits move along together, from one place to another, that's wind!",
+   "t0": 65.3125,
+   "t1": 70.9375,
+   "v0": 65.36858333333333,
+   "dur": 5.241666666666666,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.13
+    ],
+    [
+     "all",
+     0.13,
+     0.44
+    ],
+    [
+     "those",
+     0.44,
+     0.75
+    ],
+    [
+     "bits",
+     0.75,
+     1.07
+    ],
+    [
+     "move",
+     1.07,
+     1.35
+    ],
+    [
+     "along",
+     1.35,
+     1.74
+    ],
+    [
+     "together,",
+     1.74,
+     2.31
+    ],
+    [
+     "from",
+     2.66,
+     2.98
+    ],
+    [
+     "one",
+     2.98,
+     3.18
+    ],
+    [
+     "place",
+     3.18,
+     3.5
+    ],
+    [
+     "to",
+     3.5,
+     3.68
+    ],
+    [
+     "another,",
+     3.68,
+     4.17
+    ],
+    [
+     "that's",
+     4.31,
+     4.62
+    ],
+    [
+     "wind!",
+     4.62,
+     5.24
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: they move: wind",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "You can't see the wind itself. But you can see what it does, like the leaves, dancing by the fence.",
+   "t0": 70.9375,
+   "t1": 78.125,
+   "v0": 71.15025,
+   "dur": 6.489125,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.12
+    ],
+    [
+     "can't",
+     0.12,
+     0.42
+    ],
+    [
+     "see",
+     0.42,
+     0.68
+    ],
+    [
+     "the",
+     0.68,
+     0.76
+    ],
+    [
+     "wind",
+     0.76,
+     1.11
+    ],
+    [
+     "itself.",
+     1.11,
+     1.83
+    ],
+    [
+     "But",
+     2.32,
+     2.46
+    ],
+    [
+     "you",
+     2.46,
+     2.59
+    ],
+    [
+     "can",
+     2.59,
+     2.75
+    ],
+    [
+     "see",
+     2.75,
+     3.01
+    ],
+    [
+     "what",
+     3.01,
+     3.18
+    ],
+    [
+     "it",
+     3.18,
+     3.29
+    ],
+    [
+     "does,",
+     3.29,
+     3.86
+    ],
+    [
+     "like",
+     3.86,
+     4.11
+    ],
+    [
+     "the",
+     4.11,
+     4.19
+    ],
+    [
+     "leaves,",
+     4.19,
+     4.96
+    ],
+    [
+     "dancing",
+     4.96,
+     5.59
+    ],
+    [
+     "by",
+     5.59,
+     5.77
+    ],
+    [
+     "the",
+     5.77,
+     5.86
+    ],
+    [
+     "fence.",
+     5.86,
+     6.489
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: see what it does",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Air on the move? Then I can make my own wind!",
+   "t0": 78.125,
+   "t1": 81.25,
+   "v0": 78.17937500000001,
+   "dur": 2.7525,
+   "words": [
+    [
+     "Air",
+     0.01,
+     0.22
+    ],
+    [
+     "on",
+     0.22,
+     0.38
+    ],
+    [
+     "the",
+     0.38,
+     0.46
+    ],
+    [
+     "move?",
+     0.46,
+     0.92
+    ],
+    [
+     "Then",
+     1.21,
+     1.36
+    ],
+    [
+     "I",
+     1.36,
+     1.43
+    ],
+    [
+     "can",
+     1.43,
+     1.6
+    ],
+    [
+     "make",
+     1.6,
+     1.82
+    ],
+    [
+     "my",
+     1.82,
+     2.04
+    ],
+    [
+     "own",
+     2.04,
+     2.23
+    ],
+    [
+     "wind!",
+     2.23,
+     2.75
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: my own wind",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "At the bench, Pal waves her paper fan at a pinwheel. Swish, swish! And round and round it spins.",
+   "t0": 81.25,
+   "t1": 89.375,
+   "v0": 81.47187500000001,
+   "dur": 7.532333333333334,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.21
+    ],
+    [
+     "bench,",
+     0.21,
+     0.67
+    ],
+    [
+     "Pal",
+     0.67,
+     1.04
+    ],
+    [
+     "waves",
+     1.04,
+     1.39
+    ],
+    [
+     "her",
+     1.39,
+     1.47
+    ],
+    [
+     "paper",
+     1.47,
+     1.81
+    ],
+    [
+     "fan",
+     1.81,
+     2.19
+    ],
+    [
+     "at",
+     2.19,
+     2.28
+    ],
+    [
+     "a",
+     2.28,
+     2.33
+    ],
+    [
+     "pinwheel.",
+     2.33,
+     3.04
+    ],
+    [
+     "Swish,",
+     3.55,
+     4.16
+    ],
+    [
+     "swish!",
+     4.26,
+     4.96
+    ],
+    [
+     "And",
+     5.39,
+     5.55
+    ],
+    [
+     "round",
+     5.55,
+     6.09
+    ],
+    [
+     "and",
+     6.09,
+     6.23
+    ],
+    [
+     "round",
+     6.23,
+     6.64
+    ],
+    [
+     "it",
+     6.64,
+     6.74
+    ],
+    [
+     "spins.",
+     6.74,
+     7.53
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the fan spins the pinwheel",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "You pushed the air with your fan, and the moving air pushed the pinwheel. That's a tiny wind!",
+   "t0": 89.375,
+   "t1": 95.625,
+   "v0": 89.54420833333334,
+   "dur": 5.882,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.12
+    ],
+    [
+     "pushed",
+     0.12,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.57
+    ],
+    [
+     "air",
+     0.57,
+     0.82
+    ],
+    [
+     "with",
+     0.82,
+     1.03
+    ],
+    [
+     "your",
+     1.03,
+     1.16
+    ],
+    [
+     "fan,",
+     1.16,
+     1.72
+    ],
+    [
+     "and",
+     1.72,
+     1.88
+    ],
+    [
+     "the",
+     1.88,
+     1.94
+    ],
+    [
+     "moving",
+     1.94,
+     2.39
+    ],
+    [
+     "air",
+     2.39,
+     2.76
+    ],
+    [
+     "pushed",
+     2.76,
+     3.09
+    ],
+    [
+     "the",
+     3.09,
+     3.16
+    ],
+    [
+     "pinwheel.",
+     3.16,
+     3.86
+    ],
+    [
+     "That's",
+     4.37,
+     4.63
+    ],
+    [
+     "a",
+     4.63,
+     4.71
+    ],
+    [
+     "tiny",
+     4.71,
+     5.27
+    ],
+    [
+     "wind!",
+     5.27,
+     5.88
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: a tiny wind",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pal fans her kite, too. Swish, swish, swish! Its tail wiggles a little. But the kite stays right on the bench.",
+   "t0": 95.625,
+   "t1": 104.6875,
+   "v0": 95.96620833333336,
+   "dur": 8.221583333333333,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.28
+    ],
+    [
+     "fans",
+     0.28,
+     0.7
+    ],
+    [
+     "her",
+     0.7,
+     0.8
+    ],
+    [
+     "kite,",
+     0.8,
+     1.17
+    ],
+    [
+     "too.",
+     1.17,
+     1.66
+    ],
+    [
+     "Swish,",
+     2.02,
+     2.54
+    ],
+    [
+     "swish,",
+     2.54,
+     3.09
+    ],
+    [
+     "swish!",
+     3.09,
+     3.67
+    ],
+    [
+     "Its",
+     4.03,
+     4.25
+    ],
+    [
+     "tail",
+     4.25,
+     4.58
+    ],
+    [
+     "wiggles",
+     4.58,
+     5.12
+    ],
+    [
+     "a",
+     5.12,
+     5.16
+    ],
+    [
+     "little.",
+     5.16,
+     5.63
+    ],
+    [
+     "But",
+     5.97,
+     6.1
+    ],
+    [
+     "the",
+     6.1,
+     6.2
+    ],
+    [
+     "kite",
+     6.2,
+     6.59
+    ],
+    [
+     "stays",
+     6.59,
+     7.0
+    ],
+    [
+     "right",
+     7.0,
+     7.41
+    ],
+    [
+     "on",
+     7.41,
+     7.58
+    ],
+    [
+     "the",
+     7.58,
+     7.65
+    ],
+    [
+     "bench.",
+     7.65,
+     8.22
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the kite stays down",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "My wind is much too small for a whole kite. Who makes the big wind outside?",
+   "t0": 104.6875,
+   "t1": 110.0,
+   "v0": 104.72779166666669,
+   "dur": 4.852916666666666,
+   "words": [
+    [
+     "My",
+     0.01,
+     0.21
+    ],
+    [
+     "wind",
+     0.21,
+     0.49
+    ],
+    [
+     "is",
+     0.49,
+     0.67
+    ],
+    [
+     "much",
+     0.67,
+     0.94
+    ],
+    [
+     "too",
+     0.94,
+     1.17
+    ],
+    [
+     "small",
+     1.17,
+     1.6
+    ],
+    [
+     "for",
+     1.6,
+     1.81
+    ],
+    [
+     "a",
+     1.81,
+     1.84
+    ],
+    [
+     "whole",
+     1.84,
+     2.07
+    ],
+    [
+     "kite.",
+     2.07,
+     2.57
+    ],
+    [
+     "Who",
+     3.12,
+     3.24
+    ],
+    [
+     "makes",
+     3.24,
+     3.5
+    ],
+    [
+     "the",
+     3.5,
+     3.61
+    ],
+    [
+     "big",
+     3.61,
+     3.9
+    ],
+    [
+     "wind",
+     3.9,
+     4.15
+    ],
+    [
+     "outside?",
+     4.15,
+     4.85
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: who makes the big wind?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Something very big, and very bright. Grab your kite, Pal. We're going to the beach!",
+   "t0": 110.0,
+   "t1": 115.9375,
+   "v0": 110.12070833333337,
+   "dur": 5.627625,
+   "words": [
+    [
+     "Something",
+     0.01,
+     0.47
+    ],
+    [
+     "very",
+     0.47,
+     0.79
+    ],
+    [
+     "big,",
+     0.79,
+     1.29
+    ],
+    [
+     "and",
+     1.29,
+     1.42
+    ],
+    [
+     "very",
+     1.42,
+     1.69
+    ],
+    [
+     "bright.",
+     1.69,
+     2.25
+    ],
+    [
+     "Grab",
+     2.77,
+     3.14
+    ],
+    [
+     "your",
+     3.14,
+     3.26
+    ],
+    [
+     "kite,",
+     3.26,
+     3.6
+    ],
+    [
+     "Pal.",
+     3.6,
+     4.32
+    ],
+    [
+     "We're",
+     4.32,
+     4.43
+    ],
+    [
+     "going",
+     4.43,
+     4.77
+    ],
+    [
+     "to",
+     4.77,
+     4.88
+    ],
+    [
+     "the",
+     4.88,
+     4.98
+    ],
+    [
+     "beach!",
+     4.98,
+     5.628
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: to the beach",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "At the beach, the sun shines on the sand, and on the sea. And a cool breeze blows in, right off the water.",
+   "t0": 115.9375,
+   "t1": 124.0625,
+   "v0": 116.28833333333337,
+   "dur": 7.501083333333334,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.23
+    ],
+    [
+     "beach,",
+     0.23,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.85
+    ],
+    [
+     "sun",
+     0.85,
+     1.24
+    ],
+    [
+     "shines",
+     1.24,
+     1.86
+    ],
+    [
+     "on",
+     1.86,
+     1.97
+    ],
+    [
+     "the",
+     1.97,
+     2.05
+    ],
+    [
+     "sand,",
+     2.05,
+     2.62
+    ],
+    [
+     "and",
+     2.62,
+     2.82
+    ],
+    [
+     "on",
+     2.82,
+     2.95
+    ],
+    [
+     "the",
+     2.95,
+     3.02
+    ],
+    [
+     "sea.",
+     3.02,
+     3.59
+    ],
+    [
+     "And",
+     4.22,
+     4.35
+    ],
+    [
+     "a",
+     4.35,
+     4.39
+    ],
+    [
+     "cool",
+     4.39,
+     4.92
+    ],
+    [
+     "breeze",
+     4.92,
+     5.43
+    ],
+    [
+     "blows",
+     5.43,
+     5.96
+    ],
+    [
+     "in,",
+     5.96,
+     6.43
+    ],
+    [
+     "right",
+     6.43,
+     6.69
+    ],
+    [
+     "off",
+     6.69,
+     6.89
+    ],
+    [
+     "the",
+     6.89,
+     6.98
+    ],
+    [
+     "water.",
+     6.98,
+     7.5
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the beach and the breeze",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Ooh, the sand is so warm! But this breeze feels cool. Where is it coming from?",
+   "t0": 124.0625,
+   "t1": 129.375,
+   "v0": 124.32941666666672,
+   "dur": 4.590208333333333,
+   "words": [
+    [
+     "Ooh,",
+     0.03,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.28
+    ],
+    [
+     "sand",
+     0.28,
+     0.64
+    ],
+    [
+     "is",
+     0.64,
+     0.72
+    ],
+    [
+     "so",
+     0.72,
+     0.94
+    ],
+    [
+     "warm!",
+     0.94,
+     1.42
+    ],
+    [
+     "But",
+     1.61,
+     1.76
+    ],
+    [
+     "this",
+     1.76,
+     1.97
+    ],
+    [
+     "breeze",
+     1.97,
+     2.38
+    ],
+    [
+     "feels",
+     2.38,
+     2.65
+    ],
+    [
+     "cool.",
+     2.65,
+     3.11
+    ],
+    [
+     "Where",
+     3.45,
+     3.64
+    ],
+    [
+     "is",
+     3.64,
+     3.79
+    ],
+    [
+     "it",
+     3.79,
+     3.91
+    ],
+    [
+     "coming",
+     3.91,
+     4.25
+    ],
+    [
+     "from?",
+     4.25,
+     4.59
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: warm sand, cool breeze",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "From the sea! And it's the sun that gets it going. Here's what sunshine does to the air.",
+   "t0": 129.375,
+   "t1": 135.9375,
+   "v0": 129.45962500000005,
+   "dur": 6.144,
+   "words": [
+    [
+     "From",
+     0.01,
+     0.21
+    ],
+    [
+     "the",
+     0.21,
+     0.3
+    ],
+    [
+     "sea!",
+     0.3,
+     0.89
+    ],
+    [
+     "And",
+     1.28,
+     1.42
+    ],
+    [
+     "it's",
+     1.42,
+     1.59
+    ],
+    [
+     "the",
+     1.59,
+     1.7
+    ],
+    [
+     "sun",
+     1.7,
+     2.13
+    ],
+    [
+     "that",
+     2.13,
+     2.29
+    ],
+    [
+     "gets",
+     2.29,
+     2.62
+    ],
+    [
+     "it",
+     2.62,
+     2.71
+    ],
+    [
+     "going.",
+     2.71,
+     3.38
+    ],
+    [
+     "Here's",
+     3.76,
+     4.04
+    ],
+    [
+     "what",
+     4.04,
+     4.23
+    ],
+    [
+     "sunshine",
+     4.23,
+     4.99
+    ],
+    [
+     "does",
+     4.99,
+     5.33
+    ],
+    [
+     "to",
+     5.33,
+     5.46
+    ],
+    [
+     "the",
+     5.46,
+     5.68
+    ],
+    [
+     "air.",
+     5.68,
+     6.14
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: the sun gets it going",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The sun shines down, and warms the ground. Then the warm ground warms up the air right above it.",
+   "t0": 135.9375,
+   "t1": 143.4375,
+   "v0": 136.14362500000004,
+   "dur": 7.018041666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.06
+    ],
+    [
+     "sun",
+     0.06,
+     0.49
+    ],
+    [
+     "shines",
+     0.49,
+     1.13
+    ],
+    [
+     "down,",
+     1.13,
+     1.74
+    ],
+    [
+     "and",
+     1.74,
+     1.94
+    ],
+    [
+     "warms",
+     1.94,
+     2.33
+    ],
+    [
+     "the",
+     2.33,
+     2.4
+    ],
+    [
+     "ground.",
+     2.4,
+     3.03
+    ],
+    [
+     "Then",
+     3.62,
+     3.92
+    ],
+    [
+     "the",
+     3.92,
+     3.99
+    ],
+    [
+     "warm",
+     3.99,
+     4.49
+    ],
+    [
+     "ground",
+     4.49,
+     5.02
+    ],
+    [
+     "warms",
+     5.02,
+     5.5
+    ],
+    [
+     "up",
+     5.5,
+     5.6
+    ],
+    [
+     "the",
+     5.6,
+     5.82
+    ],
+    [
+     "air",
+     5.82,
+     6.16
+    ],
+    [
+     "right",
+     6.16,
+     6.53
+    ],
+    [
+     "above",
+     6.53,
+     6.93
+    ],
+    [
+     "it.",
+     6.93,
+     6.99
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the sun warms the ground",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Warm air is lighter than cool air. So up, up, up it goes!",
+   "t0": 143.4375,
+   "t1": 148.75,
+   "v0": 143.7016666666667,
+   "dur": 4.662458333333333,
+   "words": [
+    [
+     "Warm",
+     0.0,
+     0.42
+    ],
+    [
+     "air",
+     0.42,
+     0.78
+    ],
+    [
+     "is",
+     0.78,
+     0.92
+    ],
+    [
+     "lighter",
+     0.92,
+     1.34
+    ],
+    [
+     "than",
+     1.34,
+     1.54
+    ],
+    [
+     "cool",
+     1.54,
+     1.98
+    ],
+    [
+     "air.",
+     1.98,
+     2.41
+    ],
+    [
+     "So",
+     2.85,
+     3.19
+    ],
+    [
+     "up,",
+     3.19,
+     3.48
+    ],
+    [
+     "up,",
+     3.48,
+     3.75
+    ],
+    [
+     "up",
+     3.75,
+     3.89
+    ],
+    [
+     "it",
+     3.89,
+     3.97
+    ],
+    [
+     "goes!",
+     3.97,
+     4.66
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: warm air rises",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Then cooler air rushes in, to take its place. That rush of air is the wind!",
+   "t0": 148.75,
+   "t1": 154.6875,
+   "v0": 148.90412500000005,
+   "dur": 5.520166666666666,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.2
+    ],
+    [
+     "cooler",
+     0.2,
+     0.67
+    ],
+    [
+     "air",
+     0.67,
+     0.98
+    ],
+    [
+     "rushes",
+     0.98,
+     1.53
+    ],
+    [
+     "in,",
+     1.53,
+     1.84
+    ],
+    [
+     "to",
+     1.84,
+     1.97
+    ],
+    [
+     "take",
+     1.97,
+     2.29
+    ],
+    [
+     "its",
+     2.29,
+     2.44
+    ],
+    [
+     "place.",
+     2.44,
+     2.98
+    ],
+    [
+     "That",
+     3.45,
+     3.63
+    ],
+    [
+     "rush",
+     3.63,
+     4.06
+    ],
+    [
+     "of",
+     4.06,
+     4.28
+    ],
+    [
+     "air",
+     4.28,
+     4.68
+    ],
+    [
+     "is",
+     4.68,
+     4.82
+    ],
+    [
+     "the",
+     4.82,
+     4.9
+    ],
+    [
+     "wind!",
+     4.9,
+     5.52
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: cool air rushes in",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "So the sun warms the ground, the warm air goes up, and the cool air rushes in. Whoosh!",
+   "t0": 154.6875,
+   "t1": 160.9375,
+   "v0": 154.9642916666667,
+   "dur": 5.718875,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "the",
+     0.17,
+     0.25
+    ],
+    [
+     "sun",
+     0.25,
+     0.57
+    ],
+    [
+     "warms",
+     0.57,
+     0.89
+    ],
+    [
+     "the",
+     0.89,
+     0.97
+    ],
+    [
+     "ground,",
+     0.97,
+     1.45
+    ],
+    [
+     "the",
+     1.63,
+     1.71
+    ],
+    [
+     "warm",
+     1.71,
+     2.05
+    ],
+    [
+     "air",
+     2.05,
+     2.27
+    ],
+    [
+     "goes",
+     2.27,
+     2.54
+    ],
+    [
+     "up,",
+     2.54,
+     2.79
+    ],
+    [
+     "and",
+     2.79,
+     3.0
+    ],
+    [
+     "the",
+     3.0,
+     3.06
+    ],
+    [
+     "cool",
+     3.06,
+     3.42
+    ],
+    [
+     "air",
+     3.42,
+     3.65
+    ],
+    [
+     "rushes",
+     3.65,
+     4.1
+    ],
+    [
+     "in.",
+     4.1,
+     4.44
+    ],
+    [
+     "Whoosh!",
+     5.17,
+     5.719
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: whoosh",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In the daytime, the land warms up faster than the water. So the warm air over the sand rises.",
+   "t0": 160.9375,
+   "t1": 168.75,
+   "v0": 161.22316666666669,
+   "dur": 7.093833333333333,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.1
+    ],
+    [
+     "the",
+     0.1,
+     0.18
+    ],
+    [
+     "daytime,",
+     0.18,
+     0.93
+    ],
+    [
+     "the",
+     1.21,
+     1.27
+    ],
+    [
+     "land",
+     1.27,
+     1.76
+    ],
+    [
+     "warms",
+     1.76,
+     2.29
+    ],
+    [
+     "up",
+     2.29,
+     2.4
+    ],
+    [
+     "faster",
+     2.4,
+     2.96
+    ],
+    [
+     "than",
+     2.96,
+     3.13
+    ],
+    [
+     "the",
+     3.13,
+     3.19
+    ],
+    [
+     "water.",
+     3.19,
+     3.77
+    ],
+    [
+     "So",
+     4.31,
+     4.46
+    ],
+    [
+     "the",
+     4.46,
+     4.53
+    ],
+    [
+     "warm",
+     4.53,
+     5.1
+    ],
+    [
+     "air",
+     5.1,
+     5.49
+    ],
+    [
+     "over",
+     5.49,
+     5.71
+    ],
+    [
+     "the",
+     5.71,
+     5.82
+    ],
+    [
+     "sand",
+     5.82,
+     6.31
+    ],
+    [
+     "rises.",
+     6.31,
+     7.09
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the land warms faster",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And cool air from the sea flows in, to take its place. That's called a sea breeze!",
+   "t0": 168.75,
+   "t1": 175.0,
+   "v0": 168.857,
+   "dur": 5.7339166666666666,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.19
+    ],
+    [
+     "cool",
+     0.19,
+     0.67
+    ],
+    [
+     "air",
+     0.67,
+     0.97
+    ],
+    [
+     "from",
+     0.97,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.25
+    ],
+    [
+     "sea",
+     1.25,
+     1.54
+    ],
+    [
+     "flows",
+     1.54,
+     2.11
+    ],
+    [
+     "in,",
+     2.11,
+     2.38
+    ],
+    [
+     "to",
+     2.38,
+     2.5
+    ],
+    [
+     "take",
+     2.5,
+     2.81
+    ],
+    [
+     "its",
+     2.81,
+     2.97
+    ],
+    [
+     "place.",
+     2.97,
+     3.54
+    ],
+    [
+     "That's",
+     4.07,
+     4.35
+    ],
+    [
+     "called",
+     4.35,
+     4.71
+    ],
+    [
+     "a",
+     4.71,
+     4.74
+    ],
+    [
+     "sea",
+     4.74,
+     5.09
+    ],
+    [
+     "breeze!",
+     5.09,
+     5.73
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: a sea breeze",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "So the sand gets warm first, and the cool air from the sea comes to take its place. Come on, kite, fly!",
+   "t0": 175.0,
+   "t1": 182.5,
+   "v0": 175.13091666666665,
+   "dur": 7.136125,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.24
+    ],
+    [
+     "sand",
+     0.24,
+     0.63
+    ],
+    [
+     "gets",
+     0.63,
+     0.88
+    ],
+    [
+     "warm",
+     0.88,
+     1.18
+    ],
+    [
+     "first,",
+     1.18,
+     1.79
+    ],
+    [
+     "and",
+     2.07,
+     2.2
+    ],
+    [
+     "the",
+     2.2,
+     2.26
+    ],
+    [
+     "cool",
+     2.26,
+     2.61
+    ],
+    [
+     "air",
+     2.61,
+     2.87
+    ],
+    [
+     "from",
+     2.87,
+     3.06
+    ],
+    [
+     "the",
+     3.06,
+     3.14
+    ],
+    [
+     "sea",
+     3.14,
+     3.53
+    ],
+    [
+     "comes",
+     3.53,
+     3.85
+    ],
+    [
+     "to",
+     3.85,
+     3.96
+    ],
+    [
+     "take",
+     3.96,
+     4.21
+    ],
+    [
+     "its",
+     4.21,
+     4.36
+    ],
+    [
+     "place.",
+     4.36,
+     4.86
+    ],
+    [
+     "Come",
+     5.52,
+     5.76
+    ],
+    [
+     "on,",
+     5.76,
+     6.11
+    ],
+    [
+     "kite,",
+     6.11,
+     6.55
+    ],
+    [
+     "fly!",
+     6.55,
+     7.136
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: up, kite",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Pal lifts her kite into the sea breeze. It tugs, and wobbles, and then it bumps back down on the sand.",
+   "t0": 182.5,
+   "t1": 190.3125,
+   "v0": 182.80704166666663,
+   "dur": 7.069958333333333,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.34
+    ],
+    [
+     "lifts",
+     0.34,
+     0.64
+    ],
+    [
+     "her",
+     0.64,
+     0.75
+    ],
+    [
+     "kite",
+     0.75,
+     1.2
+    ],
+    [
+     "into",
+     1.2,
+     1.4
+    ],
+    [
+     "the",
+     1.4,
+     1.52
+    ],
+    [
+     "sea",
+     1.52,
+     1.82
+    ],
+    [
+     "breeze.",
+     1.82,
+     2.46
+    ],
+    [
+     "It",
+     2.99,
+     3.24
+    ],
+    [
+     "tugs,",
+     3.49,
+     3.83
+    ],
+    [
+     "and",
+     3.83,
+     3.96
+    ],
+    [
+     "wobbles,",
+     3.96,
+     4.74
+    ],
+    [
+     "and",
+     4.89,
+     5.02
+    ],
+    [
+     "then",
+     5.02,
+     5.15
+    ],
+    [
+     "it",
+     5.15,
+     5.25
+    ],
+    [
+     "bumps",
+     5.25,
+     5.65
+    ],
+    [
+     "back",
+     5.65,
+     5.95
+    ],
+    [
+     "down",
+     5.95,
+     6.25
+    ],
+    [
+     "on",
+     6.25,
+     6.37
+    ],
+    [
+     "the",
+     6.37,
+     6.44
+    ],
+    [
+     "sand.",
+     6.44,
+     7.07
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the kite bumps down",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "The breeze is here, but it's not strong enough yet. How strong does the wind need to be?",
+   "t0": 190.3125,
+   "t1": 195.9375,
+   "v0": 190.41699999999997,
+   "dur": 5.233625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "breeze",
+     0.11,
+     0.5
+    ],
+    [
+     "is",
+     0.5,
+     0.65
+    ],
+    [
+     "here,",
+     0.65,
+     1.05
+    ],
+    [
+     "but",
+     1.05,
+     1.21
+    ],
+    [
+     "it's",
+     1.21,
+     1.37
+    ],
+    [
+     "not",
+     1.37,
+     1.59
+    ],
+    [
+     "strong",
+     1.59,
+     2.0
+    ],
+    [
+     "enough",
+     2.0,
+     2.26
+    ],
+    [
+     "yet.",
+     2.26,
+     2.67
+    ],
+    [
+     "How",
+     3.24,
+     3.44
+    ],
+    [
+     "strong",
+     3.44,
+     3.92
+    ],
+    [
+     "does",
+     3.92,
+     4.12
+    ],
+    [
+     "the",
+     4.12,
+     4.22
+    ],
+    [
+     "wind",
+     4.22,
+     4.55
+    ],
+    [
+     "need",
+     4.55,
+     4.74
+    ],
+    [
+     "to",
+     4.74,
+     4.85
+    ],
+    [
+     "be?",
+     4.85,
+     5.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: how strong?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Up on the hill, the wind blows freely. And there's a helper there that shows how strong it is!",
+   "t0": 195.9375,
+   "t1": 202.8125,
+   "v0": 196.19062499999995,
+   "dur": 6.3308333333333335,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.16
+    ],
+    [
+     "on",
+     0.16,
+     0.33
+    ],
+    [
+     "the",
+     0.33,
+     0.4
+    ],
+    [
+     "hill,",
+     0.4,
+     0.87
+    ],
+    [
+     "the",
+     0.87,
+     1.13
+    ],
+    [
+     "wind",
+     1.13,
+     1.57
+    ],
+    [
+     "blows",
+     1.57,
+     2.09
+    ],
+    [
+     "freely.",
+     2.09,
+     2.74
+    ],
+    [
+     "And",
+     3.27,
+     3.4
+    ],
+    [
+     "there's",
+     3.4,
+     3.58
+    ],
+    [
+     "a",
+     3.58,
+     3.62
+    ],
+    [
+     "helper",
+     3.62,
+     4.13
+    ],
+    [
+     "there",
+     4.13,
+     4.37
+    ],
+    [
+     "that",
+     4.37,
+     4.59
+    ],
+    [
+     "shows",
+     4.59,
+     4.97
+    ],
+    [
+     "how",
+     4.97,
+     5.16
+    ],
+    [
+     "strong",
+     5.16,
+     5.73
+    ],
+    [
+     "it",
+     5.73,
+     5.84
+    ],
+    [
+     "is!",
+     5.84,
+     6.3
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: up on the hill",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "On the hill, a red windsock hangs from its pole. It just droops down, and the flowers on the hill barely move at all.",
+   "t0": 202.8125,
+   "t1": 212.5,
+   "v0": 203.0614583333333,
+   "dur": 8.953208333333333,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.21
+    ],
+    [
+     "the",
+     0.21,
+     0.3
+    ],
+    [
+     "hill,",
+     0.3,
+     0.97
+    ],
+    [
+     "a",
+     0.97,
+     1.03
+    ],
+    [
+     "red",
+     1.03,
+     1.44
+    ],
+    [
+     "windsock",
+     1.44,
+     2.19
+    ],
+    [
+     "hangs",
+     2.19,
+     2.67
+    ],
+    [
+     "from",
+     2.67,
+     2.82
+    ],
+    [
+     "its",
+     2.82,
+     2.97
+    ],
+    [
+     "pole.",
+     2.97,
+     3.5
+    ],
+    [
+     "It",
+     4.17,
+     4.26
+    ],
+    [
+     "just",
+     4.26,
+     4.55
+    ],
+    [
+     "droops",
+     4.55,
+     4.99
+    ],
+    [
+     "down,",
+     4.99,
+     5.61
+    ],
+    [
+     "and",
+     5.81,
+     5.94
+    ],
+    [
+     "the",
+     5.94,
+     6.0
+    ],
+    [
+     "flowers",
+     6.0,
+     6.68
+    ],
+    [
+     "on",
+     6.68,
+     6.81
+    ],
+    [
+     "the",
+     6.81,
+     6.88
+    ],
+    [
+     "hill",
+     6.88,
+     7.29
+    ],
+    [
+     "barely",
+     7.29,
+     7.93
+    ],
+    [
+     "move",
+     7.93,
+     8.37
+    ],
+    [
+     "at",
+     8.37,
+     8.47
+    ],
+    [
+     "all.",
+     8.47,
+     8.95
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the windsock droops",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "What's that floppy red sock for? Is it a hat for a giant?",
+   "t0": 212.5,
+   "t1": 216.5625,
+   "v0": 212.5546666666666,
+   "dur": 3.682125,
+   "words": [
+    [
+     "What's",
+     0.0,
+     0.26
+    ],
+    [
+     "that",
+     0.26,
+     0.45
+    ],
+    [
+     "floppy",
+     0.45,
+     0.88
+    ],
+    [
+     "red",
+     0.88,
+     1.09
+    ],
+    [
+     "sock",
+     1.09,
+     1.44
+    ],
+    [
+     "for?",
+     1.44,
+     1.79
+    ],
+    [
+     "Is",
+     2.24,
+     2.36
+    ],
+    [
+     "it",
+     2.36,
+     2.44
+    ],
+    [
+     "a",
+     2.44,
+     2.47
+    ],
+    [
+     "hat",
+     2.47,
+     2.79
+    ],
+    [
+     "for",
+     2.79,
+     2.98
+    ],
+    [
+     "a",
+     2.98,
+     3.03
+    ],
+    [
+     "giant?",
+     3.03,
+     3.68
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: a hat for a giant?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "It's a windsock! It hangs down when the wind is light, and it flies straight out when the wind is strong.",
+   "t0": 216.5625,
+   "t1": 223.75,
+   "v0": 216.7767916666666,
+   "dur": 6.668041666666666,
+   "words": [
+    [
+     "It's",
+     0.01,
+     0.16
+    ],
+    [
+     "a",
+     0.16,
+     0.2
+    ],
+    [
+     "windsock!",
+     0.2,
+     1.16
+    ],
+    [
+     "It",
+     1.66,
+     1.78
+    ],
+    [
+     "hangs",
+     1.78,
+     2.23
+    ],
+    [
+     "down",
+     2.23,
+     2.71
+    ],
+    [
+     "when",
+     2.71,
+     2.83
+    ],
+    [
+     "the",
+     2.83,
+     2.89
+    ],
+    [
+     "wind",
+     2.89,
+     3.22
+    ],
+    [
+     "is",
+     3.22,
+     3.36
+    ],
+    [
+     "light,",
+     3.36,
+     3.98
+    ],
+    [
+     "and",
+     3.98,
+     4.1
+    ],
+    [
+     "it",
+     4.1,
+     4.17
+    ],
+    [
+     "flies",
+     4.17,
+     4.71
+    ],
+    [
+     "straight",
+     4.71,
+     5.19
+    ],
+    [
+     "out",
+     5.19,
+     5.43
+    ],
+    [
+     "when",
+     5.43,
+     5.61
+    ],
+    [
+     "the",
+     5.61,
+     5.67
+    ],
+    [
+     "wind",
+     5.67,
+     6.04
+    ],
+    [
+     "is",
+     6.04,
+     6.1
+    ],
+    [
+     "strong.",
+     6.1,
+     6.668
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: a windsock",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Light winds are called breezes. In a light breeze, you feel the wind on your face, and leaves rustle.",
+   "t0": 223.75,
+   "t1": 231.25,
+   "v0": 223.98483333333326,
+   "dur": 6.79225,
+   "words": [
+    [
+     "Light",
+     0.0,
+     0.28
+    ],
+    [
+     "winds",
+     0.28,
+     0.77
+    ],
+    [
+     "are",
+     0.77,
+     0.89
+    ],
+    [
+     "called",
+     0.89,
+     1.31
+    ],
+    [
+     "breezes.",
+     1.31,
+     2.14
+    ],
+    [
+     "In",
+     2.64,
+     2.75
+    ],
+    [
+     "a",
+     2.75,
+     2.79
+    ],
+    [
+     "light",
+     2.79,
+     3.15
+    ],
+    [
+     "breeze,",
+     3.15,
+     3.82
+    ],
+    [
+     "you",
+     4.01,
+     4.14
+    ],
+    [
+     "feel",
+     4.14,
+     4.45
+    ],
+    [
+     "the",
+     4.45,
+     4.52
+    ],
+    [
+     "wind",
+     4.52,
+     4.93
+    ],
+    [
+     "on",
+     4.93,
+     5.05
+    ],
+    [
+     "your",
+     5.05,
+     5.16
+    ],
+    [
+     "face,",
+     5.16,
+     5.75
+    ],
+    [
+     "and",
+     5.75,
+     5.86
+    ],
+    [
+     "leaves",
+     5.86,
+     6.24
+    ],
+    [
+     "rustle.",
+     6.24,
+     6.79
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: a light breeze",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A bit stronger, and leaves and small twigs keep moving. Light flags stretch out.",
+   "t0": 231.25,
+   "t1": 237.1875,
+   "v0": 231.31708333333324,
+   "dur": 5.657,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "bit",
+     0.06,
+     0.29
+    ],
+    [
+     "stronger,",
+     0.29,
+     1.14
+    ],
+    [
+     "and",
+     1.14,
+     1.3
+    ],
+    [
+     "leaves",
+     1.3,
+     1.84
+    ],
+    [
+     "and",
+     1.84,
+     1.94
+    ],
+    [
+     "small",
+     1.94,
+     2.27
+    ],
+    [
+     "twigs",
+     2.27,
+     2.83
+    ],
+    [
+     "keep",
+     2.83,
+     3.07
+    ],
+    [
+     "moving.",
+     3.07,
+     3.62
+    ],
+    [
+     "Light",
+     4.13,
+     4.41
+    ],
+    [
+     "flags",
+     4.41,
+     4.99
+    ],
+    [
+     "stretch",
+     4.99,
+     5.39
+    ],
+    [
+     "out.",
+     5.39,
+     5.657
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: a gentle breeze",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Stronger still, and small trees in leaf begin to sway, back and forth, back and forth.",
+   "t0": 237.1875,
+   "t1": 244.0625,
+   "v0": 237.51408333333325,
+   "dur": 6.299291666666667,
+   "words": [
+    [
+     "Stronger",
+     0.01,
+     0.52
+    ],
+    [
+     "still,",
+     0.52,
+     1.08
+    ],
+    [
+     "and",
+     1.51,
+     1.64
+    ],
+    [
+     "small",
+     1.64,
+     2.06
+    ],
+    [
+     "trees",
+     2.06,
+     2.59
+    ],
+    [
+     "in",
+     2.59,
+     2.72
+    ],
+    [
+     "leaf",
+     2.72,
+     2.98
+    ],
+    [
+     "begin",
+     2.98,
+     3.35
+    ],
+    [
+     "to",
+     3.35,
+     3.45
+    ],
+    [
+     "sway,",
+     3.45,
+     4.02
+    ],
+    [
+     "back",
+     4.02,
+     4.52
+    ],
+    [
+     "and",
+     4.52,
+     4.64
+    ],
+    [
+     "forth,",
+     4.64,
+     5.21
+    ],
+    [
+     "back",
+     5.21,
+     5.62
+    ],
+    [
+     "and",
+     5.62,
+     5.74
+    ],
+    [
+     "forth.",
+     5.74,
+     6.299
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: small trees sway",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Then the grass bends, the flowers nod, and whoosh! The windsock fills up, and flies straight out.",
+   "t0": 244.0625,
+   "t1": 251.25,
+   "v0": 244.35337499999991,
+   "dur": 6.592791666666667,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.23
+    ],
+    [
+     "grass",
+     0.23,
+     0.64
+    ],
+    [
+     "bends,",
+     0.64,
+     1.31
+    ],
+    [
+     "the",
+     1.45,
+     1.54
+    ],
+    [
+     "flowers",
+     1.54,
+     2.14
+    ],
+    [
+     "nod,",
+     2.14,
+     2.59
+    ],
+    [
+     "and",
+     2.59,
+     2.8
+    ],
+    [
+     "whoosh!",
+     2.8,
+     3.33
+    ],
+    [
+     "The",
+     3.9,
+     3.98
+    ],
+    [
+     "windsock",
+     3.98,
+     4.6
+    ],
+    [
+     "fills",
+     4.6,
+     5.01
+    ],
+    [
+     "up,",
+     5.01,
+     5.26
+    ],
+    [
+     "and",
+     5.26,
+     5.4
+    ],
+    [
+     "flies",
+     5.4,
+     5.89
+    ],
+    [
+     "straight",
+     5.89,
+     6.32
+    ],
+    [
+     "out.",
+     6.32,
+     6.59
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the windsock flies out",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "It's standing straight out! The wind is strong now. Up you go, kite!",
+   "t0": 251.25,
+   "t1": 255.625,
+   "v0": 251.48616666666658,
+   "dur": 3.940916666666667,
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.16
+    ],
+    [
+     "standing",
+     0.16,
+     0.5
+    ],
+    [
+     "straight",
+     0.5,
+     0.83
+    ],
+    [
+     "out!",
+     0.83,
+     1.22
+    ],
+    [
+     "The",
+     1.39,
+     1.48
+    ],
+    [
+     "wind",
+     1.48,
+     1.74
+    ],
+    [
+     "is",
+     1.74,
+     1.82
+    ],
+    [
+     "strong",
+     1.82,
+     2.21
+    ],
+    [
+     "now.",
+     2.21,
+     2.59
+    ],
+    [
+     "Up",
+     2.92,
+     3.07
+    ],
+    [
+     "you",
+     3.07,
+     3.2
+    ],
+    [
+     "go,",
+     3.2,
+     3.46
+    ],
+    [
+     "kite!",
+     3.46,
+     3.94
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: up you go",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Pal holds the string tight, and up goes the kite! Higher, and higher, its bright tail dancing in the wind.",
+   "t0": 255.625,
+   "t1": 263.75,
+   "v0": 255.96708333333325,
+   "dur": 7.338583333333333,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.3
+    ],
+    [
+     "holds",
+     0.3,
+     0.7
+    ],
+    [
+     "the",
+     0.7,
+     0.78
+    ],
+    [
+     "string",
+     0.78,
+     1.29
+    ],
+    [
+     "tight,",
+     1.29,
+     1.76
+    ],
+    [
+     "and",
+     1.76,
+     1.89
+    ],
+    [
+     "up",
+     1.89,
+     2.07
+    ],
+    [
+     "goes",
+     2.07,
+     2.4
+    ],
+    [
+     "the",
+     2.4,
+     2.48
+    ],
+    [
+     "kite!",
+     2.48,
+     3.08
+    ],
+    [
+     "Higher,",
+     3.67,
+     4.25
+    ],
+    [
+     "and",
+     4.25,
+     4.38
+    ],
+    [
+     "higher,",
+     4.38,
+     5.07
+    ],
+    [
+     "its",
+     5.07,
+     5.24
+    ],
+    [
+     "bright",
+     5.24,
+     5.63
+    ],
+    [
+     "tail",
+     5.63,
+     6.08
+    ],
+    [
+     "dancing",
+     6.08,
+     6.6
+    ],
+    [
+     "in",
+     6.6,
+     6.71
+    ],
+    [
+     "the",
+     6.71,
+     6.77
+    ],
+    [
+     "wind.",
+     6.77,
+     7.339
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the kite flies",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "It's flying! The sun warmed the land, and the air came rushing over, all the way to my kite!",
+   "t0": 263.75,
+   "t1": 270.0,
+   "v0": 263.8456666666666,
+   "dur": 5.684916666666667,
+   "words": [
+    [
+     "It's",
+     0.01,
+     0.2
+    ],
+    [
+     "flying!",
+     0.2,
+     0.78
+    ],
+    [
+     "The",
+     1.25,
+     1.32
+    ],
+    [
+     "sun",
+     1.32,
+     1.66
+    ],
+    [
+     "warmed",
+     1.66,
+     1.98
+    ],
+    [
+     "the",
+     1.98,
+     2.06
+    ],
+    [
+     "land,",
+     2.06,
+     2.54
+    ],
+    [
+     "and",
+     2.54,
+     2.74
+    ],
+    [
+     "the",
+     2.74,
+     2.88
+    ],
+    [
+     "air",
+     2.88,
+     3.07
+    ],
+    [
+     "came",
+     3.07,
+     3.3
+    ],
+    [
+     "rushing",
+     3.3,
+     3.72
+    ],
+    [
+     "over,",
+     3.72,
+     4.16
+    ],
+    [
+     "all",
+     4.36,
+     4.59
+    ],
+    [
+     "the",
+     4.59,
+     4.67
+    ],
+    [
+     "way",
+     4.67,
+     4.87
+    ],
+    [
+     "to",
+     4.87,
+     5.0
+    ],
+    [
+     "my",
+     5.0,
+     5.14
+    ],
+    [
+     "kite!",
+     5.14,
+     5.68
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: it's flying",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Wind does big jobs, too. It fills sails, to carry boats across the sea. And it spins wind turbines, to make electricity.",
+   "t0": 270.0,
+   "t1": 280.3125,
+   "v0": 270.0705833333333,
+   "dur": 9.762166666666667,
+   "words": [
+    [
+     "Wind",
+     0.0,
+     0.43
+    ],
+    [
+     "does",
+     0.43,
+     0.65
+    ],
+    [
+     "big",
+     0.65,
+     0.99
+    ],
+    [
+     "jobs,",
+     0.99,
+     1.62
+    ],
+    [
+     "too.",
+     1.62,
+     2.07
+    ],
+    [
+     "It",
+     2.63,
+     2.76
+    ],
+    [
+     "fills",
+     2.76,
+     3.18
+    ],
+    [
+     "sails,",
+     3.18,
+     3.9
+    ],
+    [
+     "to",
+     3.9,
+     4.0
+    ],
+    [
+     "carry",
+     4.0,
+     4.36
+    ],
+    [
+     "boats",
+     4.36,
+     4.81
+    ],
+    [
+     "across",
+     4.81,
+     5.2
+    ],
+    [
+     "the",
+     5.2,
+     5.29
+    ],
+    [
+     "sea.",
+     5.29,
+     5.84
+    ],
+    [
+     "And",
+     6.36,
+     6.49
+    ],
+    [
+     "it",
+     6.49,
+     6.58
+    ],
+    [
+     "spins",
+     6.58,
+     7.19
+    ],
+    [
+     "wind",
+     7.19,
+     7.66
+    ],
+    [
+     "turbines,",
+     7.66,
+     8.45
+    ],
+    [
+     "to",
+     8.45,
+     8.56
+    ],
+    [
+     "make",
+     8.56,
+     8.85
+    ],
+    [
+     "electricity.",
+     8.85,
+     9.76
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: what wind can do",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "And this morning, the air in the lab was too still for a kite. Now look at it go! Thank you, sun!",
+   "t0": 280.3125,
+   "t1": 286.5625,
+   "v0": 280.37274999999994,
+   "dur": 5.927041666666667,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.15
+    ],
+    [
+     "this",
+     0.15,
+     0.33
+    ],
+    [
+     "morning,",
+     0.33,
+     0.82
+    ],
+    [
+     "the",
+     0.82,
+     0.98
+    ],
+    [
+     "air",
+     0.98,
+     1.22
+    ],
+    [
+     "in",
+     1.22,
+     1.31
+    ],
+    [
+     "the",
+     1.31,
+     1.38
+    ],
+    [
+     "lab",
+     1.38,
+     1.8
+    ],
+    [
+     "was",
+     1.8,
+     1.97
+    ],
+    [
+     "too",
+     1.97,
+     2.18
+    ],
+    [
+     "still",
+     2.18,
+     2.44
+    ],
+    [
+     "for",
+     2.44,
+     2.6
+    ],
+    [
+     "a",
+     2.6,
+     2.63
+    ],
+    [
+     "kite.",
+     2.63,
+     3.13
+    ],
+    [
+     "Now",
+     3.71,
+     3.95
+    ],
+    [
+     "look",
+     3.95,
+     4.17
+    ],
+    [
+     "at",
+     4.17,
+     4.23
+    ],
+    [
+     "it",
+     4.23,
+     4.3
+    ],
+    [
+     "go!",
+     4.3,
+     4.74
+    ],
+    [
+     "Thank",
+     5.05,
+     5.37
+    ],
+    [
+     "you,",
+     5.37,
+     5.47
+    ],
+    [
+     "sun!",
+     5.47,
+     5.927
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: thank you, sun",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Quiz time! What do you remember about the wind?",
+   "t0": 286.5625,
+   "t1": 290.0,
+   "v0": 286.8397916666666,
+   "dur": 2.951416666666667,
+   "words": [
+    [
+     "Quiz",
+     0.0,
+     0.29
+    ],
+    [
+     "time!",
+     0.29,
+     1.11
+    ],
+    [
+     "What",
+     1.11,
+     1.24
+    ],
+    [
+     "do",
+     1.24,
+     1.3
+    ],
+    [
+     "you",
+     1.3,
+     1.45
+    ],
+    [
+     "remember",
+     1.45,
+     1.97
+    ],
+    [
+     "about",
+     1.97,
+     2.23
+    ],
+    [
+     "the",
+     2.23,
+     2.31
+    ],
+    [
+     "wind?",
+     2.31,
+     2.95
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz time",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "At the beach in the daytime, where does the cool breeze come from? The sea, or the sand?",
+   "t0": 290.0,
+   "t1": 299.6875,
+   "v0": 290.3312083333333,
+   "dur": 5.682833333333333,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.24
+    ],
+    [
+     "beach",
+     0.24,
+     0.7
+    ],
+    [
+     "in",
+     0.7,
+     0.81
+    ],
+    [
+     "the",
+     0.81,
+     0.88
+    ],
+    [
+     "daytime,",
+     0.88,
+     1.59
+    ],
+    [
+     "where",
+     1.59,
+     1.73
+    ],
+    [
+     "does",
+     1.73,
+     1.97
+    ],
+    [
+     "the",
+     1.97,
+     2.05
+    ],
+    [
+     "cool",
+     2.05,
+     2.44
+    ],
+    [
+     "breeze",
+     2.44,
+     2.96
+    ],
+    [
+     "come",
+     2.96,
+     3.19
+    ],
+    [
+     "from?",
+     3.19,
+     3.5
+    ],
+    [
+     "The",
+     3.99,
+     4.06
+    ],
+    [
+     "sea,",
+     4.06,
+     4.64
+    ],
+    [
+     "or",
+     4.64,
+     4.89
+    ],
+    [
+     "the",
+     4.89,
+     5.01
+    ],
+    [
+     "sand?",
+     5.01,
+     5.68
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "quiz 1",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The sea! The land warms up faster, so cool air from the sea flows in.",
+   "t0": 299.6875,
+   "t1": 305.0,
+   "v0": 299.75404166666664,
+   "dur": 4.948375,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "sea!",
+     0.1,
+     0.64
+    ],
+    [
+     "The",
+     0.89,
+     0.96
+    ],
+    [
+     "land",
+     0.96,
+     1.34
+    ],
+    [
+     "warms",
+     1.34,
+     1.72
+    ],
+    [
+     "up",
+     1.72,
+     1.85
+    ],
+    [
+     "faster,",
+     1.85,
+     2.48
+    ],
+    [
+     "so",
+     2.69,
+     2.84
+    ],
+    [
+     "cool",
+     2.84,
+     3.29
+    ],
+    [
+     "air",
+     3.29,
+     3.6
+    ],
+    [
+     "from",
+     3.6,
+     3.8
+    ],
+    [
+     "the",
+     3.8,
+     3.87
+    ],
+    [
+     "sea",
+     3.87,
+     4.16
+    ],
+    [
+     "flows",
+     4.16,
+     4.65
+    ],
+    [
+     "in.",
+     4.65,
+     4.948
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz 1: the sea",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is wind? Moving air, or falling rain?",
+   "t0": 305.0,
+   "t1": 311.875,
+   "v0": 305.24241666666666,
+   "dur": 3.185,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.23
+    ],
+    [
+     "is",
+     0.23,
+     0.39
+    ],
+    [
+     "wind?",
+     0.39,
+     0.96
+    ],
+    [
+     "Moving",
+     1.33,
+     1.66
+    ],
+    [
+     "air,",
+     1.66,
+     2.07
+    ],
+    [
+     "or",
+     2.07,
+     2.2
+    ],
+    [
+     "falling",
+     2.2,
+     2.73
+    ],
+    [
+     "rain?",
+     2.73,
+     3.18
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "quiz 2",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Moving air! Billions of tiny bits of air, all going along together.",
+   "t0": 311.875,
+   "t1": 317.8125,
+   "v0": 312.16741666666667,
+   "dur": 5.356416666666667,
+   "words": [
+    [
+     "Moving",
+     0.0,
+     0.49
+    ],
+    [
+     "air!",
+     0.49,
+     1.01
+    ],
+    [
+     "Billions",
+     1.51,
+     2.12
+    ],
+    [
+     "of",
+     2.12,
+     2.24
+    ],
+    [
+     "tiny",
+     2.24,
+     2.73
+    ],
+    [
+     "bits",
+     2.73,
+     3.0
+    ],
+    [
+     "of",
+     3.0,
+     3.17
+    ],
+    [
+     "air,",
+     3.17,
+     3.62
+    ],
+    [
+     "all",
+     3.77,
+     4.06
+    ],
+    [
+     "going",
+     4.06,
+     4.4
+    ],
+    [
+     "along",
+     4.4,
+     4.82
+    ],
+    [
+     "together.",
+     4.82,
+     5.356
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz 2: moving air",
+   "who": "gizmo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Thanks for chasing the wind with us, friends! Wave hello to the next breeze you feel!",
+   "t0": 317.8125,
+   "t1": 324.375,
+   "v0": 318.0638333333334,
+   "dur": 5.773416666666667,
+   "words": [
+    [
+     "Thanks",
+     0.0,
+     0.34
+    ],
+    [
+     "for",
+     0.34,
+     0.49
+    ],
+    [
+     "chasing",
+     0.49,
+     1.09
+    ],
+    [
+     "the",
+     1.09,
+     1.16
+    ],
+    [
+     "wind",
+     1.16,
+     1.58
+    ],
+    [
+     "with",
+     1.58,
+     1.79
+    ],
+    [
+     "us,",
+     1.79,
+     2.06
+    ],
+    [
+     "friends!",
+     2.06,
+     2.75
+    ],
+    [
+     "Wave",
+     3.25,
+     3.58
+    ],
+    [
+     "hello",
+     3.58,
+     4.11
+    ],
+    [
+     "to",
+     4.11,
+     4.22
+    ],
+    [
+     "the",
+     4.22,
+     4.33
+    ],
+    [
+     "next",
+     4.33,
+     4.66
+    ],
+    [
+     "breeze",
+     4.66,
+     5.12
+    ],
+    [
+     "you",
+     5.12,
+     5.23
+    ],
+    [
+     "feel!",
+     5.23,
+     5.77
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "goodbye",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 324.375,
+   "t1": 327.8125,
+   "v0": 325.0,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 327.8125,
+   "t1": 330.9375,
+   "v0": 328.125,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 330.9375,
+   "t1": 336.25,
+   "v0": 331.25,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 336.25,
+   "t1": 339.2116666666667,
+   "v0": 336.37,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

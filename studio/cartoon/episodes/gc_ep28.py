@@ -376,10 +376,10 @@ THUMBS = {
     "gc_ep28": {"place": "gmeadow", "cam": (1200, 560, 1500),
                 "actors": [("pal", 900, 965, .5, False, 'gsap.set("#P-ar",{rotation:-60,svgOrigin:"120 120"});')], "props": [(lambda p: A.kite(p, (1040 - 1350) / .95, (830 - 330) / .95), 1350, 330, .95)],
                 "words": [("WHOOSH!", 1380, 860, 165, "sun")]},
-    "gc_ep28_short1": {"place": "gyard", "cam": (1150, 760, 1300), "actors": [("pal", 700, 965, .5, False, "")], "props": [(A.leaves, 1250, 900, 1.2)],
+    "gc_ep28_short1": {"place": "gyard", "cam": (1150, 760, 1300), "actors": [("pal", 1150, 1010, .62, False, 'gsap.set("#P-al",{rotation:45,svgOrigin:"-120 120"});gsap.set("#P-ar",{rotation:-45,svgOrigin:"120 120"});')], "props": [(A.leaves, 1150, 470, .85)],
                        "words": [("SWISH!", 540, 1640, 190, "sun")]},
     "gc_ep28_short2": {"place": "gbeach", "cam": (1000, 640, 1500), "actors": [("pal", 800, 960, .5, False, "")], "props": [(lambda p: A.kite(p, (_bx + 30 - 1140) / .75, (_by - 30 - 560) / .75), 1140, 560, .75)],
                        "words": [("COOL AIR!", 540, 1640, 165, "sun")]},
-    "gc_ep28_short3": {"place": "gmeadow", "cam": (1480, 720, 1100), "actors": [], "props": [(lambda p: A.windsock(p).replace(f'id="{p}-st" opacity="0"', f'id="{p}-st"').replace(f'<g id="{p}-dr">', f'<g id="{p}-dr" opacity="0">'), 1480, 1000, 1.0)],
+    "gc_ep28_short3": {"place": "gmeadow", "cam": (1560, 720, 1100), "actors": [], "props": [(lambda p: A.windsock(p).replace(f'id="{p}-st" opacity="0"', f'id="{p}-st"').replace(f'<g id="{p}-dr">', f'<g id="{p}-dr" opacity="0">'), 1480, 1000, 1.0)],
                        "words": [("STRAIGHT!", 540, 1640, 160, "sun")]},
 }

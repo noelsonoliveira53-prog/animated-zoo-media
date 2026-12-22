@@ -2,7 +2,7 @@
 
 20-40 minutes (40+ from Dec 20 to Jan 3) made of cartoon episodes that are already PUBLIC, one theme, a new title, its own thumbnail, a new 2D opening under 10 s and
 one-shot 2D bridges; no 3D footage; 4K; plan format "compilation", slot 5:30 AM on its day.
-GATE: a new format. The first one (co_ep01) stays "hold_review" until Noelson has watched it and said yes; write his yes and its date into PLAYBOOK.md, then the next ones may follow every 2 days.
+APPROVED (Noelson, Dec 21 2026 about 8:05 PM ET, after watching co_ep01: "wqtched and aproved"). A new compilation every 2 days, built by the daily run, uploaded on the 5:30 AM slot of its day, after every check below.
 
 ## Build one (measured Dec 21 2026 on 2 CPUs; times below are co_ep01's)
 1. Theme: at least 6 public cartoon episodes. Take the ones with the best hold first (docs/REVIEW_WEEKLY.md). `studio/compilations/<id>.json` = {"id", "theme", "episodes": [...]}.

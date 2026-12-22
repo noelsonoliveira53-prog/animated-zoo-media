@@ -1,0 +1,1945 @@
+{
+ "id": "zc_ep60_short2",
+ "total": 88.45633333333335,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.5,
+  "shots": 14,
+  "visual_changes": 82,
+  "mean_gap": 1.08,
+  "longest_gap": 5.44,
+  "longest_gap_at": 12.8,
+  "over_6s": [],
+  "places": [
+   "nightforest"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 88.5,
+  "first_words_at": 0.42,
+  "shot_mean": 6.32,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "224/224",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 22.8,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the night forest hook: a special feather?"
+  ],
+  [
+   0.02,
+   "action",
+   "hazel looks wow"
+  ],
+  [
+   0.2,
+   "action",
+   "the feather lifts in the air"
+  ],
+  [
+   2.89,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the night forest the feather in the moonlight"
+  ],
+  [
+   3.77,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   3.95,
+   "action",
+   "hazel walks"
+  ],
+  [
+   3.95,
+   "action",
+   "the feather goes along"
+  ],
+  [
+   6.16,
+   "word",
+   "MOONLIGHT"
+  ],
+  [
+   7.48,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   7.48,
+   "action",
+   "milo flies"
+  ],
+  [
+   9.13,
+   "action",
+   "milo hops"
+  ],
+  [
+   9.75,
+   "action",
+   "whoosh: the air rushes"
+  ],
+  [
+   9.75,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   11.88,
+   "new place",
+   "the picture board (blue) fact: the comb on the front edge"
+  ],
+  [
+   12.77,
+   "action",
+   "the pcomb is ringed"
+  ],
+  [
+   18.21,
+   "word",
+   "A LITTLE COMB"
+  ],
+  [
+   19.06,
+   "new place",
+   "the night forest Hazel: does yours have a comb?"
+  ],
+  [
+   19.08,
+   "action",
+   "hazel looks wow"
+  ],
+  [
+   19.39,
+   "action",
+   "hazel hops"
+  ],
+  [
+   20.84,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   20.84,
+   "word",
+   "YOURS?"
+  ],
+  [
+   22.41,
+   "action",
+   "hazel nods"
+  ],
+  [
+   23.12,
+   "new shot",
+   "the night forest Milo: mine is smooth"
+  ],
+  [
+   23.14,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   23.68,
+   "action",
+   "milo looks"
+  ],
+  [
+   24.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   24.9,
+   "word",
+   "SMOOTH"
+  ],
+  [
+   28.14,
+   "action",
+   "milo nods"
+  ],
+  [
+   29.06,
+   "new shot",
+   "the night forest Hazel: what else?"
+  ],
+  [
+   29.08,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   29.74,
+   "action",
+   "hazel nods"
+  ],
+  [
+   31.13,
+   "action",
+   "hazel hops"
+  ],
+  [
+   32.01,
+   "word",
+   "WHAT ELSE?"
+  ],
+  [
+   33.06,
+   "action",
+   "hazel looks"
+  ],
+  [
+   33.75,
+   "new place",
+   "the picture board (pink) fact: the soft fringe on the back edge"
+  ],
+  [
+   34.48,
+   "action",
+   "the pfringe is ringed"
+  ],
+  [
+   36.73,
+   "action",
+   "the fringe sways"
+  ],
+  [
+   36.73,
+   "word",
+   "SOFT FRINGE"
+  ],
+  [
+   39.69,
+   "new place",
+   "the picture board fact: velvet, together they quiet the air"
+  ],
+  [
+   42.14,
+   "action",
+   "the psoft is ringed"
+  ],
+  [
+   42.14,
+   "action",
+   "the velvet shines"
+  ],
+  [
+   42.14,
+   "word",
+   "SOFT AS VELVET"
+  ],
+  [
+   43.56,
+   "action",
+   "the pcomb is ringed"
+  ],
+  [
+   44.56,
+   "action",
+   "the pfringe is ringed"
+  ],
+  [
+   49.1,
+   "word",
+   "SHHH..."
+  ],
+  [
+   50.0,
+   "new place",
+   "the night forest Hazel: so soft"
+  ],
+  [
+   50.02,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   50.98,
+   "action",
+   "hazel nods"
+  ],
+  [
+   50.98,
+   "word",
+   "SO SOFT!"
+  ],
+  [
+   52.04,
+   "action",
+   "hazel hops"
+  ],
+  [
+   54.06,
+   "new shot",
+   "the night forest Milo: I'll try a quiet flight"
+  ],
+  [
+   54.08,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   55.29,
+   "action",
+   "milo hops"
+  ],
+  [
+   55.29,
+   "word",
+   "QUIET FLIGHT"
+  ],
+  [
+   57.16,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   59.57,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   60.31,
+   "new shot",
+   "the night forest Milo's try: still a whoosh"
+  ],
+  [
+   60.33,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   60.61,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   60.61,
+   "action",
+   "milo flies"
+  ],
+  [
+   63.64,
+   "action",
+   "hazel looks"
+  ],
+  [
+   66.45,
+   "action",
+   "whoosh: the air rushes"
+  ],
+  [
+   66.45,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   67.81,
+   "new shot",
+   "the night forest Hazel: glide like the owl"
+  ],
+  [
+   67.83,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   68.62,
+   "action",
+   "hazel hops"
+  ],
+  [
+   71.21,
+   "action",
+   "hazel looks"
+  ],
+  [
+   71.21,
+   "word",
+   "GLIDE!"
+  ],
+  [
+   72.81,
+   "action",
+   "hazel nods"
+  ],
+  [
+   73.75,
+   "new shot",
+   "the night forest Milo glides: a tiny whoosh"
+  ],
+  [
+   73.77,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   74.05,
+   "action",
+   "milo flies"
+  ],
+  [
+   77.72,
+   "word",
+   "a tiny whoosh"
+  ],
+  [
+   79.75,
+   "action",
+   "hazel looks wow"
+  ],
+  [
+   81.06,
+   "action",
+   "hazel hops"
+  ],
+  [
+   81.88,
+   "new shot",
+   "the night forest Hazel: something is rustling (part 2 ends)"
+  ],
+  [
+   81.89,
+   "action",
+   "hazel looks wow"
+  ],
+  [
+   82.89,
+   "action",
+   "hazel nods"
+  ],
+  [
+   84.99,
+   "action",
+   "hazel looks"
+  ],
+  [
+   84.99,
+   "word",
+   "RUSTLE..."
+  ],
+  [
+   87.18,
+   "action",
+   "hazel looks happy"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "nightforest",
+   "say": "What is so special about one soft owl feather?",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.994083333333333,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.14
+    ],
+    [
+     "is",
+     0.14,
+     0.23
+    ],
+    [
+     "so",
+     0.23,
+     0.4
+    ],
+    [
+     "special",
+     0.4,
+     1.05
+    ],
+    [
+     "about",
+     1.05,
+     1.3
+    ],
+    [
+     "one",
+     1.3,
+     1.67
+    ],
+    [
+     "soft",
+     1.67,
+     2.2
+    ],
+    [
+     "owl",
+     2.2,
+     2.47
+    ],
+    [
+     "feather?",
+     2.47,
+     2.99
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: a special feather?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Hazel carries the feather to a patch of moonlight. Milo swoops down beside her, with a whoosh, whoosh, whoosh!",
+   "t0": 3.75,
+   "t1": 11.875,
+   "v0": 3.954083333333333,
+   "dur": 7.634625,
+   "words": [
+    [
+     "Hazel",
+     0.01,
+     0.41
+    ],
+    [
+     "carries",
+     0.41,
+     0.89
+    ],
+    [
+     "the",
+     0.89,
+     0.97
+    ],
+    [
+     "feather",
+     0.97,
+     1.42
+    ],
+    [
+     "to",
+     1.42,
+     1.6
+    ],
+    [
+     "a",
+     1.6,
+     1.66
+    ],
+    [
+     "patch",
+     1.66,
+     2.13
+    ],
+    [
+     "of",
+     2.13,
+     2.21
+    ],
+    [
+     "moonlight.",
+     2.21,
+     2.93
+    ],
+    [
+     "Milo",
+     3.53,
+     4.03
+    ],
+    [
+     "swoops",
+     4.03,
+     4.52
+    ],
+    [
+     "down",
+     4.52,
+     4.72
+    ],
+    [
+     "beside",
+     4.72,
+     5.18
+    ],
+    [
+     "her,",
+     5.18,
+     5.42
+    ],
+    [
+     "with",
+     5.61,
+     5.76
+    ],
+    [
+     "a",
+     5.76,
+     5.8
+    ],
+    [
+     "whoosh,",
+     5.8,
+     6.36
+    ],
+    [
+     "whoosh,",
+     6.36,
+     7.0
+    ],
+    [
+     "whoosh!",
+     7.0,
+     7.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the feather in the moonlight",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Look at the front edge of an owl's wing feather. It has tiny, stiff points, like a little comb.",
+   "t0": 11.875,
+   "t1": 19.0625,
+   "v0": 12.128708333333332,
+   "dur": 6.6650833333333335,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.21
+    ],
+    [
+     "at",
+     0.21,
+     0.27
+    ],
+    [
+     "the",
+     0.27,
+     0.34
+    ],
+    [
+     "front",
+     0.34,
+     0.64
+    ],
+    [
+     "edge",
+     0.64,
+     1.01
+    ],
+    [
+     "of",
+     1.01,
+     1.15
+    ],
+    [
+     "an",
+     1.15,
+     1.26
+    ],
+    [
+     "owl's",
+     1.37,
+     1.86
+    ],
+    [
+     "wing",
+     1.86,
+     2.16
+    ],
+    [
+     "feather.",
+     2.16,
+     2.7
+    ],
+    [
+     "It",
+     3.3,
+     3.41
+    ],
+    [
+     "has",
+     3.41,
+     3.7
+    ],
+    [
+     "tiny,",
+     3.7,
+     4.52
+    ],
+    [
+     "stiff",
+     4.52,
+     4.93
+    ],
+    [
+     "points,",
+     4.93,
+     5.64
+    ],
+    [
+     "like",
+     5.64,
+     5.82
+    ],
+    [
+     "a",
+     5.82,
+     5.86
+    ],
+    [
+     "little",
+     5.86,
+     6.08
+    ],
+    [
+     "comb.",
+     6.08,
+     6.66
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the comb on the front edge",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "A comb, on a feather! Milo, does your feather have a comb, too?",
+   "t0": 19.0625,
+   "t1": 23.125,
+   "v0": 19.333791666666666,
+   "dur": 3.5364583333333335,
+   "words": [
+    [
+     "A",
+     0.0,
+     0.06
+    ],
+    [
+     "comb,",
+     0.06,
+     0.53
+    ],
+    [
+     "on",
+     0.53,
+     0.69
+    ],
+    [
+     "a",
+     0.69,
+     0.72
+    ],
+    [
+     "feather!",
+     0.72,
+     1.22
+    ],
+    [
+     "Milo,",
+     1.51,
+     2.0
+    ],
+    [
+     "does",
+     2.0,
+     2.19
+    ],
+    [
+     "your",
+     2.19,
+     2.28
+    ],
+    [
+     "feather",
+     2.28,
+     2.52
+    ],
+    [
+     "have",
+     2.52,
+     2.7
+    ],
+    [
+     "a",
+     2.7,
+     2.74
+    ],
+    [
+     "comb,",
+     2.74,
+     3.08
+    ],
+    [
+     "too?",
+     3.08,
+     3.536
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Hazel: does yours have a comb?",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Let me look. No, mine is smooth, all the way along. A nice, straight edge.",
+   "t0": 23.125,
+   "t1": 29.0625,
+   "v0": 23.41025,
+   "dur": 5.227291666666667,
+   "words": [
+    [
+     "Let",
+     0.0,
+     0.15
+    ],
+    [
+     "me",
+     0.15,
+     0.27
+    ],
+    [
+     "look.",
+     0.27,
+     0.73
+    ],
+    [
+     "No,",
+     0.73,
+     1.04
+    ],
+    [
+     "mine",
+     1.04,
+     1.4
+    ],
+    [
+     "is",
+     1.4,
+     1.49
+    ],
+    [
+     "smooth,",
+     1.49,
+     2.03
+    ],
+    [
+     "all",
+     2.03,
+     2.22
+    ],
+    [
+     "the",
+     2.22,
+     2.29
+    ],
+    [
+     "way",
+     2.29,
+     2.52
+    ],
+    [
+     "along.",
+     2.52,
+     3.04
+    ],
+    [
+     "A",
+     3.58,
+     3.64
+    ],
+    [
+     "nice,",
+     3.64,
+     4.28
+    ],
+    [
+     "straight",
+     4.28,
+     4.73
+    ],
+    [
+     "edge.",
+     4.73,
+     5.227
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: mine is smooth",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Smooth for you, and a little comb for the owl! What else is special about her feather?",
+   "t0": 29.0625,
+   "t1": 33.75,
+   "v0": 29.17754166666667,
+   "dur": 4.360625,
+   "words": [
+    [
+     "Smooth",
+     0.01,
+     0.46
+    ],
+    [
+     "for",
+     0.46,
+     0.56
+    ],
+    [
+     "you,",
+     0.56,
+     0.88
+    ],
+    [
+     "and",
+     0.88,
+     1.04
+    ],
+    [
+     "a",
+     1.04,
+     1.08
+    ],
+    [
+     "little",
+     1.08,
+     1.28
+    ],
+    [
+     "comb",
+     1.28,
+     1.67
+    ],
+    [
+     "for",
+     1.67,
+     1.8
+    ],
+    [
+     "the",
+     1.8,
+     1.95
+    ],
+    [
+     "owl!",
+     1.95,
+     2.37
+    ],
+    [
+     "What",
+     2.7,
+     2.83
+    ],
+    [
+     "else",
+     2.83,
+     3.04
+    ],
+    [
+     "is",
+     3.04,
+     3.13
+    ],
+    [
+     "special",
+     3.13,
+     3.59
+    ],
+    [
+     "about",
+     3.59,
+     3.79
+    ],
+    [
+     "her",
+     3.79,
+     3.88
+    ],
+    [
+     "feather?",
+     3.88,
+     4.36
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Hazel: what else?",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Now the back edge. It is soft and fringy, like the end of a woolly scarf.",
+   "t0": 33.75,
+   "t1": 39.6875,
+   "v0": 34.07816666666667,
+   "dur": 5.376875,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.31
+    ],
+    [
+     "the",
+     0.31,
+     0.4
+    ],
+    [
+     "back",
+     0.4,
+     0.73
+    ],
+    [
+     "edge.",
+     0.73,
+     1.2
+    ],
+    [
+     "It",
+     1.65,
+     1.8
+    ],
+    [
+     "is",
+     1.8,
+     1.93
+    ],
+    [
+     "soft",
+     1.93,
+     2.53
+    ],
+    [
+     "and",
+     2.53,
+     2.65
+    ],
+    [
+     "fringy,",
+     2.65,
+     3.21
+    ],
+    [
+     "like",
+     3.47,
+     3.63
+    ],
+    [
+     "the",
+     3.63,
+     3.79
+    ],
+    [
+     "end",
+     3.79,
+     4.15
+    ],
+    [
+     "of",
+     4.15,
+     4.24
+    ],
+    [
+     "a",
+     4.24,
+     4.28
+    ],
+    [
+     "woolly",
+     4.28,
+     4.68
+    ],
+    [
+     "scarf.",
+     4.68,
+     5.377
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the soft fringe on the back edge",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "And the whole feather is soft, like velvet. The comb, the fringe and the velvet help quiet the air, so the wing makes almost no sound.",
+   "t0": 39.6875,
+   "t1": 50.0,
+   "v0": 39.995041666666665,
+   "dur": 9.752125,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.17
+    ],
+    [
+     "whole",
+     0.17,
+     0.47
+    ],
+    [
+     "feather",
+     0.47,
+     0.98
+    ],
+    [
+     "is",
+     0.98,
+     1.11
+    ],
+    [
+     "soft,",
+     1.11,
+     1.9
+    ],
+    [
+     "like",
+     1.9,
+     2.14
+    ],
+    [
+     "velvet.",
+     2.14,
+     2.85
+    ],
+    [
+     "The",
+     3.47,
+     3.56
+    ],
+    [
+     "comb,",
+     3.56,
+     4.24
+    ],
+    [
+     "the",
+     4.49,
+     4.56
+    ],
+    [
+     "fringe",
+     4.56,
+     5.14
+    ],
+    [
+     "and",
+     5.14,
+     5.26
+    ],
+    [
+     "the",
+     5.26,
+     5.32
+    ],
+    [
+     "velvet",
+     5.32,
+     5.86
+    ],
+    [
+     "help",
+     5.86,
+     6.16
+    ],
+    [
+     "quiet",
+     6.16,
+     6.67
+    ],
+    [
+     "the",
+     6.67,
+     6.85
+    ],
+    [
+     "air,",
+     6.85,
+     7.22
+    ],
+    [
+     "so",
+     7.55,
+     7.7
+    ],
+    [
+     "the",
+     7.7,
+     7.79
+    ],
+    [
+     "wing",
+     7.79,
+     8.16
+    ],
+    [
+     "makes",
+     8.16,
+     8.44
+    ],
+    [
+     "almost",
+     8.44,
+     8.85
+    ],
+    [
+     "no",
+     8.85,
+     9.1
+    ],
+    [
+     "sound.",
+     9.1,
+     9.75
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: velvet, together they quiet the air",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Ooh, it's so soft! Like the fluffiest blanket in my nest.",
+   "t0": 50.0,
+   "t1": 54.0625,
+   "v0": 50.287166666666664,
+   "dur": 3.5263333333333335,
+   "words": [
+    [
+     "Ooh,",
+     0.01,
+     0.33
+    ],
+    [
+     "it's",
+     0.33,
+     0.54
+    ],
+    [
+     "so",
+     0.54,
+     0.69
+    ],
+    [
+     "soft!",
+     0.69,
+     1.47
+    ],
+    [
+     "Like",
+     1.47,
+     1.67
+    ],
+    [
+     "the",
+     1.67,
+     1.75
+    ],
+    [
+     "fluffiest",
+     1.75,
+     2.35
+    ],
+    [
+     "blanket",
+     2.35,
+     2.75
+    ],
+    [
+     "in",
+     2.75,
+     2.83
+    ],
+    [
+     "my",
+     2.83,
+     2.99
+    ],
+    [
+     "nest.",
+     2.99,
+     3.526
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Hazel: so soft",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Then I want to try a quiet flight, too. Watch me, Hazel! Not one single peep.",
+   "t0": 54.0625,
+   "t1": 60.3125,
+   "v0": 54.3535,
+   "dur": 5.689125,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.16
+    ],
+    [
+     "I",
+     0.16,
+     0.27
+    ],
+    [
+     "want",
+     0.27,
+     0.51
+    ],
+    [
+     "to",
+     0.51,
+     0.57
+    ],
+    [
+     "try",
+     0.57,
+     0.89
+    ],
+    [
+     "a",
+     0.89,
+     0.94
+    ],
+    [
+     "quiet",
+     0.94,
+     1.45
+    ],
+    [
+     "flight,",
+     1.45,
+     1.86
+    ],
+    [
+     "too.",
+     1.86,
+     2.34
+    ],
+    [
+     "Watch",
+     2.81,
+     3.19
+    ],
+    [
+     "me,",
+     3.19,
+     3.32
+    ],
+    [
+     "Hazel!",
+     3.32,
+     3.89
+    ],
+    [
+     "Not",
+     4.22,
+     4.55
+    ],
+    [
+     "one",
+     4.55,
+     4.79
+    ],
+    [
+     "single",
+     4.79,
+     5.22
+    ],
+    [
+     "peep.",
+     5.22,
+     5.689
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: I'll try a quiet flight",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Milo flaps softly, very softly, up into the air. But his wings still go whoosh, whoosh!",
+   "t0": 60.3125,
+   "t1": 67.8125,
+   "v0": 60.58262499999999,
+   "dur": 6.973958333333333,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.48
+    ],
+    [
+     "flaps",
+     0.48,
+     1.02
+    ],
+    [
+     "softly,",
+     1.02,
+     1.92
+    ],
+    [
+     "very",
+     1.92,
+     2.28
+    ],
+    [
+     "softly,",
+     2.28,
+     3.06
+    ],
+    [
+     "up",
+     3.06,
+     3.24
+    ],
+    [
+     "into",
+     3.24,
+     3.44
+    ],
+    [
+     "the",
+     3.44,
+     3.61
+    ],
+    [
+     "air.",
+     3.61,
+     4.0
+    ],
+    [
+     "But",
+     4.59,
+     4.71
+    ],
+    [
+     "his",
+     4.71,
+     4.87
+    ],
+    [
+     "wings",
+     4.87,
+     5.3
+    ],
+    [
+     "still",
+     5.3,
+     5.68
+    ],
+    [
+     "go",
+     5.68,
+     5.87
+    ],
+    [
+     "whoosh,",
+     5.87,
+     6.34
+    ],
+    [
+     "whoosh!",
+     6.34,
+     6.97
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo's try: still a whoosh",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Still a little whoosh, Milo! Try flapping less, and gliding slowly, just like the owl does.",
+   "t0": 67.8125,
+   "t1": 73.75,
+   "v0": 68.09658333333333,
+   "dur": 5.463041666666666,
+   "words": [
+    [
+     "Still",
+     0.01,
+     0.27
+    ],
+    [
+     "a",
+     0.27,
+     0.3
+    ],
+    [
+     "little",
+     0.3,
+     0.52
+    ],
+    [
+     "whoosh,",
+     0.52,
+     0.98
+    ],
+    [
+     "Milo!",
+     0.98,
+     1.51
+    ],
+    [
+     "Try",
+     1.84,
+     2.09
+    ],
+    [
+     "flapping",
+     2.09,
+     2.56
+    ],
+    [
+     "less,",
+     2.56,
+     2.93
+    ],
+    [
+     "and",
+     2.93,
+     3.11
+    ],
+    [
+     "gliding",
+     3.11,
+     3.52
+    ],
+    [
+     "slowly,",
+     3.52,
+     4.17
+    ],
+    [
+     "just",
+     4.17,
+     4.41
+    ],
+    [
+     "like",
+     4.41,
+     4.57
+    ],
+    [
+     "the",
+     4.57,
+     4.71
+    ],
+    [
+     "owl",
+     4.71,
+     4.98
+    ],
+    [
+     "does.",
+     4.98,
+     5.46
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Hazel: glide like the owl",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Milo spreads his wings wide, and glides. Just a tiny whoosh this time. Then Hazel's ears twitch.",
+   "t0": 73.75,
+   "t1": 81.875,
+   "v0": 74.099625,
+   "dur": 7.567875,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.47
+    ],
+    [
+     "spreads",
+     0.47,
+     0.91
+    ],
+    [
+     "his",
+     0.91,
+     1.06
+    ],
+    [
+     "wings",
+     1.06,
+     1.45
+    ],
+    [
+     "wide,",
+     1.45,
+     1.98
+    ],
+    [
+     "and",
+     1.98,
+     2.2
+    ],
+    [
+     "glides.",
+     2.2,
+     2.92
+    ],
+    [
+     "Just",
+     3.32,
+     3.57
+    ],
+    [
+     "a",
+     3.57,
+     3.62
+    ],
+    [
+     "tiny",
+     3.62,
+     4.11
+    ],
+    [
+     "whoosh",
+     4.11,
+     4.49
+    ],
+    [
+     "this",
+     4.49,
+     4.72
+    ],
+    [
+     "time.",
+     4.72,
+     5.2
+    ],
+    [
+     "Then",
+     5.65,
+     5.84
+    ],
+    [
+     "Hazel's",
+     5.84,
+     6.46
+    ],
+    [
+     "ears",
+     6.46,
+     6.96
+    ],
+    [
+     "twitch.",
+     6.96,
+     7.568
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo glides: a tiny whoosh",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nightforest",
+   "say": "Shh, Milo! Something tiny is rustling in the leaves, over by the old log.",
+   "t0": 81.875,
+   "t1": 88.05633333333334,
+   "v0": 82.20750000000001,
+   "dur": 5.428833333333333,
+   "words": [
+    [
+     "Shh,",
+     0.68,
+     0.81
+    ],
+    [
+     "Milo!",
+     0.81,
+     1.41
+    ],
+    [
+     "Something",
+     1.76,
+     2.18
+    ],
+    [
+     "tiny",
+     2.18,
+     2.64
+    ],
+    [
+     "is",
+     2.64,
+     2.78
+    ],
+    [
+     "rustling",
+     2.78,
+     3.32
+    ],
+    [
+     "in",
+     3.32,
+     3.41
+    ],
+    [
+     "the",
+     3.41,
+     3.49
+    ],
+    [
+     "leaves,",
+     3.49,
+     4.09
+    ],
+    [
+     "over",
+     4.09,
+     4.42
+    ],
+    [
+     "by",
+     4.42,
+     4.59
+    ],
+    [
+     "the",
+     4.59,
+     4.73
+    ],
+    [
+     "old",
+     4.73,
+     4.97
+    ],
+    [
+     "log.",
+     4.97,
+     5.429
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Hazel: something is rustling (part 2 ends)",
+   "who": "hazel",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

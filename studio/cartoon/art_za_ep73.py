@@ -100,4 +100,4 @@ def belu_thumb(p):
     clip = f'<clipPath id="{p}cl"><rect x="-420" y="-900" width="840" height="900"/><ellipse cx="0" cy="0" rx="214" ry="64"/></clipPath>'
     f = _front(p, c, 15).replace(f'<g id="{p}-jaw" opacity="0">', f'<g id="{p}-jaw">').replace(f'<path id="{p}-smile"', f'<path opacity="0" id="{p}-smile"')
     return (f'<g id="{p}">{A59._hole_back(p)}{clip}<g clip-path="url(#{p}cl)"><g transform="translate(0 -20)">{f}</g></g>{A59._hole_front()}{sp}'
-            f'<g transform="translate(330 -250) scale(1.25)">{_note(0, 0, "#ff8c2a", 1.0, True)}</g><g transform="translate(-340 -300) scale(1.15)">{_note(0, 0, "#ff5f8f")}</g></g>')
+            f'<g transform="translate(262 -300)">{_note(0, 0, "#ff8c2a", 1.0, True)}</g><g transform="translate(300 -130) scale(.8)">{_note(0, 0, "#ff5f8f")}</g></g>')

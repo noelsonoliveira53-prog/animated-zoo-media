@@ -404,5 +404,5 @@ SHOTS += QUIZ + [
 THUMBS = {
     "za_ep73": {"place": "arctic", "cam": (960, 540, 1920), "actors": [],
                 "props": [(A.belu_thumb, 1080, 900, 2.0)],
-                "words": [("LA LA LA!", 520, 300, 200, "sun", -6)]},
+                "words": [("LA LA LA!", 480, 280, 190, "sun", -6)]},
 }

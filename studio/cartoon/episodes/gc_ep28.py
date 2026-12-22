@@ -148,19 +148,19 @@ def B_(name, fn, y=830, k=.74, pk=.6, py=800): return prop(name, fn, 960, y, k, 
 
 # ------------------------------------------------------------------ cameras and props
 BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
-MW = (1080, 640, 1800); PMW = (1120, 640, 2000)                     # the meadow, wide: the robots, the windsock
-YW = (1000, 700, 1800); PYW = (880, 690, 2000)                      # the yard, wide: the robots and the leaves
-BW = (1040, 600, 1500); PBW = (1000, 590, 1650)                     # the bench
-SW = (1000, 640, 1800); PSW = (900, 640, 2000)                      # the beach
-SKY = (1180, 560, 1800); PSKY = (1140, 560, 2050)                   # the meadow with the kite up high
+MW = (1080, 640, 1800); PMW = (1030, 640, 2500)                     # the meadow, wide: the robots, the windsock
+YW = (1000, 700, 1800); PYW = (780, 720, 2600)                      # the yard, wide: the robots and the leaves
+BW = (1040, 600, 1500); PBW = (960, 590, 1900)                     # the bench
+SW = (1000, 640, 1800); PSW = (800, 660, 2500)                      # the beach
+SKY = (1180, 560, 1800); PSKY = (1100, 560, 2400)                   # the meadow with the kite up high
 HAND = lambda place, s=.42: (P(place, "pal", "feet")[0] + round(280 * s), P(place, "pal", "feet")[1] - round(277 * s))
-SOCK = lambda: prop("ws", A.windsock, 1560, 1000, .9, False, p=(1480, 1000, .9))
+SOCK = lambda: prop("ws", A.windsock, 1560, 1000, .9, False, p=(1380, 1000, .8))
 LEAVES = lambda: prop("lv", A.leaves, 1250, 990, .9, False, p=(1050, 990, .75))
 PINW = lambda: prop("pw", A.pinwheel, 1180, 748, .85, False, p=(1080, 748, .8))
 KFLATB = lambda: prop("kb", A.kite_flat, 1500, 748, .7, False, p=(1290, 760, .6))
-KFLAT = lambda place, x=1200, y=None: prop("kf", A.kite_flat, x, y or P(place, "pal", "feet")[1], .8, False, p=(x - 120, y or P(place, "pal", "feet")[1], .7))
+KFLAT = lambda place, x=1200, y=None, k=.8: prop("kf", A.kite_flat, x, y or P(place, "pal", "feet")[1], k, False, p=(x - 120, y or P(place, "pal", "feet")[1], .7 * k / .8))
 FAN = lambda: prop("fn", A.fan, *HAND("gbench"), .55, False, p=(*HAND("gbench"), .55))
-_hx, _hy = HAND("gmeadow"); KX, KY, KS = 1420, 330, .7
+_hx, _hy = HAND("gmeadow"); KX, KY, KS = 1260, 320, .7
 KFLY = lambda: prop("kt", lambda p: A.kite(p, (_hx - KX) / KS, (_hy - KY) / KS), KX, KY, KS, False, p=(KX - 80, KY + 40, KS))
 _bx, _by = HAND("gbeach"); BKX, BKY, BKS = 1140, 640, .6
 KBEACH = lambda: prop("kc", lambda p: A.kite(p, (_bx - BKX) / BKS, (_by - BKY) / BKS), BKX, BKY, BKS, False, p=(BKX - 60, BKY + 20, BKS))
@@ -191,17 +191,17 @@ SHOTS = [
     *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],
     # ---------------------------------------------------------------- PART 1: what is wind?
     S("glab", PAIR("glab", 1300), "Back in the lab, Pal's kite is ready, with a long, bright tail. But in here, the air is still, and the kite just lies there.", part=1, trans="iris", tag="the kite lies still",
-      cam2=PAIR("glab", 1240), pcam=TWO("glab"), pcam2=W(TWO("glab"), .96), props=[KFLAT("glab", 1240)], fx=[FACE(0.02, "pal", "sad"), *POINT("w:kite", "pal"), LEAN("w:still,", [10, 10, 0], "pal"), HOP("w:lies", "pal")],
+      cam2=PAIR("glab", 1240), pcam=TWO("glab", pad=.12), pcam2=W(TWO("glab", pad=.12), 1.03), props=[KFLAT("glab", 1060, None, .55)], fx=[FACE(0.02, "pal", "sad"), *POINT("w:kite", "pal"), LEAN("w:still,", [10, 10, 0], "pal"), HOP("w:lies", "pal")],
       words=[("w:still,", "STILL", .78, .3, .7, "pill", (.5, .3), .8)]),
     S("gyard", YW, "Then, out in the yard, the leaves jump up, and tumble across the grass! But there's nobody there.", part=1, trans="iris", tag="the leaves tumble",
-      cam2=W(YW, .96), pcam=PYW, pcam2=W(PYW, .97), props=[LEAVES()], fx=[*[TUMBLE("w:jump", k, 160 + 40 * k) for k in range(5)], FACE("w:nobody", "pal", "wow"), HOP("w:nobody", "pal")],
+      cam2=W(YW, .96), pcam=PYW, pcam2=W(PYW, .97), props=[LEAVES()], fx=[*[TUMBLE("w:jump", k, 90 + 25 * k) for k in range(5)], FACE("w:nobody", "pal", "wow"), HOP("w:nobody", "pal")],
       words=[("w:nobody", "WHO DID THAT?", .62, .3, .6, "sun", (.5, .3), .7)]),
     S("gyard", PC("gyard", 700), "Who is pushing the leaves? I can't see anyone at all!", who="pal", part=1, tag="Pal: who is pushing?",
       cam2=PC("gyard", 650), pcam=PP("gyard"), pcam2=W(PP("gyard"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *WIDEARMS("w:Who", "pal"), LEAN("w:see", [12, 12, -12, 0], "pal")],
       words=[("w:all!", "WHO?", .8, .3, .9, "sun", (.5, .32), .9)]),
     S("gyard", GC("gyard", 900), "Nobody you can see, Pal. That's the wind. And wind is air, on the move.", part=1, tag="Gizmo: wind is air on the move",
       cam2=GC("gyard", 840), pcam=GP("gyard"), pcam2=W(GP("gyard"), .95), hide=["pal"], fx=[HOP("w:wind."), *IDEA("w:air,"), *POINT("w:move.")],
-      words=[("w:move.", "MOVING AIR!", .74, .28, .7, "sun", (.5, .32), .8)]),
+      words=[("w:move.", "MOVING AIR!", .8, .24, .55, "sun", (.5, .32), .8)]),
     S("gyard", PC("gyard", 700), "Air? But air is nothing! I can't see it, and I can't grab it.", who="pal", part=1, tag="Pal: air is nothing",
       cam2=PC("gyard", 650), pcam=PP("gyard"), pcam2=W(PP("gyard"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *ARMS("w:grab", "pal", 45, -45, .9), HOP("w:nothing!", "pal")],
       words=[("w:grab", "GRAB IT?", .8, .3, .8, "sun", (.5, .32), .8)]),
@@ -213,11 +213,11 @@ SHOTS = [
                                                                         ("to", "w:move", "#{p}ba-d2", {"x": -1280, "duration": 4.5, "ease": "power1.in"}, ""), ON("w:wind!", "#{p}ba-w", "an arrow: wind")],
       words=[("w:wind!", "WIND!", .5, .2, .8, "sun", (.5, .34), .9)]),
     S("gyard", YW, "You can't see the wind itself. But you can see what it does, like the leaves, dancing by the fence.", part=1, tag="Gizmo: see what it does",
-      cam2=W(YW, .96), pcam=PYW, pcam2=W(PYW, .97), props=[LEAVES()], fx=[*POINT("w:see:2"), *[TUMBLE("w:leaves,", k, 200 + 30 * k, 2.0) for k in range(5)], FACE("w:dancing", "pal", "happy")],
+      cam2=W(YW, .96), pcam=PYW, pcam2=W(PYW, .97), props=[LEAVES()], fx=[*POINT("w:see:2"), *[TUMBLE("w:leaves,", k, -(120 + 30 * k), 2.0) for k in range(5)], FACE("w:dancing", "pal", "happy")],
       words=[("w:dancing", "LOOK!", .7, .3, .7, "sun", (.5, .3), .8)]),
     S("gyard", PC("gyard", 700), "Air on the move? Then I can make my own wind!", who="pal", part=1, tag="Pal: my own wind",
       cam2=PC("gyard", 650), pcam=PP("gyard"), pcam2=W(PP("gyard"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), *IDEA("w:make", "pal"), HOP("w:wind!", "pal", 2)],
-      words=[("w:wind!", "MY OWN WIND!", .78, .3, .6, "sun", (.5, .32), .7)]),
+      words=[("w:wind!", "MY OWN WIND!", .8, .24, .55, "sun", (.5, .32), .7)]),
     S("gbench", BW, "At the bench, Pal waves her paper fan at a pinwheel. Swish, swish! And round and round it spins.", part=1, trans="iris", tag="the fan spins the pinwheel",
       cam2=W(BW, .95), pcam=PBW, pcam2=W(PBW, .97), props=[PINW(), FAN()], hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), FANWAVE("w:waves", 10), SPIN("w:Swish,", "#{p}pw-bl", 5, 3.6)],
       words=[("w:Swish,", "SWISH!", .48, .26, .7, "sun", (.5, .3), .8)]),
@@ -228,11 +228,11 @@ SHOTS = [
       cam2=W(BW, .95), pcam=PBW, pcam2=W(PBW, .97), props=[PINW(), FAN(), KFLATB()], hide=["gizmo"], fx=[FANWAVE("w:fans", 12), SWAY("w:wiggles", "#{p}kb", 2, 5, "0 0", .2, "the kite's tail wiggles"), FACE("w:stays", "pal", "sad")],
       words=[("w:stays", "TOO SMALL!", .7, .26, .6, "sun", (.5, .3), .7)]),
     S("gbench", PC("gbench", 700), "My wind is much too small for a whole kite. Who makes the big wind outside?", who="pal", part=1, tag="Pal: who makes the big wind?",
-      cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), props=[FAN()], hide=["gizmo"], fx=[FACE(0.02, "pal", "sad"), *ARMS("w:big", "pal", 45, 0, 1.0), FACE("w:outside?", "pal", "wow")],
+      cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "sad"), *ARMS("w:big", "pal", 45, 0, 1.0), FACE("w:outside?", "pal", "wow")],
       words=[("w:big", "BIG WIND?", .8, .26, .8, "sun", (.5, .32), .8)]),
     S("gbench", GC("gbench", 900), "Something very big, and very bright. Grab your kite, Pal. We're going to the beach!", part=1, tag="Gizmo: to the beach",
       cam2=GC("gbench", 840), pcam=GP("gbench"), pcam2=W(GP("gbench"), .95), hide=["pal"], fx=[*IDEA("w:bright."), *POINT("w:Grab"), HOP("w:beach!")],
-      words=[("w:bright.", "BIG AND BRIGHT", .74, .28, .5, "sun", (.5, .32), .65)]),
+      words=[("w:bright.", "BIG AND BRIGHT", .8, .24, .45, "sun", (.5, .32), .65)]),
     # ---------------------------------------------------------------- PART 2: where does the wind come from?
     S("gbeach", SW, "At the beach, the sun shines on the sand, and on the sea. And a cool breeze blows in, right off the water.", part=2, trans="iris", tag="the beach and the breeze",
       cam2=W(SW, .96), pcam=PSW, pcam2=W(PSW, .97), props=[KBEACH()], fx=[TAIL("w:shines", "kc"), SWAY("w:breeze", "#{p}kc-k", 6, 5, "0 0", .4, "the kite bobs in the breeze"), FACE("w:cool", "pal", "happy")],
@@ -249,7 +249,7 @@ SHOTS = [
     S("paper_gz", BOARD, "Warm air is lighter than cool air. So up, up, up it goes!", part=2, tag="board: warm air rises",
       pcam=PBOARD, props=[B_("br", A.bd_rise)], cam2=W(BOARD, .93), fx=[SET("#{p}br-g", opacity=1), *[ON("w:up,:%d" % (k + 1), "#{p}br-w%d" % k, "warm air rises" if k == 0 else "") for k in range(2)], ON("w:goes!", "#{p}br-w2", ""),
                                                                         PULSE("w:goes!", "#{p}br-w1", 3, 1.06)],
-      words=[("w:lighter", "LIGHTER", .3, .3, .7, "pill", (.3, .36), .7), ("w:goes!", "UP IT GOES!", .7, .3, .6, "sun", (.6, .36), .7)]),
+      words=[("w:lighter", "LIGHTER", .3, .3, .7, "pill", (.26, .5), .6), ("w:goes!", "UP IT GOES!", .7, .3, .6, "sun", (.66, .34), .6)]),
     S("paper_gz", BOARD, "Then cooler air rushes in, to take its place. That rush of air is the wind!", part=2, tag="board: cool air rushes in",
       pcam=PBOARD, props=[B_("br", A.bd_rise)], cam2=W(BOARD, .93), fx=[SET("#{p}br-g", opacity=1), *[SET("#{p}br-w%d" % k, opacity=1) for k in range(3)],
                                                                         ON("w:rushes", "#{p}br-c0", "cool air rushes in"), ON("w:rushes", "#{p}br-c1", ""), PULSE("w:wind!", "#{p}br-c0", 3, 1.08), PULSE("w:wind!", "#{p}br-c1", 3, 1.08)],
@@ -275,7 +275,7 @@ SHOTS = [
       words=[("w:strong:2", "HOW STRONG?", .78, .28, .6, "sun", (.5, .32), .7)]),
     S("gbeach", PAIR("gbeach", 1150), "Up on the hill, the wind blows freely. And there's a helper there that shows how strong it is!", part=2, tag="Gizmo: up on the hill",
       cam2=PAIR("gbeach", 1090), pcam=TWO("gbeach"), pcam2=W(TWO("gbeach"), .96), fx=[*POINT("w:hill,"), *IDEA("w:helper"), HOP("w:strong", "pal")],
-      words=[("w:hill,", "THE HILL!", .3, .3, .7, "sun", (.5, .3), .8)]),
+      words=[("w:hill,", "THE HILL!", .74, .24, .6, "sun", (.5, .3), .8)]),
     # ---------------------------------------------------------------- PART 3: from a light breeze to a strong wind
     S("gmeadow", MW, "On the hill, a red windsock hangs from its pole. It just droops down, and the flowers on the hill barely move at all.", part=3, trans="iris", tag="the windsock droops",
       cam2=W(MW, .95), pcam=PMW, pcam2=W(PMW, .96), props=[SOCK()], fx=[SWAY("w:hangs", "#{p}ws-dr", 4, 6, "0 0", .45, "the windsock hangs and sways a little"), FACE("w:droops", "pal", "wow")],
@@ -358,9 +358,9 @@ for _s in SHOTS:
 
 # Shorts: each part whole, after its own mystery shot (never the quiz)
 SHORTS = [
-    {"id": "gc_ep28_short1", "title": "What Is Wind Made Of? Gizmo Explains", "band": ("WHO MOVED", "THE LEAVES?"), "thumb_text": "SWISH!", "part": 1,
+    {"id": "gc_ep28_short1", "title": "What Is Wind Made Of? Gizmo Explains", "band": ("WHO MOVED THE", "LEAVES?"), "thumb_text": "SWISH!", "part": 1,
      "extra_first": [S("gyard", YW, "What is wind, really? Something is pushing these leaves around!", who="pal", part=1, q=True, tag="hook: what is wind?", cam2=W(YW, .95),
-                       pcam=PYW, pcam2=W(PYW, .96), props=[LEAVES()], fx=[FACE(0.02, "pal", "wow"), *[TUMBLE("w:pushing", k, 120 + 40 * k, 1.8) for k in range(5)], HOP("w:around!", "pal")],
+                       pcam=PYW, pcam2=W(PYW, .96), props=[LEAVES()], fx=[FACE(0.02, "pal", "wow"), *[TUMBLE("w:pushing", k, 80 + 25 * k, 1.8) for k in range(5)], HOP("w:around!", "pal")],
                        words=[("w:leaves", "?", .62, .3, 1.4, "sun", (.5, .3), 1.4)])]},
     {"id": "gc_ep28_short2", "title": "Why Is There a Breeze at the Beach? Gizmo Explains", "band": ("WHERE IS IT", "FROM?"), "thumb_text": "COOL AIR!", "part": 2,
      "extra_first": [S("gbeach", SW, "Why does a cool breeze blow in at the beach? The sun has a lot to do with it!", who="pal", part=2, q=True, tag="hook: a breeze at the beach", cam2=W(SW, .95),

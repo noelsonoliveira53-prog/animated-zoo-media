@@ -42,3 +42,15 @@ it by day and night); the episode uses NDBC's "the land surface heats up faster 
 ## Not checked
 How the voices and music sound to a person (listen.py measures, it does not hear); motion was looked at in frames only; no dub tracks (the rule waits for Noelson's yes).
 Noelson has not seen the new props (kite, windsock, pinwheel).
+
+## Upload
+- Dec 22 about 0:55-1:25 AM ET, built-in browser on the PC; no other commit in the 40 minutes before; no sign-in page, no limit message.
+- Studio was on The Animated Zoo; switched with avatar menu > Switch account > Gizmo Explains; drawer name "Gizmo Explains" and URL id UCJaMYOrKCEA54kaOMyYNiKQ read
+  before arming (zup refuses any other) and in zread before every Schedule; window.__SHA = bd78398 (the to_upload commit), __PLAN = upload_plan_gizmo_v3.json
+  (helpers pasted from studio-upload2.js with zmeta reading __PLAN and zup checking Gizmo); upload_guard OK TO UPLOAD x4; zlive live = [] for all four titles
+  (30 rows read on each list; gc_ep27 and its Short 1 found as controls); armed file sizes equal the local files.
+- Each Schedule click brought "We're still checking your content" (a notice, Got it). Confirmations read the planned dates and times; read back on the lists as Scheduled.
+- Scheduled: gc_ep28 1d-j5h0u42M Dec 23 2:10 PM; short1 xgALstrRXFA Dec 24 7:10 PM; short2 9jzzyIg8gus Dec 25 12:10 PM; short3 Te2b5iox_k4 Dec 26 8:10 AM; made for
+  kids, custom thumbnails. Each id recorded, committed and pushed right after its confirmation.
+- Studio switched back to The Animated Zoo at the end; drawer name and id (UC1YuY8nqnViTtm85qxE_M1w) read.
+- Not done this run: the six held old-style Shorts (hold_flow_rebuild, docs/gizmo/FLOW_REBUILD_SHORTS.md) are still waiting to be rebuilt.

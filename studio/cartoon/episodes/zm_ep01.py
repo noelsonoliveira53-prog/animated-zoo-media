@@ -1,7 +1,7 @@
 """zm_ep01 - Sing With Milo (the 2D song series): "What Can You Do? Animal Friends Song! Sing With Milo".
 The FIRST 2D sing-along (owner, Dec 11 2026 3:52 PM: "a new daily update series ... a sing daily video the same way we had the 3D but this is
-2D produced and uploaded on the channel daily ... create the first one and show me a demo"). A DEMO: a new format is not uploaded until the
-owner has watched it and said yes (CLAUDE.md).
+2D produced and uploaded on the channel daily ... create the first one and show me a demo"). Dec 22 2026 11:46 AM: "create the new 2D carton
+singing video for animated zoo and post it": posted from this day on (SONG_SERIES_APPROVED).
 
 How it is made: the song is SUNG by the song engine on the PC (ACE-Step, the one that sang the 3D songs; lyrics and style in
 songs/zm_ep01.song.json), not a speaking voice put on notes (that stays forbidden: owner, Nov 17). song_timing.py measures where every word
@@ -135,7 +135,7 @@ SONG_SHOTS = [
     G("river", C("river", "tumble", "all", 1500, 120, -40), "Tumble's trunk goes in the pool,", tag="Tumble dips his trunk", who="tumble",
       words=[("w:trunk", "TUMBLE!", .3, .2, 1.2, "sun")], fx=[TRUNK_DIP("w:goes"), *DANCE("tumble", amp=16), *FLAPW()]),
     G("river", C("river", "tumble", "head", 1050, 90, 40), "Water up, a drink so cool!", tag="Tumble drinks", who="tumble",
-      words=[("w:drink", "GLUG, GLUG!", .68, .2, 1.1, "note")], fx=[TRUNK_SET(0, 1.5), ("to", "w:up,", "#{p}tumble-trunk", {"scaleY": 1, "rotation": 58, "svgOrigin": TP, "duration": .5, "ease": "power2.inOut"}, "the trunk curls to his mouth"),
+      words=[("w:drink", "GLUG, GLUG!", .77, .26, .65, "note")], fx=[TRUNK_SET(0, 1.5), ("to", "w:up,", "#{p}tumble-trunk", {"scaleY": 1, "rotation": 58, "svgOrigin": TP, "duration": .5, "ease": "power2.inOut"}, "the trunk curls to his mouth"),
                                                                     ("nod", "w:drink", "tumble")]),
     G("canopy", (1020, 400, 1400), "Mango swings up in the tree,", tag="Mango in the treetop", who="mango",
       words=[("w:swings", "MANGO!", .82, .13, 1.0, "sun")], fx=[*SWAY("mango", deg=6), ("arm", "w:swings", "mango", "l", -130), ("arm", "w:tree,", "mango", "r", -130), *FLAPW()]),
@@ -174,19 +174,27 @@ SONG_SHOTS = [
     G("arctic_sea", (960, 620, 1700), "Poppy the polar bear loves to swim,", tag="Poppy swims", who="poppy", props=[GLASS()],
       words=[("w:polar", "POPPY!", .25, .2, 1.2, "sun")], fx=[PADDLE("b:0", 9), GLIDE("b:0", "poppy", 120, 4)]),
     G("arctic_sea", C("arctic_sea", "poppy", "paw", 1150, 0, -100), "Paddles her paws and jumps right in!", tag="Poppy paddles", who="poppy", props=[GLASS()],
-      words=[("w:Paddles", "PADDLE, PADDLE!", .56, .17, 1.0, "note")], fx=[PADDLE("b:0", 11, .22)]),
+      words=[("w:Paddles", "PADDLE!", .79, .2, 1.0, "note")], fx=[PADDLE("b:0", 11, .22), JUMP("poppy", "w:jumps", 60)]),
     G("dunes", C("dunes", "sandy", "all", 1600, 160, -60), "Sandy the camel walks on sand,", tag="Sandy walks", who="sandy",
       words=[("w:camel", "SANDY!", .3, .2, 1.2, "sun")], fx=[("walk", "b:0", "sandy", 260, 3.6), *FLAPW()]),
-    G("dunes", (1000, 740, 1050), "Her big wide feet are oh so grand!", tag="Sandy's wide feet", who="sandy", move={"sandy": (900, 935, .6)}, hide=["milo"],
-      words=[("w:wide", "BIG WIDE FEET!", .3, .2, .9, "pill")], fx=[("walk", "b:0", "sandy", 120, 3.6)]),
+    G("dunes", (1040, 690, 1250), "Her big wide feet are oh so grand!", tag="Sandy's wide feet", who="sandy", move={"sandy": (900, 935, .6)}, hide=["milo"],
+      words=[("w:wide", "BIG WIDE FEET!", .3, .2, .72, "pill")], fx=[("walk", "b:0", "sandy", 120, 3.6)]),
     # ---------------- pre-chorus 2: your turn
     G("zoo_eve", MC, "Who is next? Who is next?", who="milo", tag="who is next 2", hide=FRIENDS, words=[("w:Who:1", "WHO IS NEXT?", .5, .76, 1.0, "pill")], fx=FLAPW()),
     G("zoo_eve", (1640, 330, 640), "It is you! Yes, you are next!", who="milo", tag="it is you", cam2=(1640, 330, 620), hide=FRIENDS,
       words=[("w:you!", "YOU!", .8, .3, 1.5, "sun")], fx=[("hop", "w:you!", "milo"), *FLAPW()]),
+    # ---------------- the dance break (8.5 s of music, nobody sings)
+    G("zoo_eve", GW, "~", tag="dance break 1", cam2=kit.W(GW, 1.04), words=[("b:0", "DANCE!", .44, .15, 1.3, "sun")],
+      fx=DANCE(*FRIENDS, amp=36) + SWAY(*FRIENDS, deg=5) + [("arm", "b:2", "mango", "r", -120), TRUNK_UP("b:4", -60)]),
+    G("zoo_eve", GR, "~", tag="dance break 2", cam2=kit.W(GR, 1.03), hide=["mango", "tumble", "poppy", "milo"], words=[("b:0", "DANCE WITH US!", .31, .17, .72, "sun")],
+      fx=DANCE("clover", "sandy", "tula", "hazel", amp=34) + [JUMP("clover", "b:4", 90, 1), JUMP("tula", "b:5", 60, 1), JUMP("sandy", "b:6", 70, 1)]),
     # ---------------- the last chorus: the zoo in the evening
     *chorus("zoo_eve", ("You can do it, one, two, three,", "What can you do? Come and sing with me!"), "SING WITH ME!", "chorus 3"),
     G("zoo_eve", GW, "What can you do? Hooray for you!", **LW, tag="hooray", cam2=kit.W(GW, 1.05),
       words=[("w:Hooray", "HOORAY!", .44, .15, 1.3, "sun")], fx=[JUMP(w, "w:Hooray", 70, 2) for w in FRIENDS] + FLAPW()),
+    G("zoo_eve", GL, "~", tag="the last hits", cam2=kit.W(GL, 1.03), hide=["clover", "hazel", "sandy", "tula", "milo"], words=[("b:0", "YOU DID IT!", .5, .14, 1.0, "sun")],
+      fx=[JUMP("mango", "b:7", 70), JUMP("tumble", "b:8", 60), JUMP("poppy", "b:9", 60), *[JUMP(w, "b:10", 90) for w in ("mango", "tumble", "poppy")],
+          ("arm", "b:1", "mango", "r", -120), TRUNK_UP("b:2", -70)]),      # one friend jumps on each of the four last hits
 ]
 
 SHOTS = [

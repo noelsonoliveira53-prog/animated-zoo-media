@@ -21,20 +21,24 @@ from timing_lib import norm
 
 
 def beat_grid(path, bpm0):
+    """bpm, the time of a beat, how far the drums of any 9 s of the song sit from that grid (ms, the middle section), length.
+    One steady comb laid over the drum hits (kick + all onsets), every tempo within 3% tried in steps of 0.01 (zm_ep01, Dec 22 2026: a line
+    through librosa's tracked beats said 115.69 for a song that is 115.00 all through: half a second of drift by its end)."""
     import librosa
-    y, sr = librosa.load(path, sr=22050, mono=True)
-    tempo, bt = librosa.beat.beat_track(y=y, sr=sr, start_bpm=bpm0, units="time", tightness=200)
-    bt = np.asarray(bt, float)
-    if len(bt) < 16: return bpm0, 0.0, None, len(y) / sr
-    k = np.arange(len(bt)); B, b0 = np.polyfit(k, bt, 1)           # one straight line through the beats: a steady tempo
-    for _ in range(2):                                             # beats that were tracked a step off do not pull the line
-        r = bt - (b0 + k * B); ok = np.abs(r) < 0.12
-        if ok.sum() > 12: B, b0 = np.polyfit(k[ok], bt[ok], 1)
-    r = bt - (b0 + k * B); bpm = 60 / B
-    while bpm < bpm0 * 0.75: bpm *= 2; B /= 2
-    while bpm > bpm0 * 1.5: bpm /= 2; B *= 2
-    b0 = b0 % B
-    return float(bpm), float(b0), float(np.median(np.abs(r)) * 1000), len(y) / sr
+    y, sr = librosa.load(path, sr=22050, mono=True); H = 128
+    o = librosa.onset.onset_strength(y=y, sr=sr, hop_length=H, aggregate=np.median); t = np.arange(len(o)) * H / sr; D = len(y) / sr
+    lo = np.abs(librosa.stft(y, n_fft=1024, hop_length=H))[:8].sum(0)[:len(o)]; lo = np.maximum(0, np.diff(lo, prepend=lo[0]))
+    f = lo / (lo.std() + 1e-9) + o / (o.std() + 1e-9)
+
+    def score(p0, per, a, b):
+        g = np.arange(np.ceil((a - p0) / per), (b - p0) / per) * per + p0
+        return float(np.interp(g, t, f).mean()) if len(g) else 0.0
+    best = max((score(p0, 60 / m, 0, D), m, p0) for m in np.arange(bpm0 * .97, bpm0 * 1.03, .05) for p0 in np.arange(0, 60 / m, .012))
+    best = max((score(p0, 60 / m, 0, D), m, p0) for m in np.arange(best[1] - .06, best[1] + .061, .01) for p0 in np.arange(best[2] - .03, best[2] + .031, .004))
+    bpm, b0 = best[1], best[2]; per = 60 / bpm; dev = []
+    for a in np.arange(0, D - 9, 9):
+        q = max((score(b0 + d, per, a, a + 9), d) for d in np.arange(-per / 2, per / 2, .006))[1]; dev.append(abs(q))
+    return float(bpm), float(b0 % per), float(np.median(dev) * 1000), D
 
 
 def main():

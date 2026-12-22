@@ -4,19 +4,14 @@ Owner, Dec 11 2026 3:52 PM: "let's create a new daily update series, you will be
 the 3D but this is 2D produced and uploaded on the channel daily, treat this as a new automation, an increase on top of what we have, create the
 first one and show me a demo". First episode: `zm_ep01` "What Can You Do? Animal Friends Song! Sing With Milo" (the demo).
 
-**GATE: the format is NOT approved yet.** A new format is uploaded only after the owner has watched one full video and said yes (CLAUDE.md).
-Until `studio/cartoon/SONG_SERIES_APPROVED` exists, every finished sing-along is "hold_review" and nothing of it is uploaded. When he says yes:
-write that file (his words and the time in it), set the checked entries "to_upload" on the first free 4:30 PM slots, switch the daily task on,
-and add `cartoon_song` to what the 6:31 AM daily run uploads (docs/DAILY_RUN.md and that task's text).
+**APPROVED TO POST** (owner, Dec 22 2026 11:46 AM: "create the new 2D carton singing video for animated zoo and post it this will be a seprated
+workflow to post 2D songs to the channel stating now"). The marker `studio/cartoon/SONG_SERIES_APPROVED` holds his words. He had not heard the song
+when he said it: what he says after watching zm_ep01 comes first.
 
-The daily task: "Animated Zoo sing-along (Sing With Milo, daily build)", `trig_014HNJwohRBebYq3C4UpXeAB`, every day at 3:13 AM ET, bound to the
-PC (it needs the PC to sing). Created Dec 11 2026 and switched OFF until the approval; its text also stops at once while the marker file is
-missing. 3:13 AM because the song needs the PC's graphics card to itself for a few minutes (see step 3), and the file is ready before the
-6:31 AM run uploads it for the next day's 4:30 PM slot.
-**Before it is switched on:** it was created with no PC folder attached, and a task's runs reach only the folders attached to it. With the
-owner there (he approves the card that shows the folder), create the task again with the same text, the same time and
-`folders: ["C:\\Users\\Noels\\Documents\\ZooBlender"]`, check that the new one shows that folder, delete the old one, and write the new id
-here and in CLAUDE.md. Its text says "the first day with no cartoon_song entry": step 1 below is the rule (the first day AFTER today).
+**A workflow of its own.** The task "Animated Zoo 2D songs (Sing With Milo: build and post, daily)", `trig_015EJjqxm3i7mcwvUTG4hukR`, every day at
+3:13 AM ET, bound to the PC with the folder `Documents\ZooBlender` attached (created Dec 22 2026), does everything for the song: writes it, has it
+sung on the PC, builds, checks and uploads it (step 9). The five cartoon builds and the 6:31 AM daily run never touch a `cartoon_song`. The first
+task (`trig_014HNJwohRBebYq3C4UpXeAB`, no folder attached) stays switched off and is not used.
 
 Rules: CLAUDE.md (every line), docs/CARTOON_RUN.md (setup, stills, checks, viral packaging, main intro, goodbye). What is different for a song is here.
 
@@ -35,8 +30,8 @@ Rules: CLAUDE.md (every line), docs/CARTOON_RUN.md (setup, stills, checks, viral
   be read is taken out BEFORE the song is sung. Nothing scary, nobody hurt, lost, crying or trapped; moves on the spot only.
 
 ## Steps
-1. **Claim.** `git pull --rebase origin main`; next id = the highest `zm_epNN` in studio/upload_plan_3d.json + 1; date = the first day AFTER today with no
-   `cartoon_song` entry (a build that ends late still reaches its slot), time "4:30 PM". Add the entry (format `cartoon_song`, "in_production", a note
+1. **Claim.** `git pull --rebase origin main`; next id = the highest `zm_epNN` in studio/upload_plan_3d.json + 1; date = the first day, today included, with no
+   `cartoon_song` entry (a build that ends after 4:00 PM moves its entry to the next free day), time "4:30 PM". Add the entry (format `cartoon_song`, "in_production", a note
    naming the session), commit, push.
 2. **Lyrics and facts.** Write the lyrics; read every fact at its source (WebSearch, then WebFetch the result's page); write
    `studio/cartoon/songs/<id>.song.json`: {"style", "lyrics" with [Section] lines, "duration" (about 155), "bpm" 116, "key", "seed", "meta"}.
@@ -76,9 +71,13 @@ Rules: CLAUDE.md (every line), docs/CARTOON_RUN.md (setup, stills, checks, viral
    and the SYNC look: frames at three sung words' times show that word lit in the caption. AV1 encode into `cartoon/<id>.mp4`; `review.py` PASS.
 8. **Finish.** Plan entry: title (the question first, "Sing With Milo" last, under 60 characters), description (what the friends do, the
    boilerplate, where the facts come from), tags, thumb, thumb_text, seconds, hashtags (`hashtags.py <file> --topic "#Animal #Move"`, format tag
-   #KidsSongs); status "hold_review" until the series is approved, then "to_upload"; `upload_guard.py <file>` OK; run note
+   #KidsSongs); status "to_upload"; `upload_guard.py <file>` OK; run note
    `docs/cartoon/runs/<id>.md` (what was looked at, what was not checked, defects); commit (`git add --sparse` for the video), push.
    Playlists after the upload: "Every Episode" and "Sing With Milo" (studio/playlists.json knows `cartoon_song`).
+9. **Upload it** (docs/DAILY_RUN.md part C, studio/studio-upload2.js, the built-in browser on the PC), only when no other run uses Studio: no Zoo or
+   Gizmo upload commit in the last 20 minutes, never between 6:20 AM and the end of the 6:31 AM daily run. Read the channel name (The Animated Zoo)
+   before arming the file and before Schedule; `upload_guard.py <file>` OK; `zlive("<title>")` live = [] with rows_read above 0; made for kids, custom
+   thumbnail, scheduled for 4:30 PM ET, never published at once. The video id into the plan ("scheduled"), commit, push, playlists.
 
 ## What the first one taught (zm_ep01, Dec 11 2026)
 - Milo flies in every shot, so his wings already beat: no "flap" on a flying Milo. A word at the top middle sits on him: Milo hovers at the

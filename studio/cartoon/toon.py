@@ -148,7 +148,8 @@ def song_run(ep, shots, i0, t):
             c = fl(s["ls"] - 0.10)
             if q == 0: c = 0.0
             pe = max([r["le"] for r in run[:q] if r["ls"] is not None] or [0.0])
-            if c < pe - 0.05: c = ce(pe - 0.05) if ce(pe - 0.05) < s["ls"] else pe
+            if c < pe - 0.05:                # lines sung end to end: the latest half beat from 0.2 s before the last word's end to the next word (zm_ep01: 17 of 45 cuts sat beside the beat)
+                c = fl(s["ls"] + 0.01); c = c if c >= pe - 0.2 else pe
             cuts[q] = max(c, prev + g if q else 0.0); prev = cuts[q]
     q = 0
     while q < len(run):                  # the breaks: from a beat after the last sung word to the next line's cut, shared evenly on the beat by the "~" shots there

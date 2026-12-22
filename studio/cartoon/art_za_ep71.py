@@ -166,8 +166,10 @@ def _box(p, inner, x=-750, y=-410, w=1500, h=820):
 
 
 def thumb_fish(p):
-    inner = f'<g transform="rotate(-38) translate(-40 60) scale(1.0)">{sandfish(p + "f")}</g>'
+    """the thumbnail: the sandfish bursting nose up out of a dune, most of its body out, sand flying behind it; anchored on the dune's top"""
+    inner = f'<g transform="translate(-30 -170) rotate(-34) translate(0 60)">{sandfish(p + "f")}</g>'
     dune = (f'<path d="M-900 6 C-500 -60 -200 -70 0 -60 C220 -70 520 -50 900 10 L900 500 L-900 500Z" fill="#eebf80"/>'
             f'<path d="M-900 6 C-500 -60 -200 -70 0 -60 C220 -70 520 -50 900 10" stroke="#fbdcaa" stroke-width="16" fill="none" stroke-linecap="round"/>')
-    return (f'<g id="{p}"><defs><clipPath id="{p}cl"><rect x="-900" y="-1100" width="1800" height="1050"/></clipPath></defs>'
-            f'<g clip-path="url(#{p}cl)">{inner}</g>{dune}{_rim(p, "#eebf80")}{spray(p + "s")}</g>')
+    burst = f'<g transform="translate(-20 -70) scale(1.6)">{spray(p + "s")}</g>'
+    return (f'<g id="{p}"><defs><clipPath id="{p}cl"><rect x="-900" y="-1100" width="1800" height="1044"/></clipPath></defs>'
+            f'{burst}<g clip-path="url(#{p}cl)">{inner}</g>{dune}<g transform="translate(-10 -56)">{_rim(p, "#eebf80")}</g></g>')

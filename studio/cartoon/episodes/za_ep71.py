@@ -376,12 +376,16 @@ SHOTS = [
       actors=EVE_L, hide=["milo"], props=[UPF("dusk", 1180, s=FS)],
       fx=[*LYING(), ("fromto", 0.02, "#{p}up-in", {"y": 60}, {"y": 60, "duration": .02}, ""), ("face", 0.02, "sandy", "happy"), ("nod", "w:game", "sandy"), SINK("w:dive", "up", .4, "it dives"), LOOK("w:guess", 6), LOOK("w:up!", -6)],
       words=[("w:game", "A GAME!", .26, .3, .7, "sun"), ("w:pop", "WHERE?", .26, .46, .6, "pill")]),
-    S("dusk", (1000, 680, 1500), "Pop! By the cactus. Pop! Right by Milo's feet. And pop! Right in front of Sandy's nose.", beat="solution", tag="pop, pop, pop",
-      cam2=(1000, 690, 1400), actors=[SA(760), ML(380)], props=[UPF("dusk", 1560, s=FS), UPF("dusk", 480, s=FS, pid="u2"), UPF("dusk", 1100, s=FS, pid="u3"), SPR(1560, s=FS), SPR(480, s=.5, pid="sp2"), SPR(1100, s=.5, pid="sp3")],
-      fx=[*LYING(), ("face", 0.02, "sandy", "happy"), *PEEK("w:Pop!:1", "up", .3, "pop by the cactus"), *POP("w:Pop!:1"), SINK("w:Pop!:2", "up", .2, ""), LOOK("w:cactus.", -4),
-          *PEEK("w:Pop!:2", "u2", .3, "pop by Milo's feet"), *POP("w:Pop!:2", "sp2"), ("hop", "w:feet.", "milo"), SINK("w:pop!", "u2", .2, ""),
-          *PEEK("w:pop!", "u3", .3, "pop in front of Sandy's nose"), *POP("w:pop!", "sp3"), ("face", "w:nose.", "sandy", "wow"), LOOK("w:nose.", 10)],
-      words=[("w:Pop!:1", "POP!", .8, .3, .6, "sun"), ("w:Pop!:2", "POP!", .2, .3, .6, "sun"), ("w:pop!", "POP!", .55, .26, .6, "pill")]),
+    S("dusk", (1000, 680, 1500), "Pop! Way over there. Pop! Right by Milo's feet.", beat="solution", tag="pop, pop",
+      cam2=(900, 700, 1300), actors=[SA(760), ML(380)], props=[UPF("dusk", 1340, s=.7), UPF("dusk", 520, s=.6, pid="u2"), SPR(1340, s=.7), SPR(520, s=.6, pid="sp2")],
+      fx=[*LYING(), ("face", 0.02, "sandy", "happy"), *PEEK("w:Pop!:1", "up", .3, "pop, way over there"), *POP("w:Pop!:1"), *WIG("w:there.", 1.0), SINK("w:Pop!:2", "up", .2, ""), LOOK("w:Way", -4),
+          *PEEK("w:Pop!:2", "u2", .3, "pop by Milo's feet"), *POP("w:Pop!:2", "sp2"), ("hop", "w:feet.", "milo"), *WIG("w:feet.", 1.0, "u2"), LOOK("w:Right", 4)],
+      words=[("w:Pop!:1", "POP!", .78, .3, .7, "sun"), ("w:Pop!:2", "POP!", .24, .3, .7, "sun")]),
+    S("dusk", SCD("dusk", stage=EVE_L), "And pop! Right in front of Sandy's nose. Peekaboo!", beat="solution", tag="pop: right by Sandy's nose",
+      actors=EVE_L, hide=["milo"], props=[UPF("dusk", 1110, s=.7, pid="u3"), SPR(1110, s=.7, pid="sp3")],
+      fx=[*LYING(), ("face", 0.02, "sandy", "happy"), LOOK(0.02, 6), *PEEK("w:pop!", "u3", .3, "pop in front of Sandy's nose"), *POP("w:pop!", "sp3"), ("face", "w:pop!", "sandy", "wow"),
+          LOOK("w:nose.", 12), *WIG("w:nose.", 1.2, "u3"), FBLINK("w:Peekaboo!", "u3f"), ("face", "w:Peekaboo!", "sandy", "happy"), ("nod", "w:Peekaboo!", "sandy")],
+      words=[("w:pop!", "POP!", .26, .3, .8, "sun"), ("w:Peekaboo!", "PEEKABOO!", .26, .46, .56, "pill")]),
     S("dusk", (980, 690, 1300), RHYME, who="sandy", beat="solution", tag="the sandfish rhyme",
       cam2=(1000, 700, 1200), actors=EVE_L, hide=["milo"], props=[UPF("dusk", 1100, s=FS)],
       fx=[*LYING(), ("fromto", 0.02, "#{p}up-in", {"y": 60}, {"y": 60, "duration": .02}, ""), ("face", 0.02, "sandy", "happy"), ("nod", "w:Wiggle", "sandy"), *WIG("w:Wiggle", 2.0),
@@ -412,10 +416,18 @@ SHOTS = [
 # ---------------------------------------------------------------- QUIZ (drawn from BANK by quiz.pick, seeded by the id; part 0: never in a Short)
 QUIZ = [S("zoo_eve", (960, 560, 1860), "Quiz time! What do you remember from our wiggly day in the desert?", beat="quiz", part=0, tag="quiz time",
           words=[("w:Quiz", "QUIZ TIME!", .36, .3, 1.1, "sun")], fx=[("hop", "w:Quiz", "milo"), ("hop", "w:remember", "milo"), ("hop", "w:desert?", "milo")])]
+def _mid(question):
+    """the cue of the first word of the question's second sentence, with its number when the word is said twice (a "?" comes on there)"""
+    ws = question.split(); k = next(i + 1 for i, w in enumerate(ws) if w.endswith("?"))
+    key = lambda w: w.strip(".,!?").lower(); n = sum(1 for w in ws[:k + 1] if key(w) == key(ws[k]))
+    return f"w:{ws[k]}:{n}" if n > 1 or sum(1 for w in ws if key(w) == key(ws[k])) > 1 else f"w:{ws[k]}"
+
+
 for n, question, options, correct, (line, word) in QS:
     last = question.split()[-1]
     QUIZ.append(S("dusk", (1150, 700, 1100), question, q=True, beat="quiz", part=0, tag=f"quiz {n}", pause=3.2, actors=EVE_L, hide=["sandy", "milo"],
-                  props=[FISHL(1240, s=.72)], fx=[FBLINK(0.6), FNOD(1.6), *WIG(2.6, 1.2, "sf"), FBLINK(4.2), FNOD(5.4), ("signs", f"w:{last}", options, correct, "wait:2.0")]))
+                  props=[FISHL(1330, s=.72)], fx=[FBLINK(0.6), ("to", 0.3, "#{p}sf_w", {"x": "-=240", "duration": 2.2, "ease": "sine.inOut"}, "the sandfish creeps along"), *WIG(0.3, 2.2, "sf"), FNOD(2.8), FBLINK(4.2),
+                                                   ("to", 4.6, "#{p}sf_w", {"x": "+=160", "duration": 1.8, "ease": "sine.inOut"}, "and back a little"), *WIG(4.6, 1.8, "sf"), FNOD(6.8), ("signs", f"w:{last}", options, correct, "wait:2.0")], words=[(_mid(question), "?", .2, .52, 1.4, "sun")]))
     tag = f"quiz {n}: {options[correct].lower()}"; w0 = f"w:{line.split()[0]}"
     if options[correct] == "WIGGLE":
         QUIZ.append(S("paper_blue", BC, line, beat="quiz", part=0, tag=tag, props=[BOARD()],
@@ -446,6 +458,6 @@ SHOTS += QUIZ + [
 # thumbnail (thumb.py): one object: the sandfish bursting nose up out of a golden dune, sand flying; 1 word, none of the title's words
 THUMBS = {
     "za_ep71": {"place": "sandflat", "cam": (960, 540, 1920), "actors": [],
-                "props": [(A.thumb_fish, 1180, 860, 1.5)],
+                "props": [(A.thumb_fish, 1200, 900, 1.6)],
                 "words": [("POP!", 470, 330, 230, "sun", -6)]},
 }

@@ -8932,20 +8932,54 @@
   "date": "2026-12-27",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "compilation",
   "res": "3840x2160",
   "watermark": "tl",
   "episodes": [
-   "za_ep11",
-   "za_ep10",
    "za_ep25",
    "za_ep39",
+   "zc_ep15",
    "za_ep51",
+   "zc_ep18",
    "za_ep34",
-   "za_ep59",
-   "za_ep14"
+   "zc_ep31",
+   "za_ep59"
   ],
-  "note": "Second 2D compilation (approved format, Dec 21). Claimed Dec 22 2026 about 9:00 AM ET by the 6:31 AM daily run (session_014CFVfUSqY2p17PqYbQCFGk): snow theme, eight public adventures with Poppy and Milo. The 4K file is not in the repo: docs/COMPILATIONS.md rebuilds and uploads it."
+  "note": "Second 2D compilation (approved format, Dec 21). Claimed Dec 22 2026 about 9:00 AM ET by the 6:31 AM daily run (session_014CFVfUSqY2p17PqYbQCFGk): snow theme, eight public adventures with Poppy and Milo. The 4K file is not in the repo: docs/COMPILATIONS.md rebuilds and uploads it. Built and checked the same morning: bridges rendered (stills of every shot looked at, 3 rounds), compile2d 61,951 frames, 4K, MARK yes, BOOKENDS yes, -15.8 LUFS with no silence over 1.5 s, 4 frames at each of the 24 joins looked at, review.py PASS and contact sheet looked at. Pieces on branch upload/co_ep02 (commit 0a337a5f), never merge.",
+  "description": "Who plays in the cold, white snow? Eight snowy animal stories in a row with Milo the bluebird and Poppy the polar bear cub: the first snowflakes of winter, little footprints in the white snow, a close look at a polar bear's fur, something digging under the snow, who lives on the ice, a swim in the icy sea, where a polar bear cub sleeps, and two big branches walking across the snow. 43 minutes of gentle cartoons for ages 2-6.\nKids meet a polar bear cub, an arctic fox, an arctic hare, seals and reindeer, with a little question here and there and a soft tune in most stories. All eight stories are full episodes of The Animated Zoo, put together for a long, calm winter watch.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nEach story's sources are listed under its own video: Can Poppy Catch a Snowflake?; Who Is Hiding in the White, White Snow?; Is a Polar Bear Really White?; Who Is Digging in the Snow?; Who Lives on the Ice?; Can Poppy Swim in the Icy Sea?; Where Do Polar Bear Cubs Sleep?; Who Has Branches on Its Head in the Snow?\n\n#TheAnimatedZoo #ArcticAnimals #SnowAnimals #KidsCartoon #KidsLearning",
+  "tags": [
+   "snow animals for kids",
+   "arctic animals for kids",
+   "winter stories for kids",
+   "snow stories for kids",
+   "kids cartoon compilation",
+   "long cartoon for kids",
+   "polar bear for kids",
+   "polar bear cub",
+   "arctic fox for kids",
+   "arctic hare for kids",
+   "reindeer for kids",
+   "seals for kids",
+   "snowflakes for kids",
+   "preschool",
+   "toddlers",
+   "Milo the bluebird",
+   "The Animated Zoo"
+  ],
+  "thumb": "brand/zoo/thumb_co_ep02.jpg",
+  "thumb_text": "WINTER FUN!",
+  "seconds": 2581.3,
+  "hashtags_topic": [
+   "#ArcticAnimals",
+   "#SnowAnimals"
+  ],
+  "hashtags": [
+   "#TheAnimatedZoo",
+   "#ArcticAnimals",
+   "#SnowAnimals",
+   "#KidsCartoon",
+   "#KidsLearning"
+  ]
  }
 ]

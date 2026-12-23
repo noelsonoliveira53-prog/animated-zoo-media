@@ -135,7 +135,9 @@ def FACE(at, who, mood): return ("face", at, who, mood)
 def FLY(at, who, x, y, d=1.2): return ("fly", at, who, x, y, d)
 def ON(at, sel, what="it appears"): return ("to", at, sel, {"opacity": 1, "duration": .3}, what)
 def OFF(at, sel, what=""): return ("to", at, sel, {"opacity": 0, "duration": .3}, what)
-def PULSE(at, sel, n=3, s=1.1): return ("to", at, sel, {"scale": s, "transformOrigin": "50% 50%", "duration": .22, "yoyo": True, "repeat": n}, "it pulses")
+def PULSE(at, sel, n=3, s=1.1, org=None):
+    o = {"svgOrigin": org} if org else {"transformOrigin": "50% 50%"}      # a whole board or prop pulses about a fixed point (a bounding-box origin moved boards in the stills)
+    return ("to", at, sel, dict({"scale": s, "duration": .22, "yoyo": True, "repeat": n}, **o), "it pulses")
 def SET(sel, **v): return ("fromto", 0, sel, dict(v), dict(v, duration=.01), "")
 def LEAN(at, degs, who): return ("to", at, "#{p}%s" % who, {"keyframes": [{"rotation": d, "svgOrigin": "0 0", "duration": .6, "ease": "sine.inOut"} for d in degs]}, f"{who} leans" if who == "pal" else "")
 def SWELL(at, sel, n=4, s=1.05):
@@ -153,15 +155,15 @@ BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 SW = (1000, 640, 1800); PSW = (820, 660, 2500)                      # the beach, wide
 HK = (1000, 780, 1300); PHK = (960, 790, 1800)                      # the beach: Pal and her castle
 BW = (1040, 600, 1500); PBW = (960, 590, 1900)                     # the bench
-PILE = (1020, 640, 1000); PPILE = (1000, 650, 1300)                # the bench close: Pal and the pile
-MW = WIDE; PMW = (840, 640, 2400)                                   # the mountain, wide
-ROCKC = (900, 700, 1300); PROCKC = (860, 720, 1700)                # the mountain: the robots and the cracked rock
+PILE = (1020, 640, 1000); PPILE = (930, 650, 1500)                # the bench close: Pal and the pile
+MW = WIDE; PMW = (900, 640, 2600)                                   # the mountain, wide
+ROCKC = (1000, 700, 1400); PROCKC = (800, 720, 2100)                # the mountain: the robots and the cracked rock
 MSTREAM = (1430, 600, 1100); PSTREAM = (1440, 640, 1500)
 HILLS = (1000, 600, 1900); PHILLS = (1000, 560, 1500)
 PILEP = lambda: prop("sp", A.sandpile, 1150, 748, .9, False, p=(1150, 748, .9))
 LENS = lambda hidden=True: prop("mg", A.magnifier_s, 1150, 560, .8, hidden, p=(1150, 560, .8))
 CASTLE = lambda: prop("cs", A.castle, 1060, 1000, .8, False, p=(1020, 1000, .75))
-ROCK = lambda: prop("rk", A.bigrock, 1060, 905, .75, False, p=(1000, 905, .7))
+ROCK = lambda: prop("rk", A.bigrock, 1130, 905, .75, False, p=(1060, 905, .7))
 FOAM = lambda: prop("fm", A.foam, 960, 800, 1.1, False, p=(960, 800, 1.1))
 STREAM = prop("st", A.streamrocks, 1460, 700, 1.0, False, p=(1460, 700, 1.0))
 FLOWH = prop("fh", lambda p: A3.flow(p, [(220, 440, 380, 620), (480, 680, 820, 740), (950, 800, 1350, 780), (1450, 740, 1640, 680)]), 0, 0, 1.0, False, p=(0, 0, 1.0))
@@ -195,8 +197,8 @@ SHOTS = [
       words=[("w:Gizmo,", "GIZMO", .3, .34, .7, "pill", (.3, .36), .8), ("w:began!", "WHERE FROM?", .66, .26, .6, "sun", (.5, .3), .7)]),
     *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],
     # ---------------------------------------------------------------- PART 1: what is sand?
-    S("gbench", BW, "Back in the lab, Pal pours a little pile of sand onto the bench. It looks soft, and smooth, just like brown sugar.", part=1, trans="iris", tag="the pile of sand",
-      cam2=W(BW, .95), pcam=PBW, pcam2=W(PBW, .97), props=[PILEP()], fx=[POUR("w:pours", "#{p}sp"), FACE("w:soft,", "pal", "happy"), HOP("w:sugar.", "pal")],
+    S("gbench", (880, 620, 1500), "Back in the lab, Pal pours a little pile of sand onto the bench. It looks soft, and smooth, just like brown sugar.", part=1, trans="iris", tag="the pile of sand",
+      cam2=(900, 620, 1420), pcam=(780, 620, 2100), pcam2=(790, 620, 2040), props=[PILEP()], fx=[POUR("w:pours", "#{p}sp"), FACE("w:soft,", "pal", "happy"), HOP("w:sugar.", "pal")],
       words=[("w:sugar.", "SUGAR?", .7, .3, .7, "sun", (.5, .3), .8)]),
     S("gbench", PC("gbench", 700), "But what is sand, really? Is it some kind of dust? Or teeny cookie crumbs?", who="pal", part=1, tag="Pal: what is sand?",
       cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *WIDEARMS("w:dust?", "pal"), LEAN("w:crumbs?", [12, 12, 0], "pal")],
@@ -209,16 +211,16 @@ SHOTS = [
       fx=[("show", "w:leans", "mg"), ("fromto", "w:leans", "#{p}mg-m", {"y": -120}, {"y": 0, "duration": .8, "ease": "power2.out"}, "the magnifier comes over the pile"), LEAN("w:leans", [10, 10, 10, 0], "pal"), FACE("w:Whoa!", "pal", "wow"), HOP("w:all!", "pal")],
       words=[("w:Whoa!", "WHOA!", .74, .26, .8, "sun", (.5, .3), .8)]),
     S("paper_gz", BOARD, "Up close, the pile is made of tiny grains. And each grain is a little bit of rock. Some are jagged, and some are smooth and round.", part=1, tag="board: grains are bits of rock",
-      pcam=PBOARD, props=[b_grains()], cam2=W(BOARD, .93), fx=[PULSE("w:grains.", "#{p}bg", 2, 1.02), ON("w:jagged,", "#{p}bg-j", "a ring around a jagged grain"), ON("w:round.", "#{p}bg-o", "a ring around a round grain")],
+      pcam=PBOARD, props=[b_grains()], cam2=W(BOARD, .93), fx=[PULSE("w:grains.", "#{p}bg", 2, 1.02, "0 -320"), ON("w:jagged,", "#{p}bg-j", "a ring around a jagged grain"), ON("w:round.", "#{p}bg-o", "a ring around a round grain")],
       words=[("w:rock.", "BITS OF ROCK", .62, .2, .6, "sun", (.5, .34), .7)]),
     S("paper_gz", BOARD, "And look at all the colors! Tan grains, smoky white grains, and little black ones, too. Different rocks make different colors.", part=1, tag="board: the colors",
-      pcam=PBOARD, props=[b_grains()], cam2=W(BOARD, .93), fx=[PULSE("w:colors!", "#{p}bg", 3, 1.02), PULSE("w:black", "#{p}bg", 2, 1.03)],
+      pcam=PBOARD, props=[b_grains()], cam2=W(BOARD, .93), fx=[PULSE("w:colors!", "#{p}bg", 3, 1.02, "0 -320"), PULSE("w:black", "#{p}bg", 2, 1.03, "0 -320")],
       words=[("w:colors!", "COLORS!", .66, .2, .7, "sun", (.5, .34), .8)]),
     S("gbench", PC("gbench", 700), "Ooh, I see a white one, and a black one, side by side! But how small is just one grain?", who="pal", part=1, tag="Pal: how small?",
       cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), HOP("w:side", "pal"), FACE("w:small", "pal", "wow")],
       words=[("w:small", "HOW SMALL?", .8, .28, .7, "sun", (.5, .32), .8)]),
     S("paper_gz", BOARD, "Most grains of sand are only about as thick as a penny, or even thinner. Tiny, but you can still see them!", part=1, tag="board: as thick as a penny",
-      pcam=PBOARD, props=[b_grains()], cam2=W(BOARD, .93), fx=[ON("w:penny,", "#{p}bg-pn", "a penny's edge beside three grains"), PULSE("w:Tiny,", "#{p}bg-pn", 2, 1.04)],
+      pcam=PBOARD, props=[b_grains()], cam2=W(BOARD, .93), fx=[ON("w:penny,", "#{p}bg-pn", "a penny's edge beside three grains"), PULSE("w:Tiny,", "#{p}bg-pn", 2, 1.04, "560 -300")],
       words=[("w:penny,", "A PENNY", .3, .3, .6, "pill", (.3, .34), .7)]),
     S("gbench", PC("gbench", 700), "Bits of rock? But rocks are big, and hard, and heavy! How did they ever get so tiny?", who="pal", part=1, tag="Pal: how did rocks get so tiny?",
       cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *ARMS("w:heavy!", "pal", 45, -45, 1.0), HOP("w:tiny?", "pal")],
@@ -232,7 +234,7 @@ SHOTS = [
     # ---------------------------------------------------------------- PART 2: how does a big rock turn into sand?
     S("gmount", MW, "High on the mountain, the robots land by a big grey rock. A long crack runs right down its middle.", part=2, trans="iris", tag="the cracked rock",
       cam2=(980, 600, 1800), pcam=PMW, pcam2=W(PMW, .96), props=[ROCK()], move={"gizmo": (180, 700, .58), "pal": (420, 720, .42)},
-      fx=[FLY(0.1, "gizmo", 420, 900, 2.6), FLY(0.3, "pal", 720, 905, 2.6), FACE("w:crack", "pal", "wow"), PULSE("w:crack", "#{p}rk", 2, 1.02)],
+      fx=[FLY(0.1, "gizmo", 420, 900, 2.6), FLY(0.3, "pal", 720, 905, 2.6), FACE("w:crack", "pal", "wow"), PULSE("w:crack", "#{p}rk", 2, 1.02, "0 -170")],
       words=[("w:crack", "A CRACK!", .74, .3, .8, "sun", (.5, .32), .8)]),
     S("gmount", PC("gmount", 720), "Who cracked this big rock? Did somebody bump into it?", who="pal", part=2, tag="Pal: who cracked it?",
       cam2=PC("gmount", 660), pcam=PP("gmount"), pcam2=W(PP("gmount"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *POINT("w:rock?", "pal"), HOP("w:bump", "pal")],
@@ -241,7 +243,7 @@ SHOTS = [
       cam2=GC("gmount", 800), pcam=GP("gmount"), pcam2=W(GP("gmount"), .95), hide=["pal"], fx=[HOP("w:weather"), *WIDEARMS("w:swell"), *ARMS("w:shrink", "gizmo", 0, -80, .9, "Gizmo shows it shrinking")],
       words=[("w:weather", "THE WEATHER!", .78, .26, .6, "sun", (.5, .32), .75)]),
     S("paper_gz", BOARD, "Sunny day, a tiny bit bigger. Chilly night, a tiny bit smaller. Over and over, until cracks appear, and small pieces break off.", part=2, tag="board: hot and cool make cracks",
-      pcam=PBOARD, props=[b_crack()], cam2=W(BOARD, .93), fx=[PULSE("w:Sunny", "#{p}bc-sun", 2, 1.08), SWELL("w:bigger.", "#{p}bc-r", 2, 1.05), PULSE("w:Chilly", "#{p}bc-moon", 2, 1.08),
+      pcam=PBOARD, props=[b_crack()], cam2=W(BOARD, .93), fx=[PULSE("w:Sunny", "#{p}bc-sun", 2, 1.08, "-520 -440"), SWELL("w:bigger.", "#{p}bc-r", 2, 1.05), PULSE("w:Chilly", "#{p}bc-moon", 2, 1.08, "520 -440"),
                                                                      SWELL("w:Over", "#{p}bc-r", 4, 1.04), ON("w:cracks", "#{p}bc-c", "a crack appears"), ON("w:break", "#{p}bc-b", "small pieces break off")],
       words=[("w:cracks", "CRACK!", .5, .2, .8, "sun", (.5, .34), .8)]),
     S("gmount", ROCKC, "Water, ice and wind help, too. They break big rocks into smaller, and smaller, and smaller pieces.", part=2, tag="smaller and smaller pieces",
@@ -264,7 +266,7 @@ SHOTS = [
       fx=[ON("w:runs", "#{p}fh-a0", ""), ON("w:river,", "#{p}fh-a1", ""), ON("w:way", "#{p}fh-a2", ""), ON("w:sea.", "#{p}fh-a3", "arrows down the river to the sea")],
       words=[("w:sea.", "TO THE SEA!", .84, .5, .8, "sun", (.5, .52), .8)]),
     S("paper_gz", BOARD, "Bump, roll, tumble! In the river, the bits get worn down, smaller and smoother, like stones in a rock tumbler.", part=2, tag="board: worn smaller and smoother",
-      pcam=PBOARD, props=[b_tumble()], cam2=W(BOARD, .93), fx=[ON("w:Bump,", "#{p}bt-a", "an arrow down the river"), ON("w:worn", "#{p}bt-g1", "smaller bits"), ON("w:smoother,", "#{p}bt-g2", "round grains"), PULSE("w:tumbler.", "#{p}bt-g2", 3, 1.06)],
+      pcam=PBOARD, props=[b_tumble()], cam2=W(BOARD, .93), fx=[ON("w:Bump,", "#{p}bt-a", "an arrow down the river"), ON("w:worn", "#{p}bt-g1", "smaller bits"), ON("w:smoother,", "#{p}bt-g2", "round grains"), PULSE("w:tumbler.", "#{p}bt-g2", 3, 1.06, "510 -40")],
       words=[("w:smoother,", "SMOOTHER", .66, .2, .6, "sun", (.5, .34), .7)]),
     S("gmount", PC("gmount", 720), "So the smooth, round grains in my pile came a long, long way!", who="pal", part=2, tag="Pal: a long way",
       cam2=PC("gmount", 660), pcam=PP("gmount"), pcam2=W(PP("gmount"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), *IDEA("w:round", "pal"), HOP("w:way!", "pal")],
@@ -274,14 +276,14 @@ SHOTS = [
       words=[("w:jagged", "JAGGED", .3, .3, .7, "pill", (.5, .32), .8)]),
     # ---------------------------------------------------------------- PART 3: the beach
     S("gbeach", SW, "At the beach, the river pours into the sea. Splash! Waves roll in, and roll out, again and again, all day long.", part=3, trans="iris", tag="the waves roll in and out",
-      cam2=(1000, 600, 1760), pcam=PSW, pcam2=W(PSW, .97), props=[FOAM()], move={"gizmo": (180, 700, .6), "pal": (420, 720, .42)},
-      fx=[FLY(0.1, "gizmo", 480, 950, 2.4), FLY(0.3, "pal", 800, 960, 2.4), WASH("w:Splash!", "#{p}fm-f", 4, 1.4), FACE("w:Splash!", "pal", "happy"), HOP("w:again,", "pal"), *POINT("w:long.")],
+      cam2=(1000, 600, 1760), pcam=PSW, pcam2=W(PSW, .97), props=[FOAM()], hide=["gizmo", "pal"],
+      fx=[WASH(0.1, "#{p}fm-f", 2, 1.4), WASH("w:Splash!", "#{p}fm-f", 4, 1.4), PULSE("w:long.", "#{p}fm", 2, 1.02, "0 0")],
       words=[("w:Splash!", "SPLASH!", .7, .3, .8, "sun", (.5, .32), .8)]),
     S("gbeach", GC("gbeach", 900), "Waves and tides keep wearing the rocky bits down, until at last, they become grains of sand.", part=3, tag="Gizmo: waves and tides",
       cam2=GC("gbeach", 840), pcam=GP("gbeach"), pcam2=W(GP("gbeach"), .95), hide=["pal"], fx=[*POINT("w:Waves"), HOP("w:last,"), *IDEA("w:sand.")],
       words=[("w:sand.", "SAND!", .78, .28, .9, "sun", (.5, .32), .9)]),
-    S("gbeach", PAIR("gbeach", 1300), "And the waves keep moving the sand around. Big waves pull it out to sea, and smaller waves push it along the shore.", part=3, tag="the waves move the sand",
-      cam2=PAIR("gbeach", 1220), pcam=TWO("gbeach"), pcam2=W(TWO("gbeach"), .96), props=[FOAM()], fx=[WASH(0.1, "#{p}fm-f", 4, 1.6), *POINT("w:pull"), FACE("w:push", "pal", "happy"), HOP("w:shore.", "pal")],
+    S("gbeach", (620, 760, 1200), "And the waves keep moving the sand around. Big waves pull it out to sea, and smaller waves push it along the shore.", part=3, tag="the waves move the sand",
+      cam2=(620, 760, 1120), pcam=(620, 760, 1700), pcam2=(620, 760, 1620), props=[FOAM()], hide=["gizmo", "pal"], fx=[WASH(0.1, "#{p}fm-f", 2, 1.6), WASH("w:pull", "#{p}fm-f", 3, 1.4), PULSE("w:shore.", "#{p}fm", 2, 1.02, "0 0")],
       words=[("w:shore.", "IN AND OUT", .7, .26, .6, "sun", (.5, .3), .7)]),
     S("gbeach", PC("gbeach", 700), "So all of this sand came from mountains? Every single grain?", who="pal", part=3, tag="Pal: every grain?",
       cam2=PC("gbeach", 650), pcam=PP("gbeach"), pcam2=W(PP("gbeach"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *WIDEARMS("w:all", "pal"), HOP("w:grain?", "pal")],
@@ -298,13 +300,13 @@ SHOTS = [
       words=[("w:silliest", "SILLY!", .8, .28, .9, "sun", (.5, .32), .9)]),
     S("paper_gz", BOARD, "Some beaches have black sand, from old lava rock. Some have pink sand, from the tiny shells of tiny sea creatures. And some are white, like the parrotfish's!", part=3, tag="board: three colors of sand",
       pcam=(960, 470, 1900), props=[b_colors()], cam2=W(BOARD, .93), fx=[ON("w:black", "#{p}bo-s1", "black sand"), ON("w:pink", "#{p}bo-s2", "pink sand"), ON("w:white,", "#{p}bo-s3", "white sand")],
-      words=[("w:black", "BLACK", .26, .2, .6, "pill", (.3, .32), .6), ("w:pink", "PINK", .5, .2, .6, "pill", (.5, .32), .6), ("w:white,", "WHITE", .74, .2, .6, "pill", (.7, .32), .6)]),
+      words=[("w:black", "BLACK", .26, .2, .6, "pill", (.5, .3), .6), ("w:pink", "PINK", .5, .2, .6, "pill", (.5, .37), .6), ("w:white,", "WHITE", .74, .2, .6, "pill", (.5, .44), .6)]),
     S("gbeach", PC("gbeach", 700), "Black, pink, and white! And my castle is the tan kind, with little bits of every color.", who="pal", part=3, tag="Pal: my castle's sand",
       cam2=PC("gbeach", 650), pcam=PP("gbeach"), pcam2=W(PP("gbeach"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), *WIDEARMS("w:white!", "pal"), HOP("w:color.", "pal")],
       words=[("w:color.", "EVERY COLOR!", .8, .28, .6, "sun", (.5, .32), .75)]),
     S("gbeach", HK, "Pal scoops sand into her bucket, packs it down, and flips it over. Pat, pat, and up comes a tower!", part=3, tag="the tower goes up",
       cam2=W(HK, .95), pcam=PHK, pcam2=W(PHK, .96), props=[CASTLE()], hide=["gizmo"],
-      fx=[FACE(0.02, "pal", "happy"), LEAN("w:scoops", [12, 12, 0], "pal"), LEAN("w:flips", [-10, 0], "pal"), PULSE("w:Pat,:1", "#{p}cs", 1, 1.03),
+      fx=[FACE(0.02, "pal", "happy"), LEAN("w:scoops", [12, 12, 0], "pal"), LEAN("w:flips", [-10, 0], "pal"), PULSE("w:Pat,:1", "#{p}cs", 1, 1.03, "0 -100"),
           ("fromto", "w:up", "#{p}cs-t", {"opacity": 1, "scaleY": .2, "svgOrigin": "0 0"}, {"opacity": 1, "scaleY": 1, "svgOrigin": "0 0", "duration": .7, "ease": "back.out(2)"}, "the tower comes up"), HOP("w:tower!", "pal", 2)],
       words=[("w:tower!", "A TOWER!", .66, .28, .7, "sun", (.5, .3), .8)]),
     S("gbeach", PAIR("gbeach", 1150), "This morning, I thought sand was brown sugar. Now I know: my castle is made of tiny bits of a mountain!", who="pal", part=3, tag="Pal: bits of a mountain",
@@ -318,7 +320,7 @@ QUIZ = [S("glab", PAIR("glab", 1300), "Quiz time! How much do you remember about
           words=[("w:Quiz", "QUIZ TIME!", .82, .24, .6, "sun", (.5, .3), 1.0)])]
 _bank = {b["q"]: b for b in BANK}
 QCAM = (960, 560, 1800); PQ = (960, 600, 1900)
-QP = {"grains": ("bg", A.bd_grains, lambda: [PULSE(1.0, "#{p}bg", 3, 1.02)], lambda: [ON(.2, "#{p}bg-j", "a jagged grain"), ON(.8, "#{p}bg-o", "a round grain")]),
+QP = {"grains": ("bg", A.bd_grains, lambda: [PULSE(1.0, "#{p}bg", 3, 1.02, "0 -320")], lambda: [ON(.2, "#{p}bg-j", "a jagged grain"), ON(.8, "#{p}bg-o", "a round grain")]),
       "crack": ("bc", A.bd_crack, lambda: [SWELL(1.0, "#{p}bc-r", 6, 1.04)], lambda: [ON(.2, "#{p}bc-c", "the crack"), ON(.8, "#{p}bc-b", "pieces break off")]),
       "tumble": ("bt", A.bd_tumble, lambda: [ON(1.0, "#{p}bt-g1", "smaller bits")], lambda: [SET("#{p}bt-g1", opacity=1), ON(.2, "#{p}bt-a", "the arrow down the river"), ON(.8, "#{p}bt-g2", "round grains")]),
       "fish": ("bf", A.bd_fish, lambda: [SWIM(.3, "#{p}bf-f", 300, 2.4)], lambda: [NIBBLE(.1, "#{p}bf-f", 3), ON(.8, "#{p}bf-s", "white sand")]),
@@ -328,10 +330,10 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
     nm, fn, qf, rf = QP[b["show"]]
     PR = (lambda nm=nm, fn=fn: [B_(nm, fn, 880, .72)])
     QUIZ.append(S("paper_gz", QCAM, question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, props=PR(), cam2=W(QCAM, 1.04), pcam=PQ, pcam2=W(PQ, 1.04),
-                  fx=qf() + [PULSE(.4, "#{p}%s" % nm, 3, 1.03), PULSE("w:" + last, "#{p}%s" % nm, 5, 1.03), ("signs", f"w:{last}", options, correct, "wait:2.0")]))
+                  fx=qf() + [PULSE(.4, "#{p}%s" % nm, 3, 1.03, "0 -310"), PULSE("w:" + last, "#{p}%s" % nm, 5, 1.03, "0 -310"), ("signs", f"w:{last}", options, correct, "wait:2.0")]))
     rc = (1000, 640, 1300)
     QUIZ.append(S("paper_gz", rc, b["rev"], beat="quiz", tag=f"quiz {n}: {b['right'].lower()}", props=PR(), cam2=W(rc, 1.04), pcam=PQ, pcam2=W(PQ, 1.04),
-                  fx=rf() + [PULSE(1.2, "#{p}%s" % nm, 3, 1.03)], words=[(f"w:{b['rev'].split()[0]}", b["word"], .5, .2, .7, "sun", (.5, .3), .8)]))
+                  fx=rf() + [PULSE(1.2, "#{p}%s" % nm, 3, 1.03, "0 -310")], words=[(f"w:{b['rev'].split()[0]}", b["word"], .5, .2, .7, "sun", (.5, .3), .8)]))
 
 SHOTS += QUIZ + [
     S("gbeach", PAIR("gbeach", 1200), "Thanks for following the sand with us, friends! Next time you dig on a beach, say hi to a tiny bit of mountain!", tag="goodbye",
@@ -347,11 +349,11 @@ for _s in SHOTS:
 SHORTS = [
     {"id": "gc_ep29_short1", "title": "What Is Sand Made Of? Gizmo Explains", "band": ("WHAT IS", "SAND?"), "thumb_text": "ROCK BITS!", "part": 1,
      "extra_first": [S("gbench", PILE, "What is sand made of? This little pile has a big surprise inside!", who="pal", part=1, q=True, tag="hook: what is sand made of?", cam2=W(PILE, .95),
-                       pcam=PPILE, pcam2=W(PPILE, .96), props=[PILEP()], hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), PULSE("w:pile", "#{p}sp", 3, 1.05), HOP("w:surprise", "pal")],
+                       pcam=PPILE, pcam2=W(PPILE, .96), props=[PILEP()], hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), PULSE("w:pile", "#{p}sp", 3, 1.05, "0 -60"), HOP("w:surprise", "pal")],
                        words=[("w:made", "?", .66, .3, 1.4, "sun", (.5, .3), 1.4)])]},
     {"id": "gc_ep29_short2", "title": "How Do Big Rocks Turn Into Sand? Gizmo Explains", "band": ("WHO CRACKED", "THE ROCK?"), "thumb_text": "CRACK!", "part": 2,
      "extra_first": [S("gmount", ROCKC, "How does a big rock turn into sand? This cracked rock has a clue!", who="pal", part=2, q=True, tag="hook: rock into sand?", cam2=W(ROCKC, .95),
-                       pcam=PROCKC, pcam2=W(PROCKC, .96), props=[ROCK()], hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), PULSE("w:cracked", "#{p}rk", 3, 1.02), *POINT("w:clue!", "pal")],
+                       pcam=PROCKC, pcam2=W(PROCKC, .96), props=[ROCK()], hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), PULSE("w:cracked", "#{p}rk", 3, 1.02, "0 -170"), *POINT("w:clue!", "pal")],
                        words=[("w:sand?", "?", .72, .3, 1.4, "sun", (.5, .3), 1.4)])]},
     {"id": "gc_ep29_short3", "title": "Which Fish Makes Sand? Gizmo Explains", "band": ("FISH MADE", "THIS SAND?"), "thumb_text": "CORAL!", "part": 3,
      "extra_first": [S("paper_gz", BOARD, "Can a fish really make sand? On some beaches, it does!", who="pal", part=3, q=True, tag="hook: can a fish make sand?", cam2=W(BOARD, .93),

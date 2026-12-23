@@ -73,7 +73,7 @@ def bigrock(pid):
 
 def foam(pid):
     """the edge of a wave on the wet sand (a white foam band about x -700..700 around y 0); the engine slides -f up and down the sand"""
-    return (f'<g id="{pid}"><g id="{pid}-f"><path d="M-760 -30 Q-560 -80 -380 -30 T0 -30 T380 -30 T760 -30 V40 H-760Z" fill="{FOAM}" stroke="{WLINE}" stroke-width="8" opacity=".95"/>'
+    return (f'<g id="{pid}"><g id="{pid}-f"><path d="M-1520 -30 Q-1330 -80 -1140 -30 T-760 -30 T-380 -30 T0 -30 T380 -30 T760 -30 T1140 -30 T1520 -30 V40 H-1520Z" fill="{FOAM}" stroke="{WLINE}" stroke-width="8" opacity=".95"/>'
             f'<path d="M-640 10 q40 -16 80 0 M-220 6 q40 -16 80 0 M200 10 q40 -16 80 0 M560 6 q40 -16 80 0" stroke="{WLINE}" stroke-width="6" fill="none" stroke-linecap="round"/></g></g>')
 
 
@@ -94,9 +94,9 @@ def bd_grains(pid):
     rj = f'<g transform="translate(-150 -430)">{ring(pid + "-j", 70)}</g>'
     ro = f'<g transform="translate(150 -230)">{ring(pid + "-o", 70)}</g>'
     pn = (f'<g id="{pid}-pn" opacity="0"><g transform="translate(560 -300)"><rect x="-150" y="-230" width="300" height="420" rx="30" fill="#e8f6ff" stroke="{NAVY}" stroke-width="11"/>'
-          f'<rect x="-120" y="40" width="240" height="44" rx="10" fill="#d98a4a" stroke="{NAVY}" stroke-width="8"/><path d="M-110 62 H110" stroke="#b86a30" stroke-width="5"/>'
-          + "".join(_grain(random.Random(7 + k), x, 2, 22, c, 0) for k, (x, c) in enumerate(((-70, TAN), (0, QW), (70, BLK))))
-          + f'<path d="M-130 -150 C-60 -200 60 -200 130 -150" stroke="{ACC}" stroke-width="0"/></g></g>')
+          f'<g transform="translate(14 0) scale(1.2)"><rect x="-120" y="-10" width="120" height="44" rx="8" fill="#d98a4a" stroke="{NAVY}" stroke-width="8"/><path d="M-110 12 H-10" stroke="#b86a30" stroke-width="5"/>'
+          + "".join(_grain(random.Random(7 + k), x, 12, 22, c, 0) for k, (x, c) in enumerate(((40, TAN), (88, QW), (40, BLK))) if k < 2)
+          + _grain(random.Random(9), 64, -36, 22, BLK, 0) + '</g></g></g>')
     return f'<g id="{pid}"><g transform="translate(-140 0)">{lens}{rj}{ro}</g>{pn}</g>'
 
 

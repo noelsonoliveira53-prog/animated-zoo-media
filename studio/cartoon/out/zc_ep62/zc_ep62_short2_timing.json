@@ -1,0 +1,1974 @@
+{
+ "id": "zc_ep62_short2",
+ "total": 92.28187500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875
+ ],
+ "plan": {
+  "length": 92.3,
+  "shots": 13,
+  "visual_changes": 88,
+  "mean_gap": 1.05,
+  "longest_gap": 5.12,
+  "longest_gap_at": 78.3,
+  "over_6s": [],
+  "places": [
+   "canopy_rain",
+   "canopy"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 92.3,
+  "first_words_at": 0.42,
+  "shot_mean": 7.1,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "226/226",
+  "sync": {
+   "pauses_checked": 23,
+   "onset_err_mean_ms": 26.5,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the treetops in the rain hook: why the leaf?"
+  ],
+  [
+   0.3,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   0.3,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   0.3,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   0.3,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   2.8,
+   "action",
+   "she shakes the leaf"
+  ],
+  [
+   4.8,
+   "word",
+   "?"
+  ],
+  [
+   5.62,
+   "new shot",
+   "the treetops in the rain Lulu snaps off the leaf and lifts it"
+  ],
+  [
+   8.44,
+   "action",
+   "she reaches with a long arm"
+  ],
+  [
+   10.23,
+   "word",
+   "SNAP!"
+  ],
+  [
+   12.09,
+   "action",
+   "the leaf goes up over her head"
+  ],
+  [
+   13.84,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   14.69,
+   "new shot",
+   "the treetops in the rain the drops run off: Lulu stays dry"
+  ],
+  [
+   14.71,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   14.79,
+   "word",
+   "PLIP, PLOP!"
+  ],
+  [
+   16.84,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   16.84,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   16.84,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   16.84,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   19.1,
+   "action",
+   "lulu looks"
+  ],
+  [
+   20.41,
+   "action",
+   "lulu looks"
+  ],
+  [
+   20.41,
+   "word",
+   "DRY!"
+  ],
+  [
+   22.99,
+   "action",
+   "lulu nods"
+  ],
+  [
+   24.06,
+   "new place",
+   "the picture board (pink) fact: big leaves as umbrellas"
+  ],
+  [
+   26.79,
+   "word",
+   "RAIN!"
+  ],
+  [
+   28.56,
+   "action",
+   "the rleaf is ringed"
+  ],
+  [
+   30.74,
+   "word",
+   "AN UMBRELLA!"
+  ],
+  [
+   31.88,
+   "new place",
+   "the treetops in the rain Mango: I'm still wet"
+  ],
+  [
+   31.89,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   32.39,
+   "action",
+   "mango hops"
+  ],
+  [
+   33.39,
+   "word",
+   "CLEVER!"
+  ],
+  [
+   34.16,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   35.57,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   37.5,
+   "new shot",
+   "the treetops in the rain Lulu gives Mango a leaf"
+  ],
+  [
+   37.97,
+   "action",
+   "she reaches with a long arm"
+  ],
+  [
+   42.72,
+   "action",
+   "the leaf goes over Mango"
+  ],
+  [
+   42.72,
+   "word",
+   "FOR YOU!"
+  ],
+  [
+   43.24,
+   "action",
+   "mango hops"
+  ],
+  [
+   43.24,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   44.06,
+   "new shot",
+   "the treetops in the rain Mango under her own leaf"
+  ],
+  [
+   44.08,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   46.17,
+   "action",
+   "mango hops"
+  ],
+  [
+   46.17,
+   "word",
+   "ME TOO!"
+  ],
+  [
+   48.07,
+   "action",
+   "the drops tap the leaf"
+  ],
+  [
+   50.31,
+   "new shot",
+   "the treetops in the rain Milo: room for me?"
+  ],
+  [
+   50.33,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   50.33,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   52.62,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   52.85,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.85,
+   "word",
+   "ROOM FOR ME?"
+  ],
+  [
+   55.62,
+   "new shot",
+   "the treetops in the rain Milo snuggles under Lulu's leaf"
+  ],
+  [
+   55.83,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   55.83,
+   "action",
+   "milo flies"
+  ],
+  [
+   58.5,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   60.12,
+   "action",
+   "lulu looks"
+  ],
+  [
+   61.24,
+   "action",
+   "lulu nods"
+  ],
+  [
+   61.24,
+   "word",
+   "COSY!"
+  ],
+  [
+   63.12,
+   "new shot",
+   "the treetops in the rain the tiny waterfall"
+  ],
+  [
+   64.62,
+   "action",
+   "she shakes the leaf"
+  ],
+  [
+   65.61,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   65.61,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   65.61,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   65.61,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   69.29,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   69.29,
+   "word",
+   "SPLISH!"
+  ],
+  [
+   70.31,
+   "new shot",
+   "the treetops in the rain Mango: pitter, patter"
+  ],
+  [
+   70.33,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   70.52,
+   "action",
+   "mango looks"
+  ],
+  [
+   74.01,
+   "action",
+   "the leaf taps"
+  ],
+  [
+   74.01,
+   "word",
+   "PITTER, PATTER!"
+  ],
+  [
+   74.5,
+   "action",
+   "mango nods"
+  ],
+  [
+   75.94,
+   "new shot",
+   "the treetops in the rain they watch the rain together"
+  ],
+  [
+   75.96,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   75.96,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   76.94,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   76.94,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   76.94,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   76.94,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   78.32,
+   "word",
+   "TOGETHER"
+  ],
+  [
+   83.44,
+   "new place",
+   "the treetops the rain stops, the sun peeks out (part 2 ends)"
+  ],
+  [
+   85.29,
+   "action",
+   "mango looks"
+  ],
+  [
+   87.2,
+   "action",
+   "lulu looks"
+  ],
+  [
+   88.74,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   90.36,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   90.36,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   90.36,
+   "action",
+   "milo flies"
+  ],
+  [
+   90.36,
+   "word",
+   "SUNSHINE!"
+  ],
+  [
+   90.7,
+   "action",
+   "lulu looks"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "canopy_rain",
+   "say": "Why is this little orangutan holding a giant leaf, up over her head?",
+   "t0": 0.0,
+   "t1": 5.625,
+   "v0": 0.42,
+   "dur": 4.828791666666667,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.29
+    ],
+    [
+     "is",
+     0.29,
+     0.5
+    ],
+    [
+     "this",
+     0.5,
+     0.75
+    ],
+    [
+     "little",
+     0.75,
+     1.04
+    ],
+    [
+     "orangutan",
+     1.04,
+     1.85
+    ],
+    [
+     "holding",
+     1.85,
+     2.33
+    ],
+    [
+     "a",
+     2.33,
+     2.38
+    ],
+    [
+     "giant",
+     2.38,
+     2.96
+    ],
+    [
+     "leaf,",
+     2.96,
+     3.37
+    ],
+    [
+     "up",
+     3.77,
+     3.96
+    ],
+    [
+     "over",
+     3.96,
+     4.19
+    ],
+    [
+     "her",
+     4.19,
+     4.38
+    ],
+    [
+     "head?",
+     4.38,
+     4.829
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: why the leaf?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "The rain pours down. Lulu grabs the giant leaf, snaps its long stalk, and lifts it up, high over her head.",
+   "t0": 5.625,
+   "t1": 14.6875,
+   "v0": 5.788791666666667,
+   "dur": 8.463625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.13
+    ],
+    [
+     "rain",
+     0.13,
+     0.62
+    ],
+    [
+     "pours",
+     0.62,
+     1.14
+    ],
+    [
+     "down.",
+     1.14,
+     1.65
+    ],
+    [
+     "Lulu",
+     2.24,
+     2.65
+    ],
+    [
+     "grabs",
+     2.65,
+     3.13
+    ],
+    [
+     "the",
+     3.13,
+     3.23
+    ],
+    [
+     "giant",
+     3.23,
+     3.73
+    ],
+    [
+     "leaf,",
+     3.73,
+     4.14
+    ],
+    [
+     "snaps",
+     4.44,
+     4.97
+    ],
+    [
+     "its",
+     4.97,
+     5.17
+    ],
+    [
+     "long",
+     5.17,
+     5.56
+    ],
+    [
+     "stalk,",
+     5.56,
+     6.14
+    ],
+    [
+     "and",
+     6.14,
+     6.3
+    ],
+    [
+     "lifts",
+     6.3,
+     6.63
+    ],
+    [
+     "it",
+     6.63,
+     6.71
+    ],
+    [
+     "up,",
+     6.71,
+     7.02
+    ],
+    [
+     "high",
+     7.29,
+     7.69
+    ],
+    [
+     "over",
+     7.69,
+     7.92
+    ],
+    [
+     "her",
+     7.92,
+     8.05
+    ],
+    [
+     "head.",
+     8.05,
+     8.46
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Lulu snaps off the leaf and lifts it",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Plip, plop! The raindrops land on top of the leaf, and run off the edges. Underneath, Lulu stays nice and dry.",
+   "t0": 14.6875,
+   "t1": 24.0625,
+   "v0": 14.792416666666666,
+   "dur": 8.783666666666667,
+   "words": [
+    [
+     "Plip,",
+     0.0,
+     0.39
+    ],
+    [
+     "plop!",
+     0.39,
+     0.97
+    ],
+    [
+     "The",
+     1.24,
+     1.34
+    ],
+    [
+     "raindrops",
+     1.34,
+     2.05
+    ],
+    [
+     "land",
+     2.05,
+     2.38
+    ],
+    [
+     "on",
+     2.38,
+     2.49
+    ],
+    [
+     "top",
+     2.49,
+     2.8
+    ],
+    [
+     "of",
+     2.8,
+     2.91
+    ],
+    [
+     "the",
+     2.91,
+     3.01
+    ],
+    [
+     "leaf,",
+     3.01,
+     3.45
+    ],
+    [
+     "and",
+     3.45,
+     3.62
+    ],
+    [
+     "run",
+     3.62,
+     3.94
+    ],
+    [
+     "off",
+     3.94,
+     4.17
+    ],
+    [
+     "the",
+     4.17,
+     4.31
+    ],
+    [
+     "edges.",
+     4.31,
+     4.99
+    ],
+    [
+     "Underneath,",
+     5.62,
+     6.37
+    ],
+    [
+     "Lulu",
+     6.61,
+     7.0
+    ],
+    [
+     "stays",
+     7.0,
+     7.49
+    ],
+    [
+     "nice",
+     7.49,
+     8.02
+    ],
+    [
+     "and",
+     8.02,
+     8.2
+    ],
+    [
+     "dry.",
+     8.2,
+     8.78
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the drops run off: Lulu stays dry",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Orangutans really do this! When it rains, they hold big leaves over their heads, just like an umbrella.",
+   "t0": 24.0625,
+   "t1": 31.875,
+   "v0": 24.116083333333336,
+   "dur": 7.3715,
+   "words": [
+    [
+     "Orangutans",
+     0.0,
+     0.94
+    ],
+    [
+     "really",
+     0.94,
+     1.31
+    ],
+    [
+     "do",
+     1.31,
+     1.49
+    ],
+    [
+     "this!",
+     1.49,
+     1.93
+    ],
+    [
+     "When",
+     2.48,
+     2.59
+    ],
+    [
+     "it",
+     2.59,
+     2.67
+    ],
+    [
+     "rains,",
+     2.67,
+     3.33
+    ],
+    [
+     "they",
+     3.55,
+     3.68
+    ],
+    [
+     "hold",
+     3.68,
+     4.08
+    ],
+    [
+     "big",
+     4.08,
+     4.44
+    ],
+    [
+     "leaves",
+     4.44,
+     4.92
+    ],
+    [
+     "over",
+     4.92,
+     5.11
+    ],
+    [
+     "their",
+     5.11,
+     5.3
+    ],
+    [
+     "heads,",
+     5.3,
+     5.91
+    ],
+    [
+     "just",
+     6.06,
+     6.36
+    ],
+    [
+     "like",
+     6.36,
+     6.54
+    ],
+    [
+     "an",
+     6.54,
+     6.62
+    ],
+    [
+     "umbrella.",
+     6.62,
+     7.37
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: big leaves as umbrellas",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "A leaf umbrella! What a clever idea. But I'm still getting wetter and wetter, Lulu!",
+   "t0": 31.875,
+   "t1": 37.5,
+   "v0": 32.02758333333334,
+   "dur": 4.973041666666667,
+   "words": [
+    [
+     "A",
+     0.02,
+     0.05
+    ],
+    [
+     "leaf",
+     0.05,
+     0.36
+    ],
+    [
+     "umbrella!",
+     0.36,
+     0.81
+    ],
+    [
+     "What",
+     1.23,
+     1.33
+    ],
+    [
+     "a",
+     1.33,
+     1.36
+    ],
+    [
+     "clever",
+     1.36,
+     1.74
+    ],
+    [
+     "idea.",
+     1.74,
+     2.13
+    ],
+    [
+     "But",
+     2.13,
+     2.29
+    ],
+    [
+     "I'm",
+     2.78,
+     2.91
+    ],
+    [
+     "still",
+     2.91,
+     3.17
+    ],
+    [
+     "getting",
+     3.17,
+     3.54
+    ],
+    [
+     "wetter",
+     3.54,
+     3.89
+    ],
+    [
+     "and",
+     3.89,
+     4.0
+    ],
+    [
+     "wetter,",
+     4.0,
+     4.47
+    ],
+    [
+     "Lulu!",
+     4.47,
+     4.97
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: I'm still wet",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Lulu reaches out with her other long arm, picks one more big leaf, and gives it to Mango.",
+   "t0": 37.5,
+   "t1": 44.0625,
+   "v0": 37.540625000000006,
+   "dur": 6.2915833333333335,
+   "words": [
+    [
+     "Lulu",
+     0.01,
+     0.43
+    ],
+    [
+     "reaches",
+     0.43,
+     0.92
+    ],
+    [
+     "out",
+     0.92,
+     1.24
+    ],
+    [
+     "with",
+     1.24,
+     1.4
+    ],
+    [
+     "her",
+     1.4,
+     1.55
+    ],
+    [
+     "other",
+     1.55,
+     1.8
+    ],
+    [
+     "long",
+     1.8,
+     2.18
+    ],
+    [
+     "arm,",
+     2.18,
+     2.6
+    ],
+    [
+     "picks",
+     3.06,
+     3.41
+    ],
+    [
+     "one",
+     3.41,
+     3.73
+    ],
+    [
+     "more",
+     3.73,
+     3.99
+    ],
+    [
+     "big",
+     3.99,
+     4.3
+    ],
+    [
+     "leaf,",
+     4.3,
+     4.77
+    ],
+    [
+     "and",
+     4.97,
+     5.18
+    ],
+    [
+     "gives",
+     5.18,
+     5.46
+    ],
+    [
+     "it",
+     5.46,
+     5.57
+    ],
+    [
+     "to",
+     5.57,
+     5.7
+    ],
+    [
+     "Mango.",
+     5.7,
+     6.29
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Lulu gives Mango a leaf",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Thank you, Lulu! Now I have an umbrella too. The rain goes plip, plop, right over my head.",
+   "t0": 44.0625,
+   "t1": 50.3125,
+   "v0": 44.37220833333334,
+   "dur": 5.657791666666666,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.28
+    ],
+    [
+     "you,",
+     0.28,
+     0.43
+    ],
+    [
+     "Lulu!",
+     0.43,
+     0.85
+    ],
+    [
+     "Now",
+     1.29,
+     1.46
+    ],
+    [
+     "I",
+     1.46,
+     1.52
+    ],
+    [
+     "have",
+     1.52,
+     1.72
+    ],
+    [
+     "an",
+     1.72,
+     1.8
+    ],
+    [
+     "umbrella",
+     1.8,
+     2.22
+    ],
+    [
+     "too.",
+     2.22,
+     2.61
+    ],
+    [
+     "The",
+     2.99,
+     3.09
+    ],
+    [
+     "rain",
+     3.09,
+     3.44
+    ],
+    [
+     "goes",
+     3.44,
+     3.7
+    ],
+    [
+     "plip,",
+     3.7,
+     4.05
+    ],
+    [
+     "plop,",
+     4.05,
+     4.55
+    ],
+    [
+     "right",
+     4.55,
+     4.89
+    ],
+    [
+     "over",
+     4.89,
+     5.05
+    ],
+    [
+     "my",
+     5.05,
+     5.24
+    ],
+    [
+     "head.",
+     5.24,
+     5.658
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango under her own leaf",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Wait for me, friends! Is there room for a little wet bluebird under there?",
+   "t0": 50.3125,
+   "t1": 55.625,
+   "v0": 50.57000000000001,
+   "dur": 4.713125,
+   "words": [
+    [
+     "Wait",
+     0.0,
+     0.31
+    ],
+    [
+     "for",
+     0.31,
+     0.45
+    ],
+    [
+     "me,",
+     0.45,
+     0.7
+    ],
+    [
+     "friends!",
+     0.7,
+     1.4
+    ],
+    [
+     "Is",
+     1.86,
+     2.05
+    ],
+    [
+     "there",
+     2.05,
+     2.28
+    ],
+    [
+     "room",
+     2.28,
+     2.67
+    ],
+    [
+     "for",
+     2.67,
+     2.89
+    ],
+    [
+     "a",
+     2.89,
+     2.95
+    ],
+    [
+     "little",
+     2.95,
+     3.21
+    ],
+    [
+     "wet",
+     3.21,
+     3.44
+    ],
+    [
+     "bluebird",
+     3.44,
+     4.09
+    ],
+    [
+     "under",
+     4.09,
+     4.33
+    ],
+    [
+     "there?",
+     4.33,
+     4.71
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: room for me?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Milo zips under Lulu's big leaf, and snuggles up close beside her shoulder. Cosy, and dry!",
+   "t0": 55.625,
+   "t1": 63.125,
+   "v0": 55.823125000000005,
+   "dur": 6.9095,
+   "words": [
+    [
+     "Milo",
+     0.01,
+     0.45
+    ],
+    [
+     "zips",
+     0.45,
+     0.91
+    ],
+    [
+     "under",
+     0.91,
+     1.12
+    ],
+    [
+     "Lulu's",
+     1.12,
+     1.63
+    ],
+    [
+     "big",
+     1.63,
+     1.89
+    ],
+    [
+     "leaf,",
+     1.89,
+     2.32
+    ],
+    [
+     "and",
+     2.47,
+     2.68
+    ],
+    [
+     "snuggles",
+     2.68,
+     3.25
+    ],
+    [
+     "up",
+     3.25,
+     3.47
+    ],
+    [
+     "close",
+     3.47,
+     3.84
+    ],
+    [
+     "beside",
+     3.84,
+     4.2
+    ],
+    [
+     "her",
+     4.2,
+     4.3
+    ],
+    [
+     "shoulder.",
+     4.3,
+     4.88
+    ],
+    [
+     "Cosy,",
+     5.42,
+     6.18
+    ],
+    [
+     "and",
+     6.18,
+     6.37
+    ],
+    [
+     "dry!",
+     6.37,
+     6.91
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo snuggles under Lulu's leaf",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Lulu gives her leaf a little shake, and the water runs off it, in a tiny waterfall. Splish!",
+   "t0": 63.125,
+   "t1": 70.3125,
+   "v0": 63.272625000000005,
+   "dur": 6.69975,
+   "words": [
+    [
+     "Lulu",
+     0.01,
+     0.4
+    ],
+    [
+     "gives",
+     0.4,
+     0.65
+    ],
+    [
+     "her",
+     0.65,
+     0.74
+    ],
+    [
+     "leaf",
+     0.74,
+     1.11
+    ],
+    [
+     "a",
+     1.11,
+     1.14
+    ],
+    [
+     "little",
+     1.14,
+     1.35
+    ],
+    [
+     "shake,",
+     1.35,
+     2.11
+    ],
+    [
+     "and",
+     2.11,
+     2.27
+    ],
+    [
+     "the",
+     2.27,
+     2.34
+    ],
+    [
+     "water",
+     2.34,
+     2.83
+    ],
+    [
+     "runs",
+     2.83,
+     3.23
+    ],
+    [
+     "off",
+     3.23,
+     3.53
+    ],
+    [
+     "it,",
+     3.53,
+     3.82
+    ],
+    [
+     "in",
+     3.82,
+     3.94
+    ],
+    [
+     "a",
+     3.94,
+     3.99
+    ],
+    [
+     "tiny",
+     3.99,
+     4.59
+    ],
+    [
+     "waterfall.",
+     4.59,
+     5.35
+    ],
+    [
+     "Splish!",
+     6.02,
+     6.7
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the tiny waterfall",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Listen! The rain sounds like a little drum on our leaves. Pitter, patter, pitter, patter.",
+   "t0": 70.3125,
+   "t1": 75.9375,
+   "v0": 70.512375,
+   "dur": 5.179208333333333,
+   "words": [
+    [
+     "Listen!",
+     0.01,
+     0.51
+    ],
+    [
+     "The",
+     0.8,
+     0.88
+    ],
+    [
+     "rain",
+     0.88,
+     1.21
+    ],
+    [
+     "sounds",
+     1.21,
+     1.58
+    ],
+    [
+     "like",
+     1.58,
+     1.72
+    ],
+    [
+     "a",
+     1.72,
+     1.75
+    ],
+    [
+     "little",
+     1.75,
+     1.96
+    ],
+    [
+     "drum",
+     1.96,
+     2.34
+    ],
+    [
+     "on",
+     2.34,
+     2.44
+    ],
+    [
+     "our",
+     2.44,
+     2.52
+    ],
+    [
+     "leaves.",
+     2.52,
+     3.09
+    ],
+    [
+     "Pitter,",
+     3.5,
+     3.99
+    ],
+    [
+     "patter,",
+     3.99,
+     4.36
+    ],
+    [
+     "pitter,",
+     4.36,
+     4.72
+    ],
+    [
+     "patter.",
+     4.72,
+     5.179
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: pitter, patter",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "The three friends sit close together on the branch, and watch the rain fall over the green jungle.",
+   "t0": 75.9375,
+   "t1": 83.4375,
+   "v0": 76.23158333333335,
+   "dur": 6.800625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "three",
+     0.11,
+     0.48
+    ],
+    [
+     "friends",
+     0.48,
+     1.15
+    ],
+    [
+     "sit",
+     1.36,
+     1.67
+    ],
+    [
+     "close",
+     1.67,
+     2.09
+    ],
+    [
+     "together",
+     2.09,
+     2.61
+    ],
+    [
+     "on",
+     2.61,
+     2.75
+    ],
+    [
+     "the",
+     2.75,
+     2.83
+    ],
+    [
+     "branch,",
+     2.83,
+     3.41
+    ],
+    [
+     "and",
+     3.87,
+     4.02
+    ],
+    [
+     "watch",
+     4.02,
+     4.41
+    ],
+    [
+     "the",
+     4.41,
+     4.52
+    ],
+    [
+     "rain",
+     4.52,
+     4.98
+    ],
+    [
+     "fall",
+     4.98,
+     5.5
+    ],
+    [
+     "over",
+     5.5,
+     5.67
+    ],
+    [
+     "the",
+     5.67,
+     5.77
+    ],
+    [
+     "green",
+     5.77,
+     6.22
+    ],
+    [
+     "jungle.",
+     6.22,
+     6.8
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "they watch the rain together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Little by little, the drops get smaller and smaller, until at last, the rain stops, and the warm sun peeks out.",
+   "t0": 83.4375,
+   "t1": 91.88187500000002,
+   "v0": 83.57220833333335,
+   "dur": 7.889666666666667,
+   "words": [
+    [
+     "Little",
+     0.01,
+     0.27
+    ],
+    [
+     "by",
+     0.27,
+     0.51
+    ],
+    [
+     "little,",
+     0.51,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.98
+    ],
+    [
+     "drops",
+     0.98,
+     1.54
+    ],
+    [
+     "get",
+     1.54,
+     1.72
+    ],
+    [
+     "smaller",
+     1.72,
+     2.38
+    ],
+    [
+     "and",
+     2.38,
+     2.51
+    ],
+    [
+     "smaller,",
+     2.51,
+     3.19
+    ],
+    [
+     "until",
+     3.63,
+     3.91
+    ],
+    [
+     "at",
+     3.91,
+     3.99
+    ],
+    [
+     "last,",
+     3.99,
+     4.59
+    ],
+    [
+     "the",
+     4.59,
+     4.73
+    ],
+    [
+     "rain",
+     4.73,
+     5.17
+    ],
+    [
+     "stops,",
+     5.17,
+     5.87
+    ],
+    [
+     "and",
+     6.24,
+     6.37
+    ],
+    [
+     "the",
+     6.37,
+     6.43
+    ],
+    [
+     "warm",
+     6.43,
+     6.79
+    ],
+    [
+     "sun",
+     6.79,
+     7.13
+    ],
+    [
+     "peeks",
+     7.13,
+     7.49
+    ],
+    [
+     "out.",
+     7.49,
+     7.89
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the rain stops, the sun peeks out (part 2 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

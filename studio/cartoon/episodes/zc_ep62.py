@@ -12,7 +12,7 @@ her head; the drops run off; orangutans use big leaves as umbrellas (board); Man
 under Lulu's leaf; they watch the rain until it stops. Part 3 (sun, then sunset: a problem of bedtime): the leaf becomes a sunshade; Lulu's mom
 arrives; where do orangutans sleep? Mom bends leafy branches into a nest; a new nest almost every night (board); Lulu copies her mom: mothers
 teach their young to find fruit and build nests, young orangutans stay with their moms for years; Lulu lays her leaf over the nest as a roof
-(callback to the umbrella); orangutan means "person of the forest"; the answer; Lulu falls asleep in her nest. Quiz, goodbye, like and
+(callback to the umbrella); the answer; Lulu falls asleep in her nest. Quiz, goodbye, like and
 subscribe, intro.
 Nobody is hurt, lost, scared, trapped or alone; the rain is gentle and nobody is cold for long; nobody falls. Lulu and her mom have no voice (as
 the ostrich in zc_ep61); Mango speaks with her voice of zc_ep52.
@@ -49,9 +49,10 @@ verbatim, each under 125 characters):
  [SDZ]; when it rains they hold big leaves over their heads like an umbrella [COL, NG, LAZ, BF, FCZ]; leaves as a sunshade too [LAZ, SDZ]; they
  sleep in nests of leafy branches high in the trees, a new nest almost every night [NZ, SDZ, NG, AKL, BF], bending branches in [AKL, COL]; mothers
  teach their young how to find fruit and build nests [SDZ]; young orangutans stay with their moms for many years [NG, BF, AKL] until they can do it
- alone [NG, COL]; a roof of leaves over the nest when rain may come [AKL]; the name means "person of the forest" [NZ, COL, NG].
+ alone [NG, COL]; a roof of leaves over the nest when rain may come [AKL].
  Not facts, said as what happens in THIS story: the picnic, the drop on Mango's nose, the leaf given to Mango, Milo under the leaf, the waterfall
- off the leaf, Lulu copying one branch. Read but NOT said: numbers (years, kinds of fruit, arm span), sponges and napkins, reusing old nests.
+ off the leaf, Lulu copying one branch. Read but NOT said: numbers (years, kinds of fruit, arm span), sponges and napkins, reusing old nests, the name
+ "person of the forest" (its line was cut to fit part 3 into 90 s).
 """
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -208,9 +209,9 @@ SHOTS = [
     S("canopy_rain", **LLC(WET, 940), say="Why do orangutans use leaf umbrellas? Look! The rain pours down, and this little orangutan holds a giant leaf over her head!",
       q=True, tag="hook: the leaf umbrella in the rain", fx=[RAINFX, *DRIPS(0.4, n=8), ("face", 0.02, "lulu", "happy"), LWIG("w:giant", n=2)],
       words=[("w:rain", "DRIP, DROP!", .27, .62, .62, "pill", (.5, .74), .62), ("w:leaf", "A LEAF!", .78, .62, .7, "sun", (.5, .3), .7)]),
-    S("canopy_rain", **B1(WET, 680), say="I'm Milo the bluebird! Today Mango and I spend a rainy day with a young orangutan, way up high in the treetops.",
+    S("canopy_rain", **dict(B1(WET, 680), cam2=(1340, 150, 560)), say="I'm Milo the bluebird! Today Mango and I spend a rainy day with a young orangutan, way up high in the treetops.",
       tag="hook: Milo", fx=[RAINFX, MFLAP("w:Milo", 7), ("face", 0.02, "milo", "happy"), ("hop", "w:Mango", "milo"), ("face", "w:rainy", "milo", "wow")],
-      words=[("w:Milo", "MILO!", .3, .3, .7, "sun", (.5, .32), .7), ("w:treetops.", "UP HIGH!", .72, .7, .7, "pill", (.5, .7), .7)]),
+      words=[("w:Milo", "MILO!", .3, .3, .7, "sun", (.5, .32), .7), ("w:rainy", "A RAINY DAY", .72, .3, .6, "pill", (.5, .3), .6), ("w:treetops.", "UP HIGH!", .72, .7, .7, "pill", (.5, .7), .7)]),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # both intros enter on a cut (IMPROVE Dec 7)
     # ---------------------------------------------------------------- PART 1: the fruit tree: the picnic, fruit, long arms, the swing, the rain comes
     S("figtree", WIDE, "High in the rainforest trees, Mango hurries along a branch to visit Lulu, a young orangutan with bright orange hair.",
@@ -265,11 +266,11 @@ SHOTS = [
       words=[("w:snaps", "SNAP!", .25, .3, .8, "sun", (.5, .3), .8)]),
     S("canopy_rain", **LLC(WET), say="Plip, plop! The raindrops land on top of the leaf, and run off the edges. Underneath, Lulu stays nice and dry.", part=2,
       tag="the drops run off: Lulu stays dry", fx=[RAINFX, *DRIPS("w:land", n=7), ("face", 0.02, "lulu", "happy"), ("lookat", "w:edges.", "lulu", -8), ("lookat", "w:Underneath,", "lulu", 4), ("nod", "w:dry.", "lulu")],
-      words=[("w:Plip,", "PLIP, PLOP!", .22, .6, .58, "pill", (.5, .27), .62)]),
-    S("paper_pink", **BOARD, say="Orangutans really do this! When it rains, they hold big leaves over their heads, just like an umbrella.", part=2,
+      words=[("w:Plip,", "PLIP, PLOP!", .22, .6, .58, "pill", (.5, .27), .62), ("w:Underneath,", "DRY!", .8, .62, .7, "sun", (.84, .46), .55)]),
+    S("paper_pink", **dict(BOARD, cam2=(960, 560, 1840), pcam2=(960, 560, 2150)), say="Orangutans really do this! When it rains, they hold big leaves over their heads, just like an umbrella.", part=2,
       tag="fact: big leaves as umbrellas", props=[UMB_B()],
       fx=[RING("w:leaves", "ub", "rleaf"), *[("fromto", 0.3, "#{p}ub-drop%d" % k, {"y": -40, "opacity": 1}, {"y": 120, "opacity": 0, "duration": .8, "repeat": 6, "repeatDelay": .2, "delay": k * .3, "ease": "power2.in"}, "") for k in range(3)]],
-      words=[("w:umbrella.", "AN UMBRELLA!", .5, .22, .55, "sun", (.5, .26), .45)]),
+      words=[("w:rains,", "RAIN!", .2, .7, .7, "pill", (.3, .7), .6), ("w:umbrella.", "AN UMBRELLA!", .5, .22, .55, "sun", (.5, .26), .45)]),
     S("canopy_rain", **MAC(WET), say="A leaf umbrella! What a clever idea. But I'm still getting wetter and wetter, Lulu!", who="mango", part=2,
       tag="Mango: I'm still wet", fx=[RAINFX, ("face", 0.02, "mango", "happy"), ("hop", "w:umbrella!", "mango"), ("face", "w:But", "mango", "wow"), ("arm", "w:wetter", "mango", "r", -100)],
       words=[("w:clever", "CLEVER!", .72, .24, .8, "sun", (.5, .3), .8)]),
@@ -362,10 +363,12 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
     place, board, bfx = QB[kind]
     right = options[correct]
     last = question.rstrip("?").split()[-1] + "?"
-    QUIZ.append(S(place, (960, 560, 1500), question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, pcam=(960, 560, 1900), props=[board()],
-                  fx=bfx + [("signs", f"w:{last}", options, correct, "wait:2.0")]))
+    bn = board()[0]
+    PULSE = lambda at: ("to", at, "#{p}%s_w" % bn, {"scale": 1.08, "transformOrigin": "50% 50%", "duration": .5, "yoyo": True, "repeat": 1, "ease": "sine.inOut"}, "the picture pulses")
+    QUIZ.append(S(place, (960, 560, 1500), question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, pcam=(960, 560, 1900), cam2=(960, 560, 1760), pcam2=(960, 560, 2150), props=[board()],
+                  fx=bfx + [PULSE(1.6), PULSE(3.6), ("signs", f"w:{last}", options, correct, "wait:2.0")]))
     QUIZ.append(S(place, (960, 560, 1600), line, beat="quiz", tag=f"quiz {n}: {right.lower()}", pcam=(960, 560, 1900), cam2=(960, 560, 1680), pcam2=(960, 560, 1980),
-                  props=[board()], fx=bfx, words=[(f"w:{line.split()[0]}", word, .5, .2, .9, "sun", (.5, .3), .8)]))
+                  props=[board()], fx=bfx + [PULSE(0.1)], words=[(f"w:{line.split()[0]}", word, .5, .2, .9, "sun", (.5, .3), .8)]))
 
 SHOTS += QUIZ + [
     # ---------------------------------------------------------------- GOODBYE + LIKE AND SUBSCRIBE + the main intro again
@@ -401,13 +404,13 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep62": {"place": "canopy_rain", "cam": (1080, 250, 900), "actors": [("orangutan_leaf", 1080, 418, .62, False, "")],
-                "words": [("DRIP, DROP!", 1560, 300, 140, "sun", -5)]},
-    "zc_ep62_short1": {"place": "figtree", "cam": (1060, 280, 800), "actors": [("orangutan", 1060, 418, .62, False, "")],
+    "zc_ep62": {"place": "canopy_rain", "cam": (1120, 230, 960), "actors": [("orangutan_leaf", 1080, 418, .62, False, "")],
+                "words": [("DRIP, DROP!", 1490, 600, 120, "sun", -5)]},
+    "zc_ep62_short1": {"place": "figtree", "cam": (1060, 300, 640), "actors": [("orangutan", 1060, 418, .62, False, "")],
                        "words": [("UP HIGH!", 540, 1640, 160, "sun")]},
-    "zc_ep62_short2": {"place": "canopy_rain", "cam": (1080, 230, 900), "actors": [("orangutan_leaf", 1080, 418, .62, False, "")],
+    "zc_ep62_short2": {"place": "canopy_rain", "cam": (1090, 220, 780), "actors": [("orangutan_leaf", 1080, 418, .62, False, "")],
                        "words": [("STAY DRY!", 540, 1640, 150, "sun")]},
-    "zc_ep62_short3": {"place": "canopy_eve", "cam": (1080, 300, 800), "actors": [("orangutan", 1080, 458, .62, False, 'gsap.set("#P-shut",{opacity:1});')],
+    "zc_ep62_short3": {"place": "canopy_eve", "cam": (1080, 300, 860), "actors": [("orangutan", 1080, 458, .62, False, 'gsap.set("#P-shut",{opacity:1});')],
                        "props": [(lambda q: A.nest(q, roof=True).replace('opacity="0"', 'opacity="1"'), 1080, 432, .62)],
                        "words": [("COSY BED!", 540, 1640, 150, "sun")]},
 }

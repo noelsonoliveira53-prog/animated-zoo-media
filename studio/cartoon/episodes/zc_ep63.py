@@ -117,7 +117,7 @@ def S(place, cam, say="", **kw):
 
 EP = {"id": "zc_ep63", "nest": True, "beat": True, "voice": "af_heart", "speed": 0.8, "gap": 0.42, "music": 0.5, "lead_in": 0.3, "tail": 1.0,
       "cast": {"milo": {"voice": "af_heart", "speed": .8}, "poppy": {"voice": "af_jessica", "speed": .88, "pitch": 4, "formant": 1.2, "gain": .9}},
-      "title": "Why Do Walruses Have Long Tusks?", "thumb_text": "HEAVE-HO!", "series": "Animal Facts with Milo",
+      "title": "Why Do Walruses Have Long Tusks?", "thumb_text": "HOOK ON!", "series": "Animal Facts with Milo",
       "description": ("Why do walruses have long tusks? At the edge of the Arctic sea ice, Poppy the polar bear cub sees two long, white tusks "
                       "hook over the edge of the ice... and up comes a big, whiskery walrus! Heave-ho! A gentle Arctic animal story with Milo the "
                       "bluebird for ages 2-6, with a little quiz at the end.\n"
@@ -438,14 +438,14 @@ SHORTS = [
 
 # thumbnails (thumb.py): one big object, 1-2 words, none of the title's words, no watermark
 THUMBS = {
-    "zc_ep63": {"place": "iceedge", "cam": (900, 560, 1500), "actors": [("bear", 330, 858, .9, False, "")],
-                "props": [(C13.water_front, 2580, IS, 1.0), (A.hooks_thumb, 1170, 868, 1.0)],
-                "words": [("HEAVE-HO!", 1150, 200, 160, "sun", -4)]},
+    "zc_ep63": {"place": "iceedge", "cam": (900, 560, 1500), "actors": [("bear", 260, 858, .9, False, "")],
+                "props": [(C13.water_front, 2580, IS, 1.0), (lambda q: A.walrus(q, 0), 1200, 866, .92)],
+                "words": [("HOOK ON!", 1220, 210, 160, "sun", -4)]},
     "zc_ep63_short1": {"place": "iceedge", "cam": (900, 640, 900), "actors": [],
                        "props": [(C13.water_front, 2580, IS, 1.0), (A.hooks_thumb, 900, 868, 1.0)],
                        "words": [("UP WE GO!", 540, 1640, 150, "sun")]},
     "zc_ep63_short2": {"place": "paper", "cam": (960, 560, 1100), "actors": [], "props": [(A.whiskboard, 960, 560, 1.0)],
                        "words": [("WHISKERS!", 540, 1640, 140, "sun")]},
-    "zc_ep63_short3": {"place": "paper_pink", "cam": (960, 560, 1100), "actors": [], "props": [(A.twoboard, 960, 560, 1.0)],
+    "zc_ep63_short3": {"place": "iceedge", "cam": (940, 680, 1120), "actors": [], "props": [(C13.water_front, 2580, IS, 1.0), (lambda q: A.walrus(q, 0), 880, 866, .5), (lambda q: A.walrus(q, 0), 1120, 866, .34)],
                        "words": [("BOTH!", 540, 1640, 170, "sun")]},
 }

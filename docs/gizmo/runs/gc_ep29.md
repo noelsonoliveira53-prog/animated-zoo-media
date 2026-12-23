@@ -41,3 +41,15 @@ How the voices and music sound to a person (listen.py measures, it does not hear
 frames only for the shots that changed and the quiz reveals (the other shots were looked at in render 1, whose shot plan is the same); no dub tracks (the rule waits for
 Noelson's yes). Noelson has not seen the new props (sandcastle, sand pile, cracked rock, parrotfish, the sand boards).
 The six held old-style Shorts (hold_flow_rebuild) were not rebuilt in this run.
+
+## Upload
+- Dec 23 about 1:05-1:30 AM ET, built-in browser on the PC; no other upload commit in the 30 minutes before; no sign-in page, no limit message. Uploads in the last 24 hours
+  before these four: 12 of 20 by upload_guard's count.
+- Studio was on The Animated Zoo; switched with avatar menu > Switch account > Gizmo Explains; drawer name "Gizmo Explains" and URL id UCJaMYOrKCEA54kaOMyYNiKQ read before
+  arming (zup refuses any other) and in zread before every Schedule; window.__SHA = af00ae8, __PLAN = upload_plan_gizmo_v3.json (helpers pasted from studio-upload2.js
+  with zmeta reading __PLAN and zup checking Gizmo); upload_guard OK TO UPLOAD x4; zlive live = [] for all four titles (30 rows read on each list; gc_ep28 and its
+  Short 1 found as controls); armed file sizes equal the local files.
+- Each Schedule click brought "We're still checking your content" (a notice, Got it). Confirmations read the planned dates and times; read back on the lists as Scheduled.
+- Scheduled: gc_ep29 f3jLu7eAWFo Dec 24 2:10 PM; short1 h57c3SBiYlg Dec 25 7:10 PM; short2 QBlqqQUkI04 Dec 26 12:10 PM; short3 Nbb0VPHegO0 Dec 27 8:10 AM; made for
+  kids, custom thumbnails. Each id recorded, committed and pushed right after its confirmation.
+- Studio switched back to The Animated Zoo at the end; drawer name and id (UC1YuY8nqnViTtm85qxE_M1w) read.

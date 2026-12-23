@@ -49,7 +49,7 @@ def bg_thorntree_eve(p):
 
 
 def bg_thorntop(p):
-    far = art._sky(p, "#7fd0ff", "#e4f6ff") + art._cloud(p + "c1", 520, 620, 1.2) + art._cloud(p + "c2", 1500, 760, .9)
+    far = art._sky(p, "#7fd0ff", "#e4f6ff", -900, 2100) + art._cloud(p + "c1", 520, 620, 1.2) + art._cloud(p + "c2", 1500, 760, .9)
     leaves = "".join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="{c}"/>' for x, y, rx, ry, c in
                      ((300, -40, 520, 170, "#57803a"), (1200, -70, 640, 190, "#6f9a4a"), (2000, -30, 520, 190, "#57803a"),
                       (760, 40, 300, 110, "#6f9a4a"), (1700, 60, 360, 120, "#86b25a"), (-160, 60, 300, 120, "#6f9a4a")))
@@ -156,4 +156,4 @@ def weaver_thumb(p):
     n = nest(p + "n").replace('stroke-width="8"', 'stroke-width="11"')
     b = weaver(p + "b", up=True)
     return (f'<g id="{p}"><g transform="translate(300 -230)">{n}</g>'
-            f'<g transform="translate(-110 120) rotate(-8) scale(1.25)">{b}</g></g>')
+            f'<g transform="translate(40 -10) rotate(-6) scale(1.3)">{b}</g></g>')

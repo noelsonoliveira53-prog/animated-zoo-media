@@ -418,5 +418,5 @@ SHOTS += QUIZ + [
 THUMBS = {
     "za_ep74": {"place": "thorntop", "cam": (960, 540, 1920), "actors": [],
                 "props": [(A.weaver_thumb, 1160, 520, 2.0)],
-                "words": [("KNOT, KNOT!", 500, 260, 170, "sun", -6)]},
+                "words": [("KNOT, KNOT!", 470, 330, 138, "sun", -6)]},
 }

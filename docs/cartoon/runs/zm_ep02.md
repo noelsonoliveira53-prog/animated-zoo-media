@@ -7,6 +7,9 @@ Session session_014CFVfZB6DodRNEHiCofZXX (song task, Dec 23 2026, started 3:36 A
 names `Documents\ZooBlender`. The folder was asked for once at about 3:40 AM; the prompt waits on the PC for about two hours. So the three song
 jobs are not on the PC, and status.txt / worker.log could not be read (whether the render worker runs is not known).
 
+**Checked again at 5:36 AM ET:** still no connected folder. The run stopped here; the folder was not asked for a second time. Nothing was sung, rendered or uploaded.
+The next song run finishes this one first (move the entry to a free 4:30 PM slot); it needs `Documents\ZooBlender` attached.
+
 ## What exists and was checked
 - Lyrics, 33 lines (songs/zm_ep02.song.json, 140 s, seeds a 2101, b 2202, c 2303). Every fact read at its source Dec 23; quotes in the episode header.
   Not sung because no source says it: that hedgehogs greet by sniffing (Hazel only sniffs the air).

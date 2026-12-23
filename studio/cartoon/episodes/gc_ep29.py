@@ -211,7 +211,7 @@ SHOTS = [
       fx=[("show", "w:leans", "mg"), ("fromto", "w:leans", "#{p}mg-m", {"y": -120}, {"y": 0, "duration": .8, "ease": "power2.out"}, "the magnifier comes over the pile"), LEAN("w:leans", [10, 10, 10, 0], "pal"), FACE("w:Whoa!", "pal", "wow"), HOP("w:all!", "pal")],
       words=[("w:Whoa!", "WHOA!", .74, .26, .8, "sun", (.5, .3), .8)]),
     S("paper_gz", BOARD, "Up close, the pile is made of tiny grains. And each grain is a little bit of rock. Some are jagged, and some are smooth and round.", part=1, tag="board: grains are bits of rock",
-      pcam=PBOARD, props=[b_grains()], cam2=W(BOARD, .93), fx=[PULSE("w:grains.", "#{p}bg", 2, 1.02, "0 -320"), ON("w:jagged,", "#{p}bg-j", "a ring around a jagged grain"), ON("w:round.", "#{p}bg-o", "a ring around a round grain")],
+      pcam=(880, 560, 1500), pcam2=(875, 590, 1150), props=[b_grains()], cam2=W(BOARD, .93), fx=[PULSE("w:grains.", "#{p}bg", 2, 1.02, "0 -320"), PULSE("w:little", "#{p}bg", 2, 1.08, "0 -320"), ON("w:jagged,", "#{p}bg-j", "a ring around a jagged grain"), ON("w:round.", "#{p}bg-o", "a ring around a round grain")],
       words=[("w:rock.", "BITS OF ROCK", .62, .2, .6, "sun", (.5, .34), .7)]),
     S("paper_gz", BOARD, "And look at all the colors! Tan grains, smoky white grains, and little black ones, too. Different rocks make different colors.", part=1, tag="board: the colors",
       pcam=PBOARD, props=[b_grains()], cam2=W(BOARD, .93), fx=[PULSE("w:colors!", "#{p}bg", 3, 1.02, "0 -320"), PULSE("w:black", "#{p}bg", 2, 1.03, "0 -320")],
@@ -230,7 +230,7 @@ SHOTS = [
       words=[("w:mountain!", "A MOUNTAIN!", .78, .26, .6, "sun", (.5, .32), .75)]),
     S("gbench", PAIR("gbench", 1150), "A mountain? Then that's where sand is made! Come on, Gizmo, let's fly up and see it!", who="pal", part=1, tag="Pal: up we fly",
       cam2=PAIR("gbench", 1250), pcam=TWO("gbench"), pcam2=W(TWO("gbench"), 1.05), fx=[FACE(0.02, "pal", "happy"), HOP("w:made!", "pal"), FLY("w:fly", "gizmo", 640, -260, 1.6), FLY("w:fly", "pal", 900, -240, 1.6)],
-      words=[("w:made!", "UP WE GO!", .3, .3, .7, "sun", (.5, .32), .8)]),
+      words=[("w:made!", "UP WE GO!", .76, .22, .7, "sun", (.5, .32), .8)]),
     # ---------------------------------------------------------------- PART 2: how does a big rock turn into sand?
     S("gmount", MW, "High on the mountain, the robots land by a big grey rock. A long crack runs right down its middle.", part=2, trans="iris", tag="the cracked rock",
       cam2=(980, 600, 1800), pcam=PMW, pcam2=W(PMW, .96), props=[ROCK()], move={"gizmo": (180, 700, .58), "pal": (420, 720, .42)},
@@ -276,7 +276,7 @@ SHOTS = [
       words=[("w:way!", "A LONG WAY!", .8, .28, .7, "sun", (.5, .32), .8)]),
     S("gmount", PAIR("gmount", 1150), "That's right! The jagged ones haven't traveled as far. Now, we ride the river down to the beach!", part=2, tag="Gizmo: down to the beach",
       cam2=PAIR("gmount", 1250), pcam=TWO("gmount"), pcam2=W(TWO("gmount"), 1.05), fx=[HOP("w:right!"), *POINT("w:jagged"), FLY("w:ride", "gizmo", 760, -260, 1.8), FLY("w:ride", "pal", 1040, -240, 1.8)],
-      words=[("w:jagged", "JAGGED", .3, .3, .7, "pill", (.5, .32), .8)]),
+      words=[("w:jagged", "JAGGED", .76, .22, .7, "pill", (.5, .32), .8)]),
     # ---------------------------------------------------------------- PART 3: the beach
     S("gbeach", SW, "At the beach, the river pours into the sea. Splash! Waves roll in, and roll out, again and again, all day long.", part=3, trans="iris", tag="the waves roll in and out",
       cam2=(1000, 600, 1760), pcam=PSW, pcam2=W(PSW, .97), props=[FOAM()], hide=["gizmo", "pal"],

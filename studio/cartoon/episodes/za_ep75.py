@@ -19,7 +19,7 @@ the rhyme, then the tune on instruments. Ending: the sun comes up, the fog melts
 first morning's zip), and Sandy slides down the steep side on purpose, whee (the callback to obstacle 1). Quiz, goodbye, like-and-subscribe,
 the main intro. Nobody is hurt, lost, crying, trapped or chased; Sandy's slide is a gentle, laughing slide on soft sand.
 
-FACTS, read at the source on Dec 23 2026, about 9:40 AM ET (pages found by a web search and read by the session's page reader, which quoted
+FACTS, read at the source on Dec 23 2026, about 9:15 AM ET (pages found by a web search and read by the session's page reader, which quoted
 them verbatim, each under 125 characters; the Nature page showed only its abstract and is not used):
  [WP]  Wikipedia, Onymacris unguicularis (stored copy of Sep 4 2026): "native to the Namib Desert of southwestern Africa"; "angling their
        heads toward the ground and lifting their dorsal side towards the wind"; "fog water condenses on the surface of the beetle's elytra
@@ -270,9 +270,9 @@ SHOTS = [
     S("fogdawn", SC("fogdawn", stage=DAWN), "Milo? Milo, where are you? I can only hear your wings going flap, flap, flap.", who="sandy", beat="obstacle2", tag="Sandy: where are you, Milo?",
       actors=DAWN, hide=["milo"], fx=[("face", 0.02, "sandy", "wow"), LOOK(0.02, 24), LOOK("w:where", 30), ("blinkslow", "w:hear", "sandy", 1), LOOK("w:flap,:1", 18), LOOK("w:flap.", 28)],
       words=[("w:where", "MILO?", .26, .3, .8, "sun"), ("w:flap,:1", "FLAP, FLAP!", .26, .46, .56, "pill")]),
-    S("fogdawn", (640, 560, 1300), "Milo flutters back down. The fog is as thick as milk up there, Sandy! I couldn't see any beetle at all.", beat="obstacle2", tag="Milo comes back: thick as milk",
-      cam2=(660, 580, 1200), actors=[SA(330), MI(1100, 300)], props=[VEIL(330, .6)],
-      fx=[("face", 0.02, "sandy", "happy"), ("fly", 0.1, "milo", 700, 470, 2.2), ("flap", "w:flutters", "milo", 4), ("face", "w:thick", "milo", "wow"), ("hop", "w:milk", "milo"), ("face", "w:couldn't", "milo", "sad"), LOOK("w:Sandy!", 12)],
+    S("fogdawn", (700, 600, 1500), "Milo flutters back down. The fog is as thick as milk up there, Sandy! I couldn't see any beetle at all.", beat="obstacle2", tag="Milo comes back: thick as milk",
+      cam2=(720, 620, 1400), actors=[SA(330), MI(1100, 400)], props=[VEIL(330, .6)],
+      fx=[("face", 0.02, "sandy", "happy"), ("fly", 0.1, "milo", 760, 610, 2.2), ("flap", "w:flutters", "milo", 4), ("face", "w:thick", "milo", "wow"), ("hop", "w:milk", "milo"), ("face", "w:couldn't", "milo", "sad"), LOOK("w:Sandy!", 12)],
       words=[("w:milk", "THICK AS MILK!", .3, .26, .5, "pill")]),
     # ------------------------------------------------------------ OBSTACLE 3: the beetle is tiny and fast
     S("fogdawn", WIDE, "So they wait, and slowly the fog gets thinner. Then, down the dune comes the little beetle, running on six thin legs. Zip, zip, zip!", trans="cut", beat="obstacle3", tag="the fog thins; the beetle zips down",
@@ -295,7 +295,7 @@ SHOTS = [
       actors=SUN, hide=["milo"], fx=[*LYING(), ("face", 0.02, "sandy", "sad"), LOOK(0.02, 10), LOOK("w:see,", 18), LOOK("w:catch.", 6), ("blinkslow", "w:never", "sandy", 1)],
       words=[("w:climb,", "TOO STEEP", .26, .26, .46, "pill"), ("w:see,", "TOO FOGGY", .26, .38, .46, "pill"), ("w:catch.", "TOO FAST", .26, .5, .46, "pill")]),
     S("sundune", (640, 720, 1300), "Milo hops down beside her. You know, Sandy, the beetle only came out when the fog came. Maybe the fog is part of the secret.", beat="low", tag="Milo: the fog is part of the secret",
-      cam2=(660, 730, 1200), actors=[SA(400), MI(760, 500)], fx=[*LYING(), ("face", 0.02, "sandy", "sad"), ("fly", 0.1, "milo", 800, GND, 1.4), ("hop", "w:know,", "milo"), ("face", "w:know,", "milo", "happy"), ("hop", "w:secret.", "milo"), LOOK("w:Sandy,", 14)],
+      cam2=(660, 730, 1200), actors=[SA(400), MI(760, 640)], fx=[*LYING(), ("face", 0.02, "sandy", "sad"), ("fly", 0.1, "milo", 800, GND, 1.4), ("hop", "w:know,", "milo"), ("face", "w:know,", "milo", "happy"), ("hop", "w:secret.", "milo"), LOOK("w:Sandy,", 14)],
       words=[("w:secret.", "THE FOG?", .3, .26, .6, "sun")]),
     # ------------------------------------------------------------ SOLUTION: Sandy's own idea: go up the back of the dune, before the fog
     S("night", WIDE, "That night, by the camp, Sandy looks up at the big dark dune. And she thinks, and thinks, about which way the beetle ran.", trans="iris", beat="solution", tag="night: Sandy thinks",
@@ -428,5 +428,5 @@ SHOTS += QUIZ + [
 THUMBS = {
     "za_ep75": {"place": "dunecrest", "cam": (960, 540, 1920), "actors": [],
                 "props": [(A.thumb_hs, 1180, 900, 2.4)],
-                "words": [("FOG DRINK!", 520, 300, 190, "sun", -6)]},
+                "words": [("FOG", 360, 250, 210, "sun", -6), ("DRINK!", 420, 470, 210, "sun", -6)]},
 }

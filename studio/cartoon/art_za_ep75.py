@@ -10,9 +10,9 @@ measured 23 degrees (Wikipedia, PMC). The big white eye, the smile, the blue-gre
 
 Places (every sky runs to y 1100; actors stand at y 935):
   "fogdawn"   early morning: a lilac-and-peach sky, ONE big dune, its crest at (1250, 330), its steep face down to the left (foot at about
-              x 600), its gentle back running down to the right; soft fog in the backdrop (#<p>fog, tween its opacity and x), behind the actors.
+              x 600), its gentle back running down to the right; soft fog in the backdrop (id <p>_fog, so an episode tweens "#{p}fog": opacity and x), behind the actors.
   "sundune"   the same dune with the sun up (blue sky, the sun low on the left), no fog.
-  "dunecrest" on the top of the dune in the fog: a sand ridge from y 900 down, pale dunes far off in the fog, fog bands (#<p>fog) behind.
+  "dunecrest" on the top of the dune in the fog: a sand ridge from y 900 down, pale dunes far off in the fog, fog bands (id <p>_fog, "#{p}fog") behind.
   "crestsun"  the same top with the sun up, no fog.
 Props (drawn IN FRONT of the actors, in the order they are listed):
   beetle(p)      the beetle walking, side view facing RIGHT, feet on y 0, about 330 long and 190 tall at scale 1. Parts: -in, -legs (wiggle
@@ -117,7 +117,7 @@ def _fog(p, y0, op=.55, seed=7):
     r = random.Random(seed)
     bands = "".join(f'<ellipse cx="{r.uniform(-400, 2300):.0f}" cy="{y0 + r.uniform(-90, 150):.0f}" rx="{r.uniform(280, 520):.0f}" ry="{r.uniform(40, 80):.0f}" fill="#fdfaff" opacity="{r.uniform(.5, .9):.2f}"/>'
                     for _ in range(16))
-    return f'<g id="{p}fog" opacity="{op}">{bands}</g>'
+    return f'<g id="{p}_fog" opacity="{op}">{bands}</g>'
 
 
 DUNE = "M-500 1100 L-500 930 L560 930 C760 860 1020 560 1250 330 C1420 420 1800 600 2420 760 L2420 1100Z"
@@ -161,7 +161,7 @@ def _crest(sun):
 
 def bg_dunecrest(p):
     far = (art._sky(p, "#c8c4e2", "#f5e3d6", y0=-1900, y1=1100) + art._dune(700, 40, "#e8d2c6", 755) + art._dune(780, 30, "#e3c6b4", 756)
-           + _fog(p + "f", 640, .8, 11).replace(f'id="{p}ffog"', f'id="{p}ffar"'))
+           + _fog(p + "f", 640, .8, 11).replace(f'id="{p}f_fog"', f'id="{p}ffar"'))
     mid = _fog(p, 760, .7, 13)
     near = _crest(False)
     return far, mid, near
@@ -204,4 +204,5 @@ def thumb_hs(p):
     fog = "".join(f'<ellipse cx="{x}" cy="{y}" rx="{w}" ry="46" fill="#fff" opacity=".55"/>' for x, y, w in ((-700, -520, 360), (600, -640, 420), (-300, -760, 300), (760, -300, 300)))
     crest = ('<path d="M-1100 40 C-600 0 -200 -10 0 -12 C300 -10 700 0 1100 40 L1100 600 L-1100 600Z" fill="#e0b48c"/>'
              '<path d="M-1100 40 C-600 0 -200 -10 0 -12 C300 -10 700 0 1100 40" stroke="#f3d6bc" stroke-width="16" fill="none"/>')
-    return f'<g id="{p}">{fog}{crest}<g transform="translate(-40 -6)">{headstand(p + "h")}</g></g>'
+    hs = headstand(p + "h").replace(f'<g id="{p}h-roll">', f'<g id="{p}h-roll" opacity="0">')      # the rolling drop is for the films only
+    return f'<g id="{p}">{fog}{crest}<g transform="translate(-40 -6)">{hs}</g></g>'

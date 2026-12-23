@@ -706,3 +706,15 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-12-22: Songs of 156 s are padded with repeats: ask for 140 s, cut a repeated phrase with song_cut.py (why: takes a and b sang the chorus again after the ending)
 - 2026-12-22: Stills with the REAL song moved every cut and showed five defects the stand-in timing had not: always look at every shot again after the song is in (why: stills of zm_ep01)
 - 2026-12-22: Finished file, first render: Milo's tuft left the picture when he hopped in "Tumble dips his trunk", his feet hung at the top edge in "Tumble drinks", the goodbye stood 8.2 s without a change. Fixed in the second render (studio/cartoon/topcut.py finds such frames) (why: frames of the finished video, pace_check)
+
+## 2026-12-23 (Gizmo daily run): gc_ep29 "Where Does Sand Come From?" (full list in docs/gizmo/runs/gc_ep29.md)
+- Plan r1: a line's last word "it." got a negative length and counted as unplaced (word sync 749/750): reworded the line. Parts 79 / 93 / 69 s: lines added and cut to 85 / 89 / 87. FIXED (plan).
+- Stills 16:9: Gizmo half out of frame in the bench-pile and the mountain-rock views; a wave's foam prop drawn over both robots (props draw in front): beach wave shots now show the shore with the robots hidden; the foam band ended inside the picture (widened); a stray filled path drew a black arc in the penny panel. FIXED (stills r2-r3).
+- Stills 9:16: Pal and Gizmo cut at the left in the pile and rock views (9:16 cameras recentred); BLACK / PINK / WHITE stacked on one spot (one row each). FIXED (stills).
+- A PULSE with transformOrigin "50% 50%" on a whole board: given a fixed svgOrigin (a bounding-box origin is measured from what is drawn when the tween starts). FIXED (precaution; the boards looked right in the frames).
+- pace_check on the first render: 8.8 s on the day/night board (a 5% swell is not a change): the sun and moon now dim and light in turn. FIXED (second render: longest 7.5 s).
+- pace_check on Shorts 1-3: the grains board, the crack board and the shore shot sat still for 8.8-9.5 s in 9:16 (small changes in a wide 9:16 view): each got its own 9:16 push-in (pcam -> pcam2). FIXED (re-renders: longest 6.2 / 7.8 / 7.8 s).
+- Frames of the first render: UP WE GO! and JAGGED on Gizmo's head in two pair shots: moved to the top right. FIXED (third render).
+- Thumbnails: TINY ROCKS! touched Pal's antenna; the lens and the rock cut by the 9:16 thumbnail frame. FIXED (looked at again).
+- process: a cue on a word said twice ("Over and over,") fires on the first one even with the comma: write "w:over:2".
+- LEFT: the iris wipe disc (engine); in Short 2 the sun on the day/night board touches the left edge at the end of the push-in; Gizmo passes under the watermark corner for about a second as he flies off the mountain (Short 2 1:30, explainer about 3:22); a seashell in the beach background sits behind the caption line; the coral at the left edge of Short 3's thumbnail.

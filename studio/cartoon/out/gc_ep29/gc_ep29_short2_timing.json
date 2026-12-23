@@ -1,0 +1,1994 @@
+{
+ "id": "gc_ep29_short2",
+ "total": 94.37554166666669,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.4,
+  "shots": 14,
+  "visual_changes": 77,
+  "mean_gap": 1.23,
+  "longest_gap": 5.32,
+  "longest_gap_at": 4.7,
+  "over_6s": [],
+  "places": [
+   "gmount",
+   "ghills"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 94.4,
+  "first_words_at": 0.42,
+  "shot_mean": 6.74,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "237/237",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 22.8,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the rocky mountain top where the stream begins hook: rock into sand?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   1.83,
+   "word",
+   "?"
+  ],
+  [
+   3.04,
+   "action",
+   "it pulses"
+  ],
+  [
+   3.45,
+   "action",
+   "pal points"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the rocky mountain top where the stream begins the cracked rock"
+  ],
+  [
+   4.47,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   4.67,
+   "action",
+   "pal flies"
+  ],
+  [
+   9.99,
+   "action",
+   "it pulses"
+  ],
+  [
+   9.99,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   9.99,
+   "word",
+   "A CRACK!"
+  ],
+  [
+   12.5,
+   "new shot",
+   "the rocky mountain top where the stream begins Pal: who cracked it?"
+  ],
+  [
+   12.52,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   13.55,
+   "action",
+   "pal points"
+  ],
+  [
+   14.98,
+   "action",
+   "pal hops"
+  ],
+  [
+   14.98,
+   "word",
+   "BUMP?"
+  ],
+  [
+   16.25,
+   "new shot",
+   "the rocky mountain top where the stream begins Gizmo: the weather did"
+  ],
+  [
+   18.45,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   18.45,
+   "word",
+   "THE WEATHER!"
+  ],
+  [
+   22.26,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   23.82,
+   "action",
+   "Gizmo shows it shrinking"
+  ],
+  [
+   25.0,
+   "new place",
+   "the picture board (blueprint) board: hot and cool make cracks"
+  ],
+  [
+   25.18,
+   "action",
+   "it pulses"
+  ],
+  [
+   26.75,
+   "action",
+   "the rock swells and shrinks a tiny bit"
+  ],
+  [
+   27.78,
+   "action",
+   "it pulses"
+  ],
+  [
+   27.78,
+   "action",
+   "the moon comes out"
+  ],
+  [
+   27.78,
+   "action",
+   "the sun goes dim"
+  ],
+  [
+   31.0,
+   "action",
+   "the rock swells and shrinks a tiny bit"
+  ],
+  [
+   32.37,
+   "action",
+   "a crack appears"
+  ],
+  [
+   32.37,
+   "word",
+   "CRACK!"
+  ],
+  [
+   34.4,
+   "action",
+   "small pieces break off"
+  ],
+  [
+   35.62,
+   "new place",
+   "the rocky mountain top where the stream begins smaller and smaller pieces"
+  ],
+  [
+   38.8,
+   "action",
+   "a piece of rock drops off"
+  ],
+  [
+   38.8,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   40.0,
+   "action",
+   "a piece of rock drops off"
+  ],
+  [
+   40.0,
+   "word",
+   "SMALLER"
+  ],
+  [
+   40.99,
+   "action",
+   "a piece of rock drops off"
+  ],
+  [
+   42.3,
+   "action",
+   "pal hops"
+  ],
+  [
+   43.44,
+   "new shot",
+   "the rocky mountain top where the stream begins Pal: ready, rock? go!"
+  ],
+  [
+   43.46,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   46.34,
+   "action",
+   "pal points"
+  ],
+  [
+   47.04,
+   "action",
+   "pal hops"
+  ],
+  [
+   47.04,
+   "word",
+   "GO!"
+  ],
+  [
+   47.81,
+   "new shot",
+   "the rocky mountain top where the stream begins Gizmo: much too slow"
+  ],
+  [
+   48.01,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   49.49,
+   "action",
+   "gizmo points"
+  ],
+  [
+   53.71,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   53.71,
+   "word",
+   "MILLIONS OF YEARS"
+  ],
+  [
+   55.31,
+   "new shot",
+   "the rocky mountain top where the stream begins Pal: how do the bits get down?"
+  ],
+  [
+   55.33,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   55.48,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   58.53,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   58.53,
+   "word",
+   "HOW?"
+  ],
+  [
+   59.38,
+   "new shot",
+   "the rocky mountain top where the stream begins the stream carries the bits"
+  ],
+  [
+   60.11,
+   "word",
+   "A STREAM!"
+  ],
+  [
+   61.47,
+   "action",
+   "bits of rock in the stream"
+  ],
+  [
+   61.47,
+   "action",
+   "the bits ride down"
+  ],
+  [
+   65.0,
+   "new place",
+   "the hills with a river down the river to the sea"
+  ],
+  [
+   70.28,
+   "action",
+   "arrows down the river to the sea"
+  ],
+  [
+   70.28,
+   "word",
+   "TO THE SEA!"
+  ],
+  [
+   73.75,
+   "new place",
+   "the picture board (blueprint) board: worn smaller and smoother"
+  ],
+  [
+   73.82,
+   "action",
+   "an arrow down the river"
+  ],
+  [
+   77.03,
+   "action",
+   "smaller bits"
+  ],
+  [
+   79.06,
+   "action",
+   "round grains"
+  ],
+  [
+   79.06,
+   "word",
+   "SMOOTHER"
+  ],
+  [
+   81.38,
+   "action",
+   "it pulses"
+  ],
+  [
+   82.19,
+   "new place",
+   "the rocky mountain top where the stream begins Pal: a long way"
+  ],
+  [
+   82.21,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   83.6,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   85.93,
+   "action",
+   "pal hops"
+  ],
+  [
+   85.93,
+   "word",
+   "A LONG WAY!"
+  ],
+  [
+   86.56,
+   "new shot",
+   "the rocky mountain top where the stream begins Gizmo: down to the beach"
+  ],
+  [
+   87.19,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   87.7,
+   "action",
+   "gizmo points"
+  ],
+  [
+   87.7,
+   "word",
+   "JAGGED"
+  ],
+  [
+   91.52,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   91.52,
+   "action",
+   "pal flies"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gmount",
+   "say": "How does a big rock turn into sand? This one has a clue!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.5489166666666665,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.19
+    ],
+    [
+     "does",
+     0.19,
+     0.33
+    ],
+    [
+     "a",
+     0.33,
+     0.38
+    ],
+    [
+     "big",
+     0.38,
+     0.67
+    ],
+    [
+     "rock",
+     0.67,
+     0.95
+    ],
+    [
+     "turn",
+     0.95,
+     1.25
+    ],
+    [
+     "into",
+     1.25,
+     1.41
+    ],
+    [
+     "sand?",
+     1.41,
+     1.98
+    ],
+    [
+     "This",
+     2.4,
+     2.62
+    ],
+    [
+     "one",
+     2.62,
+     2.77
+    ],
+    [
+     "has",
+     2.77,
+     2.99
+    ],
+    [
+     "a",
+     2.99,
+     3.03
+    ],
+    [
+     "clue!",
+     3.03,
+     3.549
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: rock into sand?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "High on the mountain, the robots land by a big grey rock. A long crack runs right down its middle.",
+   "t0": 4.375,
+   "t1": 12.5,
+   "v0": 4.508916666666667,
+   "dur": 7.541791666666667,
+   "words": [
+    [
+     "High",
+     0.01,
+     0.42
+    ],
+    [
+     "on",
+     0.42,
+     0.57
+    ],
+    [
+     "the",
+     0.57,
+     0.64
+    ],
+    [
+     "mountain,",
+     0.64,
+     1.25
+    ],
+    [
+     "the",
+     1.54,
+     1.61
+    ],
+    [
+     "robots",
+     1.61,
+     2.25
+    ],
+    [
+     "land",
+     2.25,
+     2.69
+    ],
+    [
+     "by",
+     2.69,
+     2.88
+    ],
+    [
+     "a",
+     2.88,
+     2.94
+    ],
+    [
+     "big",
+     2.94,
+     3.36
+    ],
+    [
+     "grey",
+     3.36,
+     3.79
+    ],
+    [
+     "rock.",
+     3.79,
+     4.4
+    ],
+    [
+     "A",
+     4.95,
+     4.99
+    ],
+    [
+     "long",
+     4.99,
+     5.48
+    ],
+    [
+     "crack",
+     5.48,
+     6.01
+    ],
+    [
+     "runs",
+     6.01,
+     6.4
+    ],
+    [
+     "right",
+     6.4,
+     6.76
+    ],
+    [
+     "down",
+     6.76,
+     7.0
+    ],
+    [
+     "its",
+     7.0,
+     7.16
+    ],
+    [
+     "middle.",
+     7.16,
+     7.54
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the cracked rock",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Who cracked this big rock? Did somebody bump into it?",
+   "t0": 12.5,
+   "t1": 16.25,
+   "v0": 12.590708333333332,
+   "dur": 3.2063333333333333,
+   "words": [
+    [
+     "Who",
+     0.01,
+     0.15
+    ],
+    [
+     "cracked",
+     0.15,
+     0.55
+    ],
+    [
+     "this",
+     0.55,
+     0.75
+    ],
+    [
+     "big",
+     0.75,
+     0.96
+    ],
+    [
+     "rock?",
+     0.96,
+     1.41
+    ],
+    [
+     "Did",
+     1.72,
+     1.9
+    ],
+    [
+     "somebody",
+     1.9,
+     2.39
+    ],
+    [
+     "bump",
+     2.39,
+     2.65
+    ],
+    [
+     "into",
+     2.65,
+     2.95
+    ],
+    [
+     "it?",
+     2.95,
+     3.206
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: who cracked it?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Nobody bumped it, Pal. The weather did! Hot days and cool nights make a rock swell a tiny bit, and shrink again.",
+   "t0": 16.25,
+   "t1": 25.0,
+   "v0": 16.337041666666668,
+   "dur": 8.288625,
+   "words": [
+    [
+     "Nobody",
+     0.0,
+     0.51
+    ],
+    [
+     "bumped",
+     0.51,
+     0.88
+    ],
+    [
+     "it,",
+     0.88,
+     1.0
+    ],
+    [
+     "Pal.",
+     1.0,
+     1.57
+    ],
+    [
+     "The",
+     2.04,
+     2.11
+    ],
+    [
+     "weather",
+     2.11,
+     2.46
+    ],
+    [
+     "did!",
+     2.46,
+     2.99
+    ],
+    [
+     "Hot",
+     3.54,
+     3.83
+    ],
+    [
+     "days",
+     3.83,
+     4.38
+    ],
+    [
+     "and",
+     4.38,
+     4.53
+    ],
+    [
+     "cool",
+     4.53,
+     4.89
+    ],
+    [
+     "nights",
+     4.89,
+     5.29
+    ],
+    [
+     "make",
+     5.29,
+     5.49
+    ],
+    [
+     "a",
+     5.49,
+     5.52
+    ],
+    [
+     "rock",
+     5.52,
+     5.92
+    ],
+    [
+     "swell",
+     5.92,
+     6.42
+    ],
+    [
+     "a",
+     6.42,
+     6.47
+    ],
+    [
+     "tiny",
+     6.47,
+     7.01
+    ],
+    [
+     "bit,",
+     7.01,
+     7.35
+    ],
+    [
+     "and",
+     7.35,
+     7.48
+    ],
+    [
+     "shrink",
+     7.48,
+     7.84
+    ],
+    [
+     "again.",
+     7.84,
+     8.289
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: the weather did",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Sunny day, a tiny bit bigger. Chilly night, a tiny bit smaller. Over and over, until cracks appear, and small pieces break off.",
+   "t0": 25.0,
+   "t1": 35.625,
+   "v0": 25.16566666666667,
+   "dur": 10.006958333333333,
+   "words": [
+    [
+     "Sunny",
+     0.01,
+     0.41
+    ],
+    [
+     "day,",
+     0.41,
+     0.72
+    ],
+    [
+     "a",
+     0.72,
+     0.81
+    ],
+    [
+     "tiny",
+     0.81,
+     1.37
+    ],
+    [
+     "bit",
+     1.37,
+     1.58
+    ],
+    [
+     "bigger.",
+     1.58,
+     2.14
+    ],
+    [
+     "Chilly",
+     2.61,
+     3.0
+    ],
+    [
+     "night,",
+     3.0,
+     3.71
+    ],
+    [
+     "a",
+     3.71,
+     3.79
+    ],
+    [
+     "tiny",
+     3.79,
+     4.32
+    ],
+    [
+     "bit",
+     4.32,
+     4.54
+    ],
+    [
+     "smaller.",
+     4.54,
+     5.27
+    ],
+    [
+     "Over",
+     5.83,
+     6.16
+    ],
+    [
+     "and",
+     6.16,
+     6.25
+    ],
+    [
+     "over,",
+     6.25,
+     6.82
+    ],
+    [
+     "until",
+     6.82,
+     7.2
+    ],
+    [
+     "cracks",
+     7.2,
+     7.73
+    ],
+    [
+     "appear,",
+     7.73,
+     8.24
+    ],
+    [
+     "and",
+     8.24,
+     8.36
+    ],
+    [
+     "small",
+     8.36,
+     8.76
+    ],
+    [
+     "pieces",
+     8.76,
+     9.23
+    ],
+    [
+     "break",
+     9.23,
+     9.53
+    ],
+    [
+     "off.",
+     9.53,
+     10.007
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: hot and cool make cracks",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Water, ice and wind help, too. They break big rocks into smaller, and smaller, and smaller pieces.",
+   "t0": 35.625,
+   "t1": 43.4375,
+   "v0": 35.712625,
+   "dur": 7.3025416666666665,
+   "words": [
+    [
+     "Water,",
+     0.01,
+     0.67
+    ],
+    [
+     "ice",
+     0.67,
+     1.11
+    ],
+    [
+     "and",
+     1.11,
+     1.34
+    ],
+    [
+     "wind",
+     1.34,
+     1.57
+    ],
+    [
+     "help,",
+     1.57,
+     1.89
+    ],
+    [
+     "too.",
+     1.89,
+     2.38
+    ],
+    [
+     "They",
+     2.97,
+     3.09
+    ],
+    [
+     "break",
+     3.09,
+     3.4
+    ],
+    [
+     "big",
+     3.4,
+     3.73
+    ],
+    [
+     "rocks",
+     3.73,
+     4.11
+    ],
+    [
+     "into",
+     4.11,
+     4.29
+    ],
+    [
+     "smaller,",
+     4.29,
+     4.96
+    ],
+    [
+     "and",
+     4.96,
+     5.28
+    ],
+    [
+     "smaller,",
+     5.28,
+     5.99
+    ],
+    [
+     "and",
+     5.99,
+     6.12
+    ],
+    [
+     "smaller",
+     6.12,
+     6.59
+    ],
+    [
+     "pieces.",
+     6.59,
+     7.3
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "smaller and smaller pieces",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Then I'll watch it turn into sand, right now! Ready, rock? Go!",
+   "t0": 43.4375,
+   "t1": 47.8125,
+   "v0": 43.55516666666667,
+   "dur": 3.911583333333333,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.16
+    ],
+    [
+     "I'll",
+     0.16,
+     0.32
+    ],
+    [
+     "watch",
+     0.32,
+     0.62
+    ],
+    [
+     "it",
+     0.62,
+     0.71
+    ],
+    [
+     "turn",
+     0.71,
+     0.95
+    ],
+    [
+     "into",
+     0.95,
+     1.11
+    ],
+    [
+     "sand,",
+     1.11,
+     1.65
+    ],
+    [
+     "right",
+     1.65,
+     1.89
+    ],
+    [
+     "now!",
+     1.89,
+     2.28
+    ],
+    [
+     "Ready,",
+     2.78,
+     3.06
+    ],
+    [
+     "rock?",
+     3.06,
+     3.48
+    ],
+    [
+     "Go!",
+     3.48,
+     3.91
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: ready, rock? go!",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Ho ho! It's much too slow to watch, Pal. Making sand takes thousands, even millions of years.",
+   "t0": 47.8125,
+   "t1": 55.3125,
+   "v0": 48.006750000000004,
+   "dur": 6.936541666666667,
+   "words": [
+    [
+     "Ho",
+     0.0,
+     0.23
+    ],
+    [
+     "ho!",
+     0.23,
+     0.79
+    ],
+    [
+     "It's",
+     0.79,
+     0.95
+    ],
+    [
+     "much",
+     0.95,
+     1.25
+    ],
+    [
+     "too",
+     1.25,
+     1.48
+    ],
+    [
+     "slow",
+     1.48,
+     1.91
+    ],
+    [
+     "to",
+     1.91,
+     2.01
+    ],
+    [
+     "watch,",
+     2.01,
+     2.48
+    ],
+    [
+     "Pal.",
+     2.48,
+     3.0
+    ],
+    [
+     "Making",
+     3.54,
+     3.84
+    ],
+    [
+     "sand",
+     3.84,
+     4.29
+    ],
+    [
+     "takes",
+     4.29,
+     4.59
+    ],
+    [
+     "thousands,",
+     4.59,
+     5.41
+    ],
+    [
+     "even",
+     5.41,
+     5.7
+    ],
+    [
+     "millions",
+     5.7,
+     6.19
+    ],
+    [
+     "of",
+     6.19,
+     6.29
+    ],
+    [
+     "years.",
+     6.29,
+     6.937
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: much too slow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Millions of years! Then how do the bits get down to the beach?",
+   "t0": 55.3125,
+   "t1": 59.375,
+   "v0": 55.483291666666666,
+   "dur": 3.54425,
+   "words": [
+    [
+     "Millions",
+     0.0,
+     0.57
+    ],
+    [
+     "of",
+     0.57,
+     0.66
+    ],
+    [
+     "years!",
+     0.66,
+     1.17
+    ],
+    [
+     "Then",
+     1.51,
+     1.69
+    ],
+    [
+     "how",
+     1.69,
+     1.91
+    ],
+    [
+     "do",
+     1.91,
+     2.03
+    ],
+    [
+     "the",
+     2.03,
+     2.12
+    ],
+    [
+     "bits",
+     2.12,
+     2.44
+    ],
+    [
+     "get",
+     2.44,
+     2.63
+    ],
+    [
+     "down",
+     2.63,
+     2.87
+    ],
+    [
+     "to",
+     2.87,
+     2.96
+    ],
+    [
+     "the",
+     2.96,
+     3.05
+    ],
+    [
+     "beach?",
+     3.05,
+     3.54
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: how do the bits get down?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "See the little stream? It picks up bits of rock, and carries them down the mountain.",
+   "t0": 59.375,
+   "t1": 65.0,
+   "v0": 59.56754166666666,
+   "dur": 5.194833333333333,
+   "words": [
+    [
+     "See",
+     0.01,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.3
+    ],
+    [
+     "little",
+     0.3,
+     0.54
+    ],
+    [
+     "stream?",
+     0.54,
+     1.24
+    ],
+    [
+     "It",
+     1.76,
+     1.9
+    ],
+    [
+     "picks",
+     1.9,
+     2.19
+    ],
+    [
+     "up",
+     2.19,
+     2.33
+    ],
+    [
+     "bits",
+     2.33,
+     2.63
+    ],
+    [
+     "of",
+     2.63,
+     2.77
+    ],
+    [
+     "rock,",
+     2.77,
+     3.32
+    ],
+    [
+     "and",
+     3.32,
+     3.48
+    ],
+    [
+     "carries",
+     3.48,
+     4.03
+    ],
+    [
+     "them",
+     4.03,
+     4.22
+    ],
+    [
+     "down",
+     4.22,
+     4.46
+    ],
+    [
+     "the",
+     4.46,
+     4.53
+    ],
+    [
+     "mountain.",
+     4.53,
+     5.19
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the stream carries the bits",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghills",
+   "say": "The stream runs into a river, and the river flows all the way down to the sea, breaking the bits as it goes.",
+   "t0": 65.0,
+   "t1": 73.75,
+   "v0": 65.302375,
+   "dur": 7.9747916666666665,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "stream",
+     0.08,
+     0.74
+    ],
+    [
+     "runs",
+     0.74,
+     1.14
+    ],
+    [
+     "into",
+     1.14,
+     1.45
+    ],
+    [
+     "a",
+     1.45,
+     1.48
+    ],
+    [
+     "river,",
+     1.48,
+     2.03
+    ],
+    [
+     "and",
+     2.49,
+     2.61
+    ],
+    [
+     "the",
+     2.61,
+     2.68
+    ],
+    [
+     "river",
+     2.68,
+     3.08
+    ],
+    [
+     "flows",
+     3.08,
+     3.71
+    ],
+    [
+     "all",
+     3.71,
+     4.09
+    ],
+    [
+     "the",
+     4.09,
+     4.16
+    ],
+    [
+     "way",
+     4.16,
+     4.42
+    ],
+    [
+     "down",
+     4.42,
+     4.78
+    ],
+    [
+     "to",
+     4.78,
+     4.88
+    ],
+    [
+     "the",
+     4.88,
+     4.98
+    ],
+    [
+     "sea,",
+     4.98,
+     5.54
+    ],
+    [
+     "breaking",
+     5.98,
+     6.42
+    ],
+    [
+     "the",
+     6.42,
+     6.5
+    ],
+    [
+     "bits",
+     6.5,
+     6.94
+    ],
+    [
+     "as",
+     6.94,
+     7.12
+    ],
+    [
+     "it",
+     7.12,
+     7.22
+    ],
+    [
+     "goes.",
+     7.22,
+     7.97
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "down the river to the sea",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Bump, roll, tumble! In the river, the bits get worn down, smaller and smoother, like stones in a rock tumbler.",
+   "t0": 73.75,
+   "t1": 82.1875,
+   "v0": 73.81716666666667,
+   "dur": 8.098916666666666,
+   "words": [
+    [
+     "Bump,",
+     0.0,
+     0.42
+    ],
+    [
+     "roll,",
+     0.42,
+     0.99
+    ],
+    [
+     "tumble!",
+     0.99,
+     1.53
+    ],
+    [
+     "In",
+     2.09,
+     2.2
+    ],
+    [
+     "the",
+     2.2,
+     2.27
+    ],
+    [
+     "river,",
+     2.27,
+     2.65
+    ],
+    [
+     "the",
+     2.65,
+     2.77
+    ],
+    [
+     "bits",
+     2.77,
+     3.04
+    ],
+    [
+     "get",
+     3.04,
+     3.21
+    ],
+    [
+     "worn",
+     3.21,
+     3.68
+    ],
+    [
+     "down,",
+     3.68,
+     4.2
+    ],
+    [
+     "smaller",
+     4.41,
+     5.1
+    ],
+    [
+     "and",
+     5.1,
+     5.24
+    ],
+    [
+     "smoother,",
+     5.24,
+     6.1
+    ],
+    [
+     "like",
+     6.1,
+     6.31
+    ],
+    [
+     "stones",
+     6.31,
+     7.01
+    ],
+    [
+     "in",
+     7.01,
+     7.1
+    ],
+    [
+     "a",
+     7.1,
+     7.13
+    ],
+    [
+     "rock",
+     7.13,
+     7.56
+    ],
+    [
+     "tumbler.",
+     7.56,
+     8.099
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: worn smaller and smoother",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "So the smooth, round grains in my pile came a long, long way!",
+   "t0": 82.1875,
+   "t1": 86.5625,
+   "v0": 82.45608333333334,
+   "dur": 3.8823333333333334,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.24
+    ],
+    [
+     "smooth,",
+     0.24,
+     0.81
+    ],
+    [
+     "round",
+     1.14,
+     1.47
+    ],
+    [
+     "grains",
+     1.47,
+     1.81
+    ],
+    [
+     "in",
+     1.81,
+     1.87
+    ],
+    [
+     "my",
+     1.87,
+     2.02
+    ],
+    [
+     "pile",
+     2.02,
+     2.37
+    ],
+    [
+     "came",
+     2.37,
+     2.57
+    ],
+    [
+     "a",
+     2.57,
+     2.61
+    ],
+    [
+     "long,",
+     2.61,
+     3.17
+    ],
+    [
+     "long",
+     3.17,
+     3.47
+    ],
+    [
+     "way!",
+     3.47,
+     3.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: a long way",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "That's right! The jagged ones haven't traveled as far. Now, we ride the river down to the beach!",
+   "t0": 86.5625,
+   "t1": 93.97554166666669,
+   "v0": 86.87841666666668,
+   "dur": 6.677125,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.31
+    ],
+    [
+     "right!",
+     0.31,
+     0.7
+    ],
+    [
+     "The",
+     0.7,
+     0.82
+    ],
+    [
+     "jagged",
+     0.82,
+     1.35
+    ],
+    [
+     "ones",
+     1.35,
+     1.66
+    ],
+    [
+     "haven't",
+     1.66,
+     1.98
+    ],
+    [
+     "traveled",
+     1.98,
+     2.5
+    ],
+    [
+     "as",
+     2.5,
+     2.64
+    ],
+    [
+     "far.",
+     2.64,
+     3.2
+    ],
+    [
+     "Now,",
+     3.72,
+     4.51
+    ],
+    [
+     "we",
+     4.51,
+     4.64
+    ],
+    [
+     "ride",
+     4.64,
+     5.05
+    ],
+    [
+     "the",
+     5.05,
+     5.12
+    ],
+    [
+     "river",
+     5.12,
+     5.46
+    ],
+    [
+     "down",
+     5.46,
+     5.83
+    ],
+    [
+     "to",
+     5.83,
+     5.93
+    ],
+    [
+     "the",
+     5.93,
+     6.04
+    ],
+    [
+     "beach!",
+     6.04,
+     6.677
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: down to the beach",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

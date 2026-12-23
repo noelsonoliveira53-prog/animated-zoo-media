@@ -1,0 +1,1837 @@
+{
+ "id": "gc_ep29_short3",
+ "total": 92.03429166666668,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875
+ ],
+ "plan": {
+  "length": 92.0,
+  "shots": 12,
+  "visual_changes": 65,
+  "mean_gap": 1.42,
+  "longest_gap": 5.24,
+  "longest_gap_at": 34.7,
+  "over_6s": [],
+  "places": [
+   "gbeach"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 92.0,
+  "first_words_at": 0.42,
+  "shot_mean": 7.67,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "225/225",
+  "sync": {
+   "pauses_checked": 23,
+   "onset_err_mean_ms": 22.6,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: can a fish make sand?"
+  ],
+  [
+   0.1,
+   "action",
+   "the parrotfish swims in"
+  ],
+  [
+   1.53,
+   "word",
+   "?"
+  ],
+  [
+   2.9,
+   "action",
+   "the parrotfish nibbles the coral"
+  ],
+  [
+   4.38,
+   "new place",
+   "the sunny beach with the big flat rock the waves roll in and out"
+  ],
+  [
+   4.47,
+   "action",
+   "the wave rolls in and out"
+  ],
+  [
+   7.59,
+   "action",
+   "the wave rolls in and out"
+  ],
+  [
+   7.59,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   12.74,
+   "action",
+   "it pulses"
+  ],
+  [
+   13.44,
+   "new shot",
+   "the sunny beach with the big flat rock Gizmo: waves and tides"
+  ],
+  [
+   13.78,
+   "action",
+   "gizmo points"
+  ],
+  [
+   18.34,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   20.38,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   20.38,
+   "word",
+   "SAND!"
+  ],
+  [
+   21.25,
+   "new shot",
+   "the sunny beach with the big flat rock the waves move the sand"
+  ],
+  [
+   21.35,
+   "action",
+   "the wave rolls in and out"
+  ],
+  [
+   25.46,
+   "action",
+   "the wave rolls in and out"
+  ],
+  [
+   29.18,
+   "action",
+   "it pulses"
+  ],
+  [
+   29.18,
+   "word",
+   "IN AND OUT"
+  ],
+  [
+   30.0,
+   "new shot",
+   "the sunny beach with the big flat rock Pal: every grain?"
+  ],
+  [
+   30.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   30.57,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   33.62,
+   "action",
+   "pal hops"
+  ],
+  [
+   33.62,
+   "word",
+   "EVERY GRAIN?"
+  ],
+  [
+   34.38,
+   "new shot",
+   "the sunny beach with the big flat rock Gizmo: the parrotfish"
+  ],
+  [
+   34.71,
+   "action",
+   "Gizmo lifts a hand"
+  ],
+  [
+   39.95,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   41.69,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   41.69,
+   "word",
+   "A FISH?"
+  ],
+  [
+   43.12,
+   "new place",
+   "the picture board (blueprint) board: the parrotfish makes sand"
+  ],
+  [
+   43.23,
+   "action",
+   "the parrotfish swims in"
+  ],
+  [
+   44.12,
+   "action",
+   "the parrotfish nibbles the coral"
+  ],
+  [
+   49.33,
+   "action",
+   "fine white sand floats down"
+  ],
+  [
+   51.73,
+   "word",
+   "WHITE SAND!"
+  ],
+  [
+   52.81,
+   "new place",
+   "the sunny beach with the big flat rock Pal: the silliest sand"
+  ],
+  [
+   52.83,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   54.52,
+   "action",
+   "pal hops"
+  ],
+  [
+   55.66,
+   "action",
+   "pal leans"
+  ],
+  [
+   55.66,
+   "word",
+   "SILLY!"
+  ],
+  [
+   57.81,
+   "new place",
+   "the picture board (blueprint) board: three colors of sand"
+  ],
+  [
+   59.02,
+   "action",
+   "black sand"
+  ],
+  [
+   59.02,
+   "word",
+   "BLACK"
+  ],
+  [
+   62.59,
+   "action",
+   "pink sand"
+  ],
+  [
+   62.59,
+   "word",
+   "PINK"
+  ],
+  [
+   67.79,
+   "action",
+   "white sand"
+  ],
+  [
+   67.79,
+   "word",
+   "WHITE"
+  ],
+  [
+   70.31,
+   "new place",
+   "the sunny beach with the big flat rock Pal: my castle's sand"
+  ],
+  [
+   70.33,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   71.32,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   75.53,
+   "action",
+   "pal hops"
+  ],
+  [
+   75.53,
+   "word",
+   "EVERY COLOR!"
+  ],
+  [
+   76.25,
+   "new shot",
+   "the sunny beach with the big flat rock the tower goes up"
+  ],
+  [
+   76.27,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   76.82,
+   "action",
+   "pal leans"
+  ],
+  [
+   79.79,
+   "action",
+   "pal leans"
+  ],
+  [
+   81.3,
+   "action",
+   "it pulses"
+  ],
+  [
+   82.32,
+   "action",
+   "the tower comes up"
+  ],
+  [
+   82.87,
+   "action",
+   "pal hops"
+  ],
+  [
+   82.87,
+   "word",
+   "A TOWER!"
+  ],
+  [
+   84.06,
+   "new shot",
+   "the sunny beach with the big flat rock Pal: bits of a mountain"
+  ],
+  [
+   84.08,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   87.25,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   88.67,
+   "action",
+   "pal hops"
+  ],
+  [
+   90.53,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   90.53,
+   "word",
+   "A MOUNTAIN!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Can a fish really make sand? On some beaches, it does!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.556,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.13
+    ],
+    [
+     "a",
+     0.13,
+     0.17
+    ],
+    [
+     "fish",
+     0.17,
+     0.58
+    ],
+    [
+     "really",
+     0.58,
+     0.89
+    ],
+    [
+     "make",
+     0.89,
+     1.11
+    ],
+    [
+     "sand?",
+     1.11,
+     1.65
+    ],
+    [
+     "On",
+     2.04,
+     2.19
+    ],
+    [
+     "some",
+     2.19,
+     2.48
+    ],
+    [
+     "beaches,",
+     2.48,
+     2.94
+    ],
+    [
+     "it",
+     2.94,
+     3.11
+    ],
+    [
+     "does!",
+     3.11,
+     3.556
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: can a fish make sand?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "At the beach, the river pours into the sea. Splash! Waves roll in, and roll out, again and again, all day long.",
+   "t0": 4.375,
+   "t1": 13.4375,
+   "v0": 4.516,
+   "dur": 8.723333333333333,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.23
+    ],
+    [
+     "beach,",
+     0.23,
+     0.69
+    ],
+    [
+     "the",
+     0.69,
+     0.79
+    ],
+    [
+     "river",
+     0.79,
+     1.11
+    ],
+    [
+     "pours",
+     1.11,
+     1.65
+    ],
+    [
+     "into",
+     1.65,
+     1.83
+    ],
+    [
+     "the",
+     1.83,
+     1.95
+    ],
+    [
+     "sea.",
+     1.95,
+     2.5
+    ],
+    [
+     "Splash!",
+     3.07,
+     3.86
+    ],
+    [
+     "Waves",
+     4.34,
+     4.79
+    ],
+    [
+     "roll",
+     4.79,
+     5.19
+    ],
+    [
+     "in,",
+     5.19,
+     5.47
+    ],
+    [
+     "and",
+     5.47,
+     5.59
+    ],
+    [
+     "roll",
+     5.59,
+     5.96
+    ],
+    [
+     "out,",
+     5.96,
+     6.49
+    ],
+    [
+     "again",
+     6.49,
+     6.97
+    ],
+    [
+     "and",
+     6.97,
+     7.07
+    ],
+    [
+     "again,",
+     7.07,
+     7.56
+    ],
+    [
+     "all",
+     7.56,
+     8.0
+    ],
+    [
+     "day",
+     8.0,
+     8.22
+    ],
+    [
+     "long.",
+     8.22,
+     8.72
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the waves roll in and out",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Waves and tides keep wearing the rocky bits down, until at last, they become grains of sand.",
+   "t0": 13.4375,
+   "t1": 21.25,
+   "v0": 13.779333333333332,
+   "dur": 7.278208333333334,
+   "words": [
+    [
+     "Waves",
+     0.0,
+     0.57
+    ],
+    [
+     "and",
+     0.57,
+     0.71
+    ],
+    [
+     "tides",
+     0.71,
+     1.3
+    ],
+    [
+     "keep",
+     1.3,
+     1.64
+    ],
+    [
+     "wearing",
+     1.64,
+     2.09
+    ],
+    [
+     "the",
+     2.09,
+     2.17
+    ],
+    [
+     "rocky",
+     2.17,
+     2.69
+    ],
+    [
+     "bits",
+     2.69,
+     2.99
+    ],
+    [
+     "down,",
+     2.99,
+     3.58
+    ],
+    [
+     "until",
+     4.07,
+     4.47
+    ],
+    [
+     "at",
+     4.47,
+     4.56
+    ],
+    [
+     "last,",
+     4.56,
+     5.18
+    ],
+    [
+     "they",
+     5.42,
+     5.53
+    ],
+    [
+     "become",
+     5.53,
+     5.94
+    ],
+    [
+     "grains",
+     5.94,
+     6.52
+    ],
+    [
+     "of",
+     6.52,
+     6.6
+    ],
+    [
+     "sand.",
+     6.6,
+     7.278
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: waves and tides",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "And the waves keep moving the sand around. Big waves pull it out to sea, and smaller waves push it along the shore.",
+   "t0": 21.25,
+   "t1": 30.0,
+   "v0": 21.597541666666668,
+   "dur": 8.210666666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.17
+    ],
+    [
+     "waves",
+     0.17,
+     0.69
+    ],
+    [
+     "keep",
+     0.69,
+     0.97
+    ],
+    [
+     "moving",
+     0.97,
+     1.37
+    ],
+    [
+     "the",
+     1.37,
+     1.44
+    ],
+    [
+     "sand",
+     1.44,
+     1.87
+    ],
+    [
+     "around.",
+     1.87,
+     2.54
+    ],
+    [
+     "Big",
+     3.17,
+     3.39
+    ],
+    [
+     "waves",
+     3.39,
+     3.86
+    ],
+    [
+     "pull",
+     3.86,
+     4.17
+    ],
+    [
+     "it",
+     4.17,
+     4.25
+    ],
+    [
+     "out",
+     4.25,
+     4.45
+    ],
+    [
+     "to",
+     4.45,
+     4.56
+    ],
+    [
+     "sea,",
+     4.56,
+     5.1
+    ],
+    [
+     "and",
+     5.48,
+     5.62
+    ],
+    [
+     "smaller",
+     5.62,
+     6.15
+    ],
+    [
+     "waves",
+     6.15,
+     6.69
+    ],
+    [
+     "push",
+     6.69,
+     7.02
+    ],
+    [
+     "it",
+     7.02,
+     7.08
+    ],
+    [
+     "along",
+     7.08,
+     7.5
+    ],
+    [
+     "the",
+     7.5,
+     7.58
+    ],
+    [
+     "shore.",
+     7.58,
+     8.21
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the waves move the sand",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "So all of this sand came from mountains? Every single grain?",
+   "t0": 30.0,
+   "t1": 34.375,
+   "v0": 30.348208333333336,
+   "dur": 3.82575,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.22
+    ],
+    [
+     "all",
+     0.22,
+     0.45
+    ],
+    [
+     "of",
+     0.45,
+     0.52
+    ],
+    [
+     "this",
+     0.52,
+     0.69
+    ],
+    [
+     "sand",
+     0.69,
+     1.05
+    ],
+    [
+     "came",
+     1.05,
+     1.23
+    ],
+    [
+     "from",
+     1.23,
+     1.4
+    ],
+    [
+     "mountains?",
+     1.4,
+     2.12
+    ],
+    [
+     "Every",
+     2.57,
+     2.84
+    ],
+    [
+     "single",
+     2.84,
+     3.27
+    ],
+    [
+     "grain?",
+     3.27,
+     3.826
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: every grain?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Not every grain! On some warm, sunny beaches, the white sand comes from a fish. The colorful parrotfish!",
+   "t0": 34.375,
+   "t1": 43.125,
+   "v0": 34.71395833333334,
+   "dur": 7.953916666666666,
+   "words": [
+    [
+     "Not",
+     0.0,
+     0.29
+    ],
+    [
+     "every",
+     0.29,
+     0.53
+    ],
+    [
+     "grain!",
+     0.53,
+     1.22
+    ],
+    [
+     "On",
+     1.67,
+     1.83
+    ],
+    [
+     "some",
+     1.83,
+     2.22
+    ],
+    [
+     "warm,",
+     2.22,
+     2.74
+    ],
+    [
+     "sunny",
+     2.74,
+     3.12
+    ],
+    [
+     "beaches,",
+     3.12,
+     3.74
+    ],
+    [
+     "the",
+     3.74,
+     3.86
+    ],
+    [
+     "white",
+     3.86,
+     4.24
+    ],
+    [
+     "sand",
+     4.24,
+     4.74
+    ],
+    [
+     "comes",
+     4.74,
+     5.05
+    ],
+    [
+     "from",
+     5.05,
+     5.21
+    ],
+    [
+     "a",
+     5.21,
+     5.24
+    ],
+    [
+     "fish.",
+     5.24,
+     5.86
+    ],
+    [
+     "The",
+     6.35,
+     6.42
+    ],
+    [
+     "colorful",
+     6.42,
+     6.98
+    ],
+    [
+     "parrotfish!",
+     6.98,
+     7.95
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: the parrotfish",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A parrotfish nibbles on coral, and grinds up the hard bits inside its tummy. Then, out they come, as fine white sand!",
+   "t0": 43.125,
+   "t1": 52.8125,
+   "v0": 43.207875,
+   "dur": 9.162166666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "parrotfish",
+     0.06,
+     0.91
+    ],
+    [
+     "nibbles",
+     0.91,
+     1.33
+    ],
+    [
+     "on",
+     1.33,
+     1.51
+    ],
+    [
+     "coral,",
+     1.51,
+     2.06
+    ],
+    [
+     "and",
+     2.06,
+     2.22
+    ],
+    [
+     "grinds",
+     2.22,
+     2.68
+    ],
+    [
+     "up",
+     2.68,
+     2.81
+    ],
+    [
+     "the",
+     2.81,
+     2.93
+    ],
+    [
+     "hard",
+     2.93,
+     3.39
+    ],
+    [
+     "bits",
+     3.39,
+     3.65
+    ],
+    [
+     "inside",
+     3.65,
+     4.25
+    ],
+    [
+     "its",
+     4.25,
+     4.44
+    ],
+    [
+     "tummy.",
+     4.44,
+     4.94
+    ],
+    [
+     "Then,",
+     5.57,
+     5.93
+    ],
+    [
+     "out",
+     6.12,
+     6.35
+    ],
+    [
+     "they",
+     6.35,
+     6.54
+    ],
+    [
+     "come,",
+     6.54,
+     7.08
+    ],
+    [
+     "as",
+     7.44,
+     7.65
+    ],
+    [
+     "fine",
+     7.65,
+     8.25
+    ],
+    [
+     "white",
+     8.25,
+     8.52
+    ],
+    [
+     "sand!",
+     8.52,
+     9.16
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the parrotfish makes sand",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Sand made by a fish? Hee hee! That's the silliest sand I ever heard of!",
+   "t0": 52.8125,
+   "t1": 57.8125,
+   "v0": 52.910041666666665,
+   "dur": 4.560083333333333,
+   "words": [
+    [
+     "Sand",
+     0.01,
+     0.34
+    ],
+    [
+     "made",
+     0.34,
+     0.54
+    ],
+    [
+     "by",
+     0.54,
+     0.73
+    ],
+    [
+     "a",
+     0.73,
+     0.77
+    ],
+    [
+     "fish?",
+     0.77,
+     1.3
+    ],
+    [
+     "Hee",
+     1.61,
+     1.75
+    ],
+    [
+     "hee!",
+     1.75,
+     2.16
+    ],
+    [
+     "That's",
+     2.41,
+     2.65
+    ],
+    [
+     "the",
+     2.65,
+     2.75
+    ],
+    [
+     "silliest",
+     2.75,
+     3.29
+    ],
+    [
+     "sand",
+     3.29,
+     3.61
+    ],
+    [
+     "I",
+     3.61,
+     3.76
+    ],
+    [
+     "ever",
+     3.76,
+     3.99
+    ],
+    [
+     "heard",
+     3.99,
+     4.25
+    ],
+    [
+     "of!",
+     4.25,
+     4.56
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: the silliest sand",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Some beaches have black sand, from old lava rock. Some have pink sand, from the tiny shells of tiny sea creatures. And some are white, like the parrotfish's!",
+   "t0": 57.8125,
+   "t1": 70.3125,
+   "v0": 58.010124999999995,
+   "dur": 11.879125,
+   "words": [
+    [
+     "Some",
+     0.01,
+     0.3
+    ],
+    [
+     "beaches",
+     0.3,
+     0.76
+    ],
+    [
+     "have",
+     0.76,
+     1.01
+    ],
+    [
+     "black",
+     1.01,
+     1.4
+    ],
+    [
+     "sand,",
+     1.4,
+     1.94
+    ],
+    [
+     "from",
+     1.94,
+     2.18
+    ],
+    [
+     "old",
+     2.18,
+     2.51
+    ],
+    [
+     "lava",
+     2.51,
+     2.85
+    ],
+    [
+     "rock.",
+     2.85,
+     3.51
+    ],
+    [
+     "Some",
+     4.1,
+     4.37
+    ],
+    [
+     "have",
+     4.37,
+     4.58
+    ],
+    [
+     "pink",
+     4.58,
+     4.92
+    ],
+    [
+     "sand,",
+     4.92,
+     5.62
+    ],
+    [
+     "from",
+     5.62,
+     5.78
+    ],
+    [
+     "the",
+     5.78,
+     5.87
+    ],
+    [
+     "tiny",
+     5.87,
+     6.37
+    ],
+    [
+     "shells",
+     6.37,
+     6.96
+    ],
+    [
+     "of",
+     6.96,
+     7.09
+    ],
+    [
+     "tiny",
+     7.09,
+     7.64
+    ],
+    [
+     "sea",
+     7.64,
+     7.93
+    ],
+    [
+     "creatures.",
+     7.93,
+     8.68
+    ],
+    [
+     "And",
+     9.18,
+     9.35
+    ],
+    [
+     "some",
+     9.35,
+     9.68
+    ],
+    [
+     "are",
+     9.68,
+     9.78
+    ],
+    [
+     "white,",
+     9.78,
+     10.3
+    ],
+    [
+     "like",
+     10.56,
+     10.77
+    ],
+    [
+     "the",
+     10.77,
+     10.87
+    ],
+    [
+     "parrotfish's!",
+     10.87,
+     11.879
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: three colors of sand",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Black, pink, and white! And my castle is the tan kind, with little bits of every color.",
+   "t0": 70.3125,
+   "t1": 76.25,
+   "v0": 70.42925,
+   "dur": 5.584041666666667,
+   "words": [
+    [
+     "Black,",
+     0.0,
+     0.43
+    ],
+    [
+     "pink,",
+     0.43,
+     0.75
+    ],
+    [
+     "and",
+     0.75,
+     0.89
+    ],
+    [
+     "white!",
+     0.89,
+     1.41
+    ],
+    [
+     "And",
+     1.98,
+     2.1
+    ],
+    [
+     "my",
+     2.1,
+     2.24
+    ],
+    [
+     "castle",
+     2.24,
+     2.72
+    ],
+    [
+     "is",
+     2.72,
+     2.88
+    ],
+    [
+     "the",
+     2.88,
+     2.96
+    ],
+    [
+     "tan",
+     2.96,
+     3.3
+    ],
+    [
+     "kind,",
+     3.3,
+     3.85
+    ],
+    [
+     "with",
+     4.05,
+     4.22
+    ],
+    [
+     "little",
+     4.22,
+     4.46
+    ],
+    [
+     "bits",
+     4.46,
+     4.7
+    ],
+    [
+     "of",
+     4.7,
+     4.78
+    ],
+    [
+     "every",
+     4.78,
+     5.1
+    ],
+    [
+     "color.",
+     5.1,
+     5.58
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: my castle's sand",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "Pal scoops sand into her bucket, packs it down, and flips it over. Pat, pat, and up comes a tower!",
+   "t0": 76.25,
+   "t1": 84.0625,
+   "v0": 76.55329166666667,
+   "dur": 7.011208333333333,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.27
+    ],
+    [
+     "scoops",
+     0.27,
+     0.72
+    ],
+    [
+     "sand",
+     0.72,
+     1.12
+    ],
+    [
+     "into",
+     1.12,
+     1.28
+    ],
+    [
+     "her",
+     1.28,
+     1.4
+    ],
+    [
+     "bucket,",
+     1.4,
+     2.15
+    ],
+    [
+     "packs",
+     2.15,
+     2.5
+    ],
+    [
+     "it",
+     2.5,
+     2.6
+    ],
+    [
+     "down,",
+     2.6,
+     3.13
+    ],
+    [
+     "and",
+     3.13,
+     3.24
+    ],
+    [
+     "flips",
+     3.24,
+     3.62
+    ],
+    [
+     "it",
+     3.62,
+     3.72
+    ],
+    [
+     "over.",
+     3.72,
+     4.16
+    ],
+    [
+     "Pat,",
+     4.75,
+     5.11
+    ],
+    [
+     "pat,",
+     5.11,
+     5.62
+    ],
+    [
+     "and",
+     5.62,
+     5.77
+    ],
+    [
+     "up",
+     5.77,
+     5.94
+    ],
+    [
+     "comes",
+     5.94,
+     6.26
+    ],
+    [
+     "a",
+     6.26,
+     6.32
+    ],
+    [
+     "tower!",
+     6.32,
+     7.01
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the tower goes up",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbeach",
+   "say": "This morning, I thought sand was brown sugar. Now I know: my castle is made of tiny bits of a mountain!",
+   "t0": 84.0625,
+   "t1": 91.63429166666667,
+   "v0": 84.1045,
+   "dur": 7.109791666666666,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.25
+    ],
+    [
+     "morning,",
+     0.25,
+     0.68
+    ],
+    [
+     "I",
+     0.68,
+     0.82
+    ],
+    [
+     "thought",
+     0.82,
+     1.09
+    ],
+    [
+     "sand",
+     1.09,
+     1.47
+    ],
+    [
+     "was",
+     1.47,
+     1.64
+    ],
+    [
+     "brown",
+     1.64,
+     2.01
+    ],
+    [
+     "sugar.",
+     2.01,
+     2.51
+    ],
+    [
+     "Now",
+     3.15,
+     3.43
+    ],
+    [
+     "I",
+     3.43,
+     3.53
+    ],
+    [
+     "know:",
+     3.53,
+     3.98
+    ],
+    [
+     "my",
+     4.43,
+     4.57
+    ],
+    [
+     "castle",
+     4.57,
+     5.05
+    ],
+    [
+     "is",
+     5.05,
+     5.22
+    ],
+    [
+     "made",
+     5.22,
+     5.46
+    ],
+    [
+     "of",
+     5.46,
+     5.57
+    ],
+    [
+     "tiny",
+     5.57,
+     6.01
+    ],
+    [
+     "bits",
+     6.01,
+     6.29
+    ],
+    [
+     "of",
+     6.29,
+     6.38
+    ],
+    [
+     "a",
+     6.38,
+     6.43
+    ],
+    [
+     "mountain!",
+     6.43,
+     7.11
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: bits of a mountain",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

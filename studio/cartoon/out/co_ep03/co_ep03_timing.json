@@ -1,0 +1,1148 @@
+{
+ "id": "co_ep03",
+ "total": 52.94424999999998,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5
+ ],
+ "plan": {
+  "length": 52.9,
+  "shots": 8,
+  "visual_changes": 40,
+  "mean_gap": 1.32,
+  "longest_gap": 4.15,
+  "longest_gap_at": 35.5,
+  "over_6s": [],
+  "places": [
+   "hotdunes",
+   "sandflat",
+   "rocky",
+   "smallrock",
+   "bigdune",
+   "desertroad",
+   "cactusspot",
+   "dusk"
+  ],
+  "picture_boards": [],
+  "questions": 0,
+  "longest_without_question": 52.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.62,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [
+   "only 53 s of its own content (53 s with the main intro; need 300 without it)",
+   "the first shot must be the hook question, spoken in the first 5 seconds"
+  ],
+  "words_placed": "136/136",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 25.7,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 7,
+   "cuts_on_the_half_beat": 7,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the hot dunes at midday opening"
+  ],
+  [
+   0.02,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   1.52,
+   "action",
+   "sandy nods"
+  ],
+  [
+   3.08,
+   "word",
+   "8 DESERT STORIES!"
+  ],
+  [
+   3.82,
+   "action",
+   "milo hops"
+  ],
+  [
+   6.94,
+   "action",
+   "milo hops"
+  ],
+  [
+   8.12,
+   "new place",
+   "the sandy spot bridge 2 the biggest ears"
+  ],
+  [
+   8.14,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   10.21,
+   "action",
+   "sandy nods"
+  ],
+  [
+   10.21,
+   "word",
+   "WHAT IS THAT?"
+  ],
+  [
+   13.23,
+   "action",
+   "milo hops"
+  ],
+  [
+   14.38,
+   "new place",
+   "the rocky spot bridge 3 wide feet"
+  ],
+  [
+   14.39,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   18.4,
+   "action",
+   "sandy nods"
+  ],
+  [
+   18.4,
+   "action",
+   "sandy nods"
+  ],
+  [
+   18.4,
+   "word",
+   "STEP, STEP!"
+  ],
+  [
+   21.88,
+   "new place",
+   "the little rock bridge 4 a house across the desert"
+  ],
+  [
+   23.35,
+   "action",
+   "sandy nods"
+  ],
+  [
+   27.05,
+   "action",
+   "milo hops"
+  ],
+  [
+   27.05,
+   "word",
+   "IT MOVED?"
+  ],
+  [
+   27.81,
+   "new place",
+   "the big dune bridge 5 standing guard"
+  ],
+  [
+   27.83,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   29.28,
+   "action",
+   "sandy nods"
+  ],
+  [
+   29.28,
+   "word",
+   "SO TALL!"
+  ],
+  [
+   33.18,
+   "action",
+   "milo hops"
+  ],
+  [
+   33.75,
+   "new place",
+   "the desert road bridge 6 racing along the road"
+  ],
+  [
+   33.77,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   34.08,
+   "action",
+   "milo hops"
+  ],
+  [
+   34.08,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   35.54,
+   "action",
+   "sandy nods"
+  ],
+  [
+   39.69,
+   "new place",
+   "the tall cactus bridge 7 the hole in the cactus"
+  ],
+  [
+   39.71,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   43.44,
+   "action",
+   "sandy nods"
+  ],
+  [
+   43.44,
+   "word",
+   "A LITTLE HOLE!"
+  ],
+  [
+   44.47,
+   "action",
+   "milo hops"
+  ],
+  [
+   45.94,
+   "new place",
+   "the dunes at sunset bridge 8 hopping at night"
+  ],
+  [
+   45.96,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   48.95,
+   "action",
+   "sandy nods"
+  ],
+  [
+   50.84,
+   "action",
+   "milo hops"
+  ],
+  [
+   50.84,
+   "word",
+   "HOP, HOP!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "hotdunes",
+   "say": "Who lives in the hot, sandy desert? Eight desert stories, with Sandy and all our friends! Come and see!",
+   "t0": 0.0,
+   "t1": 8.125,
+   "v0": 0.42,
+   "dur": 7.31825,
+   "words": [
+    [
+     "Who",
+     0.01,
+     0.14
+    ],
+    [
+     "lives",
+     0.14,
+     0.43
+    ],
+    [
+     "in",
+     0.43,
+     0.52
+    ],
+    [
+     "the",
+     0.52,
+     0.59
+    ],
+    [
+     "hot,",
+     0.59,
+     1.1
+    ],
+    [
+     "sandy",
+     1.1,
+     1.6
+    ],
+    [
+     "desert?",
+     1.6,
+     2.22
+    ],
+    [
+     "Eight",
+     2.66,
+     2.88
+    ],
+    [
+     "desert",
+     2.88,
+     3.4
+    ],
+    [
+     "stories,",
+     3.4,
+     4.14
+    ],
+    [
+     "with",
+     4.14,
+     4.36
+    ],
+    [
+     "Sandy",
+     4.36,
+     5.03
+    ],
+    [
+     "and",
+     5.03,
+     5.16
+    ],
+    [
+     "all",
+     5.16,
+     5.39
+    ],
+    [
+     "our",
+     5.39,
+     5.49
+    ],
+    [
+     "friends!",
+     5.49,
+     6.07
+    ],
+    [
+     "Come",
+     6.52,
+     6.75
+    ],
+    [
+     "and",
+     6.75,
+     6.87
+    ],
+    [
+     "see!",
+     6.87,
+     7.318
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "opening",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Look, Sandy! Two tall, pointy things are peeking up over the sand. What can they be?",
+   "t0": 8.125,
+   "t1": 14.375,
+   "v0": 8.258249999999999,
+   "dur": 5.9318333333333335,
+   "words": [
+    [
+     "Look,",
+     0.0,
+     0.31
+    ],
+    [
+     "Sandy!",
+     0.31,
+     0.97
+    ],
+    [
+     "Two",
+     1.23,
+     1.46
+    ],
+    [
+     "tall,",
+     1.46,
+     1.95
+    ],
+    [
+     "pointy",
+     1.95,
+     2.55
+    ],
+    [
+     "things",
+     2.55,
+     2.97
+    ],
+    [
+     "are",
+     2.97,
+     3.05
+    ],
+    [
+     "peeking",
+     3.05,
+     3.54
+    ],
+    [
+     "up",
+     3.54,
+     3.67
+    ],
+    [
+     "over",
+     3.67,
+     3.8
+    ],
+    [
+     "the",
+     3.8,
+     3.89
+    ],
+    [
+     "sand.",
+     3.89,
+     4.47
+    ],
+    [
+     "What",
+     4.97,
+     5.17
+    ],
+    [
+     "can",
+     5.17,
+     5.32
+    ],
+    [
+     "they",
+     5.32,
+     5.49
+    ],
+    [
+     "be?",
+     5.49,
+     5.93
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 2 the biggest ears",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rocky",
+   "say": "Sandy leaves big, round footprints in the sand. Step, step, step! Why are her feet so big?",
+   "t0": 14.375,
+   "t1": 21.875,
+   "v0": 14.710083333333332,
+   "dur": 6.951833333333333,
+   "words": [
+    [
+     "Sandy",
+     0.04,
+     0.51
+    ],
+    [
+     "leaves",
+     0.51,
+     0.87
+    ],
+    [
+     "big,",
+     0.87,
+     1.35
+    ],
+    [
+     "round",
+     1.35,
+     1.81
+    ],
+    [
+     "footprints",
+     1.81,
+     2.38
+    ],
+    [
+     "in",
+     2.38,
+     2.46
+    ],
+    [
+     "the",
+     2.46,
+     2.53
+    ],
+    [
+     "sand.",
+     2.53,
+     3.12
+    ],
+    [
+     "Step,",
+     3.69,
+     4.21
+    ],
+    [
+     "step,",
+     4.21,
+     4.65
+    ],
+    [
+     "step!",
+     4.65,
+     5.14
+    ],
+    [
+     "Why",
+     5.49,
+     5.72
+    ],
+    [
+     "are",
+     5.72,
+     5.81
+    ],
+    [
+     "her",
+     5.81,
+     5.94
+    ],
+    [
+     "feet",
+     5.94,
+     6.3
+    ],
+    [
+     "so",
+     6.3,
+     6.48
+    ],
+    [
+     "big?",
+     6.48,
+     6.95
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 3 wide feet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "smallrock",
+   "say": "Look! That round, bumpy rock was over there yesterday. Can a rock really move?",
+   "t0": 21.875,
+   "t1": 27.8125,
+   "v0": 22.181916666666663,
+   "dur": 5.428125,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.42
+    ],
+    [
+     "That",
+     0.42,
+     0.76
+    ],
+    [
+     "round,",
+     0.76,
+     1.17
+    ],
+    [
+     "bumpy",
+     1.17,
+     1.59
+    ],
+    [
+     "rock",
+     1.59,
+     1.99
+    ],
+    [
+     "was",
+     1.99,
+     2.15
+    ],
+    [
+     "over",
+     2.15,
+     2.33
+    ],
+    [
+     "there",
+     2.33,
+     2.5
+    ],
+    [
+     "yesterday.",
+     2.5,
+     3.36
+    ],
+    [
+     "Can",
+     3.82,
+     3.99
+    ],
+    [
+     "a",
+     3.99,
+     4.04
+    ],
+    [
+     "rock",
+     4.04,
+     4.53
+    ],
+    [
+     "really",
+     4.53,
+     4.87
+    ],
+    [
+     "move?",
+     4.87,
+     5.428
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 4 a house across the desert",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bigdune",
+   "say": "Who is standing up so tall, way up on top of the sand hill? Let's go and look!",
+   "t0": 27.8125,
+   "t1": 33.75,
+   "v0": 28.13004166666666,
+   "dur": 5.423916666666667,
+   "words": [
+    [
+     "Who",
+     0.01,
+     0.17
+    ],
+    [
+     "is",
+     0.17,
+     0.25
+    ],
+    [
+     "standing",
+     0.25,
+     0.78
+    ],
+    [
+     "up",
+     0.78,
+     0.9
+    ],
+    [
+     "so",
+     0.9,
+     1.15
+    ],
+    [
+     "tall,",
+     1.15,
+     1.75
+    ],
+    [
+     "way",
+     1.96,
+     2.3
+    ],
+    [
+     "up",
+     2.3,
+     2.42
+    ],
+    [
+     "on",
+     2.42,
+     2.56
+    ],
+    [
+     "top",
+     2.56,
+     2.88
+    ],
+    [
+     "of",
+     2.88,
+     2.97
+    ],
+    [
+     "the",
+     2.97,
+     3.04
+    ],
+    [
+     "sand",
+     3.04,
+     3.45
+    ],
+    [
+     "hill?",
+     3.45,
+     3.78
+    ],
+    [
+     "Let's",
+     4.28,
+     4.59
+    ],
+    [
+     "go",
+     4.59,
+     4.93
+    ],
+    [
+     "and",
+     4.93,
+     5.05
+    ],
+    [
+     "look!",
+     5.05,
+     5.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 5 standing guard",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "desertroad",
+   "say": "Whoosh! Something just zoomed past, all the way down the long desert road!",
+   "t0": 33.75,
+   "t1": 39.6875,
+   "v0": 34.07395833333332,
+   "dur": 5.144083333333334,
+   "words": [
+    [
+     "Whoosh!",
+     0.01,
+     0.58
+    ],
+    [
+     "Something",
+     0.76,
+     1.2
+    ],
+    [
+     "just",
+     1.2,
+     1.47
+    ],
+    [
+     "zoomed",
+     1.47,
+     1.92
+    ],
+    [
+     "past,",
+     1.92,
+     2.56
+    ],
+    [
+     "all",
+     2.92,
+     3.12
+    ],
+    [
+     "the",
+     3.12,
+     3.2
+    ],
+    [
+     "way",
+     3.2,
+     3.44
+    ],
+    [
+     "down",
+     3.44,
+     3.65
+    ],
+    [
+     "the",
+     3.65,
+     3.72
+    ],
+    [
+     "long",
+     3.72,
+     4.17
+    ],
+    [
+     "desert",
+     4.17,
+     4.65
+    ],
+    [
+     "road!",
+     4.65,
+     5.14
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 6 racing along the road",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "What a tall, tall cactus! And look, there is a little round hole in it. Who lives in there?",
+   "t0": 39.6875,
+   "t1": 45.9375,
+   "v0": 39.73804166666665,
+   "dur": 5.788541666666666,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.16
+    ],
+    [
+     "a",
+     0.16,
+     0.21
+    ],
+    [
+     "tall,",
+     0.21,
+     0.75
+    ],
+    [
+     "tall",
+     0.75,
+     1.04
+    ],
+    [
+     "cactus!",
+     1.04,
+     1.87
+    ],
+    [
+     "And",
+     2.23,
+     2.37
+    ],
+    [
+     "look,",
+     2.37,
+     2.75
+    ],
+    [
+     "there",
+     2.75,
+     2.94
+    ],
+    [
+     "is",
+     2.94,
+     3.06
+    ],
+    [
+     "a",
+     3.06,
+     3.1
+    ],
+    [
+     "little",
+     3.1,
+     3.44
+    ],
+    [
+     "round",
+     3.44,
+     3.7
+    ],
+    [
+     "hole",
+     3.7,
+     4.02
+    ],
+    [
+     "in",
+     4.02,
+     4.16
+    ],
+    [
+     "it.",
+     4.16,
+     4.45
+    ],
+    [
+     "Who",
+     4.73,
+     4.92
+    ],
+    [
+     "lives",
+     4.92,
+     5.29
+    ],
+    [
+     "in",
+     5.29,
+     5.44
+    ],
+    [
+     "there?",
+     5.44,
+     5.789
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 7 the hole in the cactus",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk",
+   "say": "The sun is going down, and the sand is getting cool. Who comes out to hop when it is dark?",
+   "t0": 45.9375,
+   "t1": 52.544249999999984,
+   "v0": 46.04658333333332,
+   "dur": 6.097666666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "sun",
+     0.1,
+     0.44
+    ],
+    [
+     "is",
+     0.44,
+     0.6
+    ],
+    [
+     "going",
+     0.6,
+     1.01
+    ],
+    [
+     "down,",
+     1.01,
+     1.69
+    ],
+    [
+     "and",
+     1.69,
+     1.83
+    ],
+    [
+     "the",
+     1.83,
+     1.89
+    ],
+    [
+     "sand",
+     1.89,
+     2.4
+    ],
+    [
+     "is",
+     2.4,
+     2.55
+    ],
+    [
+     "getting",
+     2.55,
+     2.9
+    ],
+    [
+     "cool.",
+     2.9,
+     3.48
+    ],
+    [
+     "Who",
+     4.07,
+     4.18
+    ],
+    [
+     "comes",
+     4.18,
+     4.51
+    ],
+    [
+     "out",
+     4.51,
+     4.7
+    ],
+    [
+     "to",
+     4.7,
+     4.79
+    ],
+    [
+     "hop",
+     4.79,
+     5.22
+    ],
+    [
+     "when",
+     5.22,
+     5.33
+    ],
+    [
+     "it",
+     5.33,
+     5.41
+    ],
+    [
+     "is",
+     5.41,
+     5.58
+    ],
+    [
+     "dark?",
+     5.58,
+     6.098
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 8 hopping at night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

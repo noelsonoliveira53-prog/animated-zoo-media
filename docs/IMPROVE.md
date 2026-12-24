@@ -720,7 +720,7 @@ Every review and every views check adds one concrete thing to do better. Before 
 - LEFT: the iris wipe disc (engine); in Short 2 the sun on the day/night board touches the left edge at the end of the push-in; Gizmo passes under the watermark corner for about a second as he flies off the mountain (Short 2 1:30, explainer about 3:22); a seashell in the beach background sits behind the caption line; the coral at the left edge of Short 3's thumbnail.
 
 ## 2026-12-23: Sing With Milo (2D), zm_ep02 stopped before the song (full note: docs/cartoon/runs/zm_ep02.md)
-- 2026-12-23: The song task ran with no PC folder connected (get_device_info.connectedFolders empty) although its prompt names Documents\ZooBlender: read connectedFolders first, ask for the folder once, tell the owner at once, build the episode on a stand-in timing meanwhile. OPEN: needs the owner's Allow on the PC.
+- 2026-12-23: The song task ran with no PC folder connected (get_device_info.connectedFolders empty) although its prompt names Documents\ZooBlender: read connectedFolders first, ask for the folder once, tell the owner at once, build the episode on a stand-in timing meanwhile. OPEN: needs the owner's Allow on the PC. Same on 2026-12-24 (checked 5:26, 6:11 and 7:25 AM ET).
 - 2026-12-23: Stills of zm_ep02 (stand-in timing): LOW! on Poppy's face, the caption on Hazel, the puff on the mum's face, bears' noses inside each other. FIXED (stills looked at again).
 
 ## 2026-12-23 (daily run): run notes za_ep72, za_ep73, za_ep74, zc_ep61 and zc_ep62 folded (full lists in docs/cartoon/runs/<id>.md)

@@ -8,6 +8,9 @@ The folder was asked for once at about 5:28 AM; nobody was at the PC, the prompt
 and every later one. Noelson was notified. Done meanwhile: entry moved to Dec 24 4:30 PM, session set up, the three job files prepared
 (not on the PC), plan check run again (the same two known fails: the stand-in timing, two empty stretches). Nothing sung, rendered or uploaded.
 
+**Checked again at 6:11 and 7:25 AM ET (Dec 24):** still no connected folder. The run stopped here; the folder was not asked for a second time.
+Next run: finish this one first (move the entry to a free 4:30 PM slot); if the folder is missing again, only the owner can fix it (attach it in the task's settings, or Allow on the PC).
+
 ## STATE (Dec 23, 3:50 AM ET): NOT FINISHED. The cartoon is written; the song is not sung.
 **Where it stopped.** The PC (noeltvdesk) answers, but the run had NO connected folder: `get_device_info.connectedFolders` is empty although the task
 names `Documents\ZooBlender`. The folder was asked for once at about 3:40 AM; the prompt waits on the PC for about two hours. So the three song

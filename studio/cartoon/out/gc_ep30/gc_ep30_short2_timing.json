@@ -1,0 +1,1880 @@
+{
+ "id": "gc_ep30_short2",
+ "total": 91.60620833333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.6,
+  "shots": 11,
+  "visual_changes": 63,
+  "mean_gap": 1.45,
+  "longest_gap": 5.93,
+  "longest_gap_at": 9.1,
+  "over_6s": [],
+  "places": [
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.6,
+  "first_words_at": 0.42,
+  "shot_mean": 8.33,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "239/239",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 36.2,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 10,
+   "cuts_on_the_half_beat": 10,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's work bench hook: how does soap grab grease?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   1.51,
+   "word",
+   "?"
+  ],
+  [
+   2.57,
+   "action",
+   "pal points"
+  ],
+  [
+   4.25,
+   "action",
+   "it pulses"
+  ],
+  [
+   5.0,
+   "new shot",
+   "Gizmo's work bench the soap on the bench"
+  ],
+  [
+   6.45,
+   "action",
+   "the soap lands on the bench"
+  ],
+  [
+   9.08,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   15.01,
+   "action",
+   "it pulses"
+  ],
+  [
+   15.01,
+   "word",
+   "MOLECULES"
+  ],
+  [
+   16.25,
+   "new place",
+   "the picture board (blueprint) board: a tadpole shape"
+  ],
+  [
+   19.01,
+   "action",
+   "it pulses"
+  ],
+  [
+   19.01,
+   "word",
+   "A TADPOLE?"
+  ],
+  [
+   23.31,
+   "action",
+   "a ring around the head"
+  ],
+  [
+   25.46,
+   "action",
+   "a ring around the tail"
+  ],
+  [
+   26.25,
+   "new shot",
+   "the picture board (blueprint) board: head and tail"
+  ],
+  [
+   27.31,
+   "action",
+   "water drops by the head"
+  ],
+  [
+   27.31,
+   "word",
+   "WATER"
+  ],
+  [
+   27.99,
+   "action",
+   "it pulses"
+  ],
+  [
+   30.27,
+   "action",
+   "it pulses"
+  ],
+  [
+   34.29,
+   "action",
+   "grease at the tail"
+  ],
+  [
+   34.29,
+   "word",
+   "GREASE"
+  ],
+  [
+   35.31,
+   "new place",
+   "Gizmo's work bench Pal: a funny shape"
+  ],
+  [
+   35.33,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   36.1,
+   "action",
+   "one arm"
+  ],
+  [
+   37.38,
+   "action",
+   "the other arm"
+  ],
+  [
+   39.22,
+   "word",
+   "FUNNY!"
+  ],
+  [
+   40.88,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   41.88,
+   "new shot",
+   "Gizmo's work bench Gizmo: the lather"
+  ],
+  [
+   43.82,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   45.17,
+   "action",
+   "gizmo rubs the hands together"
+  ],
+  [
+   48.56,
+   "word",
+   "LATHER!"
+  ],
+  [
+   49.75,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   50.62,
+   "new place",
+   "the picture board (blueprint) board: the soap traps the grease"
+  ],
+  [
+   53.51,
+   "action",
+   "it pulses"
+  ],
+  [
+   56.07,
+   "action",
+   "the soap molecules close round the grease"
+  ],
+  [
+   58.49,
+   "action",
+   "it pulses"
+  ],
+  [
+   60.55,
+   "action",
+   "it pulses"
+  ],
+  [
+   60.55,
+   "word",
+   "TRAPPED!"
+  ],
+  [
+   61.56,
+   "new shot",
+   "the picture board (blueprint) board: the water washes it away"
+  ],
+  [
+   62.52,
+   "action",
+   "it pulses"
+  ],
+  [
+   63.55,
+   "action",
+   "running water along the bottom"
+  ],
+  [
+   65.63,
+   "word",
+   "RINSE!"
+  ],
+  [
+   66.51,
+   "action",
+   "the little ball rides away on the water"
+  ],
+  [
+   67.37,
+   "action",
+   "the ball drops onto the water"
+  ],
+  [
+   69.38,
+   "new place",
+   "Gizmo's work bench Pal: and the germs?"
+  ],
+  [
+   69.39,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   70.26,
+   "action",
+   "pal hops"
+  ],
+  [
+   72.75,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   74.71,
+   "action",
+   "pal leans"
+  ],
+  [
+   74.71,
+   "word",
+   "GERMS?"
+  ],
+  [
+   76.15,
+   "action",
+   "pal hops"
+  ],
+  [
+   77.5,
+   "new shot",
+   "Gizmo's work bench Gizmo: soap breaks germs open"
+  ],
+  [
+   78.04,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.33,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   85.19,
+   "action",
+   "gizmo points"
+  ],
+  [
+   85.19,
+   "word",
+   "DOWN THE DRAIN!"
+  ],
+  [
+   86.25,
+   "new shot",
+   "Gizmo's work bench Pal: clean in a flash"
+  ],
+  [
+   86.27,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   87.09,
+   "action",
+   "pal hops"
+  ],
+  [
+   87.69,
+   "action",
+   "pal flies"
+  ],
+  [
+   90.18,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   90.18,
+   "word",
+   "IN A FLASH!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gbench",
+   "say": "How does soap grab grease? The secret is hiding inside this bar!",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.275666666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.23
+    ],
+    [
+     "does",
+     0.23,
+     0.43
+    ],
+    [
+     "soap",
+     0.43,
+     0.74
+    ],
+    [
+     "grab",
+     0.74,
+     1.09
+    ],
+    [
+     "grease?",
+     1.09,
+     1.59
+    ],
+    [
+     "The",
+     2.08,
+     2.15
+    ],
+    [
+     "secret",
+     2.15,
+     2.64
+    ],
+    [
+     "is",
+     2.64,
+     2.8
+    ],
+    [
+     "hiding",
+     2.8,
+     3.25
+    ],
+    [
+     "inside",
+     3.25,
+     3.67
+    ],
+    [
+     "this",
+     3.67,
+     3.83
+    ],
+    [
+     "bar!",
+     3.83,
+     4.276
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how does soap grab grease?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "On the bench, Pal sets the soap down. It looks like a plain green bar. But it's made of lots and lots of teeny parts, called soap molecules.",
+   "t0": 5.0,
+   "t1": 16.25,
+   "v0": 5.235666666666667,
+   "dur": 10.8035,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.17
+    ],
+    [
+     "the",
+     0.17,
+     0.25
+    ],
+    [
+     "bench,",
+     0.25,
+     0.74
+    ],
+    [
+     "Pal",
+     0.74,
+     1.21
+    ],
+    [
+     "sets",
+     1.21,
+     1.6
+    ],
+    [
+     "the",
+     1.6,
+     1.69
+    ],
+    [
+     "soap",
+     1.69,
+     2.09
+    ],
+    [
+     "down.",
+     2.09,
+     2.7
+    ],
+    [
+     "It",
+     3.2,
+     3.31
+    ],
+    [
+     "looks",
+     3.31,
+     3.59
+    ],
+    [
+     "like",
+     3.59,
+     3.78
+    ],
+    [
+     "a",
+     3.78,
+     3.84
+    ],
+    [
+     "plain",
+     3.84,
+     4.45
+    ],
+    [
+     "green",
+     4.45,
+     4.88
+    ],
+    [
+     "bar.",
+     4.88,
+     5.42
+    ],
+    [
+     "But",
+     5.95,
+     6.06
+    ],
+    [
+     "it's",
+     6.06,
+     6.22
+    ],
+    [
+     "made",
+     6.22,
+     6.49
+    ],
+    [
+     "of",
+     6.49,
+     6.62
+    ],
+    [
+     "lots",
+     6.62,
+     7.24
+    ],
+    [
+     "and",
+     7.24,
+     7.39
+    ],
+    [
+     "lots",
+     7.39,
+     7.88
+    ],
+    [
+     "of",
+     7.88,
+     8.02
+    ],
+    [
+     "teeny",
+     8.02,
+     8.45
+    ],
+    [
+     "parts,",
+     8.45,
+     9.01
+    ],
+    [
+     "called",
+     9.01,
+     9.4
+    ],
+    [
+     "soap",
+     9.4,
+     9.77
+    ],
+    [
+     "molecules.",
+     9.77,
+     10.8
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the soap on the bench",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Each soap molecule is shaped a bit like a tadpole, with a happy little face. It has a round head, and a long, wiggly tail.",
+   "t0": 16.25,
+   "t1": 26.25,
+   "v0": 16.57916666666667,
+   "dur": 9.444666666666667,
+   "words": [
+    [
+     "Each",
+     0.01,
+     0.24
+    ],
+    [
+     "soap",
+     0.24,
+     0.57
+    ],
+    [
+     "molecule",
+     0.57,
+     1.34
+    ],
+    [
+     "is",
+     1.34,
+     1.42
+    ],
+    [
+     "shaped",
+     1.42,
+     1.87
+    ],
+    [
+     "a",
+     1.87,
+     1.92
+    ],
+    [
+     "bit",
+     1.92,
+     2.15
+    ],
+    [
+     "like",
+     2.15,
+     2.37
+    ],
+    [
+     "a",
+     2.37,
+     2.43
+    ],
+    [
+     "tadpole,",
+     2.43,
+     3.4
+    ],
+    [
+     "with",
+     3.64,
+     3.76
+    ],
+    [
+     "a",
+     3.76,
+     3.81
+    ],
+    [
+     "happy",
+     3.81,
+     4.31
+    ],
+    [
+     "little",
+     4.31,
+     4.54
+    ],
+    [
+     "face.",
+     4.54,
+     5.2
+    ],
+    [
+     "It",
+     5.78,
+     5.92
+    ],
+    [
+     "has",
+     5.92,
+     6.09
+    ],
+    [
+     "a",
+     6.09,
+     6.14
+    ],
+    [
+     "round",
+     6.14,
+     6.73
+    ],
+    [
+     "head,",
+     6.73,
+     7.5
+    ],
+    [
+     "and",
+     7.5,
+     7.65
+    ],
+    [
+     "a",
+     7.65,
+     7.68
+    ],
+    [
+     "long,",
+     7.68,
+     8.49
+    ],
+    [
+     "wiggly",
+     8.49,
+     8.88
+    ],
+    [
+     "tail.",
+     8.88,
+     9.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: a tadpole shape",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The head loves water, and holds on to it. The tail keeps away from water, but it holds on tight to oil and grease!",
+   "t0": 26.25,
+   "t1": 35.3125,
+   "v0": 26.56383333333334,
+   "dur": 8.421,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "head",
+     0.1,
+     0.42
+    ],
+    [
+     "loves",
+     0.42,
+     0.75
+    ],
+    [
+     "water,",
+     0.75,
+     1.33
+    ],
+    [
+     "and",
+     1.33,
+     1.43
+    ],
+    [
+     "holds",
+     1.43,
+     1.83
+    ],
+    [
+     "on",
+     1.83,
+     2.11
+    ],
+    [
+     "to",
+     2.11,
+     2.36
+    ],
+    [
+     "it.",
+     2.36,
+     2.56
+    ],
+    [
+     "The",
+     3.12,
+     3.22
+    ],
+    [
+     "tail",
+     3.22,
+     3.71
+    ],
+    [
+     "keeps",
+     3.71,
+     4.08
+    ],
+    [
+     "away",
+     4.08,
+     4.38
+    ],
+    [
+     "from",
+     4.38,
+     4.71
+    ],
+    [
+     "water,",
+     4.71,
+     5.18
+    ],
+    [
+     "but",
+     5.56,
+     5.68
+    ],
+    [
+     "it",
+     5.68,
+     5.78
+    ],
+    [
+     "holds",
+     5.78,
+     6.26
+    ],
+    [
+     "on",
+     6.26,
+     6.48
+    ],
+    [
+     "tight",
+     6.48,
+     6.84
+    ],
+    [
+     "to",
+     6.84,
+     7.03
+    ],
+    [
+     "oil",
+     7.13,
+     7.57
+    ],
+    [
+     "and",
+     7.57,
+     7.73
+    ],
+    [
+     "grease!",
+     7.73,
+     8.42
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: head and tail",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "One end for water, and one end for grease? What a funny little shape! But how does it get the butter off?",
+   "t0": 35.3125,
+   "t1": 41.875,
+   "v0": 35.52483333333334,
+   "dur": 6.097333333333333,
+   "words": [
+    [
+     "One",
+     0.01,
+     0.26
+    ],
+    [
+     "end",
+     0.26,
+     0.44
+    ],
+    [
+     "for",
+     0.44,
+     0.58
+    ],
+    [
+     "water,",
+     0.58,
+     1.19
+    ],
+    [
+     "and",
+     1.19,
+     1.33
+    ],
+    [
+     "one",
+     1.33,
+     1.53
+    ],
+    [
+     "end",
+     1.53,
+     1.72
+    ],
+    [
+     "for",
+     1.72,
+     1.86
+    ],
+    [
+     "grease?",
+     1.86,
+     2.41
+    ],
+    [
+     "What",
+     2.92,
+     3.03
+    ],
+    [
+     "a",
+     3.03,
+     3.07
+    ],
+    [
+     "funny",
+     3.07,
+     3.48
+    ],
+    [
+     "little",
+     3.48,
+     3.7
+    ],
+    [
+     "shape!",
+     3.7,
+     4.19
+    ],
+    [
+     "But",
+     4.46,
+     4.63
+    ],
+    [
+     "how",
+     4.63,
+     4.86
+    ],
+    [
+     "does",
+     4.86,
+     5.03
+    ],
+    [
+     "it",
+     5.03,
+     5.1
+    ],
+    [
+     "get",
+     5.1,
+     5.28
+    ],
+    [
+     "the",
+     5.28,
+     5.36
+    ],
+    [
+     "butter",
+     5.36,
+     5.68
+    ],
+    [
+     "off?",
+     5.68,
+     6.097
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: a funny shape",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "That funny shape is the whole trick! When you rub soap and water between your hands, you make a lather, full of bubbles.",
+   "t0": 41.875,
+   "t1": 50.625,
+   "v0": 42.16216666666667,
+   "dur": 8.261125,
+   "words": [
+    [
+     "That",
+     0.0,
+     0.19
+    ],
+    [
+     "funny",
+     0.19,
+     0.57
+    ],
+    [
+     "shape",
+     0.57,
+     1.06
+    ],
+    [
+     "is",
+     1.06,
+     1.21
+    ],
+    [
+     "the",
+     1.21,
+     1.3
+    ],
+    [
+     "whole",
+     1.3,
+     1.66
+    ],
+    [
+     "trick!",
+     1.66,
+     2.24
+    ],
+    [
+     "When",
+     2.74,
+     2.87
+    ],
+    [
+     "you",
+     2.87,
+     3.01
+    ],
+    [
+     "rub",
+     3.01,
+     3.35
+    ],
+    [
+     "soap",
+     3.35,
+     3.85
+    ],
+    [
+     "and",
+     3.85,
+     4.08
+    ],
+    [
+     "water",
+     4.08,
+     4.45
+    ],
+    [
+     "between",
+     4.45,
+     4.84
+    ],
+    [
+     "your",
+     4.84,
+     4.99
+    ],
+    [
+     "hands,",
+     4.99,
+     5.62
+    ],
+    [
+     "you",
+     5.97,
+     6.13
+    ],
+    [
+     "make",
+     6.13,
+     6.35
+    ],
+    [
+     "a",
+     6.35,
+     6.4
+    ],
+    [
+     "lather,",
+     6.4,
+     7.16
+    ],
+    [
+     "full",
+     7.16,
+     7.45
+    ],
+    [
+     "of",
+     7.45,
+     7.59
+    ],
+    [
+     "bubbles.",
+     7.59,
+     8.26
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: the lather",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In the lather, the tails dive into the grease. The soap molecules crowd all the way around it, and trap the dirt inside a tiny ball.",
+   "t0": 50.625,
+   "t1": 61.5625,
+   "v0": 50.96329166666667,
+   "dur": 10.127958333333334,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.18
+    ],
+    [
+     "lather,",
+     0.18,
+     0.76
+    ],
+    [
+     "the",
+     1.05,
+     1.15
+    ],
+    [
+     "tails",
+     1.15,
+     1.72
+    ],
+    [
+     "dive",
+     1.72,
+     2.23
+    ],
+    [
+     "into",
+     2.23,
+     2.45
+    ],
+    [
+     "the",
+     2.45,
+     2.55
+    ],
+    [
+     "grease.",
+     2.55,
+     3.2
+    ],
+    [
+     "The",
+     3.83,
+     3.91
+    ],
+    [
+     "soap",
+     3.91,
+     4.27
+    ],
+    [
+     "molecules",
+     4.27,
+     5.11
+    ],
+    [
+     "crowd",
+     5.11,
+     5.66
+    ],
+    [
+     "all",
+     5.66,
+     6.07
+    ],
+    [
+     "the",
+     6.07,
+     6.14
+    ],
+    [
+     "way",
+     6.14,
+     6.42
+    ],
+    [
+     "around",
+     6.42,
+     6.86
+    ],
+    [
+     "it,",
+     6.86,
+     7.0
+    ],
+    [
+     "and",
+     7.36,
+     7.53
+    ],
+    [
+     "trap",
+     7.53,
+     7.9
+    ],
+    [
+     "the",
+     7.9,
+     8.01
+    ],
+    [
+     "dirt",
+     8.01,
+     8.42
+    ],
+    [
+     "inside",
+     8.42,
+     8.96
+    ],
+    [
+     "a",
+     8.96,
+     9.0
+    ],
+    [
+     "tiny",
+     9.0,
+     9.59
+    ],
+    [
+     "ball.",
+     9.59,
+     10.128
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the soap traps the grease",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "See? All the heads face out, toward the water. So when you rinse, the running water carries the little ball away!",
+   "t0": 61.5625,
+   "t1": 69.375,
+   "v0": 61.63125,
+   "dur": 7.530583333333333,
+   "words": [
+    [
+     "See?",
+     0.01,
+     0.47
+    ],
+    [
+     "All",
+     0.6,
+     0.8
+    ],
+    [
+     "the",
+     0.8,
+     0.89
+    ],
+    [
+     "heads",
+     0.89,
+     1.24
+    ],
+    [
+     "face",
+     1.24,
+     1.62
+    ],
+    [
+     "out,",
+     1.62,
+     1.92
+    ],
+    [
+     "toward",
+     1.92,
+     2.26
+    ],
+    [
+     "the",
+     2.26,
+     2.32
+    ],
+    [
+     "water.",
+     2.32,
+     2.92
+    ],
+    [
+     "So",
+     3.49,
+     3.65
+    ],
+    [
+     "when",
+     3.65,
+     3.81
+    ],
+    [
+     "you",
+     3.81,
+     4.0
+    ],
+    [
+     "rinse,",
+     4.0,
+     4.5
+    ],
+    [
+     "the",
+     4.74,
+     4.88
+    ],
+    [
+     "running",
+     4.88,
+     5.34
+    ],
+    [
+     "water",
+     5.34,
+     5.74
+    ],
+    [
+     "carries",
+     5.74,
+     6.26
+    ],
+    [
+     "the",
+     6.26,
+     6.34
+    ],
+    [
+     "little",
+     6.34,
+     6.58
+    ],
+    [
+     "ball",
+     6.58,
+     6.98
+    ],
+    [
+     "away!",
+     6.98,
+     7.53
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the water washes it away",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Bye-bye, butter! It rides away like a tiny butter taxi. And what about those germs? Do they get washed away, too?",
+   "t0": 69.375,
+   "t1": 77.5,
+   "v0": 69.70183333333334,
+   "dur": 7.607958333333333,
+   "words": [
+    [
+     "Bye-bye,",
+     0.0,
+     0.56
+    ],
+    [
+     "butter!",
+     0.56,
+     0.98
+    ],
+    [
+     "It",
+     1.2,
+     1.32
+    ],
+    [
+     "rides",
+     1.32,
+     1.71
+    ],
+    [
+     "away",
+     1.71,
+     2.06
+    ],
+    [
+     "like",
+     2.06,
+     2.27
+    ],
+    [
+     "a",
+     2.27,
+     2.32
+    ],
+    [
+     "tiny",
+     2.32,
+     2.77
+    ],
+    [
+     "butter",
+     2.77,
+     3.05
+    ],
+    [
+     "taxi.",
+     3.05,
+     3.66
+    ],
+    [
+     "And",
+     4.2,
+     4.32
+    ],
+    [
+     "what",
+     4.32,
+     4.48
+    ],
+    [
+     "about",
+     4.48,
+     4.72
+    ],
+    [
+     "those",
+     4.72,
+     5.01
+    ],
+    [
+     "germs?",
+     5.01,
+     5.63
+    ],
+    [
+     "Do",
+     6.05,
+     6.16
+    ],
+    [
+     "they",
+     6.16,
+     6.27
+    ],
+    [
+     "get",
+     6.27,
+     6.45
+    ],
+    [
+     "washed",
+     6.45,
+     6.87
+    ],
+    [
+     "away,",
+     6.87,
+     7.13
+    ],
+    [
+     "too?",
+     7.13,
+     7.608
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: and the germs?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "They do! Soap and water can even break some germs open. Then the water rinses them away, down the drain.",
+   "t0": 77.5,
+   "t1": 86.25,
+   "v0": 77.84979166666668,
+   "dur": 7.938875,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.19
+    ],
+    [
+     "do!",
+     0.19,
+     0.67
+    ],
+    [
+     "Soap",
+     0.97,
+     1.39
+    ],
+    [
+     "and",
+     1.39,
+     1.52
+    ],
+    [
+     "water",
+     1.52,
+     1.98
+    ],
+    [
+     "can",
+     1.98,
+     2.15
+    ],
+    [
+     "even",
+     2.15,
+     2.48
+    ],
+    [
+     "break",
+     2.48,
+     2.77
+    ],
+    [
+     "some",
+     2.77,
+     2.98
+    ],
+    [
+     "germs",
+     2.98,
+     3.49
+    ],
+    [
+     "open.",
+     3.49,
+     4.03
+    ],
+    [
+     "Then",
+     4.61,
+     4.88
+    ],
+    [
+     "the",
+     4.88,
+     4.94
+    ],
+    [
+     "water",
+     4.94,
+     5.44
+    ],
+    [
+     "rinses",
+     5.44,
+     6.0
+    ],
+    [
+     "them",
+     6.0,
+     6.17
+    ],
+    [
+     "away,",
+     6.17,
+     6.75
+    ],
+    [
+     "down",
+     6.87,
+     7.24
+    ],
+    [
+     "the",
+     7.24,
+     7.34
+    ],
+    [
+     "drain.",
+     7.34,
+     7.939
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: soap breaks germs open",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Then I'll grab the soap, and race back to the sink. I'll be clean in a flash!",
+   "t0": 86.25,
+   "t1": 91.20620833333335,
+   "v0": 86.32866666666668,
+   "dur": 4.457541666666667,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.22
+    ],
+    [
+     "I'll",
+     0.22,
+     0.36
+    ],
+    [
+     "grab",
+     0.36,
+     0.69
+    ],
+    [
+     "the",
+     0.69,
+     0.76
+    ],
+    [
+     "soap,",
+     0.76,
+     1.17
+    ],
+    [
+     "and",
+     1.17,
+     1.36
+    ],
+    [
+     "race",
+     1.36,
+     1.65
+    ],
+    [
+     "back",
+     1.65,
+     1.93
+    ],
+    [
+     "to",
+     1.93,
+     2.04
+    ],
+    [
+     "the",
+     2.04,
+     2.12
+    ],
+    [
+     "sink.",
+     2.12,
+     2.61
+    ],
+    [
+     "I'll",
+     3.2,
+     3.31
+    ],
+    [
+     "be",
+     3.31,
+     3.42
+    ],
+    [
+     "clean",
+     3.42,
+     3.74
+    ],
+    [
+     "in",
+     3.74,
+     3.82
+    ],
+    [
+     "a",
+     3.82,
+     3.85
+    ],
+    [
+     "flash!",
+     3.85,
+     4.458
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: clean in a flash",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

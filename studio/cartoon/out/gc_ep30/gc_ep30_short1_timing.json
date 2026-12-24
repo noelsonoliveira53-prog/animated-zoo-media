@@ -1,0 +1,1805 @@
+{
+ "id": "gc_ep30_short1",
+ "total": 88.00612500000001,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 88.0,
+  "shots": 11,
+  "visual_changes": 58,
+  "mean_gap": 1.52,
+  "longest_gap": 4.72,
+  "longest_gap_at": 71.0,
+  "over_6s": [],
+  "places": [
+   "gkitchen",
+   "gsink"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 88.0,
+  "first_words_at": 0.42,
+  "shot_mean": 8.0,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "230/230",
+  "sync": {
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 33.0,
+   "onset_err_max_ms": 110.0,
+   "suspect_words": [],
+   "cuts": 10,
+   "cuts_on_the_half_beat": 10,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: why can't water wash it off?"
+  ],
+  [
+   1.84,
+   "action",
+   "it pulses"
+  ],
+  [
+   1.84,
+   "word",
+   "?"
+  ],
+  [
+   2.68,
+   "action",
+   "beads of water"
+  ],
+  [
+   4.38,
+   "new place",
+   "Gizmo's kitchen the cookie dough"
+  ],
+  [
+   6.0,
+   "action",
+   "pal leans"
+  ],
+  [
+   9.29,
+   "action",
+   "it pulses"
+  ],
+  [
+   9.29,
+   "word",
+   "BUTTER"
+  ],
+  [
+   13.94,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   15.62,
+   "new shot",
+   "Gizmo's kitchen Pal: water will fix it"
+  ],
+  [
+   15.64,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   17.54,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   17.54,
+   "word",
+   "GREASY!"
+  ],
+  [
+   21.01,
+   "action",
+   "pal hops"
+  ],
+  [
+   22.81,
+   "new place",
+   "Gizmo's bathroom water at the sink"
+  ],
+  [
+   22.91,
+   "action",
+   "pal walks"
+  ],
+  [
+   24.99,
+   "action",
+   "pal leans"
+  ],
+  [
+   27.38,
+   "action",
+   "the water runs"
+  ],
+  [
+   27.38,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   31.0,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   31.88,
+   "new shot",
+   "Gizmo's bathroom Pal: more water"
+  ],
+  [
+   31.89,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   33.86,
+   "action",
+   "pal rubs the hands together"
+  ],
+  [
+   33.86,
+   "word",
+   "RUB, RUB!"
+  ],
+  [
+   35.14,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   36.33,
+   "action",
+   "pal leans"
+  ],
+  [
+   38.75,
+   "new place",
+   "the picture board (blueprint) board: water beads off the butter"
+  ],
+  [
+   42.69,
+   "action",
+   "beads of water on the butter"
+  ],
+  [
+   42.69,
+   "word",
+   "BEADS"
+  ],
+  [
+   44.57,
+   "action",
+   "the drops roll off"
+  ],
+  [
+   46.51,
+   "action",
+   "it pulses"
+  ],
+  [
+   49.38,
+   "new place",
+   "Gizmo's bathroom Pal: a raincoat"
+  ],
+  [
+   49.4,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   50.62,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   53.18,
+   "action",
+   "pal hops"
+  ],
+  [
+   53.18,
+   "word",
+   "RAINCOAT?"
+  ],
+  [
+   54.38,
+   "new shot",
+   "Gizmo's bathroom Gizmo: oil and water don't mix"
+  ],
+  [
+   55.3,
+   "action",
+   "gizmo points"
+  ],
+  [
+   56.96,
+   "action",
+   "Gizmo pulls his hands apart"
+  ],
+  [
+   56.96,
+   "word",
+   "DON'T MIX!"
+  ],
+  [
+   57.99,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   62.37,
+   "action",
+   "gizmo points"
+  ],
+  [
+   63.33,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   64.38,
+   "new place",
+   "the picture board (blueprint) board: germs in the grease"
+  ],
+  [
+   66.62,
+   "action",
+   "three tiny germs in the grease"
+  ],
+  [
+   67.45,
+   "action",
+   "it pulses"
+  ],
+  [
+   67.45,
+   "word",
+   "GERMS"
+  ],
+  [
+   70.94,
+   "new place",
+   "Gizmo's bathroom Pal: a helper that grabs grease"
+  ],
+  [
+   70.96,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   75.68,
+   "action",
+   "pal points"
+  ],
+  [
+   75.68,
+   "word",
+   "A HELPER!"
+  ],
+  [
+   77.57,
+   "action",
+   "Pal pulls"
+  ],
+  [
+   79.06,
+   "new shot",
+   "Gizmo's bathroom Gizmo: a bar of soap"
+  ],
+  [
+   79.92,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   81.92,
+   "action",
+   "it pulses"
+  ],
+  [
+   81.92,
+   "word",
+   "SOAP!"
+  ],
+  [
+   84.11,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   84.11,
+   "action",
+   "pal flies"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Why can't water wash off butter? Watch what the water does!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.543125,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.23
+    ],
+    [
+     "can't",
+     0.23,
+     0.59
+    ],
+    [
+     "water",
+     0.59,
+     0.87
+    ],
+    [
+     "wash",
+     0.87,
+     1.22
+    ],
+    [
+     "off",
+     1.22,
+     1.42
+    ],
+    [
+     "butter?",
+     1.42,
+     1.84
+    ],
+    [
+     "Watch",
+     2.26,
+     2.6
+    ],
+    [
+     "what",
+     2.6,
+     2.72
+    ],
+    [
+     "the",
+     2.72,
+     2.78
+    ],
+    [
+     "water",
+     2.78,
+     3.06
+    ],
+    [
+     "does!",
+     3.06,
+     3.54
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why can't water wash it off?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Earlier this morning, Pal mixed a big bowl of cookie dough, with soft, yellow butter. Squish, squish, squish! Now both her hands are slippery and shiny.",
+   "t0": 4.375,
+   "t1": 15.625,
+   "v0": 4.503125,
+   "dur": 10.86875,
+   "words": [
+    [
+     "Earlier",
+     0.01,
+     0.28
+    ],
+    [
+     "this",
+     0.28,
+     0.52
+    ],
+    [
+     "morning,",
+     0.52,
+     1.15
+    ],
+    [
+     "Pal",
+     1.15,
+     1.5
+    ],
+    [
+     "mixed",
+     1.5,
+     1.81
+    ],
+    [
+     "a",
+     1.81,
+     1.89
+    ],
+    [
+     "big",
+     1.89,
+     2.2
+    ],
+    [
+     "bowl",
+     2.2,
+     2.61
+    ],
+    [
+     "of",
+     2.61,
+     2.71
+    ],
+    [
+     "cookie",
+     2.71,
+     3.1
+    ],
+    [
+     "dough,",
+     3.1,
+     3.52
+    ],
+    [
+     "with",
+     3.52,
+     3.75
+    ],
+    [
+     "soft,",
+     3.75,
+     4.36
+    ],
+    [
+     "yellow",
+     4.36,
+     4.79
+    ],
+    [
+     "butter.",
+     4.79,
+     5.25
+    ],
+    [
+     "Squish,",
+     5.82,
+     6.55
+    ],
+    [
+     "squish,",
+     6.55,
+     7.05
+    ],
+    [
+     "squish!",
+     7.05,
+     7.67
+    ],
+    [
+     "Now",
+     8.2,
+     8.4
+    ],
+    [
+     "both",
+     8.4,
+     8.74
+    ],
+    [
+     "her",
+     8.74,
+     8.87
+    ],
+    [
+     "hands",
+     8.87,
+     9.35
+    ],
+    [
+     "are",
+     9.35,
+     9.44
+    ],
+    [
+     "slippery",
+     9.44,
+     10.12
+    ],
+    [
+     "and",
+     10.12,
+     10.24
+    ],
+    [
+     "shiny.",
+     10.24,
+     10.869
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the cookie dough",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Eek, my fingers feel all greasy, and they stick to everything! A splash of water will fix that, won't it?",
+   "t0": 15.625,
+   "t1": 22.8125,
+   "v0": 15.911874999999998,
+   "dur": 6.62425,
+   "words": [
+    [
+     "Eek,",
+     0.16,
+     0.43
+    ],
+    [
+     "my",
+     0.43,
+     0.61
+    ],
+    [
+     "fingers",
+     0.61,
+     1.17
+    ],
+    [
+     "feel",
+     1.17,
+     1.39
+    ],
+    [
+     "all",
+     1.39,
+     1.63
+    ],
+    [
+     "greasy,",
+     1.63,
+     2.23
+    ],
+    [
+     "and",
+     2.45,
+     2.59
+    ],
+    [
+     "they",
+     2.59,
+     2.7
+    ],
+    [
+     "stick",
+     2.7,
+     3.0
+    ],
+    [
+     "to",
+     3.0,
+     3.13
+    ],
+    [
+     "everything!",
+     3.13,
+     3.78
+    ],
+    [
+     "A",
+     4.44,
+     4.49
+    ],
+    [
+     "splash",
+     4.49,
+     4.98
+    ],
+    [
+     "of",
+     4.98,
+     5.1
+    ],
+    [
+     "water",
+     5.1,
+     5.4
+    ],
+    [
+     "will",
+     5.4,
+     5.56
+    ],
+    [
+     "fix",
+     5.56,
+     5.89
+    ],
+    [
+     "that,",
+     5.89,
+     6.09
+    ],
+    [
+     "won't",
+     6.09,
+     6.38
+    ],
+    [
+     "it?",
+     6.38,
+     6.61
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: water will fix it",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "So Pal zooms to the sink, and holds her hands under the tap. Splash! The water pours down, and runs right off.",
+   "t0": 22.8125,
+   "t1": 31.875,
+   "v0": 23.076125,
+   "dur": 8.362208333333333,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "Pal",
+     0.17,
+     0.6
+    ],
+    [
+     "zooms",
+     0.6,
+     1.07
+    ],
+    [
+     "to",
+     1.07,
+     1.19
+    ],
+    [
+     "the",
+     1.19,
+     1.31
+    ],
+    [
+     "sink,",
+     1.31,
+     1.75
+    ],
+    [
+     "and",
+     1.75,
+     1.91
+    ],
+    [
+     "holds",
+     1.91,
+     2.29
+    ],
+    [
+     "her",
+     2.29,
+     2.4
+    ],
+    [
+     "hands",
+     2.4,
+     2.93
+    ],
+    [
+     "under",
+     2.93,
+     3.11
+    ],
+    [
+     "the",
+     3.11,
+     3.24
+    ],
+    [
+     "tap.",
+     3.24,
+     3.8
+    ],
+    [
+     "Splash!",
+     4.3,
+     5.12
+    ],
+    [
+     "The",
+     5.54,
+     5.63
+    ],
+    [
+     "water",
+     5.63,
+     6.07
+    ],
+    [
+     "pours",
+     6.07,
+     6.56
+    ],
+    [
+     "down,",
+     6.56,
+     7.05
+    ],
+    [
+     "and",
+     7.05,
+     7.22
+    ],
+    [
+     "runs",
+     7.22,
+     7.6
+    ],
+    [
+     "right",
+     7.6,
+     7.92
+    ],
+    [
+     "off.",
+     7.92,
+     8.36
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "water at the sink",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "Maybe it needs more water! Rub, rub, rub. Hmm, my fingers are still slippery, and shiny, and smooth.",
+   "t0": 31.875,
+   "t1": 38.75,
+   "v0": 31.978333333333335,
+   "dur": 6.413,
+   "words": [
+    [
+     "Maybe",
+     0.01,
+     0.34
+    ],
+    [
+     "it",
+     0.34,
+     0.42
+    ],
+    [
+     "needs",
+     0.42,
+     0.73
+    ],
+    [
+     "more",
+     0.73,
+     0.92
+    ],
+    [
+     "water!",
+     0.92,
+     1.45
+    ],
+    [
+     "Rub,",
+     1.88,
+     2.17
+    ],
+    [
+     "rub,",
+     2.17,
+     2.45
+    ],
+    [
+     "rub.",
+     2.45,
+     2.85
+    ],
+    [
+     "Hmm,",
+     3.16,
+     3.35
+    ],
+    [
+     "my",
+     3.35,
+     3.55
+    ],
+    [
+     "fingers",
+     3.55,
+     4.01
+    ],
+    [
+     "are",
+     4.01,
+     4.08
+    ],
+    [
+     "still",
+     4.08,
+     4.35
+    ],
+    [
+     "slippery,",
+     4.35,
+     5.08
+    ],
+    [
+     "and",
+     5.08,
+     5.23
+    ],
+    [
+     "shiny,",
+     5.23,
+     5.73
+    ],
+    [
+     "and",
+     5.73,
+     5.86
+    ],
+    [
+     "smooth.",
+     5.86,
+     6.41
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: more water",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Look closely at her hand. The water makes little round beads on the butter, and they roll right off. The greasy spots stay right where they were.",
+   "t0": 38.75,
+   "t1": 49.375,
+   "v0": 38.931333333333335,
+   "dur": 9.997958333333333,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.21
+    ],
+    [
+     "closely",
+     0.21,
+     0.8
+    ],
+    [
+     "at",
+     0.8,
+     0.87
+    ],
+    [
+     "her",
+     0.87,
+     0.99
+    ],
+    [
+     "hand.",
+     0.99,
+     1.63
+    ],
+    [
+     "The",
+     2.1,
+     2.17
+    ],
+    [
+     "water",
+     2.17,
+     2.67
+    ],
+    [
+     "makes",
+     2.67,
+     3.01
+    ],
+    [
+     "little",
+     3.01,
+     3.32
+    ],
+    [
+     "round",
+     3.32,
+     3.76
+    ],
+    [
+     "beads",
+     3.76,
+     4.33
+    ],
+    [
+     "on",
+     4.33,
+     4.48
+    ],
+    [
+     "the",
+     4.48,
+     4.55
+    ],
+    [
+     "butter,",
+     4.55,
+     5.01
+    ],
+    [
+     "and",
+     5.33,
+     5.49
+    ],
+    [
+     "they",
+     5.49,
+     5.64
+    ],
+    [
+     "roll",
+     5.64,
+     6.17
+    ],
+    [
+     "right",
+     6.17,
+     6.46
+    ],
+    [
+     "off.",
+     6.46,
+     6.94
+    ],
+    [
+     "The",
+     7.48,
+     7.58
+    ],
+    [
+     "greasy",
+     7.58,
+     8.05
+    ],
+    [
+     "spots",
+     8.05,
+     8.57
+    ],
+    [
+     "stay",
+     8.57,
+     8.85
+    ],
+    [
+     "right",
+     8.85,
+     9.2
+    ],
+    [
+     "where",
+     9.2,
+     9.43
+    ],
+    [
+     "they",
+     9.43,
+     9.62
+    ],
+    [
+     "were.",
+     9.62,
+     9.998
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: water beads off the butter",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "The water won't even touch it! It's like my hands are wearing a raincoat!",
+   "t0": 49.375,
+   "t1": 54.375,
+   "v0": 49.46929166666667,
+   "dur": 4.511083333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "water",
+     0.09,
+     0.44
+    ],
+    [
+     "won't",
+     0.44,
+     0.85
+    ],
+    [
+     "even",
+     0.85,
+     1.15
+    ],
+    [
+     "touch",
+     1.15,
+     1.47
+    ],
+    [
+     "it!",
+     1.47,
+     1.78
+    ],
+    [
+     "It's",
+     2.27,
+     2.4
+    ],
+    [
+     "like",
+     2.4,
+     2.58
+    ],
+    [
+     "my",
+     2.58,
+     2.74
+    ],
+    [
+     "hands",
+     2.74,
+     3.22
+    ],
+    [
+     "are",
+     3.22,
+     3.34
+    ],
+    [
+     "wearing",
+     3.34,
+     3.67
+    ],
+    [
+     "a",
+     3.67,
+     3.71
+    ],
+    [
+     "raincoat!",
+     3.71,
+     4.51
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: a raincoat",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "That's because oil and water just don't mix. Butter is greasy, like oil. So if you use only water, plenty is left behind.",
+   "t0": 54.375,
+   "t1": 64.375,
+   "v0": 54.520375,
+   "dur": 9.58075,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.25
+    ],
+    [
+     "because",
+     0.25,
+     0.78
+    ],
+    [
+     "oil",
+     0.78,
+     1.3
+    ],
+    [
+     "and",
+     1.3,
+     1.47
+    ],
+    [
+     "water",
+     1.47,
+     1.85
+    ],
+    [
+     "just",
+     1.85,
+     2.16
+    ],
+    [
+     "don't",
+     2.16,
+     2.44
+    ],
+    [
+     "mix.",
+     2.44,
+     3.08
+    ],
+    [
+     "Butter",
+     3.47,
+     3.92
+    ],
+    [
+     "is",
+     3.92,
+     4.07
+    ],
+    [
+     "greasy,",
+     4.07,
+     4.76
+    ],
+    [
+     "like",
+     4.76,
+     5.11
+    ],
+    [
+     "oil.",
+     5.11,
+     5.64
+    ],
+    [
+     "So",
+     6.1,
+     6.28
+    ],
+    [
+     "if",
+     6.28,
+     6.37
+    ],
+    [
+     "you",
+     6.37,
+     6.52
+    ],
+    [
+     "use",
+     6.52,
+     6.78
+    ],
+    [
+     "only",
+     6.78,
+     7.15
+    ],
+    [
+     "water,",
+     7.15,
+     7.85
+    ],
+    [
+     "plenty",
+     7.85,
+     8.32
+    ],
+    [
+     "is",
+     8.32,
+     8.49
+    ],
+    [
+     "left",
+     8.49,
+     8.81
+    ],
+    [
+     "behind.",
+     8.81,
+     9.58
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: oil and water don't mix",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And grease is good at holding on to dirt, and to germs. Here they are, stuck in the butter.",
+   "t0": 64.375,
+   "t1": 70.9375,
+   "v0": 64.641125,
+   "dur": 5.88175,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.18
+    ],
+    [
+     "grease",
+     0.18,
+     0.62
+    ],
+    [
+     "is",
+     0.62,
+     0.75
+    ],
+    [
+     "good",
+     0.75,
+     1.08
+    ],
+    [
+     "at",
+     1.08,
+     1.18
+    ],
+    [
+     "holding",
+     1.18,
+     1.63
+    ],
+    [
+     "on",
+     1.63,
+     1.87
+    ],
+    [
+     "to",
+     1.87,
+     1.98
+    ],
+    [
+     "dirt,",
+     1.98,
+     2.57
+    ],
+    [
+     "and",
+     2.57,
+     2.72
+    ],
+    [
+     "to",
+     2.72,
+     2.81
+    ],
+    [
+     "germs.",
+     2.81,
+     3.6
+    ],
+    [
+     "Here",
+     4.12,
+     4.37
+    ],
+    [
+     "they",
+     4.37,
+     4.58
+    ],
+    [
+     "are,",
+     4.58,
+     4.8
+    ],
+    [
+     "stuck",
+     4.8,
+     5.24
+    ],
+    [
+     "in",
+     5.24,
+     5.36
+    ],
+    [
+     "the",
+     5.36,
+     5.43
+    ],
+    [
+     "butter.",
+     5.43,
+     5.88
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: germs in the grease",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "Germs, on my hands? Then water alone is not enough. I need a helper that can grab the grease, and pull it right off!",
+   "t0": 70.9375,
+   "t1": 79.0625,
+   "v0": 71.062875,
+   "dur": 7.508208333333333,
+   "words": [
+    [
+     "Germs,",
+     0.02,
+     0.64
+    ],
+    [
+     "on",
+     0.64,
+     0.78
+    ],
+    [
+     "my",
+     0.78,
+     0.96
+    ],
+    [
+     "hands?",
+     0.96,
+     1.58
+    ],
+    [
+     "Then",
+     2.01,
+     2.26
+    ],
+    [
+     "water",
+     2.26,
+     2.6
+    ],
+    [
+     "alone",
+     2.6,
+     2.93
+    ],
+    [
+     "is",
+     2.93,
+     3.11
+    ],
+    [
+     "not",
+     3.11,
+     3.3
+    ],
+    [
+     "enough.",
+     3.3,
+     3.74
+    ],
+    [
+     "I",
+     4.33,
+     4.42
+    ],
+    [
+     "need",
+     4.42,
+     4.59
+    ],
+    [
+     "a",
+     4.59,
+     4.62
+    ],
+    [
+     "helper",
+     4.62,
+     5.07
+    ],
+    [
+     "that",
+     5.07,
+     5.24
+    ],
+    [
+     "can",
+     5.24,
+     5.4
+    ],
+    [
+     "grab",
+     5.4,
+     5.74
+    ],
+    [
+     "the",
+     5.74,
+     5.82
+    ],
+    [
+     "grease,",
+     5.82,
+     6.31
+    ],
+    [
+     "and",
+     6.31,
+     6.51
+    ],
+    [
+     "pull",
+     6.51,
+     6.74
+    ],
+    [
+     "it",
+     6.74,
+     6.85
+    ],
+    [
+     "right",
+     6.85,
+     7.09
+    ],
+    [
+     "off!",
+     7.09,
+     7.508
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: a helper that grabs grease",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "I know just the helper, Pal. A bar of soap! Bring it to my work bench, and we'll take a closer look at how it works.",
+   "t0": 79.0625,
+   "t1": 87.606125,
+   "v0": 79.11108333333334,
+   "dur": 8.075041666666667,
+   "words": [
+    [
+     "I",
+     0.03,
+     0.17
+    ],
+    [
+     "know",
+     0.17,
+     0.43
+    ],
+    [
+     "just",
+     0.43,
+     0.72
+    ],
+    [
+     "the",
+     0.72,
+     0.81
+    ],
+    [
+     "helper,",
+     0.81,
+     1.31
+    ],
+    [
+     "Pal.",
+     1.31,
+     1.87
+    ],
+    [
+     "A",
+     2.22,
+     2.29
+    ],
+    [
+     "bar",
+     2.29,
+     2.71
+    ],
+    [
+     "of",
+     2.71,
+     2.81
+    ],
+    [
+     "soap!",
+     2.81,
+     3.44
+    ],
+    [
+     "Bring",
+     3.95,
+     4.25
+    ],
+    [
+     "it",
+     4.25,
+     4.35
+    ],
+    [
+     "to",
+     4.35,
+     4.45
+    ],
+    [
+     "my",
+     4.45,
+     4.67
+    ],
+    [
+     "work",
+     4.67,
+     5.0
+    ],
+    [
+     "bench,",
+     5.0,
+     5.45
+    ],
+    [
+     "and",
+     5.45,
+     5.76
+    ],
+    [
+     "we'll",
+     5.76,
+     5.87
+    ],
+    [
+     "take",
+     5.87,
+     6.16
+    ],
+    [
+     "a",
+     6.16,
+     6.21
+    ],
+    [
+     "closer",
+     6.21,
+     6.71
+    ],
+    [
+     "look",
+     6.71,
+     7.0
+    ],
+    [
+     "at",
+     7.0,
+     7.08
+    ],
+    [
+     "how",
+     7.08,
+     7.35
+    ],
+    [
+     "it",
+     7.35,
+     7.43
+    ],
+    [
+     "works.",
+     7.43,
+     8.07
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: a bar of soap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

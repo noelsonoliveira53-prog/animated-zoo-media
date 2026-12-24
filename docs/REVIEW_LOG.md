@@ -866,3 +866,6 @@
 | 2026-12-23 | cartoon/zc_ep63_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-23 | cartoon/za_ep76.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2026-12-23 | cartoon/za_ep77.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-24 | cartoon/gc_ep30_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-24 | cartoon/gc_ep30_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2026-12-24 | cartoon/gc_ep30_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

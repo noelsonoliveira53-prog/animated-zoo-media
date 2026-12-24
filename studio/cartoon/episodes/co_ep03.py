@@ -17,7 +17,7 @@ from kit import Kit, S, prop
 
 EP = {"id": "co_ep03", "kind": "bridges", "nest": True, "beat": True, "voice": "af_heart", "speed": 0.8, "gap": 0.4, "music": 0.5, "lead_in": 0.3, "tail": 0.4, "intro": False,
       "cast": {"milo": {"voice": "af_heart", "speed": .8}},
-      "title": "Who Lives in the Hot, Sandy Desert? 8 Desert Stories with Milo", "thumb_text": "", "series": "", "description": "", "tags": []}
+      "title": "Who Lives in the Sandy Desert? 8 Desert Stories with Milo", "thumb_text": "", "series": "", "description": "", "tags": []}
 GND = 935
 SA = lambda x, y=GND, s=.54, f=False: ("sandy", "calf", x, y, s, f)
 MA = lambda x, y=905, s=.8, f=True: ("mama", "camel", x, y, s, f)

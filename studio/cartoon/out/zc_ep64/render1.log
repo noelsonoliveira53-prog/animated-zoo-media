@@ -1,0 +1,85 @@
+{
+ "length": 353.3,
+ "shots": 50,
+ "visual_changes": 493,
+ "mean_gap": 0.72,
+ "longest_gap": 5.16,
+ "longest_gap_at": 327.5,
+ "over_6s": [],
+ "places": [
+  "seagrass",
+  "intro_gate",
+  "intro_logo",
+  "sandy_sea",
+  "seagrass_eve",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_pink",
+  "paper",
+  "paper_blue"
+ ],
+ "questions": 3,
+ "longest_without_question": 296.9,
+ "first_words_at": 0.42,
+ "shot_mean": 7.07,
+ "main_intro": {
+  "at": [
+   18.8,
+   337.8
+  ],
+  "seconds": 30.2
+ },
+ "quiz": {
+  "questions": 2,
+  "at": [
+   296.9,
+   308.1
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "777/777",
+ "sync": {
+  "pauses_checked": 74,
+  "onset_err_mean_ms": 26.2,
+  "onset_err_max_ms": 70.0,
+  "suspect_words": [],
+  "cuts": 49,
+  "cuts_on_the_half_beat": 49,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/159.0.8154.112, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (267ms)
+[Browser:WARN] GSAP target #s4c1,#s4c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s10c1,#s10c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s14c1,#s14c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s20c1,#s20c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s24c1,#s24c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s33c1,#s33c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s40c1,#s40c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s41c1,#s41c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s42c1,#s42c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s43c1,#s43c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s48c1,#s48c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s49c1,#s49c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] GSAP proxy flush complete (1381ms)
+[initSession:screenshot] pollHfReady complete (1460ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1468ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1469ms)
+[initSession:screenshot] media + fonts + tailwind ready (1485ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1528ms)
+
+  This project pins hyperframes@0.8.231 (latest 0.10.68).
+  Bump it: npx hyperframes@latest upgrade --project
+
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep64/zc_ep64.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep64/zc_ep64.mp4 353.3 s
+EXIT 0

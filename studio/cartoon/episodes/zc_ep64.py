@@ -415,8 +415,8 @@ THUMBS = {
                 "words": [("POUCH!", 560, 220, 170, "sun", -4)]},
     "zc_ep64_short1": {"place": "paper", "cam": (960, 560, 1100), "actors": [], "props": [(A43.seagrassboard, 960, 600, .9)],
                        "words": [("CURLY TAIL!", 540, 1640, 130, "sun")]},
-    "zc_ep64_short2": {"place": "paper_blue", "cam": (960, 560, 1100), "actors": [], "props": [(A.eggboard, 960, 560, 1.0)],
+    "zc_ep64_short2": {"place": "paper_blue", "cam": (960, 560, 1100), "actors": [], "props": [(lambda q: A.eggboard(q, True), 960 - 250 * 1.4, 560, 1.4)],
                        "words": [("EGGS!", 540, 1640, 170, "sun")]},
-    "zc_ep64_short3": {"place": "paper_pink", "cam": (960, 560, 1100), "actors": [], "props": [(A.beanboard, 960, 560, 1.0)],
+    "zc_ep64_short3": {"place": "paper_pink", "cam": (960, 560, 1350), "actors": [], "props": [(A.beanboard, 960, 560, 1.0)],
                        "words": [("JELLY BEAN!", 540, 1640, 130, "sun")]},
 }

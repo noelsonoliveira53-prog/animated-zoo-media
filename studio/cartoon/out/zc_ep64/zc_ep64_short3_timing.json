@@ -1,0 +1,1970 @@
+{
+ "id": "zc_ep64_short3",
+ "total": 90.35216666666669,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.4,
+  "shots": 12,
+  "visual_changes": 107,
+  "mean_gap": 0.84,
+  "longest_gap": 3.91,
+  "longest_gap_at": 9.7,
+  "over_6s": [],
+  "places": [
+   "seagrass_eve",
+   "seagrass"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.4,
+  "first_words_at": 0.42,
+  "shot_mean": 7.53,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "210/210",
+  "sync": {
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 23.5,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the seagrass meadow in the evening hook: something tiny"
+  ],
+  [
+   0.1,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   0.5,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   1.1,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   2.36,
+   "action",
+   "the round tummy wiggles"
+  ],
+  [
+   3.94,
+   "word",
+   "?"
+  ],
+  [
+   5.28,
+   "action",
+   "the round tummy wiggles"
+  ],
+  [
+   5.94,
+   "new place",
+   "the seagrass meadow in the shallow water Tula settles beside him and waits"
+  ],
+  [
+   5.96,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   6.04,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   6.14,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   6.24,
+   "action",
+   "Tula swims"
+  ],
+  [
+   6.54,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   7.14,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   9.72,
+   "action",
+   "milo hops"
+  ],
+  [
+   9.72,
+   "word",
+   "SHHH..."
+  ],
+  [
+   13.63,
+   "word",
+   "SHE STAYS"
+  ],
+  [
+   14.54,
+   "action",
+   "tula looks"
+  ],
+  [
+   15.62,
+   "new shot",
+   "the seagrass meadow in the shallow water Milo: we keep watch together"
+  ],
+  [
+   15.64,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   17.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   17.55,
+   "word",
+   "WITH A FRIEND"
+  ],
+  [
+   19.22,
+   "word",
+   "KEEP WATCH"
+  ],
+  [
+   19.94,
+   "action",
+   "milo hops"
+  ],
+  [
+   21.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   22.81,
+   "new place",
+   "the seagrass meadow in the evening sunset: the pouch wiggles hard"
+  ],
+  [
+   22.83,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   22.91,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   23.01,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   23.41,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   24.01,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   25.89,
+   "word",
+   "GOLDEN WATER"
+  ],
+  [
+   27.4,
+   "action",
+   "tula looks"
+  ],
+  [
+   27.94,
+   "action",
+   "the round tummy wiggles"
+  ],
+  [
+   27.94,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   29.89,
+   "action",
+   "the round tummy wiggles"
+  ],
+  [
+   29.89,
+   "word",
+   "WIGGLE, WIGGLE!"
+  ],
+  [
+   31.25,
+   "new shot",
+   "the seagrass meadow in the evening out swim the babies"
+  ],
+  [
+   31.35,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   31.4,
+   "word",
+   "POP!"
+  ],
+  [
+   31.75,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   32.35,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   33.48,
+   "action",
+   "a baby seahorse swims out"
+  ],
+  [
+   33.48,
+   "action",
+   "the pouch gets smaller"
+  ],
+  [
+   34.56,
+   "word",
+   "BABIES!"
+  ],
+  [
+   36.12,
+   "action",
+   "the babies bob"
+  ],
+  [
+   38.75,
+   "new shot",
+   "the seagrass meadow in the evening Tula: babies!"
+  ],
+  [
+   38.77,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   38.92,
+   "action",
+   "tula hops"
+  ],
+  [
+   38.92,
+   "word",
+   "SO MANY!"
+  ],
+  [
+   38.95,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   38.95,
+   "action",
+   "the babies bob"
+  ],
+  [
+   38.95,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   39.35,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   39.95,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   42.75,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   42.75,
+   "word",
+   "FROM THE POUCH!"
+  ],
+  [
+   43.75,
+   "new place",
+   "the picture board (pink) fact: as big as a jelly bean"
+  ],
+  [
+   44.3,
+   "action",
+   "the baby bobs"
+  ],
+  [
+   46.5,
+   "action",
+   "the jelly bean bounces"
+  ],
+  [
+   46.5,
+   "word",
+   "JELLY BEAN!"
+  ],
+  [
+   49.95,
+   "action",
+   "the baby swims"
+  ],
+  [
+   49.95,
+   "word",
+   "SO TINY!"
+  ],
+  [
+   50.94,
+   "new place",
+   "the seagrass meadow in the evening Tula: hello, tiny babies"
+  ],
+  [
+   50.96,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   51.14,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   51.14,
+   "action",
+   "the babies bob"
+  ],
+  [
+   51.14,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   51.54,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   51.79,
+   "word",
+   "SO SMALL!"
+  ],
+  [
+   52.14,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   53.86,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   53.86,
+   "action",
+   "tula nods"
+  ],
+  [
+   55.43,
+   "action",
+   "tula hops"
+  ],
+  [
+   55.43,
+   "word",
+   "WELCOME!"
+  ],
+  [
+   57.19,
+   "new shot",
+   "the seagrass meadow in the evening the babies float together"
+  ],
+  [
+   57.29,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   57.69,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   58.29,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   58.66,
+   "action",
+   "the babies float together"
+  ],
+  [
+   58.66,
+   "word",
+   "TOGETHER!"
+  ],
+  [
+   59.62,
+   "action",
+   "the babies bob"
+  ],
+  [
+   63.43,
+   "word",
+   "TEENY TAILS"
+  ],
+  [
+   64.38,
+   "new shot",
+   "the seagrass meadow in the evening Milo: the answer"
+  ],
+  [
+   64.39,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   66.92,
+   "action",
+   "milo hops"
+  ],
+  [
+   66.92,
+   "word",
+   "HIS POUCH"
+  ],
+  [
+   69.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.38,
+   "word",
+   "SAFE INSIDE!"
+  ],
+  [
+   72.37,
+   "action",
+   "milo hops"
+  ],
+  [
+   73.44,
+   "new shot",
+   "the seagrass meadow in the evening Tula: I'm so glad I stayed"
+  ],
+  [
+   73.46,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   73.51,
+   "action",
+   "tula nods"
+  ],
+  [
+   73.64,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   73.64,
+   "action",
+   "the babies bob"
+  ],
+  [
+   76.41,
+   "word",
+   "GLAD I STAYED!"
+  ],
+  [
+   79.57,
+   "action",
+   "tula hops"
+  ],
+  [
+   79.57,
+   "word",
+   "WORTH IT!"
+  ],
+  [
+   80.62,
+   "new shot",
+   "the seagrass meadow in the evening good night, seahorses"
+  ],
+  [
+   80.64,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   80.72,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   81.12,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   81.72,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   83.26,
+   "action",
+   "the babies bob"
+  ],
+  [
+   86.57,
+   "action",
+   "tula looks sleepy"
+  ],
+  [
+   88.01,
+   "action",
+   "milo hops"
+  ],
+  [
+   88.01,
+   "word",
+   "GOOD NIGHT!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "seagrass_eve",
+   "say": "The seahorse dad's pouch is wiggling. Something tiny is about to come out!",
+   "t0": 0.0,
+   "t1": 5.9375,
+   "v0": 0.42,
+   "dur": 5.237291666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "seahorse",
+     0.1,
+     0.74
+    ],
+    [
+     "dad's",
+     0.74,
+     1.25
+    ],
+    [
+     "pouch",
+     1.25,
+     1.77
+    ],
+    [
+     "is",
+     1.77,
+     1.94
+    ],
+    [
+     "wiggling.",
+     1.94,
+     2.55
+    ],
+    [
+     "Something",
+     3.01,
+     3.52
+    ],
+    [
+     "tiny",
+     3.52,
+     4.16
+    ],
+    [
+     "is",
+     4.16,
+     4.29
+    ],
+    [
+     "about",
+     4.29,
+     4.54
+    ],
+    [
+     "to",
+     4.54,
+     4.62
+    ],
+    [
+     "come",
+     4.62,
+     4.86
+    ],
+    [
+     "out!",
+     4.86,
+     5.237
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: something tiny",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "So Tula settles down on the sand beside him, very quietly. She doesn't swim off to the reef. She stays, and waits with him.",
+   "t0": 5.9375,
+   "t1": 15.625,
+   "v0": 6.197291666666667,
+   "dur": 9.234958333333333,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.2
+    ],
+    [
+     "Tula",
+     0.2,
+     0.66
+    ],
+    [
+     "settles",
+     0.66,
+     1.2
+    ],
+    [
+     "down",
+     1.2,
+     1.57
+    ],
+    [
+     "on",
+     1.57,
+     1.71
+    ],
+    [
+     "the",
+     1.71,
+     1.78
+    ],
+    [
+     "sand",
+     1.78,
+     2.2
+    ],
+    [
+     "beside",
+     2.2,
+     2.67
+    ],
+    [
+     "him,",
+     2.67,
+     2.95
+    ],
+    [
+     "very",
+     3.15,
+     3.52
+    ],
+    [
+     "quietly.",
+     3.52,
+     4.42
+    ],
+    [
+     "She",
+     5.01,
+     5.14
+    ],
+    [
+     "doesn't",
+     5.14,
+     5.4
+    ],
+    [
+     "swim",
+     5.4,
+     5.73
+    ],
+    [
+     "off",
+     5.73,
+     6.02
+    ],
+    [
+     "to",
+     6.02,
+     6.17
+    ],
+    [
+     "the",
+     6.17,
+     6.27
+    ],
+    [
+     "reef.",
+     6.27,
+     6.75
+    ],
+    [
+     "She",
+     7.24,
+     7.43
+    ],
+    [
+     "stays,",
+     7.43,
+     8.14
+    ],
+    [
+     "and",
+     8.14,
+     8.34
+    ],
+    [
+     "waits",
+     8.34,
+     8.76
+    ],
+    [
+     "with",
+     8.76,
+     8.91
+    ],
+    [
+     "him.",
+     8.91,
+     9.23
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula settles beside him and waits",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "Waiting is easier with a friend. I'll keep watch from my rock, and you keep watch from the sand.",
+   "t0": 15.625,
+   "t1": 22.8125,
+   "v0": 15.972249999999999,
+   "dur": 6.51425,
+   "words": [
+    [
+     "Waiting",
+     0.0,
+     0.55
+    ],
+    [
+     "is",
+     0.55,
+     0.75
+    ],
+    [
+     "easier",
+     0.75,
+     1.39
+    ],
+    [
+     "with",
+     1.39,
+     1.55
+    ],
+    [
+     "a",
+     1.55,
+     1.58
+    ],
+    [
+     "friend.",
+     1.58,
+     2.18
+    ],
+    [
+     "I'll",
+     2.76,
+     2.92
+    ],
+    [
+     "keep",
+     2.92,
+     3.25
+    ],
+    [
+     "watch",
+     3.25,
+     3.67
+    ],
+    [
+     "from",
+     3.67,
+     3.81
+    ],
+    [
+     "my",
+     3.81,
+     3.97
+    ],
+    [
+     "rock,",
+     3.97,
+     4.72
+    ],
+    [
+     "and",
+     4.72,
+     4.87
+    ],
+    [
+     "you",
+     4.87,
+     4.99
+    ],
+    [
+     "keep",
+     4.99,
+     5.3
+    ],
+    [
+     "watch",
+     5.3,
+     5.7
+    ],
+    [
+     "from",
+     5.7,
+     5.86
+    ],
+    [
+     "the",
+     5.86,
+     5.93
+    ],
+    [
+     "sand.",
+     5.93,
+     6.51
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: we keep watch together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass_eve",
+   "say": "As the sun sinks low, the water turns gold. Then the pouch wiggles, and wiggles, much more than before!",
+   "t0": 22.8125,
+   "t1": 31.25,
+   "v0": 23.026500000000002,
+   "dur": 7.831708333333333,
+   "words": [
+    [
+     "As",
+     0.01,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.33
+    ],
+    [
+     "sun",
+     0.33,
+     0.72
+    ],
+    [
+     "sinks",
+     0.72,
+     1.17
+    ],
+    [
+     "low,",
+     1.17,
+     1.7
+    ],
+    [
+     "the",
+     1.85,
+     1.95
+    ],
+    [
+     "water",
+     1.95,
+     2.4
+    ],
+    [
+     "turns",
+     2.4,
+     2.86
+    ],
+    [
+     "gold.",
+     2.86,
+     3.42
+    ],
+    [
+     "Then",
+     4.05,
+     4.3
+    ],
+    [
+     "the",
+     4.3,
+     4.37
+    ],
+    [
+     "pouch",
+     4.37,
+     4.91
+    ],
+    [
+     "wiggles,",
+     4.91,
+     5.55
+    ],
+    [
+     "and",
+     5.55,
+     5.75
+    ],
+    [
+     "wiggles,",
+     5.75,
+     6.35
+    ],
+    [
+     "much",
+     6.53,
+     6.86
+    ],
+    [
+     "more",
+     6.86,
+     7.05
+    ],
+    [
+     "than",
+     7.05,
+     7.2
+    ],
+    [
+     "before!",
+     7.2,
+     7.83
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sunset: the pouch wiggles hard",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass_eve",
+   "say": "Pop, pop, pop! Out swim tiny baby seahorses, one after another, into the golden water.",
+   "t0": 31.25,
+   "t1": 38.75,
+   "v0": 31.39820833333334,
+   "dur": 6.9805,
+   "words": [
+    [
+     "Pop,",
+     0.0,
+     0.44
+    ],
+    [
+     "pop,",
+     0.44,
+     0.9
+    ],
+    [
+     "pop!",
+     0.9,
+     1.46
+    ],
+    [
+     "Out",
+     2.08,
+     2.27
+    ],
+    [
+     "swim",
+     2.27,
+     2.72
+    ],
+    [
+     "tiny",
+     2.72,
+     3.16
+    ],
+    [
+     "baby",
+     3.16,
+     3.54
+    ],
+    [
+     "seahorses,",
+     3.54,
+     4.49
+    ],
+    [
+     "one",
+     4.49,
+     4.72
+    ],
+    [
+     "after",
+     4.72,
+     5.09
+    ],
+    [
+     "another,",
+     5.09,
+     5.53
+    ],
+    [
+     "into",
+     5.69,
+     5.9
+    ],
+    [
+     "the",
+     5.9,
+     5.98
+    ],
+    [
+     "golden",
+     5.98,
+     6.45
+    ],
+    [
+     "water.",
+     6.45,
+     6.98
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "out swim the babies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass_eve",
+   "say": "Babies! So many teeny babies! They came out of their daddy's pouch!",
+   "t0": 38.75,
+   "t1": 43.75,
+   "v0": 38.91870833333334,
+   "dur": 4.528833333333333,
+   "words": [
+    [
+     "Babies!",
+     0.0,
+     0.61
+    ],
+    [
+     "So",
+     0.61,
+     0.89
+    ],
+    [
+     "many",
+     0.89,
+     1.13
+    ],
+    [
+     "teeny",
+     1.13,
+     1.51
+    ],
+    [
+     "babies!",
+     1.51,
+     2.21
+    ],
+    [
+     "They",
+     2.45,
+     2.58
+    ],
+    [
+     "came",
+     2.58,
+     2.87
+    ],
+    [
+     "out",
+     2.87,
+     3.06
+    ],
+    [
+     "of",
+     3.06,
+     3.14
+    ],
+    [
+     "their",
+     3.14,
+     3.31
+    ],
+    [
+     "daddy's",
+     3.31,
+     3.83
+    ],
+    [
+     "pouch!",
+     3.83,
+     4.529
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula: babies!",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Each baby seahorse is about as big as a jelly bean. Teeny, tiny, and already swimming!",
+   "t0": 43.75,
+   "t1": 50.9375,
+   "v0": 43.98754166666667,
+   "dur": 6.608666666666666,
+   "words": [
+    [
+     "Each",
+     0.0,
+     0.31
+    ],
+    [
+     "baby",
+     0.31,
+     0.71
+    ],
+    [
+     "seahorse",
+     0.71,
+     1.43
+    ],
+    [
+     "is",
+     1.43,
+     1.54
+    ],
+    [
+     "about",
+     1.54,
+     1.84
+    ],
+    [
+     "as",
+     1.84,
+     2.0
+    ],
+    [
+     "big",
+     2.0,
+     2.34
+    ],
+    [
+     "as",
+     2.34,
+     2.46
+    ],
+    [
+     "a",
+     2.46,
+     2.51
+    ],
+    [
+     "jelly",
+     2.51,
+     2.99
+    ],
+    [
+     "bean.",
+     2.99,
+     3.49
+    ],
+    [
+     "Teeny,",
+     4.14,
+     4.68
+    ],
+    [
+     "tiny,",
+     4.89,
+     5.49
+    ],
+    [
+     "and",
+     5.49,
+     5.64
+    ],
+    [
+     "already",
+     5.64,
+     5.96
+    ],
+    [
+     "swimming!",
+     5.96,
+     6.609
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: as big as a jelly bean",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass_eve",
+   "say": "They're even smaller than my flipper! Hello, tiny babies. Welcome to the seagrass!",
+   "t0": 50.9375,
+   "t1": 57.1875,
+   "v0": 51.136208333333336,
+   "dur": 5.816916666666667,
+   "words": [
+    [
+     "They're",
+     0.0,
+     0.29
+    ],
+    [
+     "even",
+     0.29,
+     0.65
+    ],
+    [
+     "smaller",
+     0.65,
+     1.21
+    ],
+    [
+     "than",
+     1.21,
+     1.37
+    ],
+    [
+     "my",
+     1.37,
+     1.6
+    ],
+    [
+     "flipper!",
+     1.6,
+     2.18
+    ],
+    [
+     "Hello,",
+     2.72,
+     3.16
+    ],
+    [
+     "tiny",
+     3.16,
+     3.6
+    ],
+    [
+     "babies.",
+     3.6,
+     4.29
+    ],
+    [
+     "Welcome",
+     4.29,
+     4.82
+    ],
+    [
+     "to",
+     4.82,
+     4.92
+    ],
+    [
+     "the",
+     4.92,
+     4.99
+    ],
+    [
+     "seagrass!",
+     4.99,
+     5.817
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula: hello, tiny babies",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass_eve",
+   "say": "The babies float together in a little group, near the seagrass, holding on with their teeny tails.",
+   "t0": 57.1875,
+   "t1": 64.375,
+   "v0": 57.493125,
+   "dur": 6.5945833333333335,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "babies",
+     0.12,
+     0.82
+    ],
+    [
+     "float",
+     0.82,
+     1.17
+    ],
+    [
+     "together",
+     1.17,
+     1.71
+    ],
+    [
+     "in",
+     1.71,
+     1.83
+    ],
+    [
+     "a",
+     1.83,
+     1.87
+    ],
+    [
+     "little",
+     1.87,
+     2.13
+    ],
+    [
+     "group,",
+     2.13,
+     2.63
+    ],
+    [
+     "near",
+     2.94,
+     3.15
+    ],
+    [
+     "the",
+     3.15,
+     3.25
+    ],
+    [
+     "seagrass,",
+     3.25,
+     4.06
+    ],
+    [
+     "holding",
+     4.41,
+     4.89
+    ],
+    [
+     "on",
+     4.89,
+     5.18
+    ],
+    [
+     "with",
+     5.18,
+     5.35
+    ],
+    [
+     "their",
+     5.35,
+     5.51
+    ],
+    [
+     "teeny",
+     5.51,
+     5.94
+    ],
+    [
+     "tails.",
+     5.94,
+     6.59
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the babies float together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass_eve",
+   "say": "So that's why a seahorse dad has a pouch. He carries the eggs safe inside, until the babies are ready to swim!",
+   "t0": 64.375,
+   "t1": 73.4375,
+   "v0": 64.62770833333335,
+   "dur": 8.332791666666667,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.19
+    ],
+    [
+     "that's",
+     0.19,
+     0.55
+    ],
+    [
+     "why",
+     0.55,
+     0.77
+    ],
+    [
+     "a",
+     0.77,
+     0.87
+    ],
+    [
+     "seahorse",
+     0.87,
+     1.54
+    ],
+    [
+     "dad",
+     1.54,
+     2.0
+    ],
+    [
+     "has",
+     2.0,
+     2.25
+    ],
+    [
+     "a",
+     2.25,
+     2.29
+    ],
+    [
+     "pouch.",
+     2.29,
+     2.95
+    ],
+    [
+     "He",
+     3.6,
+     3.7
+    ],
+    [
+     "carries",
+     3.7,
+     4.24
+    ],
+    [
+     "the",
+     4.24,
+     4.38
+    ],
+    [
+     "eggs",
+     4.38,
+     4.75
+    ],
+    [
+     "safe",
+     4.75,
+     5.17
+    ],
+    [
+     "inside,",
+     5.17,
+     5.89
+    ],
+    [
+     "until",
+     6.25,
+     6.5
+    ],
+    [
+     "the",
+     6.5,
+     6.58
+    ],
+    [
+     "babies",
+     6.58,
+     7.18
+    ],
+    [
+     "are",
+     7.18,
+     7.31
+    ],
+    [
+     "ready",
+     7.31,
+     7.64
+    ],
+    [
+     "to",
+     7.64,
+     7.74
+    ],
+    [
+     "swim!",
+     7.74,
+     8.33
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: the answer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass_eve",
+   "say": "Thank you, seahorse dad. I'm so glad I stayed, instead of going to the reef. Waiting was worth it!",
+   "t0": 73.4375,
+   "t1": 80.625,
+   "v0": 73.50050000000002,
+   "dur": 6.855125,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.43
+    ],
+    [
+     "you,",
+     0.43,
+     0.6
+    ],
+    [
+     "seahorse",
+     0.6,
+     1.13
+    ],
+    [
+     "dad.",
+     1.13,
+     1.65
+    ],
+    [
+     "I'm",
+     1.94,
+     2.09
+    ],
+    [
+     "so",
+     2.09,
+     2.39
+    ],
+    [
+     "glad",
+     2.39,
+     2.79
+    ],
+    [
+     "I",
+     2.79,
+     2.91
+    ],
+    [
+     "stayed,",
+     2.91,
+     3.42
+    ],
+    [
+     "instead",
+     3.42,
+     3.78
+    ],
+    [
+     "of",
+     3.78,
+     3.86
+    ],
+    [
+     "going",
+     3.86,
+     4.19
+    ],
+    [
+     "to",
+     4.19,
+     4.28
+    ],
+    [
+     "the",
+     4.28,
+     4.38
+    ],
+    [
+     "reef.",
+     4.38,
+     4.81
+    ],
+    [
+     "Waiting",
+     5.34,
+     5.91
+    ],
+    [
+     "was",
+     5.91,
+     6.07
+    ],
+    [
+     "worth",
+     6.07,
+     6.47
+    ],
+    [
+     "it!",
+     6.47,
+     6.85
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tula: I'm so glad I stayed",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass_eve",
+   "say": "The dad holds on to his seagrass, the babies bob, and Tula gives a big, sleepy yawn. Good night, little seahorses!",
+   "t0": 80.625,
+   "t1": 89.95216666666668,
+   "v0": 80.89562500000002,
+   "dur": 8.636541666666666,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "dad",
+     0.11,
+     0.52
+    ],
+    [
+     "holds",
+     0.52,
+     0.91
+    ],
+    [
+     "on",
+     0.91,
+     1.13
+    ],
+    [
+     "to",
+     1.13,
+     1.23
+    ],
+    [
+     "his",
+     1.23,
+     1.33
+    ],
+    [
+     "seagrass,",
+     1.33,
+     2.14
+    ],
+    [
+     "the",
+     2.14,
+     2.36
+    ],
+    [
+     "babies",
+     2.36,
+     2.89
+    ],
+    [
+     "bob,",
+     2.89,
+     3.41
+    ],
+    [
+     "and",
+     3.71,
+     3.89
+    ],
+    [
+     "Tula",
+     3.89,
+     4.31
+    ],
+    [
+     "gives",
+     4.31,
+     4.59
+    ],
+    [
+     "a",
+     4.59,
+     4.63
+    ],
+    [
+     "big,",
+     4.63,
+     5.11
+    ],
+    [
+     "sleepy",
+     5.11,
+     5.67
+    ],
+    [
+     "yawn.",
+     5.67,
+     6.22
+    ],
+    [
+     "Good",
+     6.93,
+     7.11
+    ],
+    [
+     "night,",
+     7.11,
+     7.55
+    ],
+    [
+     "little",
+     7.55,
+     7.74
+    ],
+    [
+     "seahorses!",
+     7.74,
+     8.637
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "good night, seahorses",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

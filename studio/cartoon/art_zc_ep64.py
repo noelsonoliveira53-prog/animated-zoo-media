@@ -52,10 +52,10 @@ def _sea(): return ('<rect x="-520" y="-330" width="1040" height="700" fill="#9f
                     '<path d="M-520 230 Q-260 200 0 226 T520 220 L520 360 L-520 360Z" fill="#f4e2ae"/>')
 
 
-def eggboard(p):
+def eggboard(p, shown=False):
     mom = f'<g id="{p}-mom"><g transform="translate(-250 10) scale(-.62 .62)">{_mom(p + "m")}</g></g>'
     px, py = 250, 10            # the dad's tummy middle; his pouch is at (-48, 26) of it, scaled .62
-    eggs = "".join(f'<g id="{p}-e{k}" opacity="0"><circle cx="{px - 48 * .62 + dx:.0f}" cy="{py + 26 * .62 + dy:.0f}" r="15" fill="#ffd34d" stroke="#d98a1a" stroke-width="5"/>'
+    eggs = "".join(f'<g id="{p}-e{k}" opacity="{1 if shown else 0}"><circle cx="{px - 48 * .62 + dx:.0f}" cy="{py + 26 * .62 + dy:.0f}" r="15" fill="#ffd34d" stroke="#d98a1a" stroke-width="5"/>'
                    f'<circle cx="{px - 48 * .62 + dx - 4:.0f}" cy="{py + 26 * .62 + dy - 5:.0f}" r="4" fill="#fff6c8"/></g>'
                    for k, (dx, dy) in enumerate(((-14, -20), (14, -14), (-18, 10), (12, 14), (-4, 36), (20, 38))))
     dad = f'<g id="{p}-dad"><g transform="translate(250 10) scale(.62)">{A43._seahorse(p + "d", 1.0, pid=False, blink=False)}</g></g>'

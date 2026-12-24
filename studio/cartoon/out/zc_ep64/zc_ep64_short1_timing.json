@@ -1,0 +1,1998 @@
+{
+ "id": "zc_ep64_short1",
+ "total": 94.44112500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.4,
+  "shots": 12,
+  "visual_changes": 90,
+  "mean_gap": 1.05,
+  "longest_gap": 4.89,
+  "longest_gap_at": 75.0,
+  "over_6s": [],
+  "places": [
+   "seagrass",
+   "sandy_sea"
+  ],
+  "picture_boards": [
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 94.4,
+  "first_words_at": 0.42,
+  "shot_mean": 7.87,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "231/231",
+  "sync": {
+   "pauses_checked": 22,
+   "onset_err_mean_ms": 29.5,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the seagrass meadow in the shallow water hook: how does it hold on?"
+  ],
+  [
+   0.1,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   0.3,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   3.51,
+   "action",
+   "the curly tail squeezes"
+  ],
+  [
+   4.17,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new place",
+   "the sandy shallow water Tula paddles through the sea"
+  ],
+  [
+   5.02,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   5.1,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   5.2,
+   "action",
+   "Tula swims"
+  ],
+  [
+   5.4,
+   "action",
+   "milo flies"
+  ],
+  [
+   7.14,
+   "word",
+   "THE BLUE SEA"
+  ],
+  [
+   10.97,
+   "action",
+   "milo hops"
+  ],
+  [
+   14.69,
+   "new place",
+   "the seagrass meadow in the shallow water the seagrass meadow"
+  ],
+  [
+   14.71,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   14.79,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   14.89,
+   "action",
+   "Tula swims"
+  ],
+  [
+   14.89,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   15.29,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   15.89,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   16.99,
+   "word",
+   "SEAGRASS"
+  ],
+  [
+   18.31,
+   "action",
+   "milo hops"
+  ],
+  [
+   18.31,
+   "word",
+   "SWISH, SWISH!"
+  ],
+  [
+   22.19,
+   "new shot",
+   "the seagrass meadow in the shallow water Tula: something tiny like a horse"
+  ],
+  [
+   22.21,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   22.29,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   22.98,
+   "action",
+   "tula looks"
+  ],
+  [
+   23.82,
+   "word",
+   "SO TINY!"
+  ],
+  [
+   28.27,
+   "action",
+   "tula nods"
+  ],
+  [
+   28.27,
+   "word",
+   "A LITTLE HORSE?"
+  ],
+  [
+   29.06,
+   "new shot",
+   "the seagrass meadow in the shallow water the seahorse swims upright, his fin flutters"
+  ],
+  [
+   29.16,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   31.41,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   31.41,
+   "word",
+   "STANDING UP!"
+  ],
+  [
+   32.95,
+   "action",
+   "the seahorse blinks"
+  ],
+  [
+   34.32,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   35.59,
+   "word",
+   "FLUTTER!"
+  ],
+  [
+   37.81,
+   "new place",
+   "the picture board (pink) fact: a fish that swims upright"
+  ],
+  [
+   40.92,
+   "action",
+   "the fish hops"
+  ],
+  [
+   40.92,
+   "action",
+   "the seahorse hops"
+  ],
+  [
+   40.92,
+   "word",
+   "A FISH!"
+  ],
+  [
+   43.48,
+   "action",
+   "the seahorse bobs up tall"
+  ],
+  [
+   43.48,
+   "word",
+   "STANDING UP"
+  ],
+  [
+   45.32,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   46.9,
+   "action",
+   "the fish hops"
+  ],
+  [
+   46.9,
+   "word",
+   "BACK FIN!"
+  ],
+  [
+   47.81,
+   "new place",
+   "the seagrass meadow in the shallow water Tula: swim with me to the reef? (the goal)"
+  ],
+  [
+   47.83,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   47.91,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   47.95,
+   "word",
+   "HELLO!"
+  ],
+  [
+   49.81,
+   "action",
+   "tula nods"
+  ],
+  [
+   53.49,
+   "word",
+   "TO THE REEF?"
+  ],
+  [
+   54.38,
+   "new shot",
+   "the seagrass meadow in the shallow water the water pushes: Tula drifts"
+  ],
+  [
+   54.4,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   54.48,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   56.47,
+   "action",
+   "the seagrass bends"
+  ],
+  [
+   57.67,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.67,
+   "action",
+   "the water pushes, whoosh"
+  ],
+  [
+   57.67,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   60.9,
+   "action",
+   "Tula swims"
+  ],
+  [
+   60.9,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   61.36,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   61.36,
+   "word",
+   "DRIFTING!"
+  ],
+  [
+   63.12,
+   "new shot",
+   "the seagrass meadow in the shallow water his curly tail holds on"
+  ],
+  [
+   63.23,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   63.52,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   65.79,
+   "action",
+   "the curly tail squeezes"
+  ],
+  [
+   65.79,
+   "word",
+   "CURLY TAIL!"
+  ],
+  [
+   69.45,
+   "action",
+   "the curly tail squeezes"
+  ],
+  [
+   69.45,
+   "action",
+   "the seahorse blinks"
+  ],
+  [
+   69.45,
+   "word",
+   "HOLD ON!"
+  ],
+  [
+   71.56,
+   "new place",
+   "the picture board fact: the tail grips the seagrass"
+  ],
+  [
+   74.96,
+   "action",
+   "a ring round the curly tail"
+  ],
+  [
+   74.96,
+   "word",
+   "GRIP!"
+  ],
+  [
+   79.85,
+   "action",
+   "the board pulses"
+  ],
+  [
+   79.85,
+   "word",
+   "NO DRIFTING!"
+  ],
+  [
+   80.62,
+   "new place",
+   "the seagrass meadow in the shallow water Milo: he's busy holding on"
+  ],
+  [
+   80.64,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   81.77,
+   "action",
+   "milo hops"
+  ],
+  [
+   83.23,
+   "word",
+   "HOLDING ON"
+  ],
+  [
+   85.49,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   86.01,
+   "action",
+   "milo hops"
+  ],
+  [
+   86.01,
+   "word",
+   "THE TUMMY?"
+  ],
+  [
+   86.88,
+   "new shot",
+   "the seagrass meadow in the shallow water Tula: I'll stay (part 1 ends)"
+  ],
+  [
+   86.89,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   86.97,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   89.95,
+   "word",
+   "BREAKFAST?"
+  ],
+  [
+   91.47,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   91.47,
+   "action",
+   "tula nods"
+  ],
+  [
+   91.47,
+   "word",
+   "I'LL STAY!"
+  ],
+  [
+   92.9,
+   "action",
+   "tula nods"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "seagrass",
+   "say": "When the water pushes, how does a tiny seahorse stay in one place?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.313208333333334,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.21
+    ],
+    [
+     "water",
+     0.21,
+     0.6
+    ],
+    [
+     "pushes,",
+     0.6,
+     1.27
+    ],
+    [
+     "how",
+     1.61,
+     1.78
+    ],
+    [
+     "does",
+     1.78,
+     1.92
+    ],
+    [
+     "a",
+     1.92,
+     1.98
+    ],
+    [
+     "tiny",
+     1.98,
+     2.51
+    ],
+    [
+     "seahorse",
+     2.51,
+     3.09
+    ],
+    [
+     "stay",
+     3.09,
+     3.37
+    ],
+    [
+     "in",
+     3.37,
+     3.51
+    ],
+    [
+     "one",
+     3.51,
+     3.75
+    ],
+    [
+     "place?",
+     3.75,
+     4.31
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: how does it hold on?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandy_sea",
+   "say": "One sunny morning, Tula the sea turtle paddles through the warm, blue sea. Milo flies along, just above the waves.",
+   "t0": 5.0,
+   "t1": 14.6875,
+   "v0": 5.273208333333334,
+   "dur": 8.933958333333333,
+   "words": [
+    [
+     "One",
+     0.02,
+     0.27
+    ],
+    [
+     "sunny",
+     0.27,
+     0.57
+    ],
+    [
+     "morning,",
+     0.57,
+     1.1
+    ],
+    [
+     "Tula",
+     1.38,
+     1.78
+    ],
+    [
+     "the",
+     1.78,
+     1.87
+    ],
+    [
+     "sea",
+     1.87,
+     2.18
+    ],
+    [
+     "turtle",
+     2.18,
+     2.61
+    ],
+    [
+     "paddles",
+     2.61,
+     3.21
+    ],
+    [
+     "through",
+     3.21,
+     3.41
+    ],
+    [
+     "the",
+     3.41,
+     3.51
+    ],
+    [
+     "warm,",
+     3.51,
+     4.15
+    ],
+    [
+     "blue",
+     4.15,
+     4.51
+    ],
+    [
+     "sea.",
+     4.51,
+     4.98
+    ],
+    [
+     "Milo",
+     5.7,
+     6.15
+    ],
+    [
+     "flies",
+     6.15,
+     6.71
+    ],
+    [
+     "along,",
+     6.71,
+     7.34
+    ],
+    [
+     "just",
+     7.47,
+     7.8
+    ],
+    [
+     "above",
+     7.8,
+     8.13
+    ],
+    [
+     "the",
+     8.13,
+     8.23
+    ],
+    [
+     "waves.",
+     8.23,
+     8.93
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula paddles through the sea",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "They come to a meadow of long, green seagrass. Swish, swish! The blades sway this way and that.",
+   "t0": 14.6875,
+   "t1": 22.1875,
+   "v0": 14.747166666666665,
+   "dur": 7.082333333333334,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.13
+    ],
+    [
+     "come",
+     0.13,
+     0.39
+    ],
+    [
+     "to",
+     0.39,
+     0.52
+    ],
+    [
+     "a",
+     0.52,
+     0.58
+    ],
+    [
+     "meadow",
+     0.58,
+     1.11
+    ],
+    [
+     "of",
+     1.11,
+     1.28
+    ],
+    [
+     "long,",
+     1.28,
+     1.83
+    ],
+    [
+     "green",
+     1.83,
+     2.24
+    ],
+    [
+     "seagrass.",
+     2.24,
+     3.04
+    ],
+    [
+     "Swish,",
+     3.56,
+     4.14
+    ],
+    [
+     "swish!",
+     4.14,
+     4.75
+    ],
+    [
+     "The",
+     5.16,
+     5.24
+    ],
+    [
+     "blades",
+     5.24,
+     5.74
+    ],
+    [
+     "sway",
+     5.74,
+     6.12
+    ],
+    [
+     "this",
+     6.12,
+     6.36
+    ],
+    [
+     "way",
+     6.36,
+     6.58
+    ],
+    [
+     "and",
+     6.58,
+     6.73
+    ],
+    [
+     "that.",
+     6.73,
+     7.08
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the seagrass meadow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "Milo, look! Something tiny is hiding in the seagrass. It has a long nose, like a little horse!",
+   "t0": 22.1875,
+   "t1": 29.0625,
+   "v0": 22.369500000000002,
+   "dur": 6.4775833333333335,
+   "words": [
+    [
+     "Milo,",
+     0.02,
+     0.61
+    ],
+    [
+     "look!",
+     0.61,
+     0.96
+    ],
+    [
+     "Something",
+     0.96,
+     1.45
+    ],
+    [
+     "tiny",
+     1.45,
+     1.95
+    ],
+    [
+     "is",
+     1.95,
+     2.09
+    ],
+    [
+     "hiding",
+     2.09,
+     2.62
+    ],
+    [
+     "in",
+     2.62,
+     2.72
+    ],
+    [
+     "the",
+     2.72,
+     2.78
+    ],
+    [
+     "seagrass.",
+     2.78,
+     3.55
+    ],
+    [
+     "It",
+     4.1,
+     4.23
+    ],
+    [
+     "has",
+     4.23,
+     4.43
+    ],
+    [
+     "a",
+     4.43,
+     4.48
+    ],
+    [
+     "long",
+     4.48,
+     4.93
+    ],
+    [
+     "nose,",
+     4.93,
+     5.4
+    ],
+    [
+     "like",
+     5.4,
+     5.6
+    ],
+    [
+     "a",
+     5.6,
+     5.64
+    ],
+    [
+     "little",
+     5.64,
+     5.9
+    ],
+    [
+     "horse!",
+     5.9,
+     6.478
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: something tiny like a horse",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "It's a seahorse! He swims standing up, tall and straight, and the little fin on his back goes flutter, flutter, flutter.",
+   "t0": 29.0625,
+   "t1": 37.8125,
+   "v0": 29.38708333333334,
+   "dur": 8.141,
+   "words": [
+    [
+     "It's",
+     0.01,
+     0.21
+    ],
+    [
+     "a",
+     0.21,
+     0.24
+    ],
+    [
+     "seahorse!",
+     0.24,
+     1.07
+    ],
+    [
+     "He",
+     1.51,
+     1.64
+    ],
+    [
+     "swims",
+     1.64,
+     2.02
+    ],
+    [
+     "standing",
+     2.02,
+     2.56
+    ],
+    [
+     "up,",
+     2.56,
+     2.97
+    ],
+    [
+     "tall",
+     2.97,
+     3.43
+    ],
+    [
+     "and",
+     3.43,
+     3.56
+    ],
+    [
+     "straight,",
+     3.56,
+     4.16
+    ],
+    [
+     "and",
+     4.52,
+     4.66
+    ],
+    [
+     "the",
+     4.66,
+     4.72
+    ],
+    [
+     "little",
+     4.72,
+     4.93
+    ],
+    [
+     "fin",
+     4.93,
+     5.22
+    ],
+    [
+     "on",
+     5.22,
+     5.33
+    ],
+    [
+     "his",
+     5.33,
+     5.48
+    ],
+    [
+     "back",
+     5.48,
+     5.9
+    ],
+    [
+     "goes",
+     5.9,
+     6.2
+    ],
+    [
+     "flutter,",
+     6.2,
+     6.88
+    ],
+    [
+     "flutter,",
+     6.88,
+     7.54
+    ],
+    [
+     "flutter.",
+     7.54,
+     8.14
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the seahorse swims upright, his fin flutters",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And here's a surprise: a seahorse is a fish! A fish that swims upright and slowly, pushed along by the fin on its back.",
+   "t0": 37.8125,
+   "t1": 47.8125,
+   "v0": 38.06808333333334,
+   "dur": 9.333333333333334,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.22
+    ],
+    [
+     "here's",
+     0.22,
+     0.48
+    ],
+    [
+     "a",
+     0.48,
+     0.51
+    ],
+    [
+     "surprise:",
+     0.51,
+     1.42
+    ],
+    [
+     "a",
+     1.8,
+     1.86
+    ],
+    [
+     "seahorse",
+     1.86,
+     2.65
+    ],
+    [
+     "is",
+     2.65,
+     2.8
+    ],
+    [
+     "a",
+     2.8,
+     2.85
+    ],
+    [
+     "fish!",
+     2.85,
+     3.46
+    ],
+    [
+     "A",
+     4.09,
+     4.16
+    ],
+    [
+     "fish",
+     4.16,
+     4.61
+    ],
+    [
+     "that",
+     4.61,
+     4.81
+    ],
+    [
+     "swims",
+     4.81,
+     5.41
+    ],
+    [
+     "upright",
+     5.41,
+     6.1
+    ],
+    [
+     "and",
+     6.1,
+     6.24
+    ],
+    [
+     "slowly,",
+     6.24,
+     7.0
+    ],
+    [
+     "pushed",
+     7.25,
+     7.6
+    ],
+    [
+     "along",
+     7.6,
+     8.0
+    ],
+    [
+     "by",
+     8.0,
+     8.13
+    ],
+    [
+     "the",
+     8.13,
+     8.21
+    ],
+    [
+     "fin",
+     8.21,
+     8.55
+    ],
+    [
+     "on",
+     8.55,
+     8.67
+    ],
+    [
+     "its",
+     8.67,
+     8.83
+    ],
+    [
+     "back.",
+     8.83,
+     9.33
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: a fish that swims upright",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "Hello, little seahorse! I'm Tula. Would you like to swim with me, all the way to the coral reef?",
+   "t0": 47.8125,
+   "t1": 54.375,
+   "v0": 47.941416666666676,
+   "dur": 6.003916666666667,
+   "words": [
+    [
+     "Hello,",
+     0.01,
+     0.55
+    ],
+    [
+     "little",
+     0.55,
+     0.81
+    ],
+    [
+     "seahorse!",
+     0.81,
+     1.59
+    ],
+    [
+     "I'm",
+     1.59,
+     1.87
+    ],
+    [
+     "Tula.",
+     1.87,
+     2.35
+    ],
+    [
+     "Would",
+     2.95,
+     3.07
+    ],
+    [
+     "you",
+     3.07,
+     3.19
+    ],
+    [
+     "like",
+     3.19,
+     3.42
+    ],
+    [
+     "to",
+     3.42,
+     3.51
+    ],
+    [
+     "swim",
+     3.51,
+     3.87
+    ],
+    [
+     "with",
+     3.87,
+     4.02
+    ],
+    [
+     "me,",
+     4.02,
+     4.28
+    ],
+    [
+     "all",
+     4.28,
+     4.51
+    ],
+    [
+     "the",
+     4.51,
+     4.58
+    ],
+    [
+     "way",
+     4.58,
+     4.86
+    ],
+    [
+     "to",
+     4.86,
+     4.98
+    ],
+    [
+     "the",
+     4.98,
+     5.05
+    ],
+    [
+     "coral",
+     5.05,
+     5.55
+    ],
+    [
+     "reef?",
+     5.55,
+     6.0
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: swim with me to the reef? (the goal)",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "But just then, the water gives a big push. Whoosh! All the seagrass bends, and Tula drifts gently along with it.",
+   "t0": 54.375,
+   "t1": 63.125,
+   "v0": 54.485333333333344,
+   "dur": 8.167458333333334,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.16
+    ],
+    [
+     "just",
+     0.16,
+     0.46
+    ],
+    [
+     "then,",
+     0.46,
+     0.85
+    ],
+    [
+     "the",
+     0.85,
+     0.95
+    ],
+    [
+     "water",
+     0.95,
+     1.38
+    ],
+    [
+     "gives",
+     1.38,
+     1.68
+    ],
+    [
+     "a",
+     1.68,
+     1.72
+    ],
+    [
+     "big",
+     1.72,
+     1.98
+    ],
+    [
+     "push.",
+     1.98,
+     2.57
+    ],
+    [
+     "Whoosh!",
+     3.18,
+     3.82
+    ],
+    [
+     "All",
+     4.26,
+     4.46
+    ],
+    [
+     "the",
+     4.46,
+     4.54
+    ],
+    [
+     "seagrass",
+     4.54,
+     5.16
+    ],
+    [
+     "bends,",
+     5.16,
+     5.76
+    ],
+    [
+     "and",
+     5.76,
+     6.03
+    ],
+    [
+     "Tula",
+     6.03,
+     6.41
+    ],
+    [
+     "drifts",
+     6.41,
+     6.87
+    ],
+    [
+     "gently",
+     6.87,
+     7.35
+    ],
+    [
+     "along",
+     7.35,
+     7.74
+    ],
+    [
+     "with",
+     7.74,
+     7.9
+    ],
+    [
+     "it.",
+     7.9,
+     8.167
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the water pushes: Tula drifts",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "The seahorse doesn't drift at all. He curls his tail round a seagrass blade, and holds on, tight, tight, tight.",
+   "t0": 63.125,
+   "t1": 71.5625,
+   "v0": 63.19279166666668,
+   "dur": 8.115791666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "seahorse",
+     0.11,
+     0.74
+    ],
+    [
+     "doesn't",
+     0.74,
+     1.09
+    ],
+    [
+     "drift",
+     1.09,
+     1.45
+    ],
+    [
+     "at",
+     1.45,
+     1.54
+    ],
+    [
+     "all.",
+     1.54,
+     1.91
+    ],
+    [
+     "He",
+     2.47,
+     2.6
+    ],
+    [
+     "curls",
+     2.6,
+     2.95
+    ],
+    [
+     "his",
+     2.95,
+     3.1
+    ],
+    [
+     "tail",
+     3.1,
+     3.5
+    ],
+    [
+     "round",
+     3.5,
+     3.69
+    ],
+    [
+     "a",
+     3.69,
+     3.72
+    ],
+    [
+     "seagrass",
+     3.72,
+     4.34
+    ],
+    [
+     "blade,",
+     4.34,
+     5.02
+    ],
+    [
+     "and",
+     5.02,
+     5.19
+    ],
+    [
+     "holds",
+     5.19,
+     5.58
+    ],
+    [
+     "on,",
+     5.58,
+     6.09
+    ],
+    [
+     "tight,",
+     6.26,
+     6.79
+    ],
+    [
+     "tight,",
+     7.04,
+     7.57
+    ],
+    [
+     "tight.",
+     7.57,
+     8.116
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "his curly tail holds on",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Seahorses really do this! A seahorse grips the seagrass with its curly tail, so the moving water can't sweep it away.",
+   "t0": 71.5625,
+   "t1": 80.625,
+   "v0": 71.84858333333335,
+   "dur": 8.48275,
+   "words": [
+    [
+     "Seahorses",
+     0.01,
+     0.81
+    ],
+    [
+     "really",
+     0.81,
+     1.17
+    ],
+    [
+     "do",
+     1.17,
+     1.37
+    ],
+    [
+     "this!",
+     1.37,
+     1.76
+    ],
+    [
+     "A",
+     2.36,
+     2.41
+    ],
+    [
+     "seahorse",
+     2.41,
+     3.11
+    ],
+    [
+     "grips",
+     3.11,
+     3.5
+    ],
+    [
+     "the",
+     3.5,
+     3.59
+    ],
+    [
+     "seagrass",
+     3.59,
+     4.36
+    ],
+    [
+     "with",
+     4.36,
+     4.5
+    ],
+    [
+     "its",
+     4.5,
+     4.65
+    ],
+    [
+     "curly",
+     4.65,
+     5.17
+    ],
+    [
+     "tail,",
+     5.17,
+     5.68
+    ],
+    [
+     "so",
+     6.05,
+     6.19
+    ],
+    [
+     "the",
+     6.19,
+     6.27
+    ],
+    [
+     "moving",
+     6.27,
+     6.75
+    ],
+    [
+     "water",
+     6.75,
+     7.14
+    ],
+    [
+     "can't",
+     7.14,
+     7.55
+    ],
+    [
+     "sweep",
+     7.55,
+     7.91
+    ],
+    [
+     "it",
+     7.91,
+     8.0
+    ],
+    [
+     "away.",
+     8.0,
+     8.48
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: the tail grips the seagrass",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "He can't come to the reef, Tula. He's holding on. And look at his big, round tummy!",
+   "t0": 80.625,
+   "t1": 86.875,
+   "v0": 80.87133333333335,
+   "dur": 5.686416666666666,
+   "words": [
+    [
+     "He",
+     0.01,
+     0.16
+    ],
+    [
+     "can't",
+     0.16,
+     0.51
+    ],
+    [
+     "come",
+     0.51,
+     0.7
+    ],
+    [
+     "to",
+     0.7,
+     0.81
+    ],
+    [
+     "the",
+     0.81,
+     0.9
+    ],
+    [
+     "reef,",
+     0.9,
+     1.24
+    ],
+    [
+     "Tula.",
+     1.24,
+     1.8
+    ],
+    [
+     "He's",
+     2.17,
+     2.36
+    ],
+    [
+     "holding",
+     2.36,
+     2.79
+    ],
+    [
+     "on.",
+     2.79,
+     3.2
+    ],
+    [
+     "And",
+     3.62,
+     3.76
+    ],
+    [
+     "look",
+     3.76,
+     3.95
+    ],
+    [
+     "at",
+     3.95,
+     4.01
+    ],
+    [
+     "his",
+     4.01,
+     4.17
+    ],
+    [
+     "big,",
+     4.17,
+     4.62
+    ],
+    [
+     "round",
+     4.62,
+     5.14
+    ],
+    [
+     "tummy!",
+     5.14,
+     5.686
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: he's busy holding on",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "It's so round, Milo! Did he eat a giant breakfast? Then I'll stay right here, and see what happens.",
+   "t0": 86.875,
+   "t1": 94.04112500000004,
+   "v0": 87.09775000000003,
+   "dur": 6.523375,
+   "words": [
+    [
+     "It's",
+     0.01,
+     0.27
+    ],
+    [
+     "so",
+     0.27,
+     0.49
+    ],
+    [
+     "round,",
+     0.49,
+     0.93
+    ],
+    [
+     "Milo!",
+     0.93,
+     1.53
+    ],
+    [
+     "Did",
+     1.85,
+     1.98
+    ],
+    [
+     "he",
+     1.98,
+     2.1
+    ],
+    [
+     "eat",
+     2.1,
+     2.31
+    ],
+    [
+     "a",
+     2.31,
+     2.36
+    ],
+    [
+     "giant",
+     2.36,
+     2.85
+    ],
+    [
+     "breakfast?",
+     2.85,
+     3.64
+    ],
+    [
+     "Then",
+     3.94,
+     4.2
+    ],
+    [
+     "I'll",
+     4.2,
+     4.37
+    ],
+    [
+     "stay",
+     4.37,
+     4.68
+    ],
+    [
+     "right",
+     4.68,
+     5.01
+    ],
+    [
+     "here,",
+     5.01,
+     5.3
+    ],
+    [
+     "and",
+     5.3,
+     5.42
+    ],
+    [
+     "see",
+     5.42,
+     5.63
+    ],
+    [
+     "what",
+     5.63,
+     5.8
+    ],
+    [
+     "happens.",
+     5.8,
+     6.52
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: I'll stay (part 1 ends)",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

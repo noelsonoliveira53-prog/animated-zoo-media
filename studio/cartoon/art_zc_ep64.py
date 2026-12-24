@@ -77,3 +77,13 @@ def beanboard(p):
             f'fill="#ff7eb6" stroke="{INK}" stroke-width="10" stroke-linejoin="round"/><path d="M-60 -80 Q-20 -104 20 -96" stroke="#ffd0e6" stroke-width="16" fill="none" stroke-linecap="round"/></g></g>')
     bab = f'<g id="{p}-bab"><g transform="translate(230 40) scale(.5)">{A43._seahorse(p + "b", 1.0, pid=False, blink=False)}</g></g>'
     return A49._card(p, _sea() + bean + bab)
+
+
+def fishcard(p):
+    """art_za_ep43's fish card drawn again with each animal inside its own wrapper (-sh, -fi), so a tween on y does not replace the
+    drawing's own translate and scale (GSAP writes the transform of the element it moves)."""
+    import art_za_ep12 as A12
+    fish = A12.fish(p + "-f", A12.ZIPC)
+    lab = lambda x: f'<text x="{x}" y="350" text-anchor="middle" font-family="Baloo, sans-serif" font-weight="800" font-size="96" fill="#2f5f9e">FISH</text>'
+    return (f'<g id="{p}"><g id="{p}-sh"><g transform="translate(-300 60) scale(.62)">{A43._seahorse(p + "c", 1.0, pid=False, blink=False)}</g></g>'
+            f'<g id="{p}-fi"><g transform="translate(320 80) scale(.62)">{fish}</g></g>{lab(-300)}{lab(320)}</g>')

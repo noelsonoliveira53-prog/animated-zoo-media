@@ -157,7 +157,7 @@ EGG_B = lambda y=560, s=1.0: prop("eb", A.eggboard, 960, y, s * 1.1, p=(960, y, 
 SNOUT_B = lambda y=560, s=1.0: prop("nb", A.snoutboard, 960, y, s * 1.1, p=(960, y, s * .95))
 BEAN_B = lambda y=560, s=1.0: prop("jb", A.beanboard, 960, y, s * 1.1, p=(960, y, s * .95))
 TAIL_B = lambda y=560, s=1.0: prop("sb", A43.seagrassboard, 960, y, s * .8, p=(960, y, s * .7))
-FISH_B = lambda y=540, s=1.0: prop("fc", A43.fishcard, 960, y, s * 1.0, p=(960, y, s * .8))
+FISH_B = lambda y=540, s=1.0: prop("fc", A.fishcard, 960, y, s * 1.0, p=(960, y, s * .8))
 
 # ------------------------------------------------------------------ moves (za_ep43's, plus the new props')
 SWIM = lambda at, dx, d, dy=0, ease="sine.inOut": ("to", at, "#{p}tula_w", {"x": "+=%d" % dx, "y": "+=%d" % dy, "duration": d, "ease": ease}, "Tula swims")
@@ -231,17 +231,18 @@ SHOTS = [
       tag="the seahorse swims upright, his fin flutters", cam2=(DADX - 20, 680, 900), pcam=DPC, pcam2=(DADX - 20, 640, 1080), hide=["milo", "tula"], props=[DAD()],
       fx=[SWAY(0.1, 4), HBOB("w:standing", 4), FIN("w:fin", 12), BLINK("w:straight,", 1)],
       words=[("w:standing", "STANDING UP!", .3, .3, .6, "sun", (.5, .3), .6), ("w:flutter,:1", "FLUTTER!", .3, .44, .7, "pill", (.5, .7), .7)]),
-    S("paper_pink", **BOARD, say="And here's a surprise: a seahorse is a fish! A fish that swims upright and slowly, pushed along by the fin on its back.", part=1,
+    S("paper_pink", **dict(BOARD, cam2=(960, 560, 1920), pcam2=(960, 560, 2250)), say="And here's a surprise: a seahorse is a fish! A fish that swims upright and slowly, pushed along by the fin on its back.", part=1,
       tag="fact: a fish that swims upright", props=[FISH_B()],
       fx=[BOB("w:fish!", "#{p}fc-sh", 3, -20, "the seahorse hops"), BOB("w:fish", "#{p}fc-fi", 3, -20, "the fish hops"),
           ("to", "w:upright", "#{p}fc-sh", {"y": -34, "duration": .6, "yoyo": True, "repeat": 3, "ease": "sine.inOut"}, "the seahorse bobs up tall"),
-          BOB("w:back.", "#{p}fc-sh", 2, -14)],
-      words=[("w:fish!", "A FISH!", .5, .22, .7, "sun", (.5, .26), .6), ("w:upright", "STANDING UP", .5, .32, .5, "pill", (.5, .69), .45)]),
+          BOB("w:pushed", "#{p}fc-sh", 3, -24, "the seahorse bobs"), BOB("w:back.", "#{p}fc-fi", 3, -30, "the fish hops")],
+      words=[("w:fish!", "A FISH!", .5, .22, .9, "sun", (.5, .26), .8), ("w:upright", "STANDING UP", .74, .3, .6, "pill", (.5, .74), .55),
+             ("w:back.", "BACK FIN!", .5, .58, .6, "sun", (.5, .645), .5)]),
     S("seagrass", **TC("seagrass", GRASS, 900, 120), say="Hello, little seahorse! I'm Tula. Would you like to swim with me, all the way to the coral reef?",
       part=1, tag="Tula: swim with me to the reef? (the goal)", fx=[("face", 0.02, "tula", "happy"), FLAP(0.1, 11), TBOB("w:Hello,", 3), ("nod", "w:Tula.", "tula")],
       words=[("w:Hello,", "HELLO!", .74, .26, .8, "sun", (.5, .3), .8), ("w:reef?", "TO THE REEF?", .74, .42, .55, "pill", (.5, .7), .6)]),
     S("seagrass", WIDE, "But just then, the water gives a big push. Whoosh! All the seagrass bends, and Tula drifts gently along with it.", part=1,
-      tag="the water pushes: Tula drifts", actors=GRASS, cam2=(1000, 560, 1760), pcam=(820, 600, 1600), pcam2=(860, 600, 1660), props=[DAD(), PUSH(620, 640)],
+      tag="the water pushes: Tula drifts", actors=GRASS, cam2=(1000, 560, 1760), pcam=(820, 600, 1600), pcam2=(860, 600, 1660), props=[DAD(), PUSH(560, 830, .8)],
       fx=[("face", 0.02, "tula", "happy"), ("face", "w:drifts", "tula", "wow"), SWAY(0.1, 2), ("to", "w:push.", "#{p}dad-sway", {"rotation": 9, "svgOrigin": "0 0", "duration": .8, "yoyo": True, "repeat": 3, "ease": "sine.inOut"}, "the seagrass bends")]
          + WHOOSH("w:Whoosh!") + [SWIM("w:drifts", 260, 2.0, 10), ("hop", "w:Whoosh!", "milo"), FLAP("w:gently", 7)],
       words=[("w:Whoosh!", "WHOOSH!", .5, .26, .8, "sun", (.5, .3), .8), ("w:gently", "DRIFTING!", .74, .42, .6, "pill", (.5, .7), .6)]),
@@ -356,11 +357,11 @@ SHOTS = [
 # ---------------------------------------------------------------- QUIZ (drawn from BANK by quiz.pick, seeded by the id; part 0: never in a Short)
 QUIZ = [S("zoo_eve", (960, 560, 1860), "Quiz time! What do you remember about the seahorse dad, and his babies?", beat="quiz", tag="quiz time", pcam=(960, 560, 1800),
           words=[("w:Quiz", "QUIZ TIME!", .5, .3, 1.3, "sun", (.5, .33))], fx=[("hop", "w:Quiz", "milo"), ("hop", "w:remember", "milo"), ("hop", "w:babies?", "milo", 2)])]
-QB = {"eggs": ("paper_blue", lambda: EGG_B(690, .58), EGGS_AT() + [BOB(0.4, "#{p}eb-dad", 6, -14, "the dad bobs")]),
+QB = {"eggs": ("paper_blue", lambda: EGG_B(640, .74), EGGS_AT() + [BOB(0.4, "#{p}eb-dad", 6, -14, "the dad bobs")]),
       "tail": ("paper", lambda: TAIL_B(690, .58), [("to", 0.3, "#{p}sb-ring", {"opacity": 1, "duration": .3}, "a ring round the tail")]),
-      "fish": ("paper_pink", lambda: FISH_B(540, 1.15), [("to", 0.4, "#{p}fc-sh", {"y": -24, "duration": .5, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}, "the seahorse bobs")]),
-      "bean": ("paper_pink", lambda: BEAN_B(690, .58), [BOB(0.4, "#{p}jb-bab", 6, -16, "the baby bobs")]),
-      "snout": ("paper_blue", lambda: SNOUT_B(690, .58), SUCK(0.4, "nb", 4) + [BOB(0.4, "#{p}nb-hs", 4, -10, "the seahorse nods")])}
+      "fish": ("paper_pink", lambda: FISH_B(590, .75), [("to", 0.4, "#{p}fc-sh", {"y": -24, "duration": .5, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}, "the seahorse bobs")]),
+      "bean": ("paper_pink", lambda: BEAN_B(640, .74), [BOB(0.4, "#{p}jb-bab", 6, -16, "the baby bobs")]),
+      "snout": ("paper_blue", lambda: SNOUT_B(640, .74), SUCK(0.4, "nb", 4) + [BOB(0.4, "#{p}nb-hs", 4, -10, "the seahorse nods")])}
 _bank = {b["q"]: b for b in BANK}
 for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
     b = _bank[question]; kind, line, word = b["rev"]

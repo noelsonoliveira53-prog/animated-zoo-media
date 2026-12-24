@@ -886,3 +886,4 @@
 | 2026-12-24 | cartoon/zc_ep64_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2026-12-24 | cartoon/co_ep03.mp4 | compilation | FAIL | title is 62 characters (max 60) | file is over 100 MB: upload it in pieces, docs/COMPILATIONS.md; no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2026-12-24 | cartoon/zc_ep64.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2026-12-24 | cartoon/co_ep03.mp4 | compilation | PASS | - | file is over 100 MB: upload it in pieces, docs/COMPILATIONS.md; no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |

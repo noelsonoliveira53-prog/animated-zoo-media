@@ -2,6 +2,12 @@
 
 Session session_014CFVfZB6DodRNEHiCofZXX (song task, Dec 23 2026, started 3:36 AM ET).
 
+## STATE (Dec 24, 5:31 AM ET): STILL NOT FINISHED, waiting for the PC folder (session_014CFVfXPHPgoR3mtLLmnYDq)
+The PC answers, `connectedFolders` is empty again and reading ZooBlender\status.txt is refused, so whether the render worker runs is not known.
+The folder was asked for once at about 5:28 AM; nobody was at the PC, the prompt stays open there about two hours (to about 7:28 AM). An Allow counts for this run
+and every later one. Noelson was notified. Done meanwhile: entry moved to Dec 24 4:30 PM, session set up, the three job files prepared
+(not on the PC), plan check run again (the same two known fails: the stand-in timing, two empty stretches). Nothing sung, rendered or uploaded.
+
 ## STATE (Dec 23, 3:50 AM ET): NOT FINISHED. The cartoon is written; the song is not sung.
 **Where it stopped.** The PC (noeltvdesk) answers, but the run had NO connected folder: `get_device_info.connectedFolders` is empty although the task
 names `Documents\ZooBlender`. The folder was asked for once at about 3:40 AM; the prompt waits on the PC for about two hours. So the three song

@@ -9591,7 +9591,7 @@
   "date": "2026-12-29",
   "time": "5:30 AM",
   "made_for_kids": true,
-  "status": "in_production",
+  "status": "to_upload",
   "format": "compilation",
   "res": "3840x2160",
   "watermark": "tl",
@@ -9605,7 +9605,7 @@
    "za_ep61",
    "za_ep56"
   ],
-  "note": "Third 2D compilation (approved format, Dec 21). Built Dec 24 2026 by the 6:31 AM daily run (session_014CFVfVfSRsSdyM1tJfMo3n): desert theme, eight public episodes with Sandy and Milo. The 4K file is not in the repo: docs/COMPILATIONS.md rebuilds and uploads it.",
+  "note": "Third 2D compilation (approved format, Dec 21). Built Dec 24 2026 by the 6:31 AM daily run (session_014CFVfVfSRsSdyM1tJfMo3n): desert theme, eight public episodes with Sandy and Milo. The 4K file is not in the repo: docs/COMPILATIONS.md rebuilds and uploads it. Checked the same morning: bridges rendered (stills of every shot looked at, 2 rounds: Milo on Mama's head and no cactus in the cactus bridge fixed), compile2d 63,581 frames = expected, 4K, MARK yes, BOOKENDS yes, -15.7 LUFS, true peak -1.3 dB, no silence over 1.5 s, 4 frames at each of the 24 joins looked at, review.py PASS (after the title was cut to 57 characters) and contact sheet looked at, thumbnail CAMEL FUN! looked at. listen.py not run (42-min files ran it out of memory before). Pieces on branch upload/co_ep03 (commit 09876c11), never merge.",
   "description": "Who lives in the hot, sandy desert? Eight desert animal stories in a row with Milo the bluebird and Sandy the baby camel: the little flowers that come up after the rain, two big pointy ears peeking over the sand, why a camel's feet are so wide, a bumpy rock that moves, a little lookout standing tall on the sand hill, something quick racing down the road, a round hole in a tall cactus, and a tiny hopper that comes out at night. 44 minutes of gentle cartoons for ages 2-6.\nKids meet a baby camel, a fennec fox, a desert tortoise, meerkats, a roadrunner, an elf owl and a jerboa, with a little question here and there and a soft tune in most stories. All eight stories are full episodes of The Animated Zoo, put together for a long, calm desert watch.\n\nThe Animated Zoo makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nEach story's sources are listed under its own video: Can Sandy Find the Desert Flowers?; Who Has the Biggest Ears in the Desert?; Why Do Camels Have Big, Wide Feet?; Who Carries a House Across the Desert?; Who Is Standing Guard on the Sand Hill?; Who Is Racing Along the Desert Road?; Who Lives in a Hole in the Big Cactus?; Who Is Hopping Across the Desert at Night?\n\n#TheAnimatedZoo #DesertAnimals #Camel #KidsCartoon #KidsLearning",
   "tags": [
    "desert animals for kids",
@@ -9638,6 +9638,10 @@
    "#Camel",
    "#KidsCartoon",
    "#KidsLearning"
-  ]
+  ],
+  "pieces": {
+   "sha": "09876c11498d526769c61d7f0d6695b8a937e96f",
+   "n": 7
+  }
  }
 ]

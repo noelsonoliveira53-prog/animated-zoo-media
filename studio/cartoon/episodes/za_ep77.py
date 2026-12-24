@@ -420,7 +420,7 @@ SHOTS += QUIZ + [
 
 # thumbnail (thumb.py): one object: the little goat on the top of the haystack, the red ball by its hoof; 2 words, none of the title's words
 THUMBS = {
-    "za_ep77": {"place": "haystack", "cam": (1180, 500, 1200), "actors": [],
-                "props": [(A.goat(), 1120, TY, .66), (A.ball, 1300, TY, .62)],
-                "words": [("UP", 760, 230, 210, "sun", -6), ("HIGH!", 800, 440, 210, "sun", -6)]},
+    "za_ep77": {"place": "haystack", "cam": (1240, 420, 1500), "actors": [],
+                "props": [(A.goat(), 1150, TY, .72), (A.ball, 1340, TY, .62)],
+                "words": [("UP", 330, 330, 230, "sun", -6), ("HIGH!", 360, 570, 230, "sun", -6)]},
 }

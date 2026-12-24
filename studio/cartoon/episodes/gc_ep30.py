@@ -149,7 +149,7 @@ BOARD = (960, 540, 1500); PBOARD = (960, 470, 1700)
 KB = (1050, 640, 1150); PKB = (1000, 650, 1500)                     # the kitchen: Pal and the bowl
 SNK = (1000, 520, 1300); PSNK = (980, 560, 1500)                    # the sink: Pal and the tap
 KP = (820, 640, 1500)
-BW = (900, 600, 1500); PBW = (1100, 590, 1900)                      # the bench
+BW = (900, 600, 1500); PBW = (740, 600, 2100)                      # the bench
 BOWL = lambda: prop("bw", A.bowl, 1200, 760, .8, False, p=(1150, 760, .8))
 TRAY = lambda: prop("ty", A.tray, 1180, 760, .9, False, p=(1150, 760, .85))
 TAP = lambda: prop("tp", A.tapwater, 0, 0, 1.0, False, p=(0, 0, 1.0))
@@ -180,7 +180,7 @@ SHOTS = [
       cam2=W(KB, .94), pcam=PKB, pcam2=W(PKB, .95), props=[BOWL()], hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *WIDEARMS("w:soap", "pal"), HOP("w:butter!", "pal", 2)],
       words=[("w:soap", "SOAP?", .72, .3, .8, "sun", (.5, .3), .9)]),
     S("gkitchen", KP, "I'm Gizmo, and this is my little helper, Pal. Today, we discover how soap does its clever job!", tag="hook: Gizmo and Pal",
-      cam2=W(KP, .96), pcam=TWO("gkitchen"), pcam2=W(TWO("gkitchen"), .96), fx=[WAVE("w:Gizmo,"), HOP("w:Pal.", "pal"), *IDEA("w:discover")],
+      cam2=W(KP, .96), pcam=TWO("gkitchen", pad=.12), pcam2=W(TWO("gkitchen", pad=.12), .96), fx=[WAVE("w:Gizmo,"), HOP("w:Pal.", "pal"), *IDEA("w:discover")],
       words=[("w:Gizmo,", "GIZMO", .48, .2, .7, "pill", (.3, .36), .8), ("w:job!", "HOW?", .66, .26, .8, "sun", (.5, .3), .9)]),
     *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],
     # ---------------------------------------------------------------- PART 1: water alone is not enough
@@ -233,15 +233,15 @@ SHOTS = [
       cam2=GC("gbench", 840), pcam=GP("gbench"), pcam2=W(GP("gbench"), .95), hide=["pal"], fx=[HOP("w:trick!"), *SCRUB("w:rub", "gizmo", 6), *IDEA("w:bubbles.")],
       words=[("w:lather,", "LATHER!", .78, .26, .7, "sun", (.5, .32), .8)]),
     S("paper_gz", BOARD, "In the lather, the tails dive into the grease. The soap molecules crowd all the way around it, and trap the dirt inside a tiny ball.", part=2, tag="board: the soap traps the grease",
-      pcam=(960, 520, 1550), pcam2=(960, 550, 1350), props=[b_ball()], cam2=W(BOARD, .93), fx=[PULSE("w:grease.", "#{p}bb-m", 2, 1.03, "0 -320"), ON("w:crowd", "#{p}bb-r", "the soap molecules close round the grease"),
+      pcam=(960, 520, 1550), pcam2=(960, 550, 1350), props=[b_ball()], cam2=W(BOARD, .93), fx=[PULSE("w:grease.", "#{p}bb-m", 2, 1.03, "0 -320"), ON("w:crowd", "#{p}bb-r", "the soap molecules close round the grease"), PULSE("w:trap", "#{p}bb-m", 3, 1.12, "0 -320"),
                                                                   PULSE("w:ball.", "#{p}bb-m", 3, 1.05, "0 -320")],
       words=[("w:ball.", "TRAPPED!", .74, .2, .6, "sun", (.5, .34), .75)]),
     S("paper_gz", BOARD, "See? All the heads face out, toward the water. So when you rinse, the running water carries the little ball away!", part=2, tag="board: the water washes it away",
-      pcam=(960, 520, 1550), pcam2=(960, 550, 1350), props=[b_ball()], cam2=W(BOARD, .93), fx=[SET("#{p}bb-r", opacity=1), PULSE("w:heads", "#{p}bb-r", 2, 1.04, "0 -320"), ON("w:rinse,", "#{p}bb-a", "running water along the bottom"),
+      pcam=(960, 520, 1550), pcam2=(960, 550, 1350), props=[b_ball()], cam2=W(BOARD, .93), fx=[SET("#{p}bb-r", opacity=1), PULSE("w:heads", "#{p}bb-r", 2, 1.12, "0 -320"), ON("w:toward", "#{p}bb-a", "running water along the bottom"),
                                                                   ("to", "w:carries", "#{p}bb-m", {"y": 200, "duration": .9, "ease": "power1.in"}, "the ball drops onto the water"), SLIDE("w:running", "#{p}bb-m", 1900, 1.8)],
       words=[("w:rinse,", "RINSE!", .3, .3, .7, "pill", (.3, .34), .8)]),
     S("gbench", PC("gbench", 700), "Bye-bye, butter! It rides away like a tiny butter taxi. And what about those germs? Do they get washed away, too?", who="pal", part=2, tag="Pal: and the germs?",
-      cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), HOP("w:butter!", "pal"), FACE("w:germs?", "pal", "wow")],
+      cam2=PC("gbench", 650), pcam=PP("gbench"), pcam2=W(PP("gbench"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "happy"), HOP("w:butter!", "pal", 2), *WIDEARMS("w:taxi.", "pal", 1.0), LEAN("w:germs?", [12, -12, 0], "pal"), HOP("w:washed", "pal")],
       words=[("w:germs?", "GERMS?", .82, .28, .8, "sun", (.5, .32), .8)]),
     S("gbench", GC("gbench", 900), "They do! Soap and water can even break some germs open. Then the water rinses them away, down the drain.", part=2, tag="Gizmo: soap breaks germs open",
       cam2=GC("gbench", 840), pcam=GP("gbench"), pcam2=W(GP("gbench"), .95), hide=["pal"], fx=[HOP("w:do!"), *WIDEARMS("w:break"), *POINT("w:drain.")],
@@ -256,8 +256,8 @@ SHOTS = [
           ON("w:whoosh!", "#{p}tp-w", ""), OFF("w:whoosh!", "#{p}tp-b"), FACE("w:away.", "pal", "happy")],
       words=[("w:whoosh!", "WHOOSH!", .74, .26, .8, "sun", (.5, .3), .8)]),
     S("gsink", GC("gsink", 900), "Whoa, not so fast, Pal! The soap needs time to do its work. Scrub your hands for at least twenty seconds.", part=3, tag="Gizmo: not so fast",
-      cam2=GC("gsink", 840), pcam=GP("gsink"), pcam2=W(GP("gsink"), .95), hide=["pal"], fx=[*ARMS("w:Whoa,", "gizmo", 0, -80, .8, "Gizmo lifts a hand"), HOP("w:fast,"), *SCRUB("w:Scrub", "gizmo", 6)],
-      words=[("w:twenty", "20 SECONDS", .78, .26, .55, "sun", (.5, .32), .65)]),
+      cam2=GC("gsink", 840), pcam=GP("gsink"), pcam2=W(GP("gsink"), .78), hide=["pal"], fx=[*ARMS("w:Whoa,", "gizmo", 0, -80, .8, "Gizmo lifts a hand"), HOP("w:fast,"), *SCRUB("w:Scrub", "gizmo", 6)],
+      words=[("w:Whoa,", "WHOA!", .78, .26, .8, "sun", (.5, .32), .9), ("w:twenty", "20 SECONDS", .78, .26, .55, "sun", (.5, .32), .65)]),
     S("gsink", PC("gsink", 700), "Twenty whole seconds? But I don't have a clock! How will I know when they're up?", who="pal", part=3, tag="Pal: how will I know?",
       cam2=PC("gsink", 650), pcam=PP("gsink"), pcam2=W(PP("gsink"), .95), props=[TAP()], hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *WIDEARMS("w:clock!", "pal"), LEAN("w:know", [-10, 10, 0], "pal")],
       words=[("w:clock!", "NO CLOCK?", .86, .22, .7, "sun", (.5, .32), .8)]),
@@ -287,7 +287,7 @@ SHOTS = [
       cam2=W(KB, .95), pcam=PKB, pcam2=W(PKB, .96), props=[TRAY()], hide=["gizmo"], fx=[ON("w:cookies", "#{p}ty-c", "a tray of cookies"), PULSE("w:tray.", "#{p}ty", 2, 1.03, "0 -40"), LEAN("w:picks", [10, 10, 0], "pal"), HOP("w:hands.", "pal", 2)],
       words=[("w:cookies", "COOKIES!", .72, .3, .8, "sun", (.5, .3), .8)]),
     S("gkitchen", KP, "This morning, I thought water could wash off anything. Now I know: soap's tiny tadpoles grab the grease, and the water does the rest!", who="pal", part=3, tag="Pal: tiny tadpoles",
-      cam2=W(KP, .96), pcam=TWO("gkitchen"), pcam2=W(TWO("gkitchen"), .96), props=[TRAY()], fx=[SET("#{p}ty-c", opacity=1), FACE(0.02, "pal", "happy"), *IDEA("w:Now", "pal"), WAVE("w:grease,", "gizmo", 4), HOP("w:rest!", "pal")],
+      cam2=W(KP, .96), pcam=TWO("gkitchen", pad=.12), pcam2=W(TWO("gkitchen", pad=.12), .96), props=[TRAY()], fx=[SET("#{p}ty-c", opacity=1), FACE(0.02, "pal", "happy"), *IDEA("w:Now", "pal"), WAVE("w:grease,", "gizmo", 4), HOP("w:rest!", "pal")],
       words=[("w:tadpoles", "TADPOLES!", .6, .24, .7, "sun", (.5, .3), .8)]),
 ]
 
@@ -313,7 +313,7 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK), 1):
 
 SHOTS += QUIZ + [
     S("gkitchen", KP, "Thanks for scrubbing along with us, friends! Next time you wash, picture the little tadpoles, grabbing the grease!", tag="goodbye",
-      cam2=W(KP, .96), pcam=TWO("gkitchen"), pcam2=W(TWO("gkitchen"), .96), props=[TRAY()],
+      cam2=W(KP, .96), pcam=TWO("gkitchen", pad=.12), pcam2=W(TWO("gkitchen", pad=.12), .96), props=[TRAY()],
       fx=[SET("#{p}ty-c", opacity=1), WAVE("w:Thanks", "gizmo", 5), WAVE("w:friends!", "pal", 4), HOP("w:wash,", "pal")], words=[("w:wash,", "BYE-BYE!", .8, .26, .9, "pill", (.5, .3), .9)]),
     *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],
 ]
@@ -338,14 +338,19 @@ SHORTS = [
 ]
 
 THUMBS = {
-    "gc_ep30": {"place": "paper_gz", "cam": (960, 560, 1500), "actors": [],
+    "gc_ep30": {"place": "paper_gz", "cam": (1060, 560, 1150), "actors": [],
                 "props": [(lambda p: A.bd_hand(p).replace(f'id="{p}-b" opacity="0"', f'id="{p}-b"'), 960, 880, .8)],
                 "words": [("BUBBLES!", 1300, 170, 165, "sun")]},
     "gc_ep30_short1": {"place": "paper_gz", "cam": (960, 600, 1350), "actors": [], "props": [(lambda p: A.bd_hand(p).replace(f'id="{p}-d" opacity="0"', f'id="{p}-d"'), 960, 900, .85)],
                        "words": [("STUCK!", 540, 1640, 200, "sun")]},
-    "gc_ep30_short2": {"place": "paper_gz", "cam": (960, 600, 1350), "actors": [], "props": [(A.bd_mol, 960, 880, .85)],
+    "gc_ep30_short2": {"place": "paper_gz", "cam": (960, 560, 1250), "actors": [], "props": [(A.bd_mol, 1020, 880, .9)],
                        "words": [("TADPOLE!", 540, 1640, 175, "sun")]},
     "gc_ep30_short3": {"place": "gsink", "cam": (1150, 480, 1100), "actors": [],
                        "props": [(lambda p: A.tapwater(p).replace(f'id="{p}-b" opacity="0"', f'id="{p}-b"').replace(f'id="{p}-w" opacity="0"', f'id="{p}-w"'), 0, 0, 1.0)],
                        "words": [("SCRUB!", 540, 1640, 200, "sun")]},
 }
+
+# the WHOA! word in "Gizmo: not so fast" leaves before 20 SECONDS comes in the same spot (pace in 9:16: the shot sat still 8.5 s in Short 3's first render)
+for _s in SHOTS:
+    if _s.get("tag") == "Gizmo: not so fast":
+        _s["fx"] = [(f[0], f[1], f[2], dict(f[3], hold=1.8)) if f[0] == "word" and f[2] == "WHOA!" else f for f in _s["fx"]]

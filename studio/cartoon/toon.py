@@ -740,6 +740,7 @@ def plan_gate(film, total, ep):
             if not is_flow(ep) and qg and max(qg) > 60: fails.append(f"{max(qg):.0f} s without a question to the viewer (about every 45 s)")
             if film.shots[0]["v0"] > 1.0 or not film.shots[0]["q"]: fails.append("the first shot must be the hook question, spoken in the first 5 seconds")
         if is_flow(ep): flow_gate(film, total, ep, res, fails)
+        import gizmo_look; gizmo_look.gate(film, ep, res, fails)      # Gizmo Explains from gc_ep32 on: a guest, a new place, the science in the scene (docs/GIZMO_RUN.md "Picture standard")
     res["fails"] = fails
     return res, ev
 

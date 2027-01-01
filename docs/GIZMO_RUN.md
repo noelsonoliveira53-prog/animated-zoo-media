@@ -30,6 +30,41 @@ silver robot with a screen face and an antenna that lights up when he has an ide
 Done Nov 19 (about 10 AM ET): new channel description and banner (`brand/gizmo/banner.png`, safe area checked in Studio's crop view), both read
 back after a reload of the customization page.
 
+## Picture standard and who does what (owner, Jan 1 2027)
+
+> "why the gixmo explain have onbe agent and anmated zoon have 7 if theya re producing almos the same quality video ? revise that and make gismo
+> explains better"
+
+Compared that day, gc_ep23 to gc_ep30 against the Zoo's newest episodes: same engine, same story rules, same checks. What Gizmo lacked: a guest (none in
+eight explainers; the Zoo has one every time), new places (six of the eight had none), and science shown in the scene (17 to 29% of the story sat on
+flat picture boards in seven of the eight; the Zoo 0 to 14%).
+
+**From gc_ep32 on, every explainer has:**
+- A GUEST besides Gizmo and Pal with a real part: it wants something, and the science is how it gets it (an ant who finds crumbs, a snowflake, a kite, a
+  little cloud). At least 4 lines and 6 shots, its own look and its own voice in EP["cast"]. Calm and kind, never in danger, never another company's character.
+- At least ONE NEWLY DRAWN PLACE, and 4 different places in the story (the intro, the quiz and the boards do not count), no place for more than 65% of it.
+- THE SCIENCE INSIDE THE SCENE: a big cutaway, close-up or moving picture where the characters stand (they look into it, walk beside it, touch it).
+  Picture boards at most 15% of the story.
+- At most 45% of the story is one character alone with nothing in hand. Fill the picture: something near, something far, a prop being used.
+- Colour: the last explainers were mostly blue. The new place has its own colours (a warm one when the topic allows), and a viewer can tell two
+  explainers apart from one frame.
+`python3 studio/cartoon/gizmo_look.py gc_epNN` prints the numbers in a second; the plan check runs it too and a FAIL stops the render. It counts, it does
+not see: the stills are still looked at. Shorts are cut from the explainer and have no extra rule.
+
+**Three scheduled tasks share the work on one explainer a day** (never three explainers):
+1. "Gizmo Explains: story and research" (7:52 AM ET, cloud): takes the topic, claims it, reads the facts, writes `docs/gizmo/briefs/<id>.md` (facts with
+   sources, the story scene by scene, the guest, the new place, the quiz bank, the three chapters) and ends it with the line `STAGE: story ready`.
+2. "Gizmo Explains: art and animation" (12:22 PM ET, cloud): draws the guest, the place and the props, writes the episode file, passes the plan check, looks at
+   every still, and changes the line to `STAGE: art ready`. It renders and uploads nothing.
+3. "Gizmo Explains: daily cartoon explainer + 3 Shorts" (9:37 PM ET): finds it under "unfinished_first", reads the brief and the stills, renders, checks the
+   finished files, uploads. Work that is already there is used, not done again. With no brief it does everything itself, as before.
+
+**Two runs at once (tasks can also be started by hand):**
+- Before working on an explainer, write your session and the time into its plan entries' note, commit, push. That push is the lock. If it is refused: pull,
+  read the entries again, and if another session took that id, topic or explainer in the last 3 hours, leave it and run `--next` again. Never force a push.
+- A hand-over ends the lock: when the brief's STAGE line says "story ready" or "art ready", the next task may start at once, without the 3 hours.
+- "story and research" claims no new topic while two explainers are already "in_production".
+
 ## What the channel posts
 
 - ONE cartoon explainer a day, 5:00 to 6:30 long, built like an Animated Zoo cartoon fact lesson with Gizmo as the host and science

@@ -102,6 +102,13 @@ A Guess With Milo episode is a `cartoon_lesson` (5:00-6:30, three parts of 83-90
 ## Setup (fresh session)
 **MAIN RESTARTED LEAN (Nov 27 2026, owner's yes 2:27 PM):** main now starts at a commit of Nov 21 and holds no video files except cartoon/zintro.mp4 and cartoon/gzintro.mp4 (about 1 GB instead of 18 GB). Every older commit and every video file of the repo is on the branch `archive/main-2026-11-27` (commit 594d9553); to get one back: `git fetch origin archive/main-2026-11-27 && git checkout FETCH_HEAD -- <path>`. Never merge that branch into main. New finished videos are still committed so the upload can read them at a pushed SHA.
 
+**FINISHED VIDEOS MOVED OFF MAIN (Jan 1 2027):** the runs of Dec 24 stopped before they began, because the scheduler itself clones main whole and 28 GB did not fit in its 30 minutes. The 374 videos already uploaded to YouTube left main; all of them are on the branch `archive/main-2027-01-01`. To get one back for a compilation or a check (never commit it again):
+```
+git fetch --filter=blob:none --depth 1 origin archive/main-2027-01-01
+mkdir -p cartoon && git show FETCH_HEAD:cartoon/<ep>.mp4 > cartoon/<ep>.mp4
+```
+Never merge that branch into main. Videos from before Nov 27 are on `archive/main-2026-11-27`.
+
 **CLONE LIGHT, NEVER A FULL CLONE** (Nov 27 2026: every scheduled run, builds and the daily run, ended "RUN_ERRORED" after about 10 minutes from Nov 23 to Nov 27, and nothing was built or uploaded. The repo had grown to 18.4 GB of committed videos (16.4 GB in the current tree): a full clone fills a session's disk. A light clone measured Nov 27: 26 s, about 2 GB with the checkout):
 ```
 git clone --filter=blob:limit=2m --no-checkout https://github.com/noelsonoliveira53-prog/animated-zoo-media.git /home/claude/animated-zoo-media

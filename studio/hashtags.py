@@ -18,9 +18,11 @@ The plan entry keeps the topic tags in "hashtags_topic" (a list); the full line 
 review.py and upload_guard.py run check() on every entry that has no video id yet: no new video goes up without its hashtags.
 """
 import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import song_channels
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-PLANS = ["studio/upload_plan_3d.json", "studio/upload_plan_shorts_zoo.json", "studio/upload_plan_gizmo_v3.json"]
+PLANS = ["studio/upload_plan_3d.json", "studio/upload_plan_shorts_zoo.json", "studio/upload_plan_gizmo_v3.json"] + song_channels.plans()      # the song channels: gizmo = the channel's dict instead of True
 TAG = re.compile(r"^#[A-Za-z][A-Za-z0-9]{1,39}$")
 BANNED = ["cocomelon", "bluey", "peppa", "pawpatrol", "disney", "pixar", "pokemon", "minecraft", "spiderman", "elsa", "mickey", "sesame",
           "blippi", "msrachel", "babyshark", "pinkfong", "ai", "subscribe", "viral", "fyp", "foryou", "trending", "scary"]
@@ -32,7 +34,7 @@ def plan_of(fname):
         L = d if isinstance(d, list) else next(v for v in d.values() if isinstance(v, list))
         for e in L:
             if e.get("file") == fname or os.path.basename(e.get("file", "")) == os.path.basename(fname):
-                return path, d, e, p.endswith("gizmo_v3.json")
+                return path, d, e, song_channels.of_plan(p) or p.endswith("gizmo_v3.json")
     sys.exit(f"{fname} is not in an upload plan")
 
 
@@ -41,6 +43,7 @@ def is_short(e): return "short" in (e.get("format") or "") or "_short" in (e.get
 
 def fixed(e, gizmo):
     """(channel tag, format tag) for this entry."""
+    if isinstance(gizmo, dict): return gizmo["tag"], "#KidsSongs"      # a song channel (owner, Jan 1 2027)
     if gizmo: return "#GizmoExplains", "#ScienceForKids"
     f = (e.get("format") or "") + " " + (e.get("file") or "")
     if "cartoon_song" in f or "/zm_" in f: return "#TheAnimatedZoo", "#KidsSongs"      # the 2D sing-along series (Dec 11 2026)
@@ -84,7 +87,9 @@ def check(e, gizmo):
     hit = [b for b in BANNED if b in low]
     if hit: p.append(f"hashtag not allowed: {hit} (other brands, AI, calls to action and engagement bait are never used)")
     if desc.count("#") != len(tags): p.append("hashtags only on the last line of the description (one line, nothing after it)")
-    if gizmo and "#TheAnimatedZoo" in tags or not gizmo and "#GizmoExplains" in tags: p.append("the other channel's tag")
+    if isinstance(gizmo, dict):
+        if set(tags) & ({"#TheAnimatedZoo", "#GizmoExplains"} | {c["tag"] for c in song_channels.SONGS.values()}) - {gizmo["tag"]}: p.append("another channel's tag")
+    elif gizmo and "#TheAnimatedZoo" in tags or not gizmo and "#GizmoExplains" in tags: p.append("the other channel's tag")
     if (e.get("hashtags") or tags) != tags: p.append("the plan's \"hashtags\" field differs from the description's line: re-run hashtags.py")
     return p
 

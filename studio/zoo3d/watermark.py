@@ -30,6 +30,13 @@ CHANNELS = {"gizmo": {"name": "Gizmo Explains", "avatar": os.path.join(REPO, "br
                       "wm": os.path.join(REPO, "brand", "gizmo", "watermark.png"), "wm_short": os.path.join(REPO, "brand", "gizmo", "watermark_short.png")}}
 
 
+sys.path.insert(0, os.path.join(REPO, "studio"))
+import song_channels      # the four song channels (owner, Jan 1 2027): avatar.png is a square picture of the 2D host's face on the channel's colour, drawn by the channel's first run
+for _k, _c in song_channels.SONGS.items():
+    CHANNELS[_k] = {"name": _c["name"], "avatar": os.path.join(REPO, _c["brand"], "avatar.png"), "crop": None,
+                    "wm": os.path.join(REPO, _c["brand"], "watermark.png"), "wm_short": os.path.join(REPO, _c["brand"], "watermark_short.png")}
+
+
 def use(channel):
     """Switch the mark to another channel's (only "gizmo" besides the default "zoo")."""
     global WM, WM_SHORT, NAME, CHANNEL, AVATAR, AV_CROP
@@ -43,7 +50,7 @@ MX, MY, SHORT_Y = 40, 36, 232          # margins of the 16:9 mark at 3840x2160; 
 def build_one(path, badge, font_px, gap, ring, outline):
     from PIL import Image, ImageDraw, ImageFont, ImageFilter
     S = 3                                                       # draw 3x and scale down: clean edges
-    av = Image.open(AVATAR).convert("RGB").crop(AV_CROP)   # Milo (or Gizmo) fills the disc
+    av = Image.open(AVATAR).convert("RGB"); av = av.crop(AV_CROP) if AV_CROP else av   # Milo (or Gizmo) fills the disc
     D = badge * S; r = ring * S
     disc = av.resize((D - 2 * r, D - 2 * r), Image.LANCZOS)
     mask = Image.new("L", disc.size, 0); ImageDraw.Draw(mask).ellipse([0, 0, disc.size[0] - 1, disc.size[1] - 1], fill=255)
@@ -177,7 +184,10 @@ def has_mark(video, pos="tl", verbose=False, hide=None):
         lum = lambda c: 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]
         a = sum(lum(fp[i, j]) for i, j in white) / max(1, len(white)); b = sum(lum(fp[i, j]) for i, j in brown) / max(1, len(brown))
         yy = [fp[i, j] for i, j in yel]
-        if CHANNEL == "gizmo": c = sum(1 for q in yy if q[2] > 130 and q[0] < 110 and q[2] > q[0] + 60) / max(1, len(yy))
+        if CHANNEL in song_channels.SONGS:      # any picture: the disc in the video must look like the disc of the mark
+            dd = [(i, j) for j in range(0, mh, 4) for i in range(0, mh, 4) if px[i, j][3] > 250 and min(px[i, j][:3]) < 245]
+            c = sum(1 for i, j in dd if sum(abs(fp[i, j][n] - px[i, j][n]) for n in range(3)) < 110) / max(1, len(dd))
+        elif CHANNEL == "gizmo": c = sum(1 for q in yy if q[2] > 130 and q[0] < 110 and q[2] > q[0] + 60) / max(1, len(yy))
         else: c = sum(1 for q in yy if q[0] > 190 and q[1] > 150 and q[2] < 150) / max(1, len(yy))
         ok = a > 205 and b < 125 and c > 0.8; hits += ok
         if verbose: print(f"  {tt:6.1f} s: letters {a:.0f}, outline {b:.0f}, yellow {c:.2f} -> {'mark' if ok else 'no mark'}")

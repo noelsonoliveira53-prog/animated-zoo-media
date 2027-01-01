@@ -4,6 +4,8 @@
 //        -> REAL click the date trigger -> zdate() -> type "Nov 19, 2026" + Enter -> ztime() -> type "7:30 AM" + Enter -> zread() -> REAL click Schedule -> zdone() (reads the confirmation, closes it).
 // Never publishes: there is no click on "Public" anywhere in this file.
 // FIRST, on the content list: zlive(title) (see below) and `python3 studio/upload_guard.py <file>`: one live video per title, never a second upload of a file that is already up.
+// Song channels (docs/KIDS_SONGS_RUN.md): set window.__CHAN = "<the channel's name>" and window.__PLAN = 'upload_plan_song_<key>.json' before zup(); unset, everything is The Animated Zoo's.
+// window.__NOTHUMB = true only on a channel where "Upload file" asks to verify the phone number (Studio then takes a frame of the video).
 window.__SHA = 'PUT_A_PUSHED_COMMIT_SHA_HERE';
 window.__q = [];
 if (!window.__origClick) {
@@ -20,7 +22,7 @@ window.__RAW = () => 'https://raw.githubusercontent.com/noelsonoliveira53-prog/a
 window.zlive = (title) => { const norm = x => (x || '').replace(/\s+/g, ' ').trim().toLowerCase().replace(/^old \(replaced\): /, ''); const rows = [...document.querySelectorAll('ytcp-video-row')].map(r => { const a = r.querySelector('a#video-title') || r.querySelector('a[href*="/video/"]'); return { id: ((a && a.href || '').split('/video/')[1] || '').split('/')[0], title: (a && a.innerText || '').trim(), vis: ((r.querySelector('.tablecell-visibility') || {}).innerText || '').replace(/\s+/g, ' ').trim(), date: ((r.querySelector('.tablecell-date') || {}).innerText || '').replace(/\s+/g, ' ').trim() }; });
   const same = rows.filter(r => norm(r.title) === norm(title)); return { rows_read: rows.length, same, live: same.filter(r => /Scheduled|Public|Pending|Processing|Draft/.test(r.vis))   /* a row still processing reads Pending (Nov 19): it is live */.map(r => r.id) }; };
 window.armFile = async (path, name, type) => { const r = await fetch(window.__RAW() + path); if (!r.ok) return 'HTTP ' + r.status; const b = await r.blob(); window.__q.push(new File([b], name, { type })); return b.size; };
-window.zmeta = async (file) => { const r = await fetch(window.__RAW() + 'studio/' + (file.includes('short') ? 'upload_plan_shorts_zoo.json' : 'upload_plan_3d.json')); const p = await r.json(); const items = Array.isArray(p) ? p : (p.videos || p.items); return items.find(e => e.file === file); };
+window.zmeta = async (file) => { const r = await fetch(window.__RAW() + 'studio/' + (window.__PLAN || (file.includes('short') ? 'upload_plan_shorts_zoo.json' : 'upload_plan_3d.json'))); const p = await r.json(); const items = Array.isArray(p) ? p : (p.videos || p.items); return items.find(e => e.file === file); };
 window.zfill = async (file) => { const m = await window.zmeta(file); const T = m.title, D = m.description; const d = document.querySelector('ytcp-uploads-dialog');
   const set = (sel, t) => { const el = d.querySelector(sel); el.focus(); let ok = document.execCommand('selectAll') && document.execCommand('insertText', false, t); if (!ok || el.innerText.trim() !== t.trim()) { el.textContent = t; el.dispatchEvent(new InputEvent('input', { bubbles: true, inputType: 'insertText', data: t })); } return el.innerText; };
   const t1 = set('ytcp-video-title #textbox', T); const t2 = set('ytcp-video-description #textbox', D);
@@ -33,7 +35,7 @@ window.zthumb = async () => { const tu = document.querySelector('ytcp-uploads-di
   const r = b.getBoundingClientRect(); return [Math.round((r.x + r.width / 2) * 800 / innerWidth), Math.round((r.y + r.height / 2) * 800 / innerWidth)]; };   // click about 10 px above this point (the tile's icon)
 window.zsched = async () => { const d = document.querySelector('ytcp-uploads-dialog'); const sl = ms => new Promise(r => setTimeout(r, ms));
   const tu = d.querySelector('ytcp-thumbnail-uploader'); const imgs = [...tu.querySelectorAll('img')].map(i => (i.src || '').slice(0, 22) + ' ' + i.naturalWidth + 'x' + i.naturalHeight);
-  if (![...tu.querySelectorAll('img')].some(i => /^data:|^blob:|^https:\/\/i9\.ytimg\.com\/vi\/[^/]+\/[a-z]*default\.jpg\?v=/.test(i.src || ''))) return { error: 'no thumbnail set', imgs };   // Nov 21: when the video's upload ends before this call the uploader shows the custom thumbnail from i9.ytimg.com (…default.jpg?v=…), no longer the data: image; LOOK at it in a screenshot
+  if (!window.__NOTHUMB && ![...tu.querySelectorAll('img')].some(i => /^data:|^blob:|^https:\/\/i9\.ytimg\.com\/vi\/[^/]+\/[a-z]*default\.jpg\?v=/.test(i.src || ''))) return { error: 'no thumbnail set', imgs };   // Nov 21: when the video's upload ends before this call the uploader shows the custom thumbnail from i9.ytimg.com (…default.jpg?v=…), no longer the data: image; LOOK at it in a screenshot
   for (let i = 0; i < 3; i++) { d.querySelector('#next-button').click(); await sl(2000); }
   const ex = d.querySelector('#second-container-expand-button'); if (ex && d.querySelector('#done-button').innerText.trim() !== 'Schedule') ex.click(); await sl(1200);   // a Short's dialog can open with Schedule already expanded: a second click closed it and the button read "Publish" (Nov 16). Never click the button unless it reads Schedule
   const tr = d.querySelector('#datepicker-trigger').getBoundingClientRect();
@@ -47,7 +49,7 @@ window.zdone = () => { const s = [...document.querySelectorAll('ytcp-video-share
 // time = ztime() (focus + select by script) + type "3:30 PM" + Return, blank click (420,320), zread(), REAL click Schedule, zdone(). Worked 7 of 7 on Dec 7.
 // Do not reload the page (location.href) between uploads: the helpers are lost and eval of a fetched copy is refused (Trusted Types).
 window.zup = async (file, local) => { const sl = ms => new Promise(r => setTimeout(r, ms)); const out = {};
-  out.chan = (document.querySelector('#entity-name') || {}).innerText; if (out.chan !== 'The Animated Zoo') return { error: 'wrong channel', out };
+  out.chan = (document.querySelector('#entity-name') || {}).innerText; if (out.chan !== (window.__CHAN || 'The Animated Zoo')) return { error: 'wrong channel', out };
   out.vbytes = await window.armFile(file, file.split('/').pop(), 'video/mp4'); if (out.vbytes !== local) return { error: 'size mismatch', out };
   (document.querySelector('ytcp-button.ytcpAppHeaderCreateIcon button') || document.querySelector('ytcp-button.ytcpAppHeaderCreateIcon')).click(); await sl(1200);
   const up = [...document.querySelectorAll('tp-yt-paper-item')].find(e => /Upload videos/.test(e.innerText)); if (!up) return { error: 'no upload item', out }; up.click(); await sl(2500);

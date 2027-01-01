@@ -3,6 +3,7 @@
 Channel: The Animated Zoo (UC1YuY8nqnViTtm85qxE_M1w, Milo the bluebird, ages 2-6). ONLY THE ANIMATED ZOO IS ACTIVE
 (Noelson, Nov 13, 2026). Tiny Truck Town, Bloop's Color Lab, Fruity Friends, Moonbeam Bedtime and Gizmo Explains are PAUSED:
 do not check, render for, or upload to them; their plan entries stay "paused_channel" until Noelson says otherwise.
+(Jan 1 2027: the four kids channels post one 2D song a day again, by tasks of their own, docs/KIDS_SONGS_RUN.md. This run still does not touch them; Gizmo has its own run.)
 
 Read first: CLAUDE.md "Working preferences" (the lasting rules learned from Noelson's corrections; Noelson, Nov 15: "learn all
 improvement that works and perfect them next time for every run to be better"). At the END of every run: if something new

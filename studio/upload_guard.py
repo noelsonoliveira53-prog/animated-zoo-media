@@ -16,6 +16,8 @@ One LIVE video per file, per title and per slot. Run it before every upload, and
                                                                    entry), its id gc_epNN, the first free 2:10 PM and three Short slots, and how it is finished
                                                                    ("hold_review" until studio/cartoon/GIZMO_CARTOON_APPROVED exists, then "to_upload")
 
+  python3 studio/upload_guard.py --next song --channel truck|bloop|fruity|moon     a song channel (docs/KIDS_SONGS_RUN.md): next id, first free slot, what to finish first
+
 What it cannot see: Studio itself. So the second half of the check is in the browser, on the content list, before a file is armed:
 `zlive("<title>")` from studio/studio-upload2.js must give live = [] (or [the id being replaced]); rows_read = 0 means the list was not read.
 After the upload it must give exactly one live id for the title.
@@ -35,6 +37,12 @@ PLANS = ["upload_plan_3d.json", "upload_plan_shorts_zoo.json"]
 if "--channel" in sys.argv and sys.argv[sys.argv.index("--channel") + 1] == "gizmo":      # Gizmo Explains (owner, Nov 19 2026): its own plan; every check is per channel
     PLANS = ["upload_plan_gizmo_v3.json"]; sys.argv[sys.argv.index("--channel"):sys.argv.index("--channel") + 2] = []
 LIVE = ("scheduled", "published", "public")
+SONG_CH = None
+if "--channel" in sys.argv:      # the four song channels (owner, Jan 1 2027; studio/song_channels.py): each has its own plan, every check is per channel
+    sys.path.insert(0, HERE); import song_channels
+    SONG_CH = song_channels.SONGS.get(sys.argv[sys.argv.index("--channel") + 1])
+    if not SONG_CH: sys.exit("unknown --channel: gizmo, " + ", ".join(song_channels.SONGS))
+    PLANS = [SONG_CH["plan"]]; sys.argv[sys.argv.index("--channel"):sys.argv.index("--channel") + 2] = []
 NEVER = ("hold_review", "hold_fix", "hold_fact_check", "hold_3d_cap", "hold_2d_only", "in_production", "paused_channel", "rendering_variety", "rejected", "dropped", "private", "spare_song_cut")
 ZOO_3D = ("3d_singalong", "3d_singalong_vids_hook", "vids_full", "3d_lesson", "3d_lesson_v3", "3d_short_cut", "3d_short_test", "lesson_fact_short_90", "lesson_fact_short_4k")      # The Animated Zoo is 2D only since Nov 20 2026 11:13 PM
 GIZMO = PLANS == ["upload_plan_gizmo_v3.json"]
@@ -84,7 +92,7 @@ def uploads_24h():
             if datetime.datetime.fromisoformat(d) < cut: base = h; break
         ids = lambda txt: set(re.findall(r'"video_id": "([\w-]{11})"', txt))
         added = set(); removed = set()
-        for f in ("studio/upload_plan_3d.json", "studio/upload_plan_shorts_zoo.json"):
+        for f in ("studio/upload_plan_3d.json", "studio/upload_plan_shorts_zoo.json") + (("studio/upload_plan_gizmo_v3.json", *(f"studio/{c['plan']}" for c in song_channels.SONGS.values())) if SONG_CH else ()):      # a song channel counts every channel: the limit is the account's
             old_t = subprocess.run(["git", "-C", REPO, "show", f"{base}:{f}"], capture_output=True, text=True).stdout if base else ""
             if not base: continue
             diff = subprocess.run(["git", "-C", REPO, "log", "-p", "--format=", f"{base}..HEAD", "--", f], capture_output=True, text=True).stdout
@@ -103,7 +111,9 @@ def check(name, replace=None, same_topic_ok=None):
     if not title: fails.append("the entry has no title")
     if not vid or replace:      # HASHTAGS (owner, Dec 1 2026 12:16 AM): no new video goes up without its hashtag line
         sys.path.insert(0, os.path.join(REPO, "studio")); import hashtags as _ht
-        fails += ["hashtags: " + x for x in _ht.check(e, GIZMO)]
+        fails += ["hashtags: " + x for x in _ht.check(e, SONG_CH or GIZMO)]
+    if SONG_CH and e.get("format") != "cartoon_song": fails.append(f'{SONG_CH["name"]} posts 2D cartoon songs only (format cartoon_song), not "{e.get("format")}"')
+    if SONG_CH and not os.path.basename(e["file"]).startswith(SONG_CH["prefix"]): fails.append(f'{e["file"]} is not a file of {SONG_CH["name"]} ({SONG_CH["prefix"]}NN)')
     if st in NEVER: fails.append(f'status "{st}" is never uploaded')
     if not GIZMO and (e.get("format") or "") in ZOO_3D: fails.append(f'2D ONLY (owner, Nov 20 2026 11:13 PM): "{e.get("format")}" is a 3D format; no 3D video is uploaded to The Animated Zoo, not as a fix either')
     if GIZMO and (e.get("format") or "") in GIZMO_3D: fails.append(f'2D ONLY (owner, Nov 21 2026 11:27 AM): "{e.get("format")}" is a 3D format; no 3D video is uploaded to Gizmo Explains, not as a fix either')
@@ -225,7 +235,22 @@ def nxt_gizmo():
     return out
 
 
+def nxt_song():
+    """A song channel: the next id, the first free day at its slot (today counts while the slot is more than an hour away), what to finish first, and the titles that exist."""
+    es = load(); c = SONG_CH; now = datetime.datetime.now(__import__("zoneinfo").ZoneInfo("America/New_York"))
+    nums = [int(m.group(1)) for n in [e["file"] for e in es] + os.listdir(os.path.join(HERE, "cartoon/episodes")) for m in [re.search(c["prefix"] + r"(\d+)", n)] if m]
+    taken = {e.get("date") for e in es if e.get("status") in LIVE + ("to_upload", "in_production", "hold_review")}
+    d = now.date(); h = datetime.datetime.strptime(c["time"], "%I:%M %p")
+    if now.replace(hour=h.hour, minute=h.minute, second=0) < now + datetime.timedelta(hours=1): d += datetime.timedelta(days=1)
+    while d.isoformat() in taken: d += datetime.timedelta(days=1)
+    row = lambda e: {"file": e["file"], "title": e.get("title"), "slot": f'{e.get("date")} {e.get("time")}'}
+    return {"kind": "song", "channel": c["name"], "channel_id": c["channel_id"], "series": c["series"], "id": f'{c["prefix"]}{max(nums + [0]) + 1:02d}', "slot": {"date": d.isoformat(), "time": c["time"]},
+            "upload_first": [row(e) for e in es if e.get("status") == "to_upload"], "unfinished_first": [row(e) for e in es if e.get("status") == "in_production"],
+            "titles_so_far": [e.get("title") for e in es if e.get("status") not in ("dropped", "rejected")]}
+
+
 def nxt(kind):
+    if SONG_CH: return nxt_song()
     if GIZMO: return nxt_gizmo()
     es = load(); have = [x for e in es if e.get("status") not in ("dropped", "rejected") for x in (e.get("title") or "", e.get("theme_title") or "") if x]   # theme_title: the THEMES title a build renamed (viral packaging, za_ep10)
     key = "les" if kind == "lesson" else "adv"; pick = None; start = today() + datetime.timedelta(days=2); soon = today() + datetime.timedelta(days=1)

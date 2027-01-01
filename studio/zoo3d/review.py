@@ -12,7 +12,8 @@ Upload only on PASS. A FAIL is fixed (re-title, re-cut, re-render) or the episod
 """
 import json, os, re, subprocess, sys, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
-sys.path.insert(0, HERE)
+sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(REPO, "studio"))
+import song_channels      # the four song channels (owner, Jan 1 2027; docs/KIDS_SONGS_RUN.md)
 BANNED = ["cocomelon", "bluey", "peppa", "paw patrol", "disney", "pixar", "pokemon", "minecraft", "spiderman", "spider-man", "elsa", "mickey",
           "sesame", "blippi", "ms rachel", "baby shark", "pinkfong", "you won't believe", "gone wrong", "scary", "died", "blood", "kill"]
 DISTRESS = ["lost", "cry", "cries", "crying", "scared", "afraid", "hurt", "trapped", "stuck", "danger", "dangerous", "alone", "help me",
@@ -43,13 +44,13 @@ def probe(path):
     j = json.loads(o); return j["streams"][0]["width"], j["streams"][0]["height"], float(j["format"]["duration"])
 
 def review(fname):
-    plans = [("studio/upload_plan_3d.json", "ep"), ("studio/upload_plan_shorts_zoo.json", "short"), ("studio/upload_plan_gizmo_v3.json", "gizmo")]   # gizmo: Gizmo Explains (Nov 19)
-    gz = False
+    plans = [("studio/upload_plan_3d.json", "ep"), ("studio/upload_plan_shorts_zoo.json", "short"), ("studio/upload_plan_gizmo_v3.json", "gizmo")] + [(p, "song") for p in song_channels.plans()]   # gizmo: Gizmo Explains (Nov 19)
+    gz = False; sc = None
     entry = allp = None
     for pp, _ in plans:
         d = json.load(open(os.path.join(REPO, pp))); L = d if isinstance(d, list) else next(v for v in d.values() if isinstance(v, list))
         for e in L:
-            if e.get("file") == fname: entry, allp = e, L; gz = pp.endswith("gizmo_v3.json")
+            if e.get("file") == fname: entry, allp = e, L; gz = pp.endswith("gizmo_v3.json"); sc = song_channels.of_plan(pp)
     if not entry: sys.exit(f"{fname} is not in an upload plan")
     fails, warns = [], []
     title, desc, fmt = entry["title"], entry.get("description", ""), entry.get("format", "3d_singalong")
@@ -86,9 +87,11 @@ def review(fname):
     if "checked against trusted sources" not in desc or "reviewed for kid safety" not in desc: fails.append("description is missing the boilerplate line 'Every fact is checked against trusted sources and every script is reviewed for kid safety' (META-03)")
     if re.search(r"\bAI\b", title + desc): fails.append("title or description mentions AI: the channels carry no AI line (owner, Nov 19 10:32 AM)")
     if gz and "Gizmo Explains makes gentle" not in desc: fails.append("description is missing the Gizmo Explains boilerplate (docs/GIZMO_RUN.md)")
+    if sc and sc["boilerplate"] not in desc: fails.append(f"description is missing {sc['name']}'s boilerplate (studio/song_channels.py)")
+    if sc and fmt != "cartoon_song": fails.append(f"{sc['name']} posts cartoon_song only")
     if not entry.get("video_id"):      # HASHTAGS (owner, Dec 1 2026 12:16 AM): every new video of both channels carries its hashtag line
         sys.path.insert(0, os.path.join(REPO, "studio")); import hashtags as _ht
-        fails += ["hashtags: " + x for x in _ht.check(entry, gz)]
+        fails += ["hashtags: " + x for x in _ht.check(entry, sc or gz)]
     if fmt.startswith("cartoon"):      # owner, Nov 17 8:25 PM: no voice synthesized onto notes in a cartoon (Milo's sung line in za_ep02 "sounds robotic")
         _ep = os.path.join(HERE, "..", "cartoon", "episodes", re.sub(r"_short\d+$", "", os.path.splitext(os.path.basename(entry.get("file", "")))[0]) + ".py")
         if os.path.exists(_ep):
@@ -131,7 +134,7 @@ def review(fname):
         # Not a fix of a video that is already live (the entry has a video id), not Gizmo, not a Short. The length rule is for the video's own
         # content: a song may be 30 s longer with them; a cartoon's own content stays 5:00 or more and the whole file 6:30 or less.
         # Gizmo Explains (owner, Nov 21 2026 12:18 PM: "amazing emplement on every new video"): its own intro (intro_gizmo.py, cartoon/gzintro.mp4) on every new long cartoon.
-        if (fmt == "cartoon_lesson" if gz else fmt in ("3d_singalong", "cartoon_lesson", "cartoon_adventure", "cartoon_song", "compilation")) and not entry.get("video_id") and not entry.get("replaced_video_ids") and entry.get("bookends") is not False:
+        if not sc and (fmt == "cartoon_lesson" if gz else fmt in ("3d_singalong", "cartoon_lesson", "cartoon_adventure", "cartoon_song", "compilation")) and not entry.get("video_id") and not entry.get("replaced_video_ids") and entry.get("bookends") is not False:
             sys.path.insert(0, os.path.dirname(HERE)); import bookends
             if gz: bookends.use("gizmo")
             _b, _e = bookends.check(path); _id = bookends.dur(bookends.INTRO)
@@ -141,10 +144,12 @@ def review(fname):
             else:
                 if fmt == "3d_singalong": hi += 2 * _id
                 else: lo += 2 * _id
+        if sc: lo = 75      # a song channel has no main intro: the name card is in the hook shot, the song is as long as it needs
         if not lo <= dur <= hi: fails.append(f"length {dur:.0f} s is outside {lo:.0f}-{hi:.0f} s for {fmt} (KID-04)")
         # channel watermark (Noelson, Nov 16: on every video that is uploaded)
         import watermark
         if gz: watermark.use("gizmo")      # Gizmo Explains' own mark
+        if sc: watermark.use(sc["key"])
         _wp = entry.get("watermark") if entry.get("watermark") in ("tl", "tr") else "tl"
         if not watermark.has_mark(path, _wp, hide=entry.get("watermark_hide")): fails.append("the channel watermark is not in the picture: finish it again, or `python3 studio/zoo3d/watermark.py apply <in> <out>` for a finished file")
         os.makedirs(os.path.join(HERE, "finished"), exist_ok=True)

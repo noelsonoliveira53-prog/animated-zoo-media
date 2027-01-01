@@ -6,7 +6,7 @@ APPROVED (Noelson, Dec 21 2026 about 8:05 PM ET, after watching co_ep01: "wqtche
 
 ## Build one (measured Dec 21 2026 on 2 CPUs; times below are co_ep01's)
 1. Theme: at least 6 public cartoon episodes. Take the ones with the best hold first (docs/REVIEW_WEEKLY.md). `studio/compilations/<id>.json` = {"id", "theme", "episodes": [...]}.
-   Each episode needs `cartoon/<ep>.mp4` (sparse clone: `git sparse-checkout add '/cartoon/<ep>.mp4'`) and `studio/cartoon/out/<ep>/<ep>_timing.json`.
+   Each episode needs `cartoon/<ep>.mp4` (sparse clone: `git sparse-checkout add '/cartoon/<ep>.mp4'`; if `git ls-tree HEAD cartoon/<ep>.mp4` prints nothing, take it from the archive branch as docs/CARTOON_RUN.md "Setup" says) and `studio/cartoon/out/<ep>/<ep>_timing.json`.
 2. Opening and bridges: `studio/cartoon/episodes/<id>.py` on the model of co_ep01.py: shot 0 = the opening (the theme's question, what is coming), shot k = the bridge
    before story k+1 (points at the next story's animal without naming it). EP "kind": "bridges", "intro": False. The plan check prints two fails that do not apply to it
    (length under 300 s, "the first shot must be the hook question"); any other fail is fixed. Stills at the start and the end of every shot, then `python3 toon.py <id>` (about 7 min).

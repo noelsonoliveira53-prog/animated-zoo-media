@@ -1,0 +1,1879 @@
+{
+ "id": "gc_ep31_short3",
+ "total": 90.52887500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.5,
+  "shots": 11,
+  "visual_changes": 74,
+  "mean_gap": 1.22,
+  "longest_gap": 4.08,
+  "longest_gap_at": 48.0,
+  "over_6s": [],
+  "places": [
+   "gspace",
+   "gnight"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.5,
+  "first_words_at": 0.42,
+  "shot_mean": 8.23,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "228/228",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 23.8,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 10,
+   "cuts_on_the_half_beat": 10,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "space above the Earth hook: twinkle in space?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   0.05,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   0.05,
+   "action",
+   "pal flies"
+  ],
+  [
+   1.65,
+   "action",
+   "it pulses"
+  ],
+  [
+   1.65,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new place",
+   "the night hill the rocket ride"
+  ],
+  [
+   5.1,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   6.41,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   6.41,
+   "action",
+   "pal flies"
+  ],
+  [
+   8.93,
+   "action",
+   "the rocket's puff"
+  ],
+  [
+   8.93,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   10.11,
+   "action",
+   "the rocket flies up"
+  ],
+  [
+   13.75,
+   "new place",
+   "space above the Earth space: steady stars"
+  ],
+  [
+   13.77,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   13.8,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   13.8,
+   "action",
+   "pal flies"
+  ],
+  [
+   14.98,
+   "action",
+   "it pulses"
+  ],
+  [
+   16.99,
+   "action",
+   "pal hops"
+  ],
+  [
+   19.51,
+   "action",
+   "it pulses"
+  ],
+  [
+   20.19,
+   "word",
+   "STEADY!"
+  ],
+  [
+   21.2,
+   "action",
+   "it pulses"
+  ],
+  [
+   22.19,
+   "new shot",
+   "space above the Earth Pal: it's holding still"
+  ],
+  [
+   22.21,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   23.44,
+   "action",
+   "pal hops"
+  ],
+  [
+   23.44,
+   "word",
+   "STILL!"
+  ],
+  [
+   25.01,
+   "action",
+   "pal points"
+  ],
+  [
+   26.83,
+   "action",
+   "pal leans"
+  ],
+  [
+   28.12,
+   "new shot",
+   "space above the Earth Gizmo: what astronauts see"
+  ],
+  [
+   28.26,
+   "action",
+   "gizmo points"
+  ],
+  [
+   28.26,
+   "word",
+   "ASTRONAUTS"
+  ],
+  [
+   31.23,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   34.11,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   35.31,
+   "new place",
+   "the night hill back on the hill: low stars"
+  ],
+  [
+   35.41,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   36.86,
+   "action",
+   "a neat star on the map"
+  ],
+  [
+   38.74,
+   "action",
+   "pal leans"
+  ],
+  [
+   41.02,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   41.02,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   41.83,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   44.0,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   44.0,
+   "word",
+   "EVEN MORE!"
+  ],
+  [
+   44.69,
+   "new place",
+   "the picture board (blueprint) board: more air near the horizon"
+  ],
+  [
+   48.0,
+   "action",
+   "the short trip from overhead"
+  ],
+  [
+   52.08,
+   "action",
+   "the long trip from the horizon"
+  ],
+  [
+   52.08,
+   "word",
+   "MORE AIR"
+  ],
+  [
+   53.54,
+   "action",
+   "it pulses"
+  ],
+  [
+   56.51,
+   "action",
+   "it pulses"
+  ],
+  [
+   57.19,
+   "new place",
+   "the night hill Pal: a light that won't twinkle"
+  ],
+  [
+   57.21,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   57.29,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   57.69,
+   "action",
+   "a steady light appears"
+  ],
+  [
+   58.11,
+   "action",
+   "pal points"
+  ],
+  [
+   61.25,
+   "action",
+   "pal leans"
+  ],
+  [
+   61.25,
+   "word",
+   "BROKEN?"
+  ],
+  [
+   62.19,
+   "new shot",
+   "the night hill Gizmo: a planet"
+  ],
+  [
+   62.86,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   64.61,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   64.61,
+   "word",
+   "A PLANET!"
+  ],
+  [
+   68.07,
+   "action",
+   "gizmo points"
+  ],
+  [
+   69.69,
+   "new place",
+   "the picture board (blueprint) board: pinpoint and disk"
+  ],
+  [
+   69.93,
+   "action",
+   "a tiny pinpoint star"
+  ],
+  [
+   71.52,
+   "word",
+   "PINPOINT"
+  ],
+  [
+   75.12,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   76.45,
+   "action",
+   "a planet's tiny disk"
+  ],
+  [
+   78.15,
+   "word",
+   "DISK"
+  ],
+  [
+   81.03,
+   "action",
+   "it pulses"
+  ],
+  [
+   82.81,
+   "new place",
+   "the night hill Pal: the wiggly air"
+  ],
+  [
+   82.83,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   82.91,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   86.38,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   88.3,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   88.3,
+   "word",
+   "WIGGLY AIR"
+  ],
+  [
+   89.11,
+   "action",
+   "pal hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gspace",
+   "say": "Do stars twinkle in space? Pal and Gizmo are going up to see!",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.136791666666666,
+   "words": [
+    [
+     "Do",
+     0.03,
+     0.24
+    ],
+    [
+     "stars",
+     0.24,
+     0.71
+    ],
+    [
+     "twinkle",
+     0.71,
+     1.09
+    ],
+    [
+     "in",
+     1.09,
+     1.23
+    ],
+    [
+     "space?",
+     1.23,
+     1.85
+    ],
+    [
+     "Pal",
+     2.25,
+     2.52
+    ],
+    [
+     "and",
+     2.52,
+     2.65
+    ],
+    [
+     "Gizmo",
+     2.65,
+     3.06
+    ],
+    [
+     "are",
+     3.06,
+     3.17
+    ],
+    [
+     "going",
+     3.17,
+     3.43
+    ],
+    [
+     "up",
+     3.43,
+     3.56
+    ],
+    [
+     "to",
+     3.56,
+     3.67
+    ],
+    [
+     "see!",
+     3.67,
+     4.137
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: twinkle in space?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "So Gizmo and Pal climb into Gizmo's little rocket. Whoosh! Up, up, up it goes, higher than all of the air.",
+   "t0": 5.0,
+   "t1": 13.75,
+   "v0": 5.096791666666666,
+   "dur": 8.30325,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.2
+    ],
+    [
+     "Gizmo",
+     0.2,
+     0.74
+    ],
+    [
+     "and",
+     0.74,
+     0.88
+    ],
+    [
+     "Pal",
+     0.88,
+     1.31
+    ],
+    [
+     "climb",
+     1.31,
+     1.72
+    ],
+    [
+     "into",
+     1.72,
+     1.9
+    ],
+    [
+     "Gizmo's",
+     1.9,
+     2.46
+    ],
+    [
+     "little",
+     2.46,
+     2.67
+    ],
+    [
+     "rocket.",
+     2.67,
+     3.3
+    ],
+    [
+     "Whoosh!",
+     3.83,
+     4.51
+    ],
+    [
+     "Up,",
+     5.01,
+     5.34
+    ],
+    [
+     "up,",
+     5.34,
+     5.56
+    ],
+    [
+     "up",
+     5.56,
+     5.78
+    ],
+    [
+     "it",
+     5.78,
+     5.88
+    ],
+    [
+     "goes,",
+     5.88,
+     6.57
+    ],
+    [
+     "higher",
+     6.57,
+     7.09
+    ],
+    [
+     "than",
+     7.09,
+     7.25
+    ],
+    [
+     "all",
+     7.25,
+     7.58
+    ],
+    [
+     "of",
+     7.58,
+     7.68
+    ],
+    [
+     "the",
+     7.68,
+     7.87
+    ],
+    [
+     "air.",
+     7.87,
+     8.3
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the rocket ride",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gspace",
+   "say": "Up in space, high above the air, the stars don't twinkle at all. They shine, calm and steady, like little lamps.",
+   "t0": 13.75,
+   "t1": 22.1875,
+   "v0": 13.940041666666666,
+   "dur": 7.833333333333333,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.17
+    ],
+    [
+     "in",
+     0.17,
+     0.29
+    ],
+    [
+     "space,",
+     0.29,
+     0.86
+    ],
+    [
+     "high",
+     1.04,
+     1.37
+    ],
+    [
+     "above",
+     1.37,
+     1.69
+    ],
+    [
+     "the",
+     1.69,
+     2.01
+    ],
+    [
+     "air,",
+     2.01,
+     2.15
+    ],
+    [
+     "the",
+     2.15,
+     2.26
+    ],
+    [
+     "stars",
+     2.26,
+     2.82
+    ],
+    [
+     "don't",
+     2.82,
+     3.05
+    ],
+    [
+     "twinkle",
+     3.05,
+     3.54
+    ],
+    [
+     "at",
+     3.54,
+     3.63
+    ],
+    [
+     "all.",
+     3.63,
+     4.1
+    ],
+    [
+     "They",
+     4.68,
+     4.81
+    ],
+    [
+     "shine,",
+     4.81,
+     5.57
+    ],
+    [
+     "calm",
+     5.57,
+     6.12
+    ],
+    [
+     "and",
+     6.12,
+     6.25
+    ],
+    [
+     "steady,",
+     6.25,
+     6.76
+    ],
+    [
+     "like",
+     6.76,
+     7.02
+    ],
+    [
+     "little",
+     7.02,
+     7.26
+    ],
+    [
+     "lamps.",
+     7.26,
+     7.83
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "space: steady stars",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gspace",
+   "say": "It's holding perfectly still! Now I could draw it nice and neat, with no wiggles at all.",
+   "t0": 22.1875,
+   "t1": 28.125,
+   "v0": 22.313375,
+   "dur": 5.402791666666666,
+   "words": [
+    [
+     "It's",
+     0.01,
+     0.17
+    ],
+    [
+     "holding",
+     0.17,
+     0.57
+    ],
+    [
+     "perfectly",
+     0.57,
+     1.13
+    ],
+    [
+     "still!",
+     1.13,
+     1.61
+    ],
+    [
+     "Now",
+     2.21,
+     2.46
+    ],
+    [
+     "I",
+     2.46,
+     2.55
+    ],
+    [
+     "could",
+     2.55,
+     2.7
+    ],
+    [
+     "draw",
+     2.7,
+     2.92
+    ],
+    [
+     "it",
+     2.92,
+     3.06
+    ],
+    [
+     "nice",
+     3.06,
+     3.48
+    ],
+    [
+     "and",
+     3.48,
+     3.59
+    ],
+    [
+     "neat,",
+     3.59,
+     4.12
+    ],
+    [
+     "with",
+     4.12,
+     4.28
+    ],
+    [
+     "no",
+     4.28,
+     4.52
+    ],
+    [
+     "wiggles",
+     4.52,
+     4.94
+    ],
+    [
+     "at",
+     4.94,
+     5.05
+    ],
+    [
+     "all.",
+     5.05,
+     5.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: it's holding still",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gspace",
+   "say": "Astronauts see it this way, too. Out in space, with no air around, the stars never twinkle.",
+   "t0": 28.125,
+   "t1": 35.3125,
+   "v0": 28.25616666666667,
+   "dur": 6.7665,
+   "words": [
+    [
+     "Astronauts",
+     0.0,
+     0.73
+    ],
+    [
+     "see",
+     0.73,
+     0.9
+    ],
+    [
+     "it",
+     0.9,
+     1.0
+    ],
+    [
+     "this",
+     1.0,
+     1.19
+    ],
+    [
+     "way,",
+     1.19,
+     1.41
+    ],
+    [
+     "too.",
+     1.41,
+     1.96
+    ],
+    [
+     "Out",
+     2.58,
+     2.85
+    ],
+    [
+     "in",
+     2.85,
+     2.97
+    ],
+    [
+     "space,",
+     2.97,
+     3.62
+    ],
+    [
+     "with",
+     3.81,
+     3.98
+    ],
+    [
+     "no",
+     3.98,
+     4.31
+    ],
+    [
+     "air",
+     4.31,
+     4.64
+    ],
+    [
+     "around,",
+     4.64,
+     5.09
+    ],
+    [
+     "the",
+     5.09,
+     5.17
+    ],
+    [
+     "stars",
+     5.17,
+     5.85
+    ],
+    [
+     "never",
+     5.85,
+     6.13
+    ],
+    [
+     "twinkle.",
+     6.13,
+     6.766
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: what astronauts see",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Back on the hill, Pal finishes her map. Then she spots something new. Down low, near the hills, the stars twinkle even more!",
+   "t0": 35.3125,
+   "t1": 44.6875,
+   "v0": 35.562666666666665,
+   "dur": 8.925625,
+   "words": [
+    [
+     "Back",
+     0.0,
+     0.32
+    ],
+    [
+     "on",
+     0.32,
+     0.44
+    ],
+    [
+     "the",
+     0.44,
+     0.51
+    ],
+    [
+     "hill,",
+     0.51,
+     0.96
+    ],
+    [
+     "Pal",
+     0.96,
+     1.3
+    ],
+    [
+     "finishes",
+     1.3,
+     1.83
+    ],
+    [
+     "her",
+     1.83,
+     1.92
+    ],
+    [
+     "map.",
+     1.92,
+     2.4
+    ],
+    [
+     "Then",
+     2.87,
+     3.03
+    ],
+    [
+     "she",
+     3.03,
+     3.18
+    ],
+    [
+     "spots",
+     3.18,
+     3.67
+    ],
+    [
+     "something",
+     3.67,
+     4.14
+    ],
+    [
+     "new.",
+     4.14,
+     4.58
+    ],
+    [
+     "Down",
+     5.05,
+     5.46
+    ],
+    [
+     "low,",
+     5.46,
+     5.94
+    ],
+    [
+     "near",
+     5.94,
+     6.17
+    ],
+    [
+     "the",
+     6.17,
+     6.27
+    ],
+    [
+     "hills,",
+     6.27,
+     6.92
+    ],
+    [
+     "the",
+     6.92,
+     7.04
+    ],
+    [
+     "stars",
+     7.04,
+     7.69
+    ],
+    [
+     "twinkle",
+     7.69,
+     8.16
+    ],
+    [
+     "even",
+     8.16,
+     8.44
+    ],
+    [
+     "more!",
+     8.44,
+     8.926
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "back on the hill: low stars",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Look at the light's trip. From a star high overhead, it crosses a little air. From a star near the horizon, it crosses much more air, so it gets bent, and bent again.",
+   "t0": 44.6875,
+   "t1": 57.1875,
+   "v0": 45.02829166666667,
+   "dur": 11.906041666666667,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.24
+    ],
+    [
+     "at",
+     0.24,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.42
+    ],
+    [
+     "light's",
+     0.42,
+     0.84
+    ],
+    [
+     "trip.",
+     0.84,
+     1.32
+    ],
+    [
+     "From",
+     1.79,
+     1.99
+    ],
+    [
+     "a",
+     1.99,
+     2.02
+    ],
+    [
+     "star",
+     2.02,
+     2.57
+    ],
+    [
+     "high",
+     2.57,
+     2.97
+    ],
+    [
+     "overhead,",
+     2.97,
+     3.78
+    ],
+    [
+     "it",
+     3.78,
+     3.88
+    ],
+    [
+     "crosses",
+     3.88,
+     4.46
+    ],
+    [
+     "a",
+     4.46,
+     4.51
+    ],
+    [
+     "little",
+     4.51,
+     4.88
+    ],
+    [
+     "air.",
+     4.88,
+     5.38
+    ],
+    [
+     "From",
+     5.94,
+     6.14
+    ],
+    [
+     "a",
+     6.14,
+     6.17
+    ],
+    [
+     "star",
+     6.17,
+     6.71
+    ],
+    [
+     "near",
+     6.71,
+     6.94
+    ],
+    [
+     "the",
+     6.94,
+     7.05
+    ],
+    [
+     "horizon,",
+     7.05,
+     7.83
+    ],
+    [
+     "it",
+     7.83,
+     7.98
+    ],
+    [
+     "crosses",
+     7.98,
+     8.51
+    ],
+    [
+     "much",
+     8.51,
+     8.81
+    ],
+    [
+     "more",
+     8.81,
+     9.12
+    ],
+    [
+     "air,",
+     9.12,
+     9.64
+    ],
+    [
+     "so",
+     9.9,
+     10.08
+    ],
+    [
+     "it",
+     10.08,
+     10.15
+    ],
+    [
+     "gets",
+     10.15,
+     10.43
+    ],
+    [
+     "bent,",
+     10.43,
+     11.0
+    ],
+    [
+     "and",
+     11.0,
+     11.21
+    ],
+    [
+     "bent",
+     11.21,
+     11.48
+    ],
+    [
+     "again.",
+     11.48,
+     11.906
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: more air near the horizon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "And look, up there! That bright light isn't twinkling at all. Is it broken?",
+   "t0": 57.1875,
+   "t1": 62.1875,
+   "v0": 57.474333333333334,
+   "dur": 4.399875,
+   "words": [
+    [
+     "And",
+     0.02,
+     0.22
+    ],
+    [
+     "look,",
+     0.22,
+     0.44
+    ],
+    [
+     "up",
+     0.44,
+     0.64
+    ],
+    [
+     "there!",
+     0.64,
+     1.03
+    ],
+    [
+     "That",
+     1.17,
+     1.33
+    ],
+    [
+     "bright",
+     1.33,
+     1.63
+    ],
+    [
+     "light",
+     1.63,
+     1.93
+    ],
+    [
+     "isn't",
+     1.93,
+     2.16
+    ],
+    [
+     "twinkling",
+     2.16,
+     2.57
+    ],
+    [
+     "at",
+     2.57,
+     2.68
+    ],
+    [
+     "all.",
+     2.68,
+     3.07
+    ],
+    [
+     "Is",
+     3.55,
+     3.68
+    ],
+    [
+     "it",
+     3.68,
+     3.78
+    ],
+    [
+     "broken?",
+     3.78,
+     4.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: a light that won't twinkle",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "It's not broken, Pal. That's a planet! Planets shine more steadily, because they're closer to Earth.",
+   "t0": 62.1875,
+   "t1": 69.6875,
+   "v0": 62.414208333333335,
+   "dur": 6.916791666666667,
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.18
+    ],
+    [
+     "not",
+     0.18,
+     0.45
+    ],
+    [
+     "broken,",
+     0.45,
+     0.99
+    ],
+    [
+     "Pal.",
+     0.99,
+     1.54
+    ],
+    [
+     "That's",
+     1.9,
+     2.14
+    ],
+    [
+     "a",
+     2.14,
+     2.2
+    ],
+    [
+     "planet!",
+     2.2,
+     2.84
+    ],
+    [
+     "Planets",
+     3.29,
+     3.73
+    ],
+    [
+     "shine",
+     3.73,
+     4.14
+    ],
+    [
+     "more",
+     4.14,
+     4.37
+    ],
+    [
+     "steadily,",
+     4.37,
+     5.12
+    ],
+    [
+     "because",
+     5.12,
+     5.5
+    ],
+    [
+     "they're",
+     5.5,
+     5.66
+    ],
+    [
+     "closer",
+     5.66,
+     6.17
+    ],
+    [
+     "to",
+     6.17,
+     6.4
+    ],
+    [
+     "Earth.",
+     6.4,
+     6.917
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: a planet",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A star looks like a tiny pinpoint, so one wobbly line of light makes it flicker. A planet looks like a tiny disk. All its zigs and zags cancel each other out.",
+   "t0": 69.6875,
+   "t1": 82.8125,
+   "v0": 69.87100000000001,
+   "dur": 12.613375,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "star",
+     0.06,
+     0.53
+    ],
+    [
+     "looks",
+     0.53,
+     0.84
+    ],
+    [
+     "like",
+     0.84,
+     1.03
+    ],
+    [
+     "a",
+     1.03,
+     1.1
+    ],
+    [
+     "tiny",
+     1.1,
+     1.65
+    ],
+    [
+     "pinpoint,",
+     1.65,
+     2.35
+    ],
+    [
+     "so",
+     2.59,
+     3.21
+    ],
+    [
+     "one",
+     3.21,
+     3.44
+    ],
+    [
+     "wobbly",
+     3.44,
+     4.06
+    ],
+    [
+     "line",
+     4.06,
+     4.38
+    ],
+    [
+     "of",
+     4.38,
+     4.49
+    ],
+    [
+     "light",
+     4.49,
+     4.83
+    ],
+    [
+     "makes",
+     4.83,
+     5.14
+    ],
+    [
+     "it",
+     5.14,
+     5.25
+    ],
+    [
+     "flicker.",
+     5.25,
+     5.89
+    ],
+    [
+     "A",
+     6.52,
+     6.58
+    ],
+    [
+     "planet",
+     6.58,
+     7.13
+    ],
+    [
+     "looks",
+     7.13,
+     7.44
+    ],
+    [
+     "like",
+     7.44,
+     7.63
+    ],
+    [
+     "a",
+     7.63,
+     7.68
+    ],
+    [
+     "tiny",
+     7.68,
+     8.28
+    ],
+    [
+     "disk.",
+     8.28,
+     8.85
+    ],
+    [
+     "All",
+     9.37,
+     9.65
+    ],
+    [
+     "its",
+     9.65,
+     9.85
+    ],
+    [
+     "zigs",
+     9.85,
+     10.4
+    ],
+    [
+     "and",
+     10.4,
+     10.55
+    ],
+    [
+     "zags",
+     10.55,
+     11.16
+    ],
+    [
+     "cancel",
+     11.16,
+     11.71
+    ],
+    [
+     "each",
+     11.71,
+     11.97
+    ],
+    [
+     "other",
+     11.97,
+     12.24
+    ],
+    [
+     "out.",
+     12.24,
+     12.61
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: pinpoint and disk",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "This evening, I thought my star was winking at me. Now I know: it's the wiggly air that makes it twinkle!",
+   "t0": 82.8125,
+   "t1": 90.12887500000002,
+   "v0": 83.02437500000002,
+   "dur": 6.6845,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.26
+    ],
+    [
+     "evening,",
+     0.26,
+     0.86
+    ],
+    [
+     "I",
+     0.86,
+     0.96
+    ],
+    [
+     "thought",
+     0.96,
+     1.19
+    ],
+    [
+     "my",
+     1.19,
+     1.33
+    ],
+    [
+     "star",
+     1.33,
+     1.73
+    ],
+    [
+     "was",
+     1.73,
+     1.93
+    ],
+    [
+     "winking",
+     1.93,
+     2.29
+    ],
+    [
+     "at",
+     2.29,
+     2.41
+    ],
+    [
+     "me.",
+     2.41,
+     2.75
+    ],
+    [
+     "Now",
+     3.36,
+     3.62
+    ],
+    [
+     "I",
+     3.62,
+     3.74
+    ],
+    [
+     "know:",
+     3.74,
+     4.14
+    ],
+    [
+     "it's",
+     4.48,
+     4.67
+    ],
+    [
+     "the",
+     4.67,
+     4.77
+    ],
+    [
+     "wiggly",
+     4.77,
+     5.28
+    ],
+    [
+     "air",
+     5.28,
+     5.5
+    ],
+    [
+     "that",
+     5.5,
+     5.68
+    ],
+    [
+     "makes",
+     5.68,
+     5.97
+    ],
+    [
+     "it",
+     5.97,
+     6.09
+    ],
+    [
+     "twinkle!",
+     6.09,
+     6.68
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: the wiggly air",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

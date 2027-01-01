@@ -213,8 +213,8 @@ SHOTS = [
       cam2=PC("gnight", 650), pcam=PP("gnight"), pcam2=W(PP("gnight"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *WIDEARMS("w:scribbly!", "pal"), LEAN("w:blinking", [12, -12, 0], "pal"), HOP("w:winking", "pal")],
       words=[("w:blinking", "BLINK?", .78, .28, .8, "sun", (.5, .32), .8)]),
     S("gnight", GC("gnight", 900), "Stars don't blink, Pal. They don't even have eyes! Stars are so far away that we see them as tiny points of light.", part=1, tag="Gizmo: tiny points of light",
-      cam2=GC("gnight", 840), pcam=GP("gnight"), pcam2=W(GP("gnight"), .95), hide=["pal"], fx=[HOP("w:blink,"), *ARMS("w:eyes!", "gizmo", 45, -45, 1.0, "Gizmo shrugs"), *POINT("w:far"), *IDEA("w:points")],
-      words=[("w:points", "TINY POINTS", .76, .26, .55, "sun", (.5, .32), .65)]),
+      cam2=GC("gnight", 840), pcam=GP("gnight"), pcam2=W(GP("gnight"), .95), hide=["pal"], fx=[HOP("w:blink,"), *ARMS("w:eyes!", "gizmo", 45, -45, 1.0, "Gizmo shrugs"), LEAN("w:Stars:2", [-6, 6, 0], "gizmo"), *POINT("w:far"), HOP("w:away"), *IDEA("w:points")],
+      words=[("w:eyes!", "NO EYES!", .78, .5, .6, "pill", (.5, .34), .65), ("w:points", "TINY POINTS", .76, .26, .55, "sun", (.5, .32), .65)]),
     S("gnight", NM, "And the light from that star has a very long trip to make, before it reaches Pal's eyes.", part=1, tag="the long trip", cam2=W(NM, .95), pcam=PNM, pcam2=W(PNM, .96),
       props=[STR_M(), MAP()], hide=["gizmo"], fx=[SET("#{p}mp-w", opacity=1), TWINKLE(0.1, ST, 8, .8), PULSE("w:trip", ST, 3, 1.15, "0 0"), FACE("w:eyes.", "pal", "happy")],
       words=[("w:trip", "A LONG TRIP", .3, .32, .6, "pill", (.35, .36), .6)]),
@@ -233,8 +233,8 @@ SHOTS = [
       fx=[PULSE("w:road.", "#{p}br", 2, 1.02, "0 -300"), ON("w:Shimmering", "#{p}br-w", "shimmering waves over the road"), WOBBLE("w:car", "#{p}br-c", 10), PULSE("w:bending", "#{p}br-w", 3, 1.06, "0 -330")],
       words=[("w:wavy.", "WAVY!", .72, .24, .7, "sun", (.5, .34), .8)]),
     S("gnight", GC("gnight", 900), "It's the same with starlight. On its way down to us, the light gets bent by the air, just a little, again and again.", part=1, tag="Gizmo: starlight gets bent",
-      cam2=GC("gnight", 840), pcam=GP("gnight"), pcam2=W(GP("gnight"), .95), hide=["pal"], fx=[*POINT("w:starlight."), HOP("w:down"), *ARMS("w:bent", "gizmo", 45, -45, 1.0, "Gizmo bends his arms"), *IDEA("w:again:2")],
-      words=[("w:bent", "BENT!", .78, .26, .8, "sun", (.5, .32), .9)]),
+      cam2=GC("gnight", 840), pcam=GP("gnight"), pcam2=W(GP("gnight"), .95), hide=["pal"], fx=[*POINT("w:starlight."), HOP("w:down"), *ARMS("w:bent", "gizmo", 45, -45, 1.0, "Gizmo bends his arms"), HOP("w:little,"), LEAN("w:again:1", [-6, 6, 0], "gizmo"), *IDEA("w:again:2")],
+      words=[("w:starlight.", "STARLIGHT", .78, .5, .55, "pill", (.5, .34), .6), ("w:bent", "BENT!", .78, .26, .8, "sun", (.5, .32), .9), ("w:again:2", "AGAIN!", .78, .5, .7, "sun", (.5, .34), .8)]),
     S("gnight", PAIR("gnight", 1250), "So the air is like a wiggly window! But how does it bend the light? I want to see bending, up close.", who="pal", part=1, tag="Pal: a wiggly window",
       cam2=PAIR("gnight", 1330), pcam=PNW, pcam2=W(PNW, 1.03), props=[MAP()], fx=[SET("#{p}mp-w", opacity=1), FACE(0.02, "pal", "happy"), HOP("w:window!", "pal", 2), *POINT("w:bend", "pal"), FACE("w:close.", "pal", "wow")],
       words=[("w:window!", "WIGGLY WINDOW", .5, .22, .55, "sun", (.5, .3), .65)]),
@@ -380,3 +380,8 @@ THUMBS = {
     "gc_ep31_short3": {"place": "gspace", "cam": (1240, 380, 1100), "actors": [], "props": [(A.calmstar, 1240, 330, 1.6)],
                        "words": [("STEADY!", 540, 1640, 200, "sun")]},
 }
+
+# the first word of two long Gizmo close-ups leaves before the next one comes in the same 9:16 spot (pace fix after the draft render, Jan 1)
+_HOLD = {"NO EYES!": 3.0, "STARLIGHT": 2.2, "BENT!": 2.2}
+for _s in SHOTS:
+    _s["fx"] = [(f[0], f[1], f[2], dict(f[3], hold=_HOLD[f[2]])) if f[0] == "word" and f[2] in _HOLD else f for f in _s["fx"]]

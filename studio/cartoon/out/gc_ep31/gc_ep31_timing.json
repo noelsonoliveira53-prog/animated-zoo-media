@@ -579,8 +579,8 @@
  "plan": {
   "length": 357.1,
   "shots": 50,
-  "visual_changes": 348,
-  "mean_gap": 1.03,
+  "visual_changes": 354,
+  "mean_gap": 1.01,
   "longest_gap": 5.14,
   "longest_gap_at": 180.2,
   "over_6s": [],
@@ -965,9 +965,19 @@
    "Gizmo shrugs"
   ],
   [
+   51.06,
+   "word",
+   "NO EYES!"
+  ],
+  [
    53.31,
    "action",
    "gizmo points"
+  ],
+  [
+   53.76,
+   "action",
+   "gizmo hops"
   ],
   [
    55.85,
@@ -1130,6 +1140,11 @@
    "gizmo points"
   ],
   [
+   96.49,
+   "word",
+   "STARLIGHT"
+  ],
+  [
    98.34,
    "action",
    "gizmo hops"
@@ -1145,9 +1160,19 @@
    "BENT!"
   ],
   [
+   102.01,
+   "action",
+   "gizmo hops"
+  ],
+  [
    103.27,
    "action",
    "gizmo's antenna lights up"
+  ],
+  [
+   103.27,
+   "word",
+   "AGAIN!"
   ],
   [
    104.06,
@@ -1191,18 +1216,23 @@
   ],
   [
    113.45,
+   "action",
+   "pal leans"
+  ],
+  [
+   113.45,
    "word",
    "A GLASS!"
   ],
   [
    114.44,
    "action",
-   "gizmo flies"
+   "pal hops"
   ],
   [
-   114.44,
+   115.8,
    "action",
-   "pal flies"
+   "gizmo points"
   ],
   [
    117.19,

@@ -224,9 +224,9 @@ SHOTS = [
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # both intros enter on a cut (IMPROVE Dec 7)
     # ---------------------------------------------------------------- PART 1: the rain: Clover is soaked, Pearl is not; the drop like a marble; the zipped feather
     S("barn_rain", WIDE, "Drip, drop, drip! Rain is falling on the farm. Out trots Clover the lamb, to find a juicy breakfast.", part=1, trans="cut",
-      tag="Clover trots out into the rain", actors=[CL(215, 925), MI(620, 470)], cam2=(960, 620, 1780), pcam=(600, 640, 1600), pcam2=(740, 640, 1700),
+      tag="Clover trots out into the rain", actors=[CL(215, 925), MI(640, 900)], cam2=(960, 620, 1780), pcam=(530, 640, 1600), pcam2=(740, 640, 1700),
       fx=[RAINFX(), ("face", 0.02, "clover", "happy"), ("walk", "w:Out", "clover", 560, 4.6), ("fly", "w:Out", "milo", 1075, 890, 4.4), ("nod", "w:breakfast.", "clover")],
-      words=[("w:Drip,", "DRIP, DROP!", .62, .24, .7, "sun", (.62, .32), .7), ("w:breakfast.", "BREAKFAST!", .74, .4, .55, "pill", (.5, .42), .6)]),
+      words=[("w:Drip,", "DRIP, DROP!", .62, .24, .7, "sun", (.38, .32), .65), ("w:breakfast.", "BREAKFAST!", .74, .4, .55, "pill", (.5, .42), .6)]),
     S("pond_rain", (700, 690, 1500), "By the time she gets to the pond, her wool is soaking wet. She gives a great big shake, and drops fly everywhere!", part=1, trans="cut",
       tag="soaking wet: a great big shake", cam2=(660, 710, 1340), actors=[CW(-60), MS(565, 968)], pcam=(330, 720, 1200), pcam2=(340, 720, 1240),
       props=[LEAF(), prop("wd", A.wetdrops, 210, 800, .9)],
@@ -242,11 +242,14 @@ SHOTS = [
     S("pond_rain", **CC("pond_rain", RAINY, 900, 150), say="Look at her back, Milo! She's in the pond, and in the rain, and she isn't drippy at all!",
       part=1, tag="Clover: she isn't drippy at all", fx=[RAINFX(), ("face", 0.02, "clover", "wow"), ("lookat", 0.3, "clover", 6), ("nod", "w:pond,", "clover"), ("nod", "w:rain,", "clover"), ("hop", "w:all!", "clover")],
       words=[("w:back,", "HER BACK!", .76, .28, .65, "sun", (.5, .3), .7), ("w:isn't", "NOT DRIPPY!", .76, .46, .55, "pill", (.5, .4), .65)]),
-    S("pond_rain", (DX - 50, DY - 110, 720), "One big raindrop lands on Pearl. It sits there, round as a marble. And then, it rolls away.", part=1,
-      tag="a drop sits like a marble and rolls away", cam2=(DX - 60, DY - 112, 620), pcam=(DX - 10, DY - 190, 900), pcam2=(DX - 10, DY - 180, 830), hide=["milo", "clover"],
+    S("pond_rain", (DX - 50, DY - 110, 720), "One big raindrop lands on Pearl. It sits there, round as a marble.", part=1,
+      tag="a drop sits like a marble", cam2=(DX - 60, DY - 112, 620), pcam=(DX - 10, DY - 190, 900), pcam2=(DX - 10, DY - 180, 830), hide=["milo", "clover"],
       props=[DUCK(), BEADS()], fx=[RAINFX(), BOB(0.1, 7), *HIDEB(ks=(0, 2)), LAND("w:lands", 1),
-          ("to", "w:round", "#{p}be-d1", {"scale": 1.5, "transformOrigin": "50% 100%", "duration": .3, "yoyo": True, "repeat": 3}, "the round drop wobbles"), ROLL("w:rolls", 1, d=1.3), DBLINK("w:sits")],
+          ("to", "w:round", "#{p}be-d1", {"scale": 1.5, "transformOrigin": "50% 100%", "duration": .3, "yoyo": True, "repeat": 3}, "the round drop wobbles"), DBLINK("w:sits")],
       words=[("w:lands", "PLIP!", .22, .3, .8, "sun", (.5, .31), .9), ("w:marble.", "ROUND!", .22, .46, .6, "pill", (.5, .41), .7)]),
+    S("pond_rain", (DX - 120, DY - 90, 1060), "And then, it rolls away.", part=1, tag="and it rolls away", cam2=(DX - 130, DY - 90, 1000), pcam=(DX - 60, DY - 170, 1120), pcam2=(DX - 60, DY - 170, 1120),
+      hide=["milo", "clover"], props=[DUCK(), BEADS()], fx=[RAINFX(), BOB(0.1, 4), *HIDEB(ks=(0, 2)), ROLL("w:rolls", 1, d=1.0), TAILWAG("w:away.", n=3)],
+      words=[("w:rolls", "ROLLS AWAY!", .27, .3, .55, "sun", (.5, .32), .7)]),
     S("pond_rain", **MC("pond_rain", RAINY), say="Plop, there goes another one. Her feathers won't let the water in! Come closer, and peek at just one feather.",
       part=1, tag="Milo: peek at one feather", phold={"PLOP!": 2.0}, props=[LEAF()], fx=[RAINFX(), ("face", 0.02, "milo", "wow"), ("hop", "w:Plop,", "milo"), ("face", "w:Come", "milo", "happy"), ("hop", "w:closer,", "milo"), ("hop", "w:feather.", "milo")],
       words=[("w:another", "PLOP!", .76, .34, .8, "sun", (.5, .3), .8), ("w:closer,", "COME CLOSER!", .76, .52, .5, "pill", (.5, .31), .6)]),
@@ -302,9 +305,12 @@ SHOTS = [
       part=2, tag="Milo: fluff on your nose", cam2=(620, 670, 1120), pcam=(560, 690, 1150), pcam2=(560, 690, 1120), actors=[CL(400, 950), MI(760, 600)], props=[prop("ff", A.fluff, 562, 776, .5)],
       fx=[("face", 0.02, "milo", "happy"), ("face", 0.02, "clover", "wow"), ("hop", "w:Clover!", "milo"), ("hop", "w:fluff", "clover"), ("to", "w:nose.", "#{p}ff", {"scale": 1.3, "transformOrigin": "50% 50%", "duration": .25, "yoyo": True, "repeat": 3}, "the fluff wobbles"), ("flap", "w:ducks!", "milo", 2)],
       words=[("w:fluff", "FLUFF!", .8, .5, .7, "sun", (.72, .74), .7)]),
-    S("bank", (1000, 800, 1000), "And Pearl isn't finished yet. Ducks spend a couple of hours, every single day, just looking after their feathers.", part=2,
-      tag="fact: a couple of hours every day", phold={"HOURS!": 1.1}, cam2=(990, 810, 880), pcam=(960, 740, 960), pcam2=(960, 745, 900), hide=["milo", "clover"], actors=[], props=[PRE(960, 960, .9)],
-      fx=[NIB(0.3, 6, 8), TURNH("w:hours,", 18), ("to", "w:every", "#{p}pr-pn", {"rotation": 6, "svgOrigin": "84 -80", "duration": .22, "yoyo": True, "repeat": 13, "ease": "sine.inOut"}, "nibble after nibble"), DBLINK("w:day,", "pr"), WFLAP("w:feathers.", "pr")],
+    S("bank", (800, 720, 1400), "And Pearl isn't finished yet!", part=2, tag="Pearl isn't finished yet", cam2=(820, 720, 1340), pcam=(675, 740, 1430), pcam2=(675, 740, 1430), hide=["milo"],
+      actors=[CL(430, 950)], props=[PRE(950, 965, .8)], fx=[("face", 0.02, "clover", "happy"), ("lookat", 0.3, "clover", 6), NIB(0.2, 6, 8), ("nod", "w:finished", "clover")],
+      words=[("w:isn't", "STILL BUSY!", .3, .28, .6, "pill", (.5, .32), .65)]),
+    S("bank", (1000, 800, 1000), "Ducks spend a couple of hours, every single day, just looking after their feathers.", part=2,
+      tag="fact: a couple of hours every day", phold={"HOURS!": 1.1}, cam2=(990, 810, 880), pcam=(960, 765, 980), pcam2=(960, 770, 930), hide=["milo", "clover"], actors=[], props=[PRE(960, 960, .9)],
+      fx=[NIB(0.3, 4, 8), TURNH("w:hours,", 18), ("to", "w:every", "#{p}pr-pn", {"rotation": 6, "svgOrigin": "84 -80", "duration": .22, "yoyo": True, "repeat": 13, "ease": "sine.inOut"}, "nibble after nibble"), DBLINK("w:day,", "pr"), WFLAP("w:feathers.", "pr")],
       words=[("w:hours,", "HOURS!", .24, .26, .75, "sun", (.5, .31), .8), ("w:single", "EVERY DAY!", .17, .42, .55, "pill", (.5, .32), .7)]),
     S("bank", **CC("bank", BANK, 900, 150), say="Hours? I can't even sit still for one minute! So, is her raincoat ready now?",
       part=2, tag="Clover: is her raincoat ready?", fx=[("face", 0.02, "clover", "wow"), ("hop", "w:Hours?", "clover"), ("nod", "w:still", "clover"), ("face", "w:So,", "clover", "happy"), ("lookat", "w:ready", "clover", 8)],
@@ -348,9 +354,9 @@ SHOTS = [
       fx=[PULSE("w:Down", "nb", 1.03, 1), *WARM("w:warm"), ("to", "w:raincoat.", "#{p}nb-d0", {"x": -190, "y": 120, "opacity": 0, "duration": 1.0, "ease": "power1.in"}, "a drop rolls off outside"), ("to", "w:fluff", "#{p}nb-fl", {"y": -10, "duration": .5, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}, "the fluff puffs up")],
       words=[("w:warm", "WARM AIR!", .15, .6, .6, "sun", (.5, .27), .65), ("w:blanket,", "LIKE A BLANKET", .85, .4, .42, "pill", (.5, .73), .55)]),
     S("barn_rain", WIDE, "Plip! Plop! Oh, here comes the rain again. But this time, Clover runs for the barn, as quick as a wink!", part=3, trans="cut",
-      tag="rain again: Clover runs for the barn", actors=[CL(1060, 950, f=True), MI(1300, 480)], cam2=(820, 640, 1740), pcam=(860, 660, 1560), pcam2=(490, 660, 1560),
+      tag="rain again: Clover runs for the barn", phold={"PLIP, PLOP!": 2.4}, actors=[CL(1060, 950, f=True), MI(1010, 650)], cam2=(820, 640, 1740), pcam=(860, 660, 1560), pcam2=(490, 660, 1560),
       fx=[RAINFX(), ("face", 0.02, "clover", "wow"), ("walk", "w:But", "clover", -830, 4.0), ("fly", "w:But", "milo", 660, 880, 3.6), ("face", "w:barn,", "clover", "happy")],
-      words=[("w:Plip!", "PLIP, PLOP!", .66, .22, .65, "sun", (.5, .31), .7), ("w:quick", "QUICK, QUICK!", .66, .38, .55, "pill", (.5, .41), .65)]),
+      words=[("w:Plip!", "PLIP, PLOP!", .66, .22, .65, "sun", (.8, .31), .65), ("w:quick", "QUICK, QUICK!", .66, .38, .55, "pill", (.5, .41), .65)]),
     S("barn_rain", **CC("barn_rain", BARN, 900, 150), say="I don't have a duck's raincoat. But I have a cosy barn, and soft, dry wool. That's just right for a lamb!",
       part=3, tag="Clover: just right for a lamb", fx=[RAINFX(), ("face", 0.02, "clover", "happy"), ("nod", "w:barn,", "clover"), ("lookat", "w:wool.", "clover", 8), ("hop", "w:lamb!", "clover")],
       words=[("w:barn,", "COSY BARN!", .77, .42, .55, "sun", (.5, .3), .7), ("w:right", "JUST RIGHT!", .77, .58, .55, "pill", (.5, .4), .65)]),
@@ -379,6 +385,15 @@ for n, (question, options, correct) in enumerate(pick(EP["id"], BANK_Q), 1):
     last = question.rstrip("?").split()[-1] + "?"
     bn = board()[0]
     PU = lambda at: ("to", at, "#{p}%s_w" % bn, {"scale": 1.08, "transformOrigin": "50% 50%", "duration": .5, "yoyo": True, "repeat": 1, "ease": "sine.inOut"}, "the picture pulses")
+    if kind == "nose":        # Clover herself; the fluff lands on her nose only at the reveal
+        big = [CL(820, 950, .9)]; fl = lambda h: [prop("qf", A.fluff, 1104, 648, .85, h)]
+        QUIZ.append(S("bank", (960, 600, 1600), question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, pcam=(960, 600, 1900), cam2=(970, 610, 1480), pcam2=(960, 600, 1900), actors=big, props=fl(True),
+                      fx=[("face", 0.02, "clover", "happy"), ("nod", 0.8, "clover"), ("lookat", "wait:0.6", "clover", -6), ("lookat", "wait:1.4", "clover", 0), SHOW("wait:2.0", "qf"), ("face", "wait:2.0", "clover", "wow"),
+                          ("signs", f"w:{last}", options, correct, "wait:2.0")]))
+        QUIZ.append(S("bank", (990, 640, 1300), line, beat="quiz", tag=f"quiz {n}: {right.lower()}", pcam=(960, 600, 1900), cam2=(1000, 640, 1180), pcam2=(960, 600, 1900), actors=big, props=fl(False),
+                      fx=[("face", 0.02, "clover", "wow"), ("hop", 0.2, "clover"), ("to", 0.1, "#{p}qf", {"scale": 1.25, "transformOrigin": "50% 50%", "duration": .25, "yoyo": True, "repeat": 7}, "the fluff wobbles")],
+                      words=[(f"w:{line.split()[0]}", word, .78, .24, .8, "sun", (.5, .3), .8)]))
+        continue
     QUIZ.append(S(place, (960, 560, 1500), question, q=True, beat="quiz", tag=f"quiz {n}", pause=3.2, pcam=(960, 560, 1900), cam2=(960, 560, 1760), pcam2=(960, 560, 2150), props=[board()],
                   fx=bfx + [PU(1.6), PU(3.6), ("signs", f"w:{last}", options, correct, "wait:2.0")]))
     QUIZ.append(S(place, (960, 560, 1600), line, beat="quiz", tag=f"quiz {n}: {right.lower()}", pcam=(960, 560, 1900), cam2=(960, 560, 1680), pcam2=(960, 560, 1980),
@@ -412,7 +427,7 @@ SHORTS = [
                        words=[("w:tail?", "?", .22, .35, 1.2, "sun", (.2, .36), 1.5)])]},
     {"id": "zc_ep65_short3", "title": "What Keeps a Duck Warm in Cold Water?", "band": ("WHAT KEEPS A", "DUCK WARM?"), "thumb_text": "FLUFF!", "part": 3,
      "extra_first": [S("pond_dry", DCAM, "The pond is so, so cold. But this duck is cosy and warm! How does she do it?", part=3, q=True, tag="hook: cosy in the cold pond",
-                       cam2=DCAM2, pcam=(DX, DY - 130, 1000), pcam2=(DX, DY - 120, 900), hide=["milo", "clover"], actors=[], props=[DUCK(), WIND(DX - 60, 720, .7)],
+                       cam2=DCAM2, pcam=(DX, DY - 130, 1000), pcam2=(DX, DY - 120, 900), hide=["milo", "clover"], actors=[], props=[DUCK(), WIND(DX - 60, 645, .6)],
                        fx=[BOB(0.1, 6), *BLOW(0.3), WFLAP("w:cosy", n=4), DBLINK("w:warm!")],
                        words=[("w:How", "?", .25, .35, 1.2, "sun", (.22, .36), 1.5)])]},
 ]

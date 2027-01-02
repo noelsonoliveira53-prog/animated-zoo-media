@@ -23,13 +23,14 @@ import art_fruity as F, art_fs_ep01 as A
 from art_fruity import ARM, WAVE, BRUSH, GRIN, LEAP, HOLD
 import kit
 from kit import prop, S
+from intro_fruity import FRUITY_INTRO_STAGES, fruity_intro_shots, FRUITY_SUBSCRIBE_LINE
 
 Y = 840
 ROW = [("nana", "nana", 300, Y, .78), ("pip", "pip", 720, Y, .82), ("kiko", "kiko", 1140, Y, .78), ("grandma", "grandma", 1580, Y, .8)]
 STAGES = {"f_market": ROW, "f_market_eve": ROW, "f_garden": ROW,
           "f_kitchen": [("pip", "pip", 740, Y + 20, .86), ("nana", "nana", 1170, Y + 20, .84)],
           "f_bath": [("grandma", "grandma", 620, Y, .84), ("pip", "pip", 1120, Y, .84)],
-          "f_bath_eve": [("kiko", "kiko", 820, Y, .84)], "f_smile": []}
+          "f_bath_eve": [("kiko", "kiko", 820, Y, .84)], "f_smile": [], **FRUITY_INTRO_STAGES}
 GW = (960, 540, 1920); GL = (510, 643, 1250); GR = (1360, 643, 1250); DUO = (930, 655, 1170)
 ALL = ["pip", "kiko", "nana", "grandma"]; LW = dict(who="pip", also=["kiko", "nana", "grandma"])
 B = lambda at, amp=26, *who: [("bounce", at, w, amp + 4 * (k % 2)) for k, w in enumerate(who)]
@@ -67,7 +68,7 @@ DESC = ("How do you brush your teeth? Sing along with Pip the strawberry and Kik
         "Fruity Friends makes gentle, colorful videos for little learners. New videos every day! Made with care for ages 2-6. Every fact is checked against trusted sources and "
         "every script is reviewed for kid safety before publishing.\n\nWHERE THE FACTS COME FROM\nAmerican Academy of Pediatrics, HealthyChildren.org (toothbrushing tips for young "
         "children); NHS (taking care of children's teeth); Head Start (brushing your child's teeth); CDC (oral health tips for children).")
-EP = {"id": "fs_ep01", "kind": "song", "nest": True, "beat": True, "intro": False, "wm": "brand/fruity", "voice": "af_bella", "speed": .95, "gap": .3, "lead_in": .25, "tail": .8,
+EP = {"id": "fs_ep01", "kind": "song", "nest": True, "beat": True, "wm": "brand/fruity", "voice": "af_bella", "speed": .95, "gap": .3, "lead_in": .25, "tail": 0.0,
       "cast": {"pip": {"voice": "af_bella", "speed": .95, "pitch": 2, "formant": 1.08}, "kiko": {"voice": "am_puck", "speed": .95, "pitch": 4, "formant": 1.12}},
       "song": {"audio": "songs/fs_ep01.mp3", "timing": "songs/fs_ep01_timing.json"}, "title": "How Do You Brush Your Teeth? Sing With Pip and Kiko", "thumb_text": "SO SHINY!", "series": "Sing With Pip and Kiko",
       "description": DESC, "tags": ["brush your teeth song", "toothbrushing song for kids", "brushing teeth song", "two minute brushing", "healthy habits for kids", "kids songs", "sing along", "toddler songs",
@@ -137,10 +138,15 @@ BREAKS = {"BREAK6": dance("f_market_eve", "dance", "DANCE!", 3)}
 SHOTS = [
     S("f_market", (930, 560, 1560), "How do you brush your teeth? Sing with Pip and Kiko!", who="pip", q=True, tag="hook", hide=["nana", "grandma"], cam2=(930, 560, 1480), props=[prop("card", A.namecard, 930, 255, .8)],
       fx=[*BRUSH(0, "kiko", n=30), *HOLD("w:brush", "pip"), ("hop", "w:Sing", "pip")]),
+    *fruity_intro_shots(),
     *[x for s in SONG_SHOTS for x in (BREAKS.get(s, []) if isinstance(s, str) else [s])],
-    S("f_bath_eve", (930, 610, 1400), "Two minutes in the morning. Two minutes at night. Bye bye!", who="pip", tag="goodbye", cam2=(930, 615, 1320), actors=[("pip", "pip", 640, Y, .84), ("kiko", "kiko", 1220, Y, .8)],
-      props=[prop("day", A.badge(False), 775, 340, .8, True), prop("night", A.badge(True), 985, 340, .8, True)], words=[("w:Bye", "BYE-BYE!", .51, .5, .56, "pill")],
-      fx=[("show", "w:morning.", "day"), ("show", "w:night.", "night"), *WAVE("w:Bye", "pip", "l", n=6), *WAVE("w:Bye", "kiko", "r", n=6)]),
+    S("f_bath_eve", (930, 610, 1400), "Two minutes in the morning. Two minutes at night.", who="pip", tag="two times two minutes", cam2=(930, 615, 1320), actors=[("pip", "pip", 640, Y, .84), ("kiko", "kiko", 1220, Y, .8)],
+      props=[prop("day", A.badge(False), 775, 340, .8, True), prop("night", A.badge(True), 985, 340, .8, True)],
+      fx=[("show", "w:morning.", "day"), ("show", "w:night.", "night"), GRIN("w:night.", "kiko"), ("hop", "w:night.", "kiko")]),
+    S("f_market_eve", GW, FRUITY_SUBSCRIBE_LINE, who="pip", tag="goodbye", cam2=(945, 575, 1690), words=[("w:Thank", "THANK YOU!", .31, .22, .8, "sun"), ("w:See", "SEE YOU!", .63, .22, .7, "pill")],
+      fx=[("hop", "w:friends!", "pip"), *WAVE("w:Thank", "kiko", "r", n=3), *WAVE("w:like", "nana", "l", n=4), LEAP("grandma", "w:Fruity", 50, 2), ARM("w:subscribe.", "grandma", "l", 130), ARM("w:subscribe.", "grandma", "r", 130),
+          *WAVE("w:See", "pip", "l", n=5), LEAP("kiko", "w:next", 50, 2), LEAP("nana", "w:time!", 50, 2)]),
+    *fruity_intro_shots(),
 ]
 SHORTS = []
 THUMBS = {"fs_ep01": {"place": "f_bath", "cam": (1010, 530, 1000), "actors": [("pip", 1190, 870, 1.32, False, 'gsap.set("#P-grin,#P-ab,#P-foam",{opacity:1});gsap.set("#P-ar",{opacity:0});')],

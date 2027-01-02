@@ -1,0 +1,48 @@
+{
+ "length": 374.6,
+ "shots": 65,
+ "visual_changes": 508,
+ "mean_gap": 0.74,
+ "longest_gap": 5.18,
+ "longest_gap_at": 353.6,
+ "over_6s": [],
+ "places": [
+  "meadow",
+  "zoo",
+  "intro_gate",
+  "intro_logo",
+  "snowmeadow",
+  "zoo_eve",
+  "rainmeadow",
+  "puddlefield",
+  "barn_day"
+ ],
+ "picture_boards": [
+  "paper",
+  "paper_blue",
+  "paper_pink"
+ ],
+ "questions": 35,
+ "longest_without_question": 36.1,
+ "first_words_at": 0.42,
+ "shot_mean": 5.76,
+ "main_intro": {
+  "at": [
+   20.0,
+   358.8
+  ],
+  "seconds": 30.5
+ },
+ "fails": [],
+ "words_placed": "671/671",
+ "sync": {
+  "pauses_checked": 64,
+  "onset_err_mean_ms": 22.3,
+  "onset_err_max_ms": 60.0,
+  "suspect_words": [],
+  "cuts": 64,
+  "cuts_on_the_half_beat": 64,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

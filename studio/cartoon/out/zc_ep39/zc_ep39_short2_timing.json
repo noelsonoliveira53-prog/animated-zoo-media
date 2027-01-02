@@ -1,0 +1,1693 @@
+{
+ "id": "zc_ep39_short2",
+ "total": 88.95204166666669,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.0,
+  "shots": 14,
+  "visual_changes": 92,
+  "mean_gap": 0.97,
+  "longest_gap": 4.32,
+  "longest_gap_at": 38.3,
+  "over_6s": [],
+  "places": [
+   "farm",
+   "zoo_eve",
+   "zoo"
+  ],
+  "picture_boards": [],
+  "questions": 9,
+  "longest_without_question": 24.1,
+  "first_words_at": 0.42,
+  "shot_mean": 6.35,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "164/164",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 28.1,
+   "onset_err_max_ms": 130.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the farm hook: follow?"
+  ],
+  [
+   1.47,
+   "action",
+   "mama nods"
+  ],
+  [
+   1.47,
+   "word",
+   "?"
+  ],
+  [
+   2.97,
+   "action",
+   "mama walks"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the farm reason 2: they follow"
+  ],
+  [
+   6.4,
+   "word",
+   "FOLLOW!"
+  ],
+  [
+   8.54,
+   "action",
+   "mama walks"
+  ],
+  [
+   9.21,
+   "action",
+   "bramble walks"
+  ],
+  [
+   9.21,
+   "action",
+   "clover walks"
+  ],
+  [
+   9.21,
+   "action",
+   "daisy walks"
+  ],
+  [
+   9.21,
+   "action",
+   "woolly walks"
+  ],
+  [
+   10.62,
+   "new shot",
+   "the farm question 2a: follow or stay"
+  ],
+  [
+   10.93,
+   "action",
+   "mama nods"
+  ],
+  [
+   11.62,
+   "action",
+   "woolly flicks an ear"
+  ],
+  [
+   14.36,
+   "sign",
+   "FOLLOW"
+  ],
+  [
+   14.71,
+   "sign",
+   "STAY"
+  ],
+  [
+   16.27,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.95,
+   "thinking dot",
+   "2"
+  ],
+  [
+   17.62,
+   "thinking dot",
+   "3"
+  ],
+  [
+   18.11,
+   "answer",
+   "FOLLOW"
+  ],
+  [
+   19.38,
+   "new shot",
+   "the farm the flock follows Mama"
+  ],
+  [
+   21.02,
+   "action",
+   "mama walks"
+  ],
+  [
+   21.78,
+   "action",
+   "woolly walks"
+  ],
+  [
+   22.99,
+   "action",
+   "daisy walks"
+  ],
+  [
+   24.66,
+   "action",
+   "bramble walks"
+  ],
+  [
+   26.0,
+   "action",
+   "clover walks"
+  ],
+  [
+   27.05,
+   "word",
+   "TROT, TROT!"
+  ],
+  [
+   27.81,
+   "new shot",
+   "the farm Mama leads the way"
+  ],
+  [
+   29.17,
+   "action",
+   "mama nods"
+  ],
+  [
+   29.65,
+   "action",
+   "an arrow shows the way"
+  ],
+  [
+   31.95,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   31.95,
+   "word",
+   "LEADER!"
+  ],
+  [
+   33.31,
+   "action",
+   "mama bounces"
+  ],
+  [
+   34.69,
+   "new place",
+   "the zoo at sunset follow Milo: flap"
+  ],
+  [
+   35.28,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.34,
+   "action",
+   "Milo flaps"
+  ],
+  [
+   38.34,
+   "word",
+   "FLAP!"
+  ],
+  [
+   42.66,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.06,
+   "new place",
+   "the zoo gate follow Milo: hop"
+  ],
+  [
+   44.6,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.6,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.6,
+   "word",
+   "HOP!"
+  ],
+  [
+   45.83,
+   "action",
+   "milo hops"
+  ],
+  [
+   48.25,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.69,
+   "new place",
+   "the zoo at sunset follow Milo: turn"
+  ],
+  [
+   49.87,
+   "action",
+   "milo hops"
+  ],
+  [
+   50.16,
+   "action",
+   "Milo turns around"
+  ],
+  [
+   50.16,
+   "word",
+   "TURN!"
+  ],
+  [
+   54.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   55.94,
+   "new place",
+   "the farm Clover follows Bramble"
+  ],
+  [
+   55.99,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   58.46,
+   "action",
+   "bramble walks"
+  ],
+  [
+   60.01,
+   "action",
+   "clover walks"
+  ],
+  [
+   60.01,
+   "word",
+   "STEP!"
+  ],
+  [
+   61.88,
+   "new shot",
+   "the farm question 2b: who leads"
+  ],
+  [
+   62.17,
+   "action",
+   "mama nods"
+  ],
+  [
+   62.88,
+   "action",
+   "clover bounces"
+  ],
+  [
+   64.52,
+   "sign",
+   "MAMA"
+  ],
+  [
+   64.87,
+   "sign",
+   "CLOVER"
+  ],
+  [
+   66.48,
+   "thinking dot",
+   "1"
+  ],
+  [
+   67.15,
+   "thinking dot",
+   "2"
+  ],
+  [
+   67.83,
+   "thinking dot",
+   "3"
+  ],
+  [
+   68.31,
+   "answer",
+   "MAMA"
+  ],
+  [
+   69.69,
+   "new shot",
+   "the farm Mama is in front"
+  ],
+  [
+   69.73,
+   "action",
+   "mama nods"
+  ],
+  [
+   69.73,
+   "word",
+   "MAMA!"
+  ],
+  [
+   70.99,
+   "action",
+   "mama bounces"
+  ],
+  [
+   72.45,
+   "action",
+   "woolly nods"
+  ],
+  [
+   73.75,
+   "new shot",
+   "the farm say it: follow the leader"
+  ],
+  [
+   73.81,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.03,
+   "action",
+   "bramble nods"
+  ],
+  [
+   75.03,
+   "action",
+   "clover nods"
+  ],
+  [
+   75.03,
+   "action",
+   "daisy nods"
+  ],
+  [
+   75.03,
+   "action",
+   "mama nods"
+  ],
+  [
+   75.03,
+   "action",
+   "woolly nods"
+  ],
+  [
+   76.88,
+   "new shot",
+   "the farm question 2c"
+  ],
+  [
+   77.17,
+   "action",
+   "woolly nods"
+  ],
+  [
+   77.88,
+   "action",
+   "daisy flicks an ear"
+  ],
+  [
+   80.82,
+   "sign",
+   "FOLLOW"
+  ],
+  [
+   81.17,
+   "sign",
+   "SLEEP"
+  ],
+  [
+   82.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.46,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.62,
+   "answer",
+   "FOLLOW"
+  ],
+  [
+   85.94,
+   "new shot",
+   "the farm super 2"
+  ],
+  [
+   86.23,
+   "action",
+   "bramble walks"
+  ],
+  [
+   86.23,
+   "action",
+   "clover walks"
+  ],
+  [
+   86.23,
+   "action",
+   "daisy walks"
+  ],
+  [
+   86.23,
+   "action",
+   "mama walks"
+  ],
+  [
+   86.23,
+   "action",
+   "woolly walks"
+  ],
+  [
+   87.02,
+   "action",
+   "clover bounces"
+  ],
+  [
+   87.02,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "farm",
+   "say": "Do sheep follow the leader? Watch Mama walk!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.1020416666666666,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.19
+    ],
+    [
+     "sheep",
+     0.19,
+     0.5
+    ],
+    [
+     "follow",
+     0.5,
+     0.92
+    ],
+    [
+     "the",
+     0.92,
+     1.05
+    ],
+    [
+     "leader?",
+     1.05,
+     1.53
+    ],
+    [
+     "Watch",
+     1.85,
+     2.23
+    ],
+    [
+     "Mama",
+     2.23,
+     2.55
+    ],
+    [
+     "walk!",
+     2.55,
+     3.1
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: follow?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Here is the second reason. Sheep follow each other. When one sheep walks, the others follow!",
+   "t0": 3.75,
+   "t1": 10.625,
+   "v0": 4.0620416666666666,
+   "dur": 6.113125,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.39
+    ],
+    [
+     "is",
+     0.39,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.63
+    ],
+    [
+     "second",
+     0.63,
+     1.08
+    ],
+    [
+     "reason.",
+     1.08,
+     1.67
+    ],
+    [
+     "Sheep",
+     2.02,
+     2.34
+    ],
+    [
+     "follow",
+     2.34,
+     2.79
+    ],
+    [
+     "each",
+     2.79,
+     2.98
+    ],
+    [
+     "other.",
+     2.98,
+     3.33
+    ],
+    [
+     "When",
+     3.74,
+     3.88
+    ],
+    [
+     "one",
+     3.88,
+     4.12
+    ],
+    [
+     "sheep",
+     4.12,
+     4.48
+    ],
+    [
+     "walks,",
+     4.48,
+     4.99
+    ],
+    [
+     "the",
+     4.99,
+     5.15
+    ],
+    [
+     "others",
+     5.15,
+     5.54
+    ],
+    [
+     "follow!",
+     5.54,
+     6.11
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "reason 2: they follow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Hmm. Mama walks to the barn. What will the flock do? Follow her, or stay?",
+   "t0": 10.625,
+   "t1": 19.375,
+   "v0": 10.715166666666665,
+   "dur": 5.070041666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.48
+    ],
+    [
+     "Mama",
+     0.48,
+     0.78
+    ],
+    [
+     "walks",
+     0.78,
+     1.15
+    ],
+    [
+     "to",
+     1.15,
+     1.24
+    ],
+    [
+     "the",
+     1.24,
+     1.32
+    ],
+    [
+     "barn.",
+     1.32,
+     1.82
+    ],
+    [
+     "What",
+     2.2,
+     2.32
+    ],
+    [
+     "will",
+     2.32,
+     2.41
+    ],
+    [
+     "the",
+     2.41,
+     2.48
+    ],
+    [
+     "flock",
+     2.48,
+     3.02
+    ],
+    [
+     "do?",
+     3.02,
+     3.35
+    ],
+    [
+     "Follow",
+     3.64,
+     4.11
+    ],
+    [
+     "her,",
+     4.11,
+     4.41
+    ],
+    [
+     "or",
+     4.41,
+     4.54
+    ],
+    [
+     "stay?",
+     4.54,
+     5.07
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a: follow or stay",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Follow her! Mama walks, and Woolly follows, and Daisy follows, and Bramble follows, and Clover follows too!",
+   "t0": 19.375,
+   "t1": 27.8125,
+   "v0": 19.52520833333333,
+   "dur": 7.92725,
+   "words": [
+    [
+     "Follow",
+     0.01,
+     0.45
+    ],
+    [
+     "her!",
+     0.45,
+     0.77
+    ],
+    [
+     "Mama",
+     1.18,
+     1.49
+    ],
+    [
+     "walks,",
+     1.49,
+     2.04
+    ],
+    [
+     "and",
+     2.04,
+     2.25
+    ],
+    [
+     "Woolly",
+     2.25,
+     2.51
+    ],
+    [
+     "follows,",
+     2.51,
+     3.26
+    ],
+    [
+     "and",
+     3.26,
+     3.46
+    ],
+    [
+     "Daisy",
+     3.46,
+     3.93
+    ],
+    [
+     "follows,",
+     3.93,
+     4.67
+    ],
+    [
+     "and",
+     4.96,
+     5.13
+    ],
+    [
+     "Bramble",
+     5.13,
+     5.53
+    ],
+    [
+     "follows,",
+     5.53,
+     6.29
+    ],
+    [
+     "and",
+     6.29,
+     6.47
+    ],
+    [
+     "Clover",
+     6.47,
+     6.93
+    ],
+    [
+     "follows",
+     6.93,
+     7.52
+    ],
+    [
+     "too!",
+     7.52,
+     7.927
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the flock follows Mama",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Often one sheep leads the way. Here, Mama is the leader, and the flock follows the leader!",
+   "t0": 27.8125,
+   "t1": 34.6875,
+   "v0": 27.992458333333335,
+   "dur": 6.434333333333333,
+   "words": [
+    [
+     "Often",
+     0.05,
+     0.48
+    ],
+    [
+     "one",
+     0.48,
+     0.79
+    ],
+    [
+     "sheep",
+     0.79,
+     1.18
+    ],
+    [
+     "leads",
+     1.18,
+     1.57
+    ],
+    [
+     "the",
+     1.57,
+     1.66
+    ],
+    [
+     "way.",
+     1.66,
+     2.06
+    ],
+    [
+     "Here,",
+     2.59,
+     3.03
+    ],
+    [
+     "Mama",
+     3.26,
+     3.64
+    ],
+    [
+     "is",
+     3.64,
+     3.82
+    ],
+    [
+     "the",
+     3.82,
+     3.96
+    ],
+    [
+     "leader,",
+     3.96,
+     4.56
+    ],
+    [
+     "and",
+     4.56,
+     4.74
+    ],
+    [
+     "the",
+     4.74,
+     4.8
+    ],
+    [
+     "flock",
+     4.8,
+     5.32
+    ],
+    [
+     "follows",
+     5.32,
+     5.87
+    ],
+    [
+     "the",
+     5.87,
+     5.96
+    ],
+    [
+     "leader!",
+     5.96,
+     6.43
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama leads the way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Let's play follow the leader! Milo is the leader. Flap your wings, like me. Flap, flap!",
+   "t0": 34.6875,
+   "t1": 44.0625,
+   "v0": 34.966791666666666,
+   "dur": 6.373958333333333,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.31
+    ],
+    [
+     "play",
+     0.31,
+     0.54
+    ],
+    [
+     "follow",
+     0.54,
+     0.95
+    ],
+    [
+     "the",
+     0.95,
+     1.06
+    ],
+    [
+     "leader!",
+     1.06,
+     1.54
+    ],
+    [
+     "Milo",
+     1.88,
+     2.38
+    ],
+    [
+     "is",
+     2.38,
+     2.55
+    ],
+    [
+     "the",
+     2.55,
+     2.63
+    ],
+    [
+     "leader.",
+     2.63,
+     3.13
+    ],
+    [
+     "Flap",
+     3.37,
+     3.73
+    ],
+    [
+     "your",
+     3.73,
+     3.85
+    ],
+    [
+     "wings,",
+     3.85,
+     4.33
+    ],
+    [
+     "like",
+     4.33,
+     4.56
+    ],
+    [
+     "me.",
+     4.56,
+     4.89
+    ],
+    [
+     "Flap,",
+     5.26,
+     5.75
+    ],
+    [
+     "flap!",
+     5.75,
+     6.37
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "follow Milo: flap",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Now hop, like me. Hop, hop, hop!",
+   "t0": 44.0625,
+   "t1": 49.6875,
+   "v0": 44.28075,
+   "dur": 2.648125,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.32
+    ],
+    [
+     "hop,",
+     0.32,
+     0.67
+    ],
+    [
+     "like",
+     0.67,
+     0.86
+    ],
+    [
+     "me.",
+     0.86,
+     1.25
+    ],
+    [
+     "Hop,",
+     1.55,
+     1.86
+    ],
+    [
+     "hop,",
+     1.86,
+     2.19
+    ],
+    [
+     "hop!",
+     2.19,
+     2.648
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "follow Milo: hop",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Now turn around, like me. Turn, turn, turn!",
+   "t0": 49.6875,
+   "t1": 55.9375,
+   "v0": 49.868874999999996,
+   "dur": 3.1977083333333334,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.29
+    ],
+    [
+     "turn",
+     0.29,
+     0.57
+    ],
+    [
+     "around,",
+     0.57,
+     0.95
+    ],
+    [
+     "like",
+     0.95,
+     1.15
+    ],
+    [
+     "me.",
+     1.15,
+     1.47
+    ],
+    [
+     "Turn,",
+     1.8,
+     2.25
+    ],
+    [
+     "turn,",
+     2.25,
+     2.65
+    ],
+    [
+     "turn!",
+     2.65,
+     3.198
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "follow Milo: turn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Clover plays follow the leader too. She follows Bramble. Step, step, step!",
+   "t0": 55.9375,
+   "t1": 61.875,
+   "v0": 56.006583333333325,
+   "dur": 5.426041666666666,
+   "words": [
+    [
+     "Clover",
+     0.01,
+     0.48
+    ],
+    [
+     "plays",
+     0.48,
+     0.88
+    ],
+    [
+     "follow",
+     0.88,
+     1.17
+    ],
+    [
+     "the",
+     1.17,
+     1.26
+    ],
+    [
+     "leader",
+     1.26,
+     1.6
+    ],
+    [
+     "too.",
+     1.6,
+     2.05
+    ],
+    [
+     "She",
+     2.27,
+     2.45
+    ],
+    [
+     "follows",
+     2.45,
+     2.95
+    ],
+    [
+     "Bramble.",
+     2.95,
+     3.58
+    ],
+    [
+     "Step,",
+     4.0,
+     4.54
+    ],
+    [
+     "step,",
+     4.54,
+     4.9
+    ],
+    [
+     "step!",
+     4.9,
+     5.426
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Clover follows Bramble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Hmm. Who is in front, leading the line? Mama, or Clover?",
+   "t0": 61.875,
+   "t1": 69.6875,
+   "v0": 61.97262499999999,
+   "dur": 4.020166666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.02,
+     0.34
+    ],
+    [
+     "Who",
+     0.34,
+     0.53
+    ],
+    [
+     "is",
+     0.53,
+     0.67
+    ],
+    [
+     "in",
+     0.67,
+     0.8
+    ],
+    [
+     "front,",
+     0.8,
+     1.24
+    ],
+    [
+     "leading",
+     1.24,
+     1.49
+    ],
+    [
+     "the",
+     1.49,
+     1.57
+    ],
+    [
+     "line?",
+     1.57,
+     2.02
+    ],
+    [
+     "Mama,",
+     2.55,
+     3.14
+    ],
+    [
+     "or",
+     3.14,
+     3.31
+    ],
+    [
+     "Clover?",
+     3.31,
+     4.02
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b: who leads",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Mama! She is in front, and the flock follows her.",
+   "t0": 69.6875,
+   "t1": 73.75,
+   "v0": 69.73279166666666,
+   "dur": 3.531125,
+   "words": [
+    [
+     "Mama!",
+     0.0,
+     0.59
+    ],
+    [
+     "She",
+     0.8,
+     1.0
+    ],
+    [
+     "is",
+     1.0,
+     1.12
+    ],
+    [
+     "in",
+     1.12,
+     1.26
+    ],
+    [
+     "front,",
+     1.26,
+     1.87
+    ],
+    [
+     "and",
+     2.08,
+     2.22
+    ],
+    [
+     "the",
+     2.22,
+     2.28
+    ],
+    [
+     "flock",
+     2.28,
+     2.72
+    ],
+    [
+     "follows",
+     2.72,
+     3.27
+    ],
+    [
+     "her.",
+     3.27,
+     3.53
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama is in front",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Say it with me. Sheep follow the leader!",
+   "t0": 73.75,
+   "t1": 76.875,
+   "v0": 73.80391666666667,
+   "dur": 2.638875,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.34
+    ],
+    [
+     "it",
+     0.34,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.93
+    ],
+    [
+     "Sheep",
+     1.23,
+     1.52
+    ],
+    [
+     "follow",
+     1.52,
+     1.95
+    ],
+    [
+     "the",
+     1.95,
+     2.05
+    ],
+    [
+     "leader!",
+     2.05,
+     2.639
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: follow the leader",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Quick check! When one sheep walks away, what do the others do? Follow, or sleep?",
+   "t0": 76.875,
+   "t1": 85.9375,
+   "v0": 76.98279166666667,
+   "dur": 5.321958333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.27
+    ],
+    [
+     "check!",
+     0.27,
+     0.71
+    ],
+    [
+     "When",
+     0.71,
+     0.98
+    ],
+    [
+     "one",
+     0.98,
+     1.18
+    ],
+    [
+     "sheep",
+     1.18,
+     1.54
+    ],
+    [
+     "walks",
+     1.54,
+     1.87
+    ],
+    [
+     "away,",
+     1.87,
+     2.27
+    ],
+    [
+     "what",
+     2.27,
+     2.46
+    ],
+    [
+     "do",
+     2.46,
+     2.58
+    ],
+    [
+     "the",
+     2.58,
+     2.72
+    ],
+    [
+     "others",
+     2.72,
+     3.09
+    ],
+    [
+     "do?",
+     3.09,
+     3.42
+    ],
+    [
+     "Follow,",
+     3.84,
+     4.57
+    ],
+    [
+     "or",
+     4.57,
+     4.73
+    ],
+    [
+     "sleep?",
+     4.73,
+     5.32
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "They follow! Super, friends!",
+   "t0": 85.9375,
+   "t1": 88.55204166666668,
+   "v0": 86.04475000000001,
+   "dur": 2.0872916666666668,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.19
+    ],
+    [
+     "follow!",
+     0.19,
+     0.8
+    ],
+    [
+     "Super,",
+     0.98,
+     1.44
+    ],
+    [
+     "friends!",
+     1.44,
+     2.087
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

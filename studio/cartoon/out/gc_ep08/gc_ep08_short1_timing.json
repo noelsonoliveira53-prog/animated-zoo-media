@@ -1,0 +1,1664 @@
+{
+ "id": "gc_ep08_short1",
+ "total": 87.49937500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.5,
+  "shots": 16,
+  "visual_changes": 64,
+  "mean_gap": 1.37,
+  "longest_gap": 5.04,
+  "longest_gap_at": 18.7,
+  "over_6s": [],
+  "places": [
+   "gmusic",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 21.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.47,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "180/180",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 41.3,
+   "onset_err_max_ms": 120.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's music corner hook: what makes a sound"
+  ],
+  [
+   0.3,
+   "action",
+   "the bell swings back and forth"
+  ],
+  [
+   0.92,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "Gizmo's music corner the bell"
+  ],
+  [
+   5.15,
+   "action",
+   "the bell swings back and forth"
+  ],
+  [
+   5.89,
+   "word",
+   "DING!"
+  ],
+  [
+   7.81,
+   "new place",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   8.11,
+   "action",
+   "a part lights up"
+  ],
+  [
+   10.42,
+   "sign",
+   "WIGGLES"
+  ],
+  [
+   10.77,
+   "sign",
+   "STAYS STILL"
+  ],
+  [
+   13.32,
+   "thinking dot",
+   "1"
+  ],
+  [
+   13.99,
+   "thinking dot",
+   "2"
+  ],
+  [
+   14.66,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.15,
+   "answer",
+   "WIGGLES"
+  ],
+  [
+   16.25,
+   "new shot",
+   "the picture board (blueprint) vibration"
+  ],
+  [
+   18.71,
+   "action",
+   "the bell swings back and forth"
+  ],
+  [
+   18.71,
+   "word",
+   "VIBRATION!"
+  ],
+  [
+   23.75,
+   "new place",
+   "Gizmo's music corner tap the drum"
+  ],
+  [
+   23.96,
+   "action",
+   "the stick taps the drum and its top wiggles"
+  ],
+  [
+   26.32,
+   "word",
+   "BOOM!"
+  ],
+  [
+   27.81,
+   "new place",
+   "the picture board (blueprint) question 1b"
+  ],
+  [
+   30.83,
+   "sign",
+   "YES"
+  ],
+  [
+   31.18,
+   "sign",
+   "NO"
+  ],
+  [
+   32.53,
+   "thinking dot",
+   "1"
+  ],
+  [
+   33.21,
+   "thinking dot",
+   "2"
+  ],
+  [
+   33.88,
+   "thinking dot",
+   "3"
+  ],
+  [
+   34.37,
+   "answer",
+   "NO"
+  ],
+  [
+   35.62,
+   "new shot",
+   "the picture board (blueprint) no sound"
+  ],
+  [
+   36.55,
+   "action",
+   "a part lights up"
+  ],
+  [
+   39.53,
+   "word",
+   "SHHH!"
+  ],
+  [
+   40.94,
+   "new place",
+   "Gizmo's music corner ding again"
+  ],
+  [
+   42.43,
+   "action",
+   "the bell swings back and forth"
+  ],
+  [
+   43.13,
+   "word",
+   "DING!"
+  ],
+  [
+   44.69,
+   "new shot",
+   "Gizmo's music corner tap scrape blow"
+  ],
+  [
+   45.04,
+   "action",
+   "Gizmo taps the bench"
+  ],
+  [
+   45.04,
+   "action",
+   "the stick taps the drum and its top wiggles"
+  ],
+  [
+   48.54,
+   "action",
+   "the bell swings back and forth"
+  ],
+  [
+   48.54,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   49.38,
+   "new place",
+   "Gizmo's lab throat"
+  ],
+  [
+   49.5,
+   "action",
+   "Gizmo shows where to put a hand"
+  ],
+  [
+   53.56,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   53.56,
+   "word",
+   "BUZZ!"
+  ],
+  [
+   55.94,
+   "new place",
+   "the picture board (blueprint) vocal cords"
+  ],
+  [
+   57.03,
+   "word",
+   "VOCAL CORDS!"
+  ],
+  [
+   57.94,
+   "action",
+   "a little buzz at the throat"
+  ],
+  [
+   60.62,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   63.03,
+   "sign",
+   "VOCAL CORDS"
+  ],
+  [
+   63.38,
+   "sign",
+   "TOES"
+  ],
+  [
+   65.64,
+   "thinking dot",
+   "1"
+  ],
+  [
+   66.31,
+   "thinking dot",
+   "2"
+  ],
+  [
+   66.98,
+   "thinking dot",
+   "3"
+  ],
+  [
+   67.47,
+   "answer",
+   "VOCAL CORDS"
+  ],
+  [
+   68.75,
+   "new shot",
+   "the picture board (blueprint) voice"
+  ],
+  [
+   70.24,
+   "action",
+   "a little buzz at the throat"
+  ],
+  [
+   71.06,
+   "word",
+   "TALK!"
+  ],
+  [
+   71.88,
+   "new place",
+   "Gizmo's lab drum along"
+  ],
+  [
+   72.18,
+   "action",
+   "Gizmo drums in the air"
+  ],
+  [
+   73.78,
+   "word",
+   "BOOM!"
+  ],
+  [
+   77.81,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   79.42,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   80.52,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   81.88,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   82.59,
+   "action",
+   "the bell swings back and forth"
+  ],
+  [
+   84.76,
+   "word",
+   "HOW?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "gmusic",
+   "say": "What makes a sound? Watch this bell!",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.535625,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.2
+    ],
+    [
+     "makes",
+     0.2,
+     0.46
+    ],
+    [
+     "a",
+     0.46,
+     0.5
+    ],
+    [
+     "sound?",
+     0.5,
+     1.19
+    ],
+    [
+     "Watch",
+     1.46,
+     1.84
+    ],
+    [
+     "this",
+     1.84,
+     2.04
+    ],
+    [
+     "bell!",
+     2.04,
+     2.536
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: what makes a sound",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Look at this bell. When we tap it, it swings back and forth.",
+   "t0": 3.4375,
+   "t1": 7.8125,
+   "v0": 3.495625,
+   "dur": 4.063625,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.26
+    ],
+    [
+     "at",
+     0.26,
+     0.34
+    ],
+    [
+     "this",
+     0.34,
+     0.54
+    ],
+    [
+     "bell.",
+     0.54,
+     1.01
+    ],
+    [
+     "When",
+     1.32,
+     1.54
+    ],
+    [
+     "we",
+     1.54,
+     1.65
+    ],
+    [
+     "tap",
+     1.65,
+     2.08
+    ],
+    [
+     "it,",
+     2.08,
+     2.22
+    ],
+    [
+     "it",
+     2.22,
+     2.39
+    ],
+    [
+     "swings",
+     2.39,
+     2.94
+    ],
+    [
+     "back",
+     2.94,
+     3.3
+    ],
+    [
+     "and",
+     3.3,
+     3.42
+    ],
+    [
+     "forth.",
+     3.42,
+     4.06
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the bell",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What makes a sound? Something that wiggles, or something that stays still?",
+   "t0": 7.8125,
+   "t1": 16.25,
+   "v0": 8.09925,
+   "dur": 4.731958333333333,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.19
+    ],
+    [
+     "makes",
+     0.19,
+     0.45
+    ],
+    [
+     "a",
+     0.45,
+     0.5
+    ],
+    [
+     "sound?",
+     0.5,
+     1.22
+    ],
+    [
+     "Something",
+     1.67,
+     2.15
+    ],
+    [
+     "that",
+     2.15,
+     2.32
+    ],
+    [
+     "wiggles,",
+     2.32,
+     2.95
+    ],
+    [
+     "or",
+     2.95,
+     3.17
+    ],
+    [
+     "something",
+     3.17,
+     3.67
+    ],
+    [
+     "that",
+     3.67,
+     3.84
+    ],
+    [
+     "stays",
+     3.84,
+     4.2
+    ],
+    [
+     "still?",
+     4.2,
+     4.73
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Wiggles! Every sound is made by a vibration. A vibration is a wiggle, back and forth.",
+   "t0": 16.25,
+   "t1": 23.75,
+   "v0": 16.571208333333335,
+   "dur": 6.851875,
+   "words": [
+    [
+     "Wiggles!",
+     0.0,
+     0.78
+    ],
+    [
+     "Every",
+     0.78,
+     1.05
+    ],
+    [
+     "sound",
+     1.05,
+     1.51
+    ],
+    [
+     "is",
+     1.51,
+     1.63
+    ],
+    [
+     "made",
+     1.63,
+     1.91
+    ],
+    [
+     "by",
+     1.91,
+     2.11
+    ],
+    [
+     "a",
+     2.11,
+     2.14
+    ],
+    [
+     "vibration.",
+     2.14,
+     3.11
+    ],
+    [
+     "A",
+     3.65,
+     3.71
+    ],
+    [
+     "vibration",
+     3.71,
+     4.65
+    ],
+    [
+     "is",
+     4.65,
+     4.81
+    ],
+    [
+     "a",
+     4.81,
+     4.85
+    ],
+    [
+     "wiggle,",
+     4.85,
+     5.49
+    ],
+    [
+     "back",
+     5.72,
+     6.08
+    ],
+    [
+     "and",
+     6.08,
+     6.19
+    ],
+    [
+     "forth.",
+     6.19,
+     6.85
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "vibration",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Tap the drum, and its top wiggles. Boom, boom!",
+   "t0": 23.75,
+   "t1": 27.8125,
+   "v0": 23.963083333333337,
+   "dur": 3.4349166666666666,
+   "words": [
+    [
+     "Tap",
+     0.0,
+     0.28
+    ],
+    [
+     "the",
+     0.28,
+     0.39
+    ],
+    [
+     "drum,",
+     0.39,
+     0.86
+    ],
+    [
+     "and",
+     0.86,
+     0.95
+    ],
+    [
+     "its",
+     0.95,
+     1.11
+    ],
+    [
+     "top",
+     1.11,
+     1.47
+    ],
+    [
+     "wiggles.",
+     1.47,
+     2.03
+    ],
+    [
+     "Boom,",
+     2.36,
+     2.85
+    ],
+    [
+     "boom!",
+     2.85,
+     3.43
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "tap the drum",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "If the drum stays still, does it make a sound? Yes, or no?",
+   "t0": 27.8125,
+   "t1": 35.625,
+   "v0": 27.938000000000006,
+   "dur": 4.107458333333334,
+   "words": [
+    [
+     "If",
+     0.0,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.24
+    ],
+    [
+     "drum",
+     0.24,
+     0.61
+    ],
+    [
+     "stays",
+     0.61,
+     0.94
+    ],
+    [
+     "still,",
+     0.94,
+     1.27
+    ],
+    [
+     "does",
+     1.27,
+     1.44
+    ],
+    [
+     "it",
+     1.44,
+     1.5
+    ],
+    [
+     "make",
+     1.5,
+     1.69
+    ],
+    [
+     "a",
+     1.69,
+     1.73
+    ],
+    [
+     "sound?",
+     1.73,
+     2.43
+    ],
+    [
+     "Yes,",
+     2.89,
+     3.34
+    ],
+    [
+     "or",
+     3.34,
+     3.59
+    ],
+    [
+     "no?",
+     3.59,
+     4.107
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "No! If nothing moves, there is no vibration, and no sound at all.",
+   "t0": 35.625,
+   "t1": 40.9375,
+   "v0": 35.785458333333345,
+   "dur": 4.761166666666667,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.48
+    ],
+    [
+     "If",
+     0.62,
+     0.76
+    ],
+    [
+     "nothing",
+     0.76,
+     1.19
+    ],
+    [
+     "moves,",
+     1.19,
+     1.72
+    ],
+    [
+     "there",
+     1.91,
+     2.1
+    ],
+    [
+     "is",
+     2.1,
+     2.23
+    ],
+    [
+     "no",
+     2.23,
+     2.42
+    ],
+    [
+     "vibration,",
+     2.42,
+     3.39
+    ],
+    [
+     "and",
+     3.39,
+     3.56
+    ],
+    [
+     "no",
+     3.56,
+     3.74
+    ],
+    [
+     "sound",
+     3.74,
+     4.22
+    ],
+    [
+     "at",
+     4.22,
+     4.33
+    ],
+    [
+     "all.",
+     4.33,
+     4.76
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "no sound",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Tap the bell again. It wiggles, and, ding! A sound!",
+   "t0": 40.9375,
+   "t1": 44.6875,
+   "v0": 41.08662500000001,
+   "dur": 3.409666666666667,
+   "words": [
+    [
+     "Tap",
+     0.0,
+     0.24
+    ],
+    [
+     "the",
+     0.24,
+     0.35
+    ],
+    [
+     "bell",
+     0.35,
+     0.61
+    ],
+    [
+     "again.",
+     0.61,
+     1.03
+    ],
+    [
+     "It",
+     1.25,
+     1.34
+    ],
+    [
+     "wiggles,",
+     1.34,
+     1.85
+    ],
+    [
+     "and,",
+     1.85,
+     2.04
+    ],
+    [
+     "ding!",
+     2.04,
+     2.61
+    ],
+    [
+     "A",
+     2.61,
+     2.67
+    ],
+    [
+     "sound!",
+     2.67,
+     3.41
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "ding again",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmusic",
+   "say": "Tapping, scraping, or blowing into things makes them wiggle.",
+   "t0": 44.6875,
+   "t1": 49.375,
+   "v0": 45.03629166666668,
+   "dur": 3.927583333333333,
+   "words": [
+    [
+     "Tapping,",
+     0.0,
+     0.6
+    ],
+    [
+     "scraping,",
+     0.6,
+     1.37
+    ],
+    [
+     "or",
+     1.63,
+     1.85
+    ],
+    [
+     "blowing",
+     1.85,
+     2.29
+    ],
+    [
+     "into",
+     2.29,
+     2.48
+    ],
+    [
+     "things",
+     2.48,
+     2.99
+    ],
+    [
+     "makes",
+     2.99,
+     3.27
+    ],
+    [
+     "them",
+     3.27,
+     3.5
+    ],
+    [
+     "wiggle.",
+     3.5,
+     3.928
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "tap scrape blow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Put your hand on your throat, and say, Hello! Can you feel a little buzz?",
+   "t0": 49.375,
+   "t1": 55.9375,
+   "v0": 49.50387500000001,
+   "dur": 4.686416666666666,
+   "words": [
+    [
+     "Put",
+     0.0,
+     0.2
+    ],
+    [
+     "your",
+     0.2,
+     0.32
+    ],
+    [
+     "hand",
+     0.32,
+     0.73
+    ],
+    [
+     "on",
+     0.73,
+     0.86
+    ],
+    [
+     "your",
+     0.86,
+     1.0
+    ],
+    [
+     "throat,",
+     1.0,
+     1.56
+    ],
+    [
+     "and",
+     1.56,
+     1.7
+    ],
+    [
+     "say,",
+     1.7,
+     2.0
+    ],
+    [
+     "Hello!",
+     2.0,
+     2.67
+    ],
+    [
+     "Can",
+     3.16,
+     3.31
+    ],
+    [
+     "you",
+     3.31,
+     3.41
+    ],
+    [
+     "feel",
+     3.41,
+     3.77
+    ],
+    [
+     "a",
+     3.77,
+     3.8
+    ],
+    [
+     "little",
+     3.8,
+     4.06
+    ],
+    [
+     "buzz?",
+     4.06,
+     4.686
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "throat",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When we talk, our vocal cords wiggle, right here in our throat.",
+   "t0": 55.9375,
+   "t1": 60.625,
+   "v0": 56.13029166666667,
+   "dur": 4.261541666666667,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.15
+    ],
+    [
+     "we",
+     0.15,
+     0.27
+    ],
+    [
+     "talk,",
+     0.27,
+     0.76
+    ],
+    [
+     "our",
+     0.76,
+     0.9
+    ],
+    [
+     "vocal",
+     0.9,
+     1.33
+    ],
+    [
+     "cords",
+     1.33,
+     1.81
+    ],
+    [
+     "wiggle,",
+     1.81,
+     2.34
+    ],
+    [
+     "right",
+     2.76,
+     3.13
+    ],
+    [
+     "here",
+     3.13,
+     3.4
+    ],
+    [
+     "in",
+     3.4,
+     3.49
+    ],
+    [
+     "our",
+     3.49,
+     3.6
+    ],
+    [
+     "throat.",
+     3.6,
+     4.26
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "vocal cords",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When you talk, what wiggles? Your vocal cords, or your toes?",
+   "t0": 60.625,
+   "t1": 68.75,
+   "v0": 60.93183333333334,
+   "dur": 4.216666666666667,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.14
+    ],
+    [
+     "you",
+     0.14,
+     0.26
+    ],
+    [
+     "talk,",
+     0.26,
+     0.71
+    ],
+    [
+     "what",
+     0.71,
+     0.92
+    ],
+    [
+     "wiggles?",
+     0.92,
+     1.53
+    ],
+    [
+     "Your",
+     1.92,
+     2.1
+    ],
+    [
+     "vocal",
+     2.1,
+     2.53
+    ],
+    [
+     "cords,",
+     2.53,
+     3.08
+    ],
+    [
+     "or",
+     3.08,
+     3.23
+    ],
+    [
+     "your",
+     3.23,
+     3.41
+    ],
+    [
+     "toes?",
+     3.41,
+     4.217
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Your vocal cords! They wiggle, and you talk.",
+   "t0": 68.75,
+   "t1": 71.875,
+   "v0": 68.88850000000001,
+   "dur": 2.73875,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.12
+    ],
+    [
+     "vocal",
+     0.12,
+     0.51
+    ],
+    [
+     "cords!",
+     0.51,
+     1.14
+    ],
+    [
+     "They",
+     1.14,
+     1.35
+    ],
+    [
+     "wiggle,",
+     1.35,
+     1.88
+    ],
+    [
+     "and",
+     1.88,
+     2.02
+    ],
+    [
+     "you",
+     2.02,
+     2.17
+    ],
+    [
+     "talk.",
+     2.17,
+     2.739
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "voice",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Drum in the air with me! Boom, boom, boom!",
+   "t0": 71.875,
+   "t1": 77.8125,
+   "v0": 72.16725000000001,
+   "dur": 2.946375,
+   "words": [
+    [
+     "Drum",
+     0.01,
+     0.34
+    ],
+    [
+     "in",
+     0.34,
+     0.42
+    ],
+    [
+     "the",
+     0.42,
+     0.6
+    ],
+    [
+     "air",
+     0.6,
+     0.79
+    ],
+    [
+     "with",
+     0.79,
+     1.02
+    ],
+    [
+     "me!",
+     1.02,
+     1.28
+    ],
+    [
+     "Boom,",
+     1.61,
+     2.0
+    ],
+    [
+     "boom,",
+     2.0,
+     2.43
+    ],
+    [
+     "boom!",
+     2.43,
+     2.946
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "drum along",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Sound is made by vibrations!",
+   "t0": 77.8125,
+   "t1": 81.875,
+   "v0": 78.05362500000003,
+   "dur": 3.6216666666666666,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.4
+    ],
+    [
+     "with",
+     0.4,
+     0.64
+    ],
+    [
+     "me.",
+     0.64,
+     0.93
+    ],
+    [
+     "Sound",
+     1.37,
+     1.86
+    ],
+    [
+     "is",
+     1.86,
+     2.0
+    ],
+    [
+     "made",
+     2.0,
+     2.27
+    ],
+    [
+     "by",
+     2.27,
+     2.47
+    ],
+    [
+     "vibrations!",
+     2.47,
+     3.62
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Things wiggle, and make sounds. But how does a sound get to your ear?",
+   "t0": 81.875,
+   "t1": 87.09937500000004,
+   "v0": 82.2152916666667,
+   "dur": 4.464083333333333,
+   "words": [
+    [
+     "Things",
+     0.01,
+     0.37
+    ],
+    [
+     "wiggle,",
+     0.37,
+     0.86
+    ],
+    [
+     "and",
+     0.86,
+     1.01
+    ],
+    [
+     "make",
+     1.01,
+     1.26
+    ],
+    [
+     "sounds.",
+     1.26,
+     2.01
+    ],
+    [
+     "But",
+     2.38,
+     2.54
+    ],
+    [
+     "how",
+     2.54,
+     2.76
+    ],
+    [
+     "does",
+     2.76,
+     2.91
+    ],
+    [
+     "a",
+     2.91,
+     2.96
+    ],
+    [
+     "sound",
+     2.96,
+     3.54
+    ],
+    [
+     "get",
+     3.54,
+     3.7
+    ],
+    [
+     "to",
+     3.7,
+     3.82
+    ],
+    [
+     "your",
+     3.82,
+     3.99
+    ],
+    [
+     "ear?",
+     3.99,
+     4.46
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

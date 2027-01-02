@@ -1,0 +1,1768 @@
+{
+ "id": "zc_ep19_short2",
+ "total": 89.99229166666672,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 90.0,
+  "shots": 18,
+  "visual_changes": 86,
+  "mean_gap": 1.05,
+  "longest_gap": 4.84,
+  "longest_gap_at": 18.4,
+  "over_6s": [],
+  "places": [
+   "meadow",
+   "kelp",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue",
+   "paper_pink"
+  ],
+  "questions": 11,
+  "longest_without_question": 15.0,
+  "first_words_at": 0.42,
+  "shot_mean": 5.0,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "171/171",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 31.8,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the seagrass meadow hook: teeth?"
+  ],
+  [
+   1.63,
+   "action",
+   "the turtle munches"
+  ],
+  [
+   2.25,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "new place",
+   "the kelp forest secret 2"
+  ],
+  [
+   3.97,
+   "word",
+   "2"
+  ],
+  [
+   5.9,
+   "action",
+   "tur looks"
+  ],
+  [
+   6.51,
+   "word",
+   "?"
+  ],
+  [
+   6.88,
+   "new shot",
+   "the kelp forest question 2a"
+  ],
+  [
+   7.05,
+   "action",
+   "the turtle paddles"
+  ],
+  [
+   7.05,
+   "sign",
+   "LOTS"
+  ],
+  [
+   7.4,
+   "sign",
+   "NONE"
+  ],
+  [
+   10.05,
+   "thinking dot",
+   "1"
+  ],
+  [
+   10.72,
+   "thinking dot",
+   "2"
+  ],
+  [
+   11.4,
+   "thinking dot",
+   "3"
+  ],
+  [
+   11.88,
+   "answer",
+   "NONE"
+  ],
+  [
+   13.12,
+   "new place",
+   "the zoo gate show your teeth"
+  ],
+  [
+   14.07,
+   "action",
+   "milo hops"
+  ],
+  [
+   15.11,
+   "action",
+   "milo hops"
+  ],
+  [
+   15.11,
+   "word",
+   "BIG SMILE!"
+  ],
+  [
+   18.44,
+   "new place",
+   "the picture board board: no teeth, a beak"
+  ],
+  [
+   23.28,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.28,
+   "word",
+   "BEAK!"
+  ],
+  [
+   24.06,
+   "new place",
+   "the picture board (blue) board: zigzag edge"
+  ],
+  [
+   24.75,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.3,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.3,
+   "word",
+   "ZIGZAG!"
+  ],
+  [
+   28.12,
+   "new place",
+   "the zoo gate draw a zigzag"
+  ],
+  [
+   31.11,
+   "action",
+   "milo hops"
+  ],
+  [
+   31.11,
+   "word",
+   "ZIG ZAG!"
+  ],
+  [
+   31.62,
+   "action",
+   "milo hops"
+  ],
+  [
+   35.94,
+   "new place",
+   "the picture board board: count bumps"
+  ],
+  [
+   38.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.05,
+   "word",
+   "1"
+  ],
+  [
+   38.39,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.39,
+   "word",
+   "2"
+  ],
+  [
+   38.69,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.69,
+   "word",
+   "3"
+  ],
+  [
+   39.69,
+   "new shot",
+   "the picture board board: tears seagrass"
+  ],
+  [
+   41.0,
+   "action",
+   "a blade of seagrass in her beak"
+  ],
+  [
+   42.65,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   42.65,
+   "word",
+   "RIP!"
+  ],
+  [
+   43.75,
+   "new place",
+   "the seagrass meadow question 2c"
+  ],
+  [
+   44.02,
+   "action",
+   "the turtle paddles"
+  ],
+  [
+   46.46,
+   "sign",
+   "SEAGRASS"
+  ],
+  [
+   46.81,
+   "sign",
+   "ROCKS"
+  ],
+  [
+   48.68,
+   "thinking dot",
+   "1"
+  ],
+  [
+   49.35,
+   "thinking dot",
+   "2"
+  ],
+  [
+   50.02,
+   "thinking dot",
+   "3"
+  ],
+  [
+   50.51,
+   "answer",
+   "SEAGRASS"
+  ],
+  [
+   51.88,
+   "new shot",
+   "the seagrass meadow seagrass rip"
+  ],
+  [
+   52.79,
+   "action",
+   "a blade of seagrass gets shorter"
+  ],
+  [
+   52.79,
+   "action",
+   "the turtle munches"
+  ],
+  [
+   52.79,
+   "word",
+   "RIP!"
+  ],
+  [
+   53.37,
+   "action",
+   "a blade of seagrass gets shorter"
+  ],
+  [
+   54.38,
+   "new place",
+   "the picture board (pink) board: scrapes algae"
+  ],
+  [
+   56.95,
+   "action",
+   "a patch of algae is scraped off"
+  ],
+  [
+   56.95,
+   "action",
+   "a patch of algae is scraped off"
+  ],
+  [
+   56.95,
+   "action",
+   "a patch of algae is scraped off"
+  ],
+  [
+   56.95,
+   "action",
+   "scrape lines"
+  ],
+  [
+   56.95,
+   "word",
+   "SCRAPE!"
+  ],
+  [
+   58.44,
+   "new place",
+   "the zoo gate make a beak"
+  ],
+  [
+   59.16,
+   "action",
+   "milo hops"
+  ],
+  [
+   59.16,
+   "word",
+   "BEAK!"
+  ],
+  [
+   61.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   64.69,
+   "new place",
+   "the seagrass meadow beak does the job"
+  ],
+  [
+   64.91,
+   "action",
+   "a blade of seagrass gets shorter"
+  ],
+  [
+   64.91,
+   "action",
+   "the turtle munches"
+  ],
+  [
+   68.72,
+   "action",
+   "tur nods"
+  ],
+  [
+   68.72,
+   "word",
+   "GOOD JOB!"
+  ],
+  [
+   69.69,
+   "new place",
+   "the zoo at sunset zigzag again"
+  ],
+  [
+   70.27,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.15,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.15,
+   "word",
+   "RIP!"
+  ],
+  [
+   75.62,
+   "new place",
+   "the picture board (blue) say it: a beak"
+  ],
+  [
+   75.84,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   78.07,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   79.69,
+   "new place",
+   "the picture board question 2b"
+  ],
+  [
+   83.13,
+   "sign",
+   "YES"
+  ],
+  [
+   83.48,
+   "sign",
+   "NO"
+  ],
+  [
+   84.71,
+   "thinking dot",
+   "1"
+  ],
+  [
+   85.39,
+   "thinking dot",
+   "2"
+  ],
+  [
+   86.06,
+   "thinking dot",
+   "3"
+  ],
+  [
+   86.55,
+   "answer",
+   "YES"
+  ],
+  [
+   87.81,
+   "new place",
+   "the seagrass meadow super"
+  ],
+  [
+   88.57,
+   "action",
+   "tur nods"
+  ],
+  [
+   88.57,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "meadow",
+   "say": "Do sea turtles have teeth?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.83275,
+   "words": [
+    [
+     "Do",
+     0.02,
+     0.18
+    ],
+    [
+     "sea",
+     0.18,
+     0.43
+    ],
+    [
+     "turtles",
+     0.43,
+     0.96
+    ],
+    [
+     "have",
+     0.96,
+     1.21
+    ],
+    [
+     "teeth?",
+     1.21,
+     1.83
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: teeth?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Lunch secret number two! Does a sea turtle have teeth?",
+   "t0": 2.5,
+   "t1": 6.875,
+   "v0": 2.7927500000000003,
+   "dur": 3.7192083333333334,
+   "words": [
+    [
+     "Lunch",
+     0.01,
+     0.35
+    ],
+    [
+     "secret",
+     0.35,
+     0.87
+    ],
+    [
+     "number",
+     0.87,
+     1.18
+    ],
+    [
+     "two!",
+     1.18,
+     1.65
+    ],
+    [
+     "Does",
+     1.98,
+     2.14
+    ],
+    [
+     "a",
+     2.14,
+     2.18
+    ],
+    [
+     "sea",
+     2.18,
+     2.49
+    ],
+    [
+     "turtle",
+     2.49,
+     2.86
+    ],
+    [
+     "have",
+     2.86,
+     3.11
+    ],
+    [
+     "teeth?",
+     3.11,
+     3.719
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Lots of teeth? Or no teeth at all?",
+   "t0": 6.875,
+   "t1": 13.125,
+   "v0": 7.051958333333334,
+   "dur": 2.511083333333333,
+   "words": [
+    [
+     "Lots",
+     0.0,
+     0.39
+    ],
+    [
+     "of",
+     0.39,
+     0.48
+    ],
+    [
+     "teeth?",
+     0.48,
+     1.06
+    ],
+    [
+     "Or",
+     1.25,
+     1.41
+    ],
+    [
+     "no",
+     1.41,
+     1.61
+    ],
+    [
+     "teeth",
+     1.61,
+     2.0
+    ],
+    [
+     "at",
+     2.0,
+     2.16
+    ],
+    [
+     "all?",
+     2.16,
+     2.51
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you show me your teeth? Big smile!",
+   "t0": 13.125,
+   "t1": 18.4375,
+   "v0": 13.303041666666667,
+   "dur": 2.454125,
+   "words": [
+    [
+     "Can",
+     0.04,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.34
+    ],
+    [
+     "show",
+     0.34,
+     0.54
+    ],
+    [
+     "me",
+     0.54,
+     0.64
+    ],
+    [
+     "your",
+     0.64,
+     0.77
+    ],
+    [
+     "teeth?",
+     0.77,
+     1.34
+    ],
+    [
+     "Big",
+     1.51,
+     1.81
+    ],
+    [
+     "smile!",
+     1.81,
+     2.45
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "show your teeth",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "No teeth at all! Sea turtles have no teeth. Tula has a hard beak.",
+   "t0": 18.4375,
+   "t1": 24.0625,
+   "v0": 18.697166666666668,
+   "dur": 5.034,
+   "words": [
+    [
+     "No",
+     0.01,
+     0.31
+    ],
+    [
+     "teeth",
+     0.31,
+     0.65
+    ],
+    [
+     "at",
+     0.65,
+     0.82
+    ],
+    [
+     "all!",
+     0.82,
+     1.16
+    ],
+    [
+     "Sea",
+     1.48,
+     1.73
+    ],
+    [
+     "turtles",
+     1.73,
+     2.27
+    ],
+    [
+     "have",
+     2.27,
+     2.47
+    ],
+    [
+     "no",
+     2.47,
+     2.7
+    ],
+    [
+     "teeth.",
+     2.7,
+     3.26
+    ],
+    [
+     "Tula",
+     3.57,
+     3.97
+    ],
+    [
+     "has",
+     3.97,
+     4.18
+    ],
+    [
+     "a",
+     4.18,
+     4.22
+    ],
+    [
+     "hard",
+     4.22,
+     4.58
+    ],
+    [
+     "beak.",
+     4.58,
+     5.03
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: no teeth, a beak",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Look at the edge of her beak. It is zigzag, like a saw!",
+   "t0": 24.0625,
+   "t1": 28.125,
+   "v0": 24.27116666666667,
+   "dur": 3.5533333333333332,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.28
+    ],
+    [
+     "at",
+     0.28,
+     0.34
+    ],
+    [
+     "the",
+     0.34,
+     0.48
+    ],
+    [
+     "edge",
+     0.48,
+     0.73
+    ],
+    [
+     "of",
+     0.73,
+     0.8
+    ],
+    [
+     "her",
+     0.8,
+     0.92
+    ],
+    [
+     "beak.",
+     0.92,
+     1.4
+    ],
+    [
+     "It",
+     1.76,
+     1.86
+    ],
+    [
+     "is",
+     1.86,
+     2.03
+    ],
+    [
+     "zigzag,",
+     2.03,
+     2.73
+    ],
+    [
+     "like",
+     2.73,
+     2.91
+    ],
+    [
+     "a",
+     2.91,
+     2.95
+    ],
+    [
+     "saw!",
+     2.95,
+     3.55
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: zigzag edge",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Draw a zigzag in the air with your finger. Zig, zag, zig, zag!",
+   "t0": 28.125,
+   "t1": 35.9375,
+   "v0": 28.364500000000007,
+   "dur": 4.708625,
+   "words": [
+    [
+     "Draw",
+     0.01,
+     0.22
+    ],
+    [
+     "a",
+     0.22,
+     0.29
+    ],
+    [
+     "zigzag",
+     0.29,
+     0.91
+    ],
+    [
+     "in",
+     0.91,
+     1.03
+    ],
+    [
+     "the",
+     1.03,
+     1.19
+    ],
+    [
+     "air",
+     1.19,
+     1.43
+    ],
+    [
+     "with",
+     1.43,
+     1.58
+    ],
+    [
+     "your",
+     1.58,
+     1.69
+    ],
+    [
+     "finger.",
+     1.69,
+     2.24
+    ],
+    [
+     "Zig,",
+     2.75,
+     3.26
+    ],
+    [
+     "zag,",
+     3.26,
+     3.82
+    ],
+    [
+     "zig,",
+     3.82,
+     4.18
+    ],
+    [
+     "zag!",
+     4.18,
+     4.709
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "draw a zigzag",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Let's count the bumps on her beak. One, two, three!",
+   "t0": 35.9375,
+   "t1": 39.6875,
+   "v0": 36.013125,
+   "dur": 3.2732083333333333,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.35
+    ],
+    [
+     "count",
+     0.35,
+     0.64
+    ],
+    [
+     "the",
+     0.64,
+     0.72
+    ],
+    [
+     "bumps",
+     0.72,
+     1.05
+    ],
+    [
+     "on",
+     1.05,
+     1.14
+    ],
+    [
+     "her",
+     1.14,
+     1.24
+    ],
+    [
+     "beak.",
+     1.24,
+     1.7
+    ],
+    [
+     "One,",
+     2.04,
+     2.38
+    ],
+    [
+     "two,",
+     2.38,
+     2.68
+    ],
+    [
+     "three!",
+     2.68,
+     3.27
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "board: count bumps",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Her zigzag beak rips up the seagrass. Rip, rip!",
+   "t0": 39.6875,
+   "t1": 43.75,
+   "v0": 39.82633333333334,
+   "dur": 3.6431666666666667,
+   "words": [
+    [
+     "Her",
+     0.01,
+     0.17
+    ],
+    [
+     "zigzag",
+     0.17,
+     0.79
+    ],
+    [
+     "beak",
+     0.79,
+     1.17
+    ],
+    [
+     "rips",
+     1.17,
+     1.45
+    ],
+    [
+     "up",
+     1.45,
+     1.54
+    ],
+    [
+     "the",
+     1.54,
+     1.61
+    ],
+    [
+     "seagrass.",
+     1.61,
+     2.41
+    ],
+    [
+     "Rip,",
+     2.82,
+     3.12
+    ],
+    [
+     "rip!",
+     3.12,
+     3.64
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: tears seagrass",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Hmm. What does her zigzag beak rip up? Seagrass, or rocks?",
+   "t0": 43.75,
+   "t1": 51.875,
+   "v0": 44.0095,
+   "dur": 4.180666666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "What",
+     0.37,
+     0.53
+    ],
+    [
+     "does",
+     0.53,
+     0.67
+    ],
+    [
+     "her",
+     0.67,
+     0.75
+    ],
+    [
+     "zigzag",
+     0.75,
+     1.27
+    ],
+    [
+     "beak",
+     1.27,
+     1.55
+    ],
+    [
+     "rip",
+     1.55,
+     1.74
+    ],
+    [
+     "up?",
+     1.74,
+     2.03
+    ],
+    [
+     "Seagrass,",
+     2.45,
+     3.24
+    ],
+    [
+     "or",
+     3.24,
+     3.46
+    ],
+    [
+     "rocks?",
+     3.46,
+     4.18
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Seagrass! Rip, rip, munch!",
+   "t0": 51.875,
+   "t1": 54.375,
+   "v0": 51.93016666666667,
+   "dur": 1.9587083333333333,
+   "words": [
+    [
+     "Seagrass!",
+     0.06,
+     0.86
+    ],
+    [
+     "Rip,",
+     0.86,
+     1.14
+    ],
+    [
+     "rip,",
+     1.14,
+     1.44
+    ],
+    [
+     "munch!",
+     1.44,
+     1.959
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "seagrass rip",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And it scrapes algae off the rocks. Scrape, scrape!",
+   "t0": 54.375,
+   "t1": 58.4375,
+   "v0": 54.428875000000005,
+   "dur": 3.59575,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.21
+    ],
+    [
+     "it",
+     0.21,
+     0.29
+    ],
+    [
+     "scrapes",
+     0.29,
+     0.76
+    ],
+    [
+     "algae",
+     0.76,
+     1.21
+    ],
+    [
+     "off",
+     1.21,
+     1.41
+    ],
+    [
+     "the",
+     1.41,
+     1.52
+    ],
+    [
+     "rocks.",
+     1.52,
+     2.16
+    ],
+    [
+     "Scrape,",
+     2.52,
+     3.0
+    ],
+    [
+     "scrape!",
+     3.0,
+     3.596
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: scrapes algae",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you make a beak? Press your lips together, and munch!",
+   "t0": 58.4375,
+   "t1": 64.6875,
+   "v0": 58.56462500000001,
+   "dur": 3.399125,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.25
+    ],
+    [
+     "you",
+     0.25,
+     0.36
+    ],
+    [
+     "make",
+     0.36,
+     0.54
+    ],
+    [
+     "a",
+     0.54,
+     0.6
+    ],
+    [
+     "beak?",
+     0.6,
+     1.12
+    ],
+    [
+     "Press",
+     1.4,
+     1.67
+    ],
+    [
+     "your",
+     1.67,
+     1.76
+    ],
+    [
+     "lips",
+     1.76,
+     2.06
+    ],
+    [
+     "together,",
+     2.06,
+     2.64
+    ],
+    [
+     "and",
+     2.64,
+     2.82
+    ],
+    [
+     "munch!",
+     2.82,
+     3.399
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "make a beak",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Munch, munch! Tula does not need teeth. Her beak does the job!",
+   "t0": 64.6875,
+   "t1": 69.6875,
+   "v0": 64.90375000000002,
+   "dur": 4.453166666666666,
+   "words": [
+    [
+     "Munch,",
+     0.01,
+     0.51
+    ],
+    [
+     "munch!",
+     0.51,
+     1.01
+    ],
+    [
+     "Tula",
+     1.19,
+     1.54
+    ],
+    [
+     "does",
+     1.54,
+     1.76
+    ],
+    [
+     "not",
+     1.76,
+     1.99
+    ],
+    [
+     "need",
+     1.99,
+     2.28
+    ],
+    [
+     "teeth.",
+     2.28,
+     2.8
+    ],
+    [
+     "Her",
+     2.99,
+     3.13
+    ],
+    [
+     "beak",
+     3.13,
+     3.53
+    ],
+    [
+     "does",
+     3.53,
+     3.73
+    ],
+    [
+     "the",
+     3.73,
+     3.82
+    ],
+    [
+     "job!",
+     3.82,
+     4.45
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "beak does the job",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Draw the zigzag again, and say: rip, rip!",
+   "t0": 69.6875,
+   "t1": 75.625,
+   "v0": 69.89691666666668,
+   "dur": 3.00575,
+   "words": [
+    [
+     "Draw",
+     0.02,
+     0.28
+    ],
+    [
+     "the",
+     0.28,
+     0.37
+    ],
+    [
+     "zigzag",
+     0.37,
+     0.9
+    ],
+    [
+     "again,",
+     0.9,
+     1.32
+    ],
+    [
+     "and",
+     1.32,
+     1.47
+    ],
+    [
+     "say:",
+     1.47,
+     1.88
+    ],
+    [
+     "rip,",
+     2.25,
+     2.6
+    ],
+    [
+     "rip!",
+     2.6,
+     3.006
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "zigzag again",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Say it with me. A sea turtle has a beak, not teeth!",
+   "t0": 75.625,
+   "t1": 79.6875,
+   "v0": 75.8426666666667,
+   "dur": 3.584375,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.54
+    ],
+    [
+     "me.",
+     0.54,
+     0.89
+    ],
+    [
+     "A",
+     1.27,
+     1.32
+    ],
+    [
+     "sea",
+     1.32,
+     1.6
+    ],
+    [
+     "turtle",
+     1.6,
+     1.96
+    ],
+    [
+     "has",
+     1.96,
+     2.18
+    ],
+    [
+     "a",
+     2.18,
+     2.23
+    ],
+    [
+     "beak,",
+     2.23,
+     2.69
+    ],
+    [
+     "not",
+     2.69,
+     3.02
+    ],
+    [
+     "teeth!",
+     3.02,
+     3.58
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: a beak",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Quick check! Does Tula's beak have a zigzag edge? Yes, or no?",
+   "t0": 79.6875,
+   "t1": 87.8125,
+   "v0": 79.9670416666667,
+   "dur": 4.260875,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.66
+    ],
+    [
+     "Does",
+     0.66,
+     0.86
+    ],
+    [
+     "Tula's",
+     0.86,
+     1.3
+    ],
+    [
+     "beak",
+     1.3,
+     1.53
+    ],
+    [
+     "have",
+     1.53,
+     1.69
+    ],
+    [
+     "a",
+     1.69,
+     1.73
+    ],
+    [
+     "zigzag",
+     1.73,
+     2.28
+    ],
+    [
+     "edge?",
+     2.28,
+     2.75
+    ],
+    [
+     "Yes,",
+     3.16,
+     3.68
+    ],
+    [
+     "or",
+     3.68,
+     3.84
+    ],
+    [
+     "no?",
+     3.84,
+     4.26
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Yes! Super!",
+   "t0": 87.8125,
+   "t1": 89.59229166666671,
+   "v0": 87.96791666666671,
+   "dur": 1.204375,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.6
+    ],
+    [
+     "Super!",
+     0.6,
+     1.2
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1854 @@
+{
+ "id": "zc_ep43_short3",
+ "total": 93.5520833333334,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.6,
+  "shots": 16,
+  "visual_changes": 89,
+  "mean_gap": 1.05,
+  "longest_gap": 3.05,
+  "longest_gap_at": 22.8,
+  "over_6s": [],
+  "places": [
+   "mossy",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 24.4,
+  "first_words_at": 0.42,
+  "shot_mean": 5.85,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "191/191",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 22.5,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the mossy log by the stream hook: whose curly shell?"
+  ],
+  [
+   1.32,
+   "action",
+   "the snail's head and horns peek out"
+  ],
+  [
+   1.32,
+   "action",
+   "the tentacles come up"
+  ],
+  [
+   3.63,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   3.98,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "the mossy log by the stream shell 3"
+  ],
+  [
+   5.1,
+   "action",
+   "the raindrops fall"
+  ],
+  [
+   7.07,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   7.07,
+   "word",
+   "CURLY!"
+  ],
+  [
+   7.82,
+   "word",
+   "WET!"
+  ],
+  [
+   8.97,
+   "action",
+   "the snail's head and horns peek out"
+  ],
+  [
+   8.97,
+   "action",
+   "the tentacles come up"
+  ],
+  [
+   10.31,
+   "new shot",
+   "the mossy log by the stream question 3a"
+  ],
+  [
+   10.61,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   11.11,
+   "sign",
+   "SNAIL"
+  ],
+  [
+   11.46,
+   "sign",
+   "FROG"
+  ],
+  [
+   13.8,
+   "thinking dot",
+   "1"
+  ],
+  [
+   14.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.15,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.63,
+   "answer",
+   "SNAIL"
+  ],
+  [
+   16.88,
+   "new shot",
+   "the mossy log by the stream it is the snail"
+  ],
+  [
+   17.5,
+   "word",
+   "SNAIL!"
+  ],
+  [
+   18.43,
+   "action",
+   "the snail's soft body comes out"
+  ],
+  [
+   20.35,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   22.81,
+   "new shot",
+   "the mossy log by the stream born with its shell"
+  ],
+  [
+   25.86,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   25.86,
+   "word",
+   "BORN WITH IT!"
+  ],
+  [
+   27.32,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.75,
+   "new place",
+   "the picture board (blue) board: the spiral grows"
+  ],
+  [
+   28.92,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.76,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   32.71,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.05,
+   "action",
+   "a ring shows the baby shell in the middle"
+  ],
+  [
+   34.05,
+   "word",
+   "THE MIDDLE!"
+  ],
+  [
+   34.69,
+   "new place",
+   "the mossy log by the stream question 3b"
+  ],
+  [
+   36.44,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   37.68,
+   "sign",
+   "TENTACLES"
+  ],
+  [
+   38.03,
+   "sign",
+   "TUMMY"
+  ],
+  [
+   40.32,
+   "thinking dot",
+   "1"
+  ],
+  [
+   41.0,
+   "thinking dot",
+   "2"
+  ],
+  [
+   41.67,
+   "thinking dot",
+   "3"
+  ],
+  [
+   42.16,
+   "answer",
+   "TENTACLES"
+  ],
+  [
+   43.44,
+   "new shot",
+   "the mossy log by the stream eyes on tentacles"
+  ],
+  [
+   44.25,
+   "word",
+   "EYES!"
+  ],
+  [
+   45.1,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   45.73,
+   "action",
+   "the snail blinks"
+  ],
+  [
+   46.56,
+   "new place",
+   "the zoo gate snail eyes"
+  ],
+  [
+   46.93,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.92,
+   "action",
+   "Milo wiggles"
+  ],
+  [
+   49.92,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   52.58,
+   "action",
+   "milo hops"
+  ],
+  [
+   54.06,
+   "new place",
+   "the mossy log by the stream question 3c"
+  ],
+  [
+   55.95,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   57.67,
+   "sign",
+   "PULL IN"
+  ],
+  [
+   58.02,
+   "sign",
+   "JUMP"
+  ],
+  [
+   60.35,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.02,
+   "thinking dot",
+   "2"
+  ],
+  [
+   61.7,
+   "thinking dot",
+   "3"
+  ],
+  [
+   62.18,
+   "answer",
+   "PULL IN"
+  ],
+  [
+   63.44,
+   "new shot",
+   "the mossy log by the stream pulls in"
+  ],
+  [
+   63.73,
+   "action",
+   "the snail pulls itself into its shell"
+  ],
+  [
+   63.73,
+   "word",
+   "IN!"
+  ],
+  [
+   65.74,
+   "action",
+   "the snail's soft body comes out"
+  ],
+  [
+   67.5,
+   "new shot",
+   "the mossy log by the stream glides slowly"
+  ],
+  [
+   68.26,
+   "action",
+   "the snail glides, slowly"
+  ],
+  [
+   70.62,
+   "word",
+   "SLOWLY!"
+  ],
+  [
+   72.5,
+   "new shot",
+   "the mossy log by the stream count the raindrops"
+  ],
+  [
+   73.95,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   76.46,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   76.46,
+   "word",
+   "1"
+  ],
+  [
+   76.81,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   76.81,
+   "word",
+   "2"
+  ],
+  [
+   77.08,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   77.08,
+   "word",
+   "3"
+  ],
+  [
+   78.12,
+   "new shot",
+   "the mossy log by the stream say it: it grows with it"
+  ],
+  [
+   78.17,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   80.34,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   81.56,
+   "new shot",
+   "the mossy log by the stream question 3d"
+  ],
+  [
+   83.36,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   84.53,
+   "sign",
+   "TENTACLES"
+  ],
+  [
+   84.88,
+   "sign",
+   "SHELL"
+  ],
+  [
+   86.71,
+   "thinking dot",
+   "1"
+  ],
+  [
+   87.39,
+   "thinking dot",
+   "2"
+  ],
+  [
+   88.06,
+   "thinking dot",
+   "3"
+  ],
+  [
+   88.55,
+   "answer",
+   "TENTACLES"
+  ],
+  [
+   89.69,
+   "new shot",
+   "the mossy log by the stream you remembered"
+  ],
+  [
+   91.28,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   91.28,
+   "word",
+   "YES!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "mossy",
+   "say": "Two little horns pop up from a curly shell! Can you guess whose?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.105375,
+   "words": [
+    [
+     "Two",
+     0.01,
+     0.18
+    ],
+    [
+     "little",
+     0.18,
+     0.39
+    ],
+    [
+     "horns",
+     0.39,
+     0.9
+    ],
+    [
+     "pop",
+     0.9,
+     1.25
+    ],
+    [
+     "up",
+     1.25,
+     1.4
+    ],
+    [
+     "from",
+     1.4,
+     1.53
+    ],
+    [
+     "a",
+     1.53,
+     1.57
+    ],
+    [
+     "curly",
+     1.57,
+     2.04
+    ],
+    [
+     "shell!",
+     2.04,
+     2.54
+    ],
+    [
+     "Can",
+     2.94,
+     3.09
+    ],
+    [
+     "you",
+     3.09,
+     3.21
+    ],
+    [
+     "guess",
+     3.21,
+     3.56
+    ],
+    [
+     "whose?",
+     3.56,
+     4.1
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: whose curly shell?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Here is the third shell. It is curly and wet. Two little horns pop up!",
+   "t0": 5.0,
+   "t1": 10.3125,
+   "v0": 5.065375,
+   "dur": 5.047,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.34
+    ],
+    [
+     "is",
+     0.34,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "third",
+     0.58,
+     1.01
+    ],
+    [
+     "shell.",
+     1.01,
+     1.51
+    ],
+    [
+     "It",
+     1.73,
+     1.84
+    ],
+    [
+     "is",
+     1.84,
+     2.0
+    ],
+    [
+     "curly",
+     2.0,
+     2.61
+    ],
+    [
+     "and",
+     2.61,
+     2.75
+    ],
+    [
+     "wet.",
+     2.75,
+     3.17
+    ],
+    [
+     "Two",
+     3.52,
+     3.71
+    ],
+    [
+     "little",
+     3.71,
+     3.9
+    ],
+    [
+     "horns",
+     3.9,
+     4.34
+    ],
+    [
+     "pop",
+     4.34,
+     4.7
+    ],
+    [
+     "up!",
+     4.7,
+     5.047
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "shell 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Is it the snail? Or is it the frog?",
+   "t0": 10.3125,
+   "t1": 16.875,
+   "v0": 10.652375,
+   "dur": 2.6602916666666667,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.38
+    ],
+    [
+     "the",
+     0.38,
+     0.46
+    ],
+    [
+     "snail?",
+     0.46,
+     1.16
+    ],
+    [
+     "Or",
+     1.4,
+     1.61
+    ],
+    [
+     "is",
+     1.61,
+     1.78
+    ],
+    [
+     "it",
+     1.78,
+     1.89
+    ],
+    [
+     "the",
+     1.89,
+     1.96
+    ],
+    [
+     "frog?",
+     1.96,
+     2.66
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "It is a snail! Out comes its soft body. Hello, snail!",
+   "t0": 16.875,
+   "t1": 22.8125,
+   "v0": 17.052666666666667,
+   "dur": 4.402666666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.23
+    ],
+    [
+     "is",
+     0.23,
+     0.41
+    ],
+    [
+     "a",
+     0.41,
+     0.45
+    ],
+    [
+     "snail!",
+     0.45,
+     1.14
+    ],
+    [
+     "Out",
+     1.38,
+     1.62
+    ],
+    [
+     "comes",
+     1.62,
+     1.94
+    ],
+    [
+     "its",
+     1.94,
+     2.1
+    ],
+    [
+     "soft",
+     2.1,
+     2.46
+    ],
+    [
+     "body.",
+     2.46,
+     2.96
+    ],
+    [
+     "Hello,",
+     3.3,
+     3.76
+    ],
+    [
+     "snail!",
+     3.76,
+     4.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "it is the snail",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Here is the fun fact. A snail is born with its shell, and it grows with it!",
+   "t0": 22.8125,
+   "t1": 28.75,
+   "v0": 22.99533333333334,
+   "dur": 5.299541666666666,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.34
+    ],
+    [
+     "is",
+     0.34,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.97
+    ],
+    [
+     "fact.",
+     0.97,
+     1.58
+    ],
+    [
+     "A",
+     2.06,
+     2.11
+    ],
+    [
+     "snail",
+     2.11,
+     2.68
+    ],
+    [
+     "is",
+     2.68,
+     2.86
+    ],
+    [
+     "born",
+     2.86,
+     3.23
+    ],
+    [
+     "with",
+     3.23,
+     3.37
+    ],
+    [
+     "its",
+     3.37,
+     3.53
+    ],
+    [
+     "shell,",
+     3.53,
+     4.1
+    ],
+    [
+     "and",
+     4.1,
+     4.24
+    ],
+    [
+     "it",
+     4.24,
+     4.32
+    ],
+    [
+     "grows",
+     4.32,
+     4.83
+    ],
+    [
+     "with",
+     4.83,
+     5.03
+    ],
+    [
+     "it!",
+     5.03,
+     5.3
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "born with its shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A tiny baby shell grows round and round. The baby shell is in the middle!",
+   "t0": 28.75,
+   "t1": 34.6875,
+   "v0": 28.834875000000007,
+   "dur": 5.633708333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "tiny",
+     0.09,
+     0.68
+    ],
+    [
+     "baby",
+     0.68,
+     1.1
+    ],
+    [
+     "shell",
+     1.1,
+     1.49
+    ],
+    [
+     "grows",
+     1.49,
+     1.93
+    ],
+    [
+     "round",
+     1.93,
+     2.5
+    ],
+    [
+     "and",
+     2.5,
+     2.7
+    ],
+    [
+     "round.",
+     2.7,
+     3.26
+    ],
+    [
+     "The",
+     3.8,
+     3.88
+    ],
+    [
+     "baby",
+     3.88,
+     4.35
+    ],
+    [
+     "shell",
+     4.35,
+     4.78
+    ],
+    [
+     "is",
+     4.78,
+     5.02
+    ],
+    [
+     "in",
+     5.02,
+     5.16
+    ],
+    [
+     "the",
+     5.16,
+     5.22
+    ],
+    [
+     "middle!",
+     5.22,
+     5.63
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the spiral grows",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Hmm. Where are the snail's eyes? On its long tentacles, or on its tummy?",
+   "t0": 34.6875,
+   "t1": 43.4375,
+   "v0": 35.00858333333334,
+   "dur": 4.829125,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Where",
+     0.45,
+     0.74
+    ],
+    [
+     "are",
+     0.74,
+     0.79
+    ],
+    [
+     "the",
+     0.79,
+     0.88
+    ],
+    [
+     "snail's",
+     0.88,
+     1.43
+    ],
+    [
+     "eyes?",
+     1.43,
+     1.97
+    ],
+    [
+     "On",
+     2.39,
+     2.5
+    ],
+    [
+     "its",
+     2.5,
+     2.67
+    ],
+    [
+     "long",
+     2.67,
+     3.03
+    ],
+    [
+     "tentacles,",
+     3.03,
+     3.79
+    ],
+    [
+     "or",
+     3.79,
+     3.98
+    ],
+    [
+     "on",
+     3.98,
+     4.12
+    ],
+    [
+     "its",
+     4.12,
+     4.31
+    ],
+    [
+     "tummy?",
+     4.31,
+     4.829
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "On its long tentacles! Look, look! Blink!",
+   "t0": 43.4375,
+   "t1": 46.5625,
+   "v0": 43.57770833333334,
+   "dur": 2.7836666666666665,
+   "words": [
+    [
+     "On",
+     0.01,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.33
+    ],
+    [
+     "long",
+     0.33,
+     0.67
+    ],
+    [
+     "tentacles!",
+     0.67,
+     1.52
+    ],
+    [
+     "Look,",
+     1.52,
+     1.73
+    ],
+    [
+     "look!",
+     1.73,
+     2.15
+    ],
+    [
+     "Blink!",
+     2.15,
+     2.78
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "eyes on tentacles",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Make snail eyes with two fingers on your head. Wiggle, wiggle!",
+   "t0": 46.5625,
+   "t1": 54.0625,
+   "v0": 46.90137500000001,
+   "dur": 4.156791666666667,
+   "words": [
+    [
+     "Make",
+     0.03,
+     0.25
+    ],
+    [
+     "snail",
+     0.25,
+     0.72
+    ],
+    [
+     "eyes",
+     0.72,
+     1.16
+    ],
+    [
+     "with",
+     1.16,
+     1.31
+    ],
+    [
+     "two",
+     1.31,
+     1.54
+    ],
+    [
+     "fingers",
+     1.54,
+     2.01
+    ],
+    [
+     "on",
+     2.01,
+     2.1
+    ],
+    [
+     "your",
+     2.1,
+     2.2
+    ],
+    [
+     "head.",
+     2.2,
+     2.57
+    ],
+    [
+     "Wiggle,",
+     3.02,
+     3.65
+    ],
+    [
+     "wiggle!",
+     3.65,
+     4.157
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "snail eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Hmm. When the snail feels shy, what does it do? Pull into its shell, or jump away?",
+   "t0": 54.0625,
+   "t1": 63.4375,
+   "v0": 54.398166666666675,
+   "dur": 5.465583333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "When",
+     0.6,
+     0.72
+    ],
+    [
+     "the",
+     0.72,
+     0.78
+    ],
+    [
+     "snail",
+     0.78,
+     1.19
+    ],
+    [
+     "feels",
+     1.19,
+     1.55
+    ],
+    [
+     "shy,",
+     1.55,
+     2.0
+    ],
+    [
+     "what",
+     2.0,
+     2.2
+    ],
+    [
+     "does",
+     2.2,
+     2.35
+    ],
+    [
+     "it",
+     2.35,
+     2.45
+    ],
+    [
+     "do?",
+     2.45,
+     2.75
+    ],
+    [
+     "Pull",
+     3.27,
+     3.49
+    ],
+    [
+     "into",
+     3.49,
+     3.74
+    ],
+    [
+     "its",
+     3.74,
+     3.92
+    ],
+    [
+     "shell,",
+     3.92,
+     4.44
+    ],
+    [
+     "or",
+     4.44,
+     4.62
+    ],
+    [
+     "jump",
+     4.62,
+     4.96
+    ],
+    [
+     "away?",
+     4.96,
+     5.46
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "It pulls into its shell! Then, slowly, out again.",
+   "t0": 63.4375,
+   "t1": 67.5,
+   "v0": 63.60375000000001,
+   "dur": 3.4764583333333334,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.13
+    ],
+    [
+     "pulls",
+     0.13,
+     0.46
+    ],
+    [
+     "into",
+     0.46,
+     0.72
+    ],
+    [
+     "its",
+     0.72,
+     0.9
+    ],
+    [
+     "shell!",
+     0.9,
+     1.34
+    ],
+    [
+     "Then,",
+     1.73,
+     2.14
+    ],
+    [
+     "slowly,",
+     2.14,
+     2.84
+    ],
+    [
+     "out",
+     2.84,
+     3.01
+    ],
+    [
+     "again.",
+     3.01,
+     3.476
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "pulls in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "A snail glides on its foot, with slime. Slowly, slowly!",
+   "t0": 67.5,
+   "t1": 72.5,
+   "v0": 67.62020833333335,
+   "dur": 4.400833333333333,
+   "words": [
+    [
+     "A",
+     0.03,
+     0.06
+    ],
+    [
+     "snail",
+     0.06,
+     0.64
+    ],
+    [
+     "glides",
+     0.64,
+     1.15
+    ],
+    [
+     "on",
+     1.15,
+     1.24
+    ],
+    [
+     "its",
+     1.24,
+     1.41
+    ],
+    [
+     "foot,",
+     1.41,
+     1.74
+    ],
+    [
+     "with",
+     1.74,
+     1.93
+    ],
+    [
+     "slime.",
+     1.93,
+     2.48
+    ],
+    [
+     "Slowly,",
+     3.0,
+     3.69
+    ],
+    [
+     "slowly!",
+     3.69,
+     4.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "glides slowly",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "You can see snails when it rains! Count the raindrops. One, two, three!",
+   "t0": 72.5,
+   "t1": 78.125,
+   "v0": 72.5610416666667,
+   "dur": 5.071375,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.14
+    ],
+    [
+     "can",
+     0.14,
+     0.3
+    ],
+    [
+     "see",
+     0.3,
+     0.57
+    ],
+    [
+     "snails",
+     0.57,
+     1.21
+    ],
+    [
+     "when",
+     1.21,
+     1.31
+    ],
+    [
+     "it",
+     1.31,
+     1.39
+    ],
+    [
+     "rains!",
+     1.39,
+     2.05
+    ],
+    [
+     "Count",
+     2.33,
+     2.61
+    ],
+    [
+     "the",
+     2.61,
+     2.7
+    ],
+    [
+     "raindrops.",
+     2.7,
+     3.59
+    ],
+    [
+     "One,",
+     3.9,
+     4.25
+    ],
+    [
+     "two,",
+     4.25,
+     4.52
+    ],
+    [
+     "three!",
+     4.52,
+     5.07
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the raindrops",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Say it with me. A snail's shell grows with it!",
+   "t0": 78.125,
+   "t1": 81.5625,
+   "v0": 78.1724166666667,
+   "dur": 3.107,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "A",
+     1.23,
+     1.28
+    ],
+    [
+     "snail's",
+     1.28,
+     1.81
+    ],
+    [
+     "shell",
+     1.81,
+     2.17
+    ],
+    [
+     "grows",
+     2.17,
+     2.63
+    ],
+    [
+     "with",
+     2.63,
+     2.82
+    ],
+    [
+     "it!",
+     2.82,
+     3.107
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: it grows with it",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Quick check! Where are a snail's eyes? On its tentacles, or on its shell?",
+   "t0": 81.5625,
+   "t1": 89.6875,
+   "v0": 81.81941666666671,
+   "dur": 4.405916666666666,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.64
+    ],
+    [
+     "Where",
+     0.64,
+     0.91
+    ],
+    [
+     "are",
+     0.91,
+     0.94
+    ],
+    [
+     "a",
+     0.94,
+     0.99
+    ],
+    [
+     "snail's",
+     0.99,
+     1.54
+    ],
+    [
+     "eyes?",
+     1.54,
+     2.04
+    ],
+    [
+     "On",
+     2.42,
+     2.54
+    ],
+    [
+     "its",
+     2.54,
+     2.71
+    ],
+    [
+     "tentacles,",
+     2.71,
+     3.47
+    ],
+    [
+     "or",
+     3.47,
+     3.65
+    ],
+    [
+     "on",
+     3.65,
+     3.8
+    ],
+    [
+     "its",
+     3.8,
+     3.96
+    ],
+    [
+     "shell?",
+     3.96,
+     4.406
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "On its tentacles! You remembered! Hooray!",
+   "t0": 89.6875,
+   "t1": 93.1520833333334,
+   "v0": 89.96533333333339,
+   "dur": 2.76675,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.36
+    ],
+    [
+     "tentacles!",
+     0.36,
+     1.16
+    ],
+    [
+     "You",
+     1.16,
+     1.31
+    ],
+    [
+     "remembered!",
+     1.31,
+     2.0
+    ],
+    [
+     "Hooray!",
+     2.14,
+     2.767
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

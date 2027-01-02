@@ -1,0 +1,1966 @@
+{
+ "id": "zc_ep63_short3",
+ "total": 94.03516666666668,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 94.0,
+  "shots": 12,
+  "visual_changes": 77,
+  "mean_gap": 1.22,
+  "longest_gap": 5.32,
+  "longest_gap_at": 39.9,
+  "over_6s": [],
+  "places": [
+   "iceedge",
+   "iceedge_eve"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 94.0,
+  "first_words_at": 0.42,
+  "shot_mean": 7.84,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "238/238",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 35.8,
+   "onset_err_max_ms": 160.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the edge of the sea ice, the open sea beside it hook: boy or girl?"
+  ],
+  [
+   0.6,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   1.86,
+   "action",
+   "the tusks wiggle on the ice"
+  ],
+  [
+   5.43,
+   "word",
+   "?"
+  ],
+  [
+   6.25,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it the little walrus climbs out"
+  ],
+  [
+   7.57,
+   "action",
+   "the big walrus shuffles over"
+  ],
+  [
+   9.1,
+   "word",
+   "MAKE ROOM!"
+  ],
+  [
+   10.2,
+   "action",
+   "and slides down onto the ice"
+  ],
+  [
+   10.2,
+   "action",
+   "the walrus pulls with its tusks, heave-ho!"
+  ],
+  [
+   11.43,
+   "word",
+   "A LITTLE ONE!"
+  ],
+  [
+   14.05,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   15.31,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Poppy: a boy or a girl?"
+  ],
+  [
+   15.33,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   16.53,
+   "action",
+   "poppy hops"
+  ],
+  [
+   16.53,
+   "word",
+   "TUSKS TOO!"
+  ],
+  [
+   18.6,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   19.13,
+   "word",
+   "BOY OR GIRL?"
+  ],
+  [
+   19.96,
+   "action",
+   "poppy looks"
+  ],
+  [
+   20.62,
+   "new place",
+   "the picture board (pink) fact: girls and boys both have tusks"
+  ],
+  [
+   23.2,
+   "action",
+   "the smaller walrus bounces"
+  ],
+  [
+   24.54,
+   "action",
+   "the bigger walrus bounces"
+  ],
+  [
+   25.68,
+   "action",
+   "they both bounce"
+  ],
+  [
+   25.68,
+   "word",
+   "BOTH!"
+  ],
+  [
+   29.38,
+   "word",
+   "HOOK AND CLIMB"
+  ],
+  [
+   30.31,
+   "new place",
+   "the edge of the sea ice, the open sea beside it the little walrus copies the big one"
+  ],
+  [
+   30.61,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   31.52,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   34.0,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   35.29,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   35.29,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   37.18,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   37.76,
+   "word",
+   "A LITTLE REST"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Milo: walruses like to be together"
+  ],
+  [
+   39.4,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   39.87,
+   "action",
+   "milo hops"
+  ],
+  [
+   45.19,
+   "action",
+   "milo hops"
+  ],
+  [
+   45.19,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   45.19,
+   "word",
+   "TOGETHER!"
+  ],
+  [
+   46.25,
+   "new place",
+   "the edge of the sea ice in the evening evening: a herd rests together"
+  ],
+  [
+   47.66,
+   "word",
+   "PINK SKY"
+  ],
+  [
+   49.61,
+   "action",
+   "one more walrus climbs out"
+  ],
+  [
+   52.46,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   56.28,
+   "action",
+   "poppy looks"
+  ],
+  [
+   56.28,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   56.28,
+   "word",
+   "A HERD!"
+  ],
+  [
+   57.19,
+   "new shot",
+   "the edge of the sea ice in the evening Poppy: may I rest near you?"
+  ],
+  [
+   57.21,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   58.1,
+   "action",
+   "poppy looks"
+  ],
+  [
+   59.95,
+   "action",
+   "poppy nods"
+  ],
+  [
+   59.95,
+   "word",
+   "SHHH..."
+  ],
+  [
+   60.96,
+   "action",
+   "poppy nods"
+  ],
+  [
+   62.5,
+   "new shot",
+   "the edge of the sea ice in the evening Poppy lies near the herd"
+  ],
+  [
+   62.52,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   65.19,
+   "action",
+   "poppy nods"
+  ],
+  [
+   67.38,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   69.5,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   70.27,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   70.27,
+   "word",
+   "NEW FRIENDS!"
+  ],
+  [
+   71.25,
+   "new shot",
+   "the edge of the sea ice in the evening Milo: the answer"
+  ],
+  [
+   71.27,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   74.94,
+   "action",
+   "milo hops"
+  ],
+  [
+   74.94,
+   "word",
+   "HOOK ON"
+  ],
+  [
+   76.1,
+   "action",
+   "milo hops"
+  ],
+  [
+   78.36,
+   "action",
+   "milo hops"
+  ],
+  [
+   78.36,
+   "word",
+   "UP ONTO THE ICE!"
+  ],
+  [
+   79.06,
+   "new shot",
+   "the edge of the sea ice in the evening Poppy: thank you, walruses"
+  ],
+  [
+   79.08,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   79.41,
+   "action",
+   "poppy nods"
+  ],
+  [
+   79.41,
+   "word",
+   "HEAVE-HO!"
+  ],
+  [
+   81.05,
+   "action",
+   "poppy looks"
+  ],
+  [
+   82.59,
+   "action",
+   "poppy nods"
+  ],
+  [
+   83.44,
+   "new shot",
+   "the edge of the sea ice in the evening good night, herd"
+  ],
+  [
+   83.46,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   84.37,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   88.51,
+   "action",
+   "poppy looks sleepy"
+  ],
+  [
+   91.34,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   91.34,
+   "word",
+   "GOOD NIGHT!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "iceedge",
+   "say": "Two long tusks, and two small tusks. Who do they belong to, a boy or a girl?",
+   "t0": 0.0,
+   "t1": 6.25,
+   "v0": 0.42,
+   "dur": 5.511875,
+   "words": [
+    [
+     "Two",
+     0.0,
+     0.18
+    ],
+    [
+     "long",
+     0.18,
+     0.48
+    ],
+    [
+     "tusks,",
+     0.48,
+     1.05
+    ],
+    [
+     "and",
+     1.05,
+     1.26
+    ],
+    [
+     "two",
+     1.26,
+     1.44
+    ],
+    [
+     "small",
+     1.44,
+     1.79
+    ],
+    [
+     "tusks.",
+     1.79,
+     2.44
+    ],
+    [
+     "Who",
+     2.94,
+     3.06
+    ],
+    [
+     "do",
+     3.06,
+     3.17
+    ],
+    [
+     "they",
+     3.17,
+     3.29
+    ],
+    [
+     "belong",
+     3.29,
+     3.73
+    ],
+    [
+     "to,",
+     3.73,
+     4.11
+    ],
+    [
+     "a",
+     4.11,
+     4.17
+    ],
+    [
+     "boy",
+     4.17,
+     4.73
+    ],
+    [
+     "or",
+     4.73,
+     4.97
+    ],
+    [
+     "a",
+     4.97,
+     5.01
+    ],
+    [
+     "girl?",
+     5.01,
+     5.51
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: boy or girl?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "The big walrus shuffles over, to make room. Heave-ho! A little walrus pulls itself up onto the ice, beside it.",
+   "t0": 6.25,
+   "t1": 15.3125,
+   "v0": 6.471875,
+   "dur": 8.362875,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "big",
+     0.12,
+     0.46
+    ],
+    [
+     "walrus",
+     0.46,
+     1.1
+    ],
+    [
+     "shuffles",
+     1.1,
+     1.68
+    ],
+    [
+     "over,",
+     1.68,
+     2.14
+    ],
+    [
+     "to",
+     2.14,
+     2.31
+    ],
+    [
+     "make",
+     2.31,
+     2.63
+    ],
+    [
+     "room.",
+     2.63,
+     3.06
+    ],
+    [
+     "Heave-ho!",
+     3.73,
+     4.33
+    ],
+    [
+     "A",
+     4.9,
+     4.96
+    ],
+    [
+     "little",
+     4.96,
+     5.23
+    ],
+    [
+     "walrus",
+     5.23,
+     5.85
+    ],
+    [
+     "pulls",
+     5.85,
+     6.24
+    ],
+    [
+     "itself",
+     6.24,
+     6.66
+    ],
+    [
+     "up",
+     6.66,
+     6.81
+    ],
+    [
+     "onto",
+     6.81,
+     7.01
+    ],
+    [
+     "the",
+     7.01,
+     7.15
+    ],
+    [
+     "ice,",
+     7.15,
+     7.58
+    ],
+    [
+     "beside",
+     7.58,
+     8.1
+    ],
+    [
+     "it.",
+     8.1,
+     8.36
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the little walrus climbs out",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "A little walrus, and it has tusks too! Milo, is the big walrus a boy, or a girl? I can't tell!",
+   "t0": 15.3125,
+   "t1": 20.625,
+   "v0": 15.374749999999999,
+   "dur": 4.987541666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "little",
+     0.06,
+     0.26
+    ],
+    [
+     "walrus,",
+     0.26,
+     0.8
+    ],
+    [
+     "and",
+     0.8,
+     0.9
+    ],
+    [
+     "it",
+     0.9,
+     0.98
+    ],
+    [
+     "has",
+     0.98,
+     1.16
+    ],
+    [
+     "tusks",
+     1.16,
+     1.51
+    ],
+    [
+     "too!",
+     1.51,
+     1.95
+    ],
+    [
+     "Milo,",
+     1.95,
+     2.35
+    ],
+    [
+     "is",
+     2.35,
+     2.49
+    ],
+    [
+     "the",
+     2.49,
+     2.58
+    ],
+    [
+     "big",
+     2.58,
+     2.81
+    ],
+    [
+     "walrus",
+     2.81,
+     3.18
+    ],
+    [
+     "a",
+     3.18,
+     3.23
+    ],
+    [
+     "boy,",
+     3.23,
+     3.62
+    ],
+    [
+     "or",
+     3.62,
+     3.73
+    ],
+    [
+     "a",
+     3.73,
+     3.76
+    ],
+    [
+     "girl?",
+     3.76,
+     4.14
+    ],
+    [
+     "I",
+     4.14,
+     4.27
+    ],
+    [
+     "can't",
+     4.27,
+     4.59
+    ],
+    [
+     "tell!",
+     4.59,
+     4.988
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Poppy: a boy or a girl?",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "We can't tell by the tusks! Girl walruses and boy walruses both have tusks. Every walrus can hook on and climb.",
+   "t0": 20.625,
+   "t1": 30.3125,
+   "v0": 20.902291666666667,
+   "dur": 9.084333333333333,
+   "words": [
+    [
+     "We",
+     0.0,
+     0.11
+    ],
+    [
+     "can't",
+     0.11,
+     0.45
+    ],
+    [
+     "tell",
+     0.45,
+     0.7
+    ],
+    [
+     "by",
+     0.7,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.04
+    ],
+    [
+     "tusks!",
+     1.04,
+     1.7
+    ],
+    [
+     "Girl",
+     2.3,
+     2.62
+    ],
+    [
+     "walruses",
+     2.62,
+     3.46
+    ],
+    [
+     "and",
+     3.46,
+     3.64
+    ],
+    [
+     "boy",
+     3.64,
+     3.94
+    ],
+    [
+     "walruses",
+     3.94,
+     4.78
+    ],
+    [
+     "both",
+     4.78,
+     5.16
+    ],
+    [
+     "have",
+     5.16,
+     5.42
+    ],
+    [
+     "tusks.",
+     5.42,
+     6.1
+    ],
+    [
+     "Every",
+     6.55,
+     6.9
+    ],
+    [
+     "walrus",
+     6.9,
+     7.48
+    ],
+    [
+     "can",
+     7.48,
+     7.64
+    ],
+    [
+     "hook",
+     7.64,
+     7.94
+    ],
+    [
+     "on",
+     7.94,
+     8.31
+    ],
+    [
+     "and",
+     8.31,
+     8.48
+    ],
+    [
+     "climb.",
+     8.48,
+     9.08
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: girls and boys both have tusks",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "The little walrus wiggles its small whiskers, just like the big one. Wiggle, wiggle! Then it rests its chin on the ice.",
+   "t0": 30.3125,
+   "t1": 39.375,
+   "v0": 30.526625000000003,
+   "dur": 8.578833333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "little",
+     0.09,
+     0.33
+    ],
+    [
+     "walrus",
+     0.33,
+     0.99
+    ],
+    [
+     "wiggles",
+     0.99,
+     1.5
+    ],
+    [
+     "its",
+     1.5,
+     1.69
+    ],
+    [
+     "small",
+     1.69,
+     2.05
+    ],
+    [
+     "whiskers,",
+     2.05,
+     2.76
+    ],
+    [
+     "just",
+     2.94,
+     3.22
+    ],
+    [
+     "like",
+     3.22,
+     3.39
+    ],
+    [
+     "the",
+     3.39,
+     3.47
+    ],
+    [
+     "big",
+     3.47,
+     3.79
+    ],
+    [
+     "one.",
+     3.79,
+     4.12
+    ],
+    [
+     "Wiggle,",
+     4.76,
+     5.32
+    ],
+    [
+     "wiggle!",
+     5.45,
+     5.97
+    ],
+    [
+     "Then",
+     6.35,
+     6.55
+    ],
+    [
+     "it",
+     6.55,
+     6.65
+    ],
+    [
+     "rests",
+     6.65,
+     7.03
+    ],
+    [
+     "its",
+     7.03,
+     7.23
+    ],
+    [
+     "chin",
+     7.23,
+     7.73
+    ],
+    [
+     "on",
+     7.73,
+     7.9
+    ],
+    [
+     "the",
+     7.9,
+     8.06
+    ],
+    [
+     "ice.",
+     8.06,
+     8.579
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the little walrus copies the big one",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "And look, Poppy! The little one stays close to the big one. Walruses like to be together.",
+   "t0": 39.375,
+   "t1": 46.25,
+   "v0": 39.64545833333334,
+   "dur": 6.149125,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.22
+    ],
+    [
+     "look,",
+     0.22,
+     0.55
+    ],
+    [
+     "Poppy!",
+     0.55,
+     1.22
+    ],
+    [
+     "The",
+     1.5,
+     1.62
+    ],
+    [
+     "little",
+     1.62,
+     1.83
+    ],
+    [
+     "one",
+     1.83,
+     2.03
+    ],
+    [
+     "stays",
+     2.03,
+     2.43
+    ],
+    [
+     "close",
+     2.43,
+     2.83
+    ],
+    [
+     "to",
+     2.83,
+     2.93
+    ],
+    [
+     "the",
+     2.93,
+     3.01
+    ],
+    [
+     "big",
+     3.01,
+     3.34
+    ],
+    [
+     "one.",
+     3.34,
+     3.69
+    ],
+    [
+     "Walruses",
+     4.15,
+     4.97
+    ],
+    [
+     "like",
+     4.97,
+     5.25
+    ],
+    [
+     "to",
+     5.25,
+     5.36
+    ],
+    [
+     "be",
+     5.36,
+     5.54
+    ],
+    [
+     "together.",
+     5.54,
+     6.149
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: walruses like to be together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge_eve",
+   "say": "As the sky turns pink, more walruses climb out of the sea. They rest close together on the ice, in a big, cosy group called a herd.",
+   "t0": 46.25,
+   "t1": 57.1875,
+   "v0": 46.334583333333335,
+   "dur": 10.533666666666667,
+   "words": [
+    [
+     "As",
+     0.01,
+     0.26
+    ],
+    [
+     "the",
+     0.26,
+     0.33
+    ],
+    [
+     "sky",
+     0.33,
+     0.83
+    ],
+    [
+     "turns",
+     0.83,
+     1.33
+    ],
+    [
+     "pink,",
+     1.33,
+     1.84
+    ],
+    [
+     "more",
+     2.08,
+     2.43
+    ],
+    [
+     "walruses",
+     2.43,
+     3.28
+    ],
+    [
+     "climb",
+     3.28,
+     3.72
+    ],
+    [
+     "out",
+     3.72,
+     3.83
+    ],
+    [
+     "of",
+     3.83,
+     3.89
+    ],
+    [
+     "the",
+     3.89,
+     3.96
+    ],
+    [
+     "sea.",
+     3.96,
+     4.47
+    ],
+    [
+     "They",
+     5.17,
+     5.31
+    ],
+    [
+     "rest",
+     5.31,
+     5.76
+    ],
+    [
+     "close",
+     5.76,
+     6.13
+    ],
+    [
+     "together",
+     6.13,
+     6.65
+    ],
+    [
+     "on",
+     6.65,
+     6.79
+    ],
+    [
+     "the",
+     6.79,
+     6.94
+    ],
+    [
+     "ice,",
+     6.94,
+     7.45
+    ],
+    [
+     "in",
+     7.72,
+     7.84
+    ],
+    [
+     "a",
+     7.84,
+     7.91
+    ],
+    [
+     "big,",
+     7.91,
+     8.44
+    ],
+    [
+     "cosy",
+     8.61,
+     9.15
+    ],
+    [
+     "group",
+     9.15,
+     9.57
+    ],
+    [
+     "called",
+     9.57,
+     9.91
+    ],
+    [
+     "a",
+     9.91,
+     9.95
+    ],
+    [
+     "herd.",
+     9.95,
+     10.53
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "evening: a herd rests together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge_eve",
+   "say": "May I rest near you, walruses? I'll be very quiet, and keep very still, just like before.",
+   "t0": 57.1875,
+   "t1": 62.5,
+   "v0": 57.40825,
+   "dur": 4.881541666666666,
+   "words": [
+    [
+     "May",
+     0.0,
+     0.23
+    ],
+    [
+     "I",
+     0.23,
+     0.35
+    ],
+    [
+     "rest",
+     0.35,
+     0.69
+    ],
+    [
+     "near",
+     0.69,
+     0.87
+    ],
+    [
+     "you,",
+     0.87,
+     1.08
+    ],
+    [
+     "walruses?",
+     1.08,
+     1.93
+    ],
+    [
+     "I'll",
+     2.07,
+     2.17
+    ],
+    [
+     "be",
+     2.17,
+     2.28
+    ],
+    [
+     "very",
+     2.28,
+     2.54
+    ],
+    [
+     "quiet,",
+     2.54,
+     2.99
+    ],
+    [
+     "and",
+     2.99,
+     3.13
+    ],
+    [
+     "keep",
+     3.13,
+     3.28
+    ],
+    [
+     "very",
+     3.28,
+     3.55
+    ],
+    [
+     "still,",
+     3.55,
+     3.86
+    ],
+    [
+     "just",
+     3.86,
+     4.08
+    ],
+    [
+     "like",
+     4.08,
+     4.23
+    ],
+    [
+     "before.",
+     4.23,
+     4.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Poppy: may I rest near you?",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge_eve",
+   "say": "Poppy lies down near the herd, very still. The big walrus wiggles its whiskers at her. Hello, new friend!",
+   "t0": 62.5,
+   "t1": 71.25,
+   "v0": 62.829791666666665,
+   "dur": 7.973875,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.45
+    ],
+    [
+     "lies",
+     0.45,
+     0.85
+    ],
+    [
+     "down",
+     0.85,
+     1.16
+    ],
+    [
+     "near",
+     1.16,
+     1.36
+    ],
+    [
+     "the",
+     1.36,
+     1.46
+    ],
+    [
+     "herd,",
+     1.46,
+     1.99
+    ],
+    [
+     "very",
+     1.99,
+     2.36
+    ],
+    [
+     "still.",
+     2.36,
+     2.91
+    ],
+    [
+     "The",
+     3.43,
+     3.51
+    ],
+    [
+     "big",
+     3.51,
+     3.85
+    ],
+    [
+     "walrus",
+     3.85,
+     4.55
+    ],
+    [
+     "wiggles",
+     4.55,
+     5.06
+    ],
+    [
+     "its",
+     5.06,
+     5.24
+    ],
+    [
+     "whiskers",
+     5.24,
+     5.83
+    ],
+    [
+     "at",
+     5.83,
+     5.97
+    ],
+    [
+     "her.",
+     5.97,
+     6.21
+    ],
+    [
+     "Hello,",
+     6.67,
+     7.31
+    ],
+    [
+     "new",
+     7.31,
+     7.44
+    ],
+    [
+     "friend!",
+     7.44,
+     7.97
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Poppy lies near the herd",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge_eve",
+   "say": "So that's why walruses have long tusks: to hook on, and pull themselves out of the sea, up onto the ice!",
+   "t0": 71.25,
+   "t1": 79.0625,
+   "v0": 71.34366666666666,
+   "dur": 7.51775,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "that's",
+     0.17,
+     0.5
+    ],
+    [
+     "why",
+     0.5,
+     0.81
+    ],
+    [
+     "walruses",
+     0.81,
+     1.67
+    ],
+    [
+     "have",
+     1.67,
+     1.94
+    ],
+    [
+     "long",
+     1.94,
+     2.32
+    ],
+    [
+     "tusks:",
+     2.32,
+     2.96
+    ],
+    [
+     "to",
+     3.49,
+     3.6
+    ],
+    [
+     "hook",
+     3.6,
+     3.89
+    ],
+    [
+     "on,",
+     3.89,
+     4.33
+    ],
+    [
+     "and",
+     4.6,
+     4.76
+    ],
+    [
+     "pull",
+     4.76,
+     5.0
+    ],
+    [
+     "themselves",
+     5.0,
+     5.51
+    ],
+    [
+     "out",
+     5.51,
+     5.6
+    ],
+    [
+     "of",
+     5.6,
+     5.69
+    ],
+    [
+     "the",
+     5.69,
+     5.77
+    ],
+    [
+     "sea,",
+     5.77,
+     6.33
+    ],
+    [
+     "up",
+     6.46,
+     6.65
+    ],
+    [
+     "onto",
+     6.65,
+     6.87
+    ],
+    [
+     "the",
+     6.87,
+     7.02
+    ],
+    [
+     "ice!",
+     7.02,
+     7.518
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: the answer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge_eve",
+   "say": "Heave-ho, walruses! Thank you for showing me what your long tusks can do.",
+   "t0": 79.0625,
+   "t1": 83.4375,
+   "v0": 79.40141666666668,
+   "dur": 3.573375,
+   "words": [
+    [
+     "Heave-ho,",
+     0.01,
+     0.37
+    ],
+    [
+     "walruses!",
+     0.37,
+     1.23
+    ],
+    [
+     "Thank",
+     1.23,
+     1.46
+    ],
+    [
+     "you",
+     1.46,
+     1.53
+    ],
+    [
+     "for",
+     1.53,
+     1.65
+    ],
+    [
+     "showing",
+     1.65,
+     1.97
+    ],
+    [
+     "me",
+     1.97,
+     2.08
+    ],
+    [
+     "what",
+     2.08,
+     2.21
+    ],
+    [
+     "your",
+     2.21,
+     2.31
+    ],
+    [
+     "long",
+     2.31,
+     2.66
+    ],
+    [
+     "tusks",
+     2.66,
+     3.0
+    ],
+    [
+     "can",
+     3.0,
+     3.19
+    ],
+    [
+     "do.",
+     3.19,
+     3.57
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Poppy: thank you, walruses",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge_eve",
+   "say": "The walruses snuggle up close, and the little one gives a big yawn. Poppy closes her sleepy eyes too. Good night, walrus friends!",
+   "t0": 83.4375,
+   "t1": 93.63516666666668,
+   "v0": 83.51479166666668,
+   "dur": 9.700375,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "walruses",
+     0.11,
+     0.86
+    ],
+    [
+     "snuggle",
+     0.86,
+     1.41
+    ],
+    [
+     "up",
+     1.41,
+     1.58
+    ],
+    [
+     "close,",
+     1.58,
+     2.13
+    ],
+    [
+     "and",
+     2.13,
+     2.3
+    ],
+    [
+     "the",
+     2.3,
+     2.36
+    ],
+    [
+     "little",
+     2.36,
+     2.6
+    ],
+    [
+     "one",
+     2.6,
+     2.83
+    ],
+    [
+     "gives",
+     2.83,
+     3.08
+    ],
+    [
+     "a",
+     3.08,
+     3.12
+    ],
+    [
+     "big",
+     3.12,
+     3.41
+    ],
+    [
+     "yawn.",
+     3.41,
+     3.94
+    ],
+    [
+     "Poppy",
+     4.57,
+     5.0
+    ],
+    [
+     "closes",
+     5.0,
+     5.55
+    ],
+    [
+     "her",
+     5.55,
+     5.66
+    ],
+    [
+     "sleepy",
+     5.66,
+     6.2
+    ],
+    [
+     "eyes",
+     6.2,
+     6.63
+    ],
+    [
+     "too.",
+     6.63,
+     7.11
+    ],
+    [
+     "Good",
+     7.64,
+     7.83
+    ],
+    [
+     "night,",
+     7.83,
+     8.32
+    ],
+    [
+     "walrus",
+     8.45,
+     9.11
+    ],
+    [
+     "friends!",
+     9.11,
+     9.7
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "good night, herd",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1865 @@
+{
+ "id": "gc_ep29_short1",
+ "total": 90.67933333333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625
+ ],
+ "plan": {
+  "length": 90.7,
+  "shots": 12,
+  "visual_changes": 62,
+  "mean_gap": 1.46,
+  "longest_gap": 4.35,
+  "longest_gap_at": 48.8,
+  "over_6s": [],
+  "places": [
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.7,
+  "first_words_at": 0.42,
+  "shot_mean": 7.56,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "234/234",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 28.1,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's work bench hook: what is sand made of?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   1.07,
+   "word",
+   "?"
+  ],
+  [
+   2.52,
+   "action",
+   "it pulses"
+  ],
+  [
+   3.41,
+   "action",
+   "pal hops"
+  ],
+  [
+   5.0,
+   "new shot",
+   "Gizmo's work bench the pile of sand"
+  ],
+  [
+   6.72,
+   "action",
+   "the pile of sand grows"
+  ],
+  [
+   10.3,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   13.19,
+   "action",
+   "pal hops"
+  ],
+  [
+   13.19,
+   "word",
+   "SUGAR?"
+  ],
+  [
+   14.06,
+   "new shot",
+   "Gizmo's work bench Pal: what is sand?"
+  ],
+  [
+   14.08,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   16.79,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   18.27,
+   "action",
+   "pal leans"
+  ],
+  [
+   18.27,
+   "word",
+   "CRUMBS?"
+  ],
+  [
+   19.38,
+   "new shot",
+   "Gizmo's work bench Gizmo: the magnifier"
+  ],
+  [
+   19.42,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   22.31,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   26.12,
+   "action",
+   "gizmo points"
+  ],
+  [
+   26.12,
+   "word",
+   "PEEK!"
+  ],
+  [
+   26.88,
+   "new shot",
+   "Gizmo's work bench Pal peeks through the magnifier"
+  ],
+  [
+   27.51,
+   "action",
+   "pal leans"
+  ],
+  [
+   27.51,
+   "action",
+   "the magnifier comes over the pile"
+  ],
+  [
+   27.51,
+   "picture",
+   "mg"
+  ],
+  [
+   29.84,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   29.84,
+   "word",
+   "WHOA!"
+  ],
+  [
+   32.21,
+   "action",
+   "pal hops"
+  ],
+  [
+   33.12,
+   "new place",
+   "the picture board (blueprint) board: grains are bits of rock"
+  ],
+  [
+   35.48,
+   "action",
+   "it pulses"
+  ],
+  [
+   37.91,
+   "action",
+   "it pulses"
+  ],
+  [
+   38.49,
+   "word",
+   "BITS OF ROCK"
+  ],
+  [
+   40.04,
+   "action",
+   "a ring around a jagged grain"
+  ],
+  [
+   42.5,
+   "action",
+   "a ring around a round grain"
+  ],
+  [
+   43.44,
+   "new shot",
+   "the picture board (blueprint) board: the colors"
+  ],
+  [
+   44.59,
+   "action",
+   "it pulses"
+  ],
+  [
+   44.59,
+   "word",
+   "COLORS!"
+  ],
+  [
+   48.77,
+   "action",
+   "it pulses"
+  ],
+  [
+   53.12,
+   "new place",
+   "Gizmo's work bench Pal: how small?"
+  ],
+  [
+   53.15,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   55.56,
+   "action",
+   "pal hops"
+  ],
+  [
+   57.53,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   57.53,
+   "word",
+   "HOW SMALL?"
+  ],
+  [
+   59.69,
+   "new place",
+   "the picture board (blueprint) board: as thick as a penny"
+  ],
+  [
+   62.78,
+   "action",
+   "a penny's edge beside three grains"
+  ],
+  [
+   62.78,
+   "word",
+   "A PENNY"
+  ],
+  [
+   65.34,
+   "action",
+   "it pulses"
+  ],
+  [
+   67.81,
+   "new place",
+   "Gizmo's work bench Pal: how did rocks get so tiny?"
+  ],
+  [
+   67.83,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   71.01,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   73.0,
+   "action",
+   "pal hops"
+  ],
+  [
+   73.0,
+   "word",
+   "SO TINY?"
+  ],
+  [
+   73.75,
+   "new shot",
+   "Gizmo's work bench Gizmo: a mountain"
+  ],
+  [
+   76.74,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   80.71,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.71,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   80.71,
+   "word",
+   "A MOUNTAIN!"
+  ],
+  [
+   84.38,
+   "new shot",
+   "Gizmo's work bench Pal: up we fly"
+  ],
+  [
+   84.39,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   86.56,
+   "action",
+   "pal hops"
+  ],
+  [
+   86.56,
+   "word",
+   "UP WE GO!"
+  ],
+  [
+   88.8,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   88.8,
+   "action",
+   "pal flies"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gbench",
+   "say": "What is sand made of? This little pile has a big surprise inside!",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.3235,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.19
+    ],
+    [
+     "is",
+     0.19,
+     0.29
+    ],
+    [
+     "sand",
+     0.29,
+     0.65
+    ],
+    [
+     "made",
+     0.65,
+     0.9
+    ],
+    [
+     "of?",
+     0.9,
+     1.15
+    ],
+    [
+     "This",
+     1.66,
+     1.88
+    ],
+    [
+     "little",
+     1.88,
+     2.1
+    ],
+    [
+     "pile",
+     2.1,
+     2.49
+    ],
+    [
+     "has",
+     2.49,
+     2.69
+    ],
+    [
+     "a",
+     2.69,
+     2.73
+    ],
+    [
+     "big",
+     2.73,
+     2.99
+    ],
+    [
+     "surprise",
+     2.99,
+     3.6
+    ],
+    [
+     "inside!",
+     3.6,
+     4.32
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: what is sand made of?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Back in the lab, Pal pours a little pile of sand onto the bench. It looks soft, and smooth, just like brown sugar.",
+   "t0": 5.0,
+   "t1": 14.0625,
+   "v0": 5.2835,
+   "dur": 8.474333333333334,
+   "words": [
+    [
+     "Back",
+     0.0,
+     0.3
+    ],
+    [
+     "in",
+     0.3,
+     0.4
+    ],
+    [
+     "the",
+     0.4,
+     0.46
+    ],
+    [
+     "lab,",
+     0.46,
+     1.06
+    ],
+    [
+     "Pal",
+     1.06,
+     1.44
+    ],
+    [
+     "pours",
+     1.44,
+     1.94
+    ],
+    [
+     "a",
+     1.94,
+     1.98
+    ],
+    [
+     "little",
+     1.98,
+     2.21
+    ],
+    [
+     "pile",
+     2.21,
+     2.65
+    ],
+    [
+     "of",
+     2.65,
+     2.73
+    ],
+    [
+     "sand",
+     2.73,
+     3.23
+    ],
+    [
+     "onto",
+     3.23,
+     3.46
+    ],
+    [
+     "the",
+     3.46,
+     3.54
+    ],
+    [
+     "bench.",
+     3.54,
+     4.1
+    ],
+    [
+     "It",
+     4.66,
+     4.78
+    ],
+    [
+     "looks",
+     4.78,
+     5.02
+    ],
+    [
+     "soft,",
+     5.02,
+     5.69
+    ],
+    [
+     "and",
+     5.69,
+     5.86
+    ],
+    [
+     "smooth,",
+     5.86,
+     6.58
+    ],
+    [
+     "just",
+     6.9,
+     7.18
+    ],
+    [
+     "like",
+     7.18,
+     7.4
+    ],
+    [
+     "brown",
+     7.4,
+     7.91
+    ],
+    [
+     "sugar.",
+     7.91,
+     8.47
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the pile of sand",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "But what is sand, really? Is it some kind of dust? Or teeny cookie crumbs?",
+   "t0": 14.0625,
+   "t1": 19.375,
+   "v0": 14.297833333333333,
+   "dur": 4.587041666666667,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.11
+    ],
+    [
+     "what",
+     0.11,
+     0.34
+    ],
+    [
+     "is",
+     0.34,
+     0.42
+    ],
+    [
+     "sand,",
+     0.42,
+     0.83
+    ],
+    [
+     "really?",
+     0.83,
+     1.3
+    ],
+    [
+     "Is",
+     1.77,
+     1.9
+    ],
+    [
+     "it",
+     1.9,
+     2.0
+    ],
+    [
+     "some",
+     2.0,
+     2.21
+    ],
+    [
+     "kind",
+     2.21,
+     2.41
+    ],
+    [
+     "of",
+     2.41,
+     2.49
+    ],
+    [
+     "dust?",
+     2.49,
+     2.99
+    ],
+    [
+     "Or",
+     3.16,
+     3.34
+    ],
+    [
+     "teeny",
+     3.34,
+     3.68
+    ],
+    [
+     "cookie",
+     3.68,
+     3.97
+    ],
+    [
+     "crumbs?",
+     3.97,
+     4.587
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: what is sand?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Not dust, and not crumbs! Hold the magnifier over the pile, Pal, and take a really close peek.",
+   "t0": 19.375,
+   "t1": 26.875,
+   "v0": 19.424875000000004,
+   "dur": 7.23225,
+   "words": [
+    [
+     "Not",
+     0.0,
+     0.3
+    ],
+    [
+     "dust,",
+     0.3,
+     0.84
+    ],
+    [
+     "and",
+     0.84,
+     0.99
+    ],
+    [
+     "not",
+     0.99,
+     1.24
+    ],
+    [
+     "crumbs!",
+     1.24,
+     2.03
+    ],
+    [
+     "Hold",
+     2.55,
+     2.82
+    ],
+    [
+     "the",
+     2.82,
+     2.89
+    ],
+    [
+     "magnifier",
+     2.89,
+     3.74
+    ],
+    [
+     "over",
+     3.74,
+     3.92
+    ],
+    [
+     "the",
+     3.92,
+     4.02
+    ],
+    [
+     "pile,",
+     4.02,
+     4.62
+    ],
+    [
+     "Pal,",
+     4.62,
+     5.17
+    ],
+    [
+     "and",
+     5.43,
+     5.55
+    ],
+    [
+     "take",
+     5.55,
+     5.82
+    ],
+    [
+     "a",
+     5.82,
+     5.87
+    ],
+    [
+     "really",
+     5.87,
+     6.3
+    ],
+    [
+     "close",
+     6.3,
+     6.7
+    ],
+    [
+     "peek.",
+     6.7,
+     7.23
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: the magnifier",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Pal leans in, and peeks through the glass. Whoa! The sand is not smooth at all!",
+   "t0": 26.875,
+   "t1": 33.125,
+   "v0": 27.197125000000007,
+   "dur": 5.4630833333333335,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.31
+    ],
+    [
+     "leans",
+     0.31,
+     0.68
+    ],
+    [
+     "in,",
+     0.68,
+     0.88
+    ],
+    [
+     "and",
+     0.88,
+     1.02
+    ],
+    [
+     "peeks",
+     1.02,
+     1.34
+    ],
+    [
+     "through",
+     1.34,
+     1.51
+    ],
+    [
+     "the",
+     1.51,
+     1.58
+    ],
+    [
+     "glass.",
+     1.58,
+     2.19
+    ],
+    [
+     "Whoa!",
+     2.64,
+     3.18
+    ],
+    [
+     "The",
+     3.46,
+     3.55
+    ],
+    [
+     "sand",
+     3.55,
+     3.94
+    ],
+    [
+     "is",
+     3.94,
+     4.07
+    ],
+    [
+     "not",
+     4.07,
+     4.32
+    ],
+    [
+     "smooth",
+     4.32,
+     4.91
+    ],
+    [
+     "at",
+     4.91,
+     5.01
+    ],
+    [
+     "all!",
+     5.01,
+     5.46
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal peeks through the magnifier",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Up close, the pile is made of tiny grains. And each grain is a little bit of rock. Some are jagged, and some are smooth and round.",
+   "t0": 33.125,
+   "t1": 43.4375,
+   "v0": 33.20020833333334,
+   "dur": 9.938083333333333,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.16
+    ],
+    [
+     "close,",
+     0.16,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.7
+    ],
+    [
+     "pile",
+     0.7,
+     1.28
+    ],
+    [
+     "is",
+     1.28,
+     1.41
+    ],
+    [
+     "made",
+     1.41,
+     1.65
+    ],
+    [
+     "of",
+     1.65,
+     1.76
+    ],
+    [
+     "tiny",
+     1.76,
+     2.28
+    ],
+    [
+     "grains.",
+     2.28,
+     3.09
+    ],
+    [
+     "And",
+     3.53,
+     3.67
+    ],
+    [
+     "each",
+     3.67,
+     3.98
+    ],
+    [
+     "grain",
+     3.98,
+     4.52
+    ],
+    [
+     "is",
+     4.52,
+     4.66
+    ],
+    [
+     "a",
+     4.66,
+     4.71
+    ],
+    [
+     "little",
+     4.71,
+     5.01
+    ],
+    [
+     "bit",
+     5.01,
+     5.15
+    ],
+    [
+     "of",
+     5.15,
+     5.29
+    ],
+    [
+     "rock.",
+     5.29,
+     5.89
+    ],
+    [
+     "Some",
+     6.4,
+     6.69
+    ],
+    [
+     "are",
+     6.69,
+     6.84
+    ],
+    [
+     "jagged,",
+     6.84,
+     7.73
+    ],
+    [
+     "and",
+     7.73,
+     7.87
+    ],
+    [
+     "some",
+     7.87,
+     8.16
+    ],
+    [
+     "are",
+     8.16,
+     8.34
+    ],
+    [
+     "smooth",
+     8.34,
+     9.14
+    ],
+    [
+     "and",
+     9.14,
+     9.3
+    ],
+    [
+     "round.",
+     9.3,
+     9.938
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: grains are bits of rock",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And look at all the colors! Tan grains, smoky white grains, and little black ones, too. Different rocks make different colors.",
+   "t0": 43.4375,
+   "t1": 53.125,
+   "v0": 43.678291666666674,
+   "dur": 9.101416666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "look",
+     0.13,
+     0.37
+    ],
+    [
+     "at",
+     0.37,
+     0.45
+    ],
+    [
+     "all",
+     0.45,
+     0.82
+    ],
+    [
+     "the",
+     0.82,
+     0.91
+    ],
+    [
+     "colors!",
+     0.91,
+     1.59
+    ],
+    [
+     "Tan",
+     2.01,
+     2.43
+    ],
+    [
+     "grains,",
+     2.43,
+     3.21
+    ],
+    [
+     "smoky",
+     3.21,
+     3.81
+    ],
+    [
+     "white",
+     3.81,
+     4.12
+    ],
+    [
+     "grains,",
+     4.12,
+     4.76
+    ],
+    [
+     "and",
+     4.76,
+     4.87
+    ],
+    [
+     "little",
+     4.87,
+     5.09
+    ],
+    [
+     "black",
+     5.09,
+     5.5
+    ],
+    [
+     "ones,",
+     5.5,
+     5.89
+    ],
+    [
+     "too.",
+     5.89,
+     6.44
+    ],
+    [
+     "Different",
+     7.0,
+     7.37
+    ],
+    [
+     "rocks",
+     7.37,
+     7.83
+    ],
+    [
+     "make",
+     7.83,
+     8.1
+    ],
+    [
+     "different",
+     8.1,
+     8.42
+    ],
+    [
+     "colors.",
+     8.42,
+     9.1
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the colors",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Ooh, I see a white one, and a black one, side by side! But how small is just one grain?",
+   "t0": 53.125,
+   "t1": 59.6875,
+   "v0": 53.31970833333334,
+   "dur": 5.887083333333333,
+   "words": [
+    [
+     "Ooh,",
+     0.02,
+     0.33
+    ],
+    [
+     "I",
+     0.33,
+     0.48
+    ],
+    [
+     "see",
+     0.48,
+     0.72
+    ],
+    [
+     "a",
+     0.72,
+     0.76
+    ],
+    [
+     "white",
+     0.76,
+     1.07
+    ],
+    [
+     "one,",
+     1.07,
+     1.33
+    ],
+    [
+     "and",
+     1.48,
+     1.59
+    ],
+    [
+     "a",
+     1.59,
+     1.63
+    ],
+    [
+     "black",
+     1.63,
+     2.0
+    ],
+    [
+     "one,",
+     2.0,
+     2.24
+    ],
+    [
+     "side",
+     2.24,
+     2.64
+    ],
+    [
+     "by",
+     2.64,
+     2.81
+    ],
+    [
+     "side!",
+     2.81,
+     3.35
+    ],
+    [
+     "But",
+     3.91,
+     4.04
+    ],
+    [
+     "how",
+     4.04,
+     4.21
+    ],
+    [
+     "small",
+     4.21,
+     4.68
+    ],
+    [
+     "is",
+     4.68,
+     4.85
+    ],
+    [
+     "just",
+     4.85,
+     5.14
+    ],
+    [
+     "one",
+     5.14,
+     5.37
+    ],
+    [
+     "grain?",
+     5.37,
+     5.887
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: how small?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Most grains of sand are only about as thick as a penny, or even thinner. Tiny, but you can still see them!",
+   "t0": 59.6875,
+   "t1": 67.8125,
+   "v0": 59.746791666666674,
+   "dur": 7.786458333333333,
+   "words": [
+    [
+     "Most",
+     0.0,
+     0.3
+    ],
+    [
+     "grains",
+     0.3,
+     0.84
+    ],
+    [
+     "of",
+     0.84,
+     0.93
+    ],
+    [
+     "sand",
+     0.93,
+     1.46
+    ],
+    [
+     "are",
+     1.46,
+     1.63
+    ],
+    [
+     "only",
+     1.63,
+     1.99
+    ],
+    [
+     "about",
+     1.99,
+     2.27
+    ],
+    [
+     "as",
+     2.27,
+     2.45
+    ],
+    [
+     "thick",
+     2.45,
+     2.83
+    ],
+    [
+     "as",
+     2.83,
+     2.97
+    ],
+    [
+     "a",
+     2.97,
+     3.03
+    ],
+    [
+     "penny,",
+     3.03,
+     3.71
+    ],
+    [
+     "or",
+     3.71,
+     4.01
+    ],
+    [
+     "even",
+     4.01,
+     4.39
+    ],
+    [
+     "thinner.",
+     4.39,
+     4.95
+    ],
+    [
+     "Tiny,",
+     5.59,
+     6.13
+    ],
+    [
+     "but",
+     6.3,
+     6.48
+    ],
+    [
+     "you",
+     6.48,
+     6.6
+    ],
+    [
+     "can",
+     6.6,
+     6.78
+    ],
+    [
+     "still",
+     6.78,
+     7.14
+    ],
+    [
+     "see",
+     7.14,
+     7.52
+    ],
+    [
+     "them!",
+     7.52,
+     7.786
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: as thick as a penny",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Bits of rock? But rocks are big, and hard, and heavy! How did they ever get so tiny?",
+   "t0": 67.8125,
+   "t1": 73.75,
+   "v0": 68.07325000000002,
+   "dur": 5.461375,
+   "words": [
+    [
+     "Bits",
+     0.04,
+     0.28
+    ],
+    [
+     "of",
+     0.28,
+     0.4
+    ],
+    [
+     "rock?",
+     0.4,
+     0.99
+    ],
+    [
+     "But",
+     0.99,
+     1.12
+    ],
+    [
+     "rocks",
+     1.12,
+     1.55
+    ],
+    [
+     "are",
+     1.55,
+     1.66
+    ],
+    [
+     "big,",
+     1.66,
+     2.08
+    ],
+    [
+     "and",
+     2.08,
+     2.32
+    ],
+    [
+     "hard,",
+     2.32,
+     2.8
+    ],
+    [
+     "and",
+     2.8,
+     2.94
+    ],
+    [
+     "heavy!",
+     2.94,
+     3.4
+    ],
+    [
+     "How",
+     3.96,
+     4.1
+    ],
+    [
+     "did",
+     4.1,
+     4.22
+    ],
+    [
+     "they",
+     4.22,
+     4.35
+    ],
+    [
+     "ever",
+     4.35,
+     4.57
+    ],
+    [
+     "get",
+     4.57,
+     4.76
+    ],
+    [
+     "so",
+     4.76,
+     4.93
+    ],
+    [
+     "tiny?",
+     4.93,
+     5.46
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: how did rocks get so tiny?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Every grain started out as part of something much bigger, far away from here. A big, tall mountain, worn down by wind and water!",
+   "t0": 73.75,
+   "t1": 84.375,
+   "v0": 74.07462500000003,
+   "dur": 10.0425,
+   "words": [
+    [
+     "Every",
+     0.01,
+     0.25
+    ],
+    [
+     "grain",
+     0.25,
+     0.71
+    ],
+    [
+     "started",
+     0.71,
+     1.16
+    ],
+    [
+     "out",
+     1.16,
+     1.48
+    ],
+    [
+     "as",
+     1.48,
+     1.6
+    ],
+    [
+     "part",
+     1.6,
+     1.89
+    ],
+    [
+     "of",
+     1.89,
+     1.97
+    ],
+    [
+     "something",
+     1.97,
+     2.37
+    ],
+    [
+     "much",
+     2.37,
+     2.67
+    ],
+    [
+     "bigger,",
+     2.67,
+     3.18
+    ],
+    [
+     "far",
+     3.39,
+     3.84
+    ],
+    [
+     "away",
+     3.84,
+     4.15
+    ],
+    [
+     "from",
+     4.15,
+     4.39
+    ],
+    [
+     "here.",
+     4.39,
+     4.78
+    ],
+    [
+     "A",
+     5.43,
+     5.5
+    ],
+    [
+     "big,",
+     5.5,
+     6.08
+    ],
+    [
+     "tall",
+     6.27,
+     6.64
+    ],
+    [
+     "mountain,",
+     6.64,
+     7.36
+    ],
+    [
+     "worn",
+     7.76,
+     8.17
+    ],
+    [
+     "down",
+     8.17,
+     8.56
+    ],
+    [
+     "by",
+     8.56,
+     8.77
+    ],
+    [
+     "wind",
+     8.77,
+     9.35
+    ],
+    [
+     "and",
+     9.35,
+     9.47
+    ],
+    [
+     "water!",
+     9.47,
+     10.04
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: a mountain",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "A mountain? Then that's where sand is made! Come on, Gizmo, let's fly up and see it!",
+   "t0": 84.375,
+   "t1": 90.27933333333337,
+   "v0": 84.65712500000004,
+   "dur": 5.202208333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "mountain?",
+     0.08,
+     0.71
+    ],
+    [
+     "Then",
+     0.85,
+     1.01
+    ],
+    [
+     "that's",
+     1.01,
+     1.27
+    ],
+    [
+     "where",
+     1.27,
+     1.42
+    ],
+    [
+     "sand",
+     1.42,
+     1.77
+    ],
+    [
+     "is",
+     1.77,
+     1.9
+    ],
+    [
+     "made!",
+     1.9,
+     2.36
+    ],
+    [
+     "Come",
+     2.91,
+     3.13
+    ],
+    [
+     "on,",
+     3.13,
+     3.35
+    ],
+    [
+     "Gizmo,",
+     3.35,
+     3.88
+    ],
+    [
+     "let's",
+     3.88,
+     4.14
+    ],
+    [
+     "fly",
+     4.14,
+     4.46
+    ],
+    [
+     "up",
+     4.46,
+     4.6
+    ],
+    [
+     "and",
+     4.6,
+     4.72
+    ],
+    [
+     "see",
+     4.72,
+     4.94
+    ],
+    [
+     "it!",
+     4.94,
+     5.2
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: up we fly",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

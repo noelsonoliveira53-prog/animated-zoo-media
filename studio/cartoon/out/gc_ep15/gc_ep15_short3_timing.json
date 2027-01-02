@@ -1,0 +1,1749 @@
+{
+ "id": "gc_ep15_short3",
+ "total": 93.8966666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 93.9,
+  "shots": 15,
+  "visual_changes": 67,
+  "mean_gap": 1.4,
+  "longest_gap": 4.35,
+  "longest_gap_at": 79.4,
+  "over_6s": [],
+  "places": [
+   "gfall",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 20.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.26,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "195/195",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 20.0,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: red"
+  ],
+  [
+   0.4,
+   "action",
+   "the leaf turns red"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the picture board (blueprint) sugar stuck"
+  ],
+  [
+   6.68,
+   "action",
+   "sparkles of sugar in the leaf"
+  ],
+  [
+   6.68,
+   "word",
+   "SUGAR!"
+  ],
+  [
+   7.5,
+   "action",
+   "a part lights up"
+  ],
+  [
+   9.38,
+   "new shot",
+   "the picture board (blueprint) red new"
+  ],
+  [
+   10.39,
+   "action",
+   "the leaf turns red"
+  ],
+  [
+   12.02,
+   "word",
+   "RED!"
+  ],
+  [
+   14.06,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   14.74,
+   "sign",
+   "HIDING"
+  ],
+  [
+   15.09,
+   "sign",
+   "NEW"
+  ],
+  [
+   18.7,
+   "thinking dot",
+   "1"
+  ],
+  [
+   19.37,
+   "thinking dot",
+   "2"
+  ],
+  [
+   20.05,
+   "thinking dot",
+   "3"
+  ],
+  [
+   20.53,
+   "answer",
+   "NEW"
+  ],
+  [
+   21.88,
+   "new place",
+   "the park in autumn new answer"
+  ],
+  [
+   22.29,
+   "word",
+   "NEW!"
+  ],
+  [
+   22.99,
+   "action",
+   "red patches appear on the tree"
+  ],
+  [
+   25.62,
+   "new place",
+   "Gizmo's lab sway copy"
+  ],
+  [
+   27.84,
+   "action",
+   "Gizmo sways side to side, like a leaf floating down"
+  ],
+  [
+   27.84,
+   "word",
+   "SWAY!"
+  ],
+  [
+   30.35,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   33.75,
+   "new place",
+   "the park in autumn drop"
+  ],
+  [
+   34.77,
+   "action",
+   "leaves fall from the tree"
+  ],
+  [
+   37.78,
+   "word",
+   "WINTER!"
+  ],
+  [
+   38.75,
+   "new shot",
+   "the park in autumn question 8"
+  ],
+  [
+   39.15,
+   "action",
+   "leaves drift down, swaying"
+  ],
+  [
+   41.63,
+   "sign",
+   "ENERGY"
+  ],
+  [
+   41.98,
+   "sign",
+   "A GAME"
+  ],
+  [
+   44.41,
+   "thinking dot",
+   "1"
+  ],
+  [
+   45.08,
+   "thinking dot",
+   "2"
+  ],
+  [
+   45.75,
+   "thinking dot",
+   "3"
+  ],
+  [
+   46.24,
+   "answer",
+   "ENERGY"
+  ],
+  [
+   47.5,
+   "new shot",
+   "the park in autumn energy"
+  ],
+  [
+   47.75,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   48.15,
+   "word",
+   "ENERGY!"
+  ],
+  [
+   51.48,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   53.12,
+   "new place",
+   "the picture board (blueprint) pine"
+  ],
+  [
+   56.14,
+   "action",
+   "a ring around the pine"
+  ],
+  [
+   57.96,
+   "word",
+   "NEEDLES!"
+  ],
+  [
+   59.69,
+   "new shot",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   62.47,
+   "sign",
+   "PINE"
+  ],
+  [
+   62.82,
+   "sign",
+   "MAPLE"
+  ],
+  [
+   64.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   65.19,
+   "thinking dot",
+   "2"
+  ],
+  [
+   65.87,
+   "thinking dot",
+   "3"
+  ],
+  [
+   66.35,
+   "answer",
+   "PINE"
+  ],
+  [
+   67.5,
+   "new shot",
+   "the picture board (blueprint) pine answer"
+  ],
+  [
+   67.87,
+   "word",
+   "PINE!"
+  ],
+  [
+   70.46,
+   "action",
+   "a part lights up"
+  ],
+  [
+   72.19,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   73.49,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   74.38,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   74.38,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   74.38,
+   "word",
+   "NEW!"
+  ],
+  [
+   75.31,
+   "new place",
+   "Gizmo's lab look around"
+  ],
+  [
+   77.94,
+   "action",
+   "Gizmo looks around"
+  ],
+  [
+   77.94,
+   "word",
+   "LOOK!"
+  ],
+  [
+   79.4,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   83.75,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   83.97,
+   "action",
+   "a part lights up"
+  ],
+  [
+   87.3,
+   "action",
+   "a part lights up"
+  ],
+  [
+   89.12,
+   "action",
+   "a part lights up"
+  ],
+  [
+   90.93,
+   "word",
+   "THAT'S IT!"
+  ],
+  [
+   92.1,
+   "action",
+   "a part lights up"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Why do some leaves turn red? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.020208333333333,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.23
+    ],
+    [
+     "do",
+     0.23,
+     0.34
+    ],
+    [
+     "some",
+     0.34,
+     0.55
+    ],
+    [
+     "leaves",
+     0.55,
+     0.96
+    ],
+    [
+     "turn",
+     0.96,
+     1.34
+    ],
+    [
+     "red?",
+     1.34,
+     1.73
+    ],
+    [
+     "Let's",
+     2.04,
+     2.29
+    ],
+    [
+     "find",
+     2.29,
+     2.65
+    ],
+    [
+     "out!",
+     2.65,
+     3.02
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: red",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Some leaves turn red. In the fall, sugar can get stuck inside the leaf.",
+   "t0": 3.75,
+   "t1": 9.375,
+   "v0": 3.980208333333333,
+   "dur": 4.997,
+   "words": [
+    [
+     "Some",
+     0.01,
+     0.27
+    ],
+    [
+     "leaves",
+     0.27,
+     0.64
+    ],
+    [
+     "turn",
+     0.64,
+     0.98
+    ],
+    [
+     "red.",
+     0.98,
+     1.39
+    ],
+    [
+     "In",
+     1.87,
+     1.98
+    ],
+    [
+     "the",
+     1.98,
+     2.05
+    ],
+    [
+     "fall,",
+     2.05,
+     2.7
+    ],
+    [
+     "sugar",
+     2.7,
+     3.13
+    ],
+    [
+     "can",
+     3.13,
+     3.34
+    ],
+    [
+     "get",
+     3.34,
+     3.52
+    ],
+    [
+     "stuck",
+     3.52,
+     3.91
+    ],
+    [
+     "inside",
+     3.91,
+     4.41
+    ],
+    [
+     "the",
+     4.41,
+     4.47
+    ],
+    [
+     "leaf.",
+     4.47,
+     4.997
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sugar stuck",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The sugar makes a brand new color. Red, and even purple!",
+   "t0": 9.375,
+   "t1": 14.0625,
+   "v0": 9.517208333333333,
+   "dur": 4.05625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "sugar",
+     0.1,
+     0.55
+    ],
+    [
+     "makes",
+     0.55,
+     0.83
+    ],
+    [
+     "a",
+     0.83,
+     0.87
+    ],
+    [
+     "brand",
+     0.87,
+     1.25
+    ],
+    [
+     "new",
+     1.25,
+     1.48
+    ],
+    [
+     "color.",
+     1.48,
+     2.01
+    ],
+    [
+     "Red,",
+     2.5,
+     2.93
+    ],
+    [
+     "and",
+     2.93,
+     3.13
+    ],
+    [
+     "even",
+     3.13,
+     3.46
+    ],
+    [
+     "purple!",
+     3.46,
+     4.056
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "red new",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Was the red hiding all summer, or is it made new in the fall?",
+   "t0": 14.0625,
+   "t1": 21.875,
+   "v0": 14.113458333333332,
+   "dur": 4.099583333333333,
+   "words": [
+    [
+     "Was",
+     0.0,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.26
+    ],
+    [
+     "red",
+     0.26,
+     0.63
+    ],
+    [
+     "hiding",
+     0.63,
+     1.16
+    ],
+    [
+     "all",
+     1.16,
+     1.38
+    ],
+    [
+     "summer,",
+     1.38,
+     1.94
+    ],
+    [
+     "or",
+     2.34,
+     2.56
+    ],
+    [
+     "is",
+     2.56,
+     2.72
+    ],
+    [
+     "it",
+     2.72,
+     2.81
+    ],
+    [
+     "made",
+     2.81,
+     3.1
+    ],
+    [
+     "new",
+     3.1,
+     3.4
+    ],
+    [
+     "in",
+     3.4,
+     3.51
+    ],
+    [
+     "the",
+     3.51,
+     3.57
+    ],
+    [
+     "fall?",
+     3.57,
+     4.1
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gfall",
+   "say": "Made new! Red is a new color, made in the fall.",
+   "t0": 21.875,
+   "t1": 25.625,
+   "v0": 21.953041666666667,
+   "dur": 3.177125,
+   "words": [
+    [
+     "Made",
+     0.0,
+     0.34
+    ],
+    [
+     "new!",
+     0.34,
+     0.75
+    ],
+    [
+     "Red",
+     1.04,
+     1.25
+    ],
+    [
+     "is",
+     1.25,
+     1.38
+    ],
+    [
+     "a",
+     1.38,
+     1.42
+    ],
+    [
+     "new",
+     1.42,
+     1.71
+    ],
+    [
+     "color,",
+     1.71,
+     2.19
+    ],
+    [
+     "made",
+     2.19,
+     2.48
+    ],
+    [
+     "in",
+     2.48,
+     2.57
+    ],
+    [
+     "the",
+     2.57,
+     2.64
+    ],
+    [
+     "fall.",
+     2.64,
+     3.177
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "new answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Float like a falling leaf. Sway this way, sway that way, and land softly.",
+   "t0": 25.625,
+   "t1": 33.75,
+   "v0": 25.67016666666667,
+   "dur": 5.403,
+   "words": [
+    [
+     "Float",
+     0.0,
+     0.39
+    ],
+    [
+     "like",
+     0.39,
+     0.6
+    ],
+    [
+     "a",
+     0.6,
+     0.64
+    ],
+    [
+     "falling",
+     0.64,
+     1.19
+    ],
+    [
+     "leaf.",
+     1.19,
+     1.63
+    ],
+    [
+     "Sway",
+     2.17,
+     2.54
+    ],
+    [
+     "this",
+     2.54,
+     2.74
+    ],
+    [
+     "way,",
+     2.74,
+     3.21
+    ],
+    [
+     "sway",
+     3.21,
+     3.61
+    ],
+    [
+     "that",
+     3.61,
+     3.82
+    ],
+    [
+     "way,",
+     3.82,
+     4.16
+    ],
+    [
+     "and",
+     4.16,
+     4.27
+    ],
+    [
+     "land",
+     4.27,
+     4.68
+    ],
+    [
+     "softly.",
+     4.68,
+     5.4
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "sway copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gfall",
+   "say": "Then many trees drop their leaves. That saves energy for winter.",
+   "t0": 33.75,
+   "t1": 38.75,
+   "v0": 33.81316666666667,
+   "dur": 4.63225,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.16
+    ],
+    [
+     "many",
+     0.16,
+     0.39
+    ],
+    [
+     "trees",
+     0.39,
+     0.96
+    ],
+    [
+     "drop",
+     0.96,
+     1.28
+    ],
+    [
+     "their",
+     1.28,
+     1.46
+    ],
+    [
+     "leaves.",
+     1.46,
+     2.15
+    ],
+    [
+     "That",
+     2.55,
+     2.78
+    ],
+    [
+     "saves",
+     2.78,
+     3.3
+    ],
+    [
+     "energy",
+     3.3,
+     3.81
+    ],
+    [
+     "for",
+     3.81,
+     3.97
+    ],
+    [
+     "winter.",
+     3.97,
+     4.63
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "drop",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gfall",
+   "say": "Why do trees drop their leaves? To save energy, or to play a game?",
+   "t0": 38.75,
+   "t1": 47.5,
+   "v0": 38.985416666666666,
+   "dur": 4.934375,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.23
+    ],
+    [
+     "do",
+     0.23,
+     0.39
+    ],
+    [
+     "trees",
+     0.39,
+     0.94
+    ],
+    [
+     "drop",
+     0.94,
+     1.25
+    ],
+    [
+     "their",
+     1.25,
+     1.44
+    ],
+    [
+     "leaves?",
+     1.44,
+     2.14
+    ],
+    [
+     "To",
+     2.55,
+     2.64
+    ],
+    [
+     "save",
+     2.64,
+     3.07
+    ],
+    [
+     "energy,",
+     3.07,
+     3.67
+    ],
+    [
+     "or",
+     3.67,
+     3.87
+    ],
+    [
+     "to",
+     3.87,
+     3.96
+    ],
+    [
+     "play",
+     3.96,
+     4.26
+    ],
+    [
+     "a",
+     4.26,
+     4.33
+    ],
+    [
+     "game?",
+     4.33,
+     4.93
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gfall",
+   "say": "To save energy! In winter, a tree lives on what it stored up in summer.",
+   "t0": 47.5,
+   "t1": 53.125,
+   "v0": 47.65979166666667,
+   "dur": 5.139541666666666,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.09
+    ],
+    [
+     "save",
+     0.09,
+     0.49
+    ],
+    [
+     "energy!",
+     0.49,
+     1.17
+    ],
+    [
+     "In",
+     1.64,
+     1.75
+    ],
+    [
+     "winter,",
+     1.75,
+     2.36
+    ],
+    [
+     "a",
+     2.57,
+     2.66
+    ],
+    [
+     "tree",
+     2.66,
+     3.07
+    ],
+    [
+     "lives",
+     3.07,
+     3.48
+    ],
+    [
+     "on",
+     3.48,
+     3.58
+    ],
+    [
+     "what",
+     3.58,
+     3.72
+    ],
+    [
+     "it",
+     3.72,
+     3.82
+    ],
+    [
+     "stored",
+     3.82,
+     4.29
+    ],
+    [
+     "up",
+     4.29,
+     4.48
+    ],
+    [
+     "in",
+     4.48,
+     4.61
+    ],
+    [
+     "summer.",
+     4.61,
+     5.14
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "energy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "But some trees stay green all year, like this pine tree. Its needles stay green!",
+   "t0": 53.125,
+   "t1": 59.6875,
+   "v0": 53.339333333333336,
+   "dur": 5.951625,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.11
+    ],
+    [
+     "some",
+     0.11,
+     0.37
+    ],
+    [
+     "trees",
+     0.37,
+     0.81
+    ],
+    [
+     "stay",
+     0.81,
+     1.1
+    ],
+    [
+     "green",
+     1.1,
+     1.54
+    ],
+    [
+     "all",
+     1.54,
+     1.88
+    ],
+    [
+     "year,",
+     1.88,
+     2.37
+    ],
+    [
+     "like",
+     2.37,
+     2.62
+    ],
+    [
+     "this",
+     2.62,
+     2.8
+    ],
+    [
+     "pine",
+     2.8,
+     3.34
+    ],
+    [
+     "tree.",
+     3.34,
+     3.89
+    ],
+    [
+     "Its",
+     4.43,
+     4.62
+    ],
+    [
+     "needles",
+     4.62,
+     5.1
+    ],
+    [
+     "stay",
+     5.1,
+     5.41
+    ],
+    [
+     "green!",
+     5.41,
+     5.95
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "pine",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Which tree stays green all winter? The pine, or the maple?",
+   "t0": 59.6875,
+   "t1": 67.5,
+   "v0": 59.830958333333335,
+   "dur": 4.20175,
+   "words": [
+    [
+     "Which",
+     0.02,
+     0.24
+    ],
+    [
+     "tree",
+     0.24,
+     0.49
+    ],
+    [
+     "stays",
+     0.49,
+     0.86
+    ],
+    [
+     "green",
+     0.86,
+     1.29
+    ],
+    [
+     "all",
+     1.29,
+     1.56
+    ],
+    [
+     "winter?",
+     1.56,
+     2.12
+    ],
+    [
+     "The",
+     2.54,
+     2.64
+    ],
+    [
+     "pine,",
+     2.64,
+     3.29
+    ],
+    [
+     "or",
+     3.29,
+     3.47
+    ],
+    [
+     "the",
+     3.47,
+     3.58
+    ],
+    [
+     "maple?",
+     3.58,
+     4.2
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The pine! Pine needles are made to stay green all year.",
+   "t0": 67.5,
+   "t1": 72.1875,
+   "v0": 67.77270833333334,
+   "dur": 4.010416666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "pine!",
+     0.1,
+     0.8
+    ],
+    [
+     "Pine",
+     1.17,
+     1.54
+    ],
+    [
+     "needles",
+     1.54,
+     2.03
+    ],
+    [
+     "are",
+     2.03,
+     2.11
+    ],
+    [
+     "made",
+     2.11,
+     2.33
+    ],
+    [
+     "to",
+     2.33,
+     2.39
+    ],
+    [
+     "stay",
+     2.39,
+     2.69
+    ],
+    [
+     "green",
+     2.69,
+     3.2
+    ],
+    [
+     "all",
+     3.2,
+     3.54
+    ],
+    [
+     "year.",
+     3.54,
+     4.01
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "pine answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Red is brand new!",
+   "t0": 72.1875,
+   "t1": 75.3125,
+   "v0": 72.32312500000002,
+   "dur": 2.5395,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.85
+    ],
+    [
+     "Red",
+     1.17,
+     1.41
+    ],
+    [
+     "is",
+     1.41,
+     1.56
+    ],
+    [
+     "brand",
+     1.56,
+     2.06
+    ],
+    [
+     "new!",
+     2.06,
+     2.539
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Next time you are outside with a grown-up, look! What leaf colors can you find?",
+   "t0": 75.3125,
+   "t1": 83.75,
+   "v0": 75.40262500000003,
+   "dur": 5.421166666666666,
+   "words": [
+    [
+     "Next",
+     0.0,
+     0.31
+    ],
+    [
+     "time",
+     0.31,
+     0.6
+    ],
+    [
+     "you",
+     0.6,
+     0.76
+    ],
+    [
+     "are",
+     0.76,
+     0.94
+    ],
+    [
+     "outside",
+     0.94,
+     1.67
+    ],
+    [
+     "with",
+     1.67,
+     1.85
+    ],
+    [
+     "a",
+     1.85,
+     1.88
+    ],
+    [
+     "grown-up,",
+     1.88,
+     2.54
+    ],
+    [
+     "look!",
+     2.54,
+     3.03
+    ],
+    [
+     "What",
+     3.53,
+     3.72
+    ],
+    [
+     "leaf",
+     3.72,
+     4.0
+    ],
+    [
+     "colors",
+     4.0,
+     4.48
+    ],
+    [
+     "can",
+     4.48,
+     4.63
+    ],
+    [
+     "you",
+     4.63,
+     4.74
+    ],
+    [
+     "find?",
+     4.74,
+     5.42
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "look around",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Green comes from chlorophyll. When it fades, yellow and orange show, and red is made new. That is why leaves change color!",
+   "t0": 83.75,
+   "t1": 93.4966666666667,
+   "v0": 83.9637916666667,
+   "dur": 9.112875,
+   "words": [
+    [
+     "Green",
+     0.01,
+     0.41
+    ],
+    [
+     "comes",
+     0.41,
+     0.73
+    ],
+    [
+     "from",
+     0.73,
+     0.91
+    ],
+    [
+     "chlorophyll.",
+     0.91,
+     1.74
+    ],
+    [
+     "When",
+     2.21,
+     2.32
+    ],
+    [
+     "it",
+     2.32,
+     2.41
+    ],
+    [
+     "fades,",
+     2.41,
+     3.2
+    ],
+    [
+     "yellow",
+     3.34,
+     3.84
+    ],
+    [
+     "and",
+     3.84,
+     3.94
+    ],
+    [
+     "orange",
+     3.94,
+     4.48
+    ],
+    [
+     "show,",
+     4.48,
+     5.01
+    ],
+    [
+     "and",
+     5.01,
+     5.16
+    ],
+    [
+     "red",
+     5.16,
+     5.53
+    ],
+    [
+     "is",
+     5.53,
+     5.69
+    ],
+    [
+     "made",
+     5.69,
+     5.95
+    ],
+    [
+     "new.",
+     5.95,
+     6.41
+    ],
+    [
+     "That",
+     6.97,
+     7.17
+    ],
+    [
+     "is",
+     7.17,
+     7.3
+    ],
+    [
+     "why",
+     7.3,
+     7.6
+    ],
+    [
+     "leaves",
+     7.6,
+     8.14
+    ],
+    [
+     "change",
+     8.14,
+     8.63
+    ],
+    [
+     "color!",
+     8.63,
+     9.11
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

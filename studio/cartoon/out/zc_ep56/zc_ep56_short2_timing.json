@@ -1,0 +1,2231 @@
+{
+ "id": "zc_ep56_short2",
+ "total": 90.56087500000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.6,
+  "shots": 16,
+  "visual_changes": 101,
+  "mean_gap": 0.9,
+  "longest_gap": 4.84,
+  "longest_gap_at": 4.9,
+  "over_6s": [],
+  "places": [
+   "riverbend",
+   "shallows",
+   "reedbed",
+   "grassbank"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.66,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "255/255",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 22.4,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the slow jungle river by Mango's tree hook: breathe under water?"
+  ],
+  [
+   0.02,
+   "action",
+   "Dot tips her head up"
+  ],
+  [
+   0.2,
+   "action",
+   "Dot swims along"
+  ],
+  [
+   0.4,
+   "action",
+   "ripples ring out"
+  ],
+  [
+   3.71,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the slow jungle river by Mango's tree the river: so hot"
+  ],
+  [
+   4.71,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   4.89,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   4.89,
+   "action",
+   "dot walks"
+  ],
+  [
+   4.89,
+   "action",
+   "milo flies"
+  ],
+  [
+   4.89,
+   "action",
+   "tmama walks"
+  ],
+  [
+   9.73,
+   "action",
+   "dot looks wow"
+  ],
+  [
+   9.73,
+   "word",
+   "SO HOT!"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the slow jungle river by Mango's tree Dot: I'm so hot"
+  ],
+  [
+   11.89,
+   "action",
+   "dot looks wow"
+  ],
+  [
+   11.95,
+   "word",
+   "PHEW!"
+  ],
+  [
+   12.67,
+   "action",
+   "dot hops"
+  ],
+  [
+   15.35,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   16.56,
+   "new place",
+   "the muddy edge of the river Mama: into the water"
+  ],
+  [
+   16.58,
+   "action",
+   "tmama looks happy"
+  ],
+  [
+   19.48,
+   "action",
+   "dot walks"
+  ],
+  [
+   19.48,
+   "action",
+   "tmama walks"
+  ],
+  [
+   19.74,
+   "action",
+   "Dot goes deeper into the water"
+  ],
+  [
+   19.74,
+   "action",
+   "Mama wades in"
+  ],
+  [
+   20.67,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   21.56,
+   "new shot",
+   "the muddy edge of the river fact: hours in the water"
+  ],
+  [
+   21.58,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   21.58,
+   "action",
+   "tmama looks happy"
+  ],
+  [
+   22.67,
+   "action",
+   "tmama's snout wiggles"
+  ],
+  [
+   22.67,
+   "word",
+   "HOURS!"
+  ],
+  [
+   24.77,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   25.82,
+   "action",
+   "dot hops"
+  ],
+  [
+   25.82,
+   "action",
+   "ripples ring out"
+  ],
+  [
+   25.82,
+   "word",
+   "SPLISH!"
+  ],
+  [
+   27.5,
+   "new shot",
+   "the muddy edge of the river Dot: the cool water"
+  ],
+  [
+   27.52,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   27.78,
+   "word",
+   "AHH!"
+  ],
+  [
+   29.96,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   31.21,
+   "action",
+   "dot looks sleepy"
+  ],
+  [
+   31.56,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   32.5,
+   "new place",
+   "the reeds in the river a water plant"
+  ],
+  [
+   32.52,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   34.17,
+   "action",
+   "Dot's snout reaches up"
+  ],
+  [
+   35.9,
+   "action",
+   "up comes a water plant"
+  ],
+  [
+   37.39,
+   "word",
+   "YUM!"
+  ],
+  [
+   37.94,
+   "action",
+   "dot munches"
+  ],
+  [
+   38.75,
+   "new place",
+   "the slow jungle river by Mango's tree Mango: the river is deep"
+  ],
+  [
+   38.77,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   39.77,
+   "action",
+   "mango looks"
+  ],
+  [
+   41.22,
+   "action",
+   "Mango swishes her tail"
+  ],
+  [
+   43.14,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   43.14,
+   "word",
+   "SO DEEP!"
+  ],
+  [
+   44.06,
+   "new shot",
+   "the slow jungle river by Mango's tree Dot: tapirs swim"
+  ],
+  [
+   44.08,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   45.92,
+   "action",
+   "dot hops"
+  ],
+  [
+   45.92,
+   "word",
+   "SWIMMERS!"
+  ],
+  [
+   48.37,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   49.38,
+   "new shot",
+   "the slow jungle river by Mango's tree Mama: I'm right behind you"
+  ],
+  [
+   49.4,
+   "action",
+   "tmama looks happy"
+  ],
+  [
+   49.92,
+   "action",
+   "tmama nods"
+  ],
+  [
+   51.8,
+   "word",
+   "TOGETHER!"
+  ],
+  [
+   52.79,
+   "action",
+   "tmama's snout wiggles"
+  ],
+  [
+   53.44,
+   "new shot",
+   "the slow jungle river by Mango's tree Dot swims out and goes under"
+  ],
+  [
+   53.46,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   53.64,
+   "action",
+   "dot walks"
+  ],
+  [
+   55.16,
+   "action",
+   "Dot goes deeper into the water"
+  ],
+  [
+   56.81,
+   "action",
+   "Dot swims along"
+  ],
+  [
+   57.05,
+   "action",
+   "Dot tips her head up"
+  ],
+  [
+   57.05,
+   "action",
+   "under she goes"
+  ],
+  [
+   58.09,
+   "action",
+   "ripples ring out"
+  ],
+  [
+   58.09,
+   "word",
+   "UNDER!"
+  ],
+  [
+   59.38,
+   "new shot",
+   "the slow jungle river by Mango's tree Milo: only a nose"
+  ],
+  [
+   59.4,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   59.5,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   62.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   62.55,
+   "word",
+   "A NOSE!"
+  ],
+  [
+   64.11,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   65.0,
+   "new place",
+   "the picture board fact: the snorkel"
+  ],
+  [
+   65.2,
+   "action",
+   "Dot swims under the water"
+  ],
+  [
+   65.3,
+   "action",
+   "bubbles"
+  ],
+  [
+   68.29,
+   "word",
+   "SNORKEL!"
+  ],
+  [
+   70.2,
+   "action",
+   "air at the tip"
+  ],
+  [
+   74.38,
+   "new place",
+   "the slow jungle river by Mango's tree Mango: a snorkel nose"
+  ],
+  [
+   74.39,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   74.74,
+   "action",
+   "mango hops"
+  ],
+  [
+   74.74,
+   "word",
+   "SNORKEL NOSE!"
+  ],
+  [
+   76.13,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   76.25,
+   "action",
+   "Mango swishes her tail"
+  ],
+  [
+   79.06,
+   "new place",
+   "the grassy bank by the river Dot on the far bank"
+  ],
+  [
+   79.08,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   79.26,
+   "action",
+   "dot walks"
+  ],
+  [
+   79.26,
+   "action",
+   "mango walks"
+  ],
+  [
+   82.06,
+   "action",
+   "dot hops"
+  ],
+  [
+   84.02,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   84.02,
+   "word",
+   "I DID IT!"
+  ],
+  [
+   85.0,
+   "new shot",
+   "the grassy bank by the river Mama: well done"
+  ],
+  [
+   85.02,
+   "action",
+   "tmama looks happy"
+  ],
+  [
+   85.1,
+   "action",
+   "tmama walks"
+  ],
+  [
+   86.49,
+   "action",
+   "tmama nods"
+  ],
+  [
+   86.71,
+   "word",
+   "WELL DONE!"
+  ],
+  [
+   88.73,
+   "action",
+   "tmama's snout wiggles"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "riverbend",
+   "say": "How can a little tapir swim under the water, and still breathe?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.8742083333333333,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.25
+    ],
+    [
+     "can",
+     0.25,
+     0.42
+    ],
+    [
+     "a",
+     0.42,
+     0.45
+    ],
+    [
+     "little",
+     0.45,
+     0.66
+    ],
+    [
+     "tapir",
+     0.66,
+     1.24
+    ],
+    [
+     "swim",
+     1.24,
+     1.66
+    ],
+    [
+     "under",
+     1.66,
+     1.81
+    ],
+    [
+     "the",
+     1.81,
+     1.92
+    ],
+    [
+     "water,",
+     1.92,
+     2.49
+    ],
+    [
+     "and",
+     2.78,
+     2.92
+    ],
+    [
+     "still",
+     2.92,
+     3.29
+    ],
+    [
+     "breathe?",
+     3.29,
+     3.87
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: breathe under water?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "riverbend",
+   "say": "So the friends set off for the fruit tree. But when they reach the river, the sun is hot, hot, hot!",
+   "t0": 4.6875,
+   "t1": 11.875,
+   "v0": 4.834208333333334,
+   "dur": 6.563541666666667,
+   "words": [
+    [
+     "So",
+     0.03,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.26
+    ],
+    [
+     "friends",
+     0.26,
+     0.7
+    ],
+    [
+     "set",
+     0.7,
+     0.95
+    ],
+    [
+     "off",
+     0.95,
+     1.18
+    ],
+    [
+     "for",
+     1.18,
+     1.38
+    ],
+    [
+     "the",
+     1.38,
+     1.47
+    ],
+    [
+     "fruit",
+     1.47,
+     1.79
+    ],
+    [
+     "tree.",
+     1.79,
+     2.3
+    ],
+    [
+     "But",
+     2.82,
+     2.93
+    ],
+    [
+     "when",
+     2.93,
+     3.07
+    ],
+    [
+     "they",
+     3.07,
+     3.22
+    ],
+    [
+     "reach",
+     3.22,
+     3.55
+    ],
+    [
+     "the",
+     3.55,
+     3.65
+    ],
+    [
+     "river,",
+     3.65,
+     4.15
+    ],
+    [
+     "the",
+     4.31,
+     4.39
+    ],
+    [
+     "sun",
+     4.39,
+     4.74
+    ],
+    [
+     "is",
+     4.74,
+     4.9
+    ],
+    [
+     "hot,",
+     4.9,
+     5.57
+    ],
+    [
+     "hot,",
+     5.57,
+     6.0
+    ],
+    [
+     "hot!",
+     6.0,
+     6.56
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the river: so hot",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "riverbend",
+   "say": "Phew! I'm so hot, Mama. My ears are hot, and even my nose is hot!",
+   "t0": 11.875,
+   "t1": 16.5625,
+   "v0": 11.93775,
+   "dur": 4.405333333333333,
+   "words": [
+    [
+     "Phew!",
+     0.01,
+     0.35
+    ],
+    [
+     "I'm",
+     0.35,
+     0.52
+    ],
+    [
+     "so",
+     0.52,
+     0.73
+    ],
+    [
+     "hot,",
+     0.73,
+     1.02
+    ],
+    [
+     "Mama.",
+     1.02,
+     1.42
+    ],
+    [
+     "My",
+     1.84,
+     1.97
+    ],
+    [
+     "ears",
+     1.97,
+     2.28
+    ],
+    [
+     "are",
+     2.28,
+     2.36
+    ],
+    [
+     "hot,",
+     2.36,
+     2.77
+    ],
+    [
+     "and",
+     2.77,
+     2.97
+    ],
+    [
+     "even",
+     2.97,
+     3.25
+    ],
+    [
+     "my",
+     3.25,
+     3.41
+    ],
+    [
+     "nose",
+     3.41,
+     3.77
+    ],
+    [
+     "is",
+     3.77,
+     3.9
+    ],
+    [
+     "hot!",
+     3.9,
+     4.4
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Dot: I'm so hot",
+   "who": "dot",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shallows",
+   "say": "Then let's do what tapirs love best. Into the water, to keep cool!",
+   "t0": 16.5625,
+   "t1": 21.5625,
+   "v0": 16.883083333333335,
+   "dur": 4.304833333333334,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.25
+    ],
+    [
+     "let's",
+     0.25,
+     0.56
+    ],
+    [
+     "do",
+     0.56,
+     0.74
+    ],
+    [
+     "what",
+     0.74,
+     0.9
+    ],
+    [
+     "tapirs",
+     0.9,
+     1.38
+    ],
+    [
+     "love",
+     1.38,
+     1.59
+    ],
+    [
+     "best.",
+     1.59,
+     2.13
+    ],
+    [
+     "Into",
+     2.6,
+     2.78
+    ],
+    [
+     "the",
+     2.78,
+     2.86
+    ],
+    [
+     "water,",
+     2.86,
+     3.33
+    ],
+    [
+     "to",
+     3.33,
+     3.51
+    ],
+    [
+     "keep",
+     3.51,
+     3.79
+    ],
+    [
+     "cool!",
+     3.79,
+     4.3
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: into the water",
+   "who": "tmama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shallows",
+   "say": "Tapirs spend hours in the water, every day, to keep cool. Splish, splash!",
+   "t0": 21.5625,
+   "t1": 27.5,
+   "v0": 21.727916666666673,
+   "dur": 5.505375,
+   "words": [
+    [
+     "Tapirs",
+     0.0,
+     0.53
+    ],
+    [
+     "spend",
+     0.53,
+     0.94
+    ],
+    [
+     "hours",
+     0.94,
+     1.38
+    ],
+    [
+     "in",
+     1.38,
+     1.47
+    ],
+    [
+     "the",
+     1.47,
+     1.55
+    ],
+    [
+     "water,",
+     1.55,
+     2.05
+    ],
+    [
+     "every",
+     2.05,
+     2.4
+    ],
+    [
+     "day,",
+     2.4,
+     2.68
+    ],
+    [
+     "to",
+     2.68,
+     2.8
+    ],
+    [
+     "keep",
+     2.8,
+     3.04
+    ],
+    [
+     "cool.",
+     3.04,
+     3.54
+    ],
+    [
+     "Splish,",
+     4.09,
+     4.71
+    ],
+    [
+     "splash!",
+     4.71,
+     5.5
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: hours in the water",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shallows",
+   "say": "Ahh! The cool water feels so good on my ears, and on my tummy too.",
+   "t0": 27.5,
+   "t1": 32.5,
+   "v0": 27.773291666666676,
+   "dur": 4.238875,
+   "words": [
+    [
+     "Ahh!",
+     0.01,
+     0.34
+    ],
+    [
+     "The",
+     0.5,
+     0.57
+    ],
+    [
+     "cool",
+     0.57,
+     0.9
+    ],
+    [
+     "water",
+     0.9,
+     1.19
+    ],
+    [
+     "feels",
+     1.19,
+     1.46
+    ],
+    [
+     "so",
+     1.46,
+     1.74
+    ],
+    [
+     "good",
+     1.74,
+     1.97
+    ],
+    [
+     "on",
+     1.97,
+     2.06
+    ],
+    [
+     "my",
+     2.06,
+     2.19
+    ],
+    [
+     "ears,",
+     2.19,
+     2.81
+    ],
+    [
+     "and",
+     3.04,
+     3.18
+    ],
+    [
+     "on",
+     3.18,
+     3.29
+    ],
+    [
+     "my",
+     3.29,
+     3.44
+    ],
+    [
+     "tummy",
+     3.44,
+     3.79
+    ],
+    [
+     "too.",
+     3.79,
+     4.239
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Dot: the cool water",
+   "who": "dot",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reedbed",
+   "say": "Dot wiggles her snout down into the water, and pulls up a soft water plant to munch.",
+   "t0": 32.5,
+   "t1": 38.75,
+   "v0": 32.55216666666667,
+   "dur": 5.91125,
+   "words": [
+    [
+     "Dot",
+     0.01,
+     0.47
+    ],
+    [
+     "wiggles",
+     0.47,
+     0.92
+    ],
+    [
+     "her",
+     0.92,
+     1.03
+    ],
+    [
+     "snout",
+     1.03,
+     1.62
+    ],
+    [
+     "down",
+     1.62,
+     1.94
+    ],
+    [
+     "into",
+     1.94,
+     2.12
+    ],
+    [
+     "the",
+     2.12,
+     2.21
+    ],
+    [
+     "water,",
+     2.21,
+     2.76
+    ],
+    [
+     "and",
+     3.19,
+     3.35
+    ],
+    [
+     "pulls",
+     3.35,
+     3.69
+    ],
+    [
+     "up",
+     3.69,
+     3.82
+    ],
+    [
+     "a",
+     3.82,
+     3.86
+    ],
+    [
+     "soft",
+     3.86,
+     4.49
+    ],
+    [
+     "water",
+     4.49,
+     4.84
+    ],
+    [
+     "plant",
+     4.84,
+     5.28
+    ],
+    [
+     "to",
+     5.28,
+     5.39
+    ],
+    [
+     "munch.",
+     5.39,
+     5.91
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a water plant",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "riverbend",
+   "say": "The fruit tree is over there, Dot, on the other side! But the river is so deep here.",
+   "t0": 38.75,
+   "t1": 44.0625,
+   "v0": 39.00341666666667,
+   "dur": 4.760375,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.07
+    ],
+    [
+     "fruit",
+     0.07,
+     0.38
+    ],
+    [
+     "tree",
+     0.38,
+     0.64
+    ],
+    [
+     "is",
+     0.64,
+     0.77
+    ],
+    [
+     "over",
+     0.77,
+     0.98
+    ],
+    [
+     "there,",
+     0.98,
+     1.31
+    ],
+    [
+     "Dot,",
+     1.45,
+     1.8
+    ],
+    [
+     "on",
+     1.8,
+     1.94
+    ],
+    [
+     "the",
+     1.94,
+     2.07
+    ],
+    [
+     "other",
+     2.07,
+     2.22
+    ],
+    [
+     "side!",
+     2.22,
+     2.74
+    ],
+    [
+     "But",
+     3.19,
+     3.32
+    ],
+    [
+     "the",
+     3.32,
+     3.4
+    ],
+    [
+     "river",
+     3.4,
+     3.78
+    ],
+    [
+     "is",
+     3.78,
+     3.94
+    ],
+    [
+     "so",
+     3.94,
+     4.14
+    ],
+    [
+     "deep",
+     4.14,
+     4.45
+    ],
+    [
+     "here.",
+     4.45,
+     4.76
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: the river is deep",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "riverbend",
+   "say": "That's okay! Tapirs are good swimmers. I could swim when I was just a few days old!",
+   "t0": 44.0625,
+   "t1": 49.375,
+   "v0": 44.303791666666676,
+   "dur": 4.715416666666667,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.26
+    ],
+    [
+     "okay!",
+     0.26,
+     0.91
+    ],
+    [
+     "Tapirs",
+     0.91,
+     1.32
+    ],
+    [
+     "are",
+     1.32,
+     1.39
+    ],
+    [
+     "good",
+     1.39,
+     1.62
+    ],
+    [
+     "swimmers.",
+     1.62,
+     2.28
+    ],
+    [
+     "I",
+     2.6,
+     2.69
+    ],
+    [
+     "could",
+     2.69,
+     2.87
+    ],
+    [
+     "swim",
+     2.87,
+     3.25
+    ],
+    [
+     "when",
+     3.25,
+     3.35
+    ],
+    [
+     "I",
+     3.35,
+     3.41
+    ],
+    [
+     "was",
+     3.41,
+     3.59
+    ],
+    [
+     "just",
+     3.59,
+     3.84
+    ],
+    [
+     "a",
+     3.84,
+     3.87
+    ],
+    [
+     "few",
+     3.87,
+     4.07
+    ],
+    [
+     "days",
+     4.07,
+     4.34
+    ],
+    [
+     "old!",
+     4.34,
+     4.71
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Dot: tapirs swim",
+   "who": "dot",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "riverbend",
+   "say": "Off you go, Dot. I'm right here behind you, all the way.",
+   "t0": 49.375,
+   "t1": 53.4375,
+   "v0": 49.559208333333345,
+   "dur": 3.643375,
+   "words": [
+    [
+     "Off",
+     0.02,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.36
+    ],
+    [
+     "go,",
+     0.36,
+     0.62
+    ],
+    [
+     "Dot.",
+     0.62,
+     1.2
+    ],
+    [
+     "I'm",
+     1.59,
+     1.77
+    ],
+    [
+     "right",
+     1.77,
+     2.01
+    ],
+    [
+     "here",
+     2.01,
+     2.24
+    ],
+    [
+     "behind",
+     2.24,
+     2.69
+    ],
+    [
+     "you,",
+     2.69,
+     2.91
+    ],
+    [
+     "all",
+     2.91,
+     3.16
+    ],
+    [
+     "the",
+     3.16,
+     3.23
+    ],
+    [
+     "way.",
+     3.23,
+     3.64
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: I'm right behind you",
+   "who": "tmama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "riverbend",
+   "say": "Dot paddles out, deeper, and deeper. Then down she goes, under the water!",
+   "t0": 53.4375,
+   "t1": 59.375,
+   "v0": 53.74258333333334,
+   "dur": 5.215333333333334,
+   "words": [
+    [
+     "Dot",
+     0.01,
+     0.35
+    ],
+    [
+     "paddles",
+     0.35,
+     0.88
+    ],
+    [
+     "out,",
+     0.88,
+     1.42
+    ],
+    [
+     "deeper,",
+     1.42,
+     1.87
+    ],
+    [
+     "and",
+     1.87,
+     2.03
+    ],
+    [
+     "deeper.",
+     2.03,
+     2.5
+    ],
+    [
+     "Then",
+     3.07,
+     3.31
+    ],
+    [
+     "down",
+     3.31,
+     3.62
+    ],
+    [
+     "she",
+     3.62,
+     3.81
+    ],
+    [
+     "goes,",
+     3.81,
+     4.35
+    ],
+    [
+     "under",
+     4.35,
+     4.57
+    ],
+    [
+     "the",
+     4.57,
+     4.67
+    ],
+    [
+     "water!",
+     4.67,
+     5.21
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Dot swims out and goes under",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "riverbend",
+   "say": "Where did Dot go? I can only see the tip of her nose, poking up out of the water!",
+   "t0": 59.375,
+   "t1": 65.0,
+   "v0": 59.497916666666676,
+   "dur": 5.138083333333333,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.23
+    ],
+    [
+     "did",
+     0.23,
+     0.37
+    ],
+    [
+     "Dot",
+     0.37,
+     0.7
+    ],
+    [
+     "go?",
+     0.7,
+     1.17
+    ],
+    [
+     "I",
+     1.68,
+     1.76
+    ],
+    [
+     "can",
+     1.76,
+     1.96
+    ],
+    [
+     "only",
+     1.96,
+     2.29
+    ],
+    [
+     "see",
+     2.29,
+     2.52
+    ],
+    [
+     "the",
+     2.52,
+     2.61
+    ],
+    [
+     "tip",
+     2.61,
+     2.87
+    ],
+    [
+     "of",
+     2.87,
+     2.96
+    ],
+    [
+     "her",
+     2.96,
+     3.05
+    ],
+    [
+     "nose,",
+     3.05,
+     3.7
+    ],
+    [
+     "poking",
+     3.77,
+     4.23
+    ],
+    [
+     "up",
+     4.23,
+     4.35
+    ],
+    [
+     "out",
+     4.35,
+     4.44
+    ],
+    [
+     "of",
+     4.44,
+     4.53
+    ],
+    [
+     "the",
+     4.53,
+     4.61
+    ],
+    [
+     "water!",
+     4.61,
+     5.138
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: only a nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Under the water, a tapir's snout works like a snorkel. With just the tip up in the air, it can stay under for several minutes.",
+   "t0": 65.0,
+   "t1": 74.375,
+   "v0": 65.17600000000002,
+   "dur": 8.861916666666668,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.28
+    ],
+    [
+     "the",
+     0.28,
+     0.38
+    ],
+    [
+     "water,",
+     0.38,
+     1.01
+    ],
+    [
+     "a",
+     1.18,
+     1.26
+    ],
+    [
+     "tapir's",
+     1.26,
+     2.06
+    ],
+    [
+     "snout",
+     2.06,
+     2.51
+    ],
+    [
+     "works",
+     2.51,
+     2.92
+    ],
+    [
+     "like",
+     2.92,
+     3.08
+    ],
+    [
+     "a",
+     3.08,
+     3.11
+    ],
+    [
+     "snorkel.",
+     3.11,
+     3.88
+    ],
+    [
+     "With",
+     4.5,
+     4.67
+    ],
+    [
+     "just",
+     4.67,
+     4.95
+    ],
+    [
+     "the",
+     4.95,
+     5.02
+    ],
+    [
+     "tip",
+     5.02,
+     5.32
+    ],
+    [
+     "up",
+     5.32,
+     5.56
+    ],
+    [
+     "in",
+     5.56,
+     5.7
+    ],
+    [
+     "the",
+     5.7,
+     5.87
+    ],
+    [
+     "air,",
+     5.87,
+     6.29
+    ],
+    [
+     "it",
+     6.63,
+     6.75
+    ],
+    [
+     "can",
+     6.75,
+     6.91
+    ],
+    [
+     "stay",
+     6.91,
+     7.34
+    ],
+    [
+     "under",
+     7.34,
+     7.62
+    ],
+    [
+     "for",
+     7.62,
+     7.8
+    ],
+    [
+     "several",
+     7.8,
+     8.27
+    ],
+    [
+     "minutes.",
+     8.27,
+     8.86
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the snorkel",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "riverbend",
+   "say": "A snorkel nose! I'll swing along the branches, and meet you over there.",
+   "t0": 74.375,
+   "t1": 79.0625,
+   "v0": 74.5779166666667,
+   "dur": 4.06825,
+   "words": [
+    [
+     "A",
+     0.13,
+     0.16
+    ],
+    [
+     "snorkel",
+     0.16,
+     0.58
+    ],
+    [
+     "nose!",
+     0.58,
+     1.1
+    ],
+    [
+     "I'll",
+     1.55,
+     1.67
+    ],
+    [
+     "swing",
+     1.67,
+     1.99
+    ],
+    [
+     "along",
+     1.99,
+     2.3
+    ],
+    [
+     "the",
+     2.3,
+     2.38
+    ],
+    [
+     "branches,",
+     2.38,
+     3.04
+    ],
+    [
+     "and",
+     3.04,
+     3.2
+    ],
+    [
+     "meet",
+     3.2,
+     3.43
+    ],
+    [
+     "you",
+     3.43,
+     3.56
+    ],
+    [
+     "over",
+     3.56,
+     3.73
+    ],
+    [
+     "there.",
+     3.73,
+     4.068
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: a snorkel nose",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "Up comes Dot, on the far bank, dripping wet and very proud. I swam all the way across!",
+   "t0": 79.0625,
+   "t1": 85.0,
+   "v0": 79.18616666666671,
+   "dur": 5.527083333333334,
+   "words": [
+    [
+     "Up",
+     0.0,
+     0.16
+    ],
+    [
+     "comes",
+     0.16,
+     0.47
+    ],
+    [
+     "Dot,",
+     0.47,
+     0.85
+    ],
+    [
+     "on",
+     0.85,
+     0.99
+    ],
+    [
+     "the",
+     0.99,
+     1.05
+    ],
+    [
+     "far",
+     1.05,
+     1.35
+    ],
+    [
+     "bank,",
+     1.35,
+     1.84
+    ],
+    [
+     "dripping",
+     1.84,
+     2.24
+    ],
+    [
+     "wet",
+     2.24,
+     2.49
+    ],
+    [
+     "and",
+     2.49,
+     2.64
+    ],
+    [
+     "very",
+     2.64,
+     2.87
+    ],
+    [
+     "proud.",
+     2.87,
+     3.44
+    ],
+    [
+     "I",
+     3.85,
+     3.94
+    ],
+    [
+     "swam",
+     3.94,
+     4.37
+    ],
+    [
+     "all",
+     4.37,
+     4.59
+    ],
+    [
+     "the",
+     4.59,
+     4.66
+    ],
+    [
+     "way",
+     4.66,
+     4.83
+    ],
+    [
+     "across!",
+     4.83,
+     5.527
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Dot on the far bank",
+   "who": "dot",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "Here I come too! Well done, Dot. What a strong little swimmer you are.",
+   "t0": 85.0,
+   "t1": 90.16087500000005,
+   "v0": 85.25325000000005,
+   "dur": 4.487625,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.24
+    ],
+    [
+     "I",
+     0.24,
+     0.34
+    ],
+    [
+     "come",
+     0.34,
+     0.62
+    ],
+    [
+     "too!",
+     0.62,
+     1.02
+    ],
+    [
+     "Well",
+     1.24,
+     1.46
+    ],
+    [
+     "done,",
+     1.46,
+     1.77
+    ],
+    [
+     "Dot.",
+     1.77,
+     2.28
+    ],
+    [
+     "What",
+     2.71,
+     2.82
+    ],
+    [
+     "a",
+     2.82,
+     2.85
+    ],
+    [
+     "strong",
+     2.85,
+     3.3
+    ],
+    [
+     "little",
+     3.3,
+     3.48
+    ],
+    [
+     "swimmer",
+     3.48,
+     3.87
+    ],
+    [
+     "you",
+     3.87,
+     4.1
+    ],
+    [
+     "are.",
+     4.1,
+     4.488
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: well done",
+   "who": "tmama",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

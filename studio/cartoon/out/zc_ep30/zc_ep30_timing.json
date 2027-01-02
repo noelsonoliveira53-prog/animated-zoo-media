@@ -1,0 +1,7521 @@
+{
+ "id": "zc_ep30",
+ "total": 369.55216666666666,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625,
+  181.25,
+  181.875,
+  182.5,
+  183.125,
+  183.75,
+  184.375,
+  185.0,
+  185.625,
+  186.25,
+  186.875,
+  187.5,
+  188.125,
+  188.75,
+  189.375,
+  190.0,
+  190.625,
+  191.25,
+  191.875,
+  192.5,
+  193.125,
+  193.75,
+  194.375,
+  195.0,
+  195.625,
+  196.25,
+  196.875,
+  197.5,
+  198.125,
+  198.75,
+  199.375,
+  200.0,
+  200.625,
+  201.25,
+  201.875,
+  202.5,
+  203.125,
+  203.75,
+  204.375,
+  205.0,
+  205.625,
+  206.25,
+  206.875,
+  207.5,
+  208.125,
+  208.75,
+  209.375,
+  210.0,
+  210.625,
+  211.25,
+  211.875,
+  212.5,
+  213.125,
+  213.75,
+  214.375,
+  215.0,
+  215.625,
+  216.25,
+  216.875,
+  217.5,
+  218.125,
+  218.75,
+  219.375,
+  220.0,
+  220.625,
+  221.25,
+  221.875,
+  222.5,
+  223.125,
+  223.75,
+  224.375,
+  225.0,
+  225.625,
+  226.25,
+  226.875,
+  227.5,
+  228.125,
+  228.75,
+  229.375,
+  230.0,
+  230.625,
+  231.25,
+  231.875,
+  232.5,
+  233.125,
+  233.75,
+  234.375,
+  235.0,
+  235.625,
+  236.25,
+  236.875,
+  237.5,
+  238.125,
+  238.75,
+  239.375,
+  240.0,
+  240.625,
+  241.25,
+  241.875,
+  242.5,
+  243.125,
+  243.75,
+  244.375,
+  245.0,
+  245.625,
+  246.25,
+  246.875,
+  247.5,
+  248.125,
+  248.75,
+  249.375,
+  250.0,
+  250.625,
+  251.25,
+  251.875,
+  252.5,
+  253.125,
+  253.75,
+  254.375,
+  255.0,
+  255.625,
+  256.25,
+  256.875,
+  257.5,
+  258.125,
+  258.75,
+  259.375,
+  260.0,
+  260.625,
+  261.25,
+  261.875,
+  262.5,
+  263.125,
+  263.75,
+  264.375,
+  265.0,
+  265.625,
+  266.25,
+  266.875,
+  267.5,
+  268.125,
+  268.75,
+  269.375,
+  270.0,
+  270.625,
+  271.25,
+  271.875,
+  272.5,
+  273.125,
+  273.75,
+  274.375,
+  275.0,
+  275.625,
+  276.25,
+  276.875,
+  277.5,
+  278.125,
+  278.75,
+  279.375,
+  280.0,
+  280.625,
+  281.25,
+  281.875,
+  282.5,
+  283.125,
+  283.75,
+  284.375,
+  285.0,
+  285.625,
+  286.25,
+  286.875,
+  287.5,
+  288.125,
+  288.75,
+  289.375,
+  290.0,
+  290.625,
+  291.25,
+  291.875,
+  292.5,
+  293.125,
+  293.75,
+  294.375,
+  295.0,
+  295.625,
+  296.25,
+  296.875,
+  297.5,
+  298.125,
+  298.75,
+  299.375,
+  300.0,
+  300.625,
+  301.25,
+  301.875,
+  302.5,
+  303.125,
+  303.75,
+  304.375,
+  305.0,
+  305.625,
+  306.25,
+  306.875,
+  307.5,
+  308.125,
+  308.75,
+  309.375,
+  310.0,
+  310.625,
+  311.25,
+  311.875,
+  312.5,
+  313.125,
+  313.75,
+  314.375,
+  315.0,
+  315.625,
+  316.25,
+  316.875,
+  317.5,
+  318.125,
+  318.75,
+  319.375,
+  320.0,
+  320.625,
+  321.25,
+  321.875,
+  322.5,
+  323.125,
+  323.75,
+  324.375,
+  325.0,
+  325.625,
+  326.25,
+  326.875,
+  327.5,
+  328.125,
+  328.75,
+  329.375,
+  330.0,
+  330.625,
+  331.25,
+  331.875,
+  332.5,
+  333.125,
+  333.75,
+  334.375,
+  335.0,
+  335.625,
+  336.25,
+  336.875,
+  337.5,
+  338.125,
+  338.75,
+  339.375,
+  340.0,
+  340.625,
+  341.25,
+  341.875,
+  342.5,
+  343.125,
+  343.75,
+  344.375,
+  345.0,
+  345.625,
+  346.25,
+  346.875,
+  347.5,
+  348.125,
+  348.75,
+  349.375,
+  350.0,
+  350.625,
+  351.25,
+  351.875,
+  352.5,
+  353.125,
+  353.75,
+  354.375,
+  355.0,
+  355.625,
+  356.25,
+  356.875,
+  357.5,
+  358.125,
+  358.75,
+  359.375,
+  360.0,
+  360.625,
+  361.25,
+  361.875,
+  362.5,
+  363.125,
+  363.75,
+  364.375,
+  365.0,
+  365.625,
+  366.25,
+  366.875,
+  367.5,
+  368.125,
+  368.75,
+  369.375
+ ],
+ "plan": {
+  "length": 369.6,
+  "shots": 68,
+  "visual_changes": 492,
+  "mean_gap": 0.75,
+  "longest_gap": 5.16,
+  "longest_gap_at": 343.6,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "zoo_eve",
+   "intro_gate",
+   "intro_logo",
+   "canopy",
+   "zoo",
+   "arctic_eve"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 31,
+  "longest_without_question": 37.1,
+  "first_words_at": 0.42,
+  "shot_mean": 5.43,
+  "main_intro": {
+   "at": [
+    16.6,
+    353.8
+   ],
+   "seconds": 30.2
+  },
+  "fails": [],
+  "words_placed": "666/666",
+  "sync": {
+   "pauses_checked": 66,
+   "onset_err_mean_ms": 28.0,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 67,
+   "cuts_on_the_half_beat": 67,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny savanna hook: the tail"
+  ],
+  [
+   0.1,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   0.2,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   2.37,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   4.32,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the sunny savanna hook: big or tiny?"
+  ],
+  [
+   4.79,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   4.89,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   5.25,
+   "sign",
+   "BIG"
+  ],
+  [
+   5.6,
+   "sign",
+   "TINY"
+  ],
+  [
+   9.12,
+   "thinking dot",
+   "1"
+  ],
+  [
+   9.79,
+   "thinking dot",
+   "2"
+  ],
+  [
+   10.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   10.95,
+   "answer",
+   "BIG"
+  ],
+  [
+   12.19,
+   "new place",
+   "the zoo at sunset hook: Milo"
+  ],
+  [
+   12.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   15.09,
+   "action",
+   "milo hops"
+  ],
+  [
+   15.09,
+   "word",
+   "GUESS!"
+  ],
+  [
+   16.56,
+   "action",
+   "a hot-air balloon rises far away"
+  ],
+  [
+   16.56,
+   "action",
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   16.56,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   16.56,
+   "new place",
+   "the zoo gate (main intro) INTRO 1: the sky"
+  ],
+  [
+   16.61,
+   "action",
+   "Milo flies across the sky, under the sun"
+  ],
+  [
+   17.36,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   19.69,
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
+  ],
+  [
+   19.88,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   20.16,
+   "action",
+   "a flower pops up"
+  ],
+  [
+   20.19,
+   "action",
+   "mango pops up"
+  ],
+  [
+   20.51,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   20.63,
+   "action",
+   "Milo swoops in and lands on the arch"
+  ],
+  [
+   20.82,
+   "action",
+   "tula pops up"
+  ],
+  [
+   21.13,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   21.25,
+   "action",
+   "sandy nods"
+  ],
+  [
+   21.25,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   21.44,
+   "action",
+   "clover pops up"
+  ],
+  [
+   21.56,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   21.56,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   21.76,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   22.03,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   22.5,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   22.81,
+   "action",
+   "out of the flash"
+  ],
+  [
+   22.81,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   22.81,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   23.0,
+   "action",
+   "the badge pops"
+  ],
+  [
+   23.57,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   23.73,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   23.88,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   24.04,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   24.2,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   24.35,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   24.51,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   24.66,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   24.7,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   24.7,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   24.7,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   25.0,
+   "action",
+   "a firework"
+  ],
+  [
+   25.0,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   25.16,
+   "action",
+   "a firework"
+  ],
+  [
+   25.31,
+   "action",
+   "confetti"
+  ],
+  [
+   25.31,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   25.41,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   25.62,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   25.74,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   25.94,
+   "action",
+   "a firework"
+  ],
+  [
+   26.13,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   26.44,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   26.56,
+   "action",
+   "a firework"
+  ],
+  [
+   26.75,
+   "action",
+   "mango pops up"
+  ],
+  [
+   26.75,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   27.07,
+   "action",
+   "clover pops up"
+  ],
+  [
+   27.07,
+   "action",
+   "tula pops up"
+  ],
+  [
+   27.19,
+   "action",
+   "a firework"
+  ],
+  [
+   27.38,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   27.5,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   27.66,
+   "action",
+   "a firework"
+  ],
+  [
+   28.12,
+   "action",
+   "a firework"
+  ],
+  [
+   28.12,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   28.25,
+   "action",
+   "T word lights up"
+  ],
+  [
+   28.27,
+   "action",
+   "a firework"
+  ],
+  [
+   28.43,
+   "action",
+   "A word lights up"
+  ],
+  [
+   29.14,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   29.63,
+   "action",
+   "Milo flips"
+  ],
+  [
+   29.63,
+   "action",
+   "a firework"
+  ],
+  [
+   29.63,
+   "action",
+   "confetti"
+  ],
+  [
+   29.63,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   29.63,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   29.63,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   29.75,
+   "action",
+   "a firework"
+  ],
+  [
+   29.93,
+   "action",
+   "a firework"
+  ],
+  [
+   29.93,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   30.05,
+   "action",
+   "a firework"
+  ],
+  [
+   30.94,
+   "new place",
+   "the picture board (blue) three tails"
+  ],
+  [
+   31.18,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   32.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.39,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   35.58,
+   "word",
+   "GUESS!"
+  ],
+  [
+   36.56,
+   "new place",
+   "the sunny savanna tail 1"
+  ],
+  [
+   36.66,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   39.17,
+   "word",
+   "STRIPES!"
+  ],
+  [
+   40.35,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   40.35,
+   "word",
+   "TUFT!"
+  ],
+  [
+   41.86,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   42.81,
+   "new shot",
+   "the sunny savanna the flies"
+  ],
+  [
+   42.91,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   46.41,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   46.41,
+   "word",
+   "BUZZ!"
+  ],
+  [
+   47.81,
+   "new shot",
+   "the sunny savanna question 1a"
+  ],
+  [
+   47.91,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   48.01,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   48.63,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   48.98,
+   "sign",
+   "ELEPHANT"
+  ],
+  [
+   51.58,
+   "thinking dot",
+   "1"
+  ],
+  [
+   52.25,
+   "thinking dot",
+   "2"
+  ],
+  [
+   52.93,
+   "thinking dot",
+   "3"
+  ],
+  [
+   53.41,
+   "answer",
+   "ZEBRA"
+  ],
+  [
+   54.69,
+   "new shot",
+   "the sunny savanna the zebra"
+  ],
+  [
+   54.74,
+   "action",
+   "zeb looks happy"
+  ],
+  [
+   54.83,
+   "action",
+   "the bush moves away: it is the zebra"
+  ],
+  [
+   55.39,
+   "action",
+   "zeb nods"
+  ],
+  [
+   56.08,
+   "word",
+   "ZEBRA!"
+  ],
+  [
+   57.5,
+   "new shot",
+   "the sunny savanna swish the flies"
+  ],
+  [
+   57.6,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   60.23,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   63.89,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   63.89,
+   "word",
+   "SWISH!"
+  ],
+  [
+   65.0,
+   "new shot",
+   "the sunny savanna count the flies"
+  ],
+  [
+   66.79,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   66.79,
+   "word",
+   "1"
+  ],
+  [
+   67.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   67.05,
+   "word",
+   "2"
+  ],
+  [
+   67.25,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   67.25,
+   "word",
+   "3"
+  ],
+  [
+   67.9,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   67.9,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   69.69,
+   "new place",
+   "the zoo at sunset swish your arm"
+  ],
+  [
+   70.0,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.5,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.5,
+   "word",
+   "SWISH!"
+  ],
+  [
+   75.09,
+   "action",
+   "milo hops"
+  ],
+  [
+   76.56,
+   "new place",
+   "the sunny savanna two zebras"
+  ],
+  [
+   76.61,
+   "action",
+   "zeb looks happy"
+  ],
+  [
+   76.61,
+   "action",
+   "zeb2 looks happy"
+  ],
+  [
+   78.05,
+   "action",
+   "zeb nods"
+  ],
+  [
+   79.19,
+   "action",
+   "zeb2 nods"
+  ],
+  [
+   79.19,
+   "word",
+   "FRIENDS!"
+  ],
+  [
+   81.88,
+   "new shot",
+   "the sunny savanna question 1b"
+  ],
+  [
+   81.97,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   85.52,
+   "sign",
+   "YES"
+  ],
+  [
+   85.87,
+   "sign",
+   "NO"
+  ],
+  [
+   87.22,
+   "thinking dot",
+   "1"
+  ],
+  [
+   87.89,
+   "thinking dot",
+   "2"
+  ],
+  [
+   88.56,
+   "thinking dot",
+   "3"
+  ],
+  [
+   89.05,
+   "answer",
+   "YES"
+  ],
+  [
+   90.31,
+   "new shot",
+   "the sunny savanna swish for a friend"
+  ],
+  [
+   90.36,
+   "action",
+   "zeb2 looks happy"
+  ],
+  [
+   90.41,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   90.47,
+   "word",
+   "YES!"
+  ],
+  [
+   91.02,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   92.38,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   94.07,
+   "action",
+   "zeb2 nods"
+  ],
+  [
+   94.07,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   95.0,
+   "new shot",
+   "the sunny savanna grassy plains"
+  ],
+  [
+   95.27,
+   "action",
+   "zeb walks"
+  ],
+  [
+   97.33,
+   "word",
+   "GRASS!"
+  ],
+  [
+   98.39,
+   "action",
+   "zeb2 nods"
+  ],
+  [
+   99.38,
+   "new shot",
+   "the sunny savanna munch grass"
+  ],
+  [
+   99.87,
+   "action",
+   "the zebra bends down to the grass"
+  ],
+  [
+   101.09,
+   "action",
+   "the zebra munches"
+  ],
+  [
+   101.09,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   104.38,
+   "new shot",
+   "the sunny savanna say it: swish the flies"
+  ],
+  [
+   104.47,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   104.6,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   106.49,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   107.62,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   108.44,
+   "new shot",
+   "the sunny savanna question 1c"
+  ],
+  [
+   108.54,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   111.73,
+   "sign",
+   "FLIES"
+  ],
+  [
+   112.08,
+   "sign",
+   "LEAVES"
+  ],
+  [
+   113.82,
+   "thinking dot",
+   "1"
+  ],
+  [
+   114.49,
+   "thinking dot",
+   "2"
+  ],
+  [
+   115.16,
+   "thinking dot",
+   "3"
+  ],
+  [
+   115.65,
+   "answer",
+   "FLIES"
+  ],
+  [
+   116.88,
+   "new shot",
+   "the sunny savanna great job 1"
+  ],
+  [
+   116.89,
+   "action",
+   "zeb looks happy"
+  ],
+  [
+   117.08,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   117.08,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   117.78,
+   "word",
+   "GREAT!"
+  ],
+  [
+   120.31,
+   "new place",
+   "the treetops tail 2"
+  ],
+  [
+   121.24,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   122.85,
+   "word",
+   "LONG!"
+  ],
+  [
+   124.38,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   124.38,
+   "word",
+   "CURLY!"
+  ],
+  [
+   127.81,
+   "new shot",
+   "the treetops question 2a"
+  ],
+  [
+   128.21,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   128.43,
+   "sign",
+   "MONKEY"
+  ],
+  [
+   128.78,
+   "sign",
+   "GIRAFFE"
+  ],
+  [
+   131.26,
+   "thinking dot",
+   "1"
+  ],
+  [
+   131.94,
+   "thinking dot",
+   "2"
+  ],
+  [
+   132.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   133.1,
+   "answer",
+   "MONKEY"
+  ],
+  [
+   134.38,
+   "new shot",
+   "the treetops it is Mango"
+  ],
+  [
+   134.52,
+   "action",
+   "Mango swings down on her tail"
+  ],
+  [
+   135.51,
+   "word",
+   "MONKEY!"
+  ],
+  [
+   136.41,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   136.41,
+   "word",
+   "HELLO!"
+  ],
+  [
+   137.81,
+   "new shot",
+   "the treetops grab and hold"
+  ],
+  [
+   140.85,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   142.5,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   142.5,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   143.44,
+   "new place",
+   "the picture board (blue) board: extra hand"
+  ],
+  [
+   145.46,
+   "action",
+   "a big hand shows"
+  ],
+  [
+   145.46,
+   "word",
+   "EXTRA HAND!"
+  ],
+  [
+   145.92,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   146.88,
+   "new place",
+   "the zoo gate squeeze your hands"
+  ],
+  [
+   147.05,
+   "action",
+   "milo hops"
+  ],
+  [
+   149.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   149.91,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   152.51,
+   "action",
+   "milo hops"
+  ],
+  [
+   154.06,
+   "new place",
+   "the treetops question 2b"
+  ],
+  [
+   155.0,
+   "action",
+   "ms nods"
+  ],
+  [
+   158.14,
+   "sign",
+   "YES"
+  ],
+  [
+   158.49,
+   "sign",
+   "NO"
+  ],
+  [
+   159.81,
+   "thinking dot",
+   "1"
+  ],
+  [
+   160.48,
+   "thinking dot",
+   "2"
+  ],
+  [
+   161.16,
+   "thinking dot",
+   "3"
+  ],
+  [
+   161.64,
+   "answer",
+   "YES"
+  ],
+  [
+   162.81,
+   "new shot",
+   "the treetops upside down"
+  ],
+  [
+   163.53,
+   "action",
+   "Mango swings down on her tail"
+  ],
+  [
+   165.57,
+   "action",
+   "her arms dangle"
+  ],
+  [
+   165.57,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   165.57,
+   "word",
+   "WHEE!"
+  ],
+  [
+   166.56,
+   "new shot",
+   "the treetops hands free for fruit"
+  ],
+  [
+   166.61,
+   "action",
+   "mf looks happy"
+  ],
+  [
+   169.32,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   169.32,
+   "word",
+   "1"
+  ],
+  [
+   170.01,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   170.01,
+   "word",
+   "2"
+  ],
+  [
+   171.88,
+   "new place",
+   "the picture board (pink) board: longer than her body"
+  ],
+  [
+   172.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   173.03,
+   "word",
+   "LONGER!"
+  ],
+  [
+   173.76,
+   "action",
+   "m nods"
+  ],
+  [
+   176.25,
+   "new place",
+   "the treetops swing tree to tree"
+  ],
+  [
+   178.13,
+   "action",
+   "Mango swings along"
+  ],
+  [
+   180.21,
+   "word",
+   "SWING!"
+  ],
+  [
+   181.25,
+   "new shot",
+   "the treetops question 2c"
+  ],
+  [
+   182.92,
+   "action",
+   "ms nods"
+  ],
+  [
+   182.92,
+   "sign",
+   "SHORT"
+  ],
+  [
+   183.27,
+   "sign",
+   "LONG"
+  ],
+  [
+   184.54,
+   "thinking dot",
+   "1"
+  ],
+  [
+   185.21,
+   "thinking dot",
+   "2"
+  ],
+  [
+   185.88,
+   "thinking dot",
+   "3"
+  ],
+  [
+   186.37,
+   "answer",
+   "LONG"
+  ],
+  [
+   187.5,
+   "new shot",
+   "the treetops long and strong"
+  ],
+  [
+   187.55,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   187.85,
+   "word",
+   "LONG!"
+  ],
+  [
+   188.92,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   191.56,
+   "new shot",
+   "the treetops say it: grab and hold on"
+  ],
+  [
+   191.85,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   194.38,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   195.94,
+   "new place",
+   "the picture board (blue) question 2d"
+  ],
+  [
+   198.9,
+   "sign",
+   "GRAB"
+  ],
+  [
+   199.25,
+   "sign",
+   "FLIES"
+  ],
+  [
+   201.6,
+   "thinking dot",
+   "1"
+  ],
+  [
+   202.27,
+   "thinking dot",
+   "2"
+  ],
+  [
+   202.94,
+   "thinking dot",
+   "3"
+  ],
+  [
+   203.43,
+   "answer",
+   "GRAB"
+  ],
+  [
+   204.69,
+   "new place",
+   "the treetops super"
+  ],
+  [
+   204.71,
+   "action",
+   "ms looks happy"
+  ],
+  [
+   205.4,
+   "action",
+   "ms nods"
+  ],
+  [
+   205.4,
+   "word",
+   "SUPER!"
+  ],
+  [
+   206.88,
+   "new place",
+   "the Arctic shore in the evening tail 3"
+  ],
+  [
+   207.61,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   209.18,
+   "word",
+   "WHITE!"
+  ],
+  [
+   210.53,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   210.53,
+   "word",
+   "FLUFFY!"
+  ],
+  [
+   213.12,
+   "new shot",
+   "the Arctic shore in the evening question 3a"
+  ],
+  [
+   213.43,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   213.76,
+   "sign",
+   "FOX"
+  ],
+  [
+   214.11,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   216.51,
+   "thinking dot",
+   "1"
+  ],
+  [
+   217.18,
+   "thinking dot",
+   "2"
+  ],
+  [
+   217.85,
+   "thinking dot",
+   "3"
+  ],
+  [
+   218.34,
+   "answer",
+   "FOX"
+  ],
+  [
+   219.69,
+   "new shot",
+   "the Arctic shore in the evening the fox"
+  ],
+  [
+   219.74,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   219.76,
+   "action",
+   "the snow drift goes: it is the fox"
+  ],
+  [
+   220.87,
+   "action",
+   "fox nods"
+  ],
+  [
+   221.58,
+   "word",
+   "FOX!"
+  ],
+  [
+   223.12,
+   "new shot",
+   "the Arctic shore in the evening cold and snowy"
+  ],
+  [
+   227.08,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   227.91,
+   "action",
+   "fox nods"
+  ],
+  [
+   227.91,
+   "word",
+   "SNOWY!"
+  ],
+  [
+   230.62,
+   "new shot",
+   "the Arctic shore in the evening the fox curls up"
+  ],
+  [
+   232.57,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   233.72,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   233.72,
+   "word",
+   "WRAP!"
+  ],
+  [
+   236.56,
+   "new shot",
+   "the Arctic shore in the evening question 3b"
+  ],
+  [
+   236.96,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   239.12,
+   "sign",
+   "BLANKET"
+  ],
+  [
+   239.47,
+   "sign",
+   "HAT"
+  ],
+  [
+   241.0,
+   "thinking dot",
+   "1"
+  ],
+  [
+   241.67,
+   "thinking dot",
+   "2"
+  ],
+  [
+   242.34,
+   "thinking dot",
+   "3"
+  ],
+  [
+   242.83,
+   "answer",
+   "BLANKET"
+  ],
+  [
+   244.06,
+   "new shot",
+   "the Arctic shore in the evening a warm blanket"
+  ],
+  [
+   244.34,
+   "word",
+   "BLANKET!"
+  ],
+  [
+   246.1,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   248.89,
+   "word",
+   "COZY!"
+  ],
+  [
+   250.0,
+   "new place",
+   "the zoo at sunset wrap your arms"
+  ],
+  [
+   250.14,
+   "action",
+   "milo hops"
+  ],
+  [
+   253.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   253.91,
+   "word",
+   "HUG!"
+  ],
+  [
+   256.26,
+   "action",
+   "milo hops"
+  ],
+  [
+   257.81,
+   "new place",
+   "the Arctic shore in the evening count the snowflakes"
+  ],
+  [
+   261.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   261.13,
+   "word",
+   "1"
+  ],
+  [
+   261.47,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   261.47,
+   "word",
+   "2"
+  ],
+  [
+   261.72,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   261.72,
+   "word",
+   "3"
+  ],
+  [
+   262.5,
+   "new shot",
+   "the Arctic shore in the evening question 3c"
+  ],
+  [
+   262.9,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   264.88,
+   "sign",
+   "WARM"
+  ],
+  [
+   265.23,
+   "sign",
+   "COLD"
+  ],
+  [
+   266.69,
+   "thinking dot",
+   "1"
+  ],
+  [
+   267.37,
+   "thinking dot",
+   "2"
+  ],
+  [
+   268.04,
+   "thinking dot",
+   "3"
+  ],
+  [
+   268.53,
+   "answer",
+   "WARM"
+  ],
+  [
+   269.69,
+   "new shot",
+   "the Arctic shore in the evening good morning fox"
+  ],
+  [
+   269.96,
+   "word",
+   "WARM!"
+  ],
+  [
+   270.44,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   270.64,
+   "action",
+   "fox nods"
+  ],
+  [
+   270.64,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   273.41,
+   "action",
+   "fox nods"
+  ],
+  [
+   274.38,
+   "new shot",
+   "the Arctic shore in the evening say it: a warm blanket"
+  ],
+  [
+   274.53,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   276.57,
+   "action",
+   "the fox swishes its tail"
+  ],
+  [
+   278.11,
+   "action",
+   "fox nods"
+  ],
+  [
+   279.06,
+   "new shot",
+   "the Arctic shore in the evening question 3d"
+  ],
+  [
+   279.46,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   282.86,
+   "sign",
+   "SLEEPS"
+  ],
+  [
+   283.21,
+   "sign",
+   "EATS"
+  ],
+  [
+   285.15,
+   "thinking dot",
+   "1"
+  ],
+  [
+   285.82,
+   "thinking dot",
+   "2"
+  ],
+  [
+   286.5,
+   "thinking dot",
+   "3"
+  ],
+  [
+   286.98,
+   "answer",
+   "SLEEPS"
+  ],
+  [
+   288.12,
+   "new shot",
+   "the Arctic shore in the evening you remembered"
+  ],
+  [
+   288.14,
+   "action",
+   "fox looks happy"
+  ],
+  [
+   289.38,
+   "action",
+   "fox nods"
+  ],
+  [
+   289.38,
+   "word",
+   "YES!"
+  ],
+  [
+   291.25,
+   "new place",
+   "the zoo at sunset quiz time"
+  ],
+  [
+   293.93,
+   "action",
+   "milo hops"
+  ],
+  [
+   293.93,
+   "word",
+   "QUIZ TIME!"
+  ],
+  [
+   295.31,
+   "new place",
+   "the picture board quiz 1"
+  ],
+  [
+   295.41,
+   "action",
+   "the flies buzz"
+  ],
+  [
+   295.51,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   296.87,
+   "action",
+   "the flies buzz across"
+  ],
+  [
+   298.03,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   298.38,
+   "sign",
+   "FOX"
+  ],
+  [
+   299.02,
+   "action",
+   "the flies buzz back"
+  ],
+  [
+   300.27,
+   "thinking dot",
+   "1"
+  ],
+  [
+   300.94,
+   "thinking dot",
+   "2"
+  ],
+  [
+   301.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   302.1,
+   "answer",
+   "ZEBRA"
+  ],
+  [
+   303.44,
+   "new place",
+   "the sunny savanna quiz 1: the zebra"
+  ],
+  [
+   303.69,
+   "word",
+   "ZEBRA!"
+  ],
+  [
+   303.74,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   304.45,
+   "action",
+   "the flies fly away"
+  ],
+  [
+   305.31,
+   "new place",
+   "the picture board quiz 2"
+  ],
+  [
+   305.71,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   308.05,
+   "sign",
+   "MONKEY"
+  ],
+  [
+   308.4,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   310.32,
+   "thinking dot",
+   "1"
+  ],
+  [
+   310.99,
+   "thinking dot",
+   "2"
+  ],
+  [
+   311.66,
+   "thinking dot",
+   "3"
+  ],
+  [
+   312.15,
+   "answer",
+   "MONKEY"
+  ],
+  [
+   313.44,
+   "new place",
+   "the treetops quiz 2: the monkey"
+  ],
+  [
+   313.49,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   313.54,
+   "action",
+   "Mango swings down on her tail"
+  ],
+  [
+   313.69,
+   "word",
+   "MONKEY!"
+  ],
+  [
+   314.42,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   315.62,
+   "new place",
+   "the picture board quiz 3"
+  ],
+  [
+   315.93,
+   "action",
+   "the tail swishes"
+  ],
+  [
+   317.97,
+   "sign",
+   "FOX"
+  ],
+  [
+   318.32,
+   "sign",
+   "MONKEY"
+  ],
+  [
+   320.02,
+   "thinking dot",
+   "1"
+  ],
+  [
+   320.69,
+   "thinking dot",
+   "2"
+  ],
+  [
+   321.37,
+   "thinking dot",
+   "3"
+  ],
+  [
+   321.85,
+   "answer",
+   "FOX"
+  ],
+  [
+   323.12,
+   "new place",
+   "the Arctic shore in the evening quiz 3: the fox"
+  ],
+  [
+   323.38,
+   "word",
+   "FOX!"
+  ],
+  [
+   323.43,
+   "action",
+   "the fluffy tail puffs up"
+  ],
+  [
+   325.62,
+   "new place",
+   "the picture board recap"
+  ],
+  [
+   326.33,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   326.33,
+   "word",
+   "1"
+  ],
+  [
+   327.69,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   327.69,
+   "word",
+   "2"
+  ],
+  [
+   329.27,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   329.27,
+   "word",
+   "3"
+  ],
+  [
+   330.46,
+   "action",
+   "rf looks happy"
+  ],
+  [
+   330.46,
+   "action",
+   "rm looks happy"
+  ],
+  [
+   330.46,
+   "action",
+   "rz looks happy"
+  ],
+  [
+   332.5,
+   "new place",
+   "the zoo at sunset all three moves"
+  ],
+  [
+   332.62,
+   "action",
+   "milo hops"
+  ],
+  [
+   333.87,
+   "action",
+   "milo hops"
+  ],
+  [
+   335.03,
+   "action",
+   "milo hops"
+  ],
+  [
+   335.03,
+   "word",
+   "HUG!"
+  ],
+  [
+   337.81,
+   "new place",
+   "the sunny savanna goodbye friends"
+  ],
+  [
+   337.83,
+   "action",
+   "fx looks happy"
+  ],
+  [
+   337.83,
+   "action",
+   "mg looks happy"
+  ],
+  [
+   337.83,
+   "action",
+   "zeb looks happy"
+  ],
+  [
+   338.01,
+   "action",
+   "the zebra swishes its tail"
+  ],
+  [
+   339.39,
+   "action",
+   "mg nods"
+  ],
+  [
+   340.01,
+   "action",
+   "fx nods"
+  ],
+  [
+   341.18,
+   "word",
+   "SEE YOU!"
+  ],
+  [
+   343.44,
+   "new place",
+   "the zoo at sunset goodbye: like and subscribe"
+  ],
+  [
+   343.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   343.55,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   348.71,
+   "action",
+   "milo hops"
+  ],
+  [
+   353.75,
+   "action",
+   "a hot-air balloon rises far away"
+  ],
+  [
+   353.75,
+   "action",
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   353.75,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   353.75,
+   "new place",
+   "the zoo gate (main intro) INTRO 1: the sky"
+  ],
+  [
+   353.8,
+   "action",
+   "Milo flies across the sky, under the sun"
+  ],
+  [
+   354.55,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   357.19,
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
+  ],
+  [
+   357.38,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   357.66,
+   "action",
+   "a flower pops up"
+  ],
+  [
+   357.69,
+   "action",
+   "mango pops up"
+  ],
+  [
+   358.01,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   358.13,
+   "action",
+   "Milo swoops in and lands on the arch"
+  ],
+  [
+   358.32,
+   "action",
+   "tula pops up"
+  ],
+  [
+   358.63,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   358.75,
+   "action",
+   "sandy nods"
+  ],
+  [
+   358.75,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   358.94,
+   "action",
+   "clover pops up"
+  ],
+  [
+   359.06,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   359.06,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   359.26,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   359.53,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   360.0,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   360.31,
+   "action",
+   "out of the flash"
+  ],
+  [
+   360.31,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   360.31,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   360.5,
+   "action",
+   "the badge pops"
+  ],
+  [
+   361.07,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   361.23,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   361.38,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   361.54,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   361.7,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   361.85,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   362.01,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   362.16,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   362.2,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   362.2,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   362.2,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   362.5,
+   "action",
+   "a firework"
+  ],
+  [
+   362.5,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   362.66,
+   "action",
+   "a firework"
+  ],
+  [
+   362.81,
+   "action",
+   "confetti"
+  ],
+  [
+   362.81,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   362.91,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   363.12,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   363.24,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   363.44,
+   "action",
+   "a firework"
+  ],
+  [
+   363.63,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   363.94,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   364.06,
+   "action",
+   "a firework"
+  ],
+  [
+   364.25,
+   "action",
+   "mango pops up"
+  ],
+  [
+   364.25,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   364.57,
+   "action",
+   "clover pops up"
+  ],
+  [
+   364.57,
+   "action",
+   "tula pops up"
+  ],
+  [
+   364.69,
+   "action",
+   "a firework"
+  ],
+  [
+   364.88,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   365.0,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   365.16,
+   "action",
+   "a firework"
+  ],
+  [
+   365.62,
+   "action",
+   "a firework"
+  ],
+  [
+   365.62,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   365.75,
+   "action",
+   "T word lights up"
+  ],
+  [
+   365.76,
+   "action",
+   "a firework"
+  ],
+  [
+   365.93,
+   "action",
+   "A word lights up"
+  ],
+  [
+   366.64,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   367.13,
+   "action",
+   "Milo flips"
+  ],
+  [
+   367.13,
+   "action",
+   "a firework"
+  ],
+  [
+   367.13,
+   "action",
+   "confetti"
+  ],
+  [
+   367.13,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   367.13,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   367.13,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   367.25,
+   "action",
+   "a firework"
+  ],
+  [
+   367.43,
+   "action",
+   "a firework"
+  ],
+  [
+   367.43,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   367.55,
+   "action",
+   "a firework"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "savanna",
+   "say": "Look! A tail is swishing behind the bush! Whose tail is it?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.896125,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.49
+    ],
+    [
+     "A",
+     0.49,
+     0.57
+    ],
+    [
+     "tail",
+     0.57,
+     0.99
+    ],
+    [
+     "is",
+     0.99,
+     1.12
+    ],
+    [
+     "swishing",
+     1.12,
+     1.62
+    ],
+    [
+     "behind",
+     1.62,
+     1.89
+    ],
+    [
+     "the",
+     1.89,
+     1.95
+    ],
+    [
+     "bush!",
+     1.95,
+     2.45
+    ],
+    [
+     "Whose",
+     2.8,
+     3.03
+    ],
+    [
+     "tail",
+     3.03,
+     3.4
+    ],
+    [
+     "is",
+     3.4,
+     3.59
+    ],
+    [
+     "it?",
+     3.59,
+     3.896
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: the tail",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Is it a big animal, or a tiny one? What do you think?",
+   "t0": 4.6875,
+   "t1": 12.1875,
+   "v0": 4.8561250000000005,
+   "dur": 3.776125,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.23
+    ],
+    [
+     "it",
+     0.23,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.39
+    ],
+    [
+     "big",
+     0.39,
+     0.73
+    ],
+    [
+     "animal,",
+     0.73,
+     1.46
+    ],
+    [
+     "or",
+     1.46,
+     1.67
+    ],
+    [
+     "a",
+     1.67,
+     1.7
+    ],
+    [
+     "tiny",
+     1.7,
+     2.21
+    ],
+    [
+     "one?",
+     2.21,
+     2.57
+    ],
+    [
+     "What",
+     2.96,
+     3.11
+    ],
+    [
+     "do",
+     3.11,
+     3.18
+    ],
+    [
+     "you",
+     3.18,
+     3.28
+    ],
+    [
+     "think?",
+     3.28,
+     3.776
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: big or tiny?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Big! I'm Milo the bluebird. Let's play Guess With Milo!",
+   "t0": 12.1875,
+   "t1": 16.5625,
+   "v0": 12.37225,
+   "dur": 3.875958333333333,
+   "words": [
+    [
+     "Big!",
+     0.01,
+     0.49
+    ],
+    [
+     "I'm",
+     0.49,
+     0.69
+    ],
+    [
+     "Milo",
+     0.69,
+     1.11
+    ],
+    [
+     "the",
+     1.11,
+     1.2
+    ],
+    [
+     "bluebird.",
+     1.2,
+     1.89
+    ],
+    [
+     "Let's",
+     2.22,
+     2.48
+    ],
+    [
+     "play",
+     2.48,
+     2.72
+    ],
+    [
+     "Guess",
+     2.72,
+     3.07
+    ],
+    [
+     "With",
+     3.07,
+     3.22
+    ],
+    [
+     "Milo!",
+     3.22,
+     3.876
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: Milo",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 16.5625,
+   "t1": 19.6875,
+   "v0": 16.875,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 19.6875,
+   "t1": 22.8125,
+   "v0": 20.0,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the gate",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "",
+   "t0": 22.8125,
+   "t1": 28.125,
+   "v0": 23.125,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "The Animated Zoo!",
+   "t0": 28.125,
+   "t1": 30.9375,
+   "v0": 28.245,
+   "dur": 1.3871666666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.18
+    ],
+    [
+     "Animated",
+     0.18,
+     0.9
+    ],
+    [
+     "Zoo!",
+     0.9,
+     1.387
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Milo says the name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Three tails, and three mystery animals! Look closely, and say your guess.",
+   "t0": 30.9375,
+   "t1": 36.5625,
+   "v0": 31.17216666666667,
+   "dur": 4.979625,
+   "words": [
+    [
+     "Three",
+     0.01,
+     0.3
+    ],
+    [
+     "tails,",
+     0.3,
+     0.91
+    ],
+    [
+     "and",
+     0.91,
+     1.14
+    ],
+    [
+     "three",
+     1.14,
+     1.45
+    ],
+    [
+     "mystery",
+     1.45,
+     1.88
+    ],
+    [
+     "animals!",
+     1.88,
+     2.56
+    ],
+    [
+     "Look",
+     3.03,
+     3.22
+    ],
+    [
+     "closely,",
+     3.22,
+     3.89
+    ],
+    [
+     "and",
+     3.89,
+     4.06
+    ],
+    [
+     "say",
+     4.06,
+     4.28
+    ],
+    [
+     "your",
+     4.28,
+     4.41
+    ],
+    [
+     "guess.",
+     4.41,
+     4.98
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "three tails",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the first tail. It has black stripes, and a black tuft at the end. Swish!",
+   "t0": 36.5625,
+   "t1": 42.8125,
+   "v0": 36.69179166666667,
+   "dur": 5.828041666666667,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.37
+    ],
+    [
+     "is",
+     0.37,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.61
+    ],
+    [
+     "first",
+     0.61,
+     1.03
+    ],
+    [
+     "tail.",
+     1.03,
+     1.47
+    ],
+    [
+     "It",
+     1.76,
+     1.84
+    ],
+    [
+     "has",
+     1.84,
+     2.06
+    ],
+    [
+     "black",
+     2.06,
+     2.48
+    ],
+    [
+     "stripes,",
+     2.48,
+     3.05
+    ],
+    [
+     "and",
+     3.05,
+     3.19
+    ],
+    [
+     "a",
+     3.19,
+     3.23
+    ],
+    [
+     "black",
+     3.23,
+     3.66
+    ],
+    [
+     "tuft",
+     3.66,
+     4.02
+    ],
+    [
+     "at",
+     4.02,
+     4.1
+    ],
+    [
+     "the",
+     4.1,
+     4.24
+    ],
+    [
+     "end.",
+     4.24,
+     4.64
+    ],
+    [
+     "Swish!",
+     5.17,
+     5.828
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "tail 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "And look! Buzzy flies are flying all around it. Buzz, buzz!",
+   "t0": 42.8125,
+   "t1": 47.8125,
+   "v0": 43.05983333333333,
+   "dur": 4.523541666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.15
+    ],
+    [
+     "look!",
+     0.15,
+     0.52
+    ],
+    [
+     "Buzzy",
+     0.52,
+     0.94
+    ],
+    [
+     "flies",
+     0.94,
+     1.43
+    ],
+    [
+     "are",
+     1.43,
+     1.48
+    ],
+    [
+     "flying",
+     1.48,
+     2.09
+    ],
+    [
+     "all",
+     2.09,
+     2.35
+    ],
+    [
+     "around",
+     2.35,
+     2.71
+    ],
+    [
+     "it.",
+     2.71,
+     2.94
+    ],
+    [
+     "Buzz,",
+     3.35,
+     3.9
+    ],
+    [
+     "buzz!",
+     3.9,
+     4.52
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Is it the zebra? Or is it the elephant?",
+   "t0": 47.8125,
+   "t1": 54.6875,
+   "v0": 48.123374999999996,
+   "dur": 2.968625,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.51
+    ],
+    [
+     "zebra?",
+     0.51,
+     1.19
+    ],
+    [
+     "Or",
+     1.49,
+     1.72
+    ],
+    [
+     "is",
+     1.72,
+     1.92
+    ],
+    [
+     "it",
+     1.92,
+     2.04
+    ],
+    [
+     "the",
+     2.04,
+     2.2
+    ],
+    [
+     "elephant?",
+     2.2,
+     2.969
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "It is the zebra!",
+   "t0": 54.6875,
+   "t1": 57.5,
+   "v0": 54.832,
+   "dur": 1.2524583333333332,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.21
+    ],
+    [
+     "is",
+     0.21,
+     0.47
+    ],
+    [
+     "the",
+     0.47,
+     0.56
+    ],
+    [
+     "zebra!",
+     0.56,
+     1.25
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the zebra",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the fun fact. A zebra swishes its tail, to brush away buzzy flies. Swish!",
+   "t0": 57.5,
+   "t1": 65.0,
+   "v0": 57.82445833333333,
+   "dur": 6.688083333333333,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.3
+    ],
+    [
+     "is",
+     0.3,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.54
+    ],
+    [
+     "fun",
+     0.54,
+     0.93
+    ],
+    [
+     "fact.",
+     0.93,
+     1.52
+    ],
+    [
+     "A",
+     1.85,
+     1.93
+    ],
+    [
+     "zebra",
+     1.93,
+     2.41
+    ],
+    [
+     "swishes",
+     2.41,
+     2.92
+    ],
+    [
+     "its",
+     2.92,
+     3.12
+    ],
+    [
+     "tail,",
+     3.12,
+     3.6
+    ],
+    [
+     "to",
+     3.6,
+     3.75
+    ],
+    [
+     "brush",
+     3.75,
+     4.15
+    ],
+    [
+     "away",
+     4.15,
+     4.43
+    ],
+    [
+     "buzzy",
+     4.43,
+     4.87
+    ],
+    [
+     "flies.",
+     4.87,
+     5.54
+    ],
+    [
+     "Swish!",
+     6.07,
+     6.688
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "swish the flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Let's count the flies. One, two, three! Swish, swish, swish!",
+   "t0": 65.0,
+   "t1": 69.6875,
+   "v0": 65.05254166666667,
+   "dur": 4.3754583333333334,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.29
+    ],
+    [
+     "count",
+     0.29,
+     0.59
+    ],
+    [
+     "the",
+     0.59,
+     0.65
+    ],
+    [
+     "flies.",
+     0.65,
+     1.34
+    ],
+    [
+     "One,",
+     1.74,
+     2.0
+    ],
+    [
+     "two,",
+     2.0,
+     2.2
+    ],
+    [
+     "three!",
+     2.2,
+     2.72
+    ],
+    [
+     "Swish,",
+     2.85,
+     3.31
+    ],
+    [
+     "swish,",
+     3.31,
+     3.78
+    ],
+    [
+     "swish!",
+     3.78,
+     4.37
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Swish your arm, like a zebra's tail. Swish, swish!",
+   "t0": 69.6875,
+   "t1": 76.5625,
+   "v0": 69.968,
+   "dur": 3.603375,
+   "words": [
+    [
+     "Swish",
+     0.03,
+     0.37
+    ],
+    [
+     "your",
+     0.37,
+     0.53
+    ],
+    [
+     "arm,",
+     0.53,
+     0.91
+    ],
+    [
+     "like",
+     0.91,
+     1.09
+    ],
+    [
+     "a",
+     1.09,
+     1.15
+    ],
+    [
+     "zebra's",
+     1.15,
+     1.68
+    ],
+    [
+     "tail.",
+     1.68,
+     2.13
+    ],
+    [
+     "Swish,",
+     2.53,
+     3.01
+    ],
+    [
+     "swish!",
+     3.01,
+     3.6
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "swish your arm",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Zebras like to stand close together, with a friend. Hello, friend!",
+   "t0": 76.5625,
+   "t1": 81.875,
+   "v0": 76.911375,
+   "dur": 4.557958333333334,
+   "words": [
+    [
+     "Zebras",
+     0.03,
+     0.53
+    ],
+    [
+     "like",
+     0.53,
+     0.69
+    ],
+    [
+     "to",
+     0.69,
+     0.78
+    ],
+    [
+     "stand",
+     0.78,
+     1.14
+    ],
+    [
+     "close",
+     1.14,
+     1.5
+    ],
+    [
+     "together,",
+     1.5,
+     2.1
+    ],
+    [
+     "with",
+     2.1,
+     2.24
+    ],
+    [
+     "a",
+     2.24,
+     2.28
+    ],
+    [
+     "friend.",
+     2.28,
+     2.87
+    ],
+    [
+     "Hello,",
+     3.36,
+     3.9
+    ],
+    [
+     "friend!",
+     3.9,
+     4.558
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "two zebras",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Can a zebra swish the flies off its friend? Yes, or no?",
+   "t0": 81.875,
+   "t1": 90.3125,
+   "v0": 82.00933333333334,
+   "dur": 4.7195,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Can",
+     0.42,
+     0.62
+    ],
+    [
+     "a",
+     0.62,
+     0.66
+    ],
+    [
+     "zebra",
+     0.66,
+     1.11
+    ],
+    [
+     "swish",
+     1.11,
+     1.53
+    ],
+    [
+     "the",
+     1.53,
+     1.62
+    ],
+    [
+     "flies",
+     1.62,
+     2.14
+    ],
+    [
+     "off",
+     2.14,
+     2.37
+    ],
+    [
+     "its",
+     2.37,
+     2.55
+    ],
+    [
+     "friend?",
+     2.55,
+     3.06
+    ],
+    [
+     "Yes,",
+     3.51,
+     4.07
+    ],
+    [
+     "or",
+     4.07,
+     4.3
+    ],
+    [
+     "no?",
+     4.3,
+     4.72
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Swish! The flies fly away from its friend. Thank you!",
+   "t0": 90.3125,
+   "t1": 95.0,
+   "v0": 90.46883333333335,
+   "dur": 4.252666666666666,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.55
+    ],
+    [
+     "Swish!",
+     0.55,
+     1.02
+    ],
+    [
+     "The",
+     1.02,
+     1.33
+    ],
+    [
+     "flies",
+     1.33,
+     1.91
+    ],
+    [
+     "fly",
+     1.91,
+     2.22
+    ],
+    [
+     "away",
+     2.22,
+     2.5
+    ],
+    [
+     "from",
+     2.5,
+     2.68
+    ],
+    [
+     "its",
+     2.68,
+     2.84
+    ],
+    [
+     "friend.",
+     2.84,
+     3.33
+    ],
+    [
+     "Thank",
+     3.6,
+     3.96
+    ],
+    [
+     "you!",
+     3.96,
+     4.25
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "swish for a friend",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Zebras live on the big, grassy plains of Africa.",
+   "t0": 95.0,
+   "t1": 99.375,
+   "v0": 95.26150000000003,
+   "dur": 3.7995833333333335,
+   "words": [
+    [
+     "Zebras",
+     0.01,
+     0.59
+    ],
+    [
+     "live",
+     0.59,
+     1.0
+    ],
+    [
+     "on",
+     1.0,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.26
+    ],
+    [
+     "big,",
+     1.26,
+     1.76
+    ],
+    [
+     "grassy",
+     2.07,
+     2.55
+    ],
+    [
+     "plains",
+     2.55,
+     3.07
+    ],
+    [
+     "of",
+     3.07,
+     3.13
+    ],
+    [
+     "Africa.",
+     3.13,
+     3.8
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "grassy plains",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "And they eat grass. Munch, munch, munch! Yummy, yummy grass!",
+   "t0": 99.375,
+   "t1": 104.375,
+   "v0": 99.60108333333336,
+   "dur": 4.4495,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "they",
+     0.13,
+     0.27
+    ],
+    [
+     "eat",
+     0.27,
+     0.47
+    ],
+    [
+     "grass.",
+     0.47,
+     1.13
+    ],
+    [
+     "Munch,",
+     1.49,
+     1.9
+    ],
+    [
+     "munch,",
+     1.9,
+     2.25
+    ],
+    [
+     "munch!",
+     2.25,
+     2.73
+    ],
+    [
+     "Yummy,",
+     3.0,
+     3.45
+    ],
+    [
+     "yummy",
+     3.45,
+     3.78
+    ],
+    [
+     "grass!",
+     3.78,
+     4.449
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "munch grass",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Say it with me. A zebra swishes the flies away!",
+   "t0": 104.375,
+   "t1": 108.4375,
+   "v0": 104.59058333333337,
+   "dur": 3.5475416666666666,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.91
+    ],
+    [
+     "A",
+     1.28,
+     1.36
+    ],
+    [
+     "zebra",
+     1.36,
+     1.9
+    ],
+    [
+     "swishes",
+     1.9,
+     2.38
+    ],
+    [
+     "the",
+     2.38,
+     2.5
+    ],
+    [
+     "flies",
+     2.5,
+     3.03
+    ],
+    [
+     "away!",
+     3.03,
+     3.548
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: swish the flies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Quick check! What does a zebra's tail brush away? Flies, or leaves?",
+   "t0": 108.4375,
+   "t1": 116.875,
+   "v0": 108.67812500000004,
+   "dur": 4.650791666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.67
+    ],
+    [
+     "What",
+     0.67,
+     0.9
+    ],
+    [
+     "does",
+     0.9,
+     1.03
+    ],
+    [
+     "a",
+     1.03,
+     1.08
+    ],
+    [
+     "zebra's",
+     1.08,
+     1.58
+    ],
+    [
+     "tail",
+     1.58,
+     1.92
+    ],
+    [
+     "brush",
+     1.92,
+     2.2
+    ],
+    [
+     "away?",
+     2.2,
+     2.67
+    ],
+    [
+     "Flies,",
+     3.05,
+     3.83
+    ],
+    [
+     "or",
+     3.83,
+     3.97
+    ],
+    [
+     "leaves?",
+     3.97,
+     4.65
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Flies! Great job, friends! Swish, swish!",
+   "t0": 116.875,
+   "t1": 120.3125,
+   "v0": 117.06891666666671,
+   "dur": 3.00125,
+   "words": [
+    [
+     "Flies!",
+     0.04,
+     0.71
+    ],
+    [
+     "Great",
+     0.71,
+     1.01
+    ],
+    [
+     "job,",
+     1.01,
+     1.34
+    ],
+    [
+     "friends!",
+     1.34,
+     1.85
+    ],
+    [
+     "Swish,",
+     2.01,
+     2.42
+    ],
+    [
+     "swish!",
+     2.42,
+     3.0
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Here is the second tail. It is long and brown, and it curls around the branch! Whose tail is it?",
+   "t0": 120.3125,
+   "t1": 127.8125,
+   "v0": 120.61016666666671,
+   "dur": 6.80175,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.63
+    ],
+    [
+     "second",
+     0.63,
+     1.12
+    ],
+    [
+     "tail.",
+     1.12,
+     1.56
+    ],
+    [
+     "It",
+     1.98,
+     2.07
+    ],
+    [
+     "is",
+     2.07,
+     2.24
+    ],
+    [
+     "long",
+     2.24,
+     2.82
+    ],
+    [
+     "and",
+     2.82,
+     2.97
+    ],
+    [
+     "brown,",
+     2.97,
+     3.54
+    ],
+    [
+     "and",
+     3.54,
+     3.68
+    ],
+    [
+     "it",
+     3.68,
+     3.77
+    ],
+    [
+     "curls",
+     3.77,
+     4.26
+    ],
+    [
+     "around",
+     4.26,
+     4.52
+    ],
+    [
+     "the",
+     4.52,
+     4.58
+    ],
+    [
+     "branch!",
+     4.58,
+     5.16
+    ],
+    [
+     "Whose",
+     5.59,
+     5.89
+    ],
+    [
+     "tail",
+     5.89,
+     6.3
+    ],
+    [
+     "is",
+     6.3,
+     6.49
+    ],
+    [
+     "it?",
+     6.49,
+     6.8
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "tail 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Is it the monkey? Or is it the giraffe?",
+   "t0": 127.8125,
+   "t1": 134.375,
+   "v0": 127.95191666666672,
+   "dur": 2.8232916666666665,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.38
+    ],
+    [
+     "the",
+     0.38,
+     0.48
+    ],
+    [
+     "monkey?",
+     0.48,
+     1.1
+    ],
+    [
+     "Or",
+     1.37,
+     1.61
+    ],
+    [
+     "is",
+     1.61,
+     1.81
+    ],
+    [
+     "it",
+     1.81,
+     1.92
+    ],
+    [
+     "the",
+     1.92,
+     2.01
+    ],
+    [
+     "giraffe?",
+     2.01,
+     2.82
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "It is the spider monkey! Hello, Mango!",
+   "t0": 134.375,
+   "t1": 137.8125,
+   "v0": 134.51520833333336,
+   "dur": 2.8851666666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.49
+    ],
+    [
+     "spider",
+     0.49,
+     0.99
+    ],
+    [
+     "monkey!",
+     0.99,
+     1.6
+    ],
+    [
+     "Hello,",
+     1.89,
+     2.26
+    ],
+    [
+     "Mango!",
+     2.26,
+     2.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it is Mango",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Here is the fun fact. Mango's tail can grab, and hold on. Squeeze!",
+   "t0": 137.8125,
+   "t1": 143.4375,
+   "v0": 137.94037500000002,
+   "dur": 5.244125,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.95
+    ],
+    [
+     "fact.",
+     0.95,
+     1.55
+    ],
+    [
+     "Mango's",
+     1.88,
+     2.37
+    ],
+    [
+     "tail",
+     2.37,
+     2.68
+    ],
+    [
+     "can",
+     2.68,
+     2.91
+    ],
+    [
+     "grab,",
+     2.91,
+     3.39
+    ],
+    [
+     "and",
+     3.39,
+     3.51
+    ],
+    [
+     "hold",
+     3.51,
+     3.83
+    ],
+    [
+     "on.",
+     3.83,
+     4.25
+    ],
+    [
+     "Squeeze!",
+     4.56,
+     5.24
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "grab and hold",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "It holds on, just like an extra hand!",
+   "t0": 143.4375,
+   "t1": 146.875,
+   "v0": 143.7245,
+   "dur": 2.7740416666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.15
+    ],
+    [
+     "holds",
+     0.15,
+     0.59
+    ],
+    [
+     "on,",
+     0.59,
+     1.01
+    ],
+    [
+     "just",
+     1.24,
+     1.51
+    ],
+    [
+     "like",
+     1.51,
+     1.67
+    ],
+    [
+     "an",
+     1.67,
+     1.74
+    ],
+    [
+     "extra",
+     1.74,
+     2.2
+    ],
+    [
+     "hand!",
+     2.2,
+     2.77
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: extra hand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Squeeze your hands tight, like Mango's tail. Squeeze, squeeze!",
+   "t0": 146.875,
+   "t1": 154.0625,
+   "v0": 147.03854166666667,
+   "dur": 3.9494166666666666,
+   "words": [
+    [
+     "Squeeze",
+     0.01,
+     0.42
+    ],
+    [
+     "your",
+     0.42,
+     0.51
+    ],
+    [
+     "hands",
+     0.51,
+     0.87
+    ],
+    [
+     "tight,",
+     0.87,
+     1.27
+    ],
+    [
+     "like",
+     1.27,
+     1.47
+    ],
+    [
+     "Mango's",
+     1.47,
+     2.02
+    ],
+    [
+     "tail.",
+     2.02,
+     2.48
+    ],
+    [
+     "Squeeze,",
+     2.87,
+     3.36
+    ],
+    [
+     "squeeze!",
+     3.36,
+     3.949
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "squeeze your hands",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Hmm. Can Mango hang upside down, just by her tail? Yes, or no?",
+   "t0": 154.0625,
+   "t1": 162.8125,
+   "v0": 154.32795833333336,
+   "dur": 4.997,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Can",
+     0.42,
+     0.67
+    ],
+    [
+     "Mango",
+     0.67,
+     1.09
+    ],
+    [
+     "hang",
+     1.09,
+     1.36
+    ],
+    [
+     "upside",
+     1.36,
+     1.83
+    ],
+    [
+     "down,",
+     1.83,
+     2.22
+    ],
+    [
+     "just",
+     2.22,
+     2.51
+    ],
+    [
+     "by",
+     2.51,
+     2.69
+    ],
+    [
+     "her",
+     2.69,
+     2.83
+    ],
+    [
+     "tail?",
+     2.83,
+     3.32
+    ],
+    [
+     "Yes,",
+     3.81,
+     4.36
+    ],
+    [
+     "or",
+     4.36,
+     4.58
+    ],
+    [
+     "no?",
+     4.58,
+     4.997
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Yes! Upside down she goes. Look at her swing!",
+   "t0": 162.8125,
+   "t1": 166.5625,
+   "v0": 163.06495833333335,
+   "dur": 3.1231666666666666,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.47
+    ],
+    [
+     "Upside",
+     0.47,
+     1.01
+    ],
+    [
+     "down",
+     1.01,
+     1.22
+    ],
+    [
+     "she",
+     1.22,
+     1.36
+    ],
+    [
+     "goes.",
+     1.36,
+     1.88
+    ],
+    [
+     "Look",
+     2.17,
+     2.35
+    ],
+    [
+     "at",
+     2.35,
+     2.41
+    ],
+    [
+     "her",
+     2.41,
+     2.51
+    ],
+    [
+     "swing!",
+     2.51,
+     3.12
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "upside down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Now her hands are free, to pick fruit. One fruit, two fruits! Yum!",
+   "t0": 166.5625,
+   "t1": 171.875,
+   "v0": 166.728125,
+   "dur": 4.849208333333333,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.35
+    ],
+    [
+     "her",
+     0.35,
+     0.47
+    ],
+    [
+     "hands",
+     0.47,
+     0.83
+    ],
+    [
+     "are",
+     0.83,
+     0.91
+    ],
+    [
+     "free,",
+     0.91,
+     1.34
+    ],
+    [
+     "to",
+     1.34,
+     1.46
+    ],
+    [
+     "pick",
+     1.46,
+     1.7
+    ],
+    [
+     "fruit.",
+     1.7,
+     2.15
+    ],
+    [
+     "One",
+     2.59,
+     2.87
+    ],
+    [
+     "fruit,",
+     2.87,
+     3.28
+    ],
+    [
+     "two",
+     3.28,
+     3.52
+    ],
+    [
+     "fruits!",
+     3.52,
+     4.11
+    ],
+    [
+     "Yum!",
+     4.32,
+     4.849
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hands free for fruit",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And her tail is longer than her body! Look, so long!",
+   "t0": 171.875,
+   "t1": 176.25,
+   "v0": 172.11733333333333,
+   "dur": 3.7545,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.19
+    ],
+    [
+     "her",
+     0.19,
+     0.29
+    ],
+    [
+     "tail",
+     0.29,
+     0.73
+    ],
+    [
+     "is",
+     0.73,
+     0.91
+    ],
+    [
+     "longer",
+     0.91,
+     1.4
+    ],
+    [
+     "than",
+     1.4,
+     1.53
+    ],
+    [
+     "her",
+     1.53,
+     1.64
+    ],
+    [
+     "body!",
+     1.64,
+     2.22
+    ],
+    [
+     "Look,",
+     2.62,
+     2.9
+    ],
+    [
+     "so",
+     2.9,
+     3.19
+    ],
+    [
+     "long!",
+     3.19,
+     3.75
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: longer than her body",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "With her hands and her tail, she swings from tree to tree. Swing!",
+   "t0": 176.25,
+   "t1": 181.25,
+   "v0": 176.41183333333333,
+   "dur": 4.4623333333333335,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.17
+    ],
+    [
+     "her",
+     0.17,
+     0.27
+    ],
+    [
+     "hands",
+     0.27,
+     0.7
+    ],
+    [
+     "and",
+     0.7,
+     0.79
+    ],
+    [
+     "her",
+     0.79,
+     0.89
+    ],
+    [
+     "tail,",
+     0.89,
+     1.44
+    ],
+    [
+     "she",
+     1.55,
+     1.72
+    ],
+    [
+     "swings",
+     1.72,
+     2.21
+    ],
+    [
+     "from",
+     2.21,
+     2.4
+    ],
+    [
+     "tree",
+     2.4,
+     2.68
+    ],
+    [
+     "to",
+     2.68,
+     2.77
+    ],
+    [
+     "tree.",
+     2.77,
+     3.27
+    ],
+    [
+     "Swing!",
+     3.8,
+     4.46
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "swing tree to tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Hmm. Is Mango's tail short, or long?",
+   "t0": 181.25,
+   "t1": 187.5,
+   "v0": 181.41416666666666,
+   "dur": 2.6359583333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Is",
+     0.59,
+     0.75
+    ],
+    [
+     "Mango's",
+     0.75,
+     1.23
+    ],
+    [
+     "tail",
+     1.23,
+     1.51
+    ],
+    [
+     "short,",
+     1.51,
+     2.03
+    ],
+    [
+     "or",
+     2.03,
+     2.17
+    ],
+    [
+     "long?",
+     2.17,
+     2.636
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Long! A long, strong tail. Hold on, Mango!",
+   "t0": 187.5,
+   "t1": 191.5625,
+   "v0": 187.79012499999996,
+   "dur": 3.5052083333333335,
+   "words": [
+    [
+     "Long!",
+     0.06,
+     0.65
+    ],
+    [
+     "A",
+     0.65,
+     0.7
+    ],
+    [
+     "long,",
+     0.7,
+     1.13
+    ],
+    [
+     "strong",
+     1.13,
+     1.59
+    ],
+    [
+     "tail.",
+     1.59,
+     2.05
+    ],
+    [
+     "Hold",
+     2.44,
+     2.71
+    ],
+    [
+     "on,",
+     2.71,
+     2.92
+    ],
+    [
+     "Mango!",
+     2.92,
+     3.5
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "long and strong",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Say it with me. A monkey's tail can grab and hold on!",
+   "t0": 191.5625,
+   "t1": 195.9375,
+   "v0": 191.8353333333333,
+   "dur": 3.8430416666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.59
+    ],
+    [
+     "me.",
+     0.59,
+     0.92
+    ],
+    [
+     "A",
+     1.32,
+     1.38
+    ],
+    [
+     "monkey's",
+     1.38,
+     1.94
+    ],
+    [
+     "tail",
+     1.94,
+     2.31
+    ],
+    [
+     "can",
+     2.31,
+     2.54
+    ],
+    [
+     "grab",
+     2.54,
+     3.02
+    ],
+    [
+     "and",
+     3.02,
+     3.11
+    ],
+    [
+     "hold",
+     3.11,
+     3.44
+    ],
+    [
+     "on!",
+     3.44,
+     3.84
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: grab and hold on",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Quick check! What can Mango's tail do? Grab a branch, or brush flies?",
+   "t0": 195.9375,
+   "t1": 204.6875,
+   "v0": 196.21837499999995,
+   "dur": 4.892416666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.65
+    ],
+    [
+     "What",
+     0.65,
+     0.86
+    ],
+    [
+     "can",
+     0.86,
+     1.02
+    ],
+    [
+     "Mango's",
+     1.02,
+     1.54
+    ],
+    [
+     "tail",
+     1.54,
+     1.88
+    ],
+    [
+     "do?",
+     1.88,
+     2.22
+    ],
+    [
+     "Grab",
+     2.68,
+     3.05
+    ],
+    [
+     "a",
+     3.05,
+     3.1
+    ],
+    [
+     "branch,",
+     3.1,
+     3.71
+    ],
+    [
+     "or",
+     3.71,
+     3.87
+    ],
+    [
+     "brush",
+     3.87,
+     4.26
+    ],
+    [
+     "flies?",
+     4.26,
+     4.89
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Grab! Super, friends!",
+   "t0": 204.6875,
+   "t1": 206.875,
+   "v0": 204.8507916666666,
+   "dur": 1.6310833333333334,
+   "words": [
+    [
+     "Grab!",
+     0.02,
+     0.55
+    ],
+    [
+     "Super,",
+     0.55,
+     0.98
+    ],
+    [
+     "friends!",
+     0.98,
+     1.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Here is the third tail. It is white, and big, and so fluffy! Whose tail is it?",
+   "t0": 206.875,
+   "t1": 213.125,
+   "v0": 207.0218749999999,
+   "dur": 5.714291666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.59
+    ],
+    [
+     "third",
+     0.59,
+     1.03
+    ],
+    [
+     "tail.",
+     1.03,
+     1.5
+    ],
+    [
+     "It",
+     1.95,
+     2.02
+    ],
+    [
+     "is",
+     2.02,
+     2.16
+    ],
+    [
+     "white,",
+     2.16,
+     2.66
+    ],
+    [
+     "and",
+     2.66,
+     2.87
+    ],
+    [
+     "big,",
+     2.87,
+     3.2
+    ],
+    [
+     "and",
+     3.2,
+     3.33
+    ],
+    [
+     "so",
+     3.33,
+     3.51
+    ],
+    [
+     "fluffy!",
+     3.51,
+     4.21
+    ],
+    [
+     "Whose",
+     4.56,
+     4.82
+    ],
+    [
+     "tail",
+     4.82,
+     5.21
+    ],
+    [
+     "is",
+     5.21,
+     5.4
+    ],
+    [
+     "it?",
+     5.4,
+     5.71
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "tail 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Is it the fox? Or is it the zebra?",
+   "t0": 213.125,
+   "t1": 219.6875,
+   "v0": 213.27616666666657,
+   "dur": 2.7431666666666668,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.39
+    ],
+    [
+     "the",
+     0.39,
+     0.48
+    ],
+    [
+     "fox?",
+     0.48,
+     1.24
+    ],
+    [
+     "Or",
+     1.47,
+     1.68
+    ],
+    [
+     "is",
+     1.68,
+     1.85
+    ],
+    [
+     "it",
+     1.85,
+     1.96
+    ],
+    [
+     "the",
+     1.96,
+     2.04
+    ],
+    [
+     "zebra?",
+     2.04,
+     2.74
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "It is the Arctic fox!",
+   "t0": 219.6875,
+   "t1": 223.125,
+   "v0": 219.75933333333322,
+   "dur": 1.8238333333333334,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.21
+    ],
+    [
+     "is",
+     0.21,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.62
+    ],
+    [
+     "Arctic",
+     0.62,
+     1.11
+    ],
+    [
+     "fox!",
+     1.11,
+     1.82
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the fox",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Here is the fun fact. The Arctic fox lives where it is cold and snowy. Look at all the snow!",
+   "t0": 223.125,
+   "t1": 230.625,
+   "v0": 223.32316666666654,
+   "dur": 6.885,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.98
+    ],
+    [
+     "fact.",
+     0.98,
+     1.58
+    ],
+    [
+     "The",
+     1.94,
+     2.09
+    ],
+    [
+     "Arctic",
+     2.09,
+     2.52
+    ],
+    [
+     "fox",
+     2.52,
+     3.01
+    ],
+    [
+     "lives",
+     3.01,
+     3.41
+    ],
+    [
+     "where",
+     3.41,
+     3.55
+    ],
+    [
+     "it",
+     3.55,
+     3.61
+    ],
+    [
+     "is",
+     3.61,
+     3.76
+    ],
+    [
+     "cold",
+     3.76,
+     4.38
+    ],
+    [
+     "and",
+     4.38,
+     4.59
+    ],
+    [
+     "snowy.",
+     4.59,
+     5.33
+    ],
+    [
+     "Look",
+     5.68,
+     5.9
+    ],
+    [
+     "at",
+     5.9,
+     5.99
+    ],
+    [
+     "all",
+     5.99,
+     6.16
+    ],
+    [
+     "the",
+     6.16,
+     6.24
+    ],
+    [
+     "snow!",
+     6.24,
+     6.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "cold and snowy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Nap time! The fox curls up, and wraps its fluffy tail around its body.",
+   "t0": 230.625,
+   "t1": 236.5625,
+   "v0": 230.74816666666652,
+   "dur": 5.4355416666666665,
+   "words": [
+    [
+     "Nap",
+     0.0,
+     0.36
+    ],
+    [
+     "time!",
+     0.36,
+     0.93
+    ],
+    [
+     "The",
+     1.25,
+     1.33
+    ],
+    [
+     "fox",
+     1.33,
+     1.82
+    ],
+    [
+     "curls",
+     1.82,
+     2.26
+    ],
+    [
+     "up,",
+     2.26,
+     2.57
+    ],
+    [
+     "and",
+     2.82,
+     2.97
+    ],
+    [
+     "wraps",
+     2.97,
+     3.35
+    ],
+    [
+     "its",
+     3.35,
+     3.53
+    ],
+    [
+     "fluffy",
+     3.53,
+     3.97
+    ],
+    [
+     "tail",
+     3.97,
+     4.45
+    ],
+    [
+     "around",
+     4.45,
+     4.78
+    ],
+    [
+     "its",
+     4.78,
+     4.92
+    ],
+    [
+     "body.",
+     4.92,
+     5.43
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the fox curls up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Hmm. What is the fluffy tail like? A blanket, or a hat?",
+   "t0": 236.5625,
+   "t1": 244.0625,
+   "v0": 236.72370833333318,
+   "dur": 3.7859583333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "What",
+     0.37,
+     0.59
+    ],
+    [
+     "is",
+     0.59,
+     0.71
+    ],
+    [
+     "the",
+     0.71,
+     0.78
+    ],
+    [
+     "fluffy",
+     0.78,
+     1.26
+    ],
+    [
+     "tail",
+     1.26,
+     1.61
+    ],
+    [
+     "like?",
+     1.61,
+     1.97
+    ],
+    [
+     "A",
+     2.33,
+     2.4
+    ],
+    [
+     "blanket,",
+     2.4,
+     3.09
+    ],
+    [
+     "or",
+     3.09,
+     3.23
+    ],
+    [
+     "a",
+     3.23,
+     3.26
+    ],
+    [
+     "hat?",
+     3.26,
+     3.786
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "A blanket! The fluffy tail keeps the fox warm, when it sleeps. Cozy!",
+   "t0": 244.0625,
+   "t1": 250.0,
+   "v0": 244.24966666666649,
+   "dur": 5.336875,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "blanket!",
+     0.09,
+     0.92
+    ],
+    [
+     "The",
+     0.92,
+     1.02
+    ],
+    [
+     "fluffy",
+     1.02,
+     1.49
+    ],
+    [
+     "tail",
+     1.49,
+     1.85
+    ],
+    [
+     "keeps",
+     1.85,
+     2.2
+    ],
+    [
+     "the",
+     2.2,
+     2.29
+    ],
+    [
+     "fox",
+     2.29,
+     2.8
+    ],
+    [
+     "warm,",
+     2.8,
+     3.27
+    ],
+    [
+     "when",
+     3.27,
+     3.39
+    ],
+    [
+     "it",
+     3.39,
+     3.51
+    ],
+    [
+     "sleeps.",
+     3.51,
+     4.12
+    ],
+    [
+     "Cozy!",
+     4.64,
+     5.337
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a warm blanket",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Wrap your arms around you, like a cozy fox tail. Hug, hug!",
+   "t0": 250.0,
+   "t1": 257.8125,
+   "v0": 250.12654166666647,
+   "dur": 4.615125,
+   "words": [
+    [
+     "Wrap",
+     0.01,
+     0.34
+    ],
+    [
+     "your",
+     0.34,
+     0.49
+    ],
+    [
+     "arms",
+     0.49,
+     0.89
+    ],
+    [
+     "around",
+     0.89,
+     1.26
+    ],
+    [
+     "you,",
+     1.26,
+     1.54
+    ],
+    [
+     "like",
+     1.54,
+     1.72
+    ],
+    [
+     "a",
+     1.72,
+     1.76
+    ],
+    [
+     "cozy",
+     1.76,
+     2.34
+    ],
+    [
+     "fox",
+     2.34,
+     2.84
+    ],
+    [
+     "tail.",
+     2.84,
+     3.28
+    ],
+    [
+     "Hug,",
+     3.78,
+     4.08
+    ],
+    [
+     "hug!",
+     4.08,
+     4.61
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "wrap your arms",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Snow falls. Let's count the snowflakes. One, two, three!",
+   "t0": 257.8125,
+   "t1": 262.5,
+   "v0": 258.0816666666665,
+   "dur": 4.189875,
+   "words": [
+    [
+     "Snow",
+     0.02,
+     0.44
+    ],
+    [
+     "falls.",
+     0.44,
+     1.18
+    ],
+    [
+     "Let's",
+     1.18,
+     1.43
+    ],
+    [
+     "count",
+     1.43,
+     1.72
+    ],
+    [
+     "the",
+     1.72,
+     1.78
+    ],
+    [
+     "snowflakes.",
+     1.78,
+     2.68
+    ],
+    [
+     "One,",
+     3.05,
+     3.39
+    ],
+    [
+     "two,",
+     3.39,
+     3.64
+    ],
+    [
+     "three!",
+     3.64,
+     4.19
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the snowflakes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Hmm. Does the tail keep the fox warm, or cold?",
+   "t0": 262.5,
+   "t1": 269.6875,
+   "v0": 262.81154166666647,
+   "dur": 3.393666666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Does",
+     0.65,
+     0.85
+    ],
+    [
+     "the",
+     0.85,
+     0.93
+    ],
+    [
+     "tail",
+     0.93,
+     1.28
+    ],
+    [
+     "keep",
+     1.28,
+     1.47
+    ],
+    [
+     "the",
+     1.47,
+     1.55
+    ],
+    [
+     "fox",
+     1.55,
+     2.07
+    ],
+    [
+     "warm,",
+     2.07,
+     2.62
+    ],
+    [
+     "or",
+     2.62,
+     2.78
+    ],
+    [
+     "cold?",
+     2.78,
+     3.39
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Warm! Good morning, fox! It wakes up, warm and happy.",
+   "t0": 269.6875,
+   "t1": 274.375,
+   "v0": 269.94520833333314,
+   "dur": 4.043125,
+   "words": [
+    [
+     "Warm!",
+     0.01,
+     0.49
+    ],
+    [
+     "Good",
+     0.49,
+     0.69
+    ],
+    [
+     "morning,",
+     0.69,
+     1.09
+    ],
+    [
+     "fox!",
+     1.09,
+     1.83
+    ],
+    [
+     "It",
+     2.21,
+     2.33
+    ],
+    [
+     "wakes",
+     2.33,
+     2.65
+    ],
+    [
+     "up,",
+     2.65,
+     2.92
+    ],
+    [
+     "warm",
+     2.92,
+     3.37
+    ],
+    [
+     "and",
+     3.37,
+     3.46
+    ],
+    [
+     "happy.",
+     3.46,
+     4.04
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "good morning fox",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Say it with me. A fox's fluffy tail is a warm blanket!",
+   "t0": 274.375,
+   "t1": 279.0625,
+   "v0": 274.52833333333314,
+   "dur": 4.238,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "A",
+     1.34,
+     1.39
+    ],
+    [
+     "fox's",
+     1.39,
+     2.04
+    ],
+    [
+     "fluffy",
+     2.04,
+     2.46
+    ],
+    [
+     "tail",
+     2.46,
+     2.9
+    ],
+    [
+     "is",
+     2.9,
+     3.08
+    ],
+    [
+     "a",
+     3.08,
+     3.13
+    ],
+    [
+     "warm",
+     3.13,
+     3.58
+    ],
+    [
+     "blanket!",
+     3.58,
+     4.238
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: a warm blanket",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Quick check! When does the fox wrap up in its tail? When it sleeps, or when it eats?",
+   "t0": 279.0625,
+   "t1": 288.125,
+   "v0": 279.30633333333316,
+   "dur": 5.355708333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.26
+    ],
+    [
+     "check!",
+     0.26,
+     0.7
+    ],
+    [
+     "When",
+     0.7,
+     0.93
+    ],
+    [
+     "does",
+     0.93,
+     1.09
+    ],
+    [
+     "the",
+     1.09,
+     1.16
+    ],
+    [
+     "fox",
+     1.16,
+     1.66
+    ],
+    [
+     "wrap",
+     1.66,
+     1.96
+    ],
+    [
+     "up",
+     1.96,
+     2.1
+    ],
+    [
+     "in",
+     2.1,
+     2.19
+    ],
+    [
+     "its",
+     2.19,
+     2.37
+    ],
+    [
+     "tail?",
+     2.37,
+     2.85
+    ],
+    [
+     "When",
+     3.33,
+     3.44
+    ],
+    [
+     "it",
+     3.44,
+     3.55
+    ],
+    [
+     "sleeps,",
+     3.55,
+     4.22
+    ],
+    [
+     "or",
+     4.22,
+     4.49
+    ],
+    [
+     "when",
+     4.49,
+     4.69
+    ],
+    [
+     "it",
+     4.69,
+     4.8
+    ],
+    [
+     "eats?",
+     4.8,
+     5.356
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "When it sleeps! You remembered! Hooray!",
+   "t0": 288.125,
+   "t1": 291.25,
+   "v0": 288.4020416666665,
+   "dur": 2.5244583333333335,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.15
+    ],
+    [
+     "it",
+     0.15,
+     0.25
+    ],
+    [
+     "sleeps!",
+     0.25,
+     0.83
+    ],
+    [
+     "You",
+     0.83,
+     0.98
+    ],
+    [
+     "remembered!",
+     0.98,
+     1.66
+    ],
+    [
+     "Hooray!",
+     1.89,
+     2.52
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Swish, grab, and snuggle! Now it is quiz time!",
+   "t0": 291.25,
+   "t1": 295.3125,
+   "v0": 291.4664999999998,
+   "dur": 3.395583333333333,
+   "words": [
+    [
+     "Swish,",
+     0.0,
+     0.52
+    ],
+    [
+     "grab,",
+     0.52,
+     0.92
+    ],
+    [
+     "and",
+     0.92,
+     1.04
+    ],
+    [
+     "snuggle!",
+     1.04,
+     1.59
+    ],
+    [
+     "Now",
+     1.96,
+     2.24
+    ],
+    [
+     "it",
+     2.24,
+     2.33
+    ],
+    [
+     "is",
+     2.33,
+     2.46
+    ],
+    [
+     "quiz",
+     2.46,
+     2.82
+    ],
+    [
+     "time!",
+     2.82,
+     3.39
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz time",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Whose tail swishes away the flies? The zebra, or the fox?",
+   "t0": 295.3125,
+   "t1": 303.4375,
+   "v0": 295.40208333333317,
+   "dur": 4.378916666666667,
+   "words": [
+    [
+     "Whose",
+     0.01,
+     0.23
+    ],
+    [
+     "tail",
+     0.23,
+     0.63
+    ],
+    [
+     "swishes",
+     0.63,
+     1.13
+    ],
+    [
+     "away",
+     1.13,
+     1.39
+    ],
+    [
+     "the",
+     1.39,
+     1.47
+    ],
+    [
+     "flies?",
+     1.47,
+     2.15
+    ],
+    [
+     "The",
+     2.5,
+     2.63
+    ],
+    [
+     "zebra,",
+     2.63,
+     3.32
+    ],
+    [
+     "or",
+     3.42,
+     3.54
+    ],
+    [
+     "the",
+     3.54,
+     3.62
+    ],
+    [
+     "fox?",
+     3.62,
+     4.379
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "The zebra! Swish!",
+   "t0": 303.4375,
+   "t1": 305.3125,
+   "v0": 303.52099999999984,
+   "dur": 1.52825,
+   "words": [
+    [
+     "The",
+     0.01,
+     0.17
+    ],
+    [
+     "zebra!",
+     0.17,
+     0.77
+    ],
+    [
+     "Swish!",
+     0.93,
+     1.528
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 1: the zebra",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Whose tail holds on to the branch? The monkey, or the zebra?",
+   "t0": 305.3125,
+   "t1": 313.4375,
+   "v0": 305.5892499999999,
+   "dur": 4.2411666666666665,
+   "words": [
+    [
+     "Whose",
+     0.01,
+     0.22
+    ],
+    [
+     "tail",
+     0.22,
+     0.62
+    ],
+    [
+     "holds",
+     0.62,
+     1.05
+    ],
+    [
+     "on",
+     1.05,
+     1.21
+    ],
+    [
+     "to",
+     1.21,
+     1.31
+    ],
+    [
+     "the",
+     1.31,
+     1.39
+    ],
+    [
+     "branch?",
+     1.39,
+     1.96
+    ],
+    [
+     "The",
+     2.36,
+     2.46
+    ],
+    [
+     "monkey,",
+     2.46,
+     3.27
+    ],
+    [
+     "or",
+     3.27,
+     3.46
+    ],
+    [
+     "the",
+     3.46,
+     3.56
+    ],
+    [
+     "zebra?",
+     3.56,
+     4.24
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "The monkey! Hold on!",
+   "t0": 313.4375,
+   "t1": 315.625,
+   "v0": 313.5704166666666,
+   "dur": 1.5656666666666668,
+   "words": [
+    [
+     "The",
+     0.01,
+     0.12
+    ],
+    [
+     "monkey!",
+     0.12,
+     0.85
+    ],
+    [
+     "Hold",
+     0.85,
+     1.12
+    ],
+    [
+     "on!",
+     1.12,
+     1.566
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 2: the monkey",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Whose tail is a warm blanket? The fox, or the monkey?",
+   "t0": 315.625,
+   "t1": 323.125,
+   "v0": 315.6760833333333,
+   "dur": 3.858875,
+   "words": [
+    [
+     "Whose",
+     0.01,
+     0.22
+    ],
+    [
+     "tail",
+     0.22,
+     0.62
+    ],
+    [
+     "is",
+     0.62,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.82
+    ],
+    [
+     "warm",
+     0.82,
+     1.27
+    ],
+    [
+     "blanket?",
+     1.27,
+     1.88
+    ],
+    [
+     "The",
+     2.2,
+     2.29
+    ],
+    [
+     "fox,",
+     2.29,
+     3.02
+    ],
+    [
+     "or",
+     3.02,
+     3.17
+    ],
+    [
+     "the",
+     3.17,
+     3.26
+    ],
+    [
+     "monkey?",
+     3.26,
+     3.859
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "The fox! Cozy and warm!",
+   "t0": 323.125,
+   "t1": 325.625,
+   "v0": 323.2749583333333,
+   "dur": 1.9535416666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "fox!",
+     0.11,
+     0.77
+    ],
+    [
+     "Cozy",
+     0.77,
+     1.31
+    ],
+    [
+     "and",
+     1.31,
+     1.42
+    ],
+    [
+     "warm!",
+     1.42,
+     1.95
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 3: the fox",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "A tail to swish, a tail to grab, and a tail to keep warm. You guessed all three tails!",
+   "t0": 325.625,
+   "t1": 332.5,
+   "v0": 325.7685,
+   "dur": 6.299458333333333,
+   "words": [
+    [
+     "A",
+     0.05,
+     0.08
+    ],
+    [
+     "tail",
+     0.08,
+     0.43
+    ],
+    [
+     "to",
+     0.43,
+     0.56
+    ],
+    [
+     "swish,",
+     0.56,
+     1.17
+    ],
+    [
+     "a",
+     1.36,
+     1.43
+    ],
+    [
+     "tail",
+     1.43,
+     1.79
+    ],
+    [
+     "to",
+     1.79,
+     1.92
+    ],
+    [
+     "grab,",
+     1.92,
+     2.48
+    ],
+    [
+     "and",
+     2.48,
+     2.66
+    ],
+    [
+     "a",
+     2.66,
+     2.71
+    ],
+    [
+     "tail",
+     2.71,
+     3.13
+    ],
+    [
+     "to",
+     3.13,
+     3.23
+    ],
+    [
+     "keep",
+     3.23,
+     3.5
+    ],
+    [
+     "warm.",
+     3.5,
+     4.02
+    ],
+    [
+     "You",
+     4.59,
+     4.69
+    ],
+    [
+     "guessed",
+     4.69,
+     5.13
+    ],
+    [
+     "all",
+     5.13,
+     5.4
+    ],
+    [
+     "three",
+     5.4,
+     5.69
+    ],
+    [
+     "tails!",
+     5.69,
+     6.299
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "recap",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Swish your arm, squeeze your hands, and hug yourself!",
+   "t0": 332.5,
+   "t1": 337.8125,
+   "v0": 332.6079583333334,
+   "dur": 3.3268333333333335,
+   "words": [
+    [
+     "Swish",
+     0.01,
+     0.38
+    ],
+    [
+     "your",
+     0.38,
+     0.52
+    ],
+    [
+     "arm,",
+     0.52,
+     1.0
+    ],
+    [
+     "squeeze",
+     1.26,
+     1.68
+    ],
+    [
+     "your",
+     1.68,
+     1.77
+    ],
+    [
+     "hands,",
+     1.77,
+     2.31
+    ],
+    [
+     "and",
+     2.31,
+     2.42
+    ],
+    [
+     "hug",
+     2.42,
+     2.66
+    ],
+    [
+     "yourself!",
+     2.66,
+     3.327
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "all three moves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Thank you, zebra, Mango and fox! Next time, guess with me again!",
+   "t0": 337.8125,
+   "t1": 343.4375,
+   "v0": 338.0747916666668,
+   "dur": 4.92675,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.41
+    ],
+    [
+     "you,",
+     0.41,
+     0.55
+    ],
+    [
+     "zebra,",
+     0.55,
+     1.13
+    ],
+    [
+     "Mango",
+     1.32,
+     1.82
+    ],
+    [
+     "and",
+     1.82,
+     1.94
+    ],
+    [
+     "fox!",
+     1.94,
+     2.65
+    ],
+    [
+     "Next",
+     3.11,
+     3.43
+    ],
+    [
+     "time,",
+     3.43,
+     3.82
+    ],
+    [
+     "guess",
+     3.82,
+     4.14
+    ],
+    [
+     "with",
+     4.14,
+     4.27
+    ],
+    [
+     "me",
+     4.27,
+     4.41
+    ],
+    [
+     "again!",
+     4.41,
+     4.927
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "goodbye friends",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Thank you, friends! If you like The Animated Zoo, don't forget to like and subscribe, to keep supporting our zoo friends. See you next time!",
+   "t0": 343.4375,
+   "t1": 353.75,
+   "v0": 343.54154166666683,
+   "dur": 9.880708333333333,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.42
+    ],
+    [
+     "you,",
+     0.42,
+     0.56
+    ],
+    [
+     "friends!",
+     0.56,
+     1.22
+    ],
+    [
+     "If",
+     1.73,
+     1.87
+    ],
+    [
+     "you",
+     1.87,
+     2.0
+    ],
+    [
+     "like",
+     2.0,
+     2.33
+    ],
+    [
+     "The",
+     2.33,
+     2.5
+    ],
+    [
+     "Animated",
+     2.5,
+     3.28
+    ],
+    [
+     "Zoo,",
+     3.28,
+     3.72
+    ],
+    [
+     "don't",
+     3.94,
+     4.17
+    ],
+    [
+     "forget",
+     4.17,
+     4.53
+    ],
+    [
+     "to",
+     4.53,
+     4.64
+    ],
+    [
+     "like",
+     4.64,
+     5.04
+    ],
+    [
+     "and",
+     5.04,
+     5.17
+    ],
+    [
+     "subscribe,",
+     5.17,
+     5.98
+    ],
+    [
+     "to",
+     5.98,
+     6.22
+    ],
+    [
+     "keep",
+     6.22,
+     6.46
+    ],
+    [
+     "supporting",
+     6.46,
+     7.13
+    ],
+    [
+     "our",
+     7.13,
+     7.25
+    ],
+    [
+     "zoo",
+     7.25,
+     7.52
+    ],
+    [
+     "friends.",
+     7.52,
+     8.14
+    ],
+    [
+     "See",
+     8.71,
+     8.96
+    ],
+    [
+     "you",
+     8.96,
+     9.09
+    ],
+    [
+     "next",
+     9.09,
+     9.38
+    ],
+    [
+     "time!",
+     9.38,
+     9.88
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "goodbye: like and subscribe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 353.75,
+   "t1": 357.1875,
+   "v0": 354.375,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 357.1875,
+   "t1": 360.3125,
+   "v0": 357.5,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the gate",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "",
+   "t0": 360.3125,
+   "t1": 365.625,
+   "v0": 360.625,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "The Animated Zoo!",
+   "t0": 365.625,
+   "t1": 368.55216666666666,
+   "v0": 365.745,
+   "dur": 1.3871666666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.18
+    ],
+    [
+     "Animated",
+     0.18,
+     0.9
+    ],
+    [
+     "Zoo!",
+     0.9,
+     1.387
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Milo says the name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

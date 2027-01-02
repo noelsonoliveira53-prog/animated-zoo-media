@@ -1,0 +1,2036 @@
+{
+ "id": "zc_ep48_short3",
+ "total": 93.2811666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.3,
+  "shots": 15,
+  "visual_changes": 77,
+  "mean_gap": 1.21,
+  "longest_gap": 4.53,
+  "longest_gap_at": 32.8,
+  "over_6s": [],
+  "places": [
+   "dune_eve",
+   "oasis"
+  ],
+  "picture_boards": [],
+  "questions": 1,
+  "longest_without_question": 93.3,
+  "first_words_at": 0.42,
+  "shot_mean": 6.22,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "243/243",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 29.0,
+   "onset_err_max_ms": 110.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the big sandy hill hook: how do they get up?"
+  ],
+  [
+   0.8,
+   "action",
+   "mama: front"
+  ],
+  [
+   1.86,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the big sandy hill resting as the sun goes lower"
+  ],
+  [
+   4.36,
+   "action",
+   "milo flies"
+  ],
+  [
+   5.11,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   7.26,
+   "word",
+   "LEGS FOLDED"
+  ],
+  [
+   9.22,
+   "action",
+   "mama nods"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the big sandy hill fact: air flows under the body"
+  ],
+  [
+   14.09,
+   "action",
+   "a cool breeze flows under her"
+  ],
+  [
+   14.09,
+   "picture",
+   "air"
+  ],
+  [
+   18.28,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   18.28,
+   "word",
+   "COOL AIR"
+  ],
+  [
+   19.06,
+   "new shot",
+   "the big sandy hill Milo rests on Sandy"
+  ],
+  [
+   19.84,
+   "action",
+   "milo flies"
+  ],
+  [
+   23.43,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   23.43,
+   "word",
+   "COSY!"
+  ],
+  [
+   24.02,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   24.48,
+   "action",
+   "mama blinks slowly"
+  ],
+  [
+   24.69,
+   "new shot",
+   "the big sandy hill Mama rests her eyes"
+  ],
+  [
+   25.38,
+   "action",
+   "mama falls asleep"
+  ],
+  [
+   28.95,
+   "word",
+   "SO CALM"
+  ],
+  [
+   29.74,
+   "action",
+   "Mama opens her eyes"
+  ],
+  [
+   30.62,
+   "new shot",
+   "the big sandy hill time to go to the oasis"
+  ],
+  [
+   31.83,
+   "action",
+   "milo flies"
+  ],
+  [
+   32.84,
+   "action",
+   "mama looks"
+  ],
+  [
+   32.84,
+   "word",
+   "TO THE OASIS!"
+  ],
+  [
+   37.37,
+   "action",
+   "mama looks"
+  ],
+  [
+   38.75,
+   "new shot",
+   "the big sandy hill Sandy: how do I get up?"
+  ],
+  [
+   38.77,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   40.22,
+   "action",
+   "sandy looks"
+  ],
+  [
+   40.22,
+   "word",
+   "GET UP?"
+  ],
+  [
+   42.05,
+   "action",
+   "sandy looks"
+  ],
+  [
+   42.81,
+   "new shot",
+   "the big sandy hill Mama: back legs first"
+  ],
+  [
+   42.83,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   45.57,
+   "action",
+   "mama nods"
+  ],
+  [
+   45.57,
+   "word",
+   "THE OTHER WAY!"
+  ],
+  [
+   47.81,
+   "new shot",
+   "the big sandy hill Mama gets up: back end first"
+  ],
+  [
+   48.05,
+   "action",
+   "mama: front"
+  ],
+  [
+   49.21,
+   "word",
+   "BACK LEGS"
+  ],
+  [
+   53.66,
+   "action",
+   "mama: stand"
+  ],
+  [
+   54.42,
+   "word",
+   "FRONT LEGS"
+  ],
+  [
+   55.84,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   56.88,
+   "new shot",
+   "the big sandy hill Sandy gets up"
+  ],
+  [
+   56.9,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   57.75,
+   "action",
+   "sandy: front"
+  ],
+  [
+   57.75,
+   "word",
+   "1"
+  ],
+  [
+   59.56,
+   "action",
+   "sandy: stand"
+  ],
+  [
+   59.56,
+   "word",
+   "2"
+  ],
+  [
+   60.62,
+   "new shot",
+   "the big sandy hill Sandy stands tall"
+  ],
+  [
+   60.83,
+   "action",
+   "sandy wobbles"
+  ],
+  [
+   60.94,
+   "action",
+   "mama nods"
+  ],
+  [
+   64.15,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   64.15,
+   "word",
+   "TALL AND PROUD!"
+  ],
+  [
+   65.29,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.59,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   66.88,
+   "new place",
+   "the oasis the oasis"
+  ],
+  [
+   66.97,
+   "action",
+   "mama walks"
+  ],
+  [
+   66.97,
+   "action",
+   "sandy walks"
+  ],
+  [
+   68.1,
+   "word",
+   "THE OASIS!"
+  ],
+  [
+   69.5,
+   "action",
+   "milo flies"
+  ],
+  [
+   70.14,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   73.75,
+   "new shot",
+   "the oasis Mama drinks"
+  ],
+  [
+   74.31,
+   "action",
+   "mama bends down to drink"
+  ],
+  [
+   77.62,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   77.62,
+   "word",
+   "SLURP!"
+  ],
+  [
+   79.38,
+   "new shot",
+   "the oasis callback: Sandy kneels by herself"
+  ],
+  [
+   81.06,
+   "action",
+   "sandy: front"
+  ],
+  [
+   82.38,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   82.38,
+   "word",
+   "ALL BY HERSELF!"
+  ],
+  [
+   84.9,
+   "action",
+   "sandy: down"
+  ],
+  [
+   86.82,
+   "action",
+   "sandy nods"
+  ],
+  [
+   87.81,
+   "new shot",
+   "the oasis Sandy: thank you, Mama"
+  ],
+  [
+   87.83,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   90.53,
+   "action",
+   "sandy nods"
+  ],
+  [
+   90.53,
+   "word",
+   "ALL ON MY OWN!"
+  ],
+  [
+   91.95,
+   "action",
+   "sandy looks"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "dune_eve",
+   "say": "How does a camel stand up again? Look at Mama!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.16175,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.26
+    ],
+    [
+     "does",
+     0.26,
+     0.42
+    ],
+    [
+     "a",
+     0.42,
+     0.46
+    ],
+    [
+     "camel",
+     0.46,
+     0.93
+    ],
+    [
+     "stand",
+     0.93,
+     1.32
+    ],
+    [
+     "up",
+     1.32,
+     1.44
+    ],
+    [
+     "again?",
+     1.44,
+     1.92
+    ],
+    [
+     "Look",
+     2.27,
+     2.48
+    ],
+    [
+     "at",
+     2.48,
+     2.58
+    ],
+    [
+     "Mama!",
+     2.58,
+     3.16
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: how do they get up?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "The two camels rest together, with their legs folded under them, as the sun goes lower in the sky.",
+   "t0": 4.0625,
+   "t1": 11.5625,
+   "v0": 4.1217500000000005,
+   "dur": 7.170875,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "two",
+     0.11,
+     0.39
+    ],
+    [
+     "camels",
+     0.39,
+     0.99
+    ],
+    [
+     "rest",
+     0.99,
+     1.31
+    ],
+    [
+     "together,",
+     1.31,
+     1.87
+    ],
+    [
+     "with",
+     2.21,
+     2.36
+    ],
+    [
+     "their",
+     2.36,
+     2.57
+    ],
+    [
+     "legs",
+     2.57,
+     3.14
+    ],
+    [
+     "folded",
+     3.14,
+     3.72
+    ],
+    [
+     "under",
+     3.72,
+     4.01
+    ],
+    [
+     "them,",
+     4.01,
+     4.34
+    ],
+    [
+     "as",
+     4.8,
+     5.01
+    ],
+    [
+     "the",
+     5.01,
+     5.1
+    ],
+    [
+     "sun",
+     5.1,
+     5.51
+    ],
+    [
+     "goes",
+     5.51,
+     5.82
+    ],
+    [
+     "lower",
+     5.82,
+     6.31
+    ],
+    [
+     "in",
+     6.31,
+     6.45
+    ],
+    [
+     "the",
+     6.45,
+     6.52
+    ],
+    [
+     "sky.",
+     6.52,
+     7.17
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "resting as the sun goes lower",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "When a camel lies down like this, air can still flow under its body. And that helps to keep it cool!",
+   "t0": 11.5625,
+   "t1": 19.0625,
+   "v0": 11.832625,
+   "dur": 6.941791666666667,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.13
+    ],
+    [
+     "a",
+     0.13,
+     0.18
+    ],
+    [
+     "camel",
+     0.18,
+     0.71
+    ],
+    [
+     "lies",
+     0.71,
+     1.08
+    ],
+    [
+     "down",
+     1.08,
+     1.34
+    ],
+    [
+     "like",
+     1.34,
+     1.56
+    ],
+    [
+     "this,",
+     1.56,
+     1.94
+    ],
+    [
+     "air",
+     2.26,
+     2.57
+    ],
+    [
+     "can",
+     2.57,
+     2.79
+    ],
+    [
+     "still",
+     2.79,
+     3.18
+    ],
+    [
+     "flow",
+     3.18,
+     3.68
+    ],
+    [
+     "under",
+     3.68,
+     3.95
+    ],
+    [
+     "its",
+     3.95,
+     4.12
+    ],
+    [
+     "body.",
+     4.12,
+     4.68
+    ],
+    [
+     "And",
+     5.21,
+     5.35
+    ],
+    [
+     "that",
+     5.35,
+     5.59
+    ],
+    [
+     "helps",
+     5.59,
+     6.0
+    ],
+    [
+     "to",
+     6.0,
+     6.09
+    ],
+    [
+     "keep",
+     6.09,
+     6.35
+    ],
+    [
+     "it",
+     6.35,
+     6.45
+    ],
+    [
+     "cool!",
+     6.45,
+     6.94
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: air flows under the body",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "Milo flutters down and sits on Sandy's back, for a little rest of his own.",
+   "t0": 19.0625,
+   "t1": 24.6875,
+   "v0": 19.31441666666667,
+   "dur": 5.139166666666667,
+   "words": [
+    [
+     "Milo",
+     0.01,
+     0.53
+    ],
+    [
+     "flutters",
+     0.53,
+     1.07
+    ],
+    [
+     "down",
+     1.07,
+     1.56
+    ],
+    [
+     "and",
+     1.56,
+     1.74
+    ],
+    [
+     "sits",
+     1.74,
+     2.07
+    ],
+    [
+     "on",
+     2.07,
+     2.22
+    ],
+    [
+     "Sandy's",
+     2.22,
+     2.79
+    ],
+    [
+     "back,",
+     2.79,
+     3.27
+    ],
+    [
+     "for",
+     3.59,
+     3.79
+    ],
+    [
+     "a",
+     3.79,
+     3.84
+    ],
+    [
+     "little",
+     3.84,
+     4.12
+    ],
+    [
+     "rest",
+     4.12,
+     4.46
+    ],
+    [
+     "of",
+     4.46,
+     4.52
+    ],
+    [
+     "his",
+     4.52,
+     4.71
+    ],
+    [
+     "own.",
+     4.71,
+     5.139
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo rests on Sandy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "Mama closes her eyes for a moment. The whole desert is calm and quiet.",
+   "t0": 24.6875,
+   "t1": 30.625,
+   "v0": 24.99358333333334,
+   "dur": 5.397625,
+   "words": [
+    [
+     "Mama",
+     0.0,
+     0.39
+    ],
+    [
+     "closes",
+     0.39,
+     0.92
+    ],
+    [
+     "her",
+     0.92,
+     1.09
+    ],
+    [
+     "eyes",
+     1.09,
+     1.56
+    ],
+    [
+     "for",
+     1.56,
+     1.72
+    ],
+    [
+     "a",
+     1.72,
+     1.75
+    ],
+    [
+     "moment.",
+     1.75,
+     2.34
+    ],
+    [
+     "The",
+     2.8,
+     2.88
+    ],
+    [
+     "whole",
+     2.88,
+     3.2
+    ],
+    [
+     "desert",
+     3.2,
+     3.77
+    ],
+    [
+     "is",
+     3.77,
+     3.96
+    ],
+    [
+     "calm",
+     3.96,
+     4.56
+    ],
+    [
+     "and",
+     4.56,
+     4.75
+    ],
+    [
+     "quiet.",
+     4.75,
+     5.398
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama rests her eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "But soon it is time to go to the oasis, for a drink of cool water. So Mama gets ready to stand up.",
+   "t0": 30.625,
+   "t1": 38.75,
+   "v0": 30.93120833333334,
+   "dur": 7.557958333333334,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.2
+    ],
+    [
+     "soon",
+     0.2,
+     0.61
+    ],
+    [
+     "it",
+     0.61,
+     0.74
+    ],
+    [
+     "is",
+     0.74,
+     0.9
+    ],
+    [
+     "time",
+     0.9,
+     1.28
+    ],
+    [
+     "to",
+     1.28,
+     1.39
+    ],
+    [
+     "go",
+     1.39,
+     1.62
+    ],
+    [
+     "to",
+     1.62,
+     1.75
+    ],
+    [
+     "the",
+     1.75,
+     1.91
+    ],
+    [
+     "oasis,",
+     1.91,
+     2.75
+    ],
+    [
+     "for",
+     3.02,
+     3.29
+    ],
+    [
+     "a",
+     3.29,
+     3.37
+    ],
+    [
+     "drink",
+     3.37,
+     3.78
+    ],
+    [
+     "of",
+     3.78,
+     3.94
+    ],
+    [
+     "cool",
+     3.94,
+     4.42
+    ],
+    [
+     "water.",
+     4.42,
+     4.95
+    ],
+    [
+     "So",
+     5.48,
+     5.65
+    ],
+    [
+     "Mama",
+     5.65,
+     6.14
+    ],
+    [
+     "gets",
+     6.14,
+     6.44
+    ],
+    [
+     "ready",
+     6.44,
+     6.73
+    ],
+    [
+     "to",
+     6.73,
+     6.84
+    ],
+    [
+     "stand",
+     6.84,
+     7.26
+    ],
+    [
+     "up.",
+     7.26,
+     7.558
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "time to go to the oasis",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "Mama, how do I get up again? Is it front legs first?",
+   "t0": 38.75,
+   "t1": 42.8125,
+   "v0": 39.029166666666676,
+   "dur": 3.5505,
+   "words": [
+    [
+     "Mama,",
+     0.01,
+     0.51
+    ],
+    [
+     "how",
+     0.51,
+     0.8
+    ],
+    [
+     "do",
+     0.8,
+     0.94
+    ],
+    [
+     "I",
+     0.94,
+     1.03
+    ],
+    [
+     "get",
+     1.03,
+     1.19
+    ],
+    [
+     "up",
+     1.19,
+     1.3
+    ],
+    [
+     "again?",
+     1.3,
+     1.73
+    ],
+    [
+     "Is",
+     2.15,
+     2.29
+    ],
+    [
+     "it",
+     2.29,
+     2.41
+    ],
+    [
+     "front",
+     2.41,
+     2.7
+    ],
+    [
+     "legs",
+     2.7,
+     3.02
+    ],
+    [
+     "first?",
+     3.02,
+     3.55
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sandy: how do I get up?",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "No, little one. Getting up is the other way round. Back legs first!",
+   "t0": 42.8125,
+   "t1": 47.8125,
+   "v0": 43.119666666666674,
+   "dur": 4.38425,
+   "words": [
+    [
+     "No,",
+     0.01,
+     0.33
+    ],
+    [
+     "little",
+     0.33,
+     0.6
+    ],
+    [
+     "one.",
+     0.6,
+     0.92
+    ],
+    [
+     "Getting",
+     1.24,
+     1.55
+    ],
+    [
+     "up",
+     1.55,
+     1.71
+    ],
+    [
+     "is",
+     1.71,
+     1.87
+    ],
+    [
+     "the",
+     1.87,
+     2.02
+    ],
+    [
+     "other",
+     2.02,
+     2.24
+    ],
+    [
+     "way",
+     2.24,
+     2.45
+    ],
+    [
+     "round.",
+     2.45,
+     2.91
+    ],
+    [
+     "Back",
+     3.2,
+     3.49
+    ],
+    [
+     "legs",
+     3.49,
+     3.83
+    ],
+    [
+     "first!",
+     3.83,
+     4.38
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama: back legs first",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "Up goes Mama's back end, while her knees are still on the sand. Then she straightens her front legs, and she is standing!",
+   "t0": 47.8125,
+   "t1": 56.875,
+   "v0": 48.043916666666675,
+   "dur": 8.481125,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.23
+    ],
+    [
+     "goes",
+     0.23,
+     0.63
+    ],
+    [
+     "Mama's",
+     0.63,
+     1.17
+    ],
+    [
+     "back",
+     1.17,
+     1.53
+    ],
+    [
+     "end,",
+     1.53,
+     1.94
+    ],
+    [
+     "while",
+     2.25,
+     2.37
+    ],
+    [
+     "her",
+     2.37,
+     2.5
+    ],
+    [
+     "knees",
+     2.5,
+     2.98
+    ],
+    [
+     "are",
+     2.98,
+     3.1
+    ],
+    [
+     "still",
+     3.1,
+     3.52
+    ],
+    [
+     "on",
+     3.52,
+     3.68
+    ],
+    [
+     "the",
+     3.68,
+     3.74
+    ],
+    [
+     "sand.",
+     3.74,
+     4.37
+    ],
+    [
+     "Then",
+     5.06,
+     5.39
+    ],
+    [
+     "she",
+     5.39,
+     5.62
+    ],
+    [
+     "straightens",
+     5.62,
+     6.28
+    ],
+    [
+     "her",
+     6.28,
+     6.38
+    ],
+    [
+     "front",
+     6.38,
+     6.69
+    ],
+    [
+     "legs,",
+     6.69,
+     7.39
+    ],
+    [
+     "and",
+     7.39,
+     7.54
+    ],
+    [
+     "she",
+     7.54,
+     7.72
+    ],
+    [
+     "is",
+     7.72,
+     7.8
+    ],
+    [
+     "standing!",
+     7.8,
+     8.48
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama gets up: back end first",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "Here I go! Back legs... and now, my front legs!",
+   "t0": 56.875,
+   "t1": 60.625,
+   "v0": 57.06504166666667,
+   "dur": 3.325375,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.24
+    ],
+    [
+     "I",
+     0.24,
+     0.34
+    ],
+    [
+     "go!",
+     0.34,
+     0.68
+    ],
+    [
+     "Back",
+     0.68,
+     1.09
+    ],
+    [
+     "legs...",
+     1.09,
+     1.6
+    ],
+    [
+     "and",
+     1.95,
+     2.07
+    ],
+    [
+     "now,",
+     2.07,
+     2.32
+    ],
+    [
+     "my",
+     2.32,
+     2.49
+    ],
+    [
+     "front",
+     2.49,
+     2.78
+    ],
+    [
+     "legs!",
+     2.78,
+     3.32
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sandy gets up",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dune_eve",
+   "say": "Sandy wobbles a little, and then she stands up, tall and proud. Well done, Sandy!",
+   "t0": 60.625,
+   "t1": 66.875,
+   "v0": 60.93041666666667,
+   "dur": 5.669083333333333,
+   "words": [
+    [
+     "Sandy",
+     0.01,
+     0.48
+    ],
+    [
+     "wobbles",
+     0.48,
+     0.96
+    ],
+    [
+     "a",
+     0.96,
+     1.0
+    ],
+    [
+     "little,",
+     1.0,
+     1.44
+    ],
+    [
+     "and",
+     1.44,
+     1.57
+    ],
+    [
+     "then",
+     1.57,
+     1.7
+    ],
+    [
+     "she",
+     1.7,
+     1.87
+    ],
+    [
+     "stands",
+     1.87,
+     2.26
+    ],
+    [
+     "up,",
+     2.26,
+     2.5
+    ],
+    [
+     "tall",
+     2.5,
+     3.07
+    ],
+    [
+     "and",
+     3.07,
+     3.22
+    ],
+    [
+     "proud.",
+     3.22,
+     3.79
+    ],
+    [
+     "Well",
+     4.36,
+     4.66
+    ],
+    [
+     "done,",
+     4.66,
+     5.05
+    ],
+    [
+     "Sandy!",
+     5.05,
+     5.669
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sandy stands tall",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "oasis",
+   "say": "Off they go to the oasis, where the water is cool and the palm trees give lots of shade.",
+   "t0": 66.875,
+   "t1": 73.75,
+   "v0": 67.13950000000001,
+   "dur": 6.1927916666666665,
+   "words": [
+    [
+     "Off",
+     0.01,
+     0.26
+    ],
+    [
+     "they",
+     0.26,
+     0.42
+    ],
+    [
+     "go",
+     0.42,
+     0.65
+    ],
+    [
+     "to",
+     0.65,
+     0.79
+    ],
+    [
+     "the",
+     0.79,
+     0.96
+    ],
+    [
+     "oasis,",
+     0.96,
+     1.74
+    ],
+    [
+     "where",
+     2.15,
+     2.26
+    ],
+    [
+     "the",
+     2.26,
+     2.36
+    ],
+    [
+     "water",
+     2.36,
+     2.81
+    ],
+    [
+     "is",
+     2.81,
+     3.0
+    ],
+    [
+     "cool",
+     3.0,
+     3.59
+    ],
+    [
+     "and",
+     3.7,
+     3.82
+    ],
+    [
+     "the",
+     3.82,
+     3.88
+    ],
+    [
+     "palm",
+     3.88,
+     4.35
+    ],
+    [
+     "trees",
+     4.35,
+     4.87
+    ],
+    [
+     "give",
+     4.87,
+     5.14
+    ],
+    [
+     "lots",
+     5.14,
+     5.54
+    ],
+    [
+     "of",
+     5.54,
+     5.61
+    ],
+    [
+     "shade.",
+     5.61,
+     6.19
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the oasis",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "oasis",
+   "say": "Mama bends her long neck down to drink the cool water. Slurp, slurp!",
+   "t0": 73.75,
+   "t1": 79.375,
+   "v0": 73.87229166666668,
+   "dur": 5.051125,
+   "words": [
+    [
+     "Mama",
+     0.0,
+     0.44
+    ],
+    [
+     "bends",
+     0.44,
+     0.8
+    ],
+    [
+     "her",
+     0.8,
+     0.89
+    ],
+    [
+     "long",
+     0.89,
+     1.3
+    ],
+    [
+     "neck",
+     1.3,
+     1.58
+    ],
+    [
+     "down",
+     1.58,
+     1.88
+    ],
+    [
+     "to",
+     1.88,
+     1.99
+    ],
+    [
+     "drink",
+     1.99,
+     2.26
+    ],
+    [
+     "the",
+     2.26,
+     2.35
+    ],
+    [
+     "cool",
+     2.35,
+     2.69
+    ],
+    [
+     "water.",
+     2.69,
+     3.17
+    ],
+    [
+     "Slurp,",
+     3.75,
+     4.43
+    ],
+    [
+     "slurp!",
+     4.43,
+     5.05
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama drinks",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "oasis",
+   "say": "And by the water, Sandy kneels down all by herself. Front legs, then back legs, just as Mama showed her!",
+   "t0": 79.375,
+   "t1": 87.8125,
+   "v0": 79.46341666666669,
+   "dur": 8.041041666666667,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.12
+    ],
+    [
+     "by",
+     0.12,
+     0.26
+    ],
+    [
+     "the",
+     0.26,
+     0.35
+    ],
+    [
+     "water,",
+     0.35,
+     0.9
+    ],
+    [
+     "Sandy",
+     1.07,
+     1.6
+    ],
+    [
+     "kneels",
+     1.6,
+     2.06
+    ],
+    [
+     "down",
+     2.06,
+     2.43
+    ],
+    [
+     "all",
+     2.43,
+     2.7
+    ],
+    [
+     "by",
+     2.7,
+     2.92
+    ],
+    [
+     "herself.",
+     2.92,
+     3.6
+    ],
+    [
+     "Front",
+     4.22,
+     4.55
+    ],
+    [
+     "legs,",
+     4.55,
+     5.21
+    ],
+    [
+     "then",
+     5.21,
+     5.44
+    ],
+    [
+     "back",
+     5.44,
+     5.77
+    ],
+    [
+     "legs,",
+     5.77,
+     6.31
+    ],
+    [
+     "just",
+     6.5,
+     6.85
+    ],
+    [
+     "as",
+     6.85,
+     6.99
+    ],
+    [
+     "Mama",
+     6.99,
+     7.36
+    ],
+    [
+     "showed",
+     7.36,
+     7.78
+    ],
+    [
+     "her!",
+     7.78,
+     8.04
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "callback: Sandy kneels by herself",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "oasis",
+   "say": "I can kneel down, and I can get up, all on my own. Thank you, Mama!",
+   "t0": 87.8125,
+   "t1": 92.8811666666667,
+   "v0": 88.04445833333337,
+   "dur": 4.416708333333333,
+   "words": [
+    [
+     "I",
+     0.04,
+     0.15
+    ],
+    [
+     "can",
+     0.15,
+     0.33
+    ],
+    [
+     "kneel",
+     0.33,
+     0.57
+    ],
+    [
+     "down,",
+     0.57,
+     1.04
+    ],
+    [
+     "and",
+     1.04,
+     1.24
+    ],
+    [
+     "I",
+     1.24,
+     1.29
+    ],
+    [
+     "can",
+     1.29,
+     1.46
+    ],
+    [
+     "get",
+     1.46,
+     1.62
+    ],
+    [
+     "up,",
+     1.62,
+     1.88
+    ],
+    [
+     "all",
+     1.88,
+     2.17
+    ],
+    [
+     "on",
+     2.17,
+     2.26
+    ],
+    [
+     "my",
+     2.26,
+     2.49
+    ],
+    [
+     "own.",
+     2.49,
+     2.86
+    ],
+    [
+     "Thank",
+     3.43,
+     3.78
+    ],
+    [
+     "you,",
+     3.78,
+     3.91
+    ],
+    [
+     "Mama!",
+     3.91,
+     4.417
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sandy: thank you, Mama",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

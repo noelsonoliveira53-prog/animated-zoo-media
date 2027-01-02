@@ -1,0 +1,1945 @@
+{
+ "id": "zc_ep41_short1",
+ "total": 92.32429166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875
+ ],
+ "plan": {
+  "length": 92.3,
+  "shots": 15,
+  "visual_changes": 94,
+  "mean_gap": 0.98,
+  "longest_gap": 4.16,
+  "longest_gap_at": 4.2,
+  "over_6s": [],
+  "places": [
+   "owlwood",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 21.6,
+  "first_words_at": 0.42,
+  "shot_mean": 6.15,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "208/208",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 31.7,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the big old tree hook: so big?"
+  ],
+  [
+   0.3,
+   "action",
+   "owl blinks"
+  ],
+  [
+   1.98,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   1.98,
+   "word",
+   "?"
+  ],
+  [
+   2.78,
+   "action",
+   "owl blinks"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the big old tree secret 1: big eyes"
+  ],
+  [
+   4.15,
+   "action",
+   "owl blinks"
+  ],
+  [
+   8.31,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   8.31,
+   "word",
+   "SO BIG!"
+  ],
+  [
+   10.0,
+   "new shot",
+   "the big old tree question 1a: day or night"
+  ],
+  [
+   10.4,
+   "action",
+   "owl blinks"
+  ],
+  [
+   11.4,
+   "action",
+   "owl ruffles her wings"
+  ],
+  [
+   12.99,
+   "sign",
+   "DAY"
+  ],
+  [
+   13.34,
+   "sign",
+   "NIGHT"
+  ],
+  [
+   14.55,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.23,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.9,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.39,
+   "answer",
+   "NIGHT"
+  ],
+  [
+   17.5,
+   "new shot",
+   "the big old tree awake at night"
+  ],
+  [
+   17.52,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   17.6,
+   "action",
+   "hazel looks"
+  ],
+  [
+   18.0,
+   "action",
+   "owl blinks"
+  ],
+  [
+   18.0,
+   "word",
+   "NIGHT!"
+  ],
+  [
+   20.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.87,
+   "action",
+   "hazel hops"
+  ],
+  [
+   24.06,
+   "new place",
+   "the picture board (blue) board: moonlight into the eyes"
+  ],
+  [
+   26.06,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.8,
+   "word",
+   "MOONLIGHT!"
+  ],
+  [
+   29.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   29.05,
+   "action",
+   "moonlight into the big eye"
+  ],
+  [
+   30.43,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.43,
+   "action",
+   "moonlight into the little eye"
+  ],
+  [
+   31.56,
+   "new shot",
+   "the picture board (blue) question 1b: which eye"
+  ],
+  [
+   32.16,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.49,
+   "sign",
+   "BIG"
+  ],
+  [
+   34.84,
+   "sign",
+   "LITTLE"
+  ],
+  [
+   36.47,
+   "thinking dot",
+   "1"
+  ],
+  [
+   37.14,
+   "thinking dot",
+   "2"
+  ],
+  [
+   37.82,
+   "thinking dot",
+   "3"
+  ],
+  [
+   38.3,
+   "answer",
+   "BIG"
+  ],
+  [
+   39.38,
+   "new shot",
+   "the picture board (blue) the big eye catches more light"
+  ],
+  [
+   39.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   42.21,
+   "word",
+   "LOTS OF LIGHT!"
+  ],
+  [
+   44.22,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   45.94,
+   "new place",
+   "the big old tree count the blinks"
+  ],
+  [
+   48.2,
+   "action",
+   "owl blinks"
+  ],
+  [
+   48.2,
+   "word",
+   "1"
+  ],
+  [
+   48.51,
+   "action",
+   "owl blinks"
+  ],
+  [
+   48.51,
+   "word",
+   "2"
+  ],
+  [
+   48.79,
+   "action",
+   "owl blinks"
+  ],
+  [
+   48.79,
+   "word",
+   "3"
+  ],
+  [
+   49.69,
+   "new place",
+   "the zoo gate make big owl eyes"
+  ],
+  [
+   49.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   50.71,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   50.71,
+   "word",
+   "BIG EYES!"
+  ],
+  [
+   51.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   53.89,
+   "action",
+   "Milo blinks"
+  ],
+  [
+   56.49,
+   "action",
+   "milo hops"
+  ],
+  [
+   58.12,
+   "new place",
+   "the big old tree eyes at the front"
+  ],
+  [
+   60.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   62.14,
+   "action",
+   "owl blinks"
+  ],
+  [
+   63.48,
+   "action",
+   "owl turns her head"
+  ],
+  [
+   63.48,
+   "word",
+   "LIKE YOU!"
+  ],
+  [
+   64.38,
+   "new shot",
+   "the big old tree question 1c: front or top"
+  ],
+  [
+   64.78,
+   "action",
+   "owl blinks"
+  ],
+  [
+   67.23,
+   "sign",
+   "FRONT"
+  ],
+  [
+   67.58,
+   "sign",
+   "TOP"
+  ],
+  [
+   69.85,
+   "thinking dot",
+   "1"
+  ],
+  [
+   70.52,
+   "thinking dot",
+   "2"
+  ],
+  [
+   71.2,
+   "thinking dot",
+   "3"
+  ],
+  [
+   71.68,
+   "answer",
+   "FRONT"
+  ],
+  [
+   72.81,
+   "new shot",
+   "the big old tree at the front"
+  ],
+  [
+   73.36,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   73.36,
+   "word",
+   "FRONT!"
+  ],
+  [
+   75.14,
+   "action",
+   "owl blinks"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the big old tree say it: big eyes see at night"
+  ],
+  [
+   76.88,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   78.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   78.9,
+   "action",
+   "owl blinks"
+  ],
+  [
+   79.69,
+   "new shot",
+   "the big old tree question 1d"
+  ],
+  [
+   80.09,
+   "action",
+   "owl blinks"
+  ],
+  [
+   83.21,
+   "sign",
+   "SEE"
+  ],
+  [
+   83.56,
+   "sign",
+   "SMELL"
+  ],
+  [
+   85.41,
+   "thinking dot",
+   "1"
+  ],
+  [
+   86.09,
+   "thinking dot",
+   "2"
+  ],
+  [
+   86.76,
+   "thinking dot",
+   "3"
+  ],
+  [
+   87.25,
+   "answer",
+   "SEE"
+  ],
+  [
+   88.44,
+   "new shot",
+   "the big old tree great job 1"
+  ],
+  [
+   88.46,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   88.54,
+   "action",
+   "hazel looks"
+  ],
+  [
+   88.76,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   90.1,
+   "action",
+   "hazel hops"
+  ],
+  [
+   90.1,
+   "action",
+   "owl ruffles her wings"
+  ],
+  [
+   90.1,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "owlwood",
+   "say": "Why are an owl's eyes so big? Look at them!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.0501666666666667,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.32
+    ],
+    [
+     "are",
+     0.32,
+     0.43
+    ],
+    [
+     "an",
+     0.43,
+     0.66
+    ],
+    [
+     "owl's",
+     0.66,
+     1.03
+    ],
+    [
+     "eyes",
+     1.03,
+     1.32
+    ],
+    [
+     "so",
+     1.32,
+     1.56
+    ],
+    [
+     "big?",
+     1.56,
+     2.03
+    ],
+    [
+     "Look",
+     2.36,
+     2.62
+    ],
+    [
+     "at",
+     2.62,
+     2.73
+    ],
+    [
+     "them!",
+     2.73,
+     3.05
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: so big?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Here is the first secret. Look at the owl's eyes. They are so big, for her head!",
+   "t0": 3.75,
+   "t1": 10.0,
+   "v0": 4.010166666666667,
+   "dur": 5.509875,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.38
+    ],
+    [
+     "is",
+     0.38,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.63
+    ],
+    [
+     "first",
+     0.63,
+     1.04
+    ],
+    [
+     "secret.",
+     1.04,
+     1.71
+    ],
+    [
+     "Look",
+     2.12,
+     2.35
+    ],
+    [
+     "at",
+     2.35,
+     2.42
+    ],
+    [
+     "the",
+     2.42,
+     2.56
+    ],
+    [
+     "owl's",
+     2.56,
+     2.98
+    ],
+    [
+     "eyes.",
+     2.98,
+     3.59
+    ],
+    [
+     "They",
+     3.83,
+     3.95
+    ],
+    [
+     "are",
+     3.95,
+     4.02
+    ],
+    [
+     "so",
+     4.02,
+     4.3
+    ],
+    [
+     "big,",
+     4.3,
+     4.69
+    ],
+    [
+     "for",
+     4.69,
+     4.86
+    ],
+    [
+     "her",
+     4.86,
+     5.04
+    ],
+    [
+     "head!",
+     5.04,
+     5.51
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1: big eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Hmm. When are most owls awake? In the sunny day, or at night?",
+   "t0": 10.0,
+   "t1": 17.5,
+   "v0": 10.060041666666667,
+   "dur": 4.007041666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "When",
+     0.45,
+     0.66
+    ],
+    [
+     "are",
+     0.66,
+     0.71
+    ],
+    [
+     "most",
+     0.71,
+     1.04
+    ],
+    [
+     "owls",
+     1.04,
+     1.4
+    ],
+    [
+     "awake?",
+     1.4,
+     1.93
+    ],
+    [
+     "In",
+     2.36,
+     2.47
+    ],
+    [
+     "the",
+     2.47,
+     2.54
+    ],
+    [
+     "sunny",
+     2.54,
+     2.93
+    ],
+    [
+     "day,",
+     2.93,
+     3.32
+    ],
+    [
+     "or",
+     3.32,
+     3.48
+    ],
+    [
+     "at",
+     3.48,
+     3.54
+    ],
+    [
+     "night?",
+     3.54,
+     4.007
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a: day or night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "At night! Most owls are awake at night, when it is dark. Hazel is awake at night, too!",
+   "t0": 17.5,
+   "t1": 24.0625,
+   "v0": 17.807083333333335,
+   "dur": 6.024875,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.19
+    ],
+    [
+     "night!",
+     0.19,
+     0.75
+    ],
+    [
+     "Most",
+     0.75,
+     1.22
+    ],
+    [
+     "owls",
+     1.22,
+     1.67
+    ],
+    [
+     "are",
+     1.67,
+     1.79
+    ],
+    [
+     "awake",
+     1.79,
+     2.17
+    ],
+    [
+     "at",
+     2.17,
+     2.25
+    ],
+    [
+     "night,",
+     2.25,
+     2.66
+    ],
+    [
+     "when",
+     2.66,
+     2.79
+    ],
+    [
+     "it",
+     2.79,
+     2.87
+    ],
+    [
+     "is",
+     2.87,
+     3.04
+    ],
+    [
+     "dark.",
+     3.04,
+     3.57
+    ],
+    [
+     "Hazel",
+     4.06,
+     4.5
+    ],
+    [
+     "is",
+     4.5,
+     4.67
+    ],
+    [
+     "awake",
+     4.67,
+     5.07
+    ],
+    [
+     "at",
+     5.07,
+     5.14
+    ],
+    [
+     "night,",
+     5.14,
+     5.53
+    ],
+    [
+     "too!",
+     5.53,
+     6.02
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "awake at night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Big eyes let in lots of light. Look! Moonlight goes into the big eye, and into the little eye.",
+   "t0": 24.0625,
+   "t1": 31.5625,
+   "v0": 24.371958333333335,
+   "dur": 6.804666666666667,
+   "words": [
+    [
+     "Big",
+     0.01,
+     0.28
+    ],
+    [
+     "eyes",
+     0.28,
+     0.8
+    ],
+    [
+     "let",
+     0.8,
+     1.05
+    ],
+    [
+     "in",
+     1.05,
+     1.18
+    ],
+    [
+     "lots",
+     1.18,
+     1.58
+    ],
+    [
+     "of",
+     1.58,
+     1.69
+    ],
+    [
+     "light.",
+     1.69,
+     2.17
+    ],
+    [
+     "Look!",
+     2.65,
+     3.07
+    ],
+    [
+     "Moonlight",
+     3.43,
+     4.06
+    ],
+    [
+     "goes",
+     4.06,
+     4.43
+    ],
+    [
+     "into",
+     4.43,
+     4.6
+    ],
+    [
+     "the",
+     4.6,
+     4.68
+    ],
+    [
+     "big",
+     4.68,
+     4.98
+    ],
+    [
+     "eye,",
+     4.98,
+     5.51
+    ],
+    [
+     "and",
+     5.51,
+     5.75
+    ],
+    [
+     "into",
+     5.75,
+     5.96
+    ],
+    [
+     "the",
+     5.96,
+     6.06
+    ],
+    [
+     "little",
+     6.06,
+     6.35
+    ],
+    [
+     "eye.",
+     6.35,
+     6.8
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: moonlight into the eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. Which eye catches more light? The big eye, or the little eye?",
+   "t0": 31.5625,
+   "t1": 39.375,
+   "v0": 31.716625000000004,
+   "dur": 4.267,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Which",
+     0.43,
+     0.76
+    ],
+    [
+     "eye",
+     0.76,
+     0.99
+    ],
+    [
+     "catches",
+     0.99,
+     1.63
+    ],
+    [
+     "more",
+     1.63,
+     1.81
+    ],
+    [
+     "light?",
+     1.81,
+     2.29
+    ],
+    [
+     "The",
+     2.65,
+     2.77
+    ],
+    [
+     "big",
+     2.77,
+     3.04
+    ],
+    [
+     "eye,",
+     3.04,
+     3.45
+    ],
+    [
+     "or",
+     3.45,
+     3.58
+    ],
+    [
+     "the",
+     3.58,
+     3.67
+    ],
+    [
+     "little",
+     3.67,
+     3.94
+    ],
+    [
+     "eye?",
+     3.94,
+     4.267
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b: which eye",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "The big eye! A big eye catches lots of light, so the owl can see, even at night.",
+   "t0": 39.375,
+   "t1": 45.9375,
+   "v0": 39.723625000000006,
+   "dur": 5.919708333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.13
+    ],
+    [
+     "big",
+     0.13,
+     0.43
+    ],
+    [
+     "eye!",
+     0.43,
+     0.85
+    ],
+    [
+     "A",
+     1.25,
+     1.32
+    ],
+    [
+     "big",
+     1.32,
+     1.6
+    ],
+    [
+     "eye",
+     1.6,
+     1.9
+    ],
+    [
+     "catches",
+     1.9,
+     2.49
+    ],
+    [
+     "lots",
+     2.49,
+     2.84
+    ],
+    [
+     "of",
+     2.84,
+     2.96
+    ],
+    [
+     "light,",
+     2.96,
+     3.39
+    ],
+    [
+     "so",
+     3.67,
+     3.85
+    ],
+    [
+     "the",
+     3.85,
+     4.0
+    ],
+    [
+     "owl",
+     4.0,
+     4.3
+    ],
+    [
+     "can",
+     4.3,
+     4.5
+    ],
+    [
+     "see,",
+     4.5,
+     5.06
+    ],
+    [
+     "even",
+     5.06,
+     5.32
+    ],
+    [
+     "at",
+     5.32,
+     5.42
+    ],
+    [
+     "night.",
+     5.42,
+     5.92
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the big eye catches more light",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Let's count the owl's blinks. One, two, three!",
+   "t0": 45.9375,
+   "t1": 49.6875,
+   "v0": 46.18333333333334,
+   "dur": 3.1745,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.73
+    ],
+    [
+     "owl's",
+     0.73,
+     1.15
+    ],
+    [
+     "blinks.",
+     1.15,
+     1.7
+    ],
+    [
+     "One,",
+     2.02,
+     2.33
+    ],
+    [
+     "two,",
+     2.33,
+     2.61
+    ],
+    [
+     "three!",
+     2.61,
+     3.17
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the blinks",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Make your eyes big and round, like an owl. Big owl eyes! Blink, blink!",
+   "t0": 49.6875,
+   "t1": 58.125,
+   "v0": 49.89783333333334,
+   "dur": 5.067291666666667,
+   "words": [
+    [
+     "Make",
+     0.01,
+     0.24
+    ],
+    [
+     "your",
+     0.24,
+     0.42
+    ],
+    [
+     "eyes",
+     0.42,
+     0.81
+    ],
+    [
+     "big",
+     0.81,
+     1.12
+    ],
+    [
+     "and",
+     1.12,
+     1.23
+    ],
+    [
+     "round,",
+     1.23,
+     1.59
+    ],
+    [
+     "like",
+     1.59,
+     1.75
+    ],
+    [
+     "an",
+     1.75,
+     1.81
+    ],
+    [
+     "owl.",
+     1.81,
+     2.28
+    ],
+    [
+     "Big",
+     2.77,
+     2.98
+    ],
+    [
+     "owl",
+     2.98,
+     3.34
+    ],
+    [
+     "eyes!",
+     3.34,
+     3.9
+    ],
+    [
+     "Blink,",
+     3.99,
+     4.51
+    ],
+    [
+     "blink!",
+     4.51,
+     5.067
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "make big owl eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "And look where her eyes are. At the front of her face, looking forward, just like yours!",
+   "t0": 58.125,
+   "t1": 64.375,
+   "v0": 58.305125000000004,
+   "dur": 5.820291666666667,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.2
+    ],
+    [
+     "look",
+     0.2,
+     0.46
+    ],
+    [
+     "where",
+     0.46,
+     0.65
+    ],
+    [
+     "her",
+     0.65,
+     0.87
+    ],
+    [
+     "eyes",
+     0.87,
+     1.25
+    ],
+    [
+     "are.",
+     1.25,
+     1.53
+    ],
+    [
+     "At",
+     2.11,
+     2.24
+    ],
+    [
+     "the",
+     2.24,
+     2.31
+    ],
+    [
+     "front",
+     2.31,
+     2.57
+    ],
+    [
+     "of",
+     2.57,
+     2.64
+    ],
+    [
+     "her",
+     2.64,
+     2.73
+    ],
+    [
+     "face,",
+     2.73,
+     3.32
+    ],
+    [
+     "looking",
+     3.44,
+     3.83
+    ],
+    [
+     "forward,",
+     3.83,
+     4.63
+    ],
+    [
+     "just",
+     4.63,
+     4.96
+    ],
+    [
+     "like",
+     4.96,
+     5.17
+    ],
+    [
+     "yours!",
+     5.17,
+     5.82
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "eyes at the front",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Hmm. Where are the owl's eyes? At the front of her face, or on top of her head?",
+   "t0": 64.375,
+   "t1": 72.8125,
+   "v0": 64.66541666666667,
+   "dur": 4.6967083333333335,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Where",
+     0.45,
+     0.74
+    ],
+    [
+     "are",
+     0.74,
+     0.79
+    ],
+    [
+     "the",
+     0.79,
+     0.96
+    ],
+    [
+     "owl's",
+     0.96,
+     1.45
+    ],
+    [
+     "eyes?",
+     1.45,
+     1.98
+    ],
+    [
+     "At",
+     2.36,
+     2.49
+    ],
+    [
+     "the",
+     2.49,
+     2.56
+    ],
+    [
+     "front",
+     2.56,
+     2.81
+    ],
+    [
+     "of",
+     2.81,
+     2.89
+    ],
+    [
+     "her",
+     2.89,
+     2.98
+    ],
+    [
+     "face,",
+     2.98,
+     3.55
+    ],
+    [
+     "or",
+     3.55,
+     3.71
+    ],
+    [
+     "on",
+     3.71,
+     3.83
+    ],
+    [
+     "top",
+     3.83,
+     4.13
+    ],
+    [
+     "of",
+     4.13,
+     4.21
+    ],
+    [
+     "her",
+     4.21,
+     4.31
+    ],
+    [
+     "head?",
+     4.31,
+     4.697
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c: front or top",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "At the front! Two big eyes, side by side.",
+   "t0": 72.8125,
+   "t1": 76.5625,
+   "v0": 73.10212500000002,
+   "dur": 3.2299583333333333,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.26
+    ],
+    [
+     "front!",
+     0.26,
+     0.85
+    ],
+    [
+     "Two",
+     1.08,
+     1.29
+    ],
+    [
+     "big",
+     1.29,
+     1.5
+    ],
+    [
+     "eyes,",
+     1.5,
+     2.04
+    ],
+    [
+     "side",
+     2.04,
+     2.42
+    ],
+    [
+     "by",
+     2.42,
+     2.65
+    ],
+    [
+     "side.",
+     2.65,
+     3.23
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "at the front",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Say it with me. Big eyes see at night!",
+   "t0": 76.5625,
+   "t1": 79.6875,
+   "v0": 76.87208333333335,
+   "dur": 2.5329166666666665,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.34
+    ],
+    [
+     "it",
+     0.34,
+     0.43
+    ],
+    [
+     "with",
+     0.43,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "Big",
+     1.18,
+     1.38
+    ],
+    [
+     "eyes",
+     1.38,
+     1.73
+    ],
+    [
+     "see",
+     1.73,
+     1.97
+    ],
+    [
+     "at",
+     1.97,
+     2.03
+    ],
+    [
+     "night!",
+     2.03,
+     2.53
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: big eyes see at night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Quick check! Why are an owl's eyes so big? To see in the dark, or to smell?",
+   "t0": 79.6875,
+   "t1": 88.4375,
+   "v0": 79.94500000000002,
+   "dur": 4.98,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.26
+    ],
+    [
+     "check!",
+     0.26,
+     0.72
+    ],
+    [
+     "Why",
+     0.72,
+     1.11
+    ],
+    [
+     "are",
+     1.11,
+     1.21
+    ],
+    [
+     "an",
+     1.21,
+     1.3
+    ],
+    [
+     "owl's",
+     1.3,
+     1.78
+    ],
+    [
+     "eyes",
+     1.78,
+     2.08
+    ],
+    [
+     "so",
+     2.08,
+     2.29
+    ],
+    [
+     "big?",
+     2.29,
+     2.75
+    ],
+    [
+     "To",
+     3.15,
+     3.26
+    ],
+    [
+     "see",
+     3.26,
+     3.51
+    ],
+    [
+     "in",
+     3.51,
+     3.6
+    ],
+    [
+     "the",
+     3.6,
+     3.68
+    ],
+    [
+     "dark,",
+     3.68,
+     4.21
+    ],
+    [
+     "or",
+     4.21,
+     4.33
+    ],
+    [
+     "to",
+     4.33,
+     4.43
+    ],
+    [
+     "smell?",
+     4.43,
+     4.98
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "To see in the dark! Great job, friends!",
+   "t0": 88.4375,
+   "t1": 91.9242916666667,
+   "v0": 88.66500000000003,
+   "dur": 2.8392916666666665,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.09
+    ],
+    [
+     "see",
+     0.09,
+     0.35
+    ],
+    [
+     "in",
+     0.35,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.53
+    ],
+    [
+     "dark!",
+     0.53,
+     1.16
+    ],
+    [
+     "Great",
+     1.43,
+     1.74
+    ],
+    [
+     "job,",
+     1.74,
+     2.19
+    ],
+    [
+     "friends!",
+     2.19,
+     2.839
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

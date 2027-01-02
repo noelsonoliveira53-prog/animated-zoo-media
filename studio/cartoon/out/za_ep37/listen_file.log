@@ -1,0 +1,8 @@
+  judged: level, silences, tempo, balance, and long loud pure tones only; NOT judged because a voice is speaking: short tones, clashes, clicks (use --episode, or --music-only for a file without speech)
+342.83 s   key heard: {'key': 'C major', 'fit': 0.94}   expected: None   held tones judged: 316   voice-like tones left out: 1417
+  beat: {'heard_bpm': np.float64(96.0)}
+  clicks at: []  silences: []
+  level: {'lufs': -15.4, 'range_lu': 6.3, 'true_peak_db': -1.4, 'clipped_samples': 0, 'quietest_second_db': np.float64(-30.3), 'loudest_second_db': np.float64(-8.6)}
+  balance: {'share_a_phone_speaker_plays_above_300hz': 0.57, 'share_below_120hz': 0.03, 'share_above_4khz': 0.03}
+  picture: /home/claude/animated-zoo-media/cartoon/za_ep37_listen.png
+EXIT 0

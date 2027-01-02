@@ -1,0 +1,1794 @@
+{
+ "id": "zc_ep40_short2",
+ "total": 89.55929166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.6,
+  "shots": 15,
+  "visual_changes": 92,
+  "mean_gap": 0.97,
+  "longest_gap": 5.08,
+  "longest_gap_at": 66.2,
+  "over_6s": [],
+  "places": [
+   "kelp",
+   "reef",
+   "zoo",
+   "zoo_eve",
+   "deep"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 8,
+  "longest_without_question": 22.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.97,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "180/180",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 26.4,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the kelp forest hook: turn?"
+  ],
+  [
+   1.56,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   1.56,
+   "word",
+   "?"
+  ],
+  [
+   3.19,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   4.69,
+   "new place",
+   "the coral garden secret 2: back flippers"
+  ],
+  [
+   4.89,
+   "action",
+   "tur paddles"
+  ],
+  [
+   7.66,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   9.53,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   9.53,
+   "word",
+   "SMALL!"
+  ],
+  [
+   10.62,
+   "new shot",
+   "the coral garden question 2a: turn or eat"
+  ],
+  [
+   10.93,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   13.5,
+   "sign",
+   "TURN"
+  ],
+  [
+   13.85,
+   "sign",
+   "EAT"
+  ],
+  [
+   15.59,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.26,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.93,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.42,
+   "answer",
+   "TURN"
+  ],
+  [
+   18.75,
+   "new place",
+   "the kelp forest back flippers steer"
+  ],
+  [
+   18.8,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   19.23,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   21.42,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   21.42,
+   "word",
+   "STEER!"
+  ],
+  [
+   23.75,
+   "new place",
+   "the coral garden this way, that way"
+  ],
+  [
+   24.09,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   24.52,
+   "action",
+   "an arrow up"
+  ],
+  [
+   24.52,
+   "action",
+   "tur turns her nose"
+  ],
+  [
+   25.57,
+   "action",
+   "an arrow down"
+  ],
+  [
+   25.57,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   25.57,
+   "action",
+   "tur turns her nose"
+  ],
+  [
+   26.26,
+   "word",
+   "THIS WAY!"
+  ],
+  [
+   26.88,
+   "new shot",
+   "the coral garden steers to the coral"
+  ],
+  [
+   27.07,
+   "action",
+   "tur paddles"
+  ],
+  [
+   28.51,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   28.51,
+   "action",
+   "tur swims along"
+  ],
+  [
+   30.19,
+   "action",
+   "tur nods"
+  ],
+  [
+   31.23,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   31.23,
+   "word",
+   "HELLO!"
+  ],
+  [
+   32.81,
+   "new place",
+   "the zoo gate wiggle your feet"
+  ],
+  [
+   33.27,
+   "action",
+   "Milo wiggles"
+  ],
+  [
+   33.27,
+   "action",
+   "milo hops"
+  ],
+  [
+   33.27,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   38.02,
+   "action",
+   "milo hops"
+  ],
+  [
+   39.02,
+   "action",
+   "milo hops"
+  ],
+  [
+   40.31,
+   "new place",
+   "the zoo at sunset point this way and that way"
+  ],
+  [
+   40.45,
+   "action",
+   "milo hops"
+  ],
+  [
+   42.09,
+   "action",
+   "Milo leans this way"
+  ],
+  [
+   42.73,
+   "action",
+   "Milo leans that way"
+  ],
+  [
+   43.63,
+   "word",
+   "POINT!"
+  ],
+  [
+   45.92,
+   "action",
+   "milo hops"
+  ],
+  [
+   47.5,
+   "new place",
+   "the deep blue water steering around"
+  ],
+  [
+   47.7,
+   "action",
+   "tur paddles"
+  ],
+  [
+   47.7,
+   "action",
+   "tur swims along"
+  ],
+  [
+   48.06,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   50.3,
+   "action",
+   "tur swims along"
+  ],
+  [
+   51.35,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   51.35,
+   "word",
+   "ROUND!"
+  ],
+  [
+   52.51,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   53.44,
+   "new place",
+   "the coral garden question 2b: which steer"
+  ],
+  [
+   53.74,
+   "action",
+   "tur nods"
+  ],
+  [
+   54.44,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   56.61,
+   "sign",
+   "FRONT"
+  ],
+  [
+   56.96,
+   "sign",
+   "BACK"
+  ],
+  [
+   58.84,
+   "thinking dot",
+   "1"
+  ],
+  [
+   59.51,
+   "thinking dot",
+   "2"
+  ],
+  [
+   60.19,
+   "thinking dot",
+   "3"
+  ],
+  [
+   60.67,
+   "answer",
+   "BACK"
+  ],
+  [
+   61.88,
+   "new shot",
+   "the coral garden back steer, front push"
+  ],
+  [
+   62.2,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   62.2,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   62.2,
+   "word",
+   "BACK!"
+  ],
+  [
+   65.39,
+   "action",
+   "tur flaps her front flipper like a wing"
+  ],
+  [
+   66.25,
+   "new place",
+   "the picture board (pink) board: they dig a nest"
+  ],
+  [
+   71.33,
+   "action",
+   "tur digs with her back flipper"
+  ],
+  [
+   73.3,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   73.3,
+   "word",
+   "EGGS!"
+  ],
+  [
+   74.06,
+   "new place",
+   "the kelp forest say it: back flippers steer"
+  ],
+  [
+   74.39,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.35,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   76.14,
+   "action",
+   "tur nods"
+  ],
+  [
+   77.19,
+   "new place",
+   "the coral garden question 2c"
+  ],
+  [
+   77.49,
+   "action",
+   "tur turns her nose"
+  ],
+  [
+   80.94,
+   "sign",
+   "FLIPPERS"
+  ],
+  [
+   81.29,
+   "sign",
+   "NOSE"
+  ],
+  [
+   83.04,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.72,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.39,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.88,
+   "answer",
+   "FLIPPERS"
+  ],
+  [
+   86.25,
+   "new shot",
+   "the coral garden super 2"
+  ],
+  [
+   86.81,
+   "action",
+   "tur steers with her back flipper"
+  ],
+  [
+   87.62,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   87.62,
+   "action",
+   "tur turns her nose"
+  ],
+  [
+   87.62,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "kelp",
+   "say": "How does a sea turtle turn? Look at Tula's back flippers!",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.796708333333333,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.22
+    ],
+    [
+     "does",
+     0.22,
+     0.37
+    ],
+    [
+     "a",
+     0.37,
+     0.4
+    ],
+    [
+     "sea",
+     0.4,
+     0.74
+    ],
+    [
+     "turtle",
+     0.74,
+     1.14
+    ],
+    [
+     "turn?",
+     1.14,
+     1.68
+    ],
+    [
+     "Look",
+     2.02,
+     2.21
+    ],
+    [
+     "at",
+     2.21,
+     2.33
+    ],
+    [
+     "Tula's",
+     2.33,
+     2.77
+    ],
+    [
+     "back",
+     2.77,
+     3.08
+    ],
+    [
+     "flippers!",
+     3.08,
+     3.797
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: turn?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "Here is the second secret. Tula has two back flippers, too. They are smaller.",
+   "t0": 4.6875,
+   "t1": 10.625,
+   "v0": 4.756708333333333,
+   "dur": 5.454916666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.33
+    ],
+    [
+     "is",
+     0.33,
+     0.48
+    ],
+    [
+     "the",
+     0.48,
+     0.57
+    ],
+    [
+     "second",
+     0.57,
+     1.02
+    ],
+    [
+     "secret.",
+     1.02,
+     1.67
+    ],
+    [
+     "Tula",
+     2.14,
+     2.48
+    ],
+    [
+     "has",
+     2.48,
+     2.71
+    ],
+    [
+     "two",
+     2.71,
+     2.9
+    ],
+    [
+     "back",
+     2.9,
+     3.22
+    ],
+    [
+     "flippers,",
+     3.22,
+     3.76
+    ],
+    [
+     "too.",
+     3.76,
+     4.25
+    ],
+    [
+     "They",
+     4.49,
+     4.67
+    ],
+    [
+     "are",
+     4.67,
+     4.77
+    ],
+    [
+     "smaller.",
+     4.77,
+     5.45
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2: back flippers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "Hmm. What do the back flippers do? Help her turn, or help her eat?",
+   "t0": 10.625,
+   "t1": 18.75,
+   "v0": 10.751624999999999,
+   "dur": 4.34875,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.38
+    ],
+    [
+     "What",
+     0.38,
+     0.57
+    ],
+    [
+     "do",
+     0.57,
+     0.68
+    ],
+    [
+     "the",
+     0.68,
+     0.77
+    ],
+    [
+     "back",
+     0.77,
+     1.08
+    ],
+    [
+     "flippers",
+     1.08,
+     1.61
+    ],
+    [
+     "do?",
+     1.61,
+     1.97
+    ],
+    [
+     "Help",
+     2.39,
+     2.63
+    ],
+    [
+     "her",
+     2.63,
+     2.75
+    ],
+    [
+     "turn,",
+     2.75,
+     3.29
+    ],
+    [
+     "or",
+     3.29,
+     3.45
+    ],
+    [
+     "help",
+     3.45,
+     3.74
+    ],
+    [
+     "her",
+     3.74,
+     3.86
+    ],
+    [
+     "eat?",
+     3.86,
+     4.349
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a: turn or eat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Help her turn! The back flippers help Tula steer. Steer, steer!",
+   "t0": 18.75,
+   "t1": 23.75,
+   "v0": 18.840375,
+   "dur": 4.534416666666667,
+   "words": [
+    [
+     "Help",
+     0.01,
+     0.29
+    ],
+    [
+     "her",
+     0.29,
+     0.39
+    ],
+    [
+     "turn!",
+     0.39,
+     0.96
+    ],
+    [
+     "The",
+     1.08,
+     1.17
+    ],
+    [
+     "back",
+     1.17,
+     1.48
+    ],
+    [
+     "flippers",
+     1.48,
+     1.97
+    ],
+    [
+     "help",
+     1.97,
+     2.24
+    ],
+    [
+     "Tula",
+     2.24,
+     2.58
+    ],
+    [
+     "steer.",
+     2.58,
+     3.09
+    ],
+    [
+     "Steer,",
+     3.51,
+     3.95
+    ],
+    [
+     "steer!",
+     3.95,
+     4.53
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "back flippers steer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "She steers up, this way, and down, that way!",
+   "t0": 23.75,
+   "t1": 26.875,
+   "v0": 23.91479166666667,
+   "dur": 2.677791666666667,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.18
+    ],
+    [
+     "steers",
+     0.18,
+     0.61
+    ],
+    [
+     "up,",
+     0.61,
+     0.88
+    ],
+    [
+     "this",
+     0.88,
+     1.13
+    ],
+    [
+     "way,",
+     1.13,
+     1.44
+    ],
+    [
+     "and",
+     1.44,
+     1.66
+    ],
+    [
+     "down,",
+     1.66,
+     2.1
+    ],
+    [
+     "that",
+     2.1,
+     2.35
+    ],
+    [
+     "way!",
+     2.35,
+     2.678
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "this way, that way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "Which way now? Tula steers over to the pretty pink coral. Hello, coral!",
+   "t0": 26.875,
+   "t1": 32.8125,
+   "v0": 27.13258333333334,
+   "dur": 5.248,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.25
+    ],
+    [
+     "way",
+     0.25,
+     0.46
+    ],
+    [
+     "now?",
+     0.46,
+     0.88
+    ],
+    [
+     "Tula",
+     1.06,
+     1.38
+    ],
+    [
+     "steers",
+     1.38,
+     1.91
+    ],
+    [
+     "over",
+     1.91,
+     2.13
+    ],
+    [
+     "to",
+     2.13,
+     2.23
+    ],
+    [
+     "the",
+     2.23,
+     2.31
+    ],
+    [
+     "pretty",
+     2.31,
+     2.73
+    ],
+    [
+     "pink",
+     2.73,
+     3.06
+    ],
+    [
+     "coral.",
+     3.06,
+     3.62
+    ],
+    [
+     "Hello,",
+     4.1,
+     4.61
+    ],
+    [
+     "coral!",
+     4.61,
+     5.248
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "steers to the coral",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you wiggle your feet, like little back flippers? Wiggle, wiggle!",
+   "t0": 32.8125,
+   "t1": 40.3125,
+   "v0": 32.92058333333334,
+   "dur": 4.181916666666667,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.21
+    ],
+    [
+     "you",
+     0.21,
+     0.35
+    ],
+    [
+     "wiggle",
+     0.35,
+     0.68
+    ],
+    [
+     "your",
+     0.68,
+     0.83
+    ],
+    [
+     "feet,",
+     0.83,
+     1.26
+    ],
+    [
+     "like",
+     1.26,
+     1.46
+    ],
+    [
+     "little",
+     1.46,
+     1.65
+    ],
+    [
+     "back",
+     1.65,
+     1.94
+    ],
+    [
+     "flippers?",
+     1.94,
+     2.64
+    ],
+    [
+     "Wiggle,",
+     3.04,
+     3.68
+    ],
+    [
+     "wiggle!",
+     3.68,
+     4.18
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "wiggle your feet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Steer like Tula! Point this way, and that way. Point, point!",
+   "t0": 40.3125,
+   "t1": 47.5,
+   "v0": 40.4425,
+   "dur": 4.15875,
+   "words": [
+    [
+     "Steer",
+     0.01,
+     0.36
+    ],
+    [
+     "like",
+     0.36,
+     0.62
+    ],
+    [
+     "Tula!",
+     0.62,
+     1.1
+    ],
+    [
+     "Point",
+     1.34,
+     1.65
+    ],
+    [
+     "this",
+     1.65,
+     1.89
+    ],
+    [
+     "way,",
+     1.89,
+     2.12
+    ],
+    [
+     "and",
+     2.12,
+     2.29
+    ],
+    [
+     "that",
+     2.29,
+     2.5
+    ],
+    [
+     "way.",
+     2.5,
+     2.86
+    ],
+    [
+     "Point,",
+     3.19,
+     3.61
+    ],
+    [
+     "point!",
+     3.61,
+     4.159
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "point this way and that way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "deep",
+   "say": "Tula steers around the big shells on the sea floor. Round and round she goes!",
+   "t0": 47.5,
+   "t1": 53.4375,
+   "v0": 47.74125,
+   "dur": 5.3730416666666665,
+   "words": [
+    [
+     "Tula",
+     0.0,
+     0.32
+    ],
+    [
+     "steers",
+     0.32,
+     0.9
+    ],
+    [
+     "around",
+     0.9,
+     1.21
+    ],
+    [
+     "the",
+     1.21,
+     1.28
+    ],
+    [
+     "big",
+     1.28,
+     1.52
+    ],
+    [
+     "shells",
+     1.52,
+     2.02
+    ],
+    [
+     "on",
+     2.02,
+     2.16
+    ],
+    [
+     "the",
+     2.16,
+     2.23
+    ],
+    [
+     "sea",
+     2.23,
+     2.54
+    ],
+    [
+     "floor.",
+     2.54,
+     3.05
+    ],
+    [
+     "Round",
+     3.61,
+     4.07
+    ],
+    [
+     "and",
+     4.07,
+     4.28
+    ],
+    [
+     "round",
+     4.28,
+     4.61
+    ],
+    [
+     "she",
+     4.61,
+     4.77
+    ],
+    [
+     "goes!",
+     4.77,
+     5.37
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "steering around",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "Hmm. Which flippers help Tula steer? The front ones, or the back ones?",
+   "t0": 53.4375,
+   "t1": 61.875,
+   "v0": 53.654291666666666,
+   "dur": 4.699,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.5
+    ],
+    [
+     "Which",
+     0.5,
+     0.78
+    ],
+    [
+     "flippers",
+     0.78,
+     1.29
+    ],
+    [
+     "help",
+     1.29,
+     1.56
+    ],
+    [
+     "Tula",
+     1.56,
+     1.93
+    ],
+    [
+     "steer?",
+     1.93,
+     2.45
+    ],
+    [
+     "The",
+     2.87,
+     2.96
+    ],
+    [
+     "front",
+     2.96,
+     3.28
+    ],
+    [
+     "ones,",
+     3.28,
+     3.69
+    ],
+    [
+     "or",
+     3.69,
+     3.8
+    ],
+    [
+     "the",
+     3.8,
+     3.89
+    ],
+    [
+     "back",
+     3.89,
+     4.24
+    ],
+    [
+     "ones?",
+     4.24,
+     4.699
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b: which steer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "The back ones! Back flippers steer, front flippers push.",
+   "t0": 61.875,
+   "t1": 66.25,
+   "v0": 62.093291666666666,
+   "dur": 3.837666666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "back",
+     0.11,
+     0.47
+    ],
+    [
+     "ones!",
+     0.47,
+     0.93
+    ],
+    [
+     "Back",
+     1.22,
+     1.51
+    ],
+    [
+     "flippers",
+     1.51,
+     1.93
+    ],
+    [
+     "steer,",
+     1.93,
+     2.5
+    ],
+    [
+     "front",
+     2.5,
+     2.79
+    ],
+    [
+     "flippers",
+     2.79,
+     3.3
+    ],
+    [
+     "push.",
+     3.3,
+     3.838
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "back steer, front push",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And mama sea turtles use their back flippers on the beach, too. They dig a nest in the sand, for their eggs!",
+   "t0": 66.25,
+   "t1": 74.0625,
+   "v0": 66.47095833333334,
+   "dur": 7.36525,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "mama",
+     0.13,
+     0.56
+    ],
+    [
+     "sea",
+     0.56,
+     0.88
+    ],
+    [
+     "turtles",
+     0.88,
+     1.57
+    ],
+    [
+     "use",
+     1.57,
+     1.85
+    ],
+    [
+     "their",
+     1.85,
+     2.01
+    ],
+    [
+     "back",
+     2.01,
+     2.35
+    ],
+    [
+     "flippers",
+     2.35,
+     2.91
+    ],
+    [
+     "on",
+     2.91,
+     3.04
+    ],
+    [
+     "the",
+     3.04,
+     3.11
+    ],
+    [
+     "beach,",
+     3.11,
+     3.61
+    ],
+    [
+     "too.",
+     3.61,
+     4.1
+    ],
+    [
+     "They",
+     4.68,
+     4.86
+    ],
+    [
+     "dig",
+     4.86,
+     5.05
+    ],
+    [
+     "a",
+     5.05,
+     5.09
+    ],
+    [
+     "nest",
+     5.09,
+     5.55
+    ],
+    [
+     "in",
+     5.55,
+     5.66
+    ],
+    [
+     "the",
+     5.66,
+     5.73
+    ],
+    [
+     "sand,",
+     5.73,
+     6.44
+    ],
+    [
+     "for",
+     6.44,
+     6.59
+    ],
+    [
+     "their",
+     6.59,
+     6.83
+    ],
+    [
+     "eggs!",
+     6.83,
+     7.36
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: they dig a nest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Say it with me. Back flippers steer!",
+   "t0": 74.0625,
+   "t1": 77.1875,
+   "v0": 74.37620833333335,
+   "dur": 2.329125,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.51
+    ],
+    [
+     "me.",
+     0.51,
+     0.84
+    ],
+    [
+     "Back",
+     0.97,
+     1.3
+    ],
+    [
+     "flippers",
+     1.3,
+     1.76
+    ],
+    [
+     "steer!",
+     1.76,
+     2.329
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: back flippers steer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "Quick check! Tula wants to turn. What helps her? Her back flippers, or her nose?",
+   "t0": 77.1875,
+   "t1": 86.25,
+   "v0": 77.24533333333336,
+   "dur": 5.310416666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.25
+    ],
+    [
+     "check!",
+     0.25,
+     0.68
+    ],
+    [
+     "Tula",
+     0.68,
+     1.04
+    ],
+    [
+     "wants",
+     1.04,
+     1.34
+    ],
+    [
+     "to",
+     1.34,
+     1.45
+    ],
+    [
+     "turn.",
+     1.45,
+     1.96
+    ],
+    [
+     "What",
+     2.2,
+     2.32
+    ],
+    [
+     "helps",
+     2.32,
+     2.67
+    ],
+    [
+     "her?",
+     2.67,
+     2.9
+    ],
+    [
+     "Her",
+     3.29,
+     3.39
+    ],
+    [
+     "back",
+     3.39,
+     3.69
+    ],
+    [
+     "flippers,",
+     3.69,
+     4.36
+    ],
+    [
+     "or",
+     4.36,
+     4.5
+    ],
+    [
+     "her",
+     4.5,
+     4.63
+    ],
+    [
+     "nose?",
+     4.63,
+     5.31
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "Her back flippers! Super, friends!",
+   "t0": 86.25,
+   "t1": 89.1592916666667,
+   "v0": 86.29575000000004,
+   "dur": 2.4435416666666665,
+   "words": [
+    [
+     "Her",
+     0.01,
+     0.17
+    ],
+    [
+     "back",
+     0.17,
+     0.51
+    ],
+    [
+     "flippers!",
+     0.51,
+     1.15
+    ],
+    [
+     "Super,",
+     1.32,
+     1.8
+    ],
+    [
+     "friends!",
+     1.8,
+     2.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

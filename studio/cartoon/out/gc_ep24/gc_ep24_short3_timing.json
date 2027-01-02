@@ -1,0 +1,1956 @@
+{
+ "id": "gc_ep24_short3",
+ "total": 90.68175000000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625
+ ],
+ "plan": {
+  "length": 90.7,
+  "shots": 16,
+  "visual_changes": 78,
+  "mean_gap": 1.16,
+  "longest_gap": 5.74,
+  "longest_gap_at": 71.9,
+  "over_6s": [],
+  "places": [
+   "gyard",
+   "gmeadow",
+   "gpark"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.7,
+  "first_words_at": 0.42,
+  "shot_mean": 5.67,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "223/223",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 31.1,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: which muscle works alone?"
+  ],
+  [
+   0.1,
+   "action",
+   "the heart beats"
+  ],
+  [
+   2.21,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "new place",
+   "the sunny yard Gizmo: you do!"
+  ],
+  [
+   4.42,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   4.58,
+   "action",
+   "pal flies"
+  ],
+  [
+   7.14,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   7.14,
+   "word",
+   "THINK!"
+  ],
+  [
+   9.6,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   11.29,
+   "action",
+   "pal waves"
+  ],
+  [
+   12.19,
+   "new shot",
+   "the sunny yard Pal: the boss?"
+  ],
+  [
+   12.21,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   13.28,
+   "action",
+   "pal hops"
+  ],
+  [
+   13.28,
+   "word",
+   "THE BOSS?"
+  ],
+  [
+   15.0,
+   "new shot",
+   "the sunny yard Gizmo: some work on their own"
+  ],
+  [
+   15.29,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   18.6,
+   "action",
+   "gizmo points"
+  ],
+  [
+   18.6,
+   "word",
+   "ON THEIR OWN!"
+  ],
+  [
+   19.72,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   21.25,
+   "new place",
+   "the picture board (blueprint) board: the heart"
+  ],
+  [
+   21.59,
+   "action",
+   "a ring around the heart"
+  ],
+  [
+   21.59,
+   "action",
+   "the heart beats"
+  ],
+  [
+   23.51,
+   "word",
+   "BEAT, BEAT!"
+  ],
+  [
+   28.44,
+   "new place",
+   "the sunny yard Pal: even asleep?"
+  ],
+  [
+   28.46,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   30.74,
+   "action",
+   "pal hops"
+  ],
+  [
+   30.74,
+   "word",
+   "ASLEEP?"
+  ],
+  [
+   31.56,
+   "new shot",
+   "the sunny yard Gizmo: even then"
+  ],
+  [
+   31.85,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   34.49,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   34.49,
+   "word",
+   "BEAT, BEAT!"
+  ],
+  [
+   36.56,
+   "new place",
+   "the picture board (blueprint) board: the stomach"
+  ],
+  [
+   36.66,
+   "action",
+   "the heart beats"
+  ],
+  [
+   37.59,
+   "action",
+   "a ring around the stomach"
+  ],
+  [
+   40.07,
+   "action",
+   "the stomach squeezes"
+  ],
+  [
+   40.07,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   43.44,
+   "new place",
+   "the flower meadow Pal: smiling too?"
+  ],
+  [
+   43.49,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   43.64,
+   "action",
+   "pal flies"
+  ],
+  [
+   47.35,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   47.35,
+   "word",
+   "SMILING?"
+  ],
+  [
+   47.85,
+   "action",
+   "pal hops"
+  ],
+  [
+   48.75,
+   "new place",
+   "the picture board (blueprint) board: the smile"
+  ],
+  [
+   50.27,
+   "action",
+   "the cheek muscles show"
+  ],
+  [
+   52.07,
+   "action",
+   "it pulses"
+  ],
+  [
+   52.07,
+   "word",
+   "SMILE!"
+  ],
+  [
+   53.76,
+   "action",
+   "it pulses"
+  ],
+  [
+   55.0,
+   "new place",
+   "the flower meadow Pal: I smile with my screen"
+  ],
+  [
+   55.02,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   56.05,
+   "action",
+   "pal hops"
+  ],
+  [
+   57.97,
+   "action",
+   "pal hops"
+  ],
+  [
+   57.97,
+   "word",
+   "SMILE!"
+  ],
+  [
+   59.06,
+   "new shot",
+   "the flower meadow Gizmo: rest a little"
+  ],
+  [
+   60.39,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   62.73,
+   "word",
+   "REST!"
+  ],
+  [
+   64.78,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   65.62,
+   "new place",
+   "the picture board (blueprint) board: play every day"
+  ],
+  [
+   65.93,
+   "action",
+   "the ball card"
+  ],
+  [
+   66.64,
+   "action",
+   "the shoe card"
+  ],
+  [
+   67.29,
+   "action",
+   "the music card"
+  ],
+  [
+   70.99,
+   "action",
+   "it pulses"
+  ],
+  [
+   70.99,
+   "word",
+   "STRONG!"
+  ],
+  [
+   71.88,
+   "new place",
+   "the sunny park after the rain the arm lifts the ball"
+  ],
+  [
+   71.92,
+   "action",
+   "pal flies"
+  ],
+  [
+   77.66,
+   "action",
+   "the Robo-Arm's forearm turns at the elbow"
+  ],
+  [
+   78.26,
+   "action",
+   "it pulses"
+  ],
+  [
+   78.26,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   78.26,
+   "word",
+   "UP!"
+  ],
+  [
+   79.06,
+   "new shot",
+   "the sunny park after the rain the arm puts the ball down"
+  ],
+  [
+   80.35,
+   "action",
+   "the Robo-Arm's forearm turns at the elbow"
+  ],
+  [
+   82.34,
+   "action",
+   "the Robo-Arm bends up and goes down again"
+  ],
+  [
+   83.52,
+   "word",
+   "A TEAM!"
+  ],
+  [
+   85.0,
+   "new shot",
+   "the sunny park after the rain Pal: now I know"
+  ],
+  [
+   85.71,
+   "action",
+   "pal hops"
+  ],
+  [
+   86.82,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   88.14,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   88.14,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   88.14,
+   "word",
+   "NOW I KNOW!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Which muscle works without you even thinking? Watch!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.518875,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.22
+    ],
+    [
+     "muscle",
+     0.22,
+     0.68
+    ],
+    [
+     "works",
+     0.68,
+     1.0
+    ],
+    [
+     "without",
+     1.0,
+     1.33
+    ],
+    [
+     "you",
+     1.33,
+     1.49
+    ],
+    [
+     "even",
+     1.49,
+     1.79
+    ],
+    [
+     "thinking?",
+     1.79,
+     2.44
+    ],
+    [
+     "Watch!",
+     2.8,
+     3.519
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: which muscle works alone?",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "You do! Arm and leg muscles move when you think about moving. Think, wave, and the arm muscles pull!",
+   "t0": 4.375,
+   "t1": 12.1875,
+   "v0": 4.478875,
+   "dur": 7.325916666666667,
+   "words": [
+    [
+     "You",
+     0.01,
+     0.19
+    ],
+    [
+     "do!",
+     0.19,
+     0.8
+    ],
+    [
+     "Arm",
+     0.8,
+     1.16
+    ],
+    [
+     "and",
+     1.16,
+     1.27
+    ],
+    [
+     "leg",
+     1.27,
+     1.51
+    ],
+    [
+     "muscles",
+     1.51,
+     1.92
+    ],
+    [
+     "move",
+     1.92,
+     2.43
+    ],
+    [
+     "when",
+     2.43,
+     2.56
+    ],
+    [
+     "you",
+     2.56,
+     2.66
+    ],
+    [
+     "think",
+     2.66,
+     2.9
+    ],
+    [
+     "about",
+     2.9,
+     3.16
+    ],
+    [
+     "moving.",
+     3.16,
+     3.76
+    ],
+    [
+     "Think,",
+     4.27,
+     4.72
+    ],
+    [
+     "wave,",
+     5.12,
+     5.77
+    ],
+    [
+     "and",
+     5.77,
+     5.88
+    ],
+    [
+     "the",
+     5.88,
+     6.01
+    ],
+    [
+     "arm",
+     6.01,
+     6.42
+    ],
+    [
+     "muscles",
+     6.42,
+     6.81
+    ],
+    [
+     "pull!",
+     6.81,
+     7.326
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: you do!",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "So kids are the boss of their muscles?",
+   "t0": 12.1875,
+   "t1": 15.0,
+   "v0": 12.344791666666666,
+   "dur": 2.24125,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.24
+    ],
+    [
+     "kids",
+     0.24,
+     0.74
+    ],
+    [
+     "are",
+     0.74,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.94
+    ],
+    [
+     "boss",
+     0.94,
+     1.36
+    ],
+    [
+     "of",
+     1.36,
+     1.43
+    ],
+    [
+     "their",
+     1.43,
+     1.58
+    ],
+    [
+     "muscles?",
+     1.58,
+     2.24
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: the boss?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Of a lot of them! But some muscles work all on their own, without you thinking at all.",
+   "t0": 15.0,
+   "t1": 21.25,
+   "v0": 15.126041666666666,
+   "dur": 5.762375,
+   "words": [
+    [
+     "Of",
+     0.01,
+     0.11
+    ],
+    [
+     "a",
+     0.11,
+     0.16
+    ],
+    [
+     "lot",
+     0.16,
+     0.58
+    ],
+    [
+     "of",
+     0.58,
+     0.72
+    ],
+    [
+     "them!",
+     0.72,
+     1.01
+    ],
+    [
+     "But",
+     1.54,
+     1.7
+    ],
+    [
+     "some",
+     1.7,
+     2.02
+    ],
+    [
+     "muscles",
+     2.02,
+     2.49
+    ],
+    [
+     "work",
+     2.49,
+     2.77
+    ],
+    [
+     "all",
+     2.77,
+     3.09
+    ],
+    [
+     "on",
+     3.09,
+     3.25
+    ],
+    [
+     "their",
+     3.25,
+     3.47
+    ],
+    [
+     "own,",
+     3.47,
+     4.08
+    ],
+    [
+     "without",
+     4.08,
+     4.42
+    ],
+    [
+     "you",
+     4.42,
+     4.59
+    ],
+    [
+     "thinking",
+     4.59,
+     5.13
+    ],
+    [
+     "at",
+     5.13,
+     5.28
+    ],
+    [
+     "all.",
+     5.28,
+     5.76
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: some work on their own",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Your heart is a muscle! It beats on its own, all day and all night, and it never gets tired.",
+   "t0": 21.25,
+   "t1": 28.4375,
+   "v0": 21.428416666666667,
+   "dur": 6.638458333333333,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.16
+    ],
+    [
+     "heart",
+     0.16,
+     0.61
+    ],
+    [
+     "is",
+     0.61,
+     0.76
+    ],
+    [
+     "a",
+     0.76,
+     0.81
+    ],
+    [
+     "muscle!",
+     0.81,
+     1.46
+    ],
+    [
+     "It",
+     1.96,
+     2.08
+    ],
+    [
+     "beats",
+     2.08,
+     2.52
+    ],
+    [
+     "on",
+     2.52,
+     2.65
+    ],
+    [
+     "its",
+     2.65,
+     2.82
+    ],
+    [
+     "own,",
+     2.82,
+     3.28
+    ],
+    [
+     "all",
+     3.28,
+     3.69
+    ],
+    [
+     "day",
+     3.69,
+     4.14
+    ],
+    [
+     "and",
+     4.14,
+     4.24
+    ],
+    [
+     "all",
+     4.24,
+     4.44
+    ],
+    [
+     "night,",
+     4.44,
+     5.14
+    ],
+    [
+     "and",
+     5.14,
+     5.26
+    ],
+    [
+     "it",
+     5.26,
+     5.33
+    ],
+    [
+     "never",
+     5.33,
+     5.6
+    ],
+    [
+     "gets",
+     5.6,
+     5.92
+    ],
+    [
+     "tired.",
+     5.92,
+     6.638
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the heart",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "All night? Even when kids are fast asleep?",
+   "t0": 28.4375,
+   "t1": 31.5625,
+   "v0": 28.606875000000002,
+   "dur": 2.702166666666667,
+   "words": [
+    [
+     "All",
+     0.0,
+     0.19
+    ],
+    [
+     "night?",
+     0.19,
+     0.64
+    ],
+    [
+     "Even",
+     0.89,
+     1.17
+    ],
+    [
+     "when",
+     1.17,
+     1.33
+    ],
+    [
+     "kids",
+     1.33,
+     1.62
+    ],
+    [
+     "are",
+     1.62,
+     1.69
+    ],
+    [
+     "fast",
+     1.69,
+     2.13
+    ],
+    [
+     "asleep?",
+     2.13,
+     2.7
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: even asleep?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Yes! Even then, your heart keeps on beating, all by itself.",
+   "t0": 31.5625,
+   "t1": 36.5625,
+   "v0": 31.849041666666672,
+   "dur": 4.337541666666667,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.5
+    ],
+    [
+     "Even",
+     0.63,
+     0.95
+    ],
+    [
+     "then,",
+     0.95,
+     1.36
+    ],
+    [
+     "your",
+     1.62,
+     1.77
+    ],
+    [
+     "heart",
+     1.77,
+     2.09
+    ],
+    [
+     "keeps",
+     2.09,
+     2.42
+    ],
+    [
+     "on",
+     2.42,
+     2.64
+    ],
+    [
+     "beating,",
+     2.64,
+     3.12
+    ],
+    [
+     "all",
+     3.12,
+     3.37
+    ],
+    [
+     "by",
+     3.37,
+     3.64
+    ],
+    [
+     "itself.",
+     3.64,
+     4.338
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: even then",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The walls of your stomach have muscles too. They squeeze and work by themselves, while you play.",
+   "t0": 36.5625,
+   "t1": 43.4375,
+   "v0": 36.72658333333334,
+   "dur": 6.446458333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "walls",
+     0.08,
+     0.65
+    ],
+    [
+     "of",
+     0.65,
+     0.75
+    ],
+    [
+     "your",
+     0.75,
+     0.86
+    ],
+    [
+     "stomach",
+     0.86,
+     1.37
+    ],
+    [
+     "have",
+     1.37,
+     1.6
+    ],
+    [
+     "muscles",
+     1.6,
+     2.18
+    ],
+    [
+     "too.",
+     2.18,
+     2.65
+    ],
+    [
+     "They",
+     3.17,
+     3.34
+    ],
+    [
+     "squeeze",
+     3.34,
+     4.11
+    ],
+    [
+     "and",
+     4.11,
+     4.3
+    ],
+    [
+     "work",
+     4.3,
+     4.51
+    ],
+    [
+     "by",
+     4.51,
+     4.77
+    ],
+    [
+     "themselves,",
+     4.77,
+     5.52
+    ],
+    [
+     "while",
+     5.52,
+     5.74
+    ],
+    [
+     "you",
+     5.74,
+     5.94
+    ],
+    [
+     "play.",
+     5.94,
+     6.446
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the stomach",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Muscles inside, muscles outside! Do muscles help with smiling too?",
+   "t0": 43.4375,
+   "t1": 48.75,
+   "v0": 43.71304166666667,
+   "dur": 4.542041666666667,
+   "words": [
+    [
+     "Muscles",
+     0.01,
+     0.44
+    ],
+    [
+     "inside,",
+     0.44,
+     1.25
+    ],
+    [
+     "muscles",
+     1.25,
+     1.63
+    ],
+    [
+     "outside!",
+     1.63,
+     2.3
+    ],
+    [
+     "Do",
+     2.71,
+     2.85
+    ],
+    [
+     "muscles",
+     2.85,
+     3.22
+    ],
+    [
+     "help",
+     3.22,
+     3.5
+    ],
+    [
+     "with",
+     3.5,
+     3.64
+    ],
+    [
+     "smiling",
+     3.64,
+     4.14
+    ],
+    [
+     "too?",
+     4.14,
+     4.54
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: smiling too?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "They do! Muscles in your face pull, and up goes a big smile. They help you talk, too.",
+   "t0": 48.75,
+   "t1": 55.0,
+   "v0": 48.79508333333334,
+   "dur": 5.823916666666666,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.2
+    ],
+    [
+     "do!",
+     0.2,
+     0.72
+    ],
+    [
+     "Muscles",
+     0.72,
+     1.27
+    ],
+    [
+     "in",
+     1.27,
+     1.37
+    ],
+    [
+     "your",
+     1.37,
+     1.47
+    ],
+    [
+     "face",
+     1.47,
+     1.88
+    ],
+    [
+     "pull,",
+     1.88,
+     2.37
+    ],
+    [
+     "and",
+     2.37,
+     2.51
+    ],
+    [
+     "up",
+     2.51,
+     2.68
+    ],
+    [
+     "goes",
+     2.68,
+     2.93
+    ],
+    [
+     "a",
+     2.93,
+     2.98
+    ],
+    [
+     "big",
+     2.98,
+     3.27
+    ],
+    [
+     "smile.",
+     3.27,
+     4.01
+    ],
+    [
+     "They",
+     4.48,
+     4.61
+    ],
+    [
+     "help",
+     4.61,
+     4.86
+    ],
+    [
+     "you",
+     4.86,
+     4.96
+    ],
+    [
+     "talk,",
+     4.96,
+     5.34
+    ],
+    [
+     "too.",
+     5.34,
+     5.82
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the smile",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "I smile with my screen. Kids smile with muscles!",
+   "t0": 55.0,
+   "t1": 59.0625,
+   "v0": 55.159000000000006,
+   "dur": 3.4595416666666665,
+   "words": [
+    [
+     "I",
+     0.01,
+     0.12
+    ],
+    [
+     "smile",
+     0.12,
+     0.59
+    ],
+    [
+     "with",
+     0.59,
+     0.73
+    ],
+    [
+     "my",
+     0.73,
+     0.89
+    ],
+    [
+     "screen.",
+     0.89,
+     1.42
+    ],
+    [
+     "Kids",
+     1.83,
+     2.11
+    ],
+    [
+     "smile",
+     2.11,
+     2.64
+    ],
+    [
+     "with",
+     2.64,
+     2.81
+    ],
+    [
+     "muscles!",
+     2.81,
+     3.46
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: I smile with my screen",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Arm muscles can get tired quickly. So kids rest a little, then off they go again!",
+   "t0": 59.0625,
+   "t1": 65.625,
+   "v0": 59.15854166666667,
+   "dur": 6.103541666666667,
+   "words": [
+    [
+     "Arm",
+     0.0,
+     0.36
+    ],
+    [
+     "muscles",
+     0.36,
+     0.84
+    ],
+    [
+     "can",
+     0.84,
+     1.04
+    ],
+    [
+     "get",
+     1.04,
+     1.23
+    ],
+    [
+     "tired",
+     1.23,
+     1.78
+    ],
+    [
+     "quickly.",
+     1.78,
+     2.41
+    ],
+    [
+     "So",
+     2.93,
+     3.11
+    ],
+    [
+     "kids",
+     3.11,
+     3.57
+    ],
+    [
+     "rest",
+     3.57,
+     3.98
+    ],
+    [
+     "a",
+     3.98,
+     4.01
+    ],
+    [
+     "little,",
+     4.01,
+     4.43
+    ],
+    [
+     "then",
+     4.7,
+     4.86
+    ],
+    [
+     "off",
+     4.86,
+     5.21
+    ],
+    [
+     "they",
+     5.21,
+     5.37
+    ],
+    [
+     "go",
+     5.37,
+     5.62
+    ],
+    [
+     "again!",
+     5.62,
+     6.1
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: rest a little",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And running, jumping and playing, every day, help keep your muscles fit, healthy and strong!",
+   "t0": 65.625,
+   "t1": 71.875,
+   "v0": 65.80208333333334,
+   "dur": 5.741916666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.13
+    ],
+    [
+     "running,",
+     0.13,
+     0.69
+    ],
+    [
+     "jumping",
+     0.84,
+     1.37
+    ],
+    [
+     "and",
+     1.37,
+     1.49
+    ],
+    [
+     "playing,",
+     1.49,
+     2.0
+    ],
+    [
+     "every",
+     2.0,
+     2.3
+    ],
+    [
+     "day,",
+     2.3,
+     2.7
+    ],
+    [
+     "help",
+     3.02,
+     3.24
+    ],
+    [
+     "keep",
+     3.24,
+     3.51
+    ],
+    [
+     "your",
+     3.51,
+     3.61
+    ],
+    [
+     "muscles",
+     3.61,
+     4.04
+    ],
+    [
+     "fit,",
+     4.04,
+     4.58
+    ],
+    [
+     "healthy",
+     4.58,
+     5.08
+    ],
+    [
+     "and",
+     5.08,
+     5.19
+    ],
+    [
+     "strong!",
+     5.19,
+     5.74
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: play every day",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Out in the park, Pal tries her Robo-Arm one more time. Pink pulls, and up comes the ball!",
+   "t0": 71.875,
+   "t1": 79.0625,
+   "v0": 72.08400000000002,
+   "dur": 6.700291666666667,
+   "words": [
+    [
+     "Out",
+     0.01,
+     0.23
+    ],
+    [
+     "in",
+     0.23,
+     0.33
+    ],
+    [
+     "the",
+     0.33,
+     0.41
+    ],
+    [
+     "park,",
+     0.41,
+     0.98
+    ],
+    [
+     "Pal",
+     1.16,
+     1.52
+    ],
+    [
+     "tries",
+     1.52,
+     1.95
+    ],
+    [
+     "her",
+     1.95,
+     2.03
+    ],
+    [
+     "Robo-Arm",
+     2.03,
+     2.93
+    ],
+    [
+     "one",
+     2.93,
+     3.08
+    ],
+    [
+     "more",
+     3.08,
+     3.33
+    ],
+    [
+     "time.",
+     3.33,
+     4.0
+    ],
+    [
+     "Pink",
+     4.49,
+     4.8
+    ],
+    [
+     "pulls,",
+     4.8,
+     5.47
+    ],
+    [
+     "and",
+     5.47,
+     5.58
+    ],
+    [
+     "up",
+     5.58,
+     5.75
+    ],
+    [
+     "comes",
+     5.75,
+     6.1
+    ],
+    [
+     "the",
+     6.1,
+     6.18
+    ],
+    [
+     "ball!",
+     6.18,
+     6.7
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the arm lifts the ball",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Blue pulls, and down it comes, gently. Up and down, like a team of muscles!",
+   "t0": 79.0625,
+   "t1": 85.0,
+   "v0": 79.3242916666667,
+   "dur": 5.386875,
+   "words": [
+    [
+     "Blue",
+     0.0,
+     0.26
+    ],
+    [
+     "pulls,",
+     0.26,
+     0.89
+    ],
+    [
+     "and",
+     0.89,
+     1.03
+    ],
+    [
+     "down",
+     1.03,
+     1.28
+    ],
+    [
+     "it",
+     1.28,
+     1.37
+    ],
+    [
+     "comes,",
+     1.37,
+     1.87
+    ],
+    [
+     "gently.",
+     1.87,
+     2.48
+    ],
+    [
+     "Up",
+     3.02,
+     3.23
+    ],
+    [
+     "and",
+     3.23,
+     3.41
+    ],
+    [
+     "down,",
+     3.41,
+     3.97
+    ],
+    [
+     "like",
+     3.97,
+     4.16
+    ],
+    [
+     "a",
+     4.16,
+     4.2
+    ],
+    [
+     "team",
+     4.2,
+     4.62
+    ],
+    [
+     "of",
+     4.62,
+     4.71
+    ],
+    [
+     "muscles!",
+     4.71,
+     5.387
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the arm puts the ball down",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Muscles pull, and bones move. Now I know how muscles help us move!",
+   "t0": 85.0,
+   "t1": 90.28175000000005,
+   "v0": 85.2511666666667,
+   "dur": 4.6105833333333335,
+   "words": [
+    [
+     "Muscles",
+     0.01,
+     0.46
+    ],
+    [
+     "pull,",
+     0.46,
+     0.87
+    ],
+    [
+     "and",
+     1.04,
+     1.18
+    ],
+    [
+     "bones",
+     1.18,
+     1.57
+    ],
+    [
+     "move.",
+     1.57,
+     1.98
+    ],
+    [
+     "Now",
+     2.54,
+     2.78
+    ],
+    [
+     "I",
+     2.78,
+     2.89
+    ],
+    [
+     "know",
+     2.89,
+     3.1
+    ],
+    [
+     "how",
+     3.1,
+     3.3
+    ],
+    [
+     "muscles",
+     3.3,
+     3.73
+    ],
+    [
+     "help",
+     3.73,
+     3.98
+    ],
+    [
+     "us",
+     3.98,
+     4.14
+    ],
+    [
+     "move!",
+     4.14,
+     4.61
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: now I know",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

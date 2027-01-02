@@ -1,0 +1,134 @@
+{
+ "length": 369.6,
+ "shots": 68,
+ "visual_changes": 492,
+ "mean_gap": 0.75,
+ "longest_gap": 5.16,
+ "longest_gap_at": 343.6,
+ "over_6s": [],
+ "places": [
+  "savanna",
+  "zoo_eve",
+  "intro_gate",
+  "intro_logo",
+  "canopy",
+  "zoo",
+  "arctic_eve"
+ ],
+ "picture_boards": [
+  "paper_blue",
+  "paper_pink",
+  "paper"
+ ],
+ "questions": 31,
+ "longest_without_question": 37.1,
+ "first_words_at": 0.42,
+ "shot_mean": 5.43,
+ "main_intro": {
+  "at": [
+   16.6,
+   353.8
+  ],
+  "seconds": 30.2
+ },
+ "fails": [],
+ "words_placed": "666/666",
+ "sync": {
+  "pauses_checked": 66,
+  "onset_err_mean_ms": 28.0,
+  "onset_err_max_ms": 100.0,
+  "suspect_words": [],
+  "cuts": 67,
+  "cuts_on_the_half_beat": 67,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.88, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (357ms)
+[initSession:screenshot] GSAP proxy flush complete (372ms)
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s6c1,#s6c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s7c1,#s7c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s27c1,#s27c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s29_ms-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s32c1,#s32c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s32_m-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s34_ms-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s37c1,#s37c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s38_ms-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s39c1,#s39c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s40c1,#s40c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s41c1,#s41c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s42c1,#s42c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s43c1,#s43c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s44c1,#s44c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s45c1,#s45c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s47c1,#s47c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s48c1,#s48c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s49c1,#s49c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s50c1,#s50c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s51c1,#s51c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s52c1,#s52c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s54c1,#s54c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s56c1,#s56c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s58c1,#s58c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s59c1,#s59c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s60c1,#s60c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s62_mg-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s66c1,#s66c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s67c1,#s67c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (1673ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1696ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1696ms)
+[initSession:screenshot] media + fonts + tailwind ready (1718ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1800ms)
+[WARN] [Render] sequential capture stalled; retrying on a fresh screenshot session {"renderJobId":"07e08e0b-fb3a-4fcf-976a-231b75de9792","error":"[Render] Sequential screenshot capture stalled: no frame progress for 60000ms (stuck at frame 4174/8870 while capturing the frame). Chrome stopped answering. If another app is keeping the GPU or CPU busy (a 3D render, a game, another export), let it finish or render one job at a time, then retry."}
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.88, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (240ms)
+[initSession:screenshot] GSAP proxy flush complete (246ms)
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s6c1,#s6c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s7c1,#s7c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s27c1,#s27c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s29_ms-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s32c1,#s32c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s32_m-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s34_ms-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s37c1,#s37c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s38_ms-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s39c1,#s39c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s40c1,#s40c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s41c1,#s41c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s42c1,#s42c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s43c1,#s43c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s44c1,#s44c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s45c1,#s45c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s47c1,#s47c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s48c1,#s48c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s49c1,#s49c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s50c1,#s50c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s51c1,#s51c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s52c1,#s52c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s54c1,#s54c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s56c1,#s56c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s58c1,#s58c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s59c1,#s59c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s60c1,#s60c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s62_mg-neck not found. https://gsap.com
+[Browser:WARN] GSAP target #s66c1,#s66c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s67c1,#s67c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (1450ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1456ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1456ms)
+[initSession:screenshot] media + fonts + tailwind ready (1460ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1494ms)
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep30/zc_ep30.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep30/zc_ep30.mp4 369.6 s
+EXIT 0

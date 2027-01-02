@@ -1,0 +1,2016 @@
+{
+ "id": "zc_ep49_short3",
+ "total": 89.93195833333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.9,
+  "shots": 15,
+  "visual_changes": 88,
+  "mean_gap": 1.02,
+  "longest_gap": 4.0,
+  "longest_gap_at": 81.0,
+  "over_6s": [],
+  "places": [
+   "canopy_night",
+   "canopy",
+   "canopy_eve"
+  ],
+  "picture_boards": [],
+  "questions": 1,
+  "longest_without_question": 89.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.0,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "229/229",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 28.8,
+   "onset_err_max_ms": 120.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the treetops at night hook: what does it do at night?"
+  ],
+  [
+   1.79,
+   "action",
+   "fern looks wow"
+  ],
+  [
+   1.79,
+   "word",
+   "?"
+  ],
+  [
+   2.54,
+   "action",
+   "fern hops"
+  ],
+  [
+   4.38,
+   "new place",
+   "the treetops the rain stops at the top"
+  ],
+  [
+   4.39,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   4.39,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   6.75,
+   "action",
+   "fern hops"
+  ],
+  [
+   10.07,
+   "action",
+   "milo flies"
+  ],
+  [
+   10.07,
+   "word",
+   "SUNSHINE!"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the treetops Fern: I'll sleep here all day"
+  ],
+  [
+   11.58,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   12.27,
+   "action",
+   "fern hops"
+  ],
+  [
+   14.72,
+   "word",
+   "SLEEP ALL DAY"
+  ],
+  [
+   17.21,
+   "action",
+   "fern looks sleepy"
+  ],
+  [
+   18.12,
+   "new shot",
+   "the treetops Fern sleeps the day away"
+  ],
+  [
+   18.14,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   21.77,
+   "action",
+   "milo flies"
+  ],
+  [
+   22.34,
+   "action",
+   "mango hops"
+  ],
+  [
+   22.62,
+   "word",
+   "SO QUIET!"
+  ],
+  [
+   23.31,
+   "action",
+   "milo flies"
+  ],
+  [
+   24.38,
+   "new place",
+   "the treetops at sunset sunset: Fern wakes"
+  ],
+  [
+   24.39,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   27.84,
+   "word",
+   "SUNSET"
+  ],
+  [
+   29.63,
+   "action",
+   "Fern opens her eyes"
+  ],
+  [
+   30.2,
+   "action",
+   "fern hops"
+  ],
+  [
+   30.2,
+   "action",
+   "fern looks wow"
+  ],
+  [
+   31.25,
+   "new shot",
+   "the treetops at sunset Mango: is this your morning?"
+  ],
+  [
+   31.27,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   31.44,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   32.82,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   33.4,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   33.4,
+   "word",
+   "EVENING!"
+  ],
+  [
+   34.51,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   35.31,
+   "new shot",
+   "the treetops at sunset Fern: time for bugs"
+  ],
+  [
+   35.33,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   36.64,
+   "action",
+   "fern hops"
+  ],
+  [
+   37.76,
+   "action",
+   "fern looks wow"
+  ],
+  [
+   39.54,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   39.54,
+   "word",
+   "BUG TIME!"
+  ],
+  [
+   40.31,
+   "new place",
+   "the treetops at night night: Fern watches"
+  ],
+  [
+   40.33,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   40.62,
+   "word",
+   "NIGHT TIME"
+  ],
+  [
+   42.83,
+   "action",
+   "milo flies"
+  ],
+  [
+   46.73,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   49.06,
+   "new shot",
+   "the treetops at night a moth flutters past"
+  ],
+  [
+   49.22,
+   "action",
+   "the moth flutters"
+  ],
+  [
+   49.22,
+   "picture",
+   "mo"
+  ],
+  [
+   49.46,
+   "word",
+   "A MOTH!"
+  ],
+  [
+   53.31,
+   "action",
+   "fern looks wow"
+  ],
+  [
+   54.69,
+   "new shot",
+   "the treetops at night fact: the long, sticky tongue"
+  ],
+  [
+   54.71,
+   "picture",
+   "mo"
+  ],
+  [
+   54.96,
+   "action",
+   "the moth is caught"
+  ],
+  [
+   54.96,
+   "action",
+   "the tongue zips out"
+  ],
+  [
+   54.96,
+   "picture",
+   "tg"
+  ],
+  [
+   54.96,
+   "word",
+   "ZIP!"
+  ],
+  [
+   56.66,
+   "word",
+   "STICKY TONGUE"
+  ],
+  [
+   59.66,
+   "action",
+   "fern hops"
+  ],
+  [
+   59.66,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   60.62,
+   "new shot",
+   "the treetops at night fact: tree frogs eat bugs"
+  ],
+  [
+   60.65,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   61.85,
+   "action",
+   "fern hops"
+  ],
+  [
+   61.85,
+   "word",
+   "BUGS!"
+  ],
+  [
+   63.72,
+   "word",
+   "MOTHS AND CRICKETS"
+  ],
+  [
+   66.44,
+   "action",
+   "fern hops"
+  ],
+  [
+   67.19,
+   "new shot",
+   "the treetops at night Mango: a sticky tongue too"
+  ],
+  [
+   67.21,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   67.4,
+   "action",
+   "mango hops"
+  ],
+  [
+   69.59,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   69.59,
+   "word",
+   "STICKY TONGUE!"
+  ],
+  [
+   69.89,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   70.62,
+   "new shot",
+   "the treetops at night Milo yawns"
+  ],
+  [
+   70.64,
+   "action",
+   "milo looks sleepy"
+  ],
+  [
+   71.37,
+   "word",
+   "YAWN!"
+  ],
+  [
+   74.24,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   75.22,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   76.25,
+   "new shot",
+   "the treetops at night Fern: thank you for climbing"
+  ],
+  [
+   76.27,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   77.72,
+   "action",
+   "fern hops"
+  ],
+  [
+   78.76,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   79.88,
+   "action",
+   "fern hops"
+  ],
+  [
+   80.94,
+   "new shot",
+   "the treetops at night callback: upside down again"
+  ],
+  [
+   80.96,
+   "action",
+   "fern looks happy"
+  ],
+  [
+   80.96,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   84.96,
+   "action",
+   "Fern sways"
+  ],
+  [
+   84.96,
+   "word",
+   "HOLD ON TIGHT!"
+  ],
+  [
+   86.8,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   87.81,
+   "action",
+   "mango moves an arm"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "canopy_night",
+   "say": "What does a tree frog do at night? Watch this little frog!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.5493333333333332,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.15
+    ],
+    [
+     "does",
+     0.15,
+     0.29
+    ],
+    [
+     "a",
+     0.29,
+     0.34
+    ],
+    [
+     "tree",
+     0.34,
+     0.69
+    ],
+    [
+     "frog",
+     0.69,
+     1.13
+    ],
+    [
+     "do",
+     1.13,
+     1.28
+    ],
+    [
+     "at",
+     1.28,
+     1.37
+    ],
+    [
+     "night?",
+     1.37,
+     1.82
+    ],
+    [
+     "Watch",
+     2.12,
+     2.6
+    ],
+    [
+     "this",
+     2.6,
+     2.8
+    ],
+    [
+     "little",
+     2.8,
+     2.96
+    ],
+    [
+     "frog!",
+     2.96,
+     3.549
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: what does it do at night?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "High at the top of the tree, the rain stops, the clouds drift away, and the warm sun peeks out.",
+   "t0": 4.375,
+   "t1": 11.5625,
+   "v0": 4.509333333333333,
+   "dur": 6.668875,
+   "words": [
+    [
+     "High",
+     0.01,
+     0.33
+    ],
+    [
+     "at",
+     0.33,
+     0.42
+    ],
+    [
+     "the",
+     0.42,
+     0.49
+    ],
+    [
+     "top",
+     0.49,
+     0.87
+    ],
+    [
+     "of",
+     0.87,
+     0.98
+    ],
+    [
+     "the",
+     0.98,
+     1.07
+    ],
+    [
+     "tree,",
+     1.07,
+     1.63
+    ],
+    [
+     "the",
+     1.63,
+     1.81
+    ],
+    [
+     "rain",
+     1.81,
+     2.24
+    ],
+    [
+     "stops,",
+     2.24,
+     2.93
+    ],
+    [
+     "the",
+     3.3,
+     3.38
+    ],
+    [
+     "clouds",
+     3.38,
+     3.99
+    ],
+    [
+     "drift",
+     3.99,
+     4.31
+    ],
+    [
+     "away,",
+     4.31,
+     4.83
+    ],
+    [
+     "and",
+     4.83,
+     5.05
+    ],
+    [
+     "the",
+     5.05,
+     5.12
+    ],
+    [
+     "warm",
+     5.12,
+     5.56
+    ],
+    [
+     "sun",
+     5.56,
+     5.91
+    ],
+    [
+     "peeks",
+     5.91,
+     6.27
+    ],
+    [
+     "out.",
+     6.27,
+     6.669
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the rain stops at the top",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "This is my favourite leaf, up in the sun. I'll sleep here all day long, and wake up when it gets dark.",
+   "t0": 11.5625,
+   "t1": 18.125,
+   "v0": 11.718208333333333,
+   "dur": 5.962208333333334,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.23
+    ],
+    [
+     "is",
+     0.23,
+     0.38
+    ],
+    [
+     "my",
+     0.38,
+     0.55
+    ],
+    [
+     "favourite",
+     0.55,
+     1.06
+    ],
+    [
+     "leaf,",
+     1.06,
+     1.44
+    ],
+    [
+     "up",
+     1.55,
+     1.69
+    ],
+    [
+     "in",
+     1.69,
+     1.81
+    ],
+    [
+     "the",
+     1.81,
+     1.87
+    ],
+    [
+     "sun.",
+     1.87,
+     2.37
+    ],
+    [
+     "I'll",
+     2.85,
+     3.0
+    ],
+    [
+     "sleep",
+     3.0,
+     3.37
+    ],
+    [
+     "here",
+     3.37,
+     3.62
+    ],
+    [
+     "all",
+     3.62,
+     3.82
+    ],
+    [
+     "day",
+     3.82,
+     4.03
+    ],
+    [
+     "long,",
+     4.03,
+     4.47
+    ],
+    [
+     "and",
+     4.47,
+     4.63
+    ],
+    [
+     "wake",
+     4.63,
+     4.86
+    ],
+    [
+     "up",
+     4.86,
+     5.02
+    ],
+    [
+     "when",
+     5.02,
+     5.13
+    ],
+    [
+     "it",
+     5.13,
+     5.2
+    ],
+    [
+     "gets",
+     5.2,
+     5.49
+    ],
+    [
+     "dark.",
+     5.49,
+     5.96
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Fern: I'll sleep here all day",
+   "who": "fern",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "So Fern sleeps the sunny day away, while Mango and Milo play quietly nearby.",
+   "t0": 18.125,
+   "t1": 24.375,
+   "v0": 18.22041666666667,
+   "dur": 5.784583333333333,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.22
+    ],
+    [
+     "Fern",
+     0.22,
+     0.7
+    ],
+    [
+     "sleeps",
+     0.7,
+     1.16
+    ],
+    [
+     "the",
+     1.16,
+     1.25
+    ],
+    [
+     "sunny",
+     1.25,
+     1.62
+    ],
+    [
+     "day",
+     1.62,
+     1.86
+    ],
+    [
+     "away,",
+     1.86,
+     2.34
+    ],
+    [
+     "while",
+     2.78,
+     2.91
+    ],
+    [
+     "Mango",
+     2.91,
+     3.45
+    ],
+    [
+     "and",
+     3.45,
+     3.55
+    ],
+    [
+     "Milo",
+     3.55,
+     4.12
+    ],
+    [
+     "play",
+     4.12,
+     4.4
+    ],
+    [
+     "quietly",
+     4.4,
+     5.09
+    ],
+    [
+     "nearby.",
+     5.09,
+     5.78
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Fern sleeps the day away",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Slowly, the sun goes down, and the sky turns orange. And Fern opens her eyes!",
+   "t0": 24.375,
+   "t1": 31.25,
+   "v0": 24.545000000000005,
+   "dur": 6.248583333333333,
+   "words": [
+    [
+     "Slowly,",
+     0.0,
+     0.78
+    ],
+    [
+     "the",
+     0.78,
+     0.91
+    ],
+    [
+     "sun",
+     0.91,
+     1.25
+    ],
+    [
+     "goes",
+     1.25,
+     1.58
+    ],
+    [
+     "down,",
+     1.58,
+     2.1
+    ],
+    [
+     "and",
+     2.1,
+     2.26
+    ],
+    [
+     "the",
+     2.26,
+     2.32
+    ],
+    [
+     "sky",
+     2.32,
+     2.85
+    ],
+    [
+     "turns",
+     2.85,
+     3.29
+    ],
+    [
+     "orange.",
+     3.29,
+     3.91
+    ],
+    [
+     "And",
+     4.4,
+     4.55
+    ],
+    [
+     "Fern",
+     4.55,
+     4.98
+    ],
+    [
+     "opens",
+     5.08,
+     5.52
+    ],
+    [
+     "her",
+     5.52,
+     5.65
+    ],
+    [
+     "eyes!",
+     5.65,
+     6.249
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sunset: Fern wakes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Good morning, Fern! Oh, wait. It's evening now! Is this your morning?",
+   "t0": 31.25,
+   "t1": 35.3125,
+   "v0": 31.33358333333334,
+   "dur": 3.73025,
+   "words": [
+    [
+     "Good",
+     0.0,
+     0.11
+    ],
+    [
+     "morning,",
+     0.11,
+     0.47
+    ],
+    [
+     "Fern!",
+     0.47,
+     1.0
+    ],
+    [
+     "Oh,",
+     1.33,
+     1.49
+    ],
+    [
+     "wait.",
+     1.49,
+     1.91
+    ],
+    [
+     "It's",
+     1.91,
+     2.07
+    ],
+    [
+     "evening",
+     2.07,
+     2.45
+    ],
+    [
+     "now!",
+     2.45,
+     2.79
+    ],
+    [
+     "Is",
+     2.79,
+     2.93
+    ],
+    [
+     "this",
+     2.93,
+     3.18
+    ],
+    [
+     "your",
+     3.18,
+     3.27
+    ],
+    [
+     "morning?",
+     3.27,
+     3.73
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: is this your morning?",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Yes! Now my day begins. And I'm hungry! Time to look for some bugs.",
+   "t0": 35.3125,
+   "t1": 40.3125,
+   "v0": 35.60383333333334,
+   "dur": 4.4785,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.4
+    ],
+    [
+     "Now",
+     0.4,
+     0.6
+    ],
+    [
+     "my",
+     0.6,
+     0.8
+    ],
+    [
+     "day",
+     0.8,
+     1.04
+    ],
+    [
+     "begins.",
+     1.04,
+     1.71
+    ],
+    [
+     "And",
+     1.85,
+     1.99
+    ],
+    [
+     "I'm",
+     1.99,
+     2.16
+    ],
+    [
+     "hungry!",
+     2.16,
+     2.72
+    ],
+    [
+     "Time",
+     2.95,
+     3.26
+    ],
+    [
+     "to",
+     3.26,
+     3.37
+    ],
+    [
+     "look",
+     3.37,
+     3.58
+    ],
+    [
+     "for",
+     3.58,
+     3.71
+    ],
+    [
+     "some",
+     3.71,
+     3.94
+    ],
+    [
+     "bugs.",
+     3.94,
+     4.479
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Fern: time for bugs",
+   "who": "fern",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "Night comes to the jungle. The moon is up, the stars twinkle, and Fern sits very still on the branch, watching.",
+   "t0": 40.3125,
+   "t1": 49.0625,
+   "v0": 40.62233333333334,
+   "dur": 8.012208333333334,
+   "words": [
+    [
+     "Night",
+     0.0,
+     0.39
+    ],
+    [
+     "comes",
+     0.39,
+     0.74
+    ],
+    [
+     "to",
+     0.74,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.93
+    ],
+    [
+     "jungle.",
+     0.93,
+     1.54
+    ],
+    [
+     "The",
+     2.14,
+     2.21
+    ],
+    [
+     "moon",
+     2.21,
+     2.53
+    ],
+    [
+     "is",
+     2.53,
+     2.73
+    ],
+    [
+     "up,",
+     2.73,
+     3.04
+    ],
+    [
+     "the",
+     3.32,
+     3.4
+    ],
+    [
+     "stars",
+     3.4,
+     3.98
+    ],
+    [
+     "twinkle,",
+     3.98,
+     4.73
+    ],
+    [
+     "and",
+     4.73,
+     4.89
+    ],
+    [
+     "Fern",
+     4.89,
+     5.41
+    ],
+    [
+     "sits",
+     5.41,
+     5.73
+    ],
+    [
+     "very",
+     5.73,
+     6.11
+    ],
+    [
+     "still",
+     6.11,
+     6.52
+    ],
+    [
+     "on",
+     6.52,
+     6.65
+    ],
+    [
+     "the",
+     6.65,
+     6.73
+    ],
+    [
+     "branch,",
+     6.73,
+     7.28
+    ],
+    [
+     "watching.",
+     7.28,
+     8.01
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "night: Fern watches",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "A little moth flutters past, round and round. Fern waits, and waits...",
+   "t0": 49.0625,
+   "t1": 54.6875,
+   "v0": 49.17454166666667,
+   "dur": 5.2244166666666665,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "little",
+     0.05,
+     0.29
+    ],
+    [
+     "moth",
+     0.29,
+     0.71
+    ],
+    [
+     "flutters",
+     0.71,
+     1.24
+    ],
+    [
+     "past,",
+     1.24,
+     1.88
+    ],
+    [
+     "round",
+     2.01,
+     2.5
+    ],
+    [
+     "and",
+     2.5,
+     2.67
+    ],
+    [
+     "round.",
+     2.67,
+     3.23
+    ],
+    [
+     "Fern",
+     3.72,
+     4.14
+    ],
+    [
+     "waits,",
+     4.14,
+     4.56
+    ],
+    [
+     "and",
+     4.56,
+     4.69
+    ],
+    [
+     "waits...",
+     4.69,
+     5.22
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a moth flutters past",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "Zip! Out comes her long, sticky tongue, and she catches the moth. Gulp!",
+   "t0": 54.6875,
+   "t1": 60.625,
+   "v0": 54.93895833333334,
+   "dur": 5.246166666666666,
+   "words": [
+    [
+     "Zip!",
+     0.02,
+     0.62
+    ],
+    [
+     "Out",
+     0.62,
+     0.88
+    ],
+    [
+     "comes",
+     0.88,
+     1.12
+    ],
+    [
+     "her",
+     1.12,
+     1.23
+    ],
+    [
+     "long,",
+     1.23,
+     1.72
+    ],
+    [
+     "sticky",
+     1.72,
+     2.18
+    ],
+    [
+     "tongue,",
+     2.18,
+     2.63
+    ],
+    [
+     "and",
+     2.63,
+     2.91
+    ],
+    [
+     "she",
+     2.91,
+     3.04
+    ],
+    [
+     "catches",
+     3.04,
+     3.62
+    ],
+    [
+     "the",
+     3.62,
+     3.7
+    ],
+    [
+     "moth.",
+     3.7,
+     4.23
+    ],
+    [
+     "Gulp!",
+     4.72,
+     5.246
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: the long, sticky tongue",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "Tree frogs eat bugs, like moths and crickets. And now Fern has found her dinner.",
+   "t0": 60.625,
+   "t1": 67.1875,
+   "v0": 60.725125000000006,
+   "dur": 6.118666666666667,
+   "words": [
+    [
+     "Tree",
+     0.01,
+     0.34
+    ],
+    [
+     "frogs",
+     0.34,
+     0.89
+    ],
+    [
+     "eat",
+     0.89,
+     1.12
+    ],
+    [
+     "bugs,",
+     1.12,
+     1.72
+    ],
+    [
+     "like",
+     1.93,
+     2.16
+    ],
+    [
+     "moths",
+     2.16,
+     2.82
+    ],
+    [
+     "and",
+     2.82,
+     2.99
+    ],
+    [
+     "crickets.",
+     2.99,
+     3.64
+    ],
+    [
+     "And",
+     4.19,
+     4.32
+    ],
+    [
+     "now",
+     4.32,
+     4.64
+    ],
+    [
+     "Fern",
+     4.64,
+     5.09
+    ],
+    [
+     "has",
+     5.09,
+     5.32
+    ],
+    [
+     "found",
+     5.32,
+     5.61
+    ],
+    [
+     "her",
+     5.61,
+     5.71
+    ],
+    [
+     "dinner.",
+     5.71,
+     6.119
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: tree frogs eat bugs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "Wow, Fern! Sticky toes, and a sticky tongue too!",
+   "t0": 67.1875,
+   "t1": 70.625,
+   "v0": 67.38379166666668,
+   "dur": 2.925375,
+   "words": [
+    [
+     "Wow,",
+     0.02,
+     0.23
+    ],
+    [
+     "Fern!",
+     0.23,
+     0.69
+    ],
+    [
+     "Sticky",
+     1.07,
+     1.31
+    ],
+    [
+     "toes,",
+     1.31,
+     1.75
+    ],
+    [
+     "and",
+     1.75,
+     1.84
+    ],
+    [
+     "a",
+     1.84,
+     1.87
+    ],
+    [
+     "sticky",
+     1.87,
+     2.21
+    ],
+    [
+     "tongue",
+     2.21,
+     2.51
+    ],
+    [
+     "too!",
+     2.51,
+     2.92
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: a sticky tongue too",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "Milo yawns a big yawn. It is very, very late, for a little bluebird!",
+   "t0": 70.625,
+   "t1": 76.25,
+   "v0": 70.84916666666669,
+   "dur": 5.018208333333333,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.52
+    ],
+    [
+     "yawns",
+     0.52,
+     0.97
+    ],
+    [
+     "a",
+     0.97,
+     1.01
+    ],
+    [
+     "big",
+     1.01,
+     1.28
+    ],
+    [
+     "yawn.",
+     1.28,
+     1.81
+    ],
+    [
+     "It",
+     2.27,
+     2.37
+    ],
+    [
+     "is",
+     2.37,
+     2.52
+    ],
+    [
+     "very,",
+     2.52,
+     2.98
+    ],
+    [
+     "very",
+     2.98,
+     3.39
+    ],
+    [
+     "late,",
+     3.39,
+     3.9
+    ],
+    [
+     "for",
+     3.9,
+     4.08
+    ],
+    [
+     "a",
+     4.08,
+     4.13
+    ],
+    [
+     "little",
+     4.13,
+     4.37
+    ],
+    [
+     "bluebird!",
+     4.37,
+     5.018
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo yawns",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "That's how a tree frog holds on! Thank you for climbing with me, Mango.",
+   "t0": 76.25,
+   "t1": 80.9375,
+   "v0": 76.40737500000003,
+   "dur": 4.034208333333333,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.3
+    ],
+    [
+     "how",
+     0.3,
+     0.47
+    ],
+    [
+     "a",
+     0.47,
+     0.52
+    ],
+    [
+     "tree",
+     0.52,
+     0.84
+    ],
+    [
+     "frog",
+     0.84,
+     1.31
+    ],
+    [
+     "holds",
+     1.31,
+     1.64
+    ],
+    [
+     "on!",
+     1.64,
+     2.04
+    ],
+    [
+     "Thank",
+     2.35,
+     2.56
+    ],
+    [
+     "you",
+     2.56,
+     2.64
+    ],
+    [
+     "for",
+     2.64,
+     2.78
+    ],
+    [
+     "climbing",
+     2.78,
+     3.19
+    ],
+    [
+     "with",
+     3.19,
+     3.33
+    ],
+    [
+     "me,",
+     3.33,
+     3.47
+    ],
+    [
+     "Mango.",
+     3.47,
+     4.03
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Fern: thank you for climbing",
+   "who": "fern",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_night",
+   "say": "And just like this morning, Fern holds on under a leaf, upside down, all ready for her busy night in the jungle.",
+   "t0": 80.9375,
+   "t1": 89.53195833333338,
+   "v0": 80.98158333333338,
+   "dur": 8.130375,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.16
+    ],
+    [
+     "just",
+     0.16,
+     0.43
+    ],
+    [
+     "like",
+     0.43,
+     0.61
+    ],
+    [
+     "this",
+     0.61,
+     0.84
+    ],
+    [
+     "morning,",
+     0.84,
+     1.38
+    ],
+    [
+     "Fern",
+     1.72,
+     2.18
+    ],
+    [
+     "holds",
+     2.18,
+     2.64
+    ],
+    [
+     "on",
+     2.64,
+     2.87
+    ],
+    [
+     "under",
+     2.87,
+     3.12
+    ],
+    [
+     "a",
+     3.12,
+     3.17
+    ],
+    [
+     "leaf,",
+     3.17,
+     3.75
+    ],
+    [
+     "upside",
+     3.98,
+     4.57
+    ],
+    [
+     "down,",
+     4.57,
+     5.12
+    ],
+    [
+     "all",
+     5.55,
+     5.82
+    ],
+    [
+     "ready",
+     5.82,
+     6.17
+    ],
+    [
+     "for",
+     6.17,
+     6.31
+    ],
+    [
+     "her",
+     6.31,
+     6.45
+    ],
+    [
+     "busy",
+     6.45,
+     6.83
+    ],
+    [
+     "night",
+     6.83,
+     7.29
+    ],
+    [
+     "in",
+     7.29,
+     7.43
+    ],
+    [
+     "the",
+     7.43,
+     7.51
+    ],
+    [
+     "jungle.",
+     7.51,
+     8.13
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "callback: upside down again",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

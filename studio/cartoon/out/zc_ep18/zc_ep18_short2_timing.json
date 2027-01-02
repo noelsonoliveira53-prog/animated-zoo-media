@@ -1,0 +1,1734 @@
+{
+ "id": "zc_ep18_short2",
+ "total": 87.23166666666673,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.2,
+  "shots": 19,
+  "visual_changes": 79,
+  "mean_gap": 1.1,
+  "longest_gap": 4.85,
+  "longest_gap_at": 22.5,
+  "over_6s": [],
+  "places": [
+   "snowbottom",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper",
+   "paper_pink"
+  ],
+  "questions": 10,
+  "longest_without_question": 16.2,
+  "first_words_at": 0.42,
+  "shot_mean": 4.59,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "169/169",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 48.0,
+   "onset_err_max_ms": 250.0,
+   "suspect_words": [],
+   "cuts": 18,
+   "cuts_on_the_half_beat": 18,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the bottom of the snowy hill hook: why tusks?"
+  ],
+  [
+   1.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   2.39,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "new shot",
+   "the bottom of the snowy hill neighbour 2"
+  ],
+  [
+   3.66,
+   "word",
+   "2"
+  ],
+  [
+   5.2,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   5.87,
+   "word",
+   "?"
+  ],
+  [
+   6.25,
+   "new shot",
+   "the bottom of the snowy hill question 2a"
+  ],
+  [
+   6.75,
+   "sign",
+   "WALRUS"
+  ],
+  [
+   7.1,
+   "sign",
+   "ELEPHANT"
+  ],
+  [
+   9.15,
+   "thinking dot",
+   "1"
+  ],
+  [
+   9.82,
+   "thinking dot",
+   "2"
+  ],
+  [
+   10.49,
+   "thinking dot",
+   "3"
+  ],
+  [
+   10.98,
+   "answer",
+   "WALRUS"
+  ],
+  [
+   12.19,
+   "new shot",
+   "the bottom of the snowy hill a walrus!"
+  ],
+  [
+   12.47,
+   "action",
+   "wal nods"
+  ],
+  [
+   12.47,
+   "word",
+   "WALRUS!"
+  ],
+  [
+   14.73,
+   "action",
+   "wal nods"
+  ],
+  [
+   15.94,
+   "new shot",
+   "the bottom of the snowy hill tusks are teeth"
+  ],
+  [
+   16.91,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.76,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.76,
+   "word",
+   "TEETH!"
+  ],
+  [
+   19.69,
+   "new shot",
+   "the bottom of the snowy hill tusks keep growing"
+  ],
+  [
+   21.46,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.46,
+   "word",
+   "GROWING!"
+  ],
+  [
+   22.5,
+   "action",
+   "the walrus is down in the water"
+  ],
+  [
+   22.5,
+   "new place",
+   "the picture board (blue) board: tusks pull"
+  ],
+  [
+   27.35,
+   "action",
+   "the walrus hooks its tusks on the ice and pulls itself up"
+  ],
+  [
+   27.35,
+   "word",
+   "PULL!"
+  ],
+  [
+   28.44,
+   "new shot",
+   "the picture board (blue) board: up onto the ice"
+  ],
+  [
+   28.58,
+   "word",
+   "UP!"
+  ],
+  [
+   30.03,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   32.19,
+   "new place",
+   "the bottom of the snowy hill hello walrus"
+  ],
+  [
+   33.79,
+   "action",
+   "wal nods"
+  ],
+  [
+   35.32,
+   "action",
+   "wal nods"
+  ],
+  [
+   35.32,
+   "word",
+   "HELLO!"
+  ],
+  [
+   36.88,
+   "new place",
+   "the zoo gate make tusks"
+  ],
+  [
+   37.83,
+   "action",
+   "milo hops"
+  ],
+  [
+   37.83,
+   "word",
+   "TUSKS!"
+  ],
+  [
+   40.46,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.06,
+   "new place",
+   "the picture board board: whiskers"
+  ],
+  [
+   45.76,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   45.76,
+   "word",
+   "WHISKERS!"
+  ],
+  [
+   47.5,
+   "new shot",
+   "the picture board count whiskers"
+  ],
+  [
+   48.32,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   48.32,
+   "word",
+   "3"
+  ],
+  [
+   49.54,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   49.54,
+   "word",
+   "1"
+  ],
+  [
+   49.86,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   49.86,
+   "word",
+   "2"
+  ],
+  [
+   50.94,
+   "new place",
+   "the picture board (pink) board: find food"
+  ],
+  [
+   52.01,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   53.39,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   53.39,
+   "word",
+   "FOOD!"
+  ],
+  [
+   55.0,
+   "new place",
+   "the zoo gate wiggle your nose"
+  ],
+  [
+   55.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.75,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.75,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   61.56,
+   "new place",
+   "the bottom of the snowy hill both have tusks"
+  ],
+  [
+   61.61,
+   "action",
+   "wal nods"
+  ],
+  [
+   64.44,
+   "word",
+   "BOTH!"
+  ],
+  [
+   64.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   65.94,
+   "new place",
+   "the zoo at sunset tusks again"
+  ],
+  [
+   66.61,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.29,
+   "word",
+   "HELLO!"
+  ],
+  [
+   68.77,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.19,
+   "new place",
+   "the bottom of the snowy hill say it: tusks and whiskers"
+  ],
+  [
+   72.5,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.34,
+   "action",
+   "wal nods"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the bottom of the snowy hill question 2b"
+  ],
+  [
+   80.25,
+   "sign",
+   "YES"
+  ],
+  [
+   80.6,
+   "sign",
+   "NO"
+  ],
+  [
+   81.95,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.63,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.3,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.79,
+   "answer",
+   "YES"
+  ],
+  [
+   85.0,
+   "new shot",
+   "the bottom of the snowy hill super"
+  ],
+  [
+   85.81,
+   "action",
+   "wal nods"
+  ],
+  [
+   85.81,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "snowbottom",
+   "say": "Why does a walrus have tusks?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 1.9695,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.27
+    ],
+    [
+     "does",
+     0.27,
+     0.42
+    ],
+    [
+     "a",
+     0.42,
+     0.46
+    ],
+    [
+     "walrus",
+     0.46,
+     1.05
+    ],
+    [
+     "have",
+     1.05,
+     1.28
+    ],
+    [
+     "tusks?",
+     1.28,
+     1.97
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: why tusks?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Neighbour number two! Who has two long tusks?",
+   "t0": 2.8125,
+   "t1": 6.25,
+   "v0": 2.9295,
+   "dur": 2.94375,
+   "words": [
+    [
+     "Neighbour",
+     0.0,
+     0.41
+    ],
+    [
+     "number",
+     0.41,
+     0.73
+    ],
+    [
+     "two!",
+     0.73,
+     1.2
+    ],
+    [
+     "Who",
+     1.45,
+     1.57
+    ],
+    [
+     "has",
+     1.57,
+     1.75
+    ],
+    [
+     "two",
+     1.75,
+     1.96
+    ],
+    [
+     "long",
+     1.96,
+     2.27
+    ],
+    [
+     "tusks?",
+     2.27,
+     2.94
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "neighbour 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Is it a walrus? Or an elephant?",
+   "t0": 6.25,
+   "t1": 12.1875,
+   "v0": 6.413250000000001,
+   "dur": 2.2471666666666668,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.22
+    ],
+    [
+     "it",
+     0.22,
+     0.3
+    ],
+    [
+     "a",
+     0.3,
+     0.34
+    ],
+    [
+     "walrus?",
+     0.34,
+     1.16
+    ],
+    [
+     "Or",
+     1.33,
+     1.49
+    ],
+    [
+     "an",
+     1.49,
+     1.56
+    ],
+    [
+     "elephant?",
+     1.56,
+     2.247
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "A walrus! Walruses live in the Arctic, too.",
+   "t0": 12.1875,
+   "t1": 15.9375,
+   "v0": 12.400416666666667,
+   "dur": 3.2990416666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "walrus!",
+     0.07,
+     0.92
+    ],
+    [
+     "Walruses",
+     1.17,
+     1.84
+    ],
+    [
+     "live",
+     1.84,
+     2.1
+    ],
+    [
+     "in",
+     2.1,
+     2.19
+    ],
+    [
+     "the",
+     2.19,
+     2.33
+    ],
+    [
+     "Arctic,",
+     2.33,
+     2.85
+    ],
+    [
+     "too.",
+     2.85,
+     3.299
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a walrus!",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Look at its tusks. Tusks are long teeth!",
+   "t0": 15.9375,
+   "t1": 19.6875,
+   "v0": 16.239458333333335,
+   "dur": 3.029375,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.29
+    ],
+    [
+     "at",
+     0.29,
+     0.47
+    ],
+    [
+     "its",
+     0.47,
+     0.67
+    ],
+    [
+     "tusks.",
+     0.67,
+     1.3
+    ],
+    [
+     "Tusks",
+     1.56,
+     2.01
+    ],
+    [
+     "are",
+     2.01,
+     2.11
+    ],
+    [
+     "long",
+     2.11,
+     2.52
+    ],
+    [
+     "teeth!",
+     2.52,
+     3.029
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "tusks are teeth",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "And its tusks never stop growing!",
+   "t0": 19.6875,
+   "t1": 22.5,
+   "v0": 19.808833333333336,
+   "dur": 2.2755833333333335,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.35
+    ],
+    [
+     "tusks",
+     0.35,
+     0.93
+    ],
+    [
+     "never",
+     0.93,
+     1.25
+    ],
+    [
+     "stop",
+     1.25,
+     1.65
+    ],
+    [
+     "growing!",
+     1.65,
+     2.27
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "tusks keep growing",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "How does a walrus get out of the water? It hooks its tusks on the ice, and pulls!",
+   "t0": 22.5,
+   "t1": 28.4375,
+   "v0": 22.624416666666672,
+   "dur": 5.323791666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.18
+    ],
+    [
+     "does",
+     0.18,
+     0.32
+    ],
+    [
+     "a",
+     0.32,
+     0.36
+    ],
+    [
+     "walrus",
+     0.36,
+     1.04
+    ],
+    [
+     "get",
+     1.04,
+     1.18
+    ],
+    [
+     "out",
+     1.18,
+     1.28
+    ],
+    [
+     "of",
+     1.28,
+     1.36
+    ],
+    [
+     "the",
+     1.36,
+     1.44
+    ],
+    [
+     "water?",
+     1.44,
+     1.96
+    ],
+    [
+     "It",
+     2.43,
+     2.58
+    ],
+    [
+     "hooks",
+     2.58,
+     2.86
+    ],
+    [
+     "its",
+     2.86,
+     3.07
+    ],
+    [
+     "tusks",
+     3.07,
+     3.67
+    ],
+    [
+     "on",
+     3.67,
+     3.81
+    ],
+    [
+     "the",
+     3.81,
+     3.95
+    ],
+    [
+     "ice,",
+     3.95,
+     4.49
+    ],
+    [
+     "and",
+     4.49,
+     4.73
+    ],
+    [
+     "pulls!",
+     4.73,
+     5.32
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "board: tusks pull",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Up, up, up! Its tusks help it climb onto the ice.",
+   "t0": 28.4375,
+   "t1": 32.1875,
+   "v0": 28.488208333333343,
+   "dur": 3.50925,
+   "words": [
+    [
+     "Up,",
+     0.09,
+     0.33
+    ],
+    [
+     "up,",
+     0.33,
+     0.62
+    ],
+    [
+     "up!",
+     0.62,
+     0.98
+    ],
+    [
+     "Its",
+     1.32,
+     1.54
+    ],
+    [
+     "tusks",
+     1.54,
+     1.98
+    ],
+    [
+     "help",
+     1.98,
+     2.23
+    ],
+    [
+     "it",
+     2.23,
+     2.32
+    ],
+    [
+     "climb",
+     2.32,
+     2.68
+    ],
+    [
+     "onto",
+     2.68,
+     2.87
+    ],
+    [
+     "the",
+     2.87,
+     3.01
+    ],
+    [
+     "ice.",
+     3.01,
+     3.509
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: up onto the ice",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Now the walrus can rest on the ice. Hello, walrus!",
+   "t0": 32.1875,
+   "t1": 36.875,
+   "v0": 32.53745833333334,
+   "dur": 4.143041666666667,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.45
+    ],
+    [
+     "walrus",
+     0.45,
+     1.05
+    ],
+    [
+     "can",
+     1.05,
+     1.25
+    ],
+    [
+     "rest",
+     1.25,
+     1.63
+    ],
+    [
+     "on",
+     1.63,
+     1.73
+    ],
+    [
+     "the",
+     1.73,
+     1.88
+    ],
+    [
+     "ice.",
+     1.88,
+     2.35
+    ],
+    [
+     "Hello,",
+     2.78,
+     3.3
+    ],
+    [
+     "walrus!",
+     3.3,
+     4.14
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "hello walrus",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you make tusks? Put two fingers down, by your mouth!",
+   "t0": 36.875,
+   "t1": 44.0625,
+   "v0": 37.22050000000001,
+   "dur": 3.747916666666667,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.35
+    ],
+    [
+     "make",
+     0.35,
+     0.61
+    ],
+    [
+     "tusks?",
+     0.61,
+     1.26
+    ],
+    [
+     "Put",
+     1.55,
+     1.76
+    ],
+    [
+     "two",
+     1.76,
+     1.98
+    ],
+    [
+     "fingers",
+     1.98,
+     2.44
+    ],
+    [
+     "down,",
+     2.44,
+     2.95
+    ],
+    [
+     "by",
+     2.95,
+     3.11
+    ],
+    [
+     "your",
+     3.11,
+     3.24
+    ],
+    [
+     "mouth!",
+     3.24,
+     3.748
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "make tusks",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "A walrus has lots of whiskers on its face.",
+   "t0": 44.0625,
+   "t1": 47.5,
+   "v0": 44.10841666666668,
+   "dur": 3.0495,
+   "words": [
+    [
+     "A",
+     0.0,
+     0.07
+    ],
+    [
+     "walrus",
+     0.07,
+     0.95
+    ],
+    [
+     "has",
+     0.95,
+     1.18
+    ],
+    [
+     "lots",
+     1.18,
+     1.54
+    ],
+    [
+     "of",
+     1.54,
+     1.65
+    ],
+    [
+     "whiskers",
+     1.65,
+     2.23
+    ],
+    [
+     "on",
+     2.23,
+     2.37
+    ],
+    [
+     "its",
+     2.37,
+     2.54
+    ],
+    [
+     "face.",
+     2.54,
+     3.05
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: whiskers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Let's count three whiskers. One, two, three!",
+   "t0": 47.5,
+   "t1": 50.9375,
+   "v0": 47.69791666666668,
+   "dur": 2.9665,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.62
+    ],
+    [
+     "three",
+     0.62,
+     0.85
+    ],
+    [
+     "whiskers.",
+     0.85,
+     1.55
+    ],
+    [
+     "One,",
+     1.84,
+     2.16
+    ],
+    [
+     "two,",
+     2.16,
+     2.39
+    ],
+    [
+     "three!",
+     2.39,
+     2.966
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count whiskers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "It uses its whiskers to find food on the sea floor.",
+   "t0": 50.9375,
+   "t1": 55.0,
+   "v0": 51.20441666666668,
+   "dur": 3.593541666666667,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.16
+    ],
+    [
+     "uses",
+     0.16,
+     0.62
+    ],
+    [
+     "its",
+     0.62,
+     0.81
+    ],
+    [
+     "whiskers",
+     0.81,
+     1.56
+    ],
+    [
+     "to",
+     1.72,
+     1.83
+    ],
+    [
+     "find",
+     1.83,
+     2.19
+    ],
+    [
+     "food",
+     2.19,
+     2.61
+    ],
+    [
+     "on",
+     2.61,
+     2.75
+    ],
+    [
+     "the",
+     2.75,
+     2.82
+    ],
+    [
+     "sea",
+     2.82,
+     3.1
+    ],
+    [
+     "floor.",
+     3.1,
+     3.59
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: find food",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Wiggle your nose, like a walrus! Wiggle, wiggle!",
+   "t0": 55.0,
+   "t1": 61.5625,
+   "v0": 55.33795833333335,
+   "dur": 3.33075,
+   "words": [
+    [
+     "Wiggle",
+     0.0,
+     0.35
+    ],
+    [
+     "your",
+     0.35,
+     0.56
+    ],
+    [
+     "nose,",
+     0.56,
+     1.06
+    ],
+    [
+     "like",
+     1.06,
+     1.22
+    ],
+    [
+     "a",
+     1.22,
+     1.27
+    ],
+    [
+     "walrus!",
+     1.27,
+     2.08
+    ],
+    [
+     "Wiggle,",
+     2.41,
+     2.88
+    ],
+    [
+     "wiggle!",
+     2.88,
+     3.33
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "wiggle your nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Mommy walruses and daddy walruses, both have tusks!",
+   "t0": 61.5625,
+   "t1": 65.9375,
+   "v0": 61.60870833333335,
+   "dur": 4.054458333333334,
+   "words": [
+    [
+     "Mommy",
+     0.0,
+     0.4
+    ],
+    [
+     "walruses",
+     0.4,
+     1.27
+    ],
+    [
+     "and",
+     1.27,
+     1.47
+    ],
+    [
+     "daddy",
+     1.47,
+     1.8
+    ],
+    [
+     "walruses,",
+     1.8,
+     2.6
+    ],
+    [
+     "both",
+     2.83,
+     3.15
+    ],
+    [
+     "have",
+     3.15,
+     3.38
+    ],
+    [
+     "tusks!",
+     3.38,
+     4.05
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "both have tusks",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Make your tusks again, and say: hello, walrus!",
+   "t0": 65.9375,
+   "t1": 72.1875,
+   "v0": 66.20316666666669,
+   "dur": 3.34625,
+   "words": [
+    [
+     "Make",
+     0.01,
+     0.3
+    ],
+    [
+     "your",
+     0.3,
+     0.41
+    ],
+    [
+     "tusks",
+     0.41,
+     0.86
+    ],
+    [
+     "again,",
+     0.86,
+     1.2
+    ],
+    [
+     "and",
+     1.2,
+     1.33
+    ],
+    [
+     "say:",
+     1.33,
+     1.76
+    ],
+    [
+     "hello,",
+     2.09,
+     2.57
+    ],
+    [
+     "walrus!",
+     2.57,
+     3.346
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "tusks again",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Say it with me. A walrus has tusks and whiskers!",
+   "t0": 72.1875,
+   "t1": 76.5625,
+   "v0": 72.4894166666667,
+   "dur": 3.5769583333333332,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.51
+    ],
+    [
+     "me.",
+     0.51,
+     0.85
+    ],
+    [
+     "A",
+     1.2,
+     1.26
+    ],
+    [
+     "walrus",
+     1.26,
+     1.86
+    ],
+    [
+     "has",
+     1.86,
+     2.11
+    ],
+    [
+     "tusks",
+     2.11,
+     2.7
+    ],
+    [
+     "and",
+     2.7,
+     2.85
+    ],
+    [
+     "whiskers!",
+     2.85,
+     3.577
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: tusks and whiskers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Quick check! Does a walrus find food with its whiskers? Yes, or no?",
+   "t0": 76.5625,
+   "t1": 85.0,
+   "v0": 76.60637500000004,
+   "dur": 4.860916666666666,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.68
+    ],
+    [
+     "Does",
+     0.68,
+     0.85
+    ],
+    [
+     "a",
+     0.85,
+     0.89
+    ],
+    [
+     "walrus",
+     0.89,
+     1.53
+    ],
+    [
+     "find",
+     1.53,
+     1.83
+    ],
+    [
+     "food",
+     1.83,
+     2.22
+    ],
+    [
+     "with",
+     2.22,
+     2.35
+    ],
+    [
+     "its",
+     2.35,
+     2.49
+    ],
+    [
+     "whiskers?",
+     2.49,
+     3.18
+    ],
+    [
+     "Yes,",
+     3.64,
+     4.23
+    ],
+    [
+     "or",
+     4.23,
+     4.43
+    ],
+    [
+     "no?",
+     4.43,
+     4.86
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Yes! Super!",
+   "t0": 85.0,
+   "t1": 86.83166666666672,
+   "v0": 85.20729166666672,
+   "dur": 1.204375,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.6
+    ],
+    [
+     "Super!",
+     0.6,
+     1.2
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

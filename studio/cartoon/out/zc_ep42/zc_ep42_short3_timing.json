@@ -1,0 +1,2099 @@
+{
+ "id": "zc_ep42_short3",
+ "total": 93.57883333333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.6,
+  "shots": 16,
+  "visual_changes": 129,
+  "mean_gap": 0.73,
+  "longest_gap": 3.24,
+  "longest_gap_at": 60.4,
+  "over_6s": [],
+  "places": [
+   "hotdunes",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 9,
+  "longest_without_question": 21.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.85,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "200/200",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 27.8,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the hot dunes at midday hook: stand in the sun?"
+  ],
+  [
+   0.05,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   0.05,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   0.05,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   2.05,
+   "word",
+   "?"
+  ],
+  [
+   2.91,
+   "action",
+   "s1 stretches up tall"
+  ],
+  [
+   2.91,
+   "action",
+   "s2 stretches up tall"
+  ],
+  [
+   2.91,
+   "action",
+   "s3 stretches up tall"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the hot dunes at midday secret 3: out in the morning"
+  ],
+  [
+   4.08,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   4.11,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   4.11,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   4.11,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   6.72,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   8.3,
+   "action",
+   "a meerkat comes out of the burrow"
+  ],
+  [
+   8.3,
+   "action",
+   "a meerkat comes out of the burrow"
+  ],
+  [
+   8.3,
+   "action",
+   "a meerkat comes out of the burrow"
+  ],
+  [
+   8.94,
+   "action",
+   "sandy nods"
+  ],
+  [
+   10.0,
+   "new shot",
+   "the hot dunes at midday tummies to the sun"
+  ],
+  [
+   10.05,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   10.05,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   10.05,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   10.76,
+   "action",
+   "s1 stretches up tall"
+  ],
+  [
+   10.76,
+   "action",
+   "s2 stretches up tall"
+  ],
+  [
+   10.76,
+   "action",
+   "s3 stretches up tall"
+  ],
+  [
+   11.64,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   11.64,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   11.64,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   12.27,
+   "action",
+   "s2 looks"
+  ],
+  [
+   13.06,
+   "word",
+   "WARM UP!"
+  ],
+  [
+   14.06,
+   "new shot",
+   "the hot dunes at midday question 3a: warm or cool"
+  ],
+  [
+   14.11,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   14.11,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   14.11,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   16.81,
+   "sign",
+   "WARM UP"
+  ],
+  [
+   17.16,
+   "sign",
+   "COOL DOWN"
+  ],
+  [
+   19.13,
+   "thinking dot",
+   "1"
+  ],
+  [
+   19.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   20.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   20.96,
+   "answer",
+   "WARM UP"
+  ],
+  [
+   22.19,
+   "new shot",
+   "the hot dunes at midday warm tummies"
+  ],
+  [
+   22.24,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   22.52,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.82,
+   "word",
+   "SO WARM!"
+  ],
+  [
+   25.56,
+   "action",
+   "s2 stretches up tall"
+  ],
+  [
+   26.56,
+   "new place",
+   "the picture board (pink) board: thin fur, dark skin"
+  ],
+  [
+   27.96,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   29.3,
+   "action",
+   "a ring round the tummy"
+  ],
+  [
+   30.86,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.86,
+   "word",
+   "DARK SKIN!"
+  ],
+  [
+   32.99,
+   "action",
+   "the sun's warm rays"
+  ],
+  [
+   34.08,
+   "action",
+   "warm lines"
+  ],
+  [
+   35.31,
+   "new shot",
+   "the picture board (pink) question 3b: thick or thin fur"
+  ],
+  [
+   35.91,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   37.85,
+   "sign",
+   "THICK"
+  ],
+  [
+   38.2,
+   "sign",
+   "THIN"
+  ],
+  [
+   40.06,
+   "thinking dot",
+   "1"
+  ],
+  [
+   40.73,
+   "thinking dot",
+   "2"
+  ],
+  [
+   41.4,
+   "thinking dot",
+   "3"
+  ],
+  [
+   41.89,
+   "answer",
+   "THIN"
+  ],
+  [
+   43.12,
+   "new shot",
+   "the picture board (pink) thin fur, dark skin, soak up the sun"
+  ],
+  [
+   43.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   43.33,
+   "word",
+   "THIN FUR!"
+  ],
+  [
+   45.68,
+   "action",
+   "the warm rays"
+  ],
+  [
+   47.19,
+   "new place",
+   "the zoo gate stretch your tummy to the sun"
+  ],
+  [
+   47.31,
+   "action",
+   "milo hops"
+  ],
+  [
+   48.46,
+   "action",
+   "Milo stretches up"
+  ],
+  [
+   48.46,
+   "word",
+   "STRETCH!"
+  ],
+  [
+   50.45,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   53.18,
+   "action",
+   "milo hops"
+  ],
+  [
+   54.69,
+   "new place",
+   "the hot dunes at midday they groom in the sun"
+  ],
+  [
+   54.74,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   54.74,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   54.74,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   57.08,
+   "action",
+   "s1 looks"
+  ],
+  [
+   57.08,
+   "action",
+   "s3 looks"
+  ],
+  [
+   58.32,
+   "action",
+   "the meerkats brush their fur"
+  ],
+  [
+   58.32,
+   "action",
+   "the meerkats brush their fur"
+  ],
+  [
+   58.32,
+   "action",
+   "the meerkats brush their fur"
+  ],
+  [
+   58.32,
+   "word",
+   "BRUSH, BRUSH!"
+  ],
+  [
+   60.31,
+   "new shot",
+   "the hot dunes at midday question 3-: clean or swim"
+  ],
+  [
+   60.36,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   60.36,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   60.36,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   63.6,
+   "sign",
+   "CLEAN"
+  ],
+  [
+   63.95,
+   "sign",
+   "SWIM"
+  ],
+  [
+   65.92,
+   "thinking dot",
+   "1"
+  ],
+  [
+   66.6,
+   "thinking dot",
+   "2"
+  ],
+  [
+   67.27,
+   "thinking dot",
+   "3"
+  ],
+  [
+   67.76,
+   "answer",
+   "CLEAN"
+  ],
+  [
+   69.06,
+   "new shot",
+   "the hot dunes at midday clean their fur"
+  ],
+  [
+   69.11,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   69.19,
+   "word",
+   "CLEAN FUR!"
+  ],
+  [
+   71.36,
+   "action",
+   "she brushes her fur"
+  ],
+  [
+   72.45,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   73.75,
+   "new shot",
+   "the hot dunes at midday count the sunny meerkats"
+  ],
+  [
+   73.8,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   73.8,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   73.8,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   76.05,
+   "action",
+   "s3 hops"
+  ],
+  [
+   76.05,
+   "word",
+   "1"
+  ],
+  [
+   76.36,
+   "action",
+   "s2 hops"
+  ],
+  [
+   76.36,
+   "word",
+   "2"
+  ],
+  [
+   76.62,
+   "action",
+   "s1 hops"
+  ],
+  [
+   76.62,
+   "word",
+   "3"
+  ],
+  [
+   77.5,
+   "new shot",
+   "the hot dunes at midday say it: meerkats warm up in the sun"
+  ],
+  [
+   77.55,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   77.72,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   79.6,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   81.25,
+   "new shot",
+   "the hot dunes at midday question 3c"
+  ],
+  [
+   81.3,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   81.3,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   81.3,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   84.16,
+   "sign",
+   "MORNING"
+  ],
+  [
+   84.51,
+   "sign",
+   "NIGHT"
+  ],
+  [
+   86.05,
+   "thinking dot",
+   "1"
+  ],
+  [
+   86.72,
+   "thinking dot",
+   "2"
+  ],
+  [
+   87.39,
+   "thinking dot",
+   "3"
+  ],
+  [
+   87.88,
+   "answer",
+   "MORNING"
+  ],
+  [
+   89.06,
+   "new shot",
+   "the hot dunes at midday hooray for the meerkats"
+  ],
+  [
+   89.08,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   89.11,
+   "action",
+   "s1 looks happy"
+  ],
+  [
+   89.11,
+   "action",
+   "s2 looks happy"
+  ],
+  [
+   89.11,
+   "action",
+   "s3 looks happy"
+  ],
+  [
+   90.43,
+   "action",
+   "s1 hops"
+  ],
+  [
+   90.43,
+   "action",
+   "sandy hops"
+  ],
+  [
+   90.43,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   91.01,
+   "action",
+   "s2 hops"
+  ],
+  [
+   92.26,
+   "action",
+   "s3 hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "hotdunes",
+   "say": "Why do meerkats stand up in the sun? Watch them!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.2465,
+   "words": [
+    [
+     "Why",
+     0.02,
+     0.29
+    ],
+    [
+     "do",
+     0.29,
+     0.45
+    ],
+    [
+     "meerkats",
+     0.45,
+     1.02
+    ],
+    [
+     "stand",
+     1.02,
+     1.35
+    ],
+    [
+     "up",
+     1.35,
+     1.47
+    ],
+    [
+     "in",
+     1.47,
+     1.57
+    ],
+    [
+     "the",
+     1.57,
+     1.63
+    ],
+    [
+     "sun?",
+     1.63,
+     2.12
+    ],
+    [
+     "Watch",
+     2.49,
+     2.95
+    ],
+    [
+     "them!",
+     2.95,
+     3.247
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: stand in the sun?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Here is the third secret. In the morning, the meerkats come out of their burrow.",
+   "t0": 4.0625,
+   "t1": 10.0,
+   "v0": 4.2065,
+   "dur": 5.365083333333334,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.4
+    ],
+    [
+     "is",
+     0.4,
+     0.6
+    ],
+    [
+     "the",
+     0.6,
+     0.68
+    ],
+    [
+     "third",
+     0.68,
+     1.14
+    ],
+    [
+     "secret.",
+     1.14,
+     1.82
+    ],
+    [
+     "In",
+     2.32,
+     2.44
+    ],
+    [
+     "the",
+     2.44,
+     2.51
+    ],
+    [
+     "morning,",
+     2.51,
+     3.12
+    ],
+    [
+     "the",
+     3.3,
+     3.4
+    ],
+    [
+     "meerkats",
+     3.4,
+     4.09
+    ],
+    [
+     "come",
+     4.09,
+     4.35
+    ],
+    [
+     "out",
+     4.35,
+     4.46
+    ],
+    [
+     "of",
+     4.46,
+     4.56
+    ],
+    [
+     "their",
+     4.56,
+     4.73
+    ],
+    [
+     "burrow.",
+     4.73,
+     5.36
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3: out in the morning",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "They stand up tall, with their tummies to the sun, to warm up!",
+   "t0": 10.0,
+   "t1": 14.0625,
+   "v0": 10.111583333333332,
+   "dur": 3.682541666666667,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.15
+    ],
+    [
+     "stand",
+     0.15,
+     0.52
+    ],
+    [
+     "up",
+     0.52,
+     0.65
+    ],
+    [
+     "tall,",
+     0.65,
+     1.25
+    ],
+    [
+     "with",
+     1.25,
+     1.39
+    ],
+    [
+     "their",
+     1.39,
+     1.53
+    ],
+    [
+     "tummies",
+     1.53,
+     1.98
+    ],
+    [
+     "to",
+     1.98,
+     2.08
+    ],
+    [
+     "the",
+     2.08,
+     2.16
+    ],
+    [
+     "sun,",
+     2.16,
+     2.68
+    ],
+    [
+     "to",
+     2.82,
+     2.95
+    ],
+    [
+     "warm",
+     2.95,
+     3.37
+    ],
+    [
+     "up!",
+     3.37,
+     3.68
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "tummies to the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Hmm. Why do they stand in the sun? To warm up, or to cool down?",
+   "t0": 14.0625,
+   "t1": 22.1875,
+   "v0": 14.334124999999998,
+   "dur": 4.304583333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Why",
+     0.43,
+     0.67
+    ],
+    [
+     "do",
+     0.67,
+     0.77
+    ],
+    [
+     "they",
+     0.77,
+     0.9
+    ],
+    [
+     "stand",
+     0.9,
+     1.27
+    ],
+    [
+     "in",
+     1.27,
+     1.36
+    ],
+    [
+     "the",
+     1.36,
+     1.43
+    ],
+    [
+     "sun?",
+     1.43,
+     1.94
+    ],
+    [
+     "To",
+     2.37,
+     2.48
+    ],
+    [
+     "warm",
+     2.48,
+     2.86
+    ],
+    [
+     "up,",
+     2.86,
+     3.12
+    ],
+    [
+     "or",
+     3.12,
+     3.29
+    ],
+    [
+     "to",
+     3.29,
+     3.39
+    ],
+    [
+     "cool",
+     3.39,
+     3.76
+    ],
+    [
+     "down?",
+     3.76,
+     4.3
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a: warm or cool",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "To warm up! The morning sun feels warm on their tummies.",
+   "t0": 22.1875,
+   "t1": 26.5625,
+   "v0": 22.378708333333336,
+   "dur": 3.888708333333333,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.14
+    ],
+    [
+     "warm",
+     0.14,
+     0.55
+    ],
+    [
+     "up!",
+     0.55,
+     0.89
+    ],
+    [
+     "The",
+     1.21,
+     1.29
+    ],
+    [
+     "morning",
+     1.29,
+     1.63
+    ],
+    [
+     "sun",
+     1.63,
+     2.05
+    ],
+    [
+     "feels",
+     2.05,
+     2.44
+    ],
+    [
+     "warm",
+     2.44,
+     2.93
+    ],
+    [
+     "on",
+     2.93,
+     3.04
+    ],
+    [
+     "their",
+     3.04,
+     3.18
+    ],
+    [
+     "tummies.",
+     3.18,
+     3.889
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "warm tummies",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Look at a meerkat's tummy. It has thin fur, and dark skin. The dark skin soaks up the sun's warm rays!",
+   "t0": 26.5625,
+   "t1": 35.3125,
+   "v0": 26.807416666666672,
+   "dur": 8.225625,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.27
+    ],
+    [
+     "at",
+     0.27,
+     0.41
+    ],
+    [
+     "a",
+     0.41,
+     0.46
+    ],
+    [
+     "meerkat's",
+     0.46,
+     1.15
+    ],
+    [
+     "tummy.",
+     1.15,
+     1.68
+    ],
+    [
+     "It",
+     2.09,
+     2.18
+    ],
+    [
+     "has",
+     2.18,
+     2.49
+    ],
+    [
+     "thin",
+     2.49,
+     2.9
+    ],
+    [
+     "fur,",
+     2.9,
+     3.55
+    ],
+    [
+     "and",
+     3.55,
+     3.71
+    ],
+    [
+     "dark",
+     3.71,
+     4.05
+    ],
+    [
+     "skin.",
+     4.05,
+     4.63
+    ],
+    [
+     "The",
+     5.27,
+     5.34
+    ],
+    [
+     "dark",
+     5.34,
+     5.7
+    ],
+    [
+     "skin",
+     5.7,
+     6.18
+    ],
+    [
+     "soaks",
+     6.18,
+     6.55
+    ],
+    [
+     "up",
+     6.55,
+     6.67
+    ],
+    [
+     "the",
+     6.67,
+     6.76
+    ],
+    [
+     "sun's",
+     6.76,
+     7.27
+    ],
+    [
+     "warm",
+     7.27,
+     7.65
+    ],
+    [
+     "rays!",
+     7.65,
+     8.226
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: thin fur, dark skin",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Hmm. What is on a meerkat's tummy? Thick fur, or thin fur?",
+   "t0": 35.3125,
+   "t1": 43.125,
+   "v0": 35.573041666666676,
+   "dur": 3.997708333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.35
+    ],
+    [
+     "What",
+     0.35,
+     0.54
+    ],
+    [
+     "is",
+     0.54,
+     0.65
+    ],
+    [
+     "on",
+     0.65,
+     0.77
+    ],
+    [
+     "a",
+     0.77,
+     0.8
+    ],
+    [
+     "meerkat's",
+     0.8,
+     1.41
+    ],
+    [
+     "tummy?",
+     1.41,
+     1.89
+    ],
+    [
+     "Thick",
+     2.28,
+     2.53
+    ],
+    [
+     "fur,",
+     2.53,
+     2.98
+    ],
+    [
+     "or",
+     2.98,
+     3.16
+    ],
+    [
+     "thin",
+     3.16,
+     3.52
+    ],
+    [
+     "fur?",
+     3.52,
+     3.998
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b: thick or thin fur",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Thin fur, and dark skin, to soak up the sun!",
+   "t0": 43.125,
+   "t1": 47.1875,
+   "v0": 43.31075000000001,
+   "dur": 3.4505,
+   "words": [
+    [
+     "Thin",
+     0.02,
+     0.36
+    ],
+    [
+     "fur,",
+     0.36,
+     1.01
+    ],
+    [
+     "and",
+     1.01,
+     1.17
+    ],
+    [
+     "dark",
+     1.17,
+     1.5
+    ],
+    [
+     "skin,",
+     1.5,
+     2.03
+    ],
+    [
+     "to",
+     2.26,
+     2.37
+    ],
+    [
+     "soak",
+     2.37,
+     2.68
+    ],
+    [
+     "up",
+     2.68,
+     2.84
+    ],
+    [
+     "the",
+     2.84,
+     2.91
+    ],
+    [
+     "sun!",
+     2.91,
+     3.45
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "thin fur, dark skin, soak up the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Stand up tall, and stretch your tummy to the sun! Ahh, so warm!",
+   "t0": 47.1875,
+   "t1": 54.6875,
+   "v0": 47.30125000000001,
+   "dur": 4.3624583333333335,
+   "words": [
+    [
+     "Stand",
+     0.01,
+     0.41
+    ],
+    [
+     "up",
+     0.41,
+     0.54
+    ],
+    [
+     "tall,",
+     0.54,
+     1.01
+    ],
+    [
+     "and",
+     1.01,
+     1.16
+    ],
+    [
+     "stretch",
+     1.16,
+     1.5
+    ],
+    [
+     "your",
+     1.5,
+     1.6
+    ],
+    [
+     "tummy",
+     1.6,
+     1.97
+    ],
+    [
+     "to",
+     1.97,
+     2.09
+    ],
+    [
+     "the",
+     2.09,
+     2.17
+    ],
+    [
+     "sun!",
+     2.17,
+     2.66
+    ],
+    [
+     "Ahh,",
+     3.15,
+     3.5
+    ],
+    [
+     "so",
+     3.5,
+     3.8
+    ],
+    [
+     "warm!",
+     3.8,
+     4.36
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "stretch your tummy to the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "In the morning sun, the meerkats clean their fur, too. Brush, brush, brush!",
+   "t0": 54.6875,
+   "t1": 60.3125,
+   "v0": 55.00370833333334,
+   "dur": 4.961208333333333,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.2
+    ],
+    [
+     "morning",
+     0.2,
+     0.55
+    ],
+    [
+     "sun,",
+     0.55,
+     0.99
+    ],
+    [
+     "the",
+     0.99,
+     1.08
+    ],
+    [
+     "meerkats",
+     1.08,
+     1.65
+    ],
+    [
+     "clean",
+     1.65,
+     1.96
+    ],
+    [
+     "their",
+     1.96,
+     2.08
+    ],
+    [
+     "fur,",
+     2.08,
+     2.4
+    ],
+    [
+     "too.",
+     2.4,
+     2.84
+    ],
+    [
+     "Brush,",
+     3.32,
+     3.87
+    ],
+    [
+     "brush,",
+     3.87,
+     4.41
+    ],
+    [
+     "brush!",
+     4.41,
+     4.96
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "they groom in the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Hmm. What else do meerkats do in the morning sun? Clean their fur, or swim?",
+   "t0": 60.3125,
+   "t1": 69.0625,
+   "v0": 60.504916666666674,
+   "dur": 4.9315,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "What",
+     0.4,
+     0.6
+    ],
+    [
+     "else",
+     0.6,
+     0.82
+    ],
+    [
+     "do",
+     0.82,
+     0.98
+    ],
+    [
+     "meerkats",
+     0.98,
+     1.55
+    ],
+    [
+     "do",
+     1.55,
+     1.69
+    ],
+    [
+     "in",
+     1.69,
+     1.77
+    ],
+    [
+     "the",
+     1.77,
+     1.83
+    ],
+    [
+     "morning",
+     1.83,
+     2.18
+    ],
+    [
+     "sun?",
+     2.18,
+     2.64
+    ],
+    [
+     "Clean",
+     3.1,
+     3.4
+    ],
+    [
+     "their",
+     3.4,
+     3.53
+    ],
+    [
+     "fur,",
+     3.53,
+     4.11
+    ],
+    [
+     "or",
+     4.11,
+     4.27
+    ],
+    [
+     "swim?",
+     4.27,
+     4.93
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3-: clean or swim",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Clean their fur! A sunbath, and a brush. What a sunny morning!",
+   "t0": 69.0625,
+   "t1": 73.75,
+   "v0": 69.17641666666668,
+   "dur": 4.211875,
+   "words": [
+    [
+     "Clean",
+     0.01,
+     0.35
+    ],
+    [
+     "their",
+     0.35,
+     0.5
+    ],
+    [
+     "fur!",
+     0.5,
+     1.02
+    ],
+    [
+     "A",
+     1.26,
+     1.31
+    ],
+    [
+     "sunbath,",
+     1.31,
+     2.01
+    ],
+    [
+     "and",
+     2.01,
+     2.14
+    ],
+    [
+     "a",
+     2.14,
+     2.18
+    ],
+    [
+     "brush.",
+     2.18,
+     2.79
+    ],
+    [
+     "What",
+     3.13,
+     3.24
+    ],
+    [
+     "a",
+     3.24,
+     3.27
+    ],
+    [
+     "sunny",
+     3.27,
+     3.64
+    ],
+    [
+     "morning!",
+     3.64,
+     4.21
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "clean their fur",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Let's count the sunny meerkats. One, two, three!",
+   "t0": 73.75,
+   "t1": 77.5,
+   "v0": 73.9282916666667,
+   "dur": 3.247333333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.32
+    ],
+    [
+     "count",
+     0.32,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.67
+    ],
+    [
+     "sunny",
+     0.67,
+     1.02
+    ],
+    [
+     "meerkats.",
+     1.02,
+     1.79
+    ],
+    [
+     "One,",
+     2.12,
+     2.43
+    ],
+    [
+     "two,",
+     2.43,
+     2.69
+    ],
+    [
+     "three!",
+     2.69,
+     3.247
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the sunny meerkats",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Say it with me. Meerkats warm up in the sun!",
+   "t0": 77.5,
+   "t1": 81.25,
+   "v0": 77.71562500000003,
+   "dur": 3.0821666666666667,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.34
+    ],
+    [
+     "it",
+     0.34,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.9
+    ],
+    [
+     "Meerkats",
+     1.28,
+     1.88
+    ],
+    [
+     "warm",
+     1.88,
+     2.23
+    ],
+    [
+     "up",
+     2.23,
+     2.35
+    ],
+    [
+     "in",
+     2.35,
+     2.44
+    ],
+    [
+     "the",
+     2.44,
+     2.51
+    ],
+    [
+     "sun!",
+     2.51,
+     3.08
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: meerkats warm up in the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Quick check! When do meerkats sunbathe? In the morning, or at night?",
+   "t0": 81.25,
+   "t1": 89.0625,
+   "v0": 81.3377916666667,
+   "dur": 4.220541666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.66
+    ],
+    [
+     "When",
+     0.66,
+     0.86
+    ],
+    [
+     "do",
+     0.86,
+     1.02
+    ],
+    [
+     "meerkats",
+     1.02,
+     1.53
+    ],
+    [
+     "sunbathe?",
+     1.53,
+     2.21
+    ],
+    [
+     "In",
+     2.65,
+     2.75
+    ],
+    [
+     "the",
+     2.75,
+     2.82
+    ],
+    [
+     "morning,",
+     2.82,
+     3.38
+    ],
+    [
+     "or",
+     3.38,
+     3.65
+    ],
+    [
+     "at",
+     3.65,
+     3.74
+    ],
+    [
+     "night?",
+     3.74,
+     4.22
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "In the morning! Hooray for the meerkats, standing up tall!",
+   "t0": 89.0625,
+   "t1": 93.17883333333337,
+   "v0": 89.29833333333337,
+   "dur": 3.4605,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.23
+    ],
+    [
+     "morning!",
+     0.23,
+     0.81
+    ],
+    [
+     "Hooray",
+     1.13,
+     1.44
+    ],
+    [
+     "for",
+     1.44,
+     1.62
+    ],
+    [
+     "the",
+     1.62,
+     1.71
+    ],
+    [
+     "meerkats,",
+     1.71,
+     2.43
+    ],
+    [
+     "standing",
+     2.43,
+     2.81
+    ],
+    [
+     "up",
+     2.81,
+     2.96
+    ],
+    [
+     "tall!",
+     2.96,
+     3.46
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hooray for the meerkats",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

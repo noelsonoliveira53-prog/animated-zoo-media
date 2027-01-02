@@ -1,0 +1,2086 @@
+{
+ "id": "zc_ep64_short2",
+ "total": 91.74937500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.7,
+  "shots": 12,
+  "visual_changes": 108,
+  "mean_gap": 0.85,
+  "longest_gap": 3.98,
+  "longest_gap_at": 76.2,
+  "over_6s": [],
+  "places": [
+   "seagrass"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.7,
+  "first_words_at": 0.42,
+  "shot_mean": 7.65,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "232/232",
+  "sync": {
+   "pauses_checked": 22,
+   "onset_err_mean_ms": 25.0,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the seagrass meadow in the shallow water hook: what is inside?"
+  ],
+  [
+   0.1,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   0.5,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   1.06,
+   "action",
+   "the round tummy wiggles"
+  ],
+  [
+   1.1,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   2.39,
+   "word",
+   "?"
+  ],
+  [
+   4.76,
+   "action",
+   "the round tummy wiggles"
+  ],
+  [
+   5.94,
+   "new shot",
+   "the seagrass meadow in the shallow water a cloud of teeny shrimps"
+  ],
+  [
+   5.96,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   6.04,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   6.14,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   6.14,
+   "action",
+   "the teeny shrimps drift by"
+  ],
+  [
+   6.54,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   7.14,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   7.44,
+   "word",
+   "TEENY SHRIMPS"
+  ],
+  [
+   10.8,
+   "action",
+   "tula looks"
+  ],
+  [
+   13.67,
+   "word",
+   "LUNCH?"
+  ],
+  [
+   14.38,
+   "new shot",
+   "the seagrass meadow in the shallow water Tula: how will he catch his lunch?"
+  ],
+  [
+   14.39,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   14.47,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   17.15,
+   "action",
+   "tula looks"
+  ],
+  [
+   17.15,
+   "word",
+   "CHASE?"
+  ],
+  [
+   19.78,
+   "action",
+   "tula nods"
+  ],
+  [
+   19.78,
+   "word",
+   "HOW?"
+  ],
+  [
+   20.62,
+   "new shot",
+   "the seagrass meadow in the shallow water slurp: the snout like a vacuum"
+  ],
+  [
+   20.73,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   20.82,
+   "action",
+   "the teeny shrimps drift by"
+  ],
+  [
+   20.93,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   22.76,
+   "action",
+   "the seahorse blinks"
+  ],
+  [
+   24.5,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   24.5,
+   "action",
+   "the snout slurps"
+  ],
+  [
+   24.5,
+   "word",
+   "SLURP!"
+  ],
+  [
+   26.79,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   28.21,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   28.21,
+   "action",
+   "the snout slurps"
+  ],
+  [
+   28.21,
+   "word",
+   "LIKE A VACUUM!"
+  ],
+  [
+   29.06,
+   "new place",
+   "the picture board (blue) fact: the tube snout slurps food"
+  ],
+  [
+   30.31,
+   "action",
+   "the seahorse nods"
+  ],
+  [
+   31.56,
+   "action",
+   "the snout slurps"
+  ],
+  [
+   31.56,
+   "word",
+   "A TUBE!"
+  ],
+  [
+   32.94,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   32.94,
+   "word",
+   "SLURP, SLURP!"
+  ],
+  [
+   34.37,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   35.25,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   35.25,
+   "action",
+   "the snout slurps"
+  ],
+  [
+   35.99,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   37.42,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   37.86,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   38.75,
+   "new place",
+   "the seagrass meadow in the shallow water one more: he never lets go"
+  ],
+  [
+   38.85,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   38.95,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   38.95,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   38.95,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   38.95,
+   "action",
+   "the teeny shrimps drift by"
+  ],
+  [
+   39.05,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   39.07,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   39.07,
+   "action",
+   "the snout slurps"
+  ],
+  [
+   39.07,
+   "word",
+   "ONE MORE!"
+  ],
+  [
+   40.16,
+   "action",
+   "slurp! one shrimp is gone"
+  ],
+  [
+   40.16,
+   "action",
+   "the snout slurps"
+  ],
+  [
+   43.34,
+   "action",
+   "the curly tail squeezes"
+  ],
+  [
+   43.34,
+   "word",
+   "HE HOLDS ON"
+  ],
+  [
+   45.63,
+   "action",
+   "the seahorse blinks"
+  ],
+  [
+   46.56,
+   "new shot",
+   "the seagrass meadow in the shallow water Tula: it isn't food at all"
+  ],
+  [
+   46.58,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   46.66,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   47.69,
+   "action",
+   "tula nods"
+  ],
+  [
+   50.44,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   50.44,
+   "word",
+   "STILL ROUND!"
+  ],
+  [
+   52.16,
+   "word",
+   "NOT FOOD!"
+  ],
+  [
+   52.67,
+   "action",
+   "tula looks"
+  ],
+  [
+   53.44,
+   "new shot",
+   "the seagrass meadow in the shallow water Milo: it is a pouch"
+  ],
+  [
+   53.46,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   53.82,
+   "action",
+   "milo hops"
+  ],
+  [
+   56.41,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   56.41,
+   "word",
+   "A POUCH!"
+  ],
+  [
+   58.49,
+   "action",
+   "milo hops"
+  ],
+  [
+   58.49,
+   "word",
+   "SOMETHING SPECIAL"
+  ],
+  [
+   60.31,
+   "new place",
+   "the picture board (blue) fact: the mom puts her eggs in the dad's pouch"
+  ],
+  [
+   62.1,
+   "action",
+   "the mom seahorse bobs"
+  ],
+  [
+   63.64,
+   "action",
+   "the eggs go into the dad's pouch"
+  ],
+  [
+   63.64,
+   "word",
+   "EGGS!"
+  ],
+  [
+   64.32,
+   "action",
+   "the dad seahorse bobs"
+  ],
+  [
+   67.9,
+   "action",
+   "the dad bobs with the eggs"
+  ],
+  [
+   67.9,
+   "word",
+   "DAD CARRIES THEM"
+  ],
+  [
+   70.62,
+   "new place",
+   "the seagrass meadow in the shallow water Tula: when will they come out?"
+  ],
+  [
+   70.64,
+   "action",
+   "tula looks wow"
+  ],
+  [
+   70.72,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   73.65,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   73.65,
+   "word",
+   "BABIES?"
+  ],
+  [
+   74.4,
+   "word",
+   "WHEN?"
+  ],
+  [
+   75.21,
+   "action",
+   "tula looks"
+  ],
+  [
+   75.94,
+   "new shot",
+   "the seagrass meadow in the shallow water Milo: the eggs stay until the babies are ready"
+  ],
+  [
+   75.96,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   76.21,
+   "action",
+   "milo hops"
+  ],
+  [
+   80.19,
+   "action",
+   "milo hops"
+  ],
+  [
+   80.19,
+   "word",
+   "UNTIL READY"
+  ],
+  [
+   81.93,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   81.93,
+   "word",
+   "OUT THEY COME!"
+  ],
+  [
+   82.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   83.44,
+   "new shot",
+   "the seagrass meadow in the shallow water the pouch gives a tiny wiggle (part 2 ends)"
+  ],
+  [
+   83.54,
+   "action",
+   "the seagrass sways, the seahorse holds on"
+  ],
+  [
+   83.94,
+   "action",
+   "the seahorse bobs"
+  ],
+  [
+   84.54,
+   "action",
+   "his back fin flutters"
+  ],
+  [
+   86.6,
+   "action",
+   "the seahorse blinks"
+  ],
+  [
+   86.6,
+   "word",
+   "HE WAITS..."
+  ],
+  [
+   90.47,
+   "action",
+   "the round tummy wiggles"
+  ],
+  [
+   90.47,
+   "word",
+   "WIGGLE!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "seagrass",
+   "say": "A big, round tummy, and it isn't from his lunch. So what is inside it?",
+   "t0": 0.0,
+   "t1": 5.9375,
+   "v0": 0.42,
+   "dur": 5.206666666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "big,",
+     0.1,
+     0.64
+    ],
+    [
+     "round",
+     0.64,
+     1.16
+    ],
+    [
+     "tummy,",
+     1.16,
+     1.71
+    ],
+    [
+     "and",
+     1.71,
+     1.97
+    ],
+    [
+     "it",
+     1.97,
+     2.12
+    ],
+    [
+     "isn't",
+     2.12,
+     2.43
+    ],
+    [
+     "from",
+     2.43,
+     2.61
+    ],
+    [
+     "his",
+     2.61,
+     2.75
+    ],
+    [
+     "lunch.",
+     2.75,
+     3.28
+    ],
+    [
+     "So",
+     3.73,
+     3.93
+    ],
+    [
+     "what",
+     3.93,
+     4.15
+    ],
+    [
+     "is",
+     4.15,
+     4.34
+    ],
+    [
+     "inside",
+     4.34,
+     4.94
+    ],
+    [
+     "it?",
+     4.94,
+     5.207
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: what is inside?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "Later, a cloud of teeny shrimps comes drifting by. Tula watches them, and the seahorse watches them too.",
+   "t0": 5.9375,
+   "t1": 14.375,
+   "v0": 6.166666666666667,
+   "dur": 7.97825,
+   "words": [
+    [
+     "Later,",
+     0.0,
+     0.62
+    ],
+    [
+     "a",
+     0.62,
+     0.69
+    ],
+    [
+     "cloud",
+     0.69,
+     1.17
+    ],
+    [
+     "of",
+     1.17,
+     1.27
+    ],
+    [
+     "teeny",
+     1.27,
+     1.8
+    ],
+    [
+     "shrimps",
+     1.8,
+     2.29
+    ],
+    [
+     "comes",
+     2.29,
+     2.68
+    ],
+    [
+     "drifting",
+     2.68,
+     3.2
+    ],
+    [
+     "by.",
+     3.2,
+     3.69
+    ],
+    [
+     "Tula",
+     4.28,
+     4.63
+    ],
+    [
+     "watches",
+     4.63,
+     5.23
+    ],
+    [
+     "them,",
+     5.23,
+     5.53
+    ],
+    [
+     "and",
+     5.53,
+     5.99
+    ],
+    [
+     "the",
+     5.99,
+     6.05
+    ],
+    [
+     "seahorse",
+     6.05,
+     6.8
+    ],
+    [
+     "watches",
+     6.8,
+     7.32
+    ],
+    [
+     "them",
+     7.32,
+     7.5
+    ],
+    [
+     "too.",
+     7.5,
+     7.978
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a cloud of teeny shrimps",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "Oh no, he can't let go of the seagrass to chase them. How will he ever catch his lunch?",
+   "t0": 14.375,
+   "t1": 20.625,
+   "v0": 14.684916666666666,
+   "dur": 5.7455,
+   "words": [
+    [
+     "Oh",
+     0.01,
+     0.19
+    ],
+    [
+     "no,",
+     0.19,
+     0.64
+    ],
+    [
+     "he",
+     0.64,
+     0.8
+    ],
+    [
+     "can't",
+     0.8,
+     1.06
+    ],
+    [
+     "let",
+     1.06,
+     1.26
+    ],
+    [
+     "go",
+     1.26,
+     1.47
+    ],
+    [
+     "of",
+     1.47,
+     1.57
+    ],
+    [
+     "the",
+     1.57,
+     1.66
+    ],
+    [
+     "seagrass",
+     1.66,
+     2.34
+    ],
+    [
+     "to",
+     2.34,
+     2.47
+    ],
+    [
+     "chase",
+     2.47,
+     2.92
+    ],
+    [
+     "them.",
+     2.92,
+     3.19
+    ],
+    [
+     "How",
+     3.8,
+     4.02
+    ],
+    [
+     "will",
+     4.02,
+     4.16
+    ],
+    [
+     "he",
+     4.16,
+     4.28
+    ],
+    [
+     "ever",
+     4.28,
+     4.51
+    ],
+    [
+     "catch",
+     4.51,
+     4.96
+    ],
+    [
+     "his",
+     4.96,
+     5.1
+    ],
+    [
+     "lunch?",
+     5.1,
+     5.74
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tula: how will he catch his lunch?",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "He doesn't need to chase! He points his long snout, and, slurp! A teeny shrimp is gone, just like a little vacuum.",
+   "t0": 20.625,
+   "t1": 29.0625,
+   "v0": 20.97041666666667,
+   "dur": 7.90175,
+   "words": [
+    [
+     "He",
+     0.0,
+     0.11
+    ],
+    [
+     "doesn't",
+     0.11,
+     0.35
+    ],
+    [
+     "need",
+     0.35,
+     0.55
+    ],
+    [
+     "to",
+     0.55,
+     0.64
+    ],
+    [
+     "chase!",
+     0.64,
+     1.28
+    ],
+    [
+     "He",
+     1.67,
+     1.79
+    ],
+    [
+     "points",
+     1.79,
+     2.13
+    ],
+    [
+     "his",
+     2.13,
+     2.27
+    ],
+    [
+     "long",
+     2.27,
+     2.69
+    ],
+    [
+     "snout,",
+     2.69,
+     3.3
+    ],
+    [
+     "and,",
+     3.3,
+     3.53
+    ],
+    [
+     "slurp!",
+     3.53,
+     4.14
+    ],
+    [
+     "A",
+     4.74,
+     4.77
+    ],
+    [
+     "teeny",
+     4.77,
+     5.21
+    ],
+    [
+     "shrimp",
+     5.21,
+     5.64
+    ],
+    [
+     "is",
+     5.64,
+     5.82
+    ],
+    [
+     "gone,",
+     5.82,
+     6.57
+    ],
+    [
+     "just",
+     6.57,
+     6.84
+    ],
+    [
+     "like",
+     6.84,
+     7.0
+    ],
+    [
+     "a",
+     7.0,
+     7.04
+    ],
+    [
+     "little",
+     7.04,
+     7.24
+    ],
+    [
+     "vacuum.",
+     7.24,
+     7.9
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "slurp: the snout like a vacuum",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A seahorse's snout is shaped like a tube. It slurps up teeny bits of food, lots and lots of them, every single day.",
+   "t0": 29.0625,
+   "t1": 38.75,
+   "v0": 29.41216666666667,
+   "dur": 8.876791666666668,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "seahorse's",
+     0.07,
+     0.9
+    ],
+    [
+     "snout",
+     0.9,
+     1.32
+    ],
+    [
+     "is",
+     1.32,
+     1.46
+    ],
+    [
+     "shaped",
+     1.46,
+     1.94
+    ],
+    [
+     "like",
+     1.94,
+     2.1
+    ],
+    [
+     "a",
+     2.1,
+     2.15
+    ],
+    [
+     "tube.",
+     2.15,
+     2.71
+    ],
+    [
+     "It",
+     3.4,
+     3.53
+    ],
+    [
+     "slurps",
+     3.53,
+     3.96
+    ],
+    [
+     "up",
+     3.96,
+     4.15
+    ],
+    [
+     "teeny",
+     4.15,
+     4.64
+    ],
+    [
+     "bits",
+     4.64,
+     4.89
+    ],
+    [
+     "of",
+     4.89,
+     4.96
+    ],
+    [
+     "food,",
+     4.96,
+     5.49
+    ],
+    [
+     "lots",
+     5.84,
+     6.41
+    ],
+    [
+     "and",
+     6.41,
+     6.58
+    ],
+    [
+     "lots",
+     6.58,
+     7.03
+    ],
+    [
+     "of",
+     7.03,
+     7.14
+    ],
+    [
+     "them,",
+     7.14,
+     7.47
+    ],
+    [
+     "every",
+     7.63,
+     8.01
+    ],
+    [
+     "single",
+     8.01,
+     8.45
+    ],
+    [
+     "day.",
+     8.45,
+     8.877
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the tube snout slurps food",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "One more, and then one more. And all the while, the seahorse never lets go of his seagrass, not even once.",
+   "t0": 38.75,
+   "t1": 46.5625,
+   "v0": 38.82895833333334,
+   "dur": 7.391541666666667,
+   "words": [
+    [
+     "One",
+     0.0,
+     0.24
+    ],
+    [
+     "more,",
+     0.24,
+     0.72
+    ],
+    [
+     "and",
+     0.72,
+     0.94
+    ],
+    [
+     "then",
+     0.94,
+     1.11
+    ],
+    [
+     "one",
+     1.11,
+     1.33
+    ],
+    [
+     "more.",
+     1.33,
+     1.76
+    ],
+    [
+     "And",
+     2.4,
+     2.54
+    ],
+    [
+     "all",
+     2.54,
+     2.75
+    ],
+    [
+     "the",
+     2.75,
+     2.83
+    ],
+    [
+     "while,",
+     2.83,
+     3.36
+    ],
+    [
+     "the",
+     3.36,
+     3.52
+    ],
+    [
+     "seahorse",
+     3.52,
+     4.24
+    ],
+    [
+     "never",
+     4.24,
+     4.51
+    ],
+    [
+     "lets",
+     4.51,
+     4.83
+    ],
+    [
+     "go",
+     4.83,
+     5.06
+    ],
+    [
+     "of",
+     5.06,
+     5.15
+    ],
+    [
+     "his",
+     5.15,
+     5.26
+    ],
+    [
+     "seagrass,",
+     5.26,
+     6.04
+    ],
+    [
+     "not",
+     6.31,
+     6.55
+    ],
+    [
+     "even",
+     6.55,
+     6.8
+    ],
+    [
+     "once.",
+     6.8,
+     7.39
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "one more: he never lets go",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "Now he's had his lunch. But look, his tummy is just as round as before. It isn't food at all!",
+   "t0": 46.5625,
+   "t1": 53.4375,
+   "v0": 46.76050000000001,
+   "dur": 6.265791666666667,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.36
+    ],
+    [
+     "he's",
+     0.36,
+     0.6
+    ],
+    [
+     "had",
+     0.6,
+     0.77
+    ],
+    [
+     "his",
+     0.77,
+     0.93
+    ],
+    [
+     "lunch.",
+     0.93,
+     1.52
+    ],
+    [
+     "But",
+     1.96,
+     2.09
+    ],
+    [
+     "look,",
+     2.09,
+     2.48
+    ],
+    [
+     "his",
+     2.48,
+     2.67
+    ],
+    [
+     "tummy",
+     2.67,
+     3.13
+    ],
+    [
+     "is",
+     3.13,
+     3.28
+    ],
+    [
+     "just",
+     3.28,
+     3.55
+    ],
+    [
+     "as",
+     3.55,
+     3.68
+    ],
+    [
+     "round",
+     3.68,
+     4.02
+    ],
+    [
+     "as",
+     4.02,
+     4.14
+    ],
+    [
+     "before.",
+     4.14,
+     4.74
+    ],
+    [
+     "It",
+     5.0,
+     5.13
+    ],
+    [
+     "isn't",
+     5.13,
+     5.4
+    ],
+    [
+     "food",
+     5.4,
+     5.74
+    ],
+    [
+     "at",
+     5.74,
+     5.91
+    ],
+    [
+     "all!",
+     5.91,
+     6.266
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tula: it isn't food at all",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "You're right, Tula. That round tummy is a pouch. And there's something very special inside it.",
+   "t0": 53.4375,
+   "t1": 60.3125,
+   "v0": 53.56629166666667,
+   "dur": 6.321208333333334,
+   "words": [
+    [
+     "You're",
+     0.01,
+     0.25
+    ],
+    [
+     "right,",
+     0.25,
+     0.63
+    ],
+    [
+     "Tula.",
+     0.63,
+     1.15
+    ],
+    [
+     "That",
+     1.59,
+     1.82
+    ],
+    [
+     "round",
+     1.82,
+     2.19
+    ],
+    [
+     "tummy",
+     2.19,
+     2.66
+    ],
+    [
+     "is",
+     2.66,
+     2.8
+    ],
+    [
+     "a",
+     2.8,
+     2.84
+    ],
+    [
+     "pouch.",
+     2.84,
+     3.51
+    ],
+    [
+     "And",
+     3.92,
+     4.04
+    ],
+    [
+     "there's",
+     4.04,
+     4.18
+    ],
+    [
+     "something",
+     4.18,
+     4.6
+    ],
+    [
+     "very",
+     4.6,
+     4.92
+    ],
+    [
+     "special",
+     4.92,
+     5.5
+    ],
+    [
+     "inside",
+     5.5,
+     6.06
+    ],
+    [
+     "it.",
+     6.06,
+     6.32
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: it is a pouch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Here's what happened. A mom seahorse put her eggs into the dad's pouch, on the front of his tummy. Now he carries them, safe inside.",
+   "t0": 60.3125,
+   "t1": 70.625,
+   "v0": 60.4275,
+   "dur": 9.7825,
+   "words": [
+    [
+     "Here's",
+     0.01,
+     0.42
+    ],
+    [
+     "what",
+     0.42,
+     0.54
+    ],
+    [
+     "happened.",
+     0.54,
+     1.14
+    ],
+    [
+     "A",
+     1.61,
+     1.67
+    ],
+    [
+     "mom",
+     1.67,
+     2.17
+    ],
+    [
+     "seahorse",
+     2.17,
+     2.88
+    ],
+    [
+     "put",
+     2.88,
+     3.04
+    ],
+    [
+     "her",
+     3.04,
+     3.21
+    ],
+    [
+     "eggs",
+     3.21,
+     3.63
+    ],
+    [
+     "into",
+     3.63,
+     3.8
+    ],
+    [
+     "the",
+     3.8,
+     3.89
+    ],
+    [
+     "dad's",
+     3.89,
+     4.44
+    ],
+    [
+     "pouch,",
+     4.44,
+     5.02
+    ],
+    [
+     "on",
+     5.02,
+     5.19
+    ],
+    [
+     "the",
+     5.19,
+     5.26
+    ],
+    [
+     "front",
+     5.26,
+     5.52
+    ],
+    [
+     "of",
+     5.52,
+     5.59
+    ],
+    [
+     "his",
+     5.59,
+     5.75
+    ],
+    [
+     "tummy.",
+     5.75,
+     6.31
+    ],
+    [
+     "Now",
+     6.98,
+     7.31
+    ],
+    [
+     "he",
+     7.31,
+     7.47
+    ],
+    [
+     "carries",
+     7.47,
+     8.01
+    ],
+    [
+     "them,",
+     8.01,
+     8.35
+    ],
+    [
+     "safe",
+     8.56,
+     8.97
+    ],
+    [
+     "inside.",
+     8.97,
+     9.78
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the mom puts her eggs in the dad's pouch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "A dad who carries the eggs! So, will there be babies? When will they come out?",
+   "t0": 70.625,
+   "t1": 75.9375,
+   "v0": 70.75000000000001,
+   "dur": 4.913375,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.14
+    ],
+    [
+     "dad",
+     0.14,
+     0.5
+    ],
+    [
+     "who",
+     0.5,
+     0.6
+    ],
+    [
+     "carries",
+     0.6,
+     1.08
+    ],
+    [
+     "the",
+     1.08,
+     1.21
+    ],
+    [
+     "eggs!",
+     1.21,
+     1.73
+    ],
+    [
+     "So,",
+     1.95,
+     2.31
+    ],
+    [
+     "will",
+     2.31,
+     2.51
+    ],
+    [
+     "there",
+     2.51,
+     2.7
+    ],
+    [
+     "be",
+     2.7,
+     2.9
+    ],
+    [
+     "babies?",
+     2.9,
+     3.65
+    ],
+    [
+     "When",
+     3.65,
+     3.83
+    ],
+    [
+     "will",
+     3.83,
+     3.99
+    ],
+    [
+     "they",
+     3.99,
+     4.17
+    ],
+    [
+     "come",
+     4.17,
+     4.46
+    ],
+    [
+     "out?",
+     4.46,
+     4.91
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tula: when will they come out?",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "Not long now. The eggs stay in his pouch until the babies are ready. And then, out they come!",
+   "t0": 75.9375,
+   "t1": 83.4375,
+   "v0": 76.20337500000002,
+   "dur": 6.736,
+   "words": [
+    [
+     "Not",
+     0.01,
+     0.32
+    ],
+    [
+     "long",
+     0.32,
+     0.64
+    ],
+    [
+     "now.",
+     0.64,
+     1.05
+    ],
+    [
+     "The",
+     1.44,
+     1.57
+    ],
+    [
+     "eggs",
+     1.57,
+     1.9
+    ],
+    [
+     "stay",
+     1.9,
+     2.22
+    ],
+    [
+     "in",
+     2.22,
+     2.3
+    ],
+    [
+     "his",
+     2.3,
+     2.48
+    ],
+    [
+     "pouch",
+     2.48,
+     3.03
+    ],
+    [
+     "until",
+     3.03,
+     3.26
+    ],
+    [
+     "the",
+     3.26,
+     3.34
+    ],
+    [
+     "babies",
+     3.34,
+     3.87
+    ],
+    [
+     "are",
+     3.87,
+     3.99
+    ],
+    [
+     "ready.",
+     3.99,
+     4.48
+    ],
+    [
+     "And",
+     4.97,
+     5.14
+    ],
+    [
+     "then,",
+     5.14,
+     5.57
+    ],
+    [
+     "out",
+     5.73,
+     6.02
+    ],
+    [
+     "they",
+     6.02,
+     6.19
+    ],
+    [
+     "come!",
+     6.19,
+     6.736
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: the eggs stay until the babies are ready",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "The seahorse dad holds on to his blade, and waits. His round pouch gives one tiny little wiggle.",
+   "t0": 83.4375,
+   "t1": 91.34937500000004,
+   "v0": 83.47937500000003,
+   "dur": 7.45,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "seahorse",
+     0.1,
+     0.75
+    ],
+    [
+     "dad",
+     0.75,
+     1.21
+    ],
+    [
+     "holds",
+     1.21,
+     1.66
+    ],
+    [
+     "on",
+     1.66,
+     1.88
+    ],
+    [
+     "to",
+     1.88,
+     1.98
+    ],
+    [
+     "his",
+     1.98,
+     2.15
+    ],
+    [
+     "blade,",
+     2.15,
+     2.88
+    ],
+    [
+     "and",
+     2.88,
+     3.12
+    ],
+    [
+     "waits.",
+     3.12,
+     3.73
+    ],
+    [
+     "His",
+     4.3,
+     4.52
+    ],
+    [
+     "round",
+     4.52,
+     4.93
+    ],
+    [
+     "pouch",
+     4.93,
+     5.47
+    ],
+    [
+     "gives",
+     5.47,
+     5.79
+    ],
+    [
+     "one",
+     5.79,
+     6.17
+    ],
+    [
+     "tiny",
+     6.17,
+     6.75
+    ],
+    [
+     "little",
+     6.75,
+     6.99
+    ],
+    [
+     "wiggle.",
+     6.99,
+     7.45
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the pouch gives a tiny wiggle (part 2 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

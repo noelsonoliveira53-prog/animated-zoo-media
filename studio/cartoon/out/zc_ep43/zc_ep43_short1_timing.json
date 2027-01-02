@@ -1,0 +1,1871 @@
+{
+ "id": "zc_ep43_short1",
+ "total": 94.14737500000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 94.1,
+  "shots": 16,
+  "visual_changes": 92,
+  "mean_gap": 1.02,
+  "longest_gap": 4.73,
+  "longest_gap_at": 42.1,
+  "over_6s": [],
+  "places": [
+   "sandflat",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_pink",
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 22.5,
+  "first_words_at": 0.42,
+  "shot_mean": 5.88,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "191/191",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 23.7,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sandy spot hook: whose bumpy shell?"
+  ],
+  [
+   0.2,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   3.44,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   3.77,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the sandy spot shell 1"
+  ],
+  [
+   7.51,
+   "word",
+   "ROUND!"
+  ],
+  [
+   8.24,
+   "word",
+   "BUMPY!"
+  ],
+  [
+   8.67,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   10.31,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the sandy spot question 1a"
+  ],
+  [
+   12.28,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   12.39,
+   "sign",
+   "TORTOISE"
+  ],
+  [
+   12.74,
+   "sign",
+   "FISH"
+  ],
+  [
+   13.9,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   14.99,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.66,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.34,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.82,
+   "answer",
+   "TORTOISE"
+  ],
+  [
+   18.12,
+   "new shot",
+   "the sandy spot it is the tortoise"
+  ],
+  [
+   18.8,
+   "word",
+   "TORTOISE!"
+  ],
+  [
+   19.88,
+   "action",
+   "four legs come out, then the head"
+  ],
+  [
+   22.06,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   24.69,
+   "new shot",
+   "the sandy spot the shell is its body"
+  ],
+  [
+   27.53,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   28.65,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.65,
+   "word",
+   "ITS BODY!"
+  ],
+  [
+   29.69,
+   "new place",
+   "the picture board (pink) board: backbone and ribs"
+  ],
+  [
+   31.95,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   31.95,
+   "word",
+   "BACKBONE"
+  ],
+  [
+   33.53,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   33.53,
+   "word",
+   "RIBS"
+  ],
+  [
+   34.38,
+   "new place",
+   "the sandy spot question 1b"
+  ],
+  [
+   35.77,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   37.35,
+   "sign",
+   "YES"
+  ],
+  [
+   37.7,
+   "sign",
+   "NO"
+  ],
+  [
+   38.89,
+   "thinking dot",
+   "1"
+  ],
+  [
+   39.56,
+   "thinking dot",
+   "2"
+  ],
+  [
+   40.24,
+   "thinking dot",
+   "3"
+  ],
+  [
+   40.72,
+   "answer",
+   "NO"
+  ],
+  [
+   41.88,
+   "new shot",
+   "the sandy spot pull in: pop"
+  ],
+  [
+   42.14,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   42.14,
+   "word",
+   "NO!"
+  ],
+  [
+   46.87,
+   "action",
+   "head and legs pop into the shell"
+  ],
+  [
+   46.87,
+   "word",
+   "POP!"
+  ],
+  [
+   47.81,
+   "new place",
+   "the zoo gate pull your head in"
+  ],
+  [
+   47.89,
+   "action",
+   "Milo pulls his head in"
+  ],
+  [
+   50.34,
+   "action",
+   "Milo pops out"
+  ],
+  [
+   51.23,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.23,
+   "word",
+   "PEEKABOO!"
+  ],
+  [
+   53.52,
+   "action",
+   "milo hops"
+  ],
+  [
+   55.0,
+   "new place",
+   "the sandy spot question 1c"
+  ],
+  [
+   56.63,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   57.39,
+   "sign",
+   "NAILS"
+  ],
+  [
+   57.74,
+   "sign",
+   "HAIR"
+  ],
+  [
+   59.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   60.53,
+   "thinking dot",
+   "2"
+  ],
+  [
+   61.21,
+   "thinking dot",
+   "3"
+  ],
+  [
+   61.69,
+   "answer",
+   "NAILS"
+  ],
+  [
+   62.81,
+   "new place",
+   "the picture board (blue) board: like fingernails"
+  ],
+  [
+   63.12,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   63.55,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.72,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.72,
+   "word",
+   "TAP, TAP!"
+  ],
+  [
+   66.56,
+   "new place",
+   "the picture board (pink) board: the shell grows"
+  ],
+  [
+   67.69,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   69.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   70.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   70.21,
+   "word",
+   "IT GROWS!"
+  ],
+  [
+   70.94,
+   "new place",
+   "the sandy spot count the flowers"
+  ],
+  [
+   75.45,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   75.45,
+   "word",
+   "1"
+  ],
+  [
+   75.77,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   75.77,
+   "word",
+   "2"
+  ],
+  [
+   76.04,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   76.04,
+   "word",
+   "3"
+  ],
+  [
+   76.67,
+   "action",
+   "a flower is eaten"
+  ],
+  [
+   76.67,
+   "action",
+   "the tortoise nibbles"
+  ],
+  [
+   77.5,
+   "new shot",
+   "the sandy spot say it: part of its body"
+  ],
+  [
+   77.79,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   80.89,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   81.88,
+   "new shot",
+   "the sandy spot question 1d"
+  ],
+  [
+   83.35,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   84.81,
+   "sign",
+   "YES"
+  ],
+  [
+   85.16,
+   "sign",
+   "NO"
+  ],
+  [
+   86.41,
+   "thinking dot",
+   "1"
+  ],
+  [
+   87.09,
+   "thinking dot",
+   "2"
+  ],
+  [
+   87.76,
+   "thinking dot",
+   "3"
+  ],
+  [
+   88.25,
+   "answer",
+   "NO"
+  ],
+  [
+   89.38,
+   "new shot",
+   "the sandy spot great job 1"
+  ],
+  [
+   89.69,
+   "action",
+   "the tortoise walks"
+  ],
+  [
+   91.85,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   91.85,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "sandflat",
+   "say": "A bumpy shell is wiggling on the sand! Can you guess whose?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.8659166666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "bumpy",
+     0.1,
+     0.57
+    ],
+    [
+     "shell",
+     0.57,
+     0.95
+    ],
+    [
+     "is",
+     0.95,
+     1.13
+    ],
+    [
+     "wiggling",
+     1.13,
+     1.61
+    ],
+    [
+     "on",
+     1.61,
+     1.72
+    ],
+    [
+     "the",
+     1.72,
+     1.78
+    ],
+    [
+     "sand!",
+     1.78,
+     2.36
+    ],
+    [
+     "Can",
+     2.74,
+     2.91
+    ],
+    [
+     "you",
+     2.91,
+     3.02
+    ],
+    [
+     "guess",
+     3.02,
+     3.35
+    ],
+    [
+     "whose?",
+     3.35,
+     3.866
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: whose bumpy shell?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Here is the first shell. It is big and round, with bumpy squares on top. Wiggle, wiggle!",
+   "t0": 4.6875,
+   "t1": 11.875,
+   "v0": 4.825916666666667,
+   "dur": 6.590916666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.61
+    ],
+    [
+     "first",
+     0.61,
+     1.05
+    ],
+    [
+     "shell.",
+     1.05,
+     1.47
+    ],
+    [
+     "It",
+     1.9,
+     2.0
+    ],
+    [
+     "is",
+     2.0,
+     2.18
+    ],
+    [
+     "big",
+     2.18,
+     2.54
+    ],
+    [
+     "and",
+     2.54,
+     2.68
+    ],
+    [
+     "round,",
+     2.68,
+     3.21
+    ],
+    [
+     "with",
+     3.21,
+     3.41
+    ],
+    [
+     "bumpy",
+     3.41,
+     3.84
+    ],
+    [
+     "squares",
+     3.84,
+     4.35
+    ],
+    [
+     "on",
+     4.35,
+     4.52
+    ],
+    [
+     "top.",
+     4.52,
+     5.05
+    ],
+    [
+     "Wiggle,",
+     5.48,
+     6.07
+    ],
+    [
+     "wiggle!",
+     6.07,
+     6.59
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "shell 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Is it the tortoise? Or is it the fish?",
+   "t0": 11.875,
+   "t1": 18.125,
+   "v0": 11.956833333333332,
+   "dur": 2.54725,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.22
+    ],
+    [
+     "it",
+     0.22,
+     0.33
+    ],
+    [
+     "the",
+     0.33,
+     0.43
+    ],
+    [
+     "tortoise?",
+     0.43,
+     1.17
+    ],
+    [
+     "Or",
+     1.37,
+     1.59
+    ],
+    [
+     "is",
+     1.59,
+     1.75
+    ],
+    [
+     "it",
+     1.75,
+     1.86
+    ],
+    [
+     "the",
+     1.86,
+     1.94
+    ],
+    [
+     "fish?",
+     1.94,
+     2.547
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "It is the tortoise! Out come four legs, and a head. Hello, tortoise!",
+   "t0": 18.125,
+   "t1": 24.6875,
+   "v0": 18.244083333333332,
+   "dur": 5.088791666666666,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.24
+    ],
+    [
+     "is",
+     0.24,
+     0.47
+    ],
+    [
+     "the",
+     0.47,
+     0.56
+    ],
+    [
+     "tortoise!",
+     0.56,
+     1.31
+    ],
+    [
+     "Out",
+     1.64,
+     1.86
+    ],
+    [
+     "come",
+     1.86,
+     2.06
+    ],
+    [
+     "four",
+     2.06,
+     2.41
+    ],
+    [
+     "legs,",
+     2.41,
+     2.87
+    ],
+    [
+     "and",
+     2.87,
+     2.99
+    ],
+    [
+     "a",
+     2.99,
+     3.02
+    ],
+    [
+     "head.",
+     3.02,
+     3.43
+    ],
+    [
+     "Hello,",
+     3.82,
+     4.3
+    ],
+    [
+     "tortoise!",
+     4.3,
+     5.089
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "it is the tortoise",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Here is the fun fact. A tortoise's shell is part of its body!",
+   "t0": 24.6875,
+   "t1": 29.6875,
+   "v0": 24.872875,
+   "dur": 4.334583333333334,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.98
+    ],
+    [
+     "fact.",
+     0.98,
+     1.57
+    ],
+    [
+     "A",
+     1.95,
+     2.03
+    ],
+    [
+     "tortoise's",
+     2.03,
+     2.66
+    ],
+    [
+     "shell",
+     2.66,
+     3.09
+    ],
+    [
+     "is",
+     3.09,
+     3.27
+    ],
+    [
+     "part",
+     3.27,
+     3.54
+    ],
+    [
+     "of",
+     3.54,
+     3.62
+    ],
+    [
+     "its",
+     3.62,
+     3.78
+    ],
+    [
+     "body!",
+     3.78,
+     4.33
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the shell is its body",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Inside, the shell is joined to its backbone, and to its ribs!",
+   "t0": 29.6875,
+   "t1": 34.375,
+   "v0": 29.747458333333338,
+   "dur": 4.340916666666667,
+   "words": [
+    [
+     "Inside,",
+     0.0,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.89
+    ],
+    [
+     "shell",
+     0.89,
+     1.27
+    ],
+    [
+     "is",
+     1.27,
+     1.46
+    ],
+    [
+     "joined",
+     1.46,
+     1.9
+    ],
+    [
+     "to",
+     1.9,
+     2.03
+    ],
+    [
+     "its",
+     2.03,
+     2.2
+    ],
+    [
+     "backbone,",
+     2.2,
+     2.97
+    ],
+    [
+     "and",
+     3.27,
+     3.43
+    ],
+    [
+     "to",
+     3.43,
+     3.59
+    ],
+    [
+     "its",
+     3.59,
+     3.78
+    ],
+    [
+     "ribs!",
+     3.78,
+     4.34
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: backbone and ribs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Hmm. Can a tortoise climb out of its shell? Yes, or no?",
+   "t0": 34.375,
+   "t1": 41.875,
+   "v0": 34.628375000000005,
+   "dur": 3.773458333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "Can",
+     0.37,
+     0.56
+    ],
+    [
+     "a",
+     0.56,
+     0.62
+    ],
+    [
+     "tortoise",
+     0.62,
+     1.14
+    ],
+    [
+     "climb",
+     1.14,
+     1.52
+    ],
+    [
+     "out",
+     1.52,
+     1.61
+    ],
+    [
+     "of",
+     1.61,
+     1.69
+    ],
+    [
+     "its",
+     1.69,
+     1.86
+    ],
+    [
+     "shell?",
+     1.86,
+     2.28
+    ],
+    [
+     "Yes,",
+     2.72,
+     3.19
+    ],
+    [
+     "or",
+     3.19,
+     3.35
+    ],
+    [
+     "no?",
+     3.35,
+     3.77
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "No! It can never climb out. But it can pull its head and legs inside. Pop!",
+   "t0": 41.875,
+   "t1": 47.8125,
+   "v0": 42.14183333333334,
+   "dur": 5.210458333333333,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.48
+    ],
+    [
+     "It",
+     0.48,
+     0.59
+    ],
+    [
+     "can",
+     0.59,
+     0.79
+    ],
+    [
+     "never",
+     0.79,
+     1.06
+    ],
+    [
+     "climb",
+     1.06,
+     1.46
+    ],
+    [
+     "out.",
+     1.46,
+     1.79
+    ],
+    [
+     "But",
+     1.98,
+     2.1
+    ],
+    [
+     "it",
+     2.1,
+     2.17
+    ],
+    [
+     "can",
+     2.17,
+     2.31
+    ],
+    [
+     "pull",
+     2.31,
+     2.54
+    ],
+    [
+     "its",
+     2.54,
+     2.7
+    ],
+    [
+     "head",
+     2.7,
+     2.99
+    ],
+    [
+     "and",
+     2.99,
+     3.09
+    ],
+    [
+     "legs",
+     3.09,
+     3.54
+    ],
+    [
+     "inside.",
+     3.54,
+     4.26
+    ],
+    [
+     "Pop!",
+     4.73,
+     5.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "pull in: pop",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Pull your head in, like a tortoise. Then pop out! Peekaboo!",
+   "t0": 47.8125,
+   "t1": 55.0,
+   "v0": 47.89229166666667,
+   "dur": 4.108125,
+   "words": [
+    [
+     "Pull",
+     0.0,
+     0.19
+    ],
+    [
+     "your",
+     0.19,
+     0.33
+    ],
+    [
+     "head",
+     0.33,
+     0.55
+    ],
+    [
+     "in,",
+     0.55,
+     0.83
+    ],
+    [
+     "like",
+     0.83,
+     1.01
+    ],
+    [
+     "a",
+     1.01,
+     1.05
+    ],
+    [
+     "tortoise.",
+     1.05,
+     1.83
+    ],
+    [
+     "Then",
+     2.23,
+     2.45
+    ],
+    [
+     "pop",
+     2.45,
+     2.79
+    ],
+    [
+     "out!",
+     2.79,
+     3.34
+    ],
+    [
+     "Peekaboo!",
+     3.34,
+     4.108
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "pull your head in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Hmm. Are the bumpy squares like your fingernails, or your hair?",
+   "t0": 55.0,
+   "t1": 62.8125,
+   "v0": 55.34041666666667,
+   "dur": 4.032375,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Are",
+     0.71,
+     0.75
+    ],
+    [
+     "the",
+     0.75,
+     0.86
+    ],
+    [
+     "bumpy",
+     0.86,
+     1.29
+    ],
+    [
+     "squares",
+     1.29,
+     1.8
+    ],
+    [
+     "like",
+     1.8,
+     1.96
+    ],
+    [
+     "your",
+     1.96,
+     2.05
+    ],
+    [
+     "fingernails,",
+     2.05,
+     2.96
+    ],
+    [
+     "or",
+     3.18,
+     3.35
+    ],
+    [
+     "your",
+     3.35,
+     3.54
+    ],
+    [
+     "hair?",
+     3.54,
+     4.03
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Like your fingernails! Tap, tap your nails!",
+   "t0": 62.8125,
+   "t1": 66.5625,
+   "v0": 63.11279166666667,
+   "dur": 3.0861666666666667,
+   "words": [
+    [
+     "Like",
+     0.01,
+     0.33
+    ],
+    [
+     "your",
+     0.33,
+     0.44
+    ],
+    [
+     "fingernails!",
+     0.44,
+     1.34
+    ],
+    [
+     "Tap,",
+     1.61,
+     1.93
+    ],
+    [
+     "tap",
+     1.93,
+     2.33
+    ],
+    [
+     "your",
+     2.33,
+     2.44
+    ],
+    [
+     "nails!",
+     2.44,
+     3.086
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: like fingernails",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And when a tortoise grows bigger, its shell grows bigger too!",
+   "t0": 66.5625,
+   "t1": 70.9375,
+   "v0": 66.73895833333334,
+   "dur": 3.972583333333333,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.18
+    ],
+    [
+     "when",
+     0.18,
+     0.29
+    ],
+    [
+     "a",
+     0.29,
+     0.35
+    ],
+    [
+     "tortoise",
+     0.35,
+     0.95
+    ],
+    [
+     "grows",
+     0.95,
+     1.37
+    ],
+    [
+     "bigger,",
+     1.37,
+     1.87
+    ],
+    [
+     "its",
+     2.22,
+     2.39
+    ],
+    [
+     "shell",
+     2.39,
+     2.73
+    ],
+    [
+     "grows",
+     2.73,
+     3.15
+    ],
+    [
+     "bigger",
+     3.15,
+     3.47
+    ],
+    [
+     "too!",
+     3.47,
+     3.97
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the shell grows",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "A tortoise eats flowers and grass. Count the flowers. One, two, three! Munch!",
+   "t0": 70.9375,
+   "t1": 77.5,
+   "v0": 71.25154166666668,
+   "dur": 5.983958333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "tortoise",
+     0.09,
+     0.72
+    ],
+    [
+     "eats",
+     0.72,
+     1.05
+    ],
+    [
+     "flowers",
+     1.05,
+     1.68
+    ],
+    [
+     "and",
+     1.68,
+     1.8
+    ],
+    [
+     "grass.",
+     1.8,
+     2.41
+    ],
+    [
+     "Count",
+     2.75,
+     3.02
+    ],
+    [
+     "the",
+     3.02,
+     3.09
+    ],
+    [
+     "flowers.",
+     3.09,
+     3.85
+    ],
+    [
+     "One,",
+     4.2,
+     4.52
+    ],
+    [
+     "two,",
+     4.52,
+     4.79
+    ],
+    [
+     "three!",
+     4.79,
+     5.42
+    ],
+    [
+     "Munch!",
+     5.42,
+     5.98
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the flowers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Say it with me. A tortoise's shell is part of its body!",
+   "t0": 77.5,
+   "t1": 81.875,
+   "v0": 77.77550000000002,
+   "dur": 3.6889166666666666,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "A",
+     1.31,
+     1.38
+    ],
+    [
+     "tortoise's",
+     1.38,
+     1.98
+    ],
+    [
+     "shell",
+     1.98,
+     2.42
+    ],
+    [
+     "is",
+     2.42,
+     2.6
+    ],
+    [
+     "part",
+     2.6,
+     2.87
+    ],
+    [
+     "of",
+     2.87,
+     2.95
+    ],
+    [
+     "its",
+     2.95,
+     3.11
+    ],
+    [
+     "body!",
+     3.11,
+     3.689
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: part of its body",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Quick check! Can a tortoise take off its shell? Yes, or no?",
+   "t0": 81.875,
+   "t1": 89.375,
+   "v0": 82.0044166666667,
+   "dur": 3.9217916666666666,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.62
+    ],
+    [
+     "Can",
+     0.62,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.83
+    ],
+    [
+     "tortoise",
+     0.83,
+     1.35
+    ],
+    [
+     "take",
+     1.35,
+     1.56
+    ],
+    [
+     "off",
+     1.56,
+     1.79
+    ],
+    [
+     "its",
+     1.79,
+     1.98
+    ],
+    [
+     "shell?",
+     1.98,
+     2.38
+    ],
+    [
+     "Yes,",
+     2.81,
+     3.3
+    ],
+    [
+     "or",
+     3.3,
+     3.48
+    ],
+    [
+     "no?",
+     3.48,
+     3.92
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "No! It is part of its body. Great job, friends!",
+   "t0": 89.375,
+   "t1": 93.74737500000005,
+   "v0": 89.66620833333337,
+   "dur": 3.6611666666666665,
+   "words": [
+    [
+     "No!",
+     0.02,
+     0.48
+    ],
+    [
+     "It",
+     0.48,
+     0.63
+    ],
+    [
+     "is",
+     0.63,
+     0.77
+    ],
+    [
+     "part",
+     0.77,
+     1.03
+    ],
+    [
+     "of",
+     1.03,
+     1.11
+    ],
+    [
+     "its",
+     1.11,
+     1.26
+    ],
+    [
+     "body.",
+     1.26,
+     1.8
+    ],
+    [
+     "Great",
+     2.18,
+     2.53
+    ],
+    [
+     "job,",
+     2.53,
+     3.0
+    ],
+    [
+     "friends!",
+     3.0,
+     3.66
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

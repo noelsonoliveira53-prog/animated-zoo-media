@@ -1,0 +1,1804 @@
+{
+ "id": "zc_ep45_short3",
+ "total": 88.71633333333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.7,
+  "shots": 15,
+  "visual_changes": 105,
+  "mean_gap": 0.84,
+  "longest_gap": 2.92,
+  "longest_gap_at": 77.6,
+  "over_6s": [],
+  "places": [
+   "waterhole",
+   "tallgrass",
+   "zoo"
+  ],
+  "picture_boards": [],
+  "questions": 9,
+  "longest_without_question": 18.1,
+  "first_words_at": 0.42,
+  "shot_mean": 5.91,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "170/170",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 19.4,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the water hole hook: stay together?"
+  ],
+  [
+   0.4,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   1.58,
+   "word",
+   "?"
+  ],
+  [
+   2.75,
+   "action",
+   "zb swishes its tail"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the water hole secret 3: a herd"
+  ],
+  [
+   4.61,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   7.12,
+   "action",
+   "zb swishes its tail"
+  ],
+  [
+   8.11,
+   "action",
+   "zc swishes its tail"
+  ],
+  [
+   8.78,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   8.78,
+   "action",
+   "zd swishes its tail"
+  ],
+  [
+   8.78,
+   "word",
+   "A HERD!"
+  ],
+  [
+   9.69,
+   "new shot",
+   "the water hole question 3-: alone or together"
+  ],
+  [
+   10.09,
+   "action",
+   "za flicks an ear"
+  ],
+  [
+   12.01,
+   "sign",
+   "ALONE"
+  ],
+  [
+   12.36,
+   "sign",
+   "TOGETHER"
+  ],
+  [
+   13.78,
+   "thinking dot",
+   "1"
+  ],
+  [
+   14.46,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.13,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.62,
+   "answer",
+   "TOGETHER"
+  ],
+  [
+   16.88,
+   "new shot",
+   "the water hole families: dad, mamas, foals"
+  ],
+  [
+   18.72,
+   "word",
+   "FAMILIES!"
+  ],
+  [
+   20.15,
+   "action",
+   "zb flicks an ear"
+  ],
+  [
+   21.67,
+   "action",
+   "za flicks an ear"
+  ],
+  [
+   23.06,
+   "action",
+   "foal swishes its tail"
+  ],
+  [
+   24.06,
+   "new shot",
+   "the water hole count the herd"
+  ],
+  [
+   26.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.7,
+   "word",
+   "1"
+  ],
+  [
+   27.05,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.05,
+   "word",
+   "2"
+  ],
+  [
+   27.38,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.38,
+   "word",
+   "3"
+  ],
+  [
+   27.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.7,
+   "word",
+   "4"
+  ],
+  [
+   28.12,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.12,
+   "word",
+   "5"
+  ],
+  [
+   29.06,
+   "new place",
+   "the tall grass they groom each other"
+  ],
+  [
+   30.04,
+   "action",
+   "zc bends its neck"
+  ],
+  [
+   31.11,
+   "word",
+   "SO CLEAN!"
+  ],
+  [
+   32.85,
+   "action",
+   "zc munches"
+  ],
+  [
+   32.85,
+   "action",
+   "zd bends its neck"
+  ],
+  [
+   33.88,
+   "action",
+   "zd munches"
+  ],
+  [
+   35.0,
+   "new shot",
+   "the tall grass question 3a: yes or no"
+  ],
+  [
+   35.4,
+   "action",
+   "zc flicks an ear"
+  ],
+  [
+   37.88,
+   "sign",
+   "YES"
+  ],
+  [
+   38.23,
+   "sign",
+   "NO"
+  ],
+  [
+   39.48,
+   "thinking dot",
+   "1"
+  ],
+  [
+   40.15,
+   "thinking dot",
+   "2"
+  ],
+  [
+   40.82,
+   "thinking dot",
+   "3"
+  ],
+  [
+   41.31,
+   "answer",
+   "YES"
+  ],
+  [
+   42.5,
+   "new shot",
+   "the tall grass yes: good friends"
+  ],
+  [
+   43.25,
+   "action",
+   "zc bends its neck"
+  ],
+  [
+   43.25,
+   "action",
+   "zd munches"
+  ],
+  [
+   45.66,
+   "action",
+   "zc swishes its tail"
+  ],
+  [
+   45.66,
+   "action",
+   "zd swishes its tail"
+  ],
+  [
+   45.66,
+   "word",
+   "FRIENDS!"
+  ],
+  [
+   46.56,
+   "new place",
+   "the water hole families stay together; Tumble says hello"
+  ],
+  [
+   47.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   47.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   49.78,
+   "action",
+   "zb swishes its tail"
+  ],
+  [
+   49.78,
+   "action",
+   "zc swishes its tail"
+  ],
+  [
+   51.54,
+   "action",
+   "Tumble lifts his trunk"
+  ],
+  [
+   51.54,
+   "word",
+   "HELLO!"
+  ],
+  [
+   52.39,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   53.12,
+   "new place",
+   "the zoo gate wave like a herd"
+  ],
+  [
+   53.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   56.3,
+   "action",
+   "Milo waves"
+  ],
+  [
+   56.3,
+   "word",
+   "WAVE!"
+  ],
+  [
+   56.88,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   59.05,
+   "action",
+   "milo hops"
+  ],
+  [
+   60.62,
+   "new place",
+   "the water hole they eat grass together"
+  ],
+  [
+   61.81,
+   "action",
+   "za bends its neck"
+  ],
+  [
+   62.1,
+   "action",
+   "zb bends its neck"
+  ],
+  [
+   62.1,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   62.52,
+   "action",
+   "foal swishes its tail"
+  ],
+  [
+   63.51,
+   "action",
+   "za munches"
+  ],
+  [
+   63.51,
+   "action",
+   "zb munches"
+  ],
+  [
+   65.31,
+   "new shot",
+   "the water hole question 3b: grass or pizza"
+  ],
+  [
+   65.71,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   67.89,
+   "sign",
+   "GRASS"
+  ],
+  [
+   68.24,
+   "sign",
+   "PIZZA"
+  ],
+  [
+   69.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   70.54,
+   "thinking dot",
+   "2"
+  ],
+  [
+   71.21,
+   "thinking dot",
+   "3"
+  ],
+  [
+   71.7,
+   "answer",
+   "GRASS"
+  ],
+  [
+   72.81,
+   "new shot",
+   "the water hole say it: a herd"
+  ],
+  [
+   73.76,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   73.76,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.97,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   75.7,
+   "action",
+   "zb swishes its tail"
+  ],
+  [
+   76.4,
+   "action",
+   "zc swishes its tail"
+  ],
+  [
+   77.19,
+   "new shot",
+   "the water hole question 3c"
+  ],
+  [
+   77.59,
+   "action",
+   "zb swishes its tail"
+  ],
+  [
+   80.51,
+   "sign",
+   "HERD"
+  ],
+  [
+   80.86,
+   "sign",
+   "NEST"
+  ],
+  [
+   82.42,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.09,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.77,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.25,
+   "answer",
+   "HERD"
+  ],
+  [
+   85.62,
+   "new shot",
+   "the water hole hooray for the zebras"
+  ],
+  [
+   86.45,
+   "action",
+   "Tumble lifts his trunk"
+  ],
+  [
+   86.45,
+   "action",
+   "tumble hops"
+  ],
+  [
+   86.45,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   87.1,
+   "action",
+   "foal hops"
+  ],
+  [
+   87.1,
+   "action",
+   "za swishes its tail"
+  ],
+  [
+   87.1,
+   "action",
+   "zc swishes its tail"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "waterhole",
+   "say": "Why do zebras stay together? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.0171666666666668,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.28
+    ],
+    [
+     "do",
+     0.28,
+     0.45
+    ],
+    [
+     "zebras",
+     0.45,
+     0.88
+    ],
+    [
+     "stay",
+     0.88,
+     1.16
+    ],
+    [
+     "together?",
+     1.16,
+     1.74
+    ],
+    [
+     "Let's",
+     2.06,
+     2.33
+    ],
+    [
+     "find",
+     2.33,
+     2.62
+    ],
+    [
+     "out!",
+     2.62,
+     3.017
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: stay together?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "Here is the third secret. Zebras live together, in a group called a herd!",
+   "t0": 3.75,
+   "t1": 9.6875,
+   "v0": 3.9771666666666667,
+   "dur": 5.358708333333333,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.38
+    ],
+    [
+     "is",
+     0.38,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.63
+    ],
+    [
+     "third",
+     0.63,
+     1.1
+    ],
+    [
+     "secret.",
+     1.1,
+     1.8
+    ],
+    [
+     "Zebras",
+     2.31,
+     2.89
+    ],
+    [
+     "live",
+     2.89,
+     3.14
+    ],
+    [
+     "together,",
+     3.14,
+     3.74
+    ],
+    [
+     "in",
+     3.97,
+     4.09
+    ],
+    [
+     "a",
+     4.09,
+     4.13
+    ],
+    [
+     "group",
+     4.13,
+     4.5
+    ],
+    [
+     "called",
+     4.5,
+     4.76
+    ],
+    [
+     "a",
+     4.76,
+     4.8
+    ],
+    [
+     "herd!",
+     4.8,
+     5.359
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3: a herd",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "Hmm. Do zebras like to live all alone, or together?",
+   "t0": 9.6875,
+   "t1": 16.875,
+   "v0": 9.875874999999999,
+   "dur": 3.4195,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Do",
+     0.7,
+     0.85
+    ],
+    [
+     "zebras",
+     0.85,
+     1.39
+    ],
+    [
+     "like",
+     1.39,
+     1.55
+    ],
+    [
+     "to",
+     1.55,
+     1.66
+    ],
+    [
+     "live",
+     1.66,
+     1.89
+    ],
+    [
+     "all",
+     1.89,
+     2.13
+    ],
+    [
+     "alone,",
+     2.13,
+     2.68
+    ],
+    [
+     "or",
+     2.68,
+     2.84
+    ],
+    [
+     "together?",
+     2.84,
+     3.42
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3-: alone or together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "Together! A herd is made of families: a daddy zebra, some mama zebras, and their foals.",
+   "t0": 16.875,
+   "t1": 24.0625,
+   "v0": 17.035375000000002,
+   "dur": 6.71,
+   "words": [
+    [
+     "Together!",
+     0.01,
+     0.62
+    ],
+    [
+     "A",
+     0.74,
+     0.79
+    ],
+    [
+     "herd",
+     0.79,
+     1.24
+    ],
+    [
+     "is",
+     1.24,
+     1.41
+    ],
+    [
+     "made",
+     1.41,
+     1.62
+    ],
+    [
+     "of",
+     1.62,
+     1.68
+    ],
+    [
+     "families:",
+     1.68,
+     2.49
+    ],
+    [
+     "a",
+     3.07,
+     3.11
+    ],
+    [
+     "daddy",
+     3.11,
+     3.58
+    ],
+    [
+     "zebra,",
+     3.58,
+     4.17
+    ],
+    [
+     "some",
+     4.4,
+     4.63
+    ],
+    [
+     "mama",
+     4.63,
+     5.05
+    ],
+    [
+     "zebras,",
+     5.05,
+     5.77
+    ],
+    [
+     "and",
+     5.77,
+     5.9
+    ],
+    [
+     "their",
+     5.9,
+     6.02
+    ],
+    [
+     "foals.",
+     6.02,
+     6.71
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "families: dad, mamas, foals",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "Let's count the zebras in this herd. One, two, three, four, five!",
+   "t0": 24.0625,
+   "t1": 29.0625,
+   "v0": 24.285375000000005,
+   "dur": 4.480708333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.31
+    ],
+    [
+     "count",
+     0.31,
+     0.59
+    ],
+    [
+     "the",
+     0.59,
+     0.67
+    ],
+    [
+     "zebras",
+     0.67,
+     1.23
+    ],
+    [
+     "in",
+     1.23,
+     1.35
+    ],
+    [
+     "this",
+     1.35,
+     1.55
+    ],
+    [
+     "herd.",
+     1.55,
+     1.96
+    ],
+    [
+     "One,",
+     2.41,
+     2.76
+    ],
+    [
+     "two,",
+     2.76,
+     3.09
+    ],
+    [
+     "three,",
+     3.09,
+     3.41
+    ],
+    [
+     "four,",
+     3.41,
+     3.83
+    ],
+    [
+     "five!",
+     3.83,
+     4.48
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the herd",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tallgrass",
+   "say": "Zebras help each other stay clean. They gently nibble each other's coats!",
+   "t0": 29.0625,
+   "t1": 35.0,
+   "v0": 29.30608333333334,
+   "dur": 5.196041666666667,
+   "words": [
+    [
+     "Zebras",
+     0.02,
+     0.73
+    ],
+    [
+     "help",
+     0.73,
+     1.05
+    ],
+    [
+     "each",
+     1.05,
+     1.23
+    ],
+    [
+     "other",
+     1.23,
+     1.43
+    ],
+    [
+     "stay",
+     1.43,
+     1.8
+    ],
+    [
+     "clean.",
+     1.8,
+     2.41
+    ],
+    [
+     "They",
+     2.9,
+     3.03
+    ],
+    [
+     "gently",
+     3.03,
+     3.54
+    ],
+    [
+     "nibble",
+     3.54,
+     4.01
+    ],
+    [
+     "each",
+     4.01,
+     4.25
+    ],
+    [
+     "other's",
+     4.25,
+     4.57
+    ],
+    [
+     "coats!",
+     4.57,
+     5.196
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "they groom each other",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tallgrass",
+   "say": "Hmm. Do zebras help each other keep clean? Yes, or no?",
+   "t0": 35.0,
+   "t1": 42.5,
+   "v0": 35.042125000000006,
+   "dur": 3.948375,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Do",
+     0.45,
+     0.6
+    ],
+    [
+     "zebras",
+     0.6,
+     1.05
+    ],
+    [
+     "help",
+     1.05,
+     1.25
+    ],
+    [
+     "each",
+     1.25,
+     1.41
+    ],
+    [
+     "other",
+     1.41,
+     1.59
+    ],
+    [
+     "keep",
+     1.59,
+     1.87
+    ],
+    [
+     "clean?",
+     1.87,
+     2.42
+    ],
+    [
+     "Yes,",
+     2.84,
+     3.34
+    ],
+    [
+     "or",
+     3.34,
+     3.53
+    ],
+    [
+     "no?",
+     3.53,
+     3.948
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a: yes or no",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tallgrass",
+   "say": "Yes! Nibble, nibble. It helps them stay good friends.",
+   "t0": 42.5,
+   "t1": 46.5625,
+   "v0": 42.730500000000006,
+   "dur": 3.594708333333333,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.52
+    ],
+    [
+     "Nibble,",
+     0.52,
+     0.99
+    ],
+    [
+     "nibble.",
+     0.99,
+     1.51
+    ],
+    [
+     "It",
+     1.86,
+     1.95
+    ],
+    [
+     "helps",
+     1.95,
+     2.32
+    ],
+    [
+     "them",
+     2.32,
+     2.46
+    ],
+    [
+     "stay",
+     2.46,
+     2.75
+    ],
+    [
+     "good",
+     2.75,
+     2.93
+    ],
+    [
+     "friends.",
+     2.93,
+     3.59
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "yes: good friends",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "Each family stays together, inside the big herd. Tumble says hello, with his trunk!",
+   "t0": 46.5625,
+   "t1": 53.125,
+   "v0": 46.865208333333335,
+   "dur": 6.048291666666667,
+   "words": [
+    [
+     "Each",
+     0.02,
+     0.34
+    ],
+    [
+     "family",
+     0.34,
+     0.8
+    ],
+    [
+     "stays",
+     0.8,
+     1.24
+    ],
+    [
+     "together,",
+     1.24,
+     1.83
+    ],
+    [
+     "inside",
+     2.04,
+     2.62
+    ],
+    [
+     "the",
+     2.62,
+     2.68
+    ],
+    [
+     "big",
+     2.68,
+     2.91
+    ],
+    [
+     "herd.",
+     2.91,
+     3.37
+    ],
+    [
+     "Tumble",
+     3.93,
+     4.32
+    ],
+    [
+     "says",
+     4.32,
+     4.67
+    ],
+    [
+     "hello,",
+     4.67,
+     5.19
+    ],
+    [
+     "with",
+     5.19,
+     5.36
+    ],
+    [
+     "his",
+     5.36,
+     5.52
+    ],
+    [
+     "trunk!",
+     5.52,
+     6.048
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "families stay together; Tumble says hello",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Let's be a happy herd! Stand up tall, and wave to your friends!",
+   "t0": 53.125,
+   "t1": 60.625,
+   "v0": 53.4535,
+   "dur": 4.079041666666667,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.31
+    ],
+    [
+     "be",
+     0.31,
+     0.42
+    ],
+    [
+     "a",
+     0.42,
+     0.45
+    ],
+    [
+     "happy",
+     0.45,
+     0.84
+    ],
+    [
+     "herd!",
+     0.84,
+     1.31
+    ],
+    [
+     "Stand",
+     1.65,
+     2.05
+    ],
+    [
+     "up",
+     2.05,
+     2.19
+    ],
+    [
+     "tall,",
+     2.19,
+     2.7
+    ],
+    [
+     "and",
+     2.7,
+     2.85
+    ],
+    [
+     "wave",
+     2.85,
+     3.23
+    ],
+    [
+     "to",
+     3.23,
+     3.34
+    ],
+    [
+     "your",
+     3.34,
+     3.43
+    ],
+    [
+     "friends!",
+     3.43,
+     4.079
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "wave like a herd",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "And look! The herd eats grass together. Munch, munch, munch!",
+   "t0": 60.625,
+   "t1": 65.3125,
+   "v0": 60.87254166666666,
+   "dur": 4.1355,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.2
+    ],
+    [
+     "look!",
+     0.2,
+     0.55
+    ],
+    [
+     "The",
+     0.55,
+     0.68
+    ],
+    [
+     "herd",
+     0.68,
+     0.94
+    ],
+    [
+     "eats",
+     0.94,
+     1.23
+    ],
+    [
+     "grass",
+     1.23,
+     1.65
+    ],
+    [
+     "together.",
+     1.65,
+     2.19
+    ],
+    [
+     "Munch,",
+     2.64,
+     3.1
+    ],
+    [
+     "munch,",
+     3.1,
+     3.6
+    ],
+    [
+     "munch!",
+     3.6,
+     4.13
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "they eat grass together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "Hmm. What do zebras eat together? Grass, or pizza?",
+   "t0": 65.3125,
+   "t1": 72.8125,
+   "v0": 65.54804166666666,
+   "dur": 3.8292916666666668,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "What",
+     0.37,
+     0.58
+    ],
+    [
+     "do",
+     0.58,
+     0.71
+    ],
+    [
+     "zebras",
+     0.71,
+     1.18
+    ],
+    [
+     "eat",
+     1.18,
+     1.37
+    ],
+    [
+     "together?",
+     1.37,
+     1.92
+    ],
+    [
+     "Grass,",
+     2.34,
+     2.96
+    ],
+    [
+     "or",
+     2.96,
+     3.15
+    ],
+    [
+     "pizza?",
+     3.15,
+     3.829
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b: grass or pizza",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "Grass! Say it with me. Zebras live together, in a herd!",
+   "t0": 72.8125,
+   "t1": 77.1875,
+   "v0": 73.11733333333333,
+   "dur": 3.8470833333333334,
+   "words": [
+    [
+     "Grass!",
+     0.03,
+     0.64
+    ],
+    [
+     "Say",
+     0.64,
+     0.85
+    ],
+    [
+     "it",
+     0.85,
+     0.93
+    ],
+    [
+     "with",
+     0.93,
+     1.1
+    ],
+    [
+     "me.",
+     1.1,
+     1.42
+    ],
+    [
+     "Zebras",
+     1.85,
+     2.34
+    ],
+    [
+     "live",
+     2.34,
+     2.58
+    ],
+    [
+     "together,",
+     2.58,
+     3.12
+    ],
+    [
+     "in",
+     3.12,
+     3.24
+    ],
+    [
+     "a",
+     3.24,
+     3.28
+    ],
+    [
+     "herd!",
+     3.28,
+     3.847
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: a herd",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "Quick check! What do we call a group of zebras? A herd, or a nest?",
+   "t0": 77.1875,
+   "t1": 85.625,
+   "v0": 77.50441666666667,
+   "dur": 4.427416666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.26
+    ],
+    [
+     "check!",
+     0.26,
+     0.72
+    ],
+    [
+     "What",
+     0.72,
+     0.97
+    ],
+    [
+     "do",
+     0.97,
+     1.07
+    ],
+    [
+     "we",
+     1.07,
+     1.17
+    ],
+    [
+     "call",
+     1.17,
+     1.4
+    ],
+    [
+     "a",
+     1.4,
+     1.45
+    ],
+    [
+     "group",
+     1.45,
+     1.73
+    ],
+    [
+     "of",
+     1.73,
+     1.82
+    ],
+    [
+     "zebras?",
+     1.82,
+     2.57
+    ],
+    [
+     "A",
+     2.96,
+     3.01
+    ],
+    [
+     "herd,",
+     3.01,
+     3.65
+    ],
+    [
+     "or",
+     3.65,
+     3.84
+    ],
+    [
+     "a",
+     3.84,
+     3.87
+    ],
+    [
+     "nest?",
+     3.87,
+     4.427
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "waterhole",
+   "say": "A herd! Hooray for the zebras!",
+   "t0": 85.625,
+   "t1": 88.31633333333336,
+   "v0": 85.67183333333335,
+   "dur": 2.2245,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "herd!",
+     0.06,
+     0.64
+    ],
+    [
+     "Hooray",
+     0.78,
+     1.14
+    ],
+    [
+     "for",
+     1.14,
+     1.32
+    ],
+    [
+     "the",
+     1.32,
+     1.43
+    ],
+    [
+     "zebras!",
+     1.43,
+     2.22
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hooray for the zebras",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1784 @@
+{
+ "id": "gc_ep17_short2",
+ "total": 87.7096666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.7,
+  "shots": 15,
+  "visual_changes": 73,
+  "mean_gap": 1.2,
+  "longest_gap": 3.4,
+  "longest_gap_at": 81.2,
+  "over_6s": [],
+  "places": [
+   "glab",
+   "gmeadow",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 6,
+  "longest_without_question": 19.1,
+  "first_words_at": 0.42,
+  "shot_mean": 5.85,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "198/198",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 34.7,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: bigger"
+  ],
+  [
+   0.4,
+   "action",
+   "the balloons fill up"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the picture board (blueprint) two lungs"
+  ],
+  [
+   4.47,
+   "action",
+   "a ring around the two lungs"
+  ],
+  [
+   7.12,
+   "action",
+   "a part lights up"
+  ],
+  [
+   7.12,
+   "word",
+   "SPONGY!"
+  ],
+  [
+   8.12,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   8.62,
+   "action",
+   "a part lights up"
+  ],
+  [
+   10.24,
+   "sign",
+   "ONE"
+  ],
+  [
+   10.59,
+   "sign",
+   "TWO"
+  ],
+  [
+   11.88,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.56,
+   "thinking dot",
+   "2"
+  ],
+  [
+   13.23,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.72,
+   "answer",
+   "TWO"
+  ],
+  [
+   15.0,
+   "new shot",
+   "the picture board (blueprint) two answer"
+  ],
+  [
+   15.15,
+   "action",
+   "a part lights up"
+  ],
+  [
+   15.15,
+   "word",
+   "TWO!"
+  ],
+  [
+   17.43,
+   "action",
+   "a part lights up"
+  ],
+  [
+   17.43,
+   "word",
+   "HEART!"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the picture board (blueprint) fill up"
+  ],
+  [
+   20.22,
+   "action",
+   "the lungs fill with air"
+  ],
+  [
+   20.22,
+   "word",
+   "FILL UP!"
+  ],
+  [
+   23.12,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   25.88,
+   "sign",
+   "FILL UP"
+  ],
+  [
+   26.23,
+   "sign",
+   "SHRINK"
+  ],
+  [
+   27.72,
+   "thinking dot",
+   "1"
+  ],
+  [
+   28.4,
+   "thinking dot",
+   "2"
+  ],
+  [
+   29.07,
+   "thinking dot",
+   "3"
+  ],
+  [
+   29.56,
+   "answer",
+   "FILL UP"
+  ],
+  [
+   30.62,
+   "new shot",
+   "the picture board (blueprint) balloons answer"
+  ],
+  [
+   31.13,
+   "action",
+   "the balloons fill up"
+  ],
+  [
+   33.71,
+   "word",
+   "BIGGER!"
+  ],
+  [
+   35.0,
+   "new shot",
+   "the picture board (blueprint) diaphragm"
+  ],
+  [
+   37.03,
+   "action",
+   "the muscle under the lungs lights up"
+  ],
+  [
+   37.93,
+   "word",
+   "DIAPHRAGM!"
+  ],
+  [
+   41.15,
+   "action",
+   "the muscle moves down and the lungs fill"
+  ],
+  [
+   41.88,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   44.56,
+   "sign",
+   "DOWN"
+  ],
+  [
+   44.91,
+   "sign",
+   "UP"
+  ],
+  [
+   46.15,
+   "thinking dot",
+   "1"
+  ],
+  [
+   46.83,
+   "thinking dot",
+   "2"
+  ],
+  [
+   47.5,
+   "thinking dot",
+   "3"
+  ],
+  [
+   47.99,
+   "answer",
+   "DOWN"
+  ],
+  [
+   49.06,
+   "new shot",
+   "the picture board (blueprint) ribs"
+  ],
+  [
+   49.42,
+   "action",
+   "the muscle moves down"
+  ],
+  [
+   50.29,
+   "action",
+   "the ribs show"
+  ],
+  [
+   53.12,
+   "word",
+   "BIGGER!"
+  ],
+  [
+   53.89,
+   "action",
+   "air arrows go in"
+  ],
+  [
+   55.31,
+   "new place",
+   "Gizmo's lab chest copy"
+  ],
+  [
+   55.89,
+   "action",
+   "Gizmo puts his hands on his chest"
+  ],
+  [
+   57.73,
+   "word",
+   "BREATHE IN!"
+  ],
+  [
+   60.31,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   63.44,
+   "new place",
+   "the picture board (blueprint) breathe out"
+  ],
+  [
+   64.08,
+   "action",
+   "the muscle moves back up and the lungs let the air out"
+  ],
+  [
+   64.08,
+   "word",
+   "OUT!"
+  ],
+  [
+   67.03,
+   "action",
+   "air arrows come out"
+  ],
+  [
+   68.44,
+   "new place",
+   "the flower meadow meadow"
+  ],
+  [
+   68.76,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   68.76,
+   "word",
+   "IN!"
+  ],
+  [
+   69.07,
+   "action",
+   "Gizmo points down"
+  ],
+  [
+   69.07,
+   "word",
+   "OUT!"
+  ],
+  [
+   71.25,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   74.38,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   76.2,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.84,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.84,
+   "word",
+   "FILL!"
+  ],
+  [
+   77.62,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   79.45,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.31,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   81.16,
+   "action",
+   "the lungs fill with air"
+  ],
+  [
+   84.56,
+   "action",
+   "a part lights up"
+  ],
+  [
+   84.56,
+   "word",
+   "WHY?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Why do your lungs get bigger? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.8954583333333335,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.24
+    ],
+    [
+     "do",
+     0.24,
+     0.32
+    ],
+    [
+     "your",
+     0.32,
+     0.46
+    ],
+    [
+     "lungs",
+     0.46,
+     0.95
+    ],
+    [
+     "get",
+     0.95,
+     1.14
+    ],
+    [
+     "bigger?",
+     1.14,
+     1.62
+    ],
+    [
+     "Let's",
+     1.89,
+     2.15
+    ],
+    [
+     "find",
+     2.15,
+     2.5
+    ],
+    [
+     "out!",
+     2.5,
+     2.89
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: bigger",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "You have two lungs, in your chest. They are soft and spongy.",
+   "t0": 3.75,
+   "t1": 8.125,
+   "v0": 3.8554583333333334,
+   "dur": 4.059041666666666,
+   "words": [
+    [
+     "You",
+     0.01,
+     0.16
+    ],
+    [
+     "have",
+     0.16,
+     0.35
+    ],
+    [
+     "two",
+     0.35,
+     0.61
+    ],
+    [
+     "lungs,",
+     0.61,
+     1.06
+    ],
+    [
+     "in",
+     1.06,
+     1.14
+    ],
+    [
+     "your",
+     1.14,
+     1.25
+    ],
+    [
+     "chest.",
+     1.25,
+     1.85
+    ],
+    [
+     "They",
+     2.21,
+     2.4
+    ],
+    [
+     "are",
+     2.4,
+     2.5
+    ],
+    [
+     "soft",
+     2.5,
+     3.11
+    ],
+    [
+     "and",
+     3.11,
+     3.26
+    ],
+    [
+     "spongy.",
+     3.26,
+     4.059
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "two lungs",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How many lungs do you have? One, or two?",
+   "t0": 8.125,
+   "t1": 15.0,
+   "v0": 8.4545,
+   "dur": 2.943,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.12
+    ],
+    [
+     "many",
+     0.12,
+     0.33
+    ],
+    [
+     "lungs",
+     0.33,
+     0.72
+    ],
+    [
+     "do",
+     0.72,
+     0.81
+    ],
+    [
+     "you",
+     0.81,
+     0.94
+    ],
+    [
+     "have?",
+     0.94,
+     1.45
+    ],
+    [
+     "One,",
+     1.79,
+     2.14
+    ],
+    [
+     "or",
+     2.14,
+     2.37
+    ],
+    [
+     "two?",
+     2.37,
+     2.94
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Two lungs! One on each side of your heart.",
+   "t0": 15.0,
+   "t1": 18.4375,
+   "v0": 15.137499999999998,
+   "dur": 2.8284583333333333,
+   "words": [
+    [
+     "Two",
+     0.01,
+     0.22
+    ],
+    [
+     "lungs!",
+     0.22,
+     0.87
+    ],
+    [
+     "One",
+     1.18,
+     1.39
+    ],
+    [
+     "on",
+     1.39,
+     1.52
+    ],
+    [
+     "each",
+     1.52,
+     1.8
+    ],
+    [
+     "side",
+     1.8,
+     2.11
+    ],
+    [
+     "of",
+     2.11,
+     2.17
+    ],
+    [
+     "your",
+     2.17,
+     2.29
+    ],
+    [
+     "heart.",
+     2.29,
+     2.828
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "two answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When you breathe in, your lungs fill up with air, a bit like balloons!",
+   "t0": 18.4375,
+   "t1": 23.125,
+   "v0": 18.505958333333332,
+   "dur": 4.399166666666667,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.13
+    ],
+    [
+     "you",
+     0.13,
+     0.26
+    ],
+    [
+     "breathe",
+     0.26,
+     0.61
+    ],
+    [
+     "in,",
+     0.61,
+     1.07
+    ],
+    [
+     "your",
+     1.07,
+     1.22
+    ],
+    [
+     "lungs",
+     1.22,
+     1.71
+    ],
+    [
+     "fill",
+     1.71,
+     1.98
+    ],
+    [
+     "up",
+     1.98,
+     2.11
+    ],
+    [
+     "with",
+     2.11,
+     2.34
+    ],
+    [
+     "air,",
+     2.34,
+     2.78
+    ],
+    [
+     "a",
+     3.01,
+     3.08
+    ],
+    [
+     "bit",
+     3.08,
+     3.29
+    ],
+    [
+     "like",
+     3.29,
+     3.53
+    ],
+    [
+     "balloons!",
+     3.53,
+     4.399
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fill up",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When you breathe in, what do your lungs do? Fill up, or shrink?",
+   "t0": 23.125,
+   "t1": 30.625,
+   "v0": 23.445125,
+   "dur": 3.7916666666666665,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.14
+    ],
+    [
+     "you",
+     0.14,
+     0.27
+    ],
+    [
+     "breathe",
+     0.27,
+     0.62
+    ],
+    [
+     "in,",
+     0.62,
+     0.9
+    ],
+    [
+     "what",
+     0.9,
+     1.11
+    ],
+    [
+     "do",
+     1.11,
+     1.18
+    ],
+    [
+     "your",
+     1.18,
+     1.31
+    ],
+    [
+     "lungs",
+     1.31,
+     1.75
+    ],
+    [
+     "do?",
+     1.75,
+     2.1
+    ],
+    [
+     "Fill",
+     2.43,
+     2.8
+    ],
+    [
+     "up,",
+     2.8,
+     3.0
+    ],
+    [
+     "or",
+     3.0,
+     3.16
+    ],
+    [
+     "shrink?",
+     3.16,
+     3.79
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "They fill up! Like two balloons, getting bigger and bigger.",
+   "t0": 30.625,
+   "t1": 35.0,
+   "v0": 30.97679166666667,
+   "dur": 3.771625,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.15
+    ],
+    [
+     "fill",
+     0.15,
+     0.53
+    ],
+    [
+     "up!",
+     0.53,
+     0.82
+    ],
+    [
+     "Like",
+     1.19,
+     1.42
+    ],
+    [
+     "two",
+     1.42,
+     1.7
+    ],
+    [
+     "balloons,",
+     1.7,
+     2.36
+    ],
+    [
+     "getting",
+     2.36,
+     2.73
+    ],
+    [
+     "bigger",
+     2.73,
+     3.14
+    ],
+    [
+     "and",
+     3.14,
+     3.31
+    ],
+    [
+     "bigger.",
+     3.31,
+     3.77
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "balloons answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Under your lungs is a strong muscle, called the diaphragm. When you breathe in, it moves down.",
+   "t0": 35.0,
+   "t1": 41.875,
+   "v0": 35.28841666666667,
+   "dur": 6.364958333333333,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.23
+    ],
+    [
+     "your",
+     0.23,
+     0.42
+    ],
+    [
+     "lungs",
+     0.42,
+     0.99
+    ],
+    [
+     "is",
+     0.99,
+     1.11
+    ],
+    [
+     "a",
+     1.11,
+     1.16
+    ],
+    [
+     "strong",
+     1.16,
+     1.74
+    ],
+    [
+     "muscle,",
+     1.74,
+     2.2
+    ],
+    [
+     "called",
+     2.2,
+     2.56
+    ],
+    [
+     "the",
+     2.56,
+     2.64
+    ],
+    [
+     "diaphragm.",
+     2.64,
+     3.56
+    ],
+    [
+     "When",
+     4.19,
+     4.31
+    ],
+    [
+     "you",
+     4.31,
+     4.44
+    ],
+    [
+     "breathe",
+     4.44,
+     4.82
+    ],
+    [
+     "in,",
+     4.82,
+     5.22
+    ],
+    [
+     "it",
+     5.31,
+     5.42
+    ],
+    [
+     "moves",
+     5.42,
+     5.86
+    ],
+    [
+     "down.",
+     5.86,
+     6.36
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "diaphragm",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When you breathe in, does that muscle move down, or up?",
+   "t0": 41.875,
+   "t1": 49.0625,
+   "v0": 42.193375,
+   "dur": 3.4747083333333335,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.13
+    ],
+    [
+     "you",
+     0.13,
+     0.26
+    ],
+    [
+     "breathe",
+     0.26,
+     0.62
+    ],
+    [
+     "in,",
+     0.62,
+     0.97
+    ],
+    [
+     "does",
+     1.28,
+     1.49
+    ],
+    [
+     "that",
+     1.49,
+     1.67
+    ],
+    [
+     "muscle",
+     1.67,
+     2.07
+    ],
+    [
+     "move",
+     2.07,
+     2.37
+    ],
+    [
+     "down,",
+     2.37,
+     2.89
+    ],
+    [
+     "or",
+     2.89,
+     3.11
+    ],
+    [
+     "up?",
+     3.11,
+     3.47
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Down! And your ribs move up and out. Your chest gets bigger, and air rushes in.",
+   "t0": 49.0625,
+   "t1": 55.3125,
+   "v0": 49.40808333333334,
+   "dur": 5.615708333333333,
+   "words": [
+    [
+     "Down!",
+     0.01,
+     0.6
+    ],
+    [
+     "And",
+     0.6,
+     0.74
+    ],
+    [
+     "your",
+     0.74,
+     0.88
+    ],
+    [
+     "ribs",
+     0.88,
+     1.3
+    ],
+    [
+     "move",
+     1.3,
+     1.55
+    ],
+    [
+     "up",
+     1.55,
+     1.75
+    ],
+    [
+     "and",
+     1.75,
+     1.86
+    ],
+    [
+     "out.",
+     1.86,
+     2.3
+    ],
+    [
+     "Your",
+     2.78,
+     2.95
+    ],
+    [
+     "chest",
+     2.95,
+     3.46
+    ],
+    [
+     "gets",
+     3.46,
+     3.71
+    ],
+    [
+     "bigger,",
+     3.71,
+     4.27
+    ],
+    [
+     "and",
+     4.27,
+     4.48
+    ],
+    [
+     "air",
+     4.48,
+     4.76
+    ],
+    [
+     "rushes",
+     4.76,
+     5.32
+    ],
+    [
+     "in.",
+     5.32,
+     5.616
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "ribs",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Put your hands on your chest. Breathe in slowly, and let your chest get big!",
+   "t0": 55.3125,
+   "t1": 63.4375,
+   "v0": 55.56379166666667,
+   "dur": 5.200833333333334,
+   "words": [
+    [
+     "Put",
+     0.0,
+     0.17
+    ],
+    [
+     "your",
+     0.17,
+     0.33
+    ],
+    [
+     "hands",
+     0.33,
+     0.81
+    ],
+    [
+     "on",
+     0.81,
+     0.93
+    ],
+    [
+     "your",
+     0.93,
+     1.05
+    ],
+    [
+     "chest.",
+     1.05,
+     1.71
+    ],
+    [
+     "Breathe",
+     2.17,
+     2.61
+    ],
+    [
+     "in",
+     2.61,
+     2.79
+    ],
+    [
+     "slowly,",
+     2.79,
+     3.62
+    ],
+    [
+     "and",
+     3.62,
+     3.77
+    ],
+    [
+     "let",
+     3.77,
+     3.95
+    ],
+    [
+     "your",
+     3.95,
+     4.1
+    ],
+    [
+     "chest",
+     4.1,
+     4.56
+    ],
+    [
+     "get",
+     4.56,
+     4.75
+    ],
+    [
+     "big!",
+     4.75,
+     5.2
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "chest copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When you breathe out, the diaphragm moves back up. And the air goes out!",
+   "t0": 63.4375,
+   "t1": 68.4375,
+   "v0": 63.504625000000004,
+   "dur": 4.712,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.13
+    ],
+    [
+     "you",
+     0.13,
+     0.25
+    ],
+    [
+     "breathe",
+     0.25,
+     0.58
+    ],
+    [
+     "out,",
+     0.58,
+     0.89
+    ],
+    [
+     "the",
+     0.89,
+     1.0
+    ],
+    [
+     "diaphragm",
+     1.0,
+     1.81
+    ],
+    [
+     "moves",
+     1.81,
+     2.13
+    ],
+    [
+     "back",
+     2.13,
+     2.47
+    ],
+    [
+     "up.",
+     2.47,
+     2.82
+    ],
+    [
+     "And",
+     3.21,
+     3.36
+    ],
+    [
+     "the",
+     3.36,
+     3.53
+    ],
+    [
+     "air",
+     3.53,
+     3.84
+    ],
+    [
+     "goes",
+     3.84,
+     4.24
+    ],
+    [
+     "out!",
+     4.24,
+     4.71
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "breathe out",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "In and out, in and out. You breathe thousands of times, every single day!",
+   "t0": 68.4375,
+   "t1": 74.375,
+   "v0": 68.75662500000001,
+   "dur": 5.187583333333333,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.2
+    ],
+    [
+     "and",
+     0.2,
+     0.31
+    ],
+    [
+     "out,",
+     0.31,
+     0.72
+    ],
+    [
+     "in",
+     0.72,
+     1.0
+    ],
+    [
+     "and",
+     1.0,
+     1.19
+    ],
+    [
+     "out.",
+     1.19,
+     1.61
+    ],
+    [
+     "You",
+     2.07,
+     2.22
+    ],
+    [
+     "breathe",
+     2.22,
+     2.49
+    ],
+    [
+     "thousands",
+     2.49,
+     3.18
+    ],
+    [
+     "of",
+     3.18,
+     3.28
+    ],
+    [
+     "times,",
+     3.28,
+     3.95
+    ],
+    [
+     "every",
+     3.95,
+     4.24
+    ],
+    [
+     "single",
+     4.24,
+     4.73
+    ],
+    [
+     "day!",
+     4.73,
+     5.188
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "meadow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Breathe in, lungs fill! One more time. Breathe in, lungs fill!",
+   "t0": 74.375,
+   "t1": 80.3125,
+   "v0": 74.48420833333336,
+   "dur": 5.4235,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.38
+    ],
+    [
+     "with",
+     0.38,
+     0.6
+    ],
+    [
+     "me.",
+     0.6,
+     0.89
+    ],
+    [
+     "Breathe",
+     1.38,
+     1.72
+    ],
+    [
+     "in,",
+     1.72,
+     1.94
+    ],
+    [
+     "lungs",
+     1.94,
+     2.36
+    ],
+    [
+     "fill!",
+     2.36,
+     2.68
+    ],
+    [
+     "One",
+     2.68,
+     2.88
+    ],
+    [
+     "more",
+     2.88,
+     3.14
+    ],
+    [
+     "time.",
+     3.14,
+     3.7
+    ],
+    [
+     "Breathe",
+     3.7,
+     4.19
+    ],
+    [
+     "in,",
+     4.19,
+     4.48
+    ],
+    [
+     "lungs",
+     4.48,
+     4.97
+    ],
+    [
+     "fill!",
+     4.97,
+     5.42
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Your lungs fill with air when you breathe in. But why does your body need that air? Let's find out!",
+   "t0": 80.3125,
+   "t1": 87.3096666666667,
+   "v0": 80.44770833333337,
+   "dur": 6.441958333333333,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.15
+    ],
+    [
+     "lungs",
+     0.15,
+     0.71
+    ],
+    [
+     "fill",
+     0.71,
+     1.02
+    ],
+    [
+     "with",
+     1.02,
+     1.27
+    ],
+    [
+     "air",
+     1.27,
+     1.6
+    ],
+    [
+     "when",
+     1.6,
+     1.77
+    ],
+    [
+     "you",
+     1.77,
+     1.89
+    ],
+    [
+     "breathe",
+     1.89,
+     2.22
+    ],
+    [
+     "in.",
+     2.22,
+     2.59
+    ],
+    [
+     "But",
+     3.03,
+     3.14
+    ],
+    [
+     "why",
+     3.14,
+     3.39
+    ],
+    [
+     "does",
+     3.39,
+     3.59
+    ],
+    [
+     "your",
+     3.59,
+     3.7
+    ],
+    [
+     "body",
+     3.7,
+     4.11
+    ],
+    [
+     "need",
+     4.11,
+     4.41
+    ],
+    [
+     "that",
+     4.41,
+     4.7
+    ],
+    [
+     "air?",
+     4.7,
+     5.11
+    ],
+    [
+     "Let's",
+     5.47,
+     5.72
+    ],
+    [
+     "find",
+     5.72,
+     6.07
+    ],
+    [
+     "out!",
+     6.07,
+     6.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

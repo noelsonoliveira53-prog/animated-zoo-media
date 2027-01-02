@@ -1,0 +1,1599 @@
+{
+ "id": "gc_ep15_short1",
+ "total": 87.75020833333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.8,
+  "shots": 14,
+  "visual_changes": 72,
+  "mean_gap": 1.22,
+  "longest_gap": 4.05,
+  "longest_gap_at": 80.8,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "gmeadow",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 18.4,
+  "first_words_at": 0.42,
+  "shot_mean": 6.27,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "165/165",
+  "sync": {
+   "pauses_checked": 13,
+   "onset_err_mean_ms": 16.2,
+   "onset_err_max_ms": 30.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: green"
+  ],
+  [
+   0.3,
+   "action",
+   "sunbeams reach the leaf"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the picture board (blueprint) green leaf"
+  ],
+  [
+   5.4,
+   "word",
+   "GREEN!"
+  ],
+  [
+   7.69,
+   "action",
+   "a part lights up"
+  ],
+  [
+   10.31,
+   "new place",
+   "the sunny park after the rain question 1"
+  ],
+  [
+   12.91,
+   "sign",
+   "GREEN"
+  ],
+  [
+   13.26,
+   "sign",
+   "BLUE"
+  ],
+  [
+   14.76,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.43,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.11,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.59,
+   "answer",
+   "GREEN"
+  ],
+  [
+   17.81,
+   "new shot",
+   "the sunny park after the rain green answer"
+  ],
+  [
+   18.02,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   18.02,
+   "word",
+   "GREEN!"
+  ],
+  [
+   20.74,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   21.88,
+   "new place",
+   "the picture board (blueprint) question 1b"
+  ],
+  [
+   22.38,
+   "action",
+   "a part lights up"
+  ],
+  [
+   24.45,
+   "sign",
+   "LEAF"
+  ],
+  [
+   24.8,
+   "sign",
+   "ROCK"
+  ],
+  [
+   26.81,
+   "thinking dot",
+   "1"
+  ],
+  [
+   27.48,
+   "thinking dot",
+   "2"
+  ],
+  [
+   28.15,
+   "thinking dot",
+   "3"
+  ],
+  [
+   28.64,
+   "answer",
+   "LEAF"
+  ],
+  [
+   30.0,
+   "new place",
+   "the sunny park after the rain leaf answer"
+  ],
+  [
+   30.73,
+   "word",
+   "IN THE LEAF!"
+  ],
+  [
+   31.8,
+   "action",
+   "a part lights up"
+  ],
+  [
+   33.58,
+   "action",
+   "a part lights up"
+  ],
+  [
+   35.31,
+   "new place",
+   "the picture board (blueprint) food"
+  ],
+  [
+   36.34,
+   "action",
+   "sunbeams reach the leaf"
+  ],
+  [
+   37.23,
+   "action",
+   "sparkles of sugar in the leaf"
+  ],
+  [
+   38.93,
+   "action",
+   "a part lights up"
+  ],
+  [
+   39.27,
+   "word",
+   "SUGAR!"
+  ],
+  [
+   40.31,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   40.81,
+   "action",
+   "sunbeams reach the leaf"
+  ],
+  [
+   42.68,
+   "sign",
+   "SUNLIGHT"
+  ],
+  [
+   43.03,
+   "sign",
+   "MOONLIGHT"
+  ],
+  [
+   44.87,
+   "thinking dot",
+   "1"
+  ],
+  [
+   45.54,
+   "thinking dot",
+   "2"
+  ],
+  [
+   46.22,
+   "thinking dot",
+   "3"
+  ],
+  [
+   46.7,
+   "answer",
+   "SUNLIGHT"
+  ],
+  [
+   47.81,
+   "new place",
+   "the flower meadow sunlight answer"
+  ],
+  [
+   48.13,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   48.13,
+   "word",
+   "SUNLIGHT!"
+  ],
+  [
+   50.3,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   52.5,
+   "new place",
+   "Gizmo's lab leaf copy"
+  ],
+  [
+   52.63,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   56.3,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   56.3,
+   "word",
+   "CATCH!"
+  ],
+  [
+   56.75,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   60.0,
+   "new place",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   60.5,
+   "action",
+   "a part lights up"
+  ],
+  [
+   61.54,
+   "sign",
+   "LOTS"
+  ],
+  [
+   61.89,
+   "sign",
+   "NONE"
+  ],
+  [
+   64.89,
+   "thinking dot",
+   "1"
+  ],
+  [
+   65.57,
+   "thinking dot",
+   "2"
+  ],
+  [
+   66.24,
+   "thinking dot",
+   "3"
+  ],
+  [
+   66.73,
+   "answer",
+   "LOTS"
+  ],
+  [
+   67.81,
+   "new place",
+   "the sunny park after the rain lots"
+  ],
+  [
+   68.15,
+   "action",
+   "a part lights up"
+  ],
+  [
+   68.15,
+   "word",
+   "LOTS!"
+  ],
+  [
+   71.56,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   73.43,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   74.74,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   74.74,
+   "word",
+   "GREEN!"
+  ],
+  [
+   76.17,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   78.2,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   79.06,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   80.76,
+   "action",
+   "a part lights up"
+  ],
+  [
+   84.81,
+   "action",
+   "a part lights up"
+  ],
+  [
+   85.4,
+   "word",
+   "WHY?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Why are leaves green? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.586333333333333,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.29
+    ],
+    [
+     "are",
+     0.29,
+     0.38
+    ],
+    [
+     "leaves",
+     0.38,
+     0.73
+    ],
+    [
+     "green?",
+     0.73,
+     1.34
+    ],
+    [
+     "Let's",
+     1.56,
+     1.81
+    ],
+    [
+     "find",
+     1.81,
+     2.17
+    ],
+    [
+     "out!",
+     2.17,
+     2.586
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: green",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In spring and summer, leaves are green. The green comes from chlorophyll, inside the leaf.",
+   "t0": 3.4375,
+   "t1": 10.3125,
+   "v0": 3.546333333333333,
+   "dur": 6.366041666666667,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.12
+    ],
+    [
+     "spring",
+     0.12,
+     0.56
+    ],
+    [
+     "and",
+     0.56,
+     0.67
+    ],
+    [
+     "summer,",
+     0.67,
+     1.2
+    ],
+    [
+     "leaves",
+     1.2,
+     1.74
+    ],
+    [
+     "are",
+     1.74,
+     1.85
+    ],
+    [
+     "green.",
+     1.85,
+     2.49
+    ],
+    [
+     "The",
+     3.07,
+     3.15
+    ],
+    [
+     "green",
+     3.15,
+     3.61
+    ],
+    [
+     "comes",
+     3.61,
+     3.95
+    ],
+    [
+     "from",
+     3.95,
+     4.14
+    ],
+    [
+     "chlorophyll,",
+     4.14,
+     5.11
+    ],
+    [
+     "inside",
+     5.11,
+     5.73
+    ],
+    [
+     "the",
+     5.73,
+     5.81
+    ],
+    [
+     "leaf.",
+     5.81,
+     6.366
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "green leaf",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "What color are most leaves in summer? Green, or blue?",
+   "t0": 10.3125,
+   "t1": 17.8125,
+   "v0": 10.452375,
+   "dur": 3.8209583333333335,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.2
+    ],
+    [
+     "color",
+     0.2,
+     0.61
+    ],
+    [
+     "are",
+     0.61,
+     0.69
+    ],
+    [
+     "most",
+     0.69,
+     0.98
+    ],
+    [
+     "leaves",
+     0.98,
+     1.45
+    ],
+    [
+     "in",
+     1.45,
+     1.56
+    ],
+    [
+     "summer?",
+     1.56,
+     2.07
+    ],
+    [
+     "Green,",
+     2.46,
+     3.06
+    ],
+    [
+     "or",
+     3.06,
+     3.33
+    ],
+    [
+     "blue?",
+     3.33,
+     3.82
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Green! A leaf gets its green color from chlorophyll.",
+   "t0": 17.8125,
+   "t1": 21.875,
+   "v0": 18.013333333333335,
+   "dur": 3.527416666666667,
+   "words": [
+    [
+     "Green!",
+     0.01,
+     0.83
+    ],
+    [
+     "A",
+     0.83,
+     0.89
+    ],
+    [
+     "leaf",
+     0.89,
+     1.24
+    ],
+    [
+     "gets",
+     1.24,
+     1.56
+    ],
+    [
+     "its",
+     1.56,
+     1.72
+    ],
+    [
+     "green",
+     1.72,
+     2.14
+    ],
+    [
+     "color",
+     2.14,
+     2.51
+    ],
+    [
+     "from",
+     2.51,
+     2.73
+    ],
+    [
+     "chlorophyll.",
+     2.73,
+     3.527
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "green answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where is the chlorophyll? Inside the leaf, or inside a rock?",
+   "t0": 21.875,
+   "t1": 30.0,
+   "v0": 22.080750000000005,
+   "dur": 4.240166666666667,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.28
+    ],
+    [
+     "is",
+     0.28,
+     0.42
+    ],
+    [
+     "the",
+     0.42,
+     0.51
+    ],
+    [
+     "chlorophyll?",
+     0.51,
+     1.37
+    ],
+    [
+     "Inside",
+     1.76,
+     2.3
+    ],
+    [
+     "the",
+     2.3,
+     2.37
+    ],
+    [
+     "leaf,",
+     2.37,
+     2.87
+    ],
+    [
+     "or",
+     2.87,
+     3.11
+    ],
+    [
+     "inside",
+     3.11,
+     3.6
+    ],
+    [
+     "a",
+     3.6,
+     3.63
+    ],
+    [
+     "rock?",
+     3.63,
+     4.24
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Inside the leaf! Every green leaf on this tree is full of chlorophyll.",
+   "t0": 30.0,
+   "t1": 35.3125,
+   "v0": 30.060916666666675,
+   "dur": 4.755458333333333,
+   "words": [
+    [
+     "Inside",
+     0.0,
+     0.6
+    ],
+    [
+     "the",
+     0.6,
+     0.67
+    ],
+    [
+     "leaf!",
+     0.67,
+     1.2
+    ],
+    [
+     "Every",
+     1.74,
+     2.0
+    ],
+    [
+     "green",
+     2.0,
+     2.44
+    ],
+    [
+     "leaf",
+     2.44,
+     2.72
+    ],
+    [
+     "on",
+     2.72,
+     2.86
+    ],
+    [
+     "this",
+     2.86,
+     3.03
+    ],
+    [
+     "tree",
+     3.03,
+     3.36
+    ],
+    [
+     "is",
+     3.36,
+     3.52
+    ],
+    [
+     "full",
+     3.52,
+     3.84
+    ],
+    [
+     "of",
+     3.84,
+     3.93
+    ],
+    [
+     "chlorophyll.",
+     3.93,
+     4.75
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "leaf answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Chlorophyll uses sunlight to make food for the tree. Sweet sugar!",
+   "t0": 35.3125,
+   "t1": 40.3125,
+   "v0": 35.35637500000001,
+   "dur": 4.48325,
+   "words": [
+    [
+     "Chlorophyll",
+     0.01,
+     0.6
+    ],
+    [
+     "uses",
+     0.6,
+     0.98
+    ],
+    [
+     "sunlight",
+     0.98,
+     1.54
+    ],
+    [
+     "to",
+     1.54,
+     1.64
+    ],
+    [
+     "make",
+     1.64,
+     1.87
+    ],
+    [
+     "food",
+     1.87,
+     2.28
+    ],
+    [
+     "for",
+     2.28,
+     2.42
+    ],
+    [
+     "the",
+     2.42,
+     2.52
+    ],
+    [
+     "tree.",
+     2.52,
+     3.11
+    ],
+    [
+     "Sweet",
+     3.57,
+     3.91
+    ],
+    [
+     "sugar!",
+     3.91,
+     4.48
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "food",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What does a leaf use to make food? Sunlight, or moonlight?",
+   "t0": 40.3125,
+   "t1": 47.8125,
+   "v0": 40.379625000000004,
+   "dur": 4.002458333333333,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.18
+    ],
+    [
+     "does",
+     0.18,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.38
+    ],
+    [
+     "leaf",
+     0.38,
+     0.7
+    ],
+    [
+     "use",
+     0.7,
+     0.95
+    ],
+    [
+     "to",
+     0.95,
+     1.05
+    ],
+    [
+     "make",
+     1.05,
+     1.32
+    ],
+    [
+     "food?",
+     1.32,
+     1.9
+    ],
+    [
+     "Sunlight,",
+     2.3,
+     2.96
+    ],
+    [
+     "or",
+     2.96,
+     3.2
+    ],
+    [
+     "moonlight?",
+     3.2,
+     4.0
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Sunlight! Leaves turn sunlight into sugar, the tree's food.",
+   "t0": 47.8125,
+   "t1": 52.5,
+   "v0": 48.12208333333334,
+   "dur": 3.9695833333333335,
+   "words": [
+    [
+     "Sunlight!",
+     0.01,
+     0.79
+    ],
+    [
+     "Leaves",
+     0.79,
+     1.16
+    ],
+    [
+     "turn",
+     1.16,
+     1.52
+    ],
+    [
+     "sunlight",
+     1.52,
+     2.01
+    ],
+    [
+     "into",
+     2.01,
+     2.18
+    ],
+    [
+     "sugar,",
+     2.18,
+     2.87
+    ],
+    [
+     "the",
+     2.87,
+     2.97
+    ],
+    [
+     "tree's",
+     2.97,
+     3.41
+    ],
+    [
+     "food.",
+     3.41,
+     3.97
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "sunlight answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Hold your hands up high, like leaves catching sunlight. Catch, catch!",
+   "t0": 52.5,
+   "t1": 60.0,
+   "v0": 52.631666666666675,
+   "dur": 4.74775,
+   "words": [
+    [
+     "Hold",
+     0.0,
+     0.26
+    ],
+    [
+     "your",
+     0.26,
+     0.37
+    ],
+    [
+     "hands",
+     0.37,
+     0.75
+    ],
+    [
+     "up",
+     0.75,
+     0.88
+    ],
+    [
+     "high,",
+     0.88,
+     1.33
+    ],
+    [
+     "like",
+     1.33,
+     1.59
+    ],
+    [
+     "leaves",
+     1.59,
+     2.07
+    ],
+    [
+     "catching",
+     2.07,
+     2.56
+    ],
+    [
+     "sunlight.",
+     2.56,
+     3.19
+    ],
+    [
+     "Catch,",
+     3.67,
+     4.12
+    ],
+    [
+     "catch!",
+     4.12,
+     4.748
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "leaf copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In summer, does a leaf make lots of chlorophyll, or none at all?",
+   "t0": 60.0,
+   "t1": 67.8125,
+   "v0": 60.11941666666667,
+   "dur": 4.285916666666667,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "summer,",
+     0.11,
+     0.57
+    ],
+    [
+     "does",
+     0.57,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.84
+    ],
+    [
+     "leaf",
+     0.84,
+     1.19
+    ],
+    [
+     "make",
+     1.19,
+     1.42
+    ],
+    [
+     "lots",
+     1.42,
+     1.81
+    ],
+    [
+     "of",
+     1.81,
+     1.91
+    ],
+    [
+     "chlorophyll,",
+     1.91,
+     2.73
+    ],
+    [
+     "or",
+     3.07,
+     3.25
+    ],
+    [
+     "none",
+     3.25,
+     3.72
+    ],
+    [
+     "at",
+     3.72,
+     3.91
+    ],
+    [
+     "all?",
+     3.91,
+     4.286
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Lots! That is why summer leaves look so green.",
+   "t0": 67.8125,
+   "t1": 71.5625,
+   "v0": 68.14533333333335,
+   "dur": 3.000958333333333,
+   "words": [
+    [
+     "Lots!",
+     0.0,
+     0.6
+    ],
+    [
+     "That",
+     0.6,
+     0.84
+    ],
+    [
+     "is",
+     0.84,
+     0.96
+    ],
+    [
+     "why",
+     0.96,
+     1.17
+    ],
+    [
+     "summer",
+     1.17,
+     1.53
+    ],
+    [
+     "leaves",
+     1.53,
+     1.97
+    ],
+    [
+     "look",
+     1.97,
+     2.15
+    ],
+    [
+     "so",
+     2.15,
+     2.41
+    ],
+    [
+     "green.",
+     2.41,
+     3.0
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "lots",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. Chlorophyll makes leaves green! One more time. Chlorophyll makes leaves green!",
+   "t0": 71.5625,
+   "t1": 79.0625,
+   "v0": 71.68629166666669,
+   "dur": 7.065791666666667,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.34
+    ],
+    [
+     "with",
+     0.34,
+     0.53
+    ],
+    [
+     "me,",
+     0.53,
+     0.73
+    ],
+    [
+     "friends.",
+     0.73,
+     1.4
+    ],
+    [
+     "Chlorophyll",
+     1.74,
+     2.29
+    ],
+    [
+     "makes",
+     2.29,
+     2.59
+    ],
+    [
+     "leaves",
+     2.59,
+     3.05
+    ],
+    [
+     "green!",
+     3.05,
+     3.65
+    ],
+    [
+     "One",
+     4.03,
+     4.22
+    ],
+    [
+     "more",
+     4.22,
+     4.48
+    ],
+    [
+     "time.",
+     4.48,
+     5.1
+    ],
+    [
+     "Chlorophyll",
+     5.1,
+     5.77
+    ],
+    [
+     "makes",
+     5.77,
+     6.07
+    ],
+    [
+     "leaves",
+     6.07,
+     6.51
+    ],
+    [
+     "green!",
+     6.51,
+     7.066
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Chlorophyll makes leaves green, and it makes food from sunlight. But why do leaves change in the fall? Let's see!",
+   "t0": 79.0625,
+   "t1": 87.35020833333337,
+   "v0": 79.29208333333337,
+   "dur": 7.638125,
+   "words": [
+    [
+     "Chlorophyll",
+     0.0,
+     0.63
+    ],
+    [
+     "makes",
+     0.63,
+     0.93
+    ],
+    [
+     "leaves",
+     0.93,
+     1.47
+    ],
+    [
+     "green,",
+     1.47,
+     2.09
+    ],
+    [
+     "and",
+     2.09,
+     2.27
+    ],
+    [
+     "it",
+     2.27,
+     2.33
+    ],
+    [
+     "makes",
+     2.33,
+     2.64
+    ],
+    [
+     "food",
+     2.64,
+     3.1
+    ],
+    [
+     "from",
+     3.1,
+     3.31
+    ],
+    [
+     "sunlight.",
+     3.31,
+     3.98
+    ],
+    [
+     "But",
+     3.98,
+     4.09
+    ],
+    [
+     "why",
+     4.64,
+     4.98
+    ],
+    [
+     "do",
+     4.98,
+     5.17
+    ],
+    [
+     "leaves",
+     5.17,
+     5.52
+    ],
+    [
+     "change",
+     5.52,
+     5.95
+    ],
+    [
+     "in",
+     5.95,
+     6.04
+    ],
+    [
+     "the",
+     6.04,
+     6.11
+    ],
+    [
+     "fall?",
+     6.11,
+     6.68
+    ],
+    [
+     "Let's",
+     6.96,
+     7.3
+    ],
+    [
+     "see!",
+     7.3,
+     7.638
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

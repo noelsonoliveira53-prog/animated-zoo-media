@@ -1,0 +1,1793 @@
+{
+ "id": "zc_ep35_short3",
+ "total": 90.41270833333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.4,
+  "shots": 15,
+  "visual_changes": 90,
+  "mean_gap": 1.0,
+  "longest_gap": 5.42,
+  "longest_gap_at": 34.1,
+  "over_6s": [],
+  "places": [
+   "cactusspot",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 9,
+  "longest_without_question": 25.0,
+  "first_words_at": 0.42,
+  "shot_mean": 6.03,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "182/182",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 22.2,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (pink) hook: why knee pads?"
+  ],
+  [
+   0.4,
+   "picture",
+   "rh"
+  ],
+  [
+   0.8,
+   "action",
+   "a pad pulses"
+  ],
+  [
+   1.65,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "new place",
+   "the tall cactus secret 3"
+  ],
+  [
+   4.05,
+   "word",
+   "3"
+  ],
+  [
+   4.93,
+   "action",
+   "sandy walks"
+  ],
+  [
+   7.66,
+   "action",
+   "sandy looks sleepy"
+  ],
+  [
+   7.66,
+   "word",
+   "REST TIME!"
+  ],
+  [
+   8.44,
+   "new place",
+   "the picture board (pink) question 3a"
+  ],
+  [
+   8.54,
+   "action",
+   "Mama drifts a little"
+  ],
+  [
+   11.94,
+   "action",
+   "e nods"
+  ],
+  [
+   13.04,
+   "sign",
+   "KNEES"
+  ],
+  [
+   13.39,
+   "sign",
+   "NOSE"
+  ],
+  [
+   15.22,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.89,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.57,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.05,
+   "answer",
+   "KNEES"
+  ],
+  [
+   18.12,
+   "new shot",
+   "the picture board (pink) board: knee and chest pads"
+  ],
+  [
+   18.81,
+   "action",
+   "a pad pulses"
+  ],
+  [
+   18.81,
+   "picture",
+   "rk"
+  ],
+  [
+   18.81,
+   "word",
+   "KNEES!"
+  ],
+  [
+   22.48,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   22.48,
+   "picture",
+   "rc"
+  ],
+  [
+   22.48,
+   "word",
+   "CHEST!"
+  ],
+  [
+   23.75,
+   "new place",
+   "the tall cactus Sandy lies down"
+  ],
+  [
+   24.85,
+   "word",
+   "LIE DOWN!"
+  ],
+  [
+   25.12,
+   "action",
+   "Sandy lies down on the sand"
+  ],
+  [
+   28.46,
+   "action",
+   "sandy looks"
+  ],
+  [
+   28.46,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   29.38,
+   "new shot",
+   "the tall cactus resting on the sand"
+  ],
+  [
+   29.43,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   30.44,
+   "action",
+   "sandy looks"
+  ],
+  [
+   32.3,
+   "action",
+   "her tail swishes"
+  ],
+  [
+   32.5,
+   "action",
+   "sandy looks"
+  ],
+  [
+   32.5,
+   "word",
+   "SO COMFY!"
+  ],
+  [
+   33.44,
+   "new place",
+   "the zoo gate kneel down"
+  ],
+  [
+   33.74,
+   "action",
+   "milo hops"
+  ],
+  [
+   34.1,
+   "action",
+   "Milo bobs down"
+  ],
+  [
+   34.1,
+   "word",
+   "DOWN!"
+  ],
+  [
+   39.52,
+   "action",
+   "milo hops"
+  ],
+  [
+   41.25,
+   "new place",
+   "the tall cactus up and pacing"
+  ],
+  [
+   42.87,
+   "action",
+   "Sandy gets up"
+  ],
+  [
+   45.72,
+   "action",
+   "sandy paces along"
+  ],
+  [
+   47.62,
+   "word",
+   "TOGETHER!"
+  ],
+  [
+   48.44,
+   "new shot",
+   "the tall cactus pacing legs close"
+  ],
+  [
+   48.73,
+   "action",
+   "sandy paces along"
+  ],
+  [
+   48.73,
+   "word",
+   "THIS SIDE!"
+  ],
+  [
+   49.64,
+   "word",
+   "THAT SIDE!"
+  ],
+  [
+   50.78,
+   "action",
+   "sandy nods"
+  ],
+  [
+   52.5,
+   "new shot",
+   "the tall cactus question 3b"
+  ],
+  [
+   52.61,
+   "action",
+   "sandy paces along"
+  ],
+  [
+   55.63,
+   "sign",
+   "FRONT"
+  ],
+  [
+   55.98,
+   "sign",
+   "ONE SIDE"
+  ],
+  [
+   58.33,
+   "thinking dot",
+   "1"
+  ],
+  [
+   58.67,
+   "action",
+   "sandy nods"
+  ],
+  [
+   59.01,
+   "thinking dot",
+   "2"
+  ],
+  [
+   59.68,
+   "thinking dot",
+   "3"
+  ],
+  [
+   60.17,
+   "answer",
+   "ONE SIDE"
+  ],
+  [
+   61.25,
+   "new place",
+   "the zoo at sunset sway side to side"
+  ],
+  [
+   61.6,
+   "action",
+   "milo hops"
+  ],
+  [
+   61.6,
+   "word",
+   "SWAY!"
+  ],
+  [
+   61.93,
+   "action",
+   "Milo sways"
+  ],
+  [
+   67.09,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.75,
+   "new place",
+   "the tall cactus count steps"
+  ],
+  [
+   68.93,
+   "action",
+   "sandy nods"
+  ],
+  [
+   70.89,
+   "action",
+   "sandy paces along"
+  ],
+  [
+   70.89,
+   "word",
+   "1"
+  ],
+  [
+   71.24,
+   "word",
+   "2"
+  ],
+  [
+   71.48,
+   "word",
+   "3"
+  ],
+  [
+   71.74,
+   "word",
+   "4"
+  ],
+  [
+   72.5,
+   "new shot",
+   "the tall cactus say it: knee pads"
+  ],
+  [
+   72.55,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   72.84,
+   "action",
+   "sandy nods"
+  ],
+  [
+   72.84,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.78,
+   "action",
+   "sandy looks"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the tall cactus question 3d"
+  ],
+  [
+   78.27,
+   "action",
+   "Sandy lies down"
+  ],
+  [
+   80.28,
+   "sign",
+   "YES"
+  ],
+  [
+   80.63,
+   "sign",
+   "NO"
+  ],
+  [
+   81.9,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.33,
+   "action",
+   "sandy looks"
+  ],
+  [
+   82.57,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.25,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.73,
+   "answer",
+   "YES"
+  ],
+  [
+   85.0,
+   "new place",
+   "the picture board (pink) you remembered"
+  ],
+  [
+   86.61,
+   "picture",
+   "rk2"
+  ],
+  [
+   87.16,
+   "picture",
+   "rc2"
+  ],
+  [
+   88.34,
+   "action",
+   "e nods"
+  ],
+  [
+   88.34,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_pink",
+   "say": "Why do camels have knee pads?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 2.0073333333333334,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.27
+    ],
+    [
+     "do",
+     0.27,
+     0.4
+    ],
+    [
+     "camels",
+     0.4,
+     1.0
+    ],
+    [
+     "have",
+     1.0,
+     1.23
+    ],
+    [
+     "knee",
+     1.23,
+     1.39
+    ],
+    [
+     "pads?",
+     1.39,
+     2.007
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: why knee pads?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Foot secret number three! Sandy walks all morning. Now she wants a rest.",
+   "t0": 2.8125,
+   "t1": 8.4375,
+   "v0": 2.9673333333333334,
+   "dur": 5.26,
+   "words": [
+    [
+     "Foot",
+     0.0,
+     0.31
+    ],
+    [
+     "secret",
+     0.31,
+     0.8
+    ],
+    [
+     "number",
+     0.8,
+     1.08
+    ],
+    [
+     "three!",
+     1.08,
+     1.67
+    ],
+    [
+     "Sandy",
+     1.96,
+     2.42
+    ],
+    [
+     "walks",
+     2.42,
+     2.81
+    ],
+    [
+     "all",
+     2.81,
+     2.95
+    ],
+    [
+     "morning.",
+     2.95,
+     3.54
+    ],
+    [
+     "Now",
+     3.91,
+     4.17
+    ],
+    [
+     "she",
+     4.17,
+     4.35
+    ],
+    [
+     "wants",
+     4.35,
+     4.64
+    ],
+    [
+     "a",
+     4.64,
+     4.69
+    ],
+    [
+     "rest.",
+     4.69,
+     5.26
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Hmm. Camels have tough pads on their feet. Where else? On their knees, or on their nose?",
+   "t0": 8.4375,
+   "t1": 18.125,
+   "v0": 8.767333333333333,
+   "dur": 5.966666666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Camels",
+     0.43,
+     0.97
+    ],
+    [
+     "have",
+     0.97,
+     1.18
+    ],
+    [
+     "tough",
+     1.18,
+     1.5
+    ],
+    [
+     "pads",
+     1.5,
+     1.95
+    ],
+    [
+     "on",
+     1.95,
+     2.03
+    ],
+    [
+     "their",
+     2.03,
+     2.16
+    ],
+    [
+     "feet.",
+     2.16,
+     2.66
+    ],
+    [
+     "Where",
+     3.0,
+     3.17
+    ],
+    [
+     "else?",
+     3.17,
+     3.61
+    ],
+    [
+     "On",
+     3.98,
+     4.14
+    ],
+    [
+     "their",
+     4.14,
+     4.27
+    ],
+    [
+     "knees,",
+     4.27,
+     4.87
+    ],
+    [
+     "or",
+     4.87,
+     5.07
+    ],
+    [
+     "on",
+     5.07,
+     5.19
+    ],
+    [
+     "their",
+     5.19,
+     5.32
+    ],
+    [
+     "nose?",
+     5.32,
+     5.967
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "On their knees! Camels have tough pads on their knees, and on their chest too.",
+   "t0": 18.125,
+   "t1": 23.75,
+   "v0": 18.474,
+   "dur": 4.9575,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.19
+    ],
+    [
+     "their",
+     0.19,
+     0.34
+    ],
+    [
+     "knees!",
+     0.34,
+     0.94
+    ],
+    [
+     "Camels",
+     1.35,
+     1.84
+    ],
+    [
+     "have",
+     1.84,
+     2.05
+    ],
+    [
+     "tough",
+     2.05,
+     2.35
+    ],
+    [
+     "pads",
+     2.35,
+     2.81
+    ],
+    [
+     "on",
+     2.81,
+     2.89
+    ],
+    [
+     "their",
+     2.89,
+     3.02
+    ],
+    [
+     "knees,",
+     3.02,
+     3.6
+    ],
+    [
+     "and",
+     3.6,
+     3.77
+    ],
+    [
+     "on",
+     3.77,
+     3.87
+    ],
+    [
+     "their",
+     3.87,
+     4.01
+    ],
+    [
+     "chest",
+     4.01,
+     4.48
+    ],
+    [
+     "too.",
+     4.48,
+     4.957
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: knee and chest pads",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "So a camel can lie down on the hot sand. Down goes Sandy. Ahh!",
+   "t0": 23.75,
+   "t1": 29.375,
+   "v0": 23.971500000000002,
+   "dur": 4.929916666666666,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.19
+    ],
+    [
+     "a",
+     0.19,
+     0.24
+    ],
+    [
+     "camel",
+     0.24,
+     0.7
+    ],
+    [
+     "can",
+     0.7,
+     0.88
+    ],
+    [
+     "lie",
+     0.88,
+     1.15
+    ],
+    [
+     "down",
+     1.15,
+     1.47
+    ],
+    [
+     "on",
+     1.47,
+     1.56
+    ],
+    [
+     "the",
+     1.56,
+     1.63
+    ],
+    [
+     "hot",
+     1.63,
+     1.95
+    ],
+    [
+     "sand.",
+     1.95,
+     2.48
+    ],
+    [
+     "Down",
+     2.86,
+     3.13
+    ],
+    [
+     "goes",
+     3.13,
+     3.37
+    ],
+    [
+     "Sandy.",
+     3.37,
+     4.03
+    ],
+    [
+     "Ahh!",
+     4.49,
+     4.93
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Sandy lies down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Her tough pads rest on the warm sand. So comfy!",
+   "t0": 29.375,
+   "t1": 33.4375,
+   "v0": 29.441416666666672,
+   "dur": 3.741416666666667,
+   "words": [
+    [
+     "Her",
+     0.0,
+     0.15
+    ],
+    [
+     "tough",
+     0.15,
+     0.51
+    ],
+    [
+     "pads",
+     0.51,
+     1.0
+    ],
+    [
+     "rest",
+     1.0,
+     1.33
+    ],
+    [
+     "on",
+     1.33,
+     1.43
+    ],
+    [
+     "the",
+     1.43,
+     1.49
+    ],
+    [
+     "warm",
+     1.49,
+     1.89
+    ],
+    [
+     "sand.",
+     1.89,
+     2.47
+    ],
+    [
+     "So",
+     2.86,
+     3.06
+    ],
+    [
+     "comfy!",
+     3.06,
+     3.74
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "resting on the sand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Kneel down on the floor, slowly, like a camel. Down, down!",
+   "t0": 33.4375,
+   "t1": 41.25,
+   "v0": 33.72283333333334,
+   "dur": 4.275416666666667,
+   "words": [
+    [
+     "Kneel",
+     0.02,
+     0.38
+    ],
+    [
+     "down",
+     0.38,
+     0.7
+    ],
+    [
+     "on",
+     0.7,
+     0.8
+    ],
+    [
+     "the",
+     0.8,
+     0.87
+    ],
+    [
+     "floor,",
+     0.87,
+     1.29
+    ],
+    [
+     "slowly,",
+     1.29,
+     1.95
+    ],
+    [
+     "like",
+     1.95,
+     2.11
+    ],
+    [
+     "a",
+     2.11,
+     2.15
+    ],
+    [
+     "camel.",
+     2.15,
+     2.75
+    ],
+    [
+     "Down,",
+     3.24,
+     3.74
+    ],
+    [
+     "down!",
+     3.74,
+     4.27
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "kneel down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Rest time is over. Up she gets! When a camel walks, the two legs on one side step together.",
+   "t0": 41.25,
+   "t1": 48.4375,
+   "v0": 41.33825,
+   "dur": 6.847125,
+   "words": [
+    [
+     "Rest",
+     0.01,
+     0.36
+    ],
+    [
+     "time",
+     0.36,
+     0.65
+    ],
+    [
+     "is",
+     0.65,
+     0.81
+    ],
+    [
+     "over.",
+     0.81,
+     1.33
+    ],
+    [
+     "Up",
+     1.53,
+     1.73
+    ],
+    [
+     "she",
+     1.73,
+     1.93
+    ],
+    [
+     "gets!",
+     1.93,
+     2.44
+    ],
+    [
+     "When",
+     2.94,
+     3.05
+    ],
+    [
+     "a",
+     3.05,
+     3.1
+    ],
+    [
+     "camel",
+     3.1,
+     3.63
+    ],
+    [
+     "walks,",
+     3.63,
+     4.22
+    ],
+    [
+     "the",
+     4.22,
+     4.38
+    ],
+    [
+     "two",
+     4.38,
+     4.71
+    ],
+    [
+     "legs",
+     4.71,
+     5.13
+    ],
+    [
+     "on",
+     5.13,
+     5.24
+    ],
+    [
+     "one",
+     5.24,
+     5.56
+    ],
+    [
+     "side",
+     5.56,
+     5.97
+    ],
+    [
+     "step",
+     5.97,
+     6.28
+    ],
+    [
+     "together.",
+     6.28,
+     6.847
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "up and pacing",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "This side, then that side. Step, step, step!",
+   "t0": 48.4375,
+   "t1": 52.5,
+   "v0": 48.725375,
+   "dur": 3.3346666666666667,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.34
+    ],
+    [
+     "side,",
+     0.34,
+     0.74
+    ],
+    [
+     "then",
+     0.74,
+     0.91
+    ],
+    [
+     "that",
+     0.91,
+     1.16
+    ],
+    [
+     "side.",
+     1.16,
+     1.71
+    ],
+    [
+     "Step,",
+     2.05,
+     2.42
+    ],
+    [
+     "step,",
+     2.42,
+     2.8
+    ],
+    [
+     "step!",
+     2.8,
+     3.33
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "pacing legs close",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Hmm. Which legs step together? The two in front, or the two on one side?",
+   "t0": 52.5,
+   "t1": 61.25,
+   "v0": 52.60004166666666,
+   "dur": 5.247083333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.47
+    ],
+    [
+     "Which",
+     0.47,
+     0.76
+    ],
+    [
+     "legs",
+     0.76,
+     1.1
+    ],
+    [
+     "step",
+     1.1,
+     1.41
+    ],
+    [
+     "together?",
+     1.41,
+     1.98
+    ],
+    [
+     "The",
+     2.47,
+     2.57
+    ],
+    [
+     "two",
+     2.57,
+     2.9
+    ],
+    [
+     "in",
+     2.9,
+     3.03
+    ],
+    [
+     "front,",
+     3.03,
+     3.66
+    ],
+    [
+     "or",
+     3.66,
+     3.8
+    ],
+    [
+     "the",
+     3.8,
+     3.9
+    ],
+    [
+     "two",
+     3.9,
+     4.19
+    ],
+    [
+     "on",
+     4.19,
+     4.33
+    ],
+    [
+     "one",
+     4.33,
+     4.7
+    ],
+    [
+     "side?",
+     4.7,
+     5.247
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Sway side to side, like a walking camel. Sway, sway!",
+   "t0": 61.25,
+   "t1": 68.75,
+   "v0": 61.587125,
+   "dur": 3.9872083333333332,
+   "words": [
+    [
+     "Sway",
+     0.01,
+     0.34
+    ],
+    [
+     "side",
+     0.34,
+     0.65
+    ],
+    [
+     "to",
+     0.65,
+     0.71
+    ],
+    [
+     "side,",
+     0.71,
+     1.3
+    ],
+    [
+     "like",
+     1.3,
+     1.46
+    ],
+    [
+     "a",
+     1.46,
+     1.5
+    ],
+    [
+     "walking",
+     1.5,
+     2.05
+    ],
+    [
+     "camel.",
+     2.05,
+     2.59
+    ],
+    [
+     "Sway,",
+     3.0,
+     3.41
+    ],
+    [
+     "sway!",
+     3.41,
+     3.987
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "sway side to side",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Let's count Sandy's steps! One, two, three, four!",
+   "t0": 68.75,
+   "t1": 72.5,
+   "v0": 68.91433333333333,
+   "dur": 3.3732083333333334,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.32
+    ],
+    [
+     "count",
+     0.32,
+     0.62
+    ],
+    [
+     "Sandy's",
+     0.62,
+     1.07
+    ],
+    [
+     "steps!",
+     1.07,
+     1.65
+    ],
+    [
+     "One,",
+     1.98,
+     2.33
+    ],
+    [
+     "two,",
+     2.33,
+     2.57
+    ],
+    [
+     "three,",
+     2.57,
+     2.83
+    ],
+    [
+     "four!",
+     2.83,
+     3.37
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count steps",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Say it with me. Camels have tough pads on their knees!",
+   "t0": 72.5,
+   "t1": 76.5625,
+   "v0": 72.82754166666668,
+   "dur": 3.5245,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.89
+    ],
+    [
+     "Camels",
+     1.22,
+     1.69
+    ],
+    [
+     "have",
+     1.69,
+     1.91
+    ],
+    [
+     "tough",
+     1.91,
+     2.28
+    ],
+    [
+     "pads",
+     2.28,
+     2.74
+    ],
+    [
+     "on",
+     2.74,
+     2.82
+    ],
+    [
+     "their",
+     2.82,
+     2.95
+    ],
+    [
+     "knees!",
+     2.95,
+     3.52
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: knee pads",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "cactusspot",
+   "say": "Quick check! Can a camel lie down on the hot sand? Yes, or no?",
+   "t0": 76.5625,
+   "t1": 85.0,
+   "v0": 76.89204166666669,
+   "dur": 4.520833333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.68
+    ],
+    [
+     "Can",
+     0.68,
+     0.84
+    ],
+    [
+     "a",
+     0.84,
+     0.89
+    ],
+    [
+     "camel",
+     0.89,
+     1.38
+    ],
+    [
+     "lie",
+     1.38,
+     1.61
+    ],
+    [
+     "down",
+     1.61,
+     1.91
+    ],
+    [
+     "on",
+     1.91,
+     2.0
+    ],
+    [
+     "the",
+     2.0,
+     2.06
+    ],
+    [
+     "hot",
+     2.06,
+     2.39
+    ],
+    [
+     "sand?",
+     2.39,
+     2.94
+    ],
+    [
+     "Yes,",
+     3.39,
+     3.95
+    ],
+    [
+     "or",
+     3.95,
+     4.11
+    ],
+    [
+     "no?",
+     4.11,
+     4.52
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Yes! Tough pads on her knees and chest. You remembered, friends!",
+   "t0": 85.0,
+   "t1": 90.01270833333336,
+   "v0": 85.15287500000002,
+   "dur": 4.4398333333333335,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.49
+    ],
+    [
+     "Tough",
+     0.49,
+     0.81
+    ],
+    [
+     "pads",
+     0.81,
+     1.27
+    ],
+    [
+     "on",
+     1.27,
+     1.36
+    ],
+    [
+     "her",
+     1.36,
+     1.46
+    ],
+    [
+     "knees",
+     1.46,
+     1.89
+    ],
+    [
+     "and",
+     1.89,
+     2.01
+    ],
+    [
+     "chest.",
+     2.01,
+     2.63
+    ],
+    [
+     "You",
+     3.04,
+     3.19
+    ],
+    [
+     "remembered,",
+     3.19,
+     3.8
+    ],
+    [
+     "friends!",
+     3.8,
+     4.44
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

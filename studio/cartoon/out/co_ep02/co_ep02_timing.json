@@ -1,0 +1,1001 @@
+{
+ "id": "co_ep02",
+ "total": 45.03866666666665,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0
+ ],
+ "plan": {
+  "length": 45.0,
+  "shots": 8,
+  "visual_changes": 35,
+  "mean_gap": 1.29,
+  "longest_gap": 4.19,
+  "longest_gap_at": 19.2,
+  "over_6s": [],
+  "places": [
+   "arctic",
+   "snowbottom",
+   "arctic_snow",
+   "icewall",
+   "hilltop",
+   "iceedge",
+   "hilltop_night",
+   "snowhill"
+  ],
+  "picture_boards": [],
+  "questions": 0,
+  "longest_without_question": 45.0,
+  "first_words_at": 0.42,
+  "shot_mean": 5.63,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [
+   "only 45 s of its own content (45 s with the main intro; need 300 without it)",
+   "the first shot must be the hook question, spoken in the first 5 seconds"
+  ],
+  "words_placed": "114/114",
+  "sync": {
+   "pauses_checked": 12,
+   "onset_err_mean_ms": 56.7,
+   "onset_err_max_ms": 410.0,
+   "suspect_words": [],
+   "cuts": 7,
+   "cuts_on_the_half_beat": 7,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the snowy Arctic opening"
+  ],
+  [
+   0.02,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   3.23,
+   "word",
+   "8 SNOW STORIES!"
+  ],
+  [
+   3.98,
+   "action",
+   "milo hops"
+  ],
+  [
+   4.86,
+   "action",
+   "poppy nods"
+  ],
+  [
+   6.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   8.12,
+   "new place",
+   "the bottom of the snowy hill bridge 2 hiding in the snow"
+  ],
+  [
+   8.5,
+   "action",
+   "poppy nods"
+  ],
+  [
+   10.89,
+   "action",
+   "milo hops"
+  ],
+  [
+   10.89,
+   "word",
+   "WHO?"
+  ],
+  [
+   11.88,
+   "new place",
+   "the Arctic shore on a snowy day bridge 3 white fur"
+  ],
+  [
+   11.89,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   14.2,
+   "action",
+   "poppy nods"
+  ],
+  [
+   14.2,
+   "word",
+   "WHITE?"
+  ],
+  [
+   17.19,
+   "new place",
+   "the tall wall of ice at the edge of the sea ice, icicles hanging from it bridge 4 digging"
+  ],
+  [
+   17.21,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   19.25,
+   "action",
+   "poppy nods"
+  ],
+  [
+   19.25,
+   "word",
+   "POP, POP!"
+  ],
+  [
+   23.44,
+   "new place",
+   "the top of the snowy hill bridge 5 who lives on the ice"
+  ],
+  [
+   23.46,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   23.72,
+   "word",
+   "WHO LIVES HERE?"
+  ],
+  [
+   25.14,
+   "action",
+   "poppy nods"
+  ],
+  [
+   27.32,
+   "action",
+   "milo hops"
+  ],
+  [
+   28.12,
+   "new place",
+   "the edge of the sea ice, the open sea beside it bridge 6 icy sea"
+  ],
+  [
+   28.14,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   31.08,
+   "word",
+   "BRRR!"
+  ],
+  [
+   31.76,
+   "action",
+   "milo hops"
+  ],
+  [
+   32.5,
+   "new place",
+   "the top of the snowy hill at night bridge 7 cubs sleep"
+  ],
+  [
+   32.52,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   33.46,
+   "word",
+   "YAWN!"
+  ],
+  [
+   37.04,
+   "action",
+   "poppy nods"
+  ],
+  [
+   37.81,
+   "new place",
+   "the big snowy hill bridge 8 branches"
+  ],
+  [
+   40.38,
+   "action",
+   "poppy nods"
+  ],
+  [
+   40.38,
+   "word",
+   "BRANCHES?"
+  ],
+  [
+   41.09,
+   "action",
+   "milo hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "arctic",
+   "say": "Who plays in the cold, white snow? Eight snowy stories, with Poppy and all our friends! Come and see!",
+   "t0": 0.0,
+   "t1": 8.125,
+   "v0": 0.42,
+   "dur": 7.281208333333334,
+   "words": [
+    [
+     "Who",
+     0.01,
+     0.11
+    ],
+    [
+     "plays",
+     0.11,
+     0.57
+    ],
+    [
+     "in",
+     0.57,
+     0.69
+    ],
+    [
+     "the",
+     0.69,
+     0.77
+    ],
+    [
+     "cold,",
+     0.77,
+     1.38
+    ],
+    [
+     "white",
+     1.38,
+     1.73
+    ],
+    [
+     "snow?",
+     1.73,
+     2.26
+    ],
+    [
+     "Eight",
+     2.81,
+     3.01
+    ],
+    [
+     "snowy",
+     3.01,
+     3.56
+    ],
+    [
+     "stories,",
+     3.56,
+     4.28
+    ],
+    [
+     "with",
+     4.28,
+     4.44
+    ],
+    [
+     "Poppy",
+     4.44,
+     5.03
+    ],
+    [
+     "and",
+     5.03,
+     5.18
+    ],
+    [
+     "all",
+     5.18,
+     5.39
+    ],
+    [
+     "our",
+     5.39,
+     5.5
+    ],
+    [
+     "friends!",
+     5.5,
+     6.1
+    ],
+    [
+     "Come",
+     6.49,
+     6.72
+    ],
+    [
+     "and",
+     6.72,
+     6.83
+    ],
+    [
+     "see!",
+     6.83,
+     7.28
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "opening",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowbottom",
+   "say": "Little footprints, all over the snow! But who made them?",
+   "t0": 8.125,
+   "t1": 11.875,
+   "v0": 8.221208333333333,
+   "dur": 3.419208333333333,
+   "words": [
+    [
+     "Little",
+     0.01,
+     0.28
+    ],
+    [
+     "footprints,",
+     0.28,
+     1.05
+    ],
+    [
+     "all",
+     1.05,
+     1.32
+    ],
+    [
+     "over",
+     1.32,
+     1.49
+    ],
+    [
+     "the",
+     1.49,
+     1.58
+    ],
+    [
+     "snow!",
+     1.58,
+     2.21
+    ],
+    [
+     "But",
+     2.51,
+     2.67
+    ],
+    [
+     "who",
+     2.67,
+     2.78
+    ],
+    [
+     "made",
+     2.78,
+     3.12
+    ],
+    [
+     "them?",
+     3.12,
+     3.419
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 2 hiding in the snow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_snow",
+   "say": "Poppy, is your fur really, really white? Let's take a very close look!",
+   "t0": 11.875,
+   "t1": 17.1875,
+   "v0": 12.160416666666666,
+   "dur": 4.676125,
+   "words": [
+    [
+     "Poppy,",
+     0.0,
+     0.62
+    ],
+    [
+     "is",
+     0.62,
+     0.75
+    ],
+    [
+     "your",
+     0.75,
+     0.84
+    ],
+    [
+     "fur",
+     0.84,
+     1.22
+    ],
+    [
+     "really,",
+     1.22,
+     1.73
+    ],
+    [
+     "really",
+     1.73,
+     2.04
+    ],
+    [
+     "white?",
+     2.04,
+     2.53
+    ],
+    [
+     "Let's",
+     2.91,
+     3.17
+    ],
+    [
+     "take",
+     3.17,
+     3.36
+    ],
+    [
+     "a",
+     3.36,
+     3.4
+    ],
+    [
+     "very",
+     3.4,
+     3.79
+    ],
+    [
+     "close",
+     3.79,
+     4.24
+    ],
+    [
+     "look!",
+     4.24,
+     4.676
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 3 white fur",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "icewall",
+   "say": "Shh! The snow is popping up, here and there. Somebody is busy down there!",
+   "t0": 17.1875,
+   "t1": 23.4375,
+   "v0": 17.356541666666665,
+   "dur": 5.679458333333334,
+   "words": [
+    [
+     "Shh!",
+     0.41,
+     0.55
+    ],
+    [
+     "The",
+     0.55,
+     0.82
+    ],
+    [
+     "snow",
+     1.27,
+     1.75
+    ],
+    [
+     "is",
+     1.75,
+     1.89
+    ],
+    [
+     "popping",
+     1.89,
+     2.4
+    ],
+    [
+     "up,",
+     2.4,
+     2.63
+    ],
+    [
+     "here",
+     2.63,
+     2.94
+    ],
+    [
+     "and",
+     2.94,
+     3.07
+    ],
+    [
+     "there.",
+     3.07,
+     3.44
+    ],
+    [
+     "Somebody",
+     3.85,
+     4.4
+    ],
+    [
+     "is",
+     4.4,
+     4.53
+    ],
+    [
+     "busy",
+     4.53,
+     4.96
+    ],
+    [
+     "down",
+     4.96,
+     5.33
+    ],
+    [
+     "there!",
+     5.33,
+     5.679
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 4 digging",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hilltop",
+   "say": "Who else lives out here, on the ice and snow? Let's go and meet them!",
+   "t0": 23.4375,
+   "t1": 28.125,
+   "v0": 23.555999999999997,
+   "dur": 4.335916666666667,
+   "words": [
+    [
+     "Who",
+     0.01,
+     0.16
+    ],
+    [
+     "else",
+     0.16,
+     0.44
+    ],
+    [
+     "lives",
+     0.44,
+     0.73
+    ],
+    [
+     "out",
+     0.73,
+     0.95
+    ],
+    [
+     "here,",
+     0.95,
+     1.28
+    ],
+    [
+     "on",
+     1.28,
+     1.44
+    ],
+    [
+     "the",
+     1.44,
+     1.58
+    ],
+    [
+     "ice",
+     1.58,
+     2.0
+    ],
+    [
+     "and",
+     2.0,
+     2.12
+    ],
+    [
+     "snow?",
+     2.12,
+     2.71
+    ],
+    [
+     "Let's",
+     3.15,
+     3.41
+    ],
+    [
+     "go",
+     3.41,
+     3.67
+    ],
+    [
+     "and",
+     3.67,
+     3.76
+    ],
+    [
+     "meet",
+     3.76,
+     4.01
+    ],
+    [
+     "them!",
+     4.01,
+     4.336
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 5 who lives on the ice",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Now, off to the icy sea! Is it too chilly for a swim?",
+   "t0": 28.125,
+   "t1": 32.5,
+   "v0": 28.411916666666663,
+   "dur": 3.9034166666666668,
+   "words": [
+    [
+     "Now,",
+     0.0,
+     0.44
+    ],
+    [
+     "off",
+     0.44,
+     0.75
+    ],
+    [
+     "to",
+     0.75,
+     0.87
+    ],
+    [
+     "the",
+     0.87,
+     1.02
+    ],
+    [
+     "icy",
+     1.02,
+     1.43
+    ],
+    [
+     "sea!",
+     1.43,
+     1.85
+    ],
+    [
+     "Is",
+     2.21,
+     2.35
+    ],
+    [
+     "it",
+     2.35,
+     2.48
+    ],
+    [
+     "too",
+     2.48,
+     2.67
+    ],
+    [
+     "chilly",
+     2.67,
+     3.08
+    ],
+    [
+     "for",
+     3.08,
+     3.32
+    ],
+    [
+     "a",
+     3.32,
+     3.35
+    ],
+    [
+     "swim?",
+     3.35,
+     3.9
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 6 icy sea",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hilltop_night",
+   "say": "It's getting late, and the stars are out. Where does a little bear cub sleep?",
+   "t0": 32.5,
+   "t1": 37.8125,
+   "v0": 32.835333333333324,
+   "dur": 4.761083333333334,
+   "words": [
+    [
+     "It's",
+     0.01,
+     0.23
+    ],
+    [
+     "getting",
+     0.23,
+     0.62
+    ],
+    [
+     "late,",
+     0.62,
+     1.08
+    ],
+    [
+     "and",
+     1.08,
+     1.26
+    ],
+    [
+     "the",
+     1.26,
+     1.32
+    ],
+    [
+     "stars",
+     1.32,
+     1.97
+    ],
+    [
+     "are",
+     1.97,
+     2.14
+    ],
+    [
+     "out.",
+     2.14,
+     2.55
+    ],
+    [
+     "Where",
+     2.99,
+     3.11
+    ],
+    [
+     "does",
+     3.11,
+     3.25
+    ],
+    [
+     "a",
+     3.25,
+     3.28
+    ],
+    [
+     "little",
+     3.28,
+     3.53
+    ],
+    [
+     "bear",
+     3.53,
+     3.86
+    ],
+    [
+     "cub",
+     3.86,
+     4.2
+    ],
+    [
+     "sleep?",
+     4.2,
+     4.76
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 7 cubs sleep",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowhill",
+   "say": "Good morning! Wait, two big branches are walking across the snow! How can that be?",
+   "t0": 37.8125,
+   "t1": 44.63866666666665,
+   "v0": 38.11641666666665,
+   "dur": 6.12225,
+   "words": [
+    [
+     "Good",
+     0.01,
+     0.21
+    ],
+    [
+     "morning!",
+     0.21,
+     0.81
+    ],
+    [
+     "Wait,",
+     1.09,
+     1.59
+    ],
+    [
+     "two",
+     1.76,
+     2.01
+    ],
+    [
+     "big",
+     2.01,
+     2.26
+    ],
+    [
+     "branches",
+     2.26,
+     2.85
+    ],
+    [
+     "are",
+     2.85,
+     2.97
+    ],
+    [
+     "walking",
+     2.97,
+     3.47
+    ],
+    [
+     "across",
+     3.47,
+     3.9
+    ],
+    [
+     "the",
+     3.9,
+     3.99
+    ],
+    [
+     "snow!",
+     3.99,
+     4.6
+    ],
+    [
+     "How",
+     5.07,
+     5.27
+    ],
+    [
+     "can",
+     5.27,
+     5.54
+    ],
+    [
+     "that",
+     5.54,
+     5.76
+    ],
+    [
+     "be?",
+     5.76,
+     6.12
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 8 branches",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1970 @@
+{
+ "id": "zc_ep36_short1",
+ "total": 93.70712500000006,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.7,
+  "shots": 17,
+  "visual_changes": 116,
+  "mean_gap": 0.81,
+  "longest_gap": 4.74,
+  "longest_gap_at": 45.2,
+  "over_6s": [],
+  "places": [
+   "savanna",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 10,
+  "longest_without_question": 18.8,
+  "first_words_at": 0.42,
+  "shot_mean": 5.51,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "184/184",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 33.5,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny savanna hook: whose long nose?"
+  ],
+  [
+   0.1,
+   "action",
+   "the trunk curls"
+  ],
+  [
+   0.8,
+   "action",
+   "the trunk tip sniffs"
+  ],
+  [
+   4.53,
+   "word",
+   "?"
+  ],
+  [
+   5.31,
+   "new shot",
+   "the sunny savanna nose 1"
+  ],
+  [
+   5.41,
+   "action",
+   "it drifts"
+  ],
+  [
+   7.76,
+   "word",
+   "LONG!"
+  ],
+  [
+   9.0,
+   "action",
+   "the trunk curls"
+  ],
+  [
+   9.0,
+   "word",
+   "CURLY!"
+  ],
+  [
+   10.76,
+   "action",
+   "air goes in, sniff"
+  ],
+  [
+   10.76,
+   "action",
+   "sniff lines show"
+  ],
+  [
+   10.76,
+   "action",
+   "the trunk tip sniffs"
+  ],
+  [
+   12.5,
+   "new shot",
+   "the sunny savanna question 1a"
+  ],
+  [
+   12.6,
+   "action",
+   "the trunk curls"
+  ],
+  [
+   13.09,
+   "sign",
+   "ELEPHANT"
+  ],
+  [
+   13.44,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   15.88,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.56,
+   "thinking dot",
+   "2"
+  ],
+  [
+   17.23,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.72,
+   "answer",
+   "ELEPHANT"
+  ],
+  [
+   19.06,
+   "new shot",
+   "the sunny savanna it is Tumble"
+  ],
+  [
+   19.11,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   19.14,
+   "action",
+   "the rock moves away: it is Tumble"
+  ],
+  [
+   19.77,
+   "word",
+   "ELEPHANT!"
+  ],
+  [
+   20.69,
+   "action",
+   "tumble lifts his trunk"
+  ],
+  [
+   21.13,
+   "action",
+   "tumble nods"
+  ],
+  [
+   23.44,
+   "new shot",
+   "the sunny savanna the trunk is his nose"
+  ],
+  [
+   23.49,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   25.79,
+   "action",
+   "tumble sniffs with his trunk"
+  ],
+  [
+   26.55,
+   "word",
+   "NOSE!"
+  ],
+  [
+   27.5,
+   "new place",
+   "the picture board (pink) board: nose and lip"
+  ],
+  [
+   28.49,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.49,
+   "word",
+   "NOSE"
+  ],
+  [
+   29.95,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   29.95,
+   "word",
+   "LIP"
+  ],
+  [
+   30.18,
+   "action",
+   "the two cards come together"
+  ],
+  [
+   30.18,
+   "word",
+   "TOGETHER!"
+  ],
+  [
+   31.25,
+   "new place",
+   "the sunny savanna question 1b"
+  ],
+  [
+   34.08,
+   "action",
+   "tumble sniffs with his trunk"
+  ],
+  [
+   34.08,
+   "sign",
+   "TRUNK"
+  ],
+  [
+   34.43,
+   "sign",
+   "EARS"
+  ],
+  [
+   35.03,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   36.09,
+   "thinking dot",
+   "1"
+  ],
+  [
+   36.77,
+   "thinking dot",
+   "2"
+  ],
+  [
+   37.44,
+   "thinking dot",
+   "3"
+  ],
+  [
+   37.93,
+   "answer",
+   "TRUNK"
+  ],
+  [
+   39.06,
+   "new shot",
+   "the sunny savanna breathe in and out"
+  ],
+  [
+   40.35,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   40.35,
+   "word",
+   "TWO!"
+  ],
+  [
+   43.28,
+   "action",
+   "air goes in"
+  ],
+  [
+   43.28,
+   "action",
+   "air goes in, sniff"
+  ],
+  [
+   43.8,
+   "action",
+   "air goes out"
+  ],
+  [
+   44.69,
+   "new place",
+   "the zoo gate breathe like Tumble"
+  ],
+  [
+   44.79,
+   "action",
+   "milo hops"
+  ],
+  [
+   45.17,
+   "action",
+   "Milo breathes in and out"
+  ],
+  [
+   45.17,
+   "word",
+   "IN!"
+  ],
+  [
+   49.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.56,
+   "new place",
+   "the sunny savanna question 1c"
+  ],
+  [
+   51.66,
+   "action",
+   "the smell lines wave"
+  ],
+  [
+   52.7,
+   "action",
+   "tumble sniffs with his trunk"
+  ],
+  [
+   54.21,
+   "sign",
+   "YES"
+  ],
+  [
+   54.56,
+   "sign",
+   "NO"
+  ],
+  [
+   55.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   56.46,
+   "thinking dot",
+   "2"
+  ],
+  [
+   57.13,
+   "thinking dot",
+   "3"
+  ],
+  [
+   57.62,
+   "answer",
+   "YES"
+  ],
+  [
+   58.75,
+   "new shot",
+   "the sunny savanna smells a fruit"
+  ],
+  [
+   58.85,
+   "action",
+   "the smell lines wave"
+  ],
+  [
+   59.04,
+   "word",
+   "YES!"
+  ],
+  [
+   59.59,
+   "action",
+   "tumble sniffs with his trunk"
+  ],
+  [
+   61.67,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   61.67,
+   "word",
+   "YUMMY!"
+  ],
+  [
+   62.03,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   62.81,
+   "new shot",
+   "the sunny savanna grab a leaf"
+  ],
+  [
+   63.94,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   63.94,
+   "word",
+   "GRAB!"
+  ],
+  [
+   65.73,
+   "action",
+   "tumble lifts his trunk"
+  ],
+  [
+   66.79,
+   "action",
+   "the leaf goes into his mouth"
+  ],
+  [
+   66.79,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   66.79,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   67.81,
+   "new shot",
+   "the sunny savanna count the leaves"
+  ],
+  [
+   69.52,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   69.52,
+   "word",
+   "1"
+  ],
+  [
+   69.8,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   69.8,
+   "word",
+   "2"
+  ],
+  [
+   70.01,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   70.01,
+   "word",
+   "3"
+  ],
+  [
+   70.67,
+   "action",
+   "it goes"
+  ],
+  [
+   70.67,
+   "action",
+   "it goes"
+  ],
+  [
+   70.67,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   70.67,
+   "action",
+   "tumble sniffs with his trunk"
+  ],
+  [
+   71.2,
+   "action",
+   "it goes"
+  ],
+  [
+   72.19,
+   "new place",
+   "the zoo at sunset swing your trunk"
+  ],
+  [
+   72.49,
+   "action",
+   "milo hops"
+  ],
+  [
+   74.45,
+   "action",
+   "Milo swings"
+  ],
+  [
+   74.45,
+   "word",
+   "SWING!"
+  ],
+  [
+   77.07,
+   "action",
+   "milo hops"
+  ],
+  [
+   78.75,
+   "new place",
+   "the sunny savanna say it: nose and lip"
+  ],
+  [
+   78.8,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   78.9,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   80.25,
+   "action",
+   "tumble sniffs with his trunk"
+  ],
+  [
+   81.59,
+   "action",
+   "tumble nods"
+  ],
+  [
+   82.5,
+   "new shot",
+   "the sunny savanna question 1d"
+  ],
+  [
+   84.28,
+   "action",
+   "tumble sniffs with his trunk"
+  ],
+  [
+   85.23,
+   "sign",
+   "NOSE"
+  ],
+  [
+   85.58,
+   "sign",
+   "TAIL"
+  ],
+  [
+   86.06,
+   "action",
+   "his tail swishes"
+  ],
+  [
+   87.1,
+   "thinking dot",
+   "1"
+  ],
+  [
+   87.77,
+   "thinking dot",
+   "2"
+  ],
+  [
+   88.45,
+   "thinking dot",
+   "3"
+  ],
+  [
+   88.93,
+   "answer",
+   "NOSE"
+  ],
+  [
+   90.31,
+   "new shot",
+   "the sunny savanna great job 1"
+  ],
+  [
+   90.33,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   91.24,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   91.24,
+   "word",
+   "GREAT!"
+  ],
+  [
+   92.4,
+   "action",
+   "tumble lifts his trunk"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "savanna",
+   "say": "A long nose is peeking out from behind the rock! Can you guess whose?",
+   "t0": 0.0,
+   "t1": 5.3125,
+   "v0": 0.42,
+   "dur": 4.669875,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.04
+    ],
+    [
+     "long",
+     0.04,
+     0.6
+    ],
+    [
+     "nose",
+     0.6,
+     1.03
+    ],
+    [
+     "is",
+     1.03,
+     1.17
+    ],
+    [
+     "peeking",
+     1.17,
+     1.64
+    ],
+    [
+     "out",
+     1.64,
+     1.86
+    ],
+    [
+     "from",
+     1.86,
+     2.04
+    ],
+    [
+     "behind",
+     2.04,
+     2.42
+    ],
+    [
+     "the",
+     2.42,
+     2.5
+    ],
+    [
+     "rock!",
+     2.5,
+     3.04
+    ],
+    [
+     "Can",
+     3.46,
+     3.63
+    ],
+    [
+     "you",
+     3.63,
+     3.74
+    ],
+    [
+     "guess",
+     3.74,
+     4.11
+    ],
+    [
+     "whose?",
+     4.11,
+     4.67
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: whose long nose?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the first nose. It is long and grey, and it curls up at the end. Sniff, sniff!",
+   "t0": 5.3125,
+   "t1": 12.5,
+   "v0": 5.629875,
+   "dur": 6.421208333333333,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.61
+    ],
+    [
+     "first",
+     0.61,
+     1.02
+    ],
+    [
+     "nose.",
+     1.02,
+     1.55
+    ],
+    [
+     "It",
+     1.87,
+     1.99
+    ],
+    [
+     "is",
+     1.99,
+     2.13
+    ],
+    [
+     "long",
+     2.13,
+     2.59
+    ],
+    [
+     "and",
+     2.59,
+     2.73
+    ],
+    [
+     "grey,",
+     2.73,
+     3.16
+    ],
+    [
+     "and",
+     3.16,
+     3.29
+    ],
+    [
+     "it",
+     3.29,
+     3.37
+    ],
+    [
+     "curls",
+     3.37,
+     3.77
+    ],
+    [
+     "up",
+     3.77,
+     3.91
+    ],
+    [
+     "at",
+     3.91,
+     3.99
+    ],
+    [
+     "the",
+     3.99,
+     4.12
+    ],
+    [
+     "end.",
+     4.12,
+     4.53
+    ],
+    [
+     "Sniff,",
+     5.13,
+     5.76
+    ],
+    [
+     "sniff!",
+     5.76,
+     6.42
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "nose 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Is it the elephant? Or is it the zebra?",
+   "t0": 12.5,
+   "t1": 19.0625,
+   "v0": 12.591083333333334,
+   "dur": 2.805125,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.22
+    ],
+    [
+     "it",
+     0.22,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.5
+    ],
+    [
+     "elephant?",
+     0.5,
+     1.21
+    ],
+    [
+     "Or",
+     1.47,
+     1.71
+    ],
+    [
+     "is",
+     1.71,
+     1.9
+    ],
+    [
+     "it",
+     1.9,
+     2.02
+    ],
+    [
+     "the",
+     2.02,
+     2.11
+    ],
+    [
+     "zebra?",
+     2.11,
+     2.8
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "It is the elephant! Hello, Tumble!",
+   "t0": 19.0625,
+   "t1": 23.4375,
+   "v0": 19.136208333333336,
+   "dur": 2.609166666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.27
+    ],
+    [
+     "is",
+     0.27,
+     0.49
+    ],
+    [
+     "the",
+     0.49,
+     0.63
+    ],
+    [
+     "elephant!",
+     0.63,
+     1.34
+    ],
+    [
+     "Hello,",
+     1.55,
+     1.99
+    ],
+    [
+     "Tumble!",
+     1.99,
+     2.609
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "it is Tumble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Here is the fun fact. Tumble's trunk is his nose!",
+   "t0": 23.4375,
+   "t1": 27.5,
+   "v0": 23.485375000000005,
+   "dur": 3.703,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.49
+    ],
+    [
+     "the",
+     0.49,
+     0.57
+    ],
+    [
+     "fun",
+     0.57,
+     0.92
+    ],
+    [
+     "fact.",
+     0.92,
+     1.52
+    ],
+    [
+     "Tumble's",
+     1.81,
+     2.3
+    ],
+    [
+     "trunk",
+     2.3,
+     2.7
+    ],
+    [
+     "is",
+     2.7,
+     2.86
+    ],
+    [
+     "his",
+     2.86,
+     3.06
+    ],
+    [
+     "nose!",
+     3.06,
+     3.7
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the trunk is his nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "A trunk is a nose, and a top lip, together!",
+   "t0": 27.5,
+   "t1": 31.25,
+   "v0": 27.728375000000007,
+   "dur": 3.0769166666666665,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "trunk",
+     0.1,
+     0.56
+    ],
+    [
+     "is",
+     0.56,
+     0.72
+    ],
+    [
+     "a",
+     0.72,
+     0.76
+    ],
+    [
+     "nose,",
+     0.76,
+     1.41
+    ],
+    [
+     "and",
+     1.61,
+     1.75
+    ],
+    [
+     "a",
+     1.75,
+     1.79
+    ],
+    [
+     "top",
+     1.79,
+     2.22
+    ],
+    [
+     "lip,",
+     2.22,
+     2.45
+    ],
+    [
+     "together!",
+     2.45,
+     3.077
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: nose and lip",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Where are Tumble's nostrils? On his trunk, or on his ears?",
+   "t0": 31.25,
+   "t1": 39.0625,
+   "v0": 31.345291666666675,
+   "dur": 4.260041666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.39
+    ],
+    [
+     "Where",
+     0.39,
+     0.61
+    ],
+    [
+     "are",
+     0.61,
+     0.67
+    ],
+    [
+     "Tumble's",
+     0.67,
+     1.18
+    ],
+    [
+     "nostrils?",
+     1.18,
+     2.06
+    ],
+    [
+     "On",
+     2.45,
+     2.56
+    ],
+    [
+     "his",
+     2.56,
+     2.73
+    ],
+    [
+     "trunk,",
+     2.73,
+     3.18
+    ],
+    [
+     "or",
+     3.18,
+     3.42
+    ],
+    [
+     "on",
+     3.42,
+     3.54
+    ],
+    [
+     "his",
+     3.54,
+     3.68
+    ],
+    [
+     "ears?",
+     3.68,
+     4.26
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "On his trunk! Two nostrils, at the very end. He breathes in, and out!",
+   "t0": 39.0625,
+   "t1": 44.6875,
+   "v0": 39.34533333333334,
+   "dur": 4.900041666666667,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.19
+    ],
+    [
+     "his",
+     0.19,
+     0.36
+    ],
+    [
+     "trunk!",
+     0.36,
+     1.0
+    ],
+    [
+     "Two",
+     1.0,
+     1.19
+    ],
+    [
+     "nostrils,",
+     1.19,
+     1.92
+    ],
+    [
+     "at",
+     1.92,
+     1.99
+    ],
+    [
+     "the",
+     1.99,
+     2.06
+    ],
+    [
+     "very",
+     2.06,
+     2.47
+    ],
+    [
+     "end.",
+     2.47,
+     2.89
+    ],
+    [
+     "He",
+     3.35,
+     3.47
+    ],
+    [
+     "breathes",
+     3.47,
+     3.93
+    ],
+    [
+     "in,",
+     3.93,
+     4.26
+    ],
+    [
+     "and",
+     4.26,
+     4.45
+    ],
+    [
+     "out!",
+     4.45,
+     4.9
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "breathe in and out",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Breathe in through your nose, like Tumble. In, and out!",
+   "t0": 44.6875,
+   "t1": 51.5625,
+   "v0": 44.78537500000001,
+   "dur": 3.6055,
+   "words": [
+    [
+     "Breathe",
+     0.0,
+     0.38
+    ],
+    [
+     "in",
+     0.38,
+     0.57
+    ],
+    [
+     "through",
+     0.57,
+     0.75
+    ],
+    [
+     "your",
+     0.75,
+     0.87
+    ],
+    [
+     "nose,",
+     0.87,
+     1.32
+    ],
+    [
+     "like",
+     1.32,
+     1.51
+    ],
+    [
+     "Tumble.",
+     1.51,
+     2.07
+    ],
+    [
+     "In,",
+     2.55,
+     2.9
+    ],
+    [
+     "and",
+     2.9,
+     3.08
+    ],
+    [
+     "out!",
+     3.08,
+     3.6
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "breathe like Tumble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Hmm. Can Tumble smell with his trunk? Yes, or no?",
+   "t0": 51.5625,
+   "t1": 58.75,
+   "v0": 51.730875000000005,
+   "dur": 3.5682916666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Can",
+     0.4,
+     0.64
+    ],
+    [
+     "Tumble",
+     0.64,
+     0.97
+    ],
+    [
+     "smell",
+     0.97,
+     1.32
+    ],
+    [
+     "with",
+     1.32,
+     1.44
+    ],
+    [
+     "his",
+     1.44,
+     1.61
+    ],
+    [
+     "trunk?",
+     1.61,
+     2.13
+    ],
+    [
+     "Yes,",
+     2.48,
+     2.96
+    ],
+    [
+     "or",
+     2.96,
+     3.14
+    ],
+    [
+     "no?",
+     3.14,
+     3.568
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Yes! Sniff, sniff! Tumble smells a yummy fruit.",
+   "t0": 58.75,
+   "t1": 62.8125,
+   "v0": 59.039166666666674,
+   "dur": 3.556125,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.55
+    ],
+    [
+     "Sniff,",
+     0.55,
+     0.84
+    ],
+    [
+     "sniff!",
+     0.84,
+     1.34
+    ],
+    [
+     "Tumble",
+     1.64,
+     2.02
+    ],
+    [
+     "smells",
+     2.02,
+     2.53
+    ],
+    [
+     "a",
+     2.53,
+     2.63
+    ],
+    [
+     "yummy",
+     2.63,
+     2.99
+    ],
+    [
+     "fruit.",
+     2.99,
+     3.556
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "smells a fruit",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "His trunk can grab food, too. He picks up a leaf, and munch!",
+   "t0": 62.8125,
+   "t1": 67.8125,
+   "v0": 63.135291666666674,
+   "dur": 4.221541666666667,
+   "words": [
+    [
+     "His",
+     0.01,
+     0.24
+    ],
+    [
+     "trunk",
+     0.24,
+     0.59
+    ],
+    [
+     "can",
+     0.59,
+     0.8
+    ],
+    [
+     "grab",
+     0.8,
+     1.15
+    ],
+    [
+     "food,",
+     1.15,
+     1.62
+    ],
+    [
+     "too.",
+     1.62,
+     2.04
+    ],
+    [
+     "He",
+     2.46,
+     2.59
+    ],
+    [
+     "picks",
+     2.59,
+     2.85
+    ],
+    [
+     "up",
+     2.85,
+     2.96
+    ],
+    [
+     "a",
+     2.96,
+     2.99
+    ],
+    [
+     "leaf,",
+     2.99,
+     3.48
+    ],
+    [
+     "and",
+     3.48,
+     3.65
+    ],
+    [
+     "munch!",
+     3.65,
+     4.22
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "grab a leaf",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Let's count the leaves. One, two, three! Yum, yum, yum!",
+   "t0": 67.8125,
+   "t1": 72.1875,
+   "v0": 67.89683333333335,
+   "dur": 4.055208333333334,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.69
+    ],
+    [
+     "leaves.",
+     0.69,
+     1.29
+    ],
+    [
+     "One,",
+     1.62,
+     1.9
+    ],
+    [
+     "two,",
+     1.9,
+     2.11
+    ],
+    [
+     "three!",
+     2.11,
+     2.77
+    ],
+    [
+     "Yum,",
+     2.77,
+     3.3
+    ],
+    [
+     "yum,",
+     3.3,
+     3.56
+    ],
+    [
+     "yum!",
+     3.56,
+     4.05
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Make a long trunk with your arm. Swing, swing!",
+   "t0": 72.1875,
+   "t1": 78.75,
+   "v0": 72.4920416666667,
+   "dur": 3.058666666666667,
+   "words": [
+    [
+     "Make",
+     0.0,
+     0.18
+    ],
+    [
+     "a",
+     0.18,
+     0.23
+    ],
+    [
+     "long",
+     0.23,
+     0.62
+    ],
+    [
+     "trunk",
+     0.62,
+     0.95
+    ],
+    [
+     "with",
+     0.95,
+     1.06
+    ],
+    [
+     "your",
+     1.06,
+     1.19
+    ],
+    [
+     "arm.",
+     1.19,
+     1.58
+    ],
+    [
+     "Swing,",
+     1.96,
+     2.45
+    ],
+    [
+     "swing!",
+     2.45,
+     3.059
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "swing your trunk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Say it with me. A trunk is a nose, and a lip!",
+   "t0": 78.75,
+   "t1": 82.5,
+   "v0": 78.89070833333336,
+   "dur": 3.1860416666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.59
+    ],
+    [
+     "me.",
+     0.59,
+     0.96
+    ],
+    [
+     "A",
+     1.3,
+     1.36
+    ],
+    [
+     "trunk",
+     1.36,
+     1.74
+    ],
+    [
+     "is",
+     1.74,
+     1.89
+    ],
+    [
+     "a",
+     1.89,
+     1.92
+    ],
+    [
+     "nose,",
+     1.92,
+     2.54
+    ],
+    [
+     "and",
+     2.54,
+     2.67
+    ],
+    [
+     "a",
+     2.67,
+     2.7
+    ],
+    [
+     "lip!",
+     2.7,
+     3.186
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: nose and lip",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "Quick check! What is an elephant's trunk? A nose, or a tail?",
+   "t0": 82.5,
+   "t1": 90.3125,
+   "v0": 82.61675000000004,
+   "dur": 3.997625,
+   "words": [
+    [
+     "Quick",
+     0.01,
+     0.27
+    ],
+    [
+     "check!",
+     0.27,
+     0.69
+    ],
+    [
+     "What",
+     0.69,
+     0.91
+    ],
+    [
+     "is",
+     0.91,
+     1.02
+    ],
+    [
+     "an",
+     1.02,
+     1.1
+    ],
+    [
+     "elephant's",
+     1.1,
+     1.66
+    ],
+    [
+     "trunk?",
+     1.66,
+     2.16
+    ],
+    [
+     "A",
+     2.55,
+     2.61
+    ],
+    [
+     "nose,",
+     2.61,
+     3.24
+    ],
+    [
+     "or",
+     3.24,
+     3.4
+    ],
+    [
+     "a",
+     3.4,
+     3.44
+    ],
+    [
+     "tail?",
+     3.44,
+     3.998
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "savanna",
+   "say": "A nose! Great job, friends! Toot!",
+   "t0": 90.3125,
+   "t1": 93.30712500000006,
+   "v0": 90.35437500000005,
+   "dur": 2.53275,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "nose!",
+     0.1,
+     0.77
+    ],
+    [
+     "Great",
+     0.89,
+     1.16
+    ],
+    [
+     "job,",
+     1.16,
+     1.53
+    ],
+    [
+     "friends!",
+     1.53,
+     2.05
+    ],
+    [
+     "Toot!",
+     2.05,
+     2.53
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

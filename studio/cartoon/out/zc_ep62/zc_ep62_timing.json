@@ -1,0 +1,7616 @@
+{
+ "id": "zc_ep62",
+ "total": 358.30216666666666,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625,
+  181.25,
+  181.875,
+  182.5,
+  183.125,
+  183.75,
+  184.375,
+  185.0,
+  185.625,
+  186.25,
+  186.875,
+  187.5,
+  188.125,
+  188.75,
+  189.375,
+  190.0,
+  190.625,
+  191.25,
+  191.875,
+  192.5,
+  193.125,
+  193.75,
+  194.375,
+  195.0,
+  195.625,
+  196.25,
+  196.875,
+  197.5,
+  198.125,
+  198.75,
+  199.375,
+  200.0,
+  200.625,
+  201.25,
+  201.875,
+  202.5,
+  203.125,
+  203.75,
+  204.375,
+  205.0,
+  205.625,
+  206.25,
+  206.875,
+  207.5,
+  208.125,
+  208.75,
+  209.375,
+  210.0,
+  210.625,
+  211.25,
+  211.875,
+  212.5,
+  213.125,
+  213.75,
+  214.375,
+  215.0,
+  215.625,
+  216.25,
+  216.875,
+  217.5,
+  218.125,
+  218.75,
+  219.375,
+  220.0,
+  220.625,
+  221.25,
+  221.875,
+  222.5,
+  223.125,
+  223.75,
+  224.375,
+  225.0,
+  225.625,
+  226.25,
+  226.875,
+  227.5,
+  228.125,
+  228.75,
+  229.375,
+  230.0,
+  230.625,
+  231.25,
+  231.875,
+  232.5,
+  233.125,
+  233.75,
+  234.375,
+  235.0,
+  235.625,
+  236.25,
+  236.875,
+  237.5,
+  238.125,
+  238.75,
+  239.375,
+  240.0,
+  240.625,
+  241.25,
+  241.875,
+  242.5,
+  243.125,
+  243.75,
+  244.375,
+  245.0,
+  245.625,
+  246.25,
+  246.875,
+  247.5,
+  248.125,
+  248.75,
+  249.375,
+  250.0,
+  250.625,
+  251.25,
+  251.875,
+  252.5,
+  253.125,
+  253.75,
+  254.375,
+  255.0,
+  255.625,
+  256.25,
+  256.875,
+  257.5,
+  258.125,
+  258.75,
+  259.375,
+  260.0,
+  260.625,
+  261.25,
+  261.875,
+  262.5,
+  263.125,
+  263.75,
+  264.375,
+  265.0,
+  265.625,
+  266.25,
+  266.875,
+  267.5,
+  268.125,
+  268.75,
+  269.375,
+  270.0,
+  270.625,
+  271.25,
+  271.875,
+  272.5,
+  273.125,
+  273.75,
+  274.375,
+  275.0,
+  275.625,
+  276.25,
+  276.875,
+  277.5,
+  278.125,
+  278.75,
+  279.375,
+  280.0,
+  280.625,
+  281.25,
+  281.875,
+  282.5,
+  283.125,
+  283.75,
+  284.375,
+  285.0,
+  285.625,
+  286.25,
+  286.875,
+  287.5,
+  288.125,
+  288.75,
+  289.375,
+  290.0,
+  290.625,
+  291.25,
+  291.875,
+  292.5,
+  293.125,
+  293.75,
+  294.375,
+  295.0,
+  295.625,
+  296.25,
+  296.875,
+  297.5,
+  298.125,
+  298.75,
+  299.375,
+  300.0,
+  300.625,
+  301.25,
+  301.875,
+  302.5,
+  303.125,
+  303.75,
+  304.375,
+  305.0,
+  305.625,
+  306.25,
+  306.875,
+  307.5,
+  308.125,
+  308.75,
+  309.375,
+  310.0,
+  310.625,
+  311.25,
+  311.875,
+  312.5,
+  313.125,
+  313.75,
+  314.375,
+  315.0,
+  315.625,
+  316.25,
+  316.875,
+  317.5,
+  318.125,
+  318.75,
+  319.375,
+  320.0,
+  320.625,
+  321.25,
+  321.875,
+  322.5,
+  323.125,
+  323.75,
+  324.375,
+  325.0,
+  325.625,
+  326.25,
+  326.875,
+  327.5,
+  328.125,
+  328.75,
+  329.375,
+  330.0,
+  330.625,
+  331.25,
+  331.875,
+  332.5,
+  333.125,
+  333.75,
+  334.375,
+  335.0,
+  335.625,
+  336.25,
+  336.875,
+  337.5,
+  338.125,
+  338.75,
+  339.375,
+  340.0,
+  340.625,
+  341.25,
+  341.875,
+  342.5,
+  343.125,
+  343.75,
+  344.375,
+  345.0,
+  345.625,
+  346.25,
+  346.875,
+  347.5,
+  348.125,
+  348.75,
+  349.375,
+  350.0,
+  350.625,
+  351.25,
+  351.875,
+  352.5,
+  353.125,
+  353.75,
+  354.375,
+  355.0,
+  355.625,
+  356.25,
+  356.875,
+  357.5,
+  358.125
+ ],
+ "plan": {
+  "length": 358.3,
+  "shots": 52,
+  "visual_changes": 427,
+  "mean_gap": 0.84,
+  "longest_gap": 5.39,
+  "longest_gap_at": 242.9,
+  "over_6s": [],
+  "places": [
+   "canopy_rain",
+   "intro_gate",
+   "intro_logo",
+   "figtree",
+   "canopy",
+   "canopy_eve",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue",
+   "paper_pink"
+  ],
+  "questions": 3,
+  "longest_without_question": 302.2,
+  "first_words_at": 0.42,
+  "shot_mean": 6.89,
+  "main_intro": {
+   "at": [
+    20.0,
+    342.8
+   ],
+   "seconds": 30.2
+  },
+  "quiz": {
+   "questions": 2,
+   "at": [
+    302.2,
+    313.4
+   ]
+  },
+  "lines_from_earlier_episodes": [],
+  "fails": [],
+  "words_placed": "803/803",
+  "sync": {
+   "pauses_checked": 75,
+   "onset_err_mean_ms": 24.9,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 51,
+   "cuts_on_the_half_beat": 51,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the treetops in the rain hook: the leaf umbrella in the rain"
+  ],
+  [
+   0.02,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   0.4,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   0.4,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   0.4,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   0.4,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   1.96,
+   "word",
+   "A LEAF!"
+  ],
+  [
+   4.82,
+   "word",
+   "DRIP, DROP!"
+  ],
+  [
+   8.65,
+   "action",
+   "she shakes the leaf"
+  ],
+  [
+   10.94,
+   "new shot",
+   "the treetops in the rain hook: Milo"
+  ],
+  [
+   10.96,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   11.25,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   11.25,
+   "word",
+   "MILO!"
+  ],
+  [
+   13.51,
+   "action",
+   "milo hops"
+  ],
+  [
+   14.88,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   14.88,
+   "word",
+   "A RAINY DAY"
+  ],
+  [
+   18.76,
+   "word",
+   "UP HIGH!"
+  ],
+  [
+   20.0,
+   "action",
+   "a hot-air balloon rises far away"
+  ],
+  [
+   20.0,
+   "action",
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   20.0,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   20.0,
+   "new place",
+   "the zoo gate (main intro) INTRO 1: the sky"
+  ],
+  [
+   20.05,
+   "action",
+   "Milo flies across the sky, under the sun"
+  ],
+  [
+   20.8,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   23.44,
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
+  ],
+  [
+   23.63,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   23.91,
+   "action",
+   "a flower pops up"
+  ],
+  [
+   23.94,
+   "action",
+   "mango pops up"
+  ],
+  [
+   24.26,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   24.38,
+   "action",
+   "Milo swoops in and lands on the arch"
+  ],
+  [
+   24.57,
+   "action",
+   "tula pops up"
+  ],
+  [
+   24.88,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   25.0,
+   "action",
+   "sandy nods"
+  ],
+  [
+   25.0,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   25.19,
+   "action",
+   "clover pops up"
+  ],
+  [
+   25.31,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   25.31,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   25.51,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   25.78,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   26.25,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   26.56,
+   "action",
+   "out of the flash"
+  ],
+  [
+   26.56,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   26.56,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   26.75,
+   "action",
+   "the badge pops"
+  ],
+  [
+   27.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   27.48,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   27.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   27.79,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   27.95,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   28.1,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   28.26,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   28.41,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   28.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   28.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   28.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   28.75,
+   "action",
+   "a firework"
+  ],
+  [
+   28.75,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   28.91,
+   "action",
+   "a firework"
+  ],
+  [
+   29.06,
+   "action",
+   "confetti"
+  ],
+  [
+   29.06,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   29.16,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   29.37,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   29.49,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   29.69,
+   "action",
+   "a firework"
+  ],
+  [
+   29.88,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   30.19,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   30.31,
+   "action",
+   "a firework"
+  ],
+  [
+   30.5,
+   "action",
+   "mango pops up"
+  ],
+  [
+   30.5,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   30.82,
+   "action",
+   "clover pops up"
+  ],
+  [
+   30.82,
+   "action",
+   "tula pops up"
+  ],
+  [
+   30.94,
+   "action",
+   "a firework"
+  ],
+  [
+   31.13,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   31.25,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   31.41,
+   "action",
+   "a firework"
+  ],
+  [
+   31.88,
+   "action",
+   "a firework"
+  ],
+  [
+   31.88,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   32.0,
+   "action",
+   "T word lights up"
+  ],
+  [
+   32.02,
+   "action",
+   "a firework"
+  ],
+  [
+   32.18,
+   "action",
+   "A word lights up"
+  ],
+  [
+   32.9,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   33.38,
+   "action",
+   "Milo flips"
+  ],
+  [
+   33.38,
+   "action",
+   "a firework"
+  ],
+  [
+   33.38,
+   "action",
+   "confetti"
+  ],
+  [
+   33.38,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   33.38,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   33.38,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   33.5,
+   "action",
+   "a firework"
+  ],
+  [
+   33.68,
+   "action",
+   "a firework"
+  ],
+  [
+   33.68,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   33.8,
+   "action",
+   "a firework"
+  ],
+  [
+   34.69,
+   "new place",
+   "the fruit tree the fruit tree: Mango visits Lulu"
+  ],
+  [
+   34.71,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   34.89,
+   "action",
+   "mango walks"
+  ],
+  [
+   39.76,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   43.0,
+   "action",
+   "lulu hops"
+  ],
+  [
+   43.0,
+   "word",
+   "ORANGE HAIR"
+  ],
+  [
+   44.38,
+   "new shot",
+   "the fruit tree Mango: a picnic (the goal)"
+  ],
+  [
+   44.4,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   45.8,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   48.77,
+   "action",
+   "mango hops"
+  ],
+  [
+   48.77,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   48.77,
+   "word",
+   "A PICNIC!"
+  ],
+  [
+   51.25,
+   "new shot",
+   "the fruit tree Milo flutters down"
+  ],
+  [
+   51.27,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   51.45,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   51.45,
+   "action",
+   "milo flies"
+  ],
+  [
+   51.77,
+   "word",
+   "FLUTTER!"
+  ],
+  [
+   53.04,
+   "action",
+   "lulu looks"
+  ],
+  [
+   55.8,
+   "action",
+   "milo hops"
+  ],
+  [
+   58.12,
+   "new shot",
+   "the fruit tree Lulu picks fruit with one long arm"
+  ],
+  [
+   58.68,
+   "action",
+   "she reaches with a long arm"
+  ],
+  [
+   60.03,
+   "action",
+   "lulu looks"
+  ],
+  [
+   61.62,
+   "action",
+   "lulu looks"
+  ],
+  [
+   63.27,
+   "action",
+   "lulu hops"
+  ],
+  [
+   63.27,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   63.27,
+   "action",
+   "lulu nods"
+  ],
+  [
+   63.27,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   64.69,
+   "new place",
+   "the picture board fact: they live high in the trees and eat fruit"
+  ],
+  [
+   66.38,
+   "action",
+   "the rtop is ringed"
+  ],
+  [
+   66.38,
+   "word",
+   "HIGH IN THE TREES"
+  ],
+  [
+   69.78,
+   "action",
+   "the arrow points up"
+  ],
+  [
+   72.86,
+   "word",
+   "LOTS OF FRUIT"
+  ],
+  [
+   73.75,
+   "new place",
+   "the fruit tree Milo: look at her arms"
+  ],
+  [
+   73.77,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   73.77,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   76.47,
+   "action",
+   "milo hops"
+  ],
+  [
+   76.47,
+   "word",
+   "SO LONG!"
+  ],
+  [
+   78.78,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   79.69,
+   "new place",
+   "the picture board (blue) fact: arms much longer than legs"
+  ],
+  [
+   80.95,
+   "action",
+   "the rarm is ringed"
+  ],
+  [
+   82.12,
+   "word",
+   "LONG ARMS"
+  ],
+  [
+   82.93,
+   "action",
+   "the rleg is ringed"
+  ],
+  [
+   82.93,
+   "word",
+   "SHORT LEGS"
+  ],
+  [
+   88.12,
+   "new place",
+   "the fruit tree Lulu swings under the branch"
+  ],
+  [
+   88.14,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   88.33,
+   "action",
+   "Lulu swings under the branch"
+  ],
+  [
+   91.35,
+   "word",
+   "SWING!"
+  ],
+  [
+   95.62,
+   "new shot",
+   "the fruit tree Mango: a drop on my nose"
+  ],
+  [
+   95.64,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   95.89,
+   "action",
+   "mango hops"
+  ],
+  [
+   98.36,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   100.81,
+   "action",
+   "a raindrop falls"
+  ],
+  [
+   100.81,
+   "picture",
+   "dp"
+  ],
+  [
+   100.81,
+   "word",
+   "PLIP!"
+  ],
+  [
+   102.16,
+   "action",
+   "mango looks"
+  ],
+  [
+   103.12,
+   "new shot",
+   "the fruit tree grey clouds roll in"
+  ],
+  [
+   103.33,
+   "action",
+   "grey clouds roll in"
+  ],
+  [
+   105.32,
+   "action",
+   "lulu looks"
+  ],
+  [
+   107.72,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   107.72,
+   "word",
+   "DRIP, DRIP!"
+  ],
+  [
+   110.13,
+   "action",
+   "lulu looks"
+  ],
+  [
+   110.94,
+   "new place",
+   "the treetops in the rain Mango: where can we keep dry?"
+  ],
+  [
+   110.96,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   111.33,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   113.11,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   113.7,
+   "word",
+   "KEEP DRY?"
+  ],
+  [
+   115.16,
+   "action",
+   "mango nods"
+  ],
+  [
+   116.25,
+   "new shot",
+   "the treetops in the rain Lulu spots the biggest leaf (part 1 ends)"
+  ],
+  [
+   116.74,
+   "action",
+   "lulu looks"
+  ],
+  [
+   119.11,
+   "action",
+   "lulu looks"
+  ],
+  [
+   119.86,
+   "action",
+   "lulu looks wow"
+  ],
+  [
+   119.86,
+   "word",
+   "THE BIG LEAF!"
+  ],
+  [
+   122.19,
+   "new shot",
+   "the treetops in the rain Lulu snaps off the leaf and lifts it"
+  ],
+  [
+   124.98,
+   "action",
+   "she reaches with a long arm"
+  ],
+  [
+   126.77,
+   "word",
+   "SNAP!"
+  ],
+  [
+   128.63,
+   "action",
+   "the leaf goes up over her head"
+  ],
+  [
+   130.38,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   131.25,
+   "new shot",
+   "the treetops in the rain the drops run off: Lulu stays dry"
+  ],
+  [
+   131.27,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   131.33,
+   "word",
+   "PLIP, PLOP!"
+  ],
+  [
+   133.38,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   133.38,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   133.38,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   133.38,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   135.64,
+   "action",
+   "lulu looks"
+  ],
+  [
+   136.95,
+   "action",
+   "lulu looks"
+  ],
+  [
+   136.95,
+   "word",
+   "DRY!"
+  ],
+  [
+   139.53,
+   "action",
+   "lulu nods"
+  ],
+  [
+   140.31,
+   "new place",
+   "the picture board (pink) fact: big leaves as umbrellas"
+  ],
+  [
+   143.32,
+   "word",
+   "RAIN!"
+  ],
+  [
+   145.09,
+   "action",
+   "the rleaf is ringed"
+  ],
+  [
+   147.27,
+   "word",
+   "AN UMBRELLA!"
+  ],
+  [
+   148.44,
+   "new place",
+   "the treetops in the rain Mango: I'm still wet"
+  ],
+  [
+   148.46,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   148.92,
+   "action",
+   "mango hops"
+  ],
+  [
+   149.92,
+   "word",
+   "CLEVER!"
+  ],
+  [
+   150.69,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   152.1,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   153.75,
+   "new shot",
+   "the treetops in the rain Lulu gives Mango a leaf"
+  ],
+  [
+   154.51,
+   "action",
+   "she reaches with a long arm"
+  ],
+  [
+   159.26,
+   "action",
+   "the leaf goes over Mango"
+  ],
+  [
+   159.26,
+   "word",
+   "FOR YOU!"
+  ],
+  [
+   159.78,
+   "action",
+   "mango hops"
+  ],
+  [
+   159.78,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   160.62,
+   "new shot",
+   "the treetops in the rain Mango under her own leaf"
+  ],
+  [
+   160.65,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   162.71,
+   "action",
+   "mango hops"
+  ],
+  [
+   162.71,
+   "word",
+   "ME TOO!"
+  ],
+  [
+   164.61,
+   "action",
+   "the drops tap the leaf"
+  ],
+  [
+   166.88,
+   "new shot",
+   "the treetops in the rain Milo: room for me?"
+  ],
+  [
+   166.9,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   166.9,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   169.16,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   169.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   169.39,
+   "word",
+   "ROOM FOR ME?"
+  ],
+  [
+   172.19,
+   "new shot",
+   "the treetops in the rain Milo snuggles under Lulu's leaf"
+  ],
+  [
+   172.39,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   172.39,
+   "action",
+   "milo flies"
+  ],
+  [
+   175.04,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   176.66,
+   "action",
+   "lulu looks"
+  ],
+  [
+   177.78,
+   "action",
+   "lulu nods"
+  ],
+  [
+   177.78,
+   "word",
+   "COSY!"
+  ],
+  [
+   179.69,
+   "new shot",
+   "the treetops in the rain the tiny waterfall"
+  ],
+  [
+   181.16,
+   "action",
+   "she shakes the leaf"
+  ],
+  [
+   182.15,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   182.15,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   182.15,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   182.15,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   185.83,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   185.83,
+   "word",
+   "SPLISH!"
+  ],
+  [
+   186.88,
+   "new shot",
+   "the treetops in the rain Mango: pitter, patter"
+  ],
+  [
+   186.9,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   187.06,
+   "action",
+   "mango looks"
+  ],
+  [
+   190.55,
+   "action",
+   "the leaf taps"
+  ],
+  [
+   190.55,
+   "word",
+   "PITTER, PATTER!"
+  ],
+  [
+   191.04,
+   "action",
+   "mango nods"
+  ],
+  [
+   192.5,
+   "new shot",
+   "the treetops in the rain they watch the rain together"
+  ],
+  [
+   192.52,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   192.52,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   193.5,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   193.5,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   193.5,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   193.5,
+   "action",
+   "a raindrop runs off the leaf"
+  ],
+  [
+   194.86,
+   "word",
+   "TOGETHER"
+  ],
+  [
+   200.0,
+   "new place",
+   "the treetops the rain stops, the sun peeks out (part 2 ends)"
+  ],
+  [
+   201.83,
+   "action",
+   "mango looks"
+  ],
+  [
+   203.74,
+   "action",
+   "lulu looks"
+  ],
+  [
+   205.28,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   206.9,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   206.9,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   206.9,
+   "action",
+   "milo flies"
+  ],
+  [
+   206.9,
+   "word",
+   "SUNSHINE!"
+  ],
+  [
+   207.24,
+   "action",
+   "lulu looks"
+  ],
+  [
+   208.44,
+   "new shot",
+   "the treetops the leaf is a sunshade now"
+  ],
+  [
+   208.46,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   211.87,
+   "action",
+   "she shakes the leaf"
+  ],
+  [
+   215.53,
+   "action",
+   "lulu nods"
+  ],
+  [
+   215.53,
+   "word",
+   "SUNSHADE!"
+  ],
+  [
+   216.56,
+   "new place",
+   "the treetops at sunset sunset: Lulu's mom arrives"
+  ],
+  [
+   220.78,
+   "action",
+   "mom walks"
+  ],
+  [
+   224.33,
+   "action",
+   "lulu hops"
+  ],
+  [
+   224.33,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   224.33,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   224.33,
+   "word",
+   "MOM!"
+  ],
+  [
+   225.31,
+   "new shot",
+   "the treetops at sunset Mango: where do they sleep?"
+  ],
+  [
+   225.33,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   225.42,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   227.19,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   228.9,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   229.86,
+   "word",
+   "SLEEP?"
+  ],
+  [
+   232.19,
+   "new shot",
+   "the treetops at sunset Mom bends branches into a nest"
+  ],
+  [
+   233.19,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   233.32,
+   "action",
+   "she bends a branch in"
+  ],
+  [
+   233.94,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   234.69,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   235.44,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   236.19,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   236.94,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   239.67,
+   "action",
+   "mom looks happy"
+  ],
+  [
+   239.67,
+   "word",
+   "A NEST!"
+  ],
+  [
+   240.62,
+   "new place",
+   "the picture board (blue) fact: nests of leafy branches, a new one almost every night"
+  ],
+  [
+   242.42,
+   "action",
+   "the rnest is ringed"
+  ],
+  [
+   242.92,
+   "word",
+   "LEAFY NEST"
+  ],
+  [
+   248.31,
+   "word",
+   "EVERY NIGHT"
+  ],
+  [
+   249.38,
+   "new place",
+   "the treetops at sunset Lulu copies her mom"
+  ],
+  [
+   250.08,
+   "action",
+   "lulu looks"
+  ],
+  [
+   253.41,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   253.41,
+   "action",
+   "she bends a branch in"
+  ],
+  [
+   256.17,
+   "word",
+   "JUST LIKE MOM"
+  ],
+  [
+   256.61,
+   "action",
+   "mom nods"
+  ],
+  [
+   257.19,
+   "new shot",
+   "the treetops at sunset Milo: her mom teaches her"
+  ],
+  [
+   257.21,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   257.21,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   258.64,
+   "action",
+   "milo hops"
+  ],
+  [
+   258.64,
+   "word",
+   "MOM TEACHES"
+  ],
+  [
+   261.35,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   263.17,
+   "action",
+   "milo hops"
+  ],
+  [
+   264.8,
+   "action",
+   "milo hops"
+  ],
+  [
+   264.8,
+   "word",
+   "FRUIT AND NESTS"
+  ],
+  [
+   265.62,
+   "new shot",
+   "the treetops at sunset Mango: many years with mom"
+  ],
+  [
+   265.64,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   267.96,
+   "action",
+   "mango nods"
+  ],
+  [
+   267.96,
+   "word",
+   "MANY YEARS"
+  ],
+  [
+   270.45,
+   "action",
+   "mango hops"
+  ],
+  [
+   271.56,
+   "new shot",
+   "the treetops at sunset the leaf roof (callback)"
+  ],
+  [
+   273.15,
+   "action",
+   "she reaches with a long arm"
+  ],
+  [
+   276.42,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   276.42,
+   "action",
+   "the leaf goes on as a roof"
+  ],
+  [
+   276.42,
+   "word",
+   "A LEAF ROOF!"
+  ],
+  [
+   279.69,
+   "new shot",
+   "the treetops at sunset Milo: the answer"
+  ],
+  [
+   279.71,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   281.92,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   283.97,
+   "action",
+   "milo hops"
+  ],
+  [
+   283.97,
+   "word",
+   "KEEP DRY!"
+  ],
+  [
+   287.25,
+   "action",
+   "milo hops"
+  ],
+  [
+   287.25,
+   "word",
+   "A ROOF TOO!"
+  ],
+  [
+   288.44,
+   "new shot",
+   "the treetops at sunset Lulu falls asleep in her nest"
+  ],
+  [
+   288.46,
+   "action",
+   "lulu looks sleepy"
+  ],
+  [
+   292.38,
+   "action",
+   "she closes her eyes"
+  ],
+  [
+   294.99,
+   "word",
+   "GOOD NIGHT!"
+  ],
+  [
+   296.25,
+   "new place",
+   "the zoo at sunset quiz time"
+  ],
+  [
+   296.57,
+   "action",
+   "milo hops"
+  ],
+  [
+   296.57,
+   "word",
+   "QUIZ TIME!"
+  ],
+  [
+   298.14,
+   "action",
+   "milo hops"
+  ],
+  [
+   300.99,
+   "action",
+   "milo hops"
+  ],
+  [
+   302.19,
+   "new place",
+   "the picture board (blue) quiz 1"
+  ],
+  [
+   302.59,
+   "action",
+   "the rnest is ringed"
+  ],
+  [
+   303.79,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   305.7,
+   "sign",
+   "MOM"
+  ],
+  [
+   305.79,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   306.05,
+   "sign",
+   "FISH"
+  ],
+  [
+   306.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   307.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   308.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   308.63,
+   "answer",
+   "MOM"
+  ],
+  [
+   310.0,
+   "new shot",
+   "the picture board (blue) quiz 1: mom"
+  ],
+  [
+   310.06,
+   "word",
+   "MOM!"
+  ],
+  [
+   310.1,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   310.4,
+   "action",
+   "the rnest is ringed"
+  ],
+  [
+   313.44,
+   "new place",
+   "the picture board quiz 2"
+  ],
+  [
+   313.84,
+   "action",
+   "the rtop is ringed"
+  ],
+  [
+   315.04,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   317.04,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   317.25,
+   "sign",
+   "SEA"
+  ],
+  [
+   317.6,
+   "sign",
+   "TREES"
+  ],
+  [
+   318.23,
+   "thinking dot",
+   "1"
+  ],
+  [
+   318.91,
+   "thinking dot",
+   "2"
+  ],
+  [
+   319.58,
+   "thinking dot",
+   "3"
+  ],
+  [
+   320.07,
+   "answer",
+   "TREES"
+  ],
+  [
+   321.25,
+   "new shot",
+   "the picture board quiz 2: trees"
+  ],
+  [
+   321.35,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   321.5,
+   "word",
+   "TREES!"
+  ],
+  [
+   321.65,
+   "action",
+   "the rtop is ringed"
+  ],
+  [
+   325.0,
+   "new place",
+   "the treetops at sunset goodbye Lulu and Mango"
+  ],
+  [
+   325.02,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   325.02,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   325.29,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   325.29,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   327.62,
+   "action",
+   "mango hops"
+  ],
+  [
+   331.21,
+   "action",
+   "milo hops"
+  ],
+  [
+   332.19,
+   "new place",
+   "the zoo at sunset goodbye: like and subscribe"
+  ],
+  [
+   332.41,
+   "action",
+   "milo hops"
+  ],
+  [
+   332.41,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   337.57,
+   "action",
+   "milo hops"
+  ],
+  [
+   342.81,
+   "action",
+   "a hot-air balloon rises far away"
+  ],
+  [
+   342.81,
+   "action",
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   342.81,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   342.81,
+   "new place",
+   "the zoo gate (main intro) INTRO 1: the sky"
+  ],
+  [
+   342.86,
+   "action",
+   "Milo flies across the sky, under the sun"
+  ],
+  [
+   343.61,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   345.94,
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
+  ],
+  [
+   346.13,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   346.41,
+   "action",
+   "a flower pops up"
+  ],
+  [
+   346.44,
+   "action",
+   "mango pops up"
+  ],
+  [
+   346.76,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   346.88,
+   "action",
+   "Milo swoops in and lands on the arch"
+  ],
+  [
+   347.07,
+   "action",
+   "tula pops up"
+  ],
+  [
+   347.38,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   347.5,
+   "action",
+   "sandy nods"
+  ],
+  [
+   347.5,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   347.69,
+   "action",
+   "clover pops up"
+  ],
+  [
+   347.81,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   347.81,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   348.01,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   348.28,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   348.75,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   349.06,
+   "action",
+   "out of the flash"
+  ],
+  [
+   349.06,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   349.06,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   349.25,
+   "action",
+   "the badge pops"
+  ],
+  [
+   349.82,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   349.98,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   350.13,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   350.29,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   350.45,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   350.6,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   350.76,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   350.91,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   350.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   350.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   350.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   351.25,
+   "action",
+   "a firework"
+  ],
+  [
+   351.25,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   351.41,
+   "action",
+   "a firework"
+  ],
+  [
+   351.56,
+   "action",
+   "confetti"
+  ],
+  [
+   351.56,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   351.66,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   351.87,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   351.99,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   352.19,
+   "action",
+   "a firework"
+  ],
+  [
+   352.38,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   352.69,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   352.81,
+   "action",
+   "a firework"
+  ],
+  [
+   353.0,
+   "action",
+   "mango pops up"
+  ],
+  [
+   353.0,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   353.32,
+   "action",
+   "clover pops up"
+  ],
+  [
+   353.32,
+   "action",
+   "tula pops up"
+  ],
+  [
+   353.44,
+   "action",
+   "a firework"
+  ],
+  [
+   353.63,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   353.75,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   353.91,
+   "action",
+   "a firework"
+  ],
+  [
+   354.38,
+   "action",
+   "a firework"
+  ],
+  [
+   354.38,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   354.5,
+   "action",
+   "T word lights up"
+  ],
+  [
+   354.51,
+   "action",
+   "a firework"
+  ],
+  [
+   354.68,
+   "action",
+   "A word lights up"
+  ],
+  [
+   355.39,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   355.88,
+   "action",
+   "Milo flips"
+  ],
+  [
+   355.88,
+   "action",
+   "a firework"
+  ],
+  [
+   355.88,
+   "action",
+   "confetti"
+  ],
+  [
+   355.88,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   355.88,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   355.88,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   356.0,
+   "action",
+   "a firework"
+  ],
+  [
+   356.18,
+   "action",
+   "a firework"
+  ],
+  [
+   356.18,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   356.3,
+   "action",
+   "a firework"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "canopy_rain",
+   "say": "Why do orangutans use leaf umbrellas? Look! The rain pours down, and this little orangutan holds a giant leaf over her head!",
+   "t0": 0.0,
+   "t1": 10.9375,
+   "v0": 0.42,
+   "dur": 10.0975,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.28
+    ],
+    [
+     "do",
+     0.28,
+     0.45
+    ],
+    [
+     "orangutans",
+     0.45,
+     1.3
+    ],
+    [
+     "use",
+     1.3,
+     1.54
+    ],
+    [
+     "leaf",
+     1.54,
+     1.87
+    ],
+    [
+     "umbrellas?",
+     1.87,
+     2.78
+    ],
+    [
+     "Look!",
+     3.29,
+     3.76
+    ],
+    [
+     "The",
+     4.3,
+     4.4
+    ],
+    [
+     "rain",
+     4.4,
+     4.88
+    ],
+    [
+     "pours",
+     4.88,
+     5.44
+    ],
+    [
+     "down,",
+     5.44,
+     5.97
+    ],
+    [
+     "and",
+     6.27,
+     6.41
+    ],
+    [
+     "this",
+     6.41,
+     6.66
+    ],
+    [
+     "little",
+     6.66,
+     6.9
+    ],
+    [
+     "orangutan",
+     6.9,
+     7.75
+    ],
+    [
+     "holds",
+     7.75,
+     8.18
+    ],
+    [
+     "a",
+     8.18,
+     8.23
+    ],
+    [
+     "giant",
+     8.23,
+     8.9
+    ],
+    [
+     "leaf",
+     8.9,
+     9.28
+    ],
+    [
+     "over",
+     9.28,
+     9.5
+    ],
+    [
+     "her",
+     9.5,
+     9.65
+    ],
+    [
+     "head!",
+     9.65,
+     10.098
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: the leaf umbrella in the rain",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "I'm Milo the bluebird! Today Mango and I spend a rainy day with a young orangutan, way up high in the treetops.",
+   "t0": 10.9375,
+   "t1": 20.0,
+   "v0": 11.0575,
+   "dur": 8.54575,
+   "words": [
+    [
+     "I'm",
+     0.01,
+     0.19
+    ],
+    [
+     "Milo",
+     0.19,
+     0.72
+    ],
+    [
+     "the",
+     0.72,
+     0.83
+    ],
+    [
+     "bluebird!",
+     0.83,
+     1.54
+    ],
+    [
+     "Today",
+     2.08,
+     2.45
+    ],
+    [
+     "Mango",
+     2.45,
+     3.04
+    ],
+    [
+     "and",
+     3.04,
+     3.17
+    ],
+    [
+     "I",
+     3.17,
+     3.42
+    ],
+    [
+     "spend",
+     3.42,
+     3.79
+    ],
+    [
+     "a",
+     3.79,
+     3.82
+    ],
+    [
+     "rainy",
+     3.82,
+     4.3
+    ],
+    [
+     "day",
+     4.3,
+     4.67
+    ],
+    [
+     "with",
+     4.67,
+     4.84
+    ],
+    [
+     "a",
+     4.84,
+     4.88
+    ],
+    [
+     "young",
+     4.88,
+     5.25
+    ],
+    [
+     "orangutan,",
+     5.25,
+     6.17
+    ],
+    [
+     "way",
+     6.57,
+     6.88
+    ],
+    [
+     "up",
+     6.88,
+     7.05
+    ],
+    [
+     "high",
+     7.05,
+     7.43
+    ],
+    [
+     "in",
+     7.43,
+     7.63
+    ],
+    [
+     "the",
+     7.63,
+     7.7
+    ],
+    [
+     "treetops.",
+     7.7,
+     8.546
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: Milo",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 20.0,
+   "t1": 23.4375,
+   "v0": 20.625,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 23.4375,
+   "t1": 26.5625,
+   "v0": 23.75,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the gate",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "",
+   "t0": 26.5625,
+   "t1": 31.875,
+   "v0": 26.875,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "The Animated Zoo!",
+   "t0": 31.875,
+   "t1": 34.6875,
+   "v0": 31.995,
+   "dur": 1.3871666666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.18
+    ],
+    [
+     "Animated",
+     0.18,
+     0.9
+    ],
+    [
+     "Zoo!",
+     0.9,
+     1.387
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Milo says the name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "High in the rainforest trees, Mango hurries along a branch to visit Lulu, a young orangutan with bright orange hair.",
+   "t0": 34.6875,
+   "t1": 44.375,
+   "v0": 34.92216666666667,
+   "dur": 8.960458333333333,
+   "words": [
+    [
+     "High",
+     0.01,
+     0.42
+    ],
+    [
+     "in",
+     0.42,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.71
+    ],
+    [
+     "rainforest",
+     0.71,
+     1.53
+    ],
+    [
+     "trees,",
+     1.53,
+     2.1
+    ],
+    [
+     "Mango",
+     2.47,
+     2.92
+    ],
+    [
+     "hurries",
+     2.92,
+     3.51
+    ],
+    [
+     "along",
+     3.51,
+     3.87
+    ],
+    [
+     "a",
+     3.87,
+     3.91
+    ],
+    [
+     "branch",
+     3.91,
+     4.37
+    ],
+    [
+     "to",
+     4.37,
+     4.49
+    ],
+    [
+     "visit",
+     4.49,
+     4.84
+    ],
+    [
+     "Lulu,",
+     4.84,
+     5.4
+    ],
+    [
+     "a",
+     6.03,
+     6.08
+    ],
+    [
+     "young",
+     6.08,
+     6.43
+    ],
+    [
+     "orangutan",
+     6.43,
+     7.35
+    ],
+    [
+     "with",
+     7.35,
+     7.54
+    ],
+    [
+     "bright",
+     7.54,
+     8.08
+    ],
+    [
+     "orange",
+     8.08,
+     8.54
+    ],
+    [
+     "hair.",
+     8.54,
+     8.96
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the fruit tree: Mango visits Lulu",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Hi, Lulu! The fruit up here is ripe and sweet today. Let's have a picnic, right here in the treetops!",
+   "t0": 44.375,
+   "t1": 51.25,
+   "v0": 44.422625000000004,
+   "dur": 6.33,
+   "words": [
+    [
+     "Hi,",
+     0.01,
+     0.39
+    ],
+    [
+     "Lulu!",
+     0.39,
+     0.91
+    ],
+    [
+     "The",
+     1.3,
+     1.38
+    ],
+    [
+     "fruit",
+     1.38,
+     1.64
+    ],
+    [
+     "up",
+     1.64,
+     1.78
+    ],
+    [
+     "here",
+     1.78,
+     2.02
+    ],
+    [
+     "is",
+     2.02,
+     2.16
+    ],
+    [
+     "ripe",
+     2.16,
+     2.53
+    ],
+    [
+     "and",
+     2.53,
+     2.68
+    ],
+    [
+     "sweet",
+     2.68,
+     3.03
+    ],
+    [
+     "today.",
+     3.03,
+     3.51
+    ],
+    [
+     "Let's",
+     3.95,
+     4.15
+    ],
+    [
+     "have",
+     4.15,
+     4.29
+    ],
+    [
+     "a",
+     4.29,
+     4.35
+    ],
+    [
+     "picnic,",
+     4.35,
+     4.92
+    ],
+    [
+     "right",
+     4.92,
+     5.2
+    ],
+    [
+     "here",
+     5.2,
+     5.42
+    ],
+    [
+     "in",
+     5.42,
+     5.49
+    ],
+    [
+     "the",
+     5.49,
+     5.57
+    ],
+    [
+     "treetops!",
+     5.57,
+     6.33
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: a picnic (the goal)",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Milo flutters down, and lands on a twig beside them. A picnic in the trees? Count me in!",
+   "t0": 51.25,
+   "t1": 58.125,
+   "v0": 51.292625,
+   "dur": 6.474666666666667,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.48
+    ],
+    [
+     "flutters",
+     0.48,
+     1.07
+    ],
+    [
+     "down,",
+     1.07,
+     1.57
+    ],
+    [
+     "and",
+     1.57,
+     1.75
+    ],
+    [
+     "lands",
+     1.75,
+     2.13
+    ],
+    [
+     "on",
+     2.13,
+     2.21
+    ],
+    [
+     "a",
+     2.21,
+     2.27
+    ],
+    [
+     "twig",
+     2.27,
+     2.59
+    ],
+    [
+     "beside",
+     2.59,
+     3.09
+    ],
+    [
+     "them.",
+     3.09,
+     3.35
+    ],
+    [
+     "A",
+     3.88,
+     3.94
+    ],
+    [
+     "picnic",
+     3.94,
+     4.51
+    ],
+    [
+     "in",
+     4.51,
+     4.66
+    ],
+    [
+     "the",
+     4.66,
+     4.74
+    ],
+    [
+     "trees?",
+     4.74,
+     5.46
+    ],
+    [
+     "Count",
+     5.73,
+     6.02
+    ],
+    [
+     "me",
+     6.02,
+     6.16
+    ],
+    [
+     "in!",
+     6.16,
+     6.47
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo flutters down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Lulu reaches up with one long arm, and picks a big, golden fruit. Munch, munch!",
+   "t0": 58.125,
+   "t1": 64.6875,
+   "v0": 58.307291666666664,
+   "dur": 6.1109583333333335,
+   "words": [
+    [
+     "Lulu",
+     0.01,
+     0.37
+    ],
+    [
+     "reaches",
+     0.37,
+     0.78
+    ],
+    [
+     "up",
+     0.78,
+     0.97
+    ],
+    [
+     "with",
+     0.97,
+     1.11
+    ],
+    [
+     "one",
+     1.11,
+     1.37
+    ],
+    [
+     "long",
+     1.37,
+     1.72
+    ],
+    [
+     "arm,",
+     1.72,
+     2.11
+    ],
+    [
+     "and",
+     2.11,
+     2.48
+    ],
+    [
+     "picks",
+     2.48,
+     2.77
+    ],
+    [
+     "a",
+     2.77,
+     2.82
+    ],
+    [
+     "big,",
+     2.82,
+     3.31
+    ],
+    [
+     "golden",
+     3.31,
+     3.91
+    ],
+    [
+     "fruit.",
+     3.91,
+     4.44
+    ],
+    [
+     "Munch,",
+     4.96,
+     5.52
+    ],
+    [
+     "munch!",
+     5.52,
+     6.11
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Lulu picks fruit with one long arm",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Orangutans live high in the rainforest trees. They spend most of their lives up there, and they eat lots of fruit.",
+   "t0": 64.6875,
+   "t1": 73.75,
+   "v0": 64.95825,
+   "dur": 8.424541666666666,
+   "words": [
+    [
+     "Orangutans",
+     0.0,
+     1.04
+    ],
+    [
+     "live",
+     1.04,
+     1.42
+    ],
+    [
+     "high",
+     1.42,
+     1.9
+    ],
+    [
+     "in",
+     1.9,
+     2.14
+    ],
+    [
+     "the",
+     2.14,
+     2.23
+    ],
+    [
+     "rainforest",
+     2.23,
+     3.14
+    ],
+    [
+     "trees.",
+     3.14,
+     3.76
+    ],
+    [
+     "They",
+     4.39,
+     4.5
+    ],
+    [
+     "spend",
+     4.5,
+     4.82
+    ],
+    [
+     "most",
+     4.82,
+     5.14
+    ],
+    [
+     "of",
+     5.14,
+     5.23
+    ],
+    [
+     "their",
+     5.23,
+     5.38
+    ],
+    [
+     "lives",
+     5.38,
+     5.9
+    ],
+    [
+     "up",
+     5.9,
+     6.06
+    ],
+    [
+     "there,",
+     6.06,
+     6.45
+    ],
+    [
+     "and",
+     6.45,
+     6.89
+    ],
+    [
+     "they",
+     6.89,
+     7.11
+    ],
+    [
+     "eat",
+     7.11,
+     7.39
+    ],
+    [
+     "lots",
+     7.39,
+     7.84
+    ],
+    [
+     "of",
+     7.84,
+     7.9
+    ],
+    [
+     "fruit.",
+     7.9,
+     8.42
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: they live high in the trees and eat fruit",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Look at her arms, Mango! They're so long, they reach all the way down to her feet.",
+   "t0": 73.75,
+   "t1": 79.6875,
+   "v0": 73.92279166666668,
+   "dur": 5.400666666666667,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.28
+    ],
+    [
+     "at",
+     0.28,
+     0.35
+    ],
+    [
+     "her",
+     0.35,
+     0.51
+    ],
+    [
+     "arms,",
+     0.51,
+     1.02
+    ],
+    [
+     "Mango!",
+     1.02,
+     1.61
+    ],
+    [
+     "They're",
+     2.13,
+     2.28
+    ],
+    [
+     "so",
+     2.28,
+     2.55
+    ],
+    [
+     "long,",
+     2.55,
+     3.11
+    ],
+    [
+     "they",
+     3.11,
+     3.47
+    ],
+    [
+     "reach",
+     3.47,
+     3.79
+    ],
+    [
+     "all",
+     3.79,
+     4.01
+    ],
+    [
+     "the",
+     4.01,
+     4.09
+    ],
+    [
+     "way",
+     4.09,
+     4.34
+    ],
+    [
+     "down",
+     4.34,
+     4.65
+    ],
+    [
+     "to",
+     4.65,
+     4.74
+    ],
+    [
+     "her",
+     4.74,
+     4.86
+    ],
+    [
+     "feet.",
+     4.86,
+     5.4
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: look at her arms",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "An orangutan's arms are much longer than her legs. Long arms are just right for a life up in the trees.",
+   "t0": 79.6875,
+   "t1": 88.125,
+   "v0": 79.86345833333336,
+   "dur": 7.975833333333333,
+   "words": [
+    [
+     "An",
+     0.01,
+     0.13
+    ],
+    [
+     "orangutan's",
+     0.13,
+     1.09
+    ],
+    [
+     "arms",
+     1.09,
+     1.68
+    ],
+    [
+     "are",
+     1.68,
+     1.84
+    ],
+    [
+     "much",
+     1.84,
+     2.26
+    ],
+    [
+     "longer",
+     2.26,
+     2.78
+    ],
+    [
+     "than",
+     2.78,
+     2.93
+    ],
+    [
+     "her",
+     2.93,
+     3.07
+    ],
+    [
+     "legs.",
+     3.07,
+     3.69
+    ],
+    [
+     "Long",
+     4.3,
+     4.74
+    ],
+    [
+     "arms",
+     4.74,
+     5.33
+    ],
+    [
+     "are",
+     5.33,
+     5.44
+    ],
+    [
+     "just",
+     5.44,
+     5.8
+    ],
+    [
+     "right",
+     5.8,
+     6.22
+    ],
+    [
+     "for",
+     6.22,
+     6.46
+    ],
+    [
+     "a",
+     6.46,
+     6.51
+    ],
+    [
+     "life",
+     6.51,
+     6.94
+    ],
+    [
+     "up",
+     6.94,
+     7.14
+    ],
+    [
+     "in",
+     7.14,
+     7.24
+    ],
+    [
+     "the",
+     7.24,
+     7.31
+    ],
+    [
+     "trees.",
+     7.31,
+     7.976
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: arms much longer than legs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Lulu holds the branch with both hands, and swings back and forth, back and forth, under the leaves.",
+   "t0": 88.125,
+   "t1": 95.625,
+   "v0": 88.37929166666669,
+   "dur": 6.834583333333334,
+   "words": [
+    [
+     "Lulu",
+     0.0,
+     0.42
+    ],
+    [
+     "holds",
+     0.42,
+     0.79
+    ],
+    [
+     "the",
+     0.79,
+     0.89
+    ],
+    [
+     "branch",
+     0.89,
+     1.32
+    ],
+    [
+     "with",
+     1.32,
+     1.46
+    ],
+    [
+     "both",
+     1.46,
+     1.81
+    ],
+    [
+     "hands,",
+     1.81,
+     2.42
+    ],
+    [
+     "and",
+     2.83,
+     2.97
+    ],
+    [
+     "swings",
+     2.97,
+     3.47
+    ],
+    [
+     "back",
+     3.47,
+     3.88
+    ],
+    [
+     "and",
+     3.88,
+     3.99
+    ],
+    [
+     "forth,",
+     3.99,
+     4.58
+    ],
+    [
+     "back",
+     4.75,
+     5.06
+    ],
+    [
+     "and",
+     5.06,
+     5.17
+    ],
+    [
+     "forth,",
+     5.17,
+     5.75
+    ],
+    [
+     "under",
+     5.75,
+     6.05
+    ],
+    [
+     "the",
+     6.05,
+     6.17
+    ],
+    [
+     "leaves.",
+     6.17,
+     6.83
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Lulu swings under the branch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "You swing even better than I do, Lulu! But wait. What was that? A cold drop of water, right on my nose!",
+   "t0": 95.625,
+   "t1": 103.125,
+   "v0": 95.75387500000002,
+   "dur": 7.017541666666666,
+   "words": [
+    [
+     "You",
+     0.01,
+     0.14
+    ],
+    [
+     "swing",
+     0.14,
+     0.5
+    ],
+    [
+     "even",
+     0.5,
+     0.83
+    ],
+    [
+     "better",
+     0.83,
+     1.08
+    ],
+    [
+     "than",
+     1.08,
+     1.25
+    ],
+    [
+     "I",
+     1.25,
+     1.4
+    ],
+    [
+     "do,",
+     1.4,
+     1.64
+    ],
+    [
+     "Lulu!",
+     1.64,
+     2.22
+    ],
+    [
+     "But",
+     2.47,
+     2.61
+    ],
+    [
+     "wait.",
+     2.61,
+     3.09
+    ],
+    [
+     "What",
+     3.47,
+     3.59
+    ],
+    [
+     "was",
+     3.59,
+     3.69
+    ],
+    [
+     "that?",
+     3.69,
+     4.18
+    ],
+    [
+     "A",
+     4.61,
+     4.68
+    ],
+    [
+     "cold",
+     4.68,
+     5.06
+    ],
+    [
+     "drop",
+     5.06,
+     5.33
+    ],
+    [
+     "of",
+     5.33,
+     5.45
+    ],
+    [
+     "water,",
+     5.45,
+     5.91
+    ],
+    [
+     "right",
+     5.91,
+     6.18
+    ],
+    [
+     "on",
+     6.18,
+     6.26
+    ],
+    [
+     "my",
+     6.26,
+     6.41
+    ],
+    [
+     "nose!",
+     6.41,
+     7.018
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: a drop on my nose",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Big grey clouds roll across the sky, over the treetops. Drip, drop, drip. Here comes the rain!",
+   "t0": 103.125,
+   "t1": 110.9375,
+   "v0": 103.31141666666669,
+   "dur": 7.3415,
+   "words": [
+    [
+     "Big",
+     0.02,
+     0.32
+    ],
+    [
+     "grey",
+     0.32,
+     0.64
+    ],
+    [
+     "clouds",
+     0.64,
+     1.26
+    ],
+    [
+     "roll",
+     1.26,
+     1.54
+    ],
+    [
+     "across",
+     1.54,
+     1.95
+    ],
+    [
+     "the",
+     1.95,
+     2.01
+    ],
+    [
+     "sky,",
+     2.01,
+     2.62
+    ],
+    [
+     "over",
+     2.62,
+     2.86
+    ],
+    [
+     "the",
+     2.86,
+     2.96
+    ],
+    [
+     "treetops.",
+     2.96,
+     3.8
+    ],
+    [
+     "Drip,",
+     4.41,
+     4.87
+    ],
+    [
+     "drop,",
+     4.87,
+     5.43
+    ],
+    [
+     "drip.",
+     5.43,
+     5.88
+    ],
+    [
+     "Here",
+     6.19,
+     6.38
+    ],
+    [
+     "comes",
+     6.38,
+     6.72
+    ],
+    [
+     "the",
+     6.72,
+     6.82
+    ],
+    [
+     "rain!",
+     6.82,
+     7.34
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "grey clouds roll in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "My fur is getting all wet! Where can we keep dry, way up here in the trees?",
+   "t0": 110.9375,
+   "t1": 116.25,
+   "v0": 111.19291666666669,
+   "dur": 4.60975,
+   "words": [
+    [
+     "My",
+     0.01,
+     0.14
+    ],
+    [
+     "fur",
+     0.14,
+     0.47
+    ],
+    [
+     "is",
+     0.47,
+     0.62
+    ],
+    [
+     "getting",
+     0.62,
+     0.88
+    ],
+    [
+     "all",
+     0.88,
+     1.06
+    ],
+    [
+     "wet!",
+     1.06,
+     1.47
+    ],
+    [
+     "Where",
+     1.92,
+     2.02
+    ],
+    [
+     "can",
+     2.02,
+     2.15
+    ],
+    [
+     "we",
+     2.15,
+     2.24
+    ],
+    [
+     "keep",
+     2.24,
+     2.51
+    ],
+    [
+     "dry,",
+     2.51,
+     3.06
+    ],
+    [
+     "way",
+     3.26,
+     3.48
+    ],
+    [
+     "up",
+     3.48,
+     3.6
+    ],
+    [
+     "here",
+     3.6,
+     3.82
+    ],
+    [
+     "in",
+     3.82,
+     3.89
+    ],
+    [
+     "the",
+     3.89,
+     3.97
+    ],
+    [
+     "trees?",
+     3.97,
+     4.61
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: where can we keep dry?",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Lulu looks all around her, and her eyes stop on the biggest leaf in the whole tree.",
+   "t0": 116.25,
+   "t1": 122.1875,
+   "v0": 116.3426666666667,
+   "dur": 5.442583333333333,
+   "words": [
+    [
+     "Lulu",
+     0.01,
+     0.4
+    ],
+    [
+     "looks",
+     0.4,
+     0.72
+    ],
+    [
+     "all",
+     0.72,
+     1.03
+    ],
+    [
+     "around",
+     1.03,
+     1.38
+    ],
+    [
+     "her,",
+     1.38,
+     1.64
+    ],
+    [
+     "and",
+     2.04,
+     2.16
+    ],
+    [
+     "her",
+     2.16,
+     2.35
+    ],
+    [
+     "eyes",
+     2.35,
+     2.77
+    ],
+    [
+     "stop",
+     2.77,
+     3.28
+    ],
+    [
+     "on",
+     3.28,
+     3.44
+    ],
+    [
+     "the",
+     3.44,
+     3.52
+    ],
+    [
+     "biggest",
+     3.52,
+     4.05
+    ],
+    [
+     "leaf",
+     4.05,
+     4.41
+    ],
+    [
+     "in",
+     4.41,
+     4.56
+    ],
+    [
+     "the",
+     4.56,
+     4.62
+    ],
+    [
+     "whole",
+     4.62,
+     4.94
+    ],
+    [
+     "tree.",
+     4.94,
+     5.44
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Lulu spots the biggest leaf (part 1 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "The rain pours down. Lulu grabs the giant leaf, snaps its long stalk, and lifts it up, high over her head.",
+   "t0": 122.1875,
+   "t1": 131.25,
+   "v0": 122.32525000000004,
+   "dur": 8.463625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.13
+    ],
+    [
+     "rain",
+     0.13,
+     0.62
+    ],
+    [
+     "pours",
+     0.62,
+     1.14
+    ],
+    [
+     "down.",
+     1.14,
+     1.65
+    ],
+    [
+     "Lulu",
+     2.24,
+     2.65
+    ],
+    [
+     "grabs",
+     2.65,
+     3.13
+    ],
+    [
+     "the",
+     3.13,
+     3.23
+    ],
+    [
+     "giant",
+     3.23,
+     3.73
+    ],
+    [
+     "leaf,",
+     3.73,
+     4.14
+    ],
+    [
+     "snaps",
+     4.44,
+     4.97
+    ],
+    [
+     "its",
+     4.97,
+     5.17
+    ],
+    [
+     "long",
+     5.17,
+     5.56
+    ],
+    [
+     "stalk,",
+     5.56,
+     6.14
+    ],
+    [
+     "and",
+     6.14,
+     6.3
+    ],
+    [
+     "lifts",
+     6.3,
+     6.63
+    ],
+    [
+     "it",
+     6.63,
+     6.71
+    ],
+    [
+     "up,",
+     6.71,
+     7.02
+    ],
+    [
+     "high",
+     7.29,
+     7.69
+    ],
+    [
+     "over",
+     7.69,
+     7.92
+    ],
+    [
+     "her",
+     7.92,
+     8.05
+    ],
+    [
+     "head.",
+     8.05,
+     8.46
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Lulu snaps off the leaf and lifts it",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Plip, plop! The raindrops land on top of the leaf, and run off the edges. Underneath, Lulu stays nice and dry.",
+   "t0": 131.25,
+   "t1": 140.3125,
+   "v0": 131.32887500000004,
+   "dur": 8.783666666666667,
+   "words": [
+    [
+     "Plip,",
+     0.0,
+     0.39
+    ],
+    [
+     "plop!",
+     0.39,
+     0.97
+    ],
+    [
+     "The",
+     1.24,
+     1.34
+    ],
+    [
+     "raindrops",
+     1.34,
+     2.05
+    ],
+    [
+     "land",
+     2.05,
+     2.38
+    ],
+    [
+     "on",
+     2.38,
+     2.49
+    ],
+    [
+     "top",
+     2.49,
+     2.8
+    ],
+    [
+     "of",
+     2.8,
+     2.91
+    ],
+    [
+     "the",
+     2.91,
+     3.01
+    ],
+    [
+     "leaf,",
+     3.01,
+     3.45
+    ],
+    [
+     "and",
+     3.45,
+     3.62
+    ],
+    [
+     "run",
+     3.62,
+     3.94
+    ],
+    [
+     "off",
+     3.94,
+     4.17
+    ],
+    [
+     "the",
+     4.17,
+     4.31
+    ],
+    [
+     "edges.",
+     4.31,
+     4.99
+    ],
+    [
+     "Underneath,",
+     5.62,
+     6.37
+    ],
+    [
+     "Lulu",
+     6.61,
+     7.0
+    ],
+    [
+     "stays",
+     7.0,
+     7.49
+    ],
+    [
+     "nice",
+     7.49,
+     8.02
+    ],
+    [
+     "and",
+     8.02,
+     8.2
+    ],
+    [
+     "dry.",
+     8.2,
+     8.78
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the drops run off: Lulu stays dry",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Orangutans really do this! When it rains, they hold big leaves over their heads, just like an umbrella.",
+   "t0": 140.3125,
+   "t1": 148.4375,
+   "v0": 140.6525416666667,
+   "dur": 7.3715,
+   "words": [
+    [
+     "Orangutans",
+     0.0,
+     0.94
+    ],
+    [
+     "really",
+     0.94,
+     1.31
+    ],
+    [
+     "do",
+     1.31,
+     1.49
+    ],
+    [
+     "this!",
+     1.49,
+     1.93
+    ],
+    [
+     "When",
+     2.48,
+     2.59
+    ],
+    [
+     "it",
+     2.59,
+     2.67
+    ],
+    [
+     "rains,",
+     2.67,
+     3.33
+    ],
+    [
+     "they",
+     3.55,
+     3.68
+    ],
+    [
+     "hold",
+     3.68,
+     4.08
+    ],
+    [
+     "big",
+     4.08,
+     4.44
+    ],
+    [
+     "leaves",
+     4.44,
+     4.92
+    ],
+    [
+     "over",
+     4.92,
+     5.11
+    ],
+    [
+     "their",
+     5.11,
+     5.3
+    ],
+    [
+     "heads,",
+     5.3,
+     5.91
+    ],
+    [
+     "just",
+     6.06,
+     6.36
+    ],
+    [
+     "like",
+     6.36,
+     6.54
+    ],
+    [
+     "an",
+     6.54,
+     6.62
+    ],
+    [
+     "umbrella.",
+     6.62,
+     7.37
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: big leaves as umbrellas",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "A leaf umbrella! What a clever idea. But I'm still getting wetter and wetter, Lulu!",
+   "t0": 148.4375,
+   "t1": 153.75,
+   "v0": 148.5640416666667,
+   "dur": 4.973041666666667,
+   "words": [
+    [
+     "A",
+     0.02,
+     0.05
+    ],
+    [
+     "leaf",
+     0.05,
+     0.36
+    ],
+    [
+     "umbrella!",
+     0.36,
+     0.81
+    ],
+    [
+     "What",
+     1.23,
+     1.33
+    ],
+    [
+     "a",
+     1.33,
+     1.36
+    ],
+    [
+     "clever",
+     1.36,
+     1.74
+    ],
+    [
+     "idea.",
+     1.74,
+     2.13
+    ],
+    [
+     "But",
+     2.13,
+     2.29
+    ],
+    [
+     "I'm",
+     2.78,
+     2.91
+    ],
+    [
+     "still",
+     2.91,
+     3.17
+    ],
+    [
+     "getting",
+     3.17,
+     3.54
+    ],
+    [
+     "wetter",
+     3.54,
+     3.89
+    ],
+    [
+     "and",
+     3.89,
+     4.0
+    ],
+    [
+     "wetter,",
+     4.0,
+     4.47
+    ],
+    [
+     "Lulu!",
+     4.47,
+     4.97
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: I'm still wet",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Lulu reaches out with her other long arm, picks one more big leaf, and gives it to Mango.",
+   "t0": 153.75,
+   "t1": 160.625,
+   "v0": 154.07708333333335,
+   "dur": 6.2915833333333335,
+   "words": [
+    [
+     "Lulu",
+     0.01,
+     0.43
+    ],
+    [
+     "reaches",
+     0.43,
+     0.92
+    ],
+    [
+     "out",
+     0.92,
+     1.24
+    ],
+    [
+     "with",
+     1.24,
+     1.4
+    ],
+    [
+     "her",
+     1.4,
+     1.55
+    ],
+    [
+     "other",
+     1.55,
+     1.8
+    ],
+    [
+     "long",
+     1.8,
+     2.18
+    ],
+    [
+     "arm,",
+     2.18,
+     2.6
+    ],
+    [
+     "picks",
+     3.06,
+     3.41
+    ],
+    [
+     "one",
+     3.41,
+     3.73
+    ],
+    [
+     "more",
+     3.73,
+     3.99
+    ],
+    [
+     "big",
+     3.99,
+     4.3
+    ],
+    [
+     "leaf,",
+     4.3,
+     4.77
+    ],
+    [
+     "and",
+     4.97,
+     5.18
+    ],
+    [
+     "gives",
+     5.18,
+     5.46
+    ],
+    [
+     "it",
+     5.46,
+     5.57
+    ],
+    [
+     "to",
+     5.57,
+     5.7
+    ],
+    [
+     "Mango.",
+     5.7,
+     6.29
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Lulu gives Mango a leaf",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Thank you, Lulu! Now I have an umbrella too. The rain goes plip, plop, right over my head.",
+   "t0": 160.625,
+   "t1": 166.875,
+   "v0": 160.90866666666668,
+   "dur": 5.657791666666666,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.28
+    ],
+    [
+     "you,",
+     0.28,
+     0.43
+    ],
+    [
+     "Lulu!",
+     0.43,
+     0.85
+    ],
+    [
+     "Now",
+     1.29,
+     1.46
+    ],
+    [
+     "I",
+     1.46,
+     1.52
+    ],
+    [
+     "have",
+     1.52,
+     1.72
+    ],
+    [
+     "an",
+     1.72,
+     1.8
+    ],
+    [
+     "umbrella",
+     1.8,
+     2.22
+    ],
+    [
+     "too.",
+     2.22,
+     2.61
+    ],
+    [
+     "The",
+     2.99,
+     3.09
+    ],
+    [
+     "rain",
+     3.09,
+     3.44
+    ],
+    [
+     "goes",
+     3.44,
+     3.7
+    ],
+    [
+     "plip,",
+     3.7,
+     4.05
+    ],
+    [
+     "plop,",
+     4.05,
+     4.55
+    ],
+    [
+     "right",
+     4.55,
+     4.89
+    ],
+    [
+     "over",
+     4.89,
+     5.05
+    ],
+    [
+     "my",
+     5.05,
+     5.24
+    ],
+    [
+     "head.",
+     5.24,
+     5.658
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango under her own leaf",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Wait for me, friends! Is there room for a little wet bluebird under there?",
+   "t0": 166.875,
+   "t1": 172.1875,
+   "v0": 167.10645833333334,
+   "dur": 4.713125,
+   "words": [
+    [
+     "Wait",
+     0.0,
+     0.31
+    ],
+    [
+     "for",
+     0.31,
+     0.45
+    ],
+    [
+     "me,",
+     0.45,
+     0.7
+    ],
+    [
+     "friends!",
+     0.7,
+     1.4
+    ],
+    [
+     "Is",
+     1.86,
+     2.05
+    ],
+    [
+     "there",
+     2.05,
+     2.28
+    ],
+    [
+     "room",
+     2.28,
+     2.67
+    ],
+    [
+     "for",
+     2.67,
+     2.89
+    ],
+    [
+     "a",
+     2.89,
+     2.95
+    ],
+    [
+     "little",
+     2.95,
+     3.21
+    ],
+    [
+     "wet",
+     3.21,
+     3.44
+    ],
+    [
+     "bluebird",
+     3.44,
+     4.09
+    ],
+    [
+     "under",
+     4.09,
+     4.33
+    ],
+    [
+     "there?",
+     4.33,
+     4.71
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: room for me?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Milo zips under Lulu's big leaf, and snuggles up close beside her shoulder. Cosy, and dry!",
+   "t0": 172.1875,
+   "t1": 179.6875,
+   "v0": 172.35958333333332,
+   "dur": 6.9095,
+   "words": [
+    [
+     "Milo",
+     0.01,
+     0.45
+    ],
+    [
+     "zips",
+     0.45,
+     0.91
+    ],
+    [
+     "under",
+     0.91,
+     1.12
+    ],
+    [
+     "Lulu's",
+     1.12,
+     1.63
+    ],
+    [
+     "big",
+     1.63,
+     1.89
+    ],
+    [
+     "leaf,",
+     1.89,
+     2.32
+    ],
+    [
+     "and",
+     2.47,
+     2.68
+    ],
+    [
+     "snuggles",
+     2.68,
+     3.25
+    ],
+    [
+     "up",
+     3.25,
+     3.47
+    ],
+    [
+     "close",
+     3.47,
+     3.84
+    ],
+    [
+     "beside",
+     3.84,
+     4.2
+    ],
+    [
+     "her",
+     4.2,
+     4.3
+    ],
+    [
+     "shoulder.",
+     4.3,
+     4.88
+    ],
+    [
+     "Cosy,",
+     5.42,
+     6.18
+    ],
+    [
+     "and",
+     6.18,
+     6.37
+    ],
+    [
+     "dry!",
+     6.37,
+     6.91
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo snuggles under Lulu's leaf",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Lulu gives her leaf a little shake, and the water runs off it, in a tiny waterfall. Splish!",
+   "t0": 179.6875,
+   "t1": 186.875,
+   "v0": 179.80908333333332,
+   "dur": 6.69975,
+   "words": [
+    [
+     "Lulu",
+     0.01,
+     0.4
+    ],
+    [
+     "gives",
+     0.4,
+     0.65
+    ],
+    [
+     "her",
+     0.65,
+     0.74
+    ],
+    [
+     "leaf",
+     0.74,
+     1.11
+    ],
+    [
+     "a",
+     1.11,
+     1.14
+    ],
+    [
+     "little",
+     1.14,
+     1.35
+    ],
+    [
+     "shake,",
+     1.35,
+     2.11
+    ],
+    [
+     "and",
+     2.11,
+     2.27
+    ],
+    [
+     "the",
+     2.27,
+     2.34
+    ],
+    [
+     "water",
+     2.34,
+     2.83
+    ],
+    [
+     "runs",
+     2.83,
+     3.23
+    ],
+    [
+     "off",
+     3.23,
+     3.53
+    ],
+    [
+     "it,",
+     3.53,
+     3.82
+    ],
+    [
+     "in",
+     3.82,
+     3.94
+    ],
+    [
+     "a",
+     3.94,
+     3.99
+    ],
+    [
+     "tiny",
+     3.99,
+     4.59
+    ],
+    [
+     "waterfall.",
+     4.59,
+     5.35
+    ],
+    [
+     "Splish!",
+     6.02,
+     6.7
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the tiny waterfall",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "Listen! The rain sounds like a little drum on our leaves. Pitter, patter, pitter, patter.",
+   "t0": 186.875,
+   "t1": 192.5,
+   "v0": 187.0488333333333,
+   "dur": 5.179208333333333,
+   "words": [
+    [
+     "Listen!",
+     0.01,
+     0.51
+    ],
+    [
+     "The",
+     0.8,
+     0.88
+    ],
+    [
+     "rain",
+     0.88,
+     1.21
+    ],
+    [
+     "sounds",
+     1.21,
+     1.58
+    ],
+    [
+     "like",
+     1.58,
+     1.72
+    ],
+    [
+     "a",
+     1.72,
+     1.75
+    ],
+    [
+     "little",
+     1.75,
+     1.96
+    ],
+    [
+     "drum",
+     1.96,
+     2.34
+    ],
+    [
+     "on",
+     2.34,
+     2.44
+    ],
+    [
+     "our",
+     2.44,
+     2.52
+    ],
+    [
+     "leaves.",
+     2.52,
+     3.09
+    ],
+    [
+     "Pitter,",
+     3.5,
+     3.99
+    ],
+    [
+     "patter,",
+     3.99,
+     4.36
+    ],
+    [
+     "pitter,",
+     4.36,
+     4.72
+    ],
+    [
+     "patter.",
+     4.72,
+     5.179
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: pitter, patter",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_rain",
+   "say": "The three friends sit close together on the branch, and watch the rain fall over the green jungle.",
+   "t0": 192.5,
+   "t1": 200.0,
+   "v0": 192.76804166666662,
+   "dur": 6.800625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "three",
+     0.11,
+     0.48
+    ],
+    [
+     "friends",
+     0.48,
+     1.15
+    ],
+    [
+     "sit",
+     1.36,
+     1.67
+    ],
+    [
+     "close",
+     1.67,
+     2.09
+    ],
+    [
+     "together",
+     2.09,
+     2.61
+    ],
+    [
+     "on",
+     2.61,
+     2.75
+    ],
+    [
+     "the",
+     2.75,
+     2.83
+    ],
+    [
+     "branch,",
+     2.83,
+     3.41
+    ],
+    [
+     "and",
+     3.87,
+     4.02
+    ],
+    [
+     "watch",
+     4.02,
+     4.41
+    ],
+    [
+     "the",
+     4.41,
+     4.52
+    ],
+    [
+     "rain",
+     4.52,
+     4.98
+    ],
+    [
+     "fall",
+     4.98,
+     5.5
+    ],
+    [
+     "over",
+     5.5,
+     5.67
+    ],
+    [
+     "the",
+     5.67,
+     5.77
+    ],
+    [
+     "green",
+     5.77,
+     6.22
+    ],
+    [
+     "jungle.",
+     6.22,
+     6.8
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "they watch the rain together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Little by little, the drops get smaller and smaller, until at last, the rain stops, and the warm sun peeks out.",
+   "t0": 200.0,
+   "t1": 208.4375,
+   "v0": 200.1086666666666,
+   "dur": 7.889666666666667,
+   "words": [
+    [
+     "Little",
+     0.01,
+     0.27
+    ],
+    [
+     "by",
+     0.27,
+     0.51
+    ],
+    [
+     "little,",
+     0.51,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.98
+    ],
+    [
+     "drops",
+     0.98,
+     1.54
+    ],
+    [
+     "get",
+     1.54,
+     1.72
+    ],
+    [
+     "smaller",
+     1.72,
+     2.38
+    ],
+    [
+     "and",
+     2.38,
+     2.51
+    ],
+    [
+     "smaller,",
+     2.51,
+     3.19
+    ],
+    [
+     "until",
+     3.63,
+     3.91
+    ],
+    [
+     "at",
+     3.91,
+     3.99
+    ],
+    [
+     "last,",
+     3.99,
+     4.59
+    ],
+    [
+     "the",
+     4.59,
+     4.73
+    ],
+    [
+     "rain",
+     4.73,
+     5.17
+    ],
+    [
+     "stops,",
+     5.17,
+     5.87
+    ],
+    [
+     "and",
+     6.24,
+     6.37
+    ],
+    [
+     "the",
+     6.37,
+     6.43
+    ],
+    [
+     "warm",
+     6.43,
+     6.79
+    ],
+    [
+     "sun",
+     6.79,
+     7.13
+    ],
+    [
+     "peeks",
+     7.13,
+     7.49
+    ],
+    [
+     "out.",
+     7.49,
+     7.89
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the rain stops, the sun peeks out (part 2 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "The sun shines warm and bright. Lulu keeps her leaf up high, and now it makes a cool, shady sunshade!",
+   "t0": 208.4375,
+   "t1": 216.5625,
+   "v0": 208.53833333333327,
+   "dur": 7.712416666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "sun",
+     0.1,
+     0.51
+    ],
+    [
+     "shines",
+     0.51,
+     1.19
+    ],
+    [
+     "warm",
+     1.19,
+     1.75
+    ],
+    [
+     "and",
+     1.75,
+     1.91
+    ],
+    [
+     "bright.",
+     1.91,
+     2.45
+    ],
+    [
+     "Lulu",
+     3.05,
+     3.33
+    ],
+    [
+     "keeps",
+     3.33,
+     3.61
+    ],
+    [
+     "her",
+     3.61,
+     3.69
+    ],
+    [
+     "leaf",
+     3.69,
+     4.0
+    ],
+    [
+     "up",
+     4.0,
+     4.17
+    ],
+    [
+     "high,",
+     4.17,
+     4.68
+    ],
+    [
+     "and",
+     4.99,
+     5.13
+    ],
+    [
+     "now",
+     5.13,
+     5.44
+    ],
+    [
+     "it",
+     5.44,
+     5.52
+    ],
+    [
+     "makes",
+     5.52,
+     5.77
+    ],
+    [
+     "a",
+     5.77,
+     5.8
+    ],
+    [
+     "cool,",
+     5.8,
+     6.44
+    ],
+    [
+     "shady",
+     6.54,
+     6.99
+    ],
+    [
+     "sunshade!",
+     6.99,
+     7.71
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the leaf is a sunshade now",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Soon the sky turns orange and pink. Then someone big climbs slowly along the branch. It's Lulu's mom!",
+   "t0": 216.5625,
+   "t1": 225.3125,
+   "v0": 216.79074999999992,
+   "dur": 8.078333333333333,
+   "words": [
+    [
+     "Soon",
+     0.01,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.43
+    ],
+    [
+     "sky",
+     0.43,
+     0.96
+    ],
+    [
+     "turns",
+     0.96,
+     1.39
+    ],
+    [
+     "orange",
+     1.39,
+     2.0
+    ],
+    [
+     "and",
+     2.0,
+     2.15
+    ],
+    [
+     "pink.",
+     2.15,
+     2.61
+    ],
+    [
+     "Then",
+     3.05,
+     3.28
+    ],
+    [
+     "someone",
+     3.28,
+     3.7
+    ],
+    [
+     "big",
+     3.7,
+     3.99
+    ],
+    [
+     "climbs",
+     3.99,
+     4.54
+    ],
+    [
+     "slowly",
+     4.54,
+     5.3
+    ],
+    [
+     "along",
+     5.3,
+     5.72
+    ],
+    [
+     "the",
+     5.72,
+     5.8
+    ],
+    [
+     "branch.",
+     5.8,
+     6.37
+    ],
+    [
+     "It's",
+     6.85,
+     7.06
+    ],
+    [
+     "Lulu's",
+     7.06,
+     7.54
+    ],
+    [
+     "mom!",
+     7.54,
+     8.078
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sunset: Lulu's mom arrives",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Hello, Lulu's mom! The sun is going down. Where do orangutans sleep, so high up in the trees?",
+   "t0": 225.3125,
+   "t1": 232.1875,
+   "v0": 225.40908333333326,
+   "dur": 6.326791666666667,
+   "words": [
+    [
+     "Hello,",
+     0.01,
+     0.51
+    ],
+    [
+     "Lulu's",
+     0.51,
+     0.91
+    ],
+    [
+     "mom!",
+     0.91,
+     1.32
+    ],
+    [
+     "The",
+     1.71,
+     1.78
+    ],
+    [
+     "sun",
+     1.78,
+     2.08
+    ],
+    [
+     "is",
+     2.08,
+     2.23
+    ],
+    [
+     "going",
+     2.23,
+     2.57
+    ],
+    [
+     "down.",
+     2.57,
+     3.04
+    ],
+    [
+     "Where",
+     3.49,
+     3.58
+    ],
+    [
+     "do",
+     3.58,
+     3.75
+    ],
+    [
+     "orangutans",
+     3.75,
+     4.45
+    ],
+    [
+     "sleep,",
+     4.45,
+     4.91
+    ],
+    [
+     "so",
+     4.91,
+     5.12
+    ],
+    [
+     "high",
+     5.12,
+     5.47
+    ],
+    [
+     "up",
+     5.47,
+     5.58
+    ],
+    [
+     "in",
+     5.58,
+     5.65
+    ],
+    [
+     "the",
+     5.65,
+     5.72
+    ],
+    [
+     "trees?",
+     5.72,
+     6.327
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: where do they sleep?",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Lulu's mom bends leafy branches down, and weaves them into a big, round bowl. She is building a nest!",
+   "t0": 232.1875,
+   "t1": 240.625,
+   "v0": 232.27587499999993,
+   "dur": 8.009375,
+   "words": [
+    [
+     "Lulu's",
+     0.01,
+     0.58
+    ],
+    [
+     "mom",
+     0.58,
+     1.04
+    ],
+    [
+     "bends",
+     1.04,
+     1.47
+    ],
+    [
+     "leafy",
+     1.47,
+     1.86
+    ],
+    [
+     "branches",
+     1.86,
+     2.46
+    ],
+    [
+     "down,",
+     2.46,
+     2.99
+    ],
+    [
+     "and",
+     3.3,
+     3.42
+    ],
+    [
+     "weaves",
+     3.42,
+     3.93
+    ],
+    [
+     "them",
+     3.93,
+     4.09
+    ],
+    [
+     "into",
+     4.09,
+     4.37
+    ],
+    [
+     "a",
+     4.37,
+     4.43
+    ],
+    [
+     "big,",
+     4.43,
+     4.95
+    ],
+    [
+     "round",
+     4.95,
+     5.42
+    ],
+    [
+     "bowl.",
+     5.42,
+     5.91
+    ],
+    [
+     "She",
+     6.62,
+     6.78
+    ],
+    [
+     "is",
+     6.78,
+     6.94
+    ],
+    [
+     "building",
+     6.94,
+     7.36
+    ],
+    [
+     "a",
+     7.36,
+     7.39
+    ],
+    [
+     "nest!",
+     7.39,
+     8.009
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mom bends branches into a nest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Orangutans sleep in nests of leafy branches, high up in the trees. They build a new nest almost every night!",
+   "t0": 240.625,
+   "t1": 249.375,
+   "v0": 240.82524999999993,
+   "dur": 8.325708333333333,
+   "words": [
+    [
+     "Orangutans",
+     0.0,
+     0.9
+    ],
+    [
+     "sleep",
+     0.9,
+     1.43
+    ],
+    [
+     "in",
+     1.43,
+     1.59
+    ],
+    [
+     "nests",
+     1.59,
+     1.96
+    ],
+    [
+     "of",
+     1.96,
+     2.09
+    ],
+    [
+     "leafy",
+     2.09,
+     2.51
+    ],
+    [
+     "branches,",
+     2.51,
+     3.26
+    ],
+    [
+     "high",
+     3.55,
+     3.94
+    ],
+    [
+     "up",
+     3.94,
+     4.15
+    ],
+    [
+     "in",
+     4.15,
+     4.26
+    ],
+    [
+     "the",
+     4.26,
+     4.33
+    ],
+    [
+     "trees.",
+     4.33,
+     5.01
+    ],
+    [
+     "They",
+     5.58,
+     5.76
+    ],
+    [
+     "build",
+     5.76,
+     6.06
+    ],
+    [
+     "a",
+     6.06,
+     6.09
+    ],
+    [
+     "new",
+     6.09,
+     6.35
+    ],
+    [
+     "nest",
+     6.35,
+     6.9
+    ],
+    [
+     "almost",
+     6.9,
+     7.48
+    ],
+    [
+     "every",
+     7.48,
+     7.85
+    ],
+    [
+     "night!",
+     7.85,
+     8.326
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: nests of leafy branches, a new one almost every night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Lulu watches her mom very closely. Then she bends a little leafy branch too, just the same way.",
+   "t0": 249.375,
+   "t1": 257.1875,
+   "v0": 249.69095833333324,
+   "dur": 7.247,
+   "words": [
+    [
+     "Lulu",
+     0.01,
+     0.39
+    ],
+    [
+     "watches",
+     0.39,
+     0.92
+    ],
+    [
+     "her",
+     0.92,
+     1.02
+    ],
+    [
+     "mom",
+     1.02,
+     1.56
+    ],
+    [
+     "very",
+     1.56,
+     1.97
+    ],
+    [
+     "closely.",
+     1.97,
+     2.72
+    ],
+    [
+     "Then",
+     3.3,
+     3.52
+    ],
+    [
+     "she",
+     3.52,
+     3.72
+    ],
+    [
+     "bends",
+     3.72,
+     4.14
+    ],
+    [
+     "a",
+     4.14,
+     4.18
+    ],
+    [
+     "little",
+     4.18,
+     4.43
+    ],
+    [
+     "leafy",
+     4.43,
+     4.84
+    ],
+    [
+     "branch",
+     4.84,
+     5.34
+    ],
+    [
+     "too,",
+     5.34,
+     5.82
+    ],
+    [
+     "just",
+     6.09,
+     6.42
+    ],
+    [
+     "the",
+     6.42,
+     6.48
+    ],
+    [
+     "same",
+     6.48,
+     6.92
+    ],
+    [
+     "way.",
+     6.92,
+     7.247
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Lulu copies her mom",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Lulu's mom is teaching her! A young orangutan learns from her mom how to find fruit, and how to build a nest.",
+   "t0": 257.1875,
+   "t1": 265.625,
+   "v0": 257.4779583333333,
+   "dur": 7.921916666666666,
+   "words": [
+    [
+     "Lulu's",
+     0.01,
+     0.55
+    ],
+    [
+     "mom",
+     0.55,
+     0.99
+    ],
+    [
+     "is",
+     0.99,
+     1.16
+    ],
+    [
+     "teaching",
+     1.16,
+     1.66
+    ],
+    [
+     "her!",
+     1.66,
+     1.96
+    ],
+    [
+     "A",
+     2.57,
+     2.62
+    ],
+    [
+     "young",
+     2.62,
+     3.01
+    ],
+    [
+     "orangutan",
+     3.01,
+     3.87
+    ],
+    [
+     "learns",
+     3.87,
+     4.33
+    ],
+    [
+     "from",
+     4.33,
+     4.46
+    ],
+    [
+     "her",
+     4.46,
+     4.56
+    ],
+    [
+     "mom",
+     4.56,
+     5.03
+    ],
+    [
+     "how",
+     5.03,
+     5.27
+    ],
+    [
+     "to",
+     5.27,
+     5.34
+    ],
+    [
+     "find",
+     5.34,
+     5.69
+    ],
+    [
+     "fruit,",
+     5.69,
+     6.26
+    ],
+    [
+     "and",
+     6.55,
+     6.69
+    ],
+    [
+     "how",
+     6.69,
+     6.93
+    ],
+    [
+     "to",
+     6.93,
+     7.01
+    ],
+    [
+     "build",
+     7.01,
+     7.27
+    ],
+    [
+     "a",
+     7.27,
+     7.32
+    ],
+    [
+     "nest.",
+     7.32,
+     7.92
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: her mom teaches her",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "And Lulu will stay with her mom for many years, until she knows how to do it all by herself.",
+   "t0": 265.625,
+   "t1": 271.5625,
+   "v0": 265.939875,
+   "dur": 5.133416666666666,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.13
+    ],
+    [
+     "Lulu",
+     0.13,
+     0.55
+    ],
+    [
+     "will",
+     0.55,
+     0.69
+    ],
+    [
+     "stay",
+     0.69,
+     1.0
+    ],
+    [
+     "with",
+     1.0,
+     1.14
+    ],
+    [
+     "her",
+     1.14,
+     1.22
+    ],
+    [
+     "mom",
+     1.22,
+     1.61
+    ],
+    [
+     "for",
+     1.61,
+     1.75
+    ],
+    [
+     "many",
+     1.75,
+     2.02
+    ],
+    [
+     "years,",
+     2.02,
+     2.47
+    ],
+    [
+     "until",
+     2.87,
+     3.06
+    ],
+    [
+     "she",
+     3.06,
+     3.22
+    ],
+    [
+     "knows",
+     3.22,
+     3.55
+    ],
+    [
+     "how",
+     3.55,
+     3.72
+    ],
+    [
+     "to",
+     3.72,
+     3.81
+    ],
+    [
+     "do",
+     3.81,
+     4.02
+    ],
+    [
+     "it",
+     4.02,
+     4.1
+    ],
+    [
+     "all",
+     4.1,
+     4.3
+    ],
+    [
+     "by",
+     4.3,
+     4.51
+    ],
+    [
+     "herself.",
+     4.51,
+     5.13
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: many years with mom",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Last of all, Lulu lays her big leaf over the top of the nest, like a roof, in case the rain comes back.",
+   "t0": 271.5625,
+   "t1": 279.6875,
+   "v0": 271.61329166666667,
+   "dur": 7.697541666666667,
+   "words": [
+    [
+     "Last",
+     0.01,
+     0.45
+    ],
+    [
+     "of",
+     0.45,
+     0.54
+    ],
+    [
+     "all,",
+     0.54,
+     0.93
+    ],
+    [
+     "Lulu",
+     1.06,
+     1.54
+    ],
+    [
+     "lays",
+     1.54,
+     1.87
+    ],
+    [
+     "her",
+     1.87,
+     1.97
+    ],
+    [
+     "big",
+     1.97,
+     2.34
+    ],
+    [
+     "leaf",
+     2.34,
+     2.73
+    ],
+    [
+     "over",
+     2.73,
+     2.9
+    ],
+    [
+     "the",
+     2.9,
+     2.99
+    ],
+    [
+     "top",
+     2.99,
+     3.4
+    ],
+    [
+     "of",
+     3.4,
+     3.51
+    ],
+    [
+     "the",
+     3.51,
+     3.61
+    ],
+    [
+     "nest,",
+     3.61,
+     4.23
+    ],
+    [
+     "like",
+     4.57,
+     4.76
+    ],
+    [
+     "a",
+     4.76,
+     4.81
+    ],
+    [
+     "roof,",
+     4.81,
+     5.35
+    ],
+    [
+     "in",
+     5.79,
+     5.94
+    ],
+    [
+     "case",
+     5.94,
+     6.3
+    ],
+    [
+     "the",
+     6.3,
+     6.41
+    ],
+    [
+     "rain",
+     6.41,
+     6.84
+    ],
+    [
+     "comes",
+     6.84,
+     7.22
+    ],
+    [
+     "back.",
+     7.22,
+     7.698
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the leaf roof (callback)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "So that's why orangutans use leaf umbrellas: to keep dry in the rain! And a big leaf makes a fine roof, too.",
+   "t0": 279.6875,
+   "t1": 288.4375,
+   "v0": 279.85083333333336,
+   "dur": 8.260291666666667,
+   "words": [
+    [
+     "So",
+     0.0,
+     0.16
+    ],
+    [
+     "that's",
+     0.16,
+     0.52
+    ],
+    [
+     "why",
+     0.52,
+     0.89
+    ],
+    [
+     "orangutans",
+     0.89,
+     1.83
+    ],
+    [
+     "use",
+     1.83,
+     2.07
+    ],
+    [
+     "leaf",
+     2.07,
+     2.37
+    ],
+    [
+     "umbrellas:",
+     2.37,
+     3.25
+    ],
+    [
+     "to",
+     3.7,
+     3.82
+    ],
+    [
+     "keep",
+     3.82,
+     4.12
+    ],
+    [
+     "dry",
+     4.12,
+     4.47
+    ],
+    [
+     "in",
+     4.47,
+     4.61
+    ],
+    [
+     "the",
+     4.61,
+     4.7
+    ],
+    [
+     "rain!",
+     4.7,
+     5.25
+    ],
+    [
+     "And",
+     5.7,
+     5.83
+    ],
+    [
+     "a",
+     5.83,
+     5.87
+    ],
+    [
+     "big",
+     5.87,
+     6.24
+    ],
+    [
+     "leaf",
+     6.24,
+     6.63
+    ],
+    [
+     "makes",
+     6.63,
+     6.9
+    ],
+    [
+     "a",
+     6.9,
+     6.93
+    ],
+    [
+     "fine",
+     6.93,
+     7.4
+    ],
+    [
+     "roof,",
+     7.4,
+     7.74
+    ],
+    [
+     "too.",
+     7.74,
+     8.26
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: the answer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Lulu curls up in her soft nest, under her leaf roof, and closes her sleepy eyes. Good night, Lulu!",
+   "t0": 288.4375,
+   "t1": 296.25,
+   "v0": 288.65112500000004,
+   "dur": 7.382625,
+   "words": [
+    [
+     "Lulu",
+     0.0,
+     0.4
+    ],
+    [
+     "curls",
+     0.4,
+     0.84
+    ],
+    [
+     "up",
+     0.84,
+     0.99
+    ],
+    [
+     "in",
+     0.99,
+     1.06
+    ],
+    [
+     "her",
+     1.06,
+     1.18
+    ],
+    [
+     "soft",
+     1.18,
+     1.65
+    ],
+    [
+     "nest,",
+     1.65,
+     2.12
+    ],
+    [
+     "under",
+     2.27,
+     2.49
+    ],
+    [
+     "her",
+     2.49,
+     2.63
+    ],
+    [
+     "leaf",
+     2.63,
+     2.99
+    ],
+    [
+     "roof,",
+     2.99,
+     3.43
+    ],
+    [
+     "and",
+     3.53,
+     3.73
+    ],
+    [
+     "closes",
+     3.73,
+     4.29
+    ],
+    [
+     "her",
+     4.29,
+     4.4
+    ],
+    [
+     "sleepy",
+     4.4,
+     4.94
+    ],
+    [
+     "eyes.",
+     4.94,
+     5.5
+    ],
+    [
+     "Good",
+     6.14,
+     6.34
+    ],
+    [
+     "night,",
+     6.34,
+     6.85
+    ],
+    [
+     "Lulu!",
+     6.85,
+     7.38
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Lulu falls asleep in her nest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Quiz time! What do you remember about Lulu, and her rainy day in the treetops?",
+   "t0": 296.25,
+   "t1": 302.1875,
+   "v0": 296.5737500000001,
+   "dur": 5.307458333333333,
+   "words": [
+    [
+     "Quiz",
+     0.0,
+     0.33
+    ],
+    [
+     "time!",
+     0.33,
+     0.88
+    ],
+    [
+     "What",
+     1.24,
+     1.36
+    ],
+    [
+     "do",
+     1.36,
+     1.45
+    ],
+    [
+     "you",
+     1.45,
+     1.57
+    ],
+    [
+     "remember",
+     1.57,
+     2.05
+    ],
+    [
+     "about",
+     2.05,
+     2.39
+    ],
+    [
+     "Lulu,",
+     2.39,
+     2.96
+    ],
+    [
+     "and",
+     3.26,
+     3.4
+    ],
+    [
+     "her",
+     3.4,
+     3.55
+    ],
+    [
+     "rainy",
+     3.55,
+     3.94
+    ],
+    [
+     "day",
+     3.94,
+     4.23
+    ],
+    [
+     "in",
+     4.23,
+     4.34
+    ],
+    [
+     "the",
+     4.34,
+     4.42
+    ],
+    [
+     "treetops?",
+     4.42,
+     5.307
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz time",
+   "who": "milo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Who taught Lulu how to build a nest? Her mom, or a fish?",
+   "t0": 302.1875,
+   "t1": 310.0,
+   "v0": 302.4212083333334,
+   "dur": 3.883875,
+   "words": [
+    [
+     "Who",
+     0.03,
+     0.16
+    ],
+    [
+     "taught",
+     0.16,
+     0.51
+    ],
+    [
+     "Lulu",
+     0.51,
+     0.78
+    ],
+    [
+     "how",
+     0.78,
+     0.95
+    ],
+    [
+     "to",
+     0.95,
+     1.03
+    ],
+    [
+     "build",
+     1.03,
+     1.23
+    ],
+    [
+     "a",
+     1.23,
+     1.27
+    ],
+    [
+     "nest?",
+     1.27,
+     1.84
+    ],
+    [
+     "Her",
+     2.21,
+     2.39
+    ],
+    [
+     "mom,",
+     2.39,
+     2.99
+    ],
+    [
+     "or",
+     2.99,
+     3.25
+    ],
+    [
+     "a",
+     3.25,
+     3.28
+    ],
+    [
+     "fish?",
+     3.28,
+     3.88
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "quiz 1",
+   "who": "milo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Her mom! Lulu learned by watching her mom.",
+   "t0": 310.0,
+   "t1": 313.4375,
+   "v0": 310.0450833333334,
+   "dur": 2.968166666666667,
+   "words": [
+    [
+     "Her",
+     0.01,
+     0.15
+    ],
+    [
+     "mom!",
+     0.15,
+     0.71
+    ],
+    [
+     "Lulu",
+     1.01,
+     1.36
+    ],
+    [
+     "learned",
+     1.36,
+     1.76
+    ],
+    [
+     "by",
+     1.76,
+     1.92
+    ],
+    [
+     "watching",
+     1.92,
+     2.41
+    ],
+    [
+     "her",
+     2.41,
+     2.52
+    ],
+    [
+     "mom.",
+     2.52,
+     2.968
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz 1: mom",
+   "who": "milo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Where do orangutans live? High in the trees, or under the sea?",
+   "t0": 313.4375,
+   "t1": 321.25,
+   "v0": 313.5532500000001,
+   "dur": 4.19225,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.37
+    ],
+    [
+     "orangutans",
+     0.37,
+     1.17
+    ],
+    [
+     "live?",
+     1.17,
+     1.6
+    ],
+    [
+     "High",
+     1.95,
+     2.26
+    ],
+    [
+     "in",
+     2.26,
+     2.38
+    ],
+    [
+     "the",
+     2.38,
+     2.46
+    ],
+    [
+     "trees,",
+     2.46,
+     3.14
+    ],
+    [
+     "or",
+     3.14,
+     3.36
+    ],
+    [
+     "under",
+     3.36,
+     3.6
+    ],
+    [
+     "the",
+     3.6,
+     3.7
+    ],
+    [
+     "sea?",
+     3.7,
+     4.19
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "quiz 2",
+   "who": "milo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "High in the trees! That's where orangutans live.",
+   "t0": 321.25,
+   "t1": 325.0,
+   "v0": 321.4855000000001,
+   "dur": 3.254625,
+   "words": [
+    [
+     "High",
+     0.01,
+     0.32
+    ],
+    [
+     "in",
+     0.32,
+     0.48
+    ],
+    [
+     "the",
+     0.48,
+     0.56
+    ],
+    [
+     "trees!",
+     0.56,
+     1.22
+    ],
+    [
+     "That's",
+     1.52,
+     1.82
+    ],
+    [
+     "where",
+     1.82,
+     2.0
+    ],
+    [
+     "orangutans",
+     2.0,
+     2.8
+    ],
+    [
+     "live.",
+     2.8,
+     3.25
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "quiz 2: trees",
+   "who": "milo",
+   "beat": "quiz",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Thank you, Lulu and Mango, for a rainy day high in the treetops! Sleep tight, little friends.",
+   "t0": 325.0,
+   "t1": 332.1875,
+   "v0": 325.2801250000001,
+   "dur": 6.576041666666667,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.41
+    ],
+    [
+     "you,",
+     0.41,
+     0.64
+    ],
+    [
+     "Lulu",
+     0.64,
+     1.2
+    ],
+    [
+     "and",
+     1.2,
+     1.3
+    ],
+    [
+     "Mango,",
+     1.3,
+     1.9
+    ],
+    [
+     "for",
+     2.17,
+     2.31
+    ],
+    [
+     "a",
+     2.31,
+     2.34
+    ],
+    [
+     "rainy",
+     2.34,
+     2.77
+    ],
+    [
+     "day",
+     2.77,
+     2.99
+    ],
+    [
+     "high",
+     2.99,
+     3.36
+    ],
+    [
+     "in",
+     3.36,
+     3.52
+    ],
+    [
+     "the",
+     3.52,
+     3.59
+    ],
+    [
+     "treetops!",
+     3.59,
+     4.44
+    ],
+    [
+     "Sleep",
+     4.98,
+     5.34
+    ],
+    [
+     "tight,",
+     5.34,
+     5.75
+    ],
+    [
+     "little",
+     5.75,
+     5.93
+    ],
+    [
+     "friends.",
+     5.93,
+     6.576
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "goodbye Lulu and Mango",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Thank you, friends! If you like The Animated Zoo, don't forget to like and subscribe, to keep supporting our zoo friends. See you next time!",
+   "t0": 332.1875,
+   "t1": 342.8125,
+   "v0": 332.3961666666668,
+   "dur": 9.880708333333333,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.42
+    ],
+    [
+     "you,",
+     0.42,
+     0.56
+    ],
+    [
+     "friends!",
+     0.56,
+     1.22
+    ],
+    [
+     "If",
+     1.73,
+     1.87
+    ],
+    [
+     "you",
+     1.87,
+     2.0
+    ],
+    [
+     "like",
+     2.0,
+     2.33
+    ],
+    [
+     "The",
+     2.33,
+     2.5
+    ],
+    [
+     "Animated",
+     2.5,
+     3.28
+    ],
+    [
+     "Zoo,",
+     3.28,
+     3.72
+    ],
+    [
+     "don't",
+     3.94,
+     4.17
+    ],
+    [
+     "forget",
+     4.17,
+     4.53
+    ],
+    [
+     "to",
+     4.53,
+     4.64
+    ],
+    [
+     "like",
+     4.64,
+     5.04
+    ],
+    [
+     "and",
+     5.04,
+     5.17
+    ],
+    [
+     "subscribe,",
+     5.17,
+     5.98
+    ],
+    [
+     "to",
+     5.98,
+     6.22
+    ],
+    [
+     "keep",
+     6.22,
+     6.46
+    ],
+    [
+     "supporting",
+     6.46,
+     7.13
+    ],
+    [
+     "our",
+     7.13,
+     7.25
+    ],
+    [
+     "zoo",
+     7.25,
+     7.52
+    ],
+    [
+     "friends.",
+     7.52,
+     8.14
+    ],
+    [
+     "See",
+     8.71,
+     8.96
+    ],
+    [
+     "you",
+     8.96,
+     9.09
+    ],
+    [
+     "next",
+     9.09,
+     9.38
+    ],
+    [
+     "time!",
+     9.38,
+     9.88
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "goodbye: like and subscribe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 342.8125,
+   "t1": 345.9375,
+   "v0": 343.125,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 345.9375,
+   "t1": 349.0625,
+   "v0": 346.25,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the gate",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "",
+   "t0": 349.0625,
+   "t1": 354.375,
+   "v0": 349.375,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "The Animated Zoo!",
+   "t0": 354.375,
+   "t1": 357.30216666666666,
+   "v0": 354.495,
+   "dur": 1.3871666666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.18
+    ],
+    [
+     "Animated",
+     0.18,
+     0.9
+    ],
+    [
+     "Zoo!",
+     0.9,
+     1.387
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Milo says the name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

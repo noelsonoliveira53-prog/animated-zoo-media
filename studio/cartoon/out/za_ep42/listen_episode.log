@@ -1,0 +1,24 @@
+  sung or hummed: INTRO 1: the sky  13.75-16.25 s: G5 G2 C6 G3
+  sung or hummed: INTRO 2: the gate  16.88-19.38 s: G2 D3(+18c) B3 G2 D4 B4 D3 D5 D2 B3 G2 D5(+17c) D2
+  sung or hummed: INTRO 3: the logo  20.0-25.0 s: F2(+17c) C5 F4 G3(+17c) C3 C6 F5 F2(+18c) C5 E5 C3 C6 D5 G4 G3 C5 E4 C3 C5 C6 G2(-14c)
+  sung or hummed: song: the swirly tune  276.25-286.25 s: 
+  sung or hummed: song: the end  319.38-324.38 s: 
+  sung or hummed: INTRO 1: the sky  341.25-343.75 s: 
+  sung or hummed: INTRO 2: the gate  344.38-346.88 s: 
+  sung or hummed: INTRO 3: the logo  347.5-352.5 s: 
+  judged: everything (no speaking voice in the file)
+357.11 s   key heard: {'key': 'C major', 'fit': 0.96}   expected: C   held tones judged: 1046   voice-like tones left out: 0
+  CLASH              97.41 s  E4 + F2 together for 0.47 s
+  CLASH             107.39 s  E4 + F2 together for 0.64 s
+  CLASH             107.43 s  E4 + F4 together for 0.6 s
+  CLASH             157.40 s  E4 + F2 together for 0.59 s
+  CLASH             177.41 s  E4 + F2 together for 0.3 s
+  CLASH             177.41 s  E4 + F4 together for 0.3 s
+  CLASH             207.40 s  E4 + F2 together for 0.51 s
+  CLASH             237.40 s  E4 + F2 together for 0.47 s
+  CLASH             297.43 s  E4 + F2 together for 0.56 s
+  beat: {'heard_bpm': np.float64(95.3), 'expected_bpm': 96.0, 'attacks_on_the_half_beat_grid': 0.74, 'by_chance': 0.29, 'heard_against_expected': np.float64(0.993)}
+  clicks at: []  silences: []
+  level: {'lufs': -21.4, 'range_lu': 22.1, 'true_peak_db': -2.4, 'clipped_samples': 0, 'quietest_second_db': np.float64(-40.1), 'loudest_second_db': np.float64(-12.7)}
+  balance: {'share_a_phone_speaker_plays_above_300hz': 0.77, 'share_below_120hz': 0.08, 'share_above_4khz': 0.0}
+  picture: /home/claude/animated-zoo-media/studio/listen/out/za_ep42_music_stem_listen.png

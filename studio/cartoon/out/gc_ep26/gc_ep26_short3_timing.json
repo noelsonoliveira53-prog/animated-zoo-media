@@ -1,0 +1,1934 @@
+{
+ "id": "gc_ep26_short3",
+ "total": 88.4179166666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.4,
+  "shots": 13,
+  "visual_changes": 68,
+  "mean_gap": 1.3,
+  "longest_gap": 4.77,
+  "longest_gap_at": 4.5,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "gyard",
+   "gkitchen"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 88.4,
+  "first_words_at": 0.42,
+  "shot_mean": 6.8,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "239/239",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 25.3,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sunny park after the rain hook: why so far?"
+  ],
+  [
+   0.3,
+   "action",
+   "up and down they go"
+  ],
+  [
+   1.61,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the sunny park after the rain Pal notices"
+  ],
+  [
+   4.47,
+   "action",
+   "up and down they go"
+  ],
+  [
+   9.24,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   9.24,
+   "word",
+   "HMM?"
+  ],
+  [
+   10.0,
+   "new shot",
+   "the sunny park after the rain Pal: a long way, a little bit"
+  ],
+  [
+   11.61,
+   "action",
+   "Pal goes down a long way"
+  ],
+  [
+   12.27,
+   "word",
+   "A LONG WAY"
+  ],
+  [
+   14.78,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   15.62,
+   "new shot",
+   "the sunny park after the rain Gizmo: far moves far"
+  ],
+  [
+   16.45,
+   "action",
+   "up and down they go"
+  ],
+  [
+   18.95,
+   "word",
+   "LONG WAY"
+  ],
+  [
+   20.67,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   22.72,
+   "word",
+   "A LITTLE"
+  ],
+  [
+   23.44,
+   "new place",
+   "the picture board (blueprint) board: the trade"
+  ],
+  [
+   27.05,
+   "action",
+   "a small push"
+  ],
+  [
+   27.05,
+   "word",
+   "SMALL PUSH"
+  ],
+  [
+   28.19,
+   "action",
+   "the box's short path"
+  ],
+  [
+   28.19,
+   "action",
+   "the long end goes down, the box goes up"
+  ],
+  [
+   30.63,
+   "action",
+   "the long end's long path"
+  ],
+  [
+   30.63,
+   "word",
+   "LONG WAY"
+  ],
+  [
+   32.19,
+   "new place",
+   "the sunny park after the rain Pal: a longer board?"
+  ],
+  [
+   32.21,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   34.74,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   34.74,
+   "word",
+   "LONGER?"
+  ],
+  [
+   36.53,
+   "action",
+   "pal hops"
+  ],
+  [
+   37.5,
+   "new place",
+   "the sunny yard Gizmo: the longer, the less"
+  ],
+  [
+   37.55,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   37.7,
+   "action",
+   "pal flies"
+  ],
+  [
+   38.27,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   39.93,
+   "word",
+   "LESS PUSH!"
+  ],
+  [
+   43.17,
+   "action",
+   "gizmo opens the arms wide"
+  ],
+  [
+   44.06,
+   "new shot",
+   "the sunny yard the long stick"
+  ],
+  [
+   44.26,
+   "action",
+   "it pulses"
+  ],
+  [
+   44.26,
+   "word",
+   "TWO!"
+  ],
+  [
+   44.5,
+   "action",
+   "pal hops"
+  ],
+  [
+   44.5,
+   "word",
+   "UP!"
+  ],
+  [
+   48.38,
+   "action",
+   "the block comes down at the far end"
+  ],
+  [
+   50.05,
+   "action",
+   "the long stick tips: both boxes go up"
+  ],
+  [
+   51.88,
+   "new shot",
+   "the sunny yard Pal: one block, two boxes"
+  ],
+  [
+   51.9,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   53.98,
+   "action",
+   "pal hops"
+  ],
+  [
+   53.98,
+   "word",
+   "TWO BOXES!"
+  ],
+  [
+   57.53,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   58.44,
+   "new place",
+   "Gizmo's kitchen at home: ruler and pencil"
+  ],
+  [
+   62.04,
+   "word",
+   "PENCIL"
+  ],
+  [
+   62.76,
+   "action",
+   "it pulses"
+  ],
+  [
+   62.76,
+   "word",
+   "UP!"
+  ],
+  [
+   64.86,
+   "action",
+   "a push on the far end"
+  ],
+  [
+   65.72,
+   "action",
+   "the box goes up"
+  ],
+  [
+   68.44,
+   "new place",
+   "the sunny yard Pal: one more ride"
+  ],
+  [
+   68.46,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   69.33,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   72.99,
+   "action",
+   "pal hops"
+  ],
+  [
+   72.99,
+   "word",
+   "ONE MORE!"
+  ],
+  [
+   74.69,
+   "new place",
+   "the sunny park after the rain Gizmo: off we go"
+  ],
+  [
+   74.94,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.05,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   78.35,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   79.61,
+   "word",
+   "OFF WE GO!"
+  ],
+  [
+   80.62,
+   "new shot",
+   "the sunny park after the rain the last ride"
+  ],
+  [
+   80.72,
+   "action",
+   "gizmo looks happy"
+  ],
+  [
+   80.72,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   80.72,
+   "action",
+   "up and down they go"
+  ],
+  [
+   84.62,
+   "word",
+   "UP!"
+  ],
+  [
+   85.95,
+   "word",
+   "DOWN!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gpark",
+   "say": "Why do I go down so far, when Gizmo only goes up a little?",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.7089166666666666,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.23
+    ],
+    [
+     "do",
+     0.23,
+     0.37
+    ],
+    [
+     "I",
+     0.37,
+     0.49
+    ],
+    [
+     "go",
+     0.49,
+     0.68
+    ],
+    [
+     "down",
+     0.68,
+     0.95
+    ],
+    [
+     "so",
+     0.95,
+     1.19
+    ],
+    [
+     "far,",
+     1.19,
+     1.63
+    ],
+    [
+     "when",
+     1.98,
+     2.12
+    ],
+    [
+     "Gizmo",
+     2.12,
+     2.57
+    ],
+    [
+     "only",
+     2.57,
+     2.87
+    ],
+    [
+     "goes",
+     2.87,
+     3.14
+    ],
+    [
+     "up",
+     3.14,
+     3.27
+    ],
+    [
+     "a",
+     3.27,
+     3.31
+    ],
+    [
+     "little?",
+     3.31,
+     3.709
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: why so far?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Up and down they go. But on every ride, Pal notices something funny.",
+   "t0": 4.375,
+   "t1": 10.0,
+   "v0": 4.668916666666667,
+   "dur": 5.092666666666666,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.22
+    ],
+    [
+     "and",
+     0.22,
+     0.39
+    ],
+    [
+     "down",
+     0.39,
+     0.75
+    ],
+    [
+     "they",
+     0.75,
+     0.9
+    ],
+    [
+     "go.",
+     0.9,
+     1.44
+    ],
+    [
+     "But",
+     1.92,
+     2.05
+    ],
+    [
+     "on",
+     2.05,
+     2.21
+    ],
+    [
+     "every",
+     2.21,
+     2.57
+    ],
+    [
+     "ride,",
+     2.57,
+     3.19
+    ],
+    [
+     "Pal",
+     3.19,
+     3.62
+    ],
+    [
+     "notices",
+     3.62,
+     4.13
+    ],
+    [
+     "something",
+     4.13,
+     4.57
+    ],
+    [
+     "funny.",
+     4.57,
+     5.09
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal notices",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "When I go down, I go down a long way. But you only go up a little bit. Why?",
+   "t0": 10.0,
+   "t1": 15.625,
+   "v0": 10.301583333333333,
+   "dur": 4.966083333333334,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.12
+    ],
+    [
+     "I",
+     0.12,
+     0.22
+    ],
+    [
+     "go",
+     0.22,
+     0.43
+    ],
+    [
+     "down,",
+     0.43,
+     1.04
+    ],
+    [
+     "I",
+     1.04,
+     1.13
+    ],
+    [
+     "go",
+     1.13,
+     1.31
+    ],
+    [
+     "down",
+     1.31,
+     1.6
+    ],
+    [
+     "a",
+     1.6,
+     1.63
+    ],
+    [
+     "long",
+     1.63,
+     1.97
+    ],
+    [
+     "way.",
+     1.97,
+     2.37
+    ],
+    [
+     "But",
+     2.63,
+     2.81
+    ],
+    [
+     "you",
+     2.81,
+     2.9
+    ],
+    [
+     "only",
+     2.9,
+     3.17
+    ],
+    [
+     "go",
+     3.17,
+     3.38
+    ],
+    [
+     "up",
+     3.38,
+     3.5
+    ],
+    [
+     "a",
+     3.5,
+     3.53
+    ],
+    [
+     "little",
+     3.53,
+     3.77
+    ],
+    [
+     "bit.",
+     3.77,
+     4.19
+    ],
+    [
+     "Why?",
+     4.48,
+     4.966
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: a long way, a little bit",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Your seat is far from the middle, so it moves a long way. Mine is close in, so it moves just a little.",
+   "t0": 15.625,
+   "t1": 23.4375,
+   "v0": 15.807666666666666,
+   "dur": 7.306208333333333,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.16
+    ],
+    [
+     "seat",
+     0.16,
+     0.49
+    ],
+    [
+     "is",
+     0.49,
+     0.64
+    ],
+    [
+     "far",
+     0.64,
+     1.01
+    ],
+    [
+     "from",
+     1.01,
+     1.25
+    ],
+    [
+     "the",
+     1.25,
+     1.33
+    ],
+    [
+     "middle,",
+     1.33,
+     1.78
+    ],
+    [
+     "so",
+     1.78,
+     1.99
+    ],
+    [
+     "it",
+     1.99,
+     2.08
+    ],
+    [
+     "moves",
+     2.08,
+     2.5
+    ],
+    [
+     "a",
+     2.5,
+     2.54
+    ],
+    [
+     "long",
+     2.54,
+     3.14
+    ],
+    [
+     "way.",
+     3.14,
+     3.6
+    ],
+    [
+     "Mine",
+     4.23,
+     4.7
+    ],
+    [
+     "is",
+     4.7,
+     4.86
+    ],
+    [
+     "close",
+     4.86,
+     5.29
+    ],
+    [
+     "in,",
+     5.29,
+     5.66
+    ],
+    [
+     "so",
+     5.85,
+     6.05
+    ],
+    [
+     "it",
+     6.05,
+     6.13
+    ],
+    [
+     "moves",
+     6.13,
+     6.56
+    ],
+    [
+     "just",
+     6.56,
+     6.88
+    ],
+    [
+     "a",
+     6.88,
+     6.91
+    ],
+    [
+     "little.",
+     6.91,
+     7.306
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: far moves far",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "That's the trade a lever makes. It turns a small push into a big lift. But your end has to move a longer way.",
+   "t0": 23.4375,
+   "t1": 32.1875,
+   "v0": 23.653875000000003,
+   "dur": 8.034416666666667,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.27
+    ],
+    [
+     "the",
+     0.27,
+     0.37
+    ],
+    [
+     "trade",
+     0.37,
+     0.86
+    ],
+    [
+     "a",
+     0.86,
+     0.91
+    ],
+    [
+     "lever",
+     0.91,
+     1.31
+    ],
+    [
+     "makes.",
+     1.31,
+     1.85
+    ],
+    [
+     "It",
+     2.29,
+     2.42
+    ],
+    [
+     "turns",
+     2.42,
+     2.8
+    ],
+    [
+     "a",
+     2.8,
+     2.87
+    ],
+    [
+     "small",
+     2.87,
+     3.4
+    ],
+    [
+     "push",
+     3.4,
+     3.84
+    ],
+    [
+     "into",
+     3.84,
+     4.12
+    ],
+    [
+     "a",
+     4.12,
+     4.16
+    ],
+    [
+     "big",
+     4.16,
+     4.54
+    ],
+    [
+     "lift.",
+     4.54,
+     5.08
+    ],
+    [
+     "But",
+     5.5,
+     5.69
+    ],
+    [
+     "your",
+     5.69,
+     5.92
+    ],
+    [
+     "end",
+     5.92,
+     6.34
+    ],
+    [
+     "has",
+     6.34,
+     6.55
+    ],
+    [
+     "to",
+     6.55,
+     6.66
+    ],
+    [
+     "move",
+     6.66,
+     6.95
+    ],
+    [
+     "a",
+     6.95,
+     6.98
+    ],
+    [
+     "longer",
+     6.98,
+     7.53
+    ],
+    [
+     "way.",
+     7.53,
+     8.03
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the trade",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Small push, long way. So would a longer board make lifting even easier?",
+   "t0": 32.1875,
+   "t1": 37.5,
+   "v0": 32.22829166666667,
+   "dur": 4.8838333333333335,
+   "words": [
+    [
+     "Small",
+     0.01,
+     0.4
+    ],
+    [
+     "push,",
+     0.4,
+     0.89
+    ],
+    [
+     "long",
+     1.02,
+     1.32
+    ],
+    [
+     "way.",
+     1.32,
+     1.7
+    ],
+    [
+     "So",
+     2.24,
+     2.38
+    ],
+    [
+     "would",
+     2.38,
+     2.48
+    ],
+    [
+     "a",
+     2.48,
+     2.51
+    ],
+    [
+     "longer",
+     2.51,
+     2.9
+    ],
+    [
+     "board",
+     2.9,
+     3.26
+    ],
+    [
+     "make",
+     3.26,
+     3.48
+    ],
+    [
+     "lifting",
+     3.48,
+     3.93
+    ],
+    [
+     "even",
+     3.93,
+     4.3
+    ],
+    [
+     "easier?",
+     4.3,
+     4.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: a longer board?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "It would! The longer the lever, the less push you need. Back home, Gizmo finds a long stick.",
+   "t0": 37.5,
+   "t1": 44.0625,
+   "v0": 37.652125000000005,
+   "dur": 6.064041666666666,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.1
+    ],
+    [
+     "would!",
+     0.1,
+     0.54
+    ],
+    [
+     "The",
+     0.54,
+     0.62
+    ],
+    [
+     "longer",
+     0.62,
+     1.05
+    ],
+    [
+     "the",
+     1.05,
+     1.15
+    ],
+    [
+     "lever,",
+     1.15,
+     1.54
+    ],
+    [
+     "the",
+     1.54,
+     1.65
+    ],
+    [
+     "less",
+     1.65,
+     1.9
+    ],
+    [
+     "push",
+     1.9,
+     2.19
+    ],
+    [
+     "you",
+     2.19,
+     2.28
+    ],
+    [
+     "need.",
+     2.28,
+     2.73
+    ],
+    [
+     "Back",
+     3.31,
+     3.61
+    ],
+    [
+     "home,",
+     3.61,
+     4.2
+    ],
+    [
+     "Gizmo",
+     4.2,
+     4.61
+    ],
+    [
+     "finds",
+     4.61,
+     5.02
+    ],
+    [
+     "a",
+     5.02,
+     5.06
+    ],
+    [
+     "long",
+     5.06,
+     5.52
+    ],
+    [
+     "stick.",
+     5.52,
+     6.06
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: the longer, the less",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Two boxes of crayons on one end. Pal's one little block on the other. And up go both boxes!",
+   "t0": 44.0625,
+   "t1": 51.875,
+   "v0": 44.25616666666667,
+   "dur": 7.41125,
+   "words": [
+    [
+     "Two",
+     0.0,
+     0.24
+    ],
+    [
+     "boxes",
+     0.24,
+     0.85
+    ],
+    [
+     "of",
+     0.85,
+     0.97
+    ],
+    [
+     "crayons",
+     0.97,
+     1.75
+    ],
+    [
+     "on",
+     1.75,
+     1.9
+    ],
+    [
+     "one",
+     1.9,
+     2.18
+    ],
+    [
+     "end.",
+     2.18,
+     2.61
+    ],
+    [
+     "Pal's",
+     3.13,
+     3.59
+    ],
+    [
+     "one",
+     3.59,
+     3.89
+    ],
+    [
+     "little",
+     3.89,
+     4.12
+    ],
+    [
+     "block",
+     4.12,
+     4.62
+    ],
+    [
+     "on",
+     4.62,
+     4.77
+    ],
+    [
+     "the",
+     4.77,
+     4.91
+    ],
+    [
+     "other.",
+     4.91,
+     5.26
+    ],
+    [
+     "And",
+     5.67,
+     5.79
+    ],
+    [
+     "up",
+     5.79,
+     5.96
+    ],
+    [
+     "go",
+     5.96,
+     6.17
+    ],
+    [
+     "both",
+     6.17,
+     6.53
+    ],
+    [
+     "boxes!",
+     6.53,
+     7.41
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the long stick",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "One little block lifted two whole boxes! A long stick makes my little push super strong!",
+   "t0": 51.875,
+   "t1": 58.4375,
+   "v0": 52.207416666666674,
+   "dur": 5.850291666666666,
+   "words": [
+    [
+     "One",
+     0.02,
+     0.26
+    ],
+    [
+     "little",
+     0.26,
+     0.46
+    ],
+    [
+     "block",
+     0.46,
+     0.91
+    ],
+    [
+     "lifted",
+     0.91,
+     1.31
+    ],
+    [
+     "two",
+     1.31,
+     1.55
+    ],
+    [
+     "whole",
+     1.55,
+     1.77
+    ],
+    [
+     "boxes!",
+     1.77,
+     2.51
+    ],
+    [
+     "A",
+     3.16,
+     3.23
+    ],
+    [
+     "long",
+     3.23,
+     3.56
+    ],
+    [
+     "stick",
+     3.56,
+     4.0
+    ],
+    [
+     "makes",
+     4.0,
+     4.28
+    ],
+    [
+     "my",
+     4.28,
+     4.46
+    ],
+    [
+     "little",
+     4.46,
+     4.67
+    ],
+    [
+     "push",
+     4.67,
+     4.96
+    ],
+    [
+     "super",
+     4.96,
+     5.32
+    ],
+    [
+     "strong!",
+     5.32,
+     5.85
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: one block, two boxes",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "You can make a lever too, with a ruler, a round pencil and a box of crayons. Push down on the far end, and up goes the box.",
+   "t0": 58.4375,
+   "t1": 68.4375,
+   "v0": 58.59770833333334,
+   "dur": 9.515125,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.13
+    ],
+    [
+     "can",
+     0.13,
+     0.3
+    ],
+    [
+     "make",
+     0.3,
+     0.53
+    ],
+    [
+     "a",
+     0.53,
+     0.58
+    ],
+    [
+     "lever",
+     0.58,
+     0.9
+    ],
+    [
+     "too,",
+     0.9,
+     1.44
+    ],
+    [
+     "with",
+     1.44,
+     1.61
+    ],
+    [
+     "a",
+     1.61,
+     1.65
+    ],
+    [
+     "ruler,",
+     1.65,
+     2.43
+    ],
+    [
+     "a",
+     2.78,
+     2.96
+    ],
+    [
+     "round",
+     2.96,
+     3.44
+    ],
+    [
+     "pencil",
+     3.44,
+     4.02
+    ],
+    [
+     "and",
+     4.02,
+     4.13
+    ],
+    [
+     "a",
+     4.13,
+     4.16
+    ],
+    [
+     "box",
+     4.16,
+     4.62
+    ],
+    [
+     "of",
+     4.62,
+     4.72
+    ],
+    [
+     "crayons.",
+     4.72,
+     5.66
+    ],
+    [
+     "Push",
+     6.26,
+     6.57
+    ],
+    [
+     "down",
+     6.57,
+     6.93
+    ],
+    [
+     "on",
+     6.93,
+     7.05
+    ],
+    [
+     "the",
+     7.05,
+     7.12
+    ],
+    [
+     "far",
+     7.12,
+     7.55
+    ],
+    [
+     "end,",
+     7.55,
+     7.96
+    ],
+    [
+     "and",
+     7.96,
+     8.16
+    ],
+    [
+     "up",
+     8.16,
+     8.35
+    ],
+    [
+     "goes",
+     8.35,
+     8.69
+    ],
+    [
+     "the",
+     8.69,
+     8.77
+    ],
+    [
+     "box.",
+     8.77,
+     9.51
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "at home: ruler and pencil",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "A ruler is a lever, and the park seesaw is a lever! Gizmo, can we ride one more time?",
+   "t0": 68.4375,
+   "t1": 74.6875,
+   "v0": 68.65283333333335,
+   "dur": 5.622916666666667,
+   "words": [
+    [
+     "A",
+     0.02,
+     0.11
+    ],
+    [
+     "ruler",
+     0.11,
+     0.47
+    ],
+    [
+     "is",
+     0.47,
+     0.65
+    ],
+    [
+     "a",
+     0.65,
+     0.68
+    ],
+    [
+     "lever,",
+     0.68,
+     1.1
+    ],
+    [
+     "and",
+     1.22,
+     1.37
+    ],
+    [
+     "the",
+     1.37,
+     1.43
+    ],
+    [
+     "park",
+     1.43,
+     1.75
+    ],
+    [
+     "seesaw",
+     1.75,
+     2.2
+    ],
+    [
+     "is",
+     2.2,
+     2.4
+    ],
+    [
+     "a",
+     2.4,
+     2.43
+    ],
+    [
+     "lever!",
+     2.43,
+     2.83
+    ],
+    [
+     "Gizmo,",
+     3.51,
+     4.03
+    ],
+    [
+     "can",
+     4.03,
+     4.23
+    ],
+    [
+     "we",
+     4.23,
+     4.34
+    ],
+    [
+     "ride",
+     4.34,
+     4.67
+    ],
+    [
+     "one",
+     4.67,
+     4.88
+    ],
+    [
+     "more",
+     4.88,
+     5.09
+    ],
+    [
+     "time?",
+     5.09,
+     5.62
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: one more ride",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Of course! I'll sit close in, and you sit far out. Ready, Pal? Off we go!",
+   "t0": 74.6875,
+   "t1": 80.625,
+   "v0": 74.81575000000002,
+   "dur": 5.327916666666667,
+   "words": [
+    [
+     "Of",
+     0.01,
+     0.12
+    ],
+    [
+     "course!",
+     0.12,
+     0.85
+    ],
+    [
+     "I'll",
+     0.85,
+     0.98
+    ],
+    [
+     "sit",
+     0.98,
+     1.23
+    ],
+    [
+     "close",
+     1.23,
+     1.64
+    ],
+    [
+     "in,",
+     1.64,
+     1.84
+    ],
+    [
+     "and",
+     1.84,
+     1.95
+    ],
+    [
+     "you",
+     1.95,
+     2.06
+    ],
+    [
+     "sit",
+     2.06,
+     2.32
+    ],
+    [
+     "far",
+     2.32,
+     2.75
+    ],
+    [
+     "out.",
+     2.75,
+     3.12
+    ],
+    [
+     "Ready,",
+     3.53,
+     3.81
+    ],
+    [
+     "Pal?",
+     3.81,
+     4.36
+    ],
+    [
+     "Off",
+     4.36,
+     4.67
+    ],
+    [
+     "we",
+     4.67,
+     4.79
+    ],
+    [
+     "go!",
+     4.79,
+     5.328
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: off we go",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Gizmo close in, Pal far out. Push down here, lift up there. Up and down, all afternoon!",
+   "t0": 80.625,
+   "t1": 88.0179166666667,
+   "v0": 80.6836666666667,
+   "dur": 6.91425,
+   "words": [
+    [
+     "Gizmo",
+     0.0,
+     0.43
+    ],
+    [
+     "close",
+     0.43,
+     0.82
+    ],
+    [
+     "in,",
+     0.82,
+     1.14
+    ],
+    [
+     "Pal",
+     1.14,
+     1.48
+    ],
+    [
+     "far",
+     1.48,
+     1.93
+    ],
+    [
+     "out.",
+     1.93,
+     2.28
+    ],
+    [
+     "Push",
+     2.72,
+     3.0
+    ],
+    [
+     "down",
+     3.0,
+     3.34
+    ],
+    [
+     "here,",
+     3.34,
+     3.61
+    ],
+    [
+     "lift",
+     3.61,
+     3.94
+    ],
+    [
+     "up",
+     3.94,
+     4.08
+    ],
+    [
+     "there.",
+     4.08,
+     4.52
+    ],
+    [
+     "Up",
+     4.94,
+     5.09
+    ],
+    [
+     "and",
+     5.09,
+     5.27
+    ],
+    [
+     "down,",
+     5.27,
+     5.75
+    ],
+    [
+     "all",
+     5.75,
+     6.09
+    ],
+    [
+     "afternoon!",
+     6.09,
+     6.91
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the last ride",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

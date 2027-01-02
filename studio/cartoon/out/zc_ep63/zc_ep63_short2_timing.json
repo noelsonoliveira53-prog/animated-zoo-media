@@ -1,0 +1,1932 @@
+{
+ "id": "zc_ep63_short2",
+ "total": 92.03154166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875
+ ],
+ "plan": {
+  "length": 92.0,
+  "shots": 12,
+  "visual_changes": 82,
+  "mean_gap": 1.12,
+  "longest_gap": 4.87,
+  "longest_gap_at": 50.0,
+  "over_6s": [],
+  "places": [
+   "iceedge"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 92.0,
+  "first_words_at": 0.42,
+  "shot_mean": 7.67,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "227/227",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 38.1,
+   "onset_err_max_ms": 130.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: food in the dark?"
+  ],
+  [
+   0.4,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   5.1,
+   "word",
+   "?"
+  ],
+  [
+   5.94,
+   "new place",
+   "the edge of the sea ice, the open sea beside it Poppy peeks into the dark water"
+  ],
+  [
+   5.96,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   6.14,
+   "action",
+   "poppy walks"
+  ],
+  [
+   6.53,
+   "action",
+   "poppy looks"
+  ],
+  [
+   6.53,
+   "word",
+   "PEEK!"
+  ],
+  [
+   11.1,
+   "action",
+   "poppy looks"
+  ],
+  [
+   13.55,
+   "word",
+   "SEA FLOOR"
+  ],
+  [
+   14.38,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Poppy: how can it find food in the dark?"
+  ],
+  [
+   14.39,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   14.94,
+   "action",
+   "poppy looks"
+  ],
+  [
+   14.94,
+   "word",
+   "SO DARK!"
+  ],
+  [
+   18.63,
+   "action",
+   "poppy looks"
+  ],
+  [
+   18.63,
+   "word",
+   "FOOD?"
+  ],
+  [
+   19.38,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Milo: with its whiskers"
+  ],
+  [
+   19.39,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   19.97,
+   "action",
+   "milo hops"
+  ],
+  [
+   19.97,
+   "word",
+   "WHISKERS!"
+  ],
+  [
+   23.36,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   23.36,
+   "word",
+   "LOTS OF THEM"
+  ],
+  [
+   25.35,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.25,
+   "new place",
+   "the picture board fact: whiskers feel for food"
+  ],
+  [
+   28.32,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   28.32,
+   "word",
+   "THEY FEEL!"
+  ],
+  [
+   30.04,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   34.59,
+   "action",
+   "the shells on the sea floor bounce"
+  ],
+  [
+   34.59,
+   "word",
+   "FOOD!"
+  ],
+  [
+   35.31,
+   "new place",
+   "the edge of the sea ice, the open sea beside it Poppy: like fingers in the dark"
+  ],
+  [
+   35.33,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   36.39,
+   "action",
+   "poppy nods"
+  ],
+  [
+   37.16,
+   "word",
+   "LIKE FINGERS"
+  ],
+  [
+   38.66,
+   "action",
+   "poppy hops"
+  ],
+  [
+   38.66,
+   "word",
+   "CLEVER!"
+  ],
+  [
+   40.0,
+   "new place",
+   "the picture board the snout along the sea floor"
+  ],
+  [
+   40.3,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   43.46,
+   "action",
+   "a shell bounces"
+  ],
+  [
+   45.22,
+   "word",
+   "FEEL, FEEL..."
+  ],
+  [
+   48.32,
+   "action",
+   "the food on the sea floor"
+  ],
+  [
+   48.65,
+   "word",
+   "FOUND IT!"
+  ],
+  [
+   49.69,
+   "new place",
+   "the edge of the sea ice, the open sea beside it Poppy lies still and waits"
+  ],
+  [
+   49.71,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   49.99,
+   "action",
+   "milo flies"
+  ],
+  [
+   54.86,
+   "action",
+   "poppy looks"
+  ],
+  [
+   54.86,
+   "word",
+   "VERY STILL"
+  ],
+  [
+   56.61,
+   "action",
+   "poppy looks"
+  ],
+  [
+   56.61,
+   "word",
+   "BUBBLES!"
+  ],
+  [
+   58.01,
+   "action",
+   "poppy nods"
+  ],
+  [
+   59.38,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it the tusks hook on again"
+  ],
+  [
+   59.93,
+   "action",
+   "the tusks hook over the edge of the ice"
+  ],
+  [
+   59.93,
+   "word",
+   "CLACK!"
+  ],
+  [
+   62.19,
+   "action",
+   "the tusks wiggle on the ice"
+  ],
+  [
+   63.69,
+   "action",
+   "up comes a whiskery head"
+  ],
+  [
+   66.48,
+   "action",
+   "the head bobs"
+  ],
+  [
+   66.48,
+   "word",
+   "DRIP, DRIP!"
+  ],
+  [
+   67.81,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it heave-ho: back beside Poppy"
+  ],
+  [
+   67.83,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   69.53,
+   "action",
+   "and slides down onto the ice"
+  ],
+  [
+   69.53,
+   "action",
+   "the walrus pulls with its tusks, heave-ho!"
+  ],
+  [
+   69.53,
+   "word",
+   "HEAVE-HO!"
+  ],
+  [
+   74.05,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   74.05,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   74.05,
+   "word",
+   "HELLO AGAIN!"
+  ],
+  [
+   74.42,
+   "action",
+   "the whiskers wiggle"
+  ],
+  [
+   75.31,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it Milo: welcome back"
+  ],
+  [
+   75.33,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   75.5,
+   "action",
+   "milo hops"
+  ],
+  [
+   75.5,
+   "word",
+   "WELCOME BACK!"
+  ],
+  [
+   77.79,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   78.87,
+   "action",
+   "milo hops"
+  ],
+  [
+   78.87,
+   "word",
+   "DRIP, DRIP!"
+  ],
+  [
+   80.27,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   81.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   81.34,
+   "word",
+   "LUNCH?"
+  ],
+  [
+   82.87,
+   "action",
+   "milo hops"
+  ],
+  [
+   83.75,
+   "new shot",
+   "the edge of the sea ice, the open sea beside it two small tusks (part 2 ends)"
+  ],
+  [
+   84.12,
+   "action",
+   "the walrus nods"
+  ],
+  [
+   84.12,
+   "word",
+   "WAIT!"
+  ],
+  [
+   85.26,
+   "action",
+   "the tusks hook over the edge of the ice"
+  ],
+  [
+   89.64,
+   "action",
+   "the tusks wiggle on the ice"
+  ],
+  [
+   89.64,
+   "word",
+   "SMALL TUSKS!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper",
+   "say": "Down on the deep, dark sea floor, how does a walrus find something to eat?",
+   "t0": 0.0,
+   "t1": 5.9375,
+   "v0": 0.42,
+   "dur": 5.117666666666667,
+   "words": [
+    [
+     "Down",
+     0.01,
+     0.46
+    ],
+    [
+     "on",
+     0.46,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.7
+    ],
+    [
+     "deep,",
+     0.7,
+     1.31
+    ],
+    [
+     "dark",
+     1.31,
+     1.73
+    ],
+    [
+     "sea",
+     1.73,
+     1.99
+    ],
+    [
+     "floor,",
+     1.99,
+     2.58
+    ],
+    [
+     "how",
+     2.94,
+     3.12
+    ],
+    [
+     "does",
+     3.12,
+     3.25
+    ],
+    [
+     "a",
+     3.25,
+     3.3
+    ],
+    [
+     "walrus",
+     3.3,
+     3.9
+    ],
+    [
+     "find",
+     3.9,
+     4.2
+    ],
+    [
+     "something",
+     4.2,
+     4.56
+    ],
+    [
+     "to",
+     4.56,
+     4.68
+    ],
+    [
+     "eat?",
+     4.68,
+     5.118
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: food in the dark?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Poppy peeks over the edge, into the cold, dark water. Far down below, the walrus swims to the sea floor.",
+   "t0": 5.9375,
+   "t1": 14.375,
+   "v0": 6.0776666666666666,
+   "dur": 7.9943333333333335,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.45
+    ],
+    [
+     "peeks",
+     0.45,
+     0.8
+    ],
+    [
+     "over",
+     0.8,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.08
+    ],
+    [
+     "edge,",
+     1.08,
+     1.57
+    ],
+    [
+     "into",
+     1.7,
+     1.91
+    ],
+    [
+     "the",
+     1.91,
+     1.99
+    ],
+    [
+     "cold,",
+     1.99,
+     2.78
+    ],
+    [
+     "dark",
+     2.78,
+     3.16
+    ],
+    [
+     "water.",
+     3.16,
+     3.66
+    ],
+    [
+     "Far",
+     4.32,
+     4.69
+    ],
+    [
+     "down",
+     4.69,
+     5.02
+    ],
+    [
+     "below,",
+     5.02,
+     5.56
+    ],
+    [
+     "the",
+     5.76,
+     5.85
+    ],
+    [
+     "walrus",
+     5.85,
+     6.55
+    ],
+    [
+     "swims",
+     6.55,
+     7.01
+    ],
+    [
+     "to",
+     7.01,
+     7.11
+    ],
+    [
+     "the",
+     7.11,
+     7.19
+    ],
+    [
+     "sea",
+     7.19,
+     7.47
+    ],
+    [
+     "floor.",
+     7.47,
+     7.99
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy peeks into the dark water",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "It's so dark down there, Milo! I can't see a thing. How can a walrus find anything to eat?",
+   "t0": 14.375,
+   "t1": 19.375,
+   "v0": 14.611999999999998,
+   "dur": 4.491958333333334,
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.15
+    ],
+    [
+     "so",
+     0.15,
+     0.33
+    ],
+    [
+     "dark",
+     0.33,
+     0.68
+    ],
+    [
+     "down",
+     0.68,
+     0.88
+    ],
+    [
+     "there,",
+     0.88,
+     1.05
+    ],
+    [
+     "Milo!",
+     1.05,
+     1.53
+    ],
+    [
+     "I",
+     1.53,
+     1.66
+    ],
+    [
+     "can't",
+     1.66,
+     1.95
+    ],
+    [
+     "see",
+     1.95,
+     2.12
+    ],
+    [
+     "a",
+     2.12,
+     2.15
+    ],
+    [
+     "thing.",
+     2.15,
+     2.55
+    ],
+    [
+     "How",
+     2.55,
+     2.72
+    ],
+    [
+     "can",
+     2.72,
+     2.86
+    ],
+    [
+     "a",
+     2.86,
+     2.89
+    ],
+    [
+     "walrus",
+     2.89,
+     3.36
+    ],
+    [
+     "find",
+     3.36,
+     3.63
+    ],
+    [
+     "anything",
+     3.63,
+     3.93
+    ],
+    [
+     "to",
+     3.93,
+     4.02
+    ],
+    [
+     "eat?",
+     4.02,
+     4.49
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy: how can it find food in the dark?",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "With its whiskers! A walrus has lots and lots of stiff whiskers, all over its snout.",
+   "t0": 19.375,
+   "t1": 26.25,
+   "v0": 19.643958333333334,
+   "dur": 6.225041666666667,
+   "words": [
+    [
+     "With",
+     0.01,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.33
+    ],
+    [
+     "whiskers!",
+     0.33,
+     1.06
+    ],
+    [
+     "A",
+     1.57,
+     1.64
+    ],
+    [
+     "walrus",
+     1.64,
+     2.35
+    ],
+    [
+     "has",
+     2.35,
+     2.57
+    ],
+    [
+     "lots",
+     2.57,
+     3.12
+    ],
+    [
+     "and",
+     3.12,
+     3.26
+    ],
+    [
+     "lots",
+     3.26,
+     3.65
+    ],
+    [
+     "of",
+     3.65,
+     3.72
+    ],
+    [
+     "stiff",
+     3.72,
+     4.13
+    ],
+    [
+     "whiskers,",
+     4.13,
+     4.79
+    ],
+    [
+     "all",
+     5.06,
+     5.32
+    ],
+    [
+     "over",
+     5.32,
+     5.52
+    ],
+    [
+     "its",
+     5.52,
+     5.71
+    ],
+    [
+     "snout.",
+     5.71,
+     6.22
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: with its whiskers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Walrus whiskers are very sensitive. On the dark sea floor, they feel all around, and find the walrus's food.",
+   "t0": 26.25,
+   "t1": 35.3125,
+   "v0": 26.409000000000002,
+   "dur": 8.654833333333332,
+   "words": [
+    [
+     "Walrus",
+     0.0,
+     0.59
+    ],
+    [
+     "whiskers",
+     0.59,
+     1.35
+    ],
+    [
+     "are",
+     1.35,
+     1.48
+    ],
+    [
+     "very",
+     1.48,
+     1.91
+    ],
+    [
+     "sensitive.",
+     1.91,
+     2.74
+    ],
+    [
+     "On",
+     3.41,
+     3.55
+    ],
+    [
+     "the",
+     3.55,
+     3.63
+    ],
+    [
+     "dark",
+     3.63,
+     4.08
+    ],
+    [
+     "sea",
+     4.08,
+     4.38
+    ],
+    [
+     "floor,",
+     4.38,
+     4.9
+    ],
+    [
+     "they",
+     5.18,
+     5.3
+    ],
+    [
+     "feel",
+     5.3,
+     5.69
+    ],
+    [
+     "all",
+     5.69,
+     6.01
+    ],
+    [
+     "around,",
+     6.01,
+     6.61
+    ],
+    [
+     "and",
+     6.84,
+     6.98
+    ],
+    [
+     "find",
+     6.98,
+     7.33
+    ],
+    [
+     "the",
+     7.33,
+     7.39
+    ],
+    [
+     "walrus's",
+     7.39,
+     8.18
+    ],
+    [
+     "food.",
+     8.18,
+     8.65
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: whiskers feel for food",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "So its whiskers feel the way, like fingers in the dark. What a clever walrus!",
+   "t0": 35.3125,
+   "t1": 40.0,
+   "v0": 35.603833333333334,
+   "dur": 4.178041666666667,
+   "words": [
+    [
+     "So",
+     0.03,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.29
+    ],
+    [
+     "whiskers",
+     0.29,
+     0.79
+    ],
+    [
+     "feel",
+     0.79,
+     0.98
+    ],
+    [
+     "the",
+     0.98,
+     1.06
+    ],
+    [
+     "way,",
+     1.06,
+     1.37
+    ],
+    [
+     "like",
+     1.37,
+     1.56
+    ],
+    [
+     "fingers",
+     1.56,
+     2.04
+    ],
+    [
+     "in",
+     2.04,
+     2.16
+    ],
+    [
+     "the",
+     2.16,
+     2.23
+    ],
+    [
+     "dark.",
+     2.23,
+     2.75
+    ],
+    [
+     "What",
+     2.75,
+     3.01
+    ],
+    [
+     "a",
+     3.01,
+     3.06
+    ],
+    [
+     "clever",
+     3.06,
+     3.39
+    ],
+    [
+     "walrus!",
+     3.39,
+     4.178
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy: like fingers in the dark",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Down on the sea floor, the walrus pushes its snout along the bottom, feeling and feeling, until its whiskers find food.",
+   "t0": 40.0,
+   "t1": 49.6875,
+   "v0": 40.321875,
+   "dur": 8.872333333333334,
+   "words": [
+    [
+     "Down",
+     0.01,
+     0.43
+    ],
+    [
+     "on",
+     0.43,
+     0.57
+    ],
+    [
+     "the",
+     0.57,
+     0.63
+    ],
+    [
+     "sea",
+     0.63,
+     0.97
+    ],
+    [
+     "floor,",
+     0.97,
+     1.47
+    ],
+    [
+     "the",
+     1.69,
+     1.77
+    ],
+    [
+     "walrus",
+     1.77,
+     2.41
+    ],
+    [
+     "pushes",
+     2.41,
+     2.87
+    ],
+    [
+     "its",
+     2.87,
+     3.14
+    ],
+    [
+     "snout",
+     3.14,
+     3.53
+    ],
+    [
+     "along",
+     3.53,
+     3.9
+    ],
+    [
+     "the",
+     3.9,
+     3.97
+    ],
+    [
+     "bottom,",
+     3.97,
+     4.59
+    ],
+    [
+     "feeling",
+     4.9,
+     5.52
+    ],
+    [
+     "and",
+     5.52,
+     5.69
+    ],
+    [
+     "feeling,",
+     5.69,
+     6.34
+    ],
+    [
+     "until",
+     6.86,
+     7.15
+    ],
+    [
+     "its",
+     7.15,
+     7.31
+    ],
+    [
+     "whiskers",
+     7.31,
+     8.0
+    ],
+    [
+     "find",
+     8.0,
+     8.33
+    ],
+    [
+     "food.",
+     8.33,
+     8.87
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the snout along the sea floor",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Poppy lies down on her tummy near the edge, to wait. She keeps very still, and watches the little bubbles pop up, one by one.",
+   "t0": 49.6875,
+   "t1": 59.375,
+   "v0": 49.734208333333335,
+   "dur": 9.299666666666667,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.47
+    ],
+    [
+     "lies",
+     0.47,
+     0.9
+    ],
+    [
+     "down",
+     0.9,
+     1.21
+    ],
+    [
+     "on",
+     1.21,
+     1.31
+    ],
+    [
+     "her",
+     1.31,
+     1.42
+    ],
+    [
+     "tummy",
+     1.42,
+     1.89
+    ],
+    [
+     "near",
+     1.89,
+     2.13
+    ],
+    [
+     "the",
+     2.13,
+     2.3
+    ],
+    [
+     "edge,",
+     2.3,
+     2.92
+    ],
+    [
+     "to",
+     2.92,
+     3.05
+    ],
+    [
+     "wait.",
+     3.05,
+     3.6
+    ],
+    [
+     "She",
+     4.22,
+     4.39
+    ],
+    [
+     "keeps",
+     4.39,
+     4.74
+    ],
+    [
+     "very",
+     4.74,
+     5.13
+    ],
+    [
+     "still,",
+     5.13,
+     5.7
+    ],
+    [
+     "and",
+     5.89,
+     6.06
+    ],
+    [
+     "watches",
+     6.06,
+     6.6
+    ],
+    [
+     "the",
+     6.6,
+     6.68
+    ],
+    [
+     "little",
+     6.68,
+     6.88
+    ],
+    [
+     "bubbles",
+     6.88,
+     7.32
+    ],
+    [
+     "pop",
+     7.32,
+     7.7
+    ],
+    [
+     "up,",
+     7.7,
+     8.04
+    ],
+    [
+     "one",
+     8.28,
+     8.63
+    ],
+    [
+     "by",
+     8.63,
+     8.84
+    ],
+    [
+     "one.",
+     8.84,
+     9.3
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy lies still and waits",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Then, clack! The long tusks hook over the ice again. And up comes the walrus, whiskers first, dripping wet.",
+   "t0": 59.375,
+   "t1": 67.8125,
+   "v0": 59.573875,
+   "dur": 7.754125,
+   "words": [
+    [
+     "Then,",
+     0.0,
+     0.36
+    ],
+    [
+     "clack!",
+     0.36,
+     0.96
+    ],
+    [
+     "The",
+     0.96,
+     1.14
+    ],
+    [
+     "long",
+     1.14,
+     1.55
+    ],
+    [
+     "tusks",
+     1.55,
+     2.07
+    ],
+    [
+     "hook",
+     2.07,
+     2.33
+    ],
+    [
+     "over",
+     2.33,
+     2.48
+    ],
+    [
+     "the",
+     2.48,
+     2.62
+    ],
+    [
+     "ice",
+     2.62,
+     2.96
+    ],
+    [
+     "again.",
+     2.96,
+     3.45
+    ],
+    [
+     "And",
+     3.99,
+     4.12
+    ],
+    [
+     "up",
+     4.12,
+     4.33
+    ],
+    [
+     "comes",
+     4.33,
+     4.69
+    ],
+    [
+     "the",
+     4.69,
+     4.78
+    ],
+    [
+     "walrus,",
+     4.78,
+     5.55
+    ],
+    [
+     "whiskers",
+     5.55,
+     6.24
+    ],
+    [
+     "first,",
+     6.24,
+     6.91
+    ],
+    [
+     "dripping",
+     6.91,
+     7.4
+    ],
+    [
+     "wet.",
+     7.4,
+     7.75
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the tusks hook on again",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "It pulls with its tusks, heave-ho, and slides up onto the ice, right beside Poppy. Hello again!",
+   "t0": 67.8125,
+   "t1": 75.3125,
+   "v0": 67.86800000000001,
+   "dur": 7.090916666666667,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.14
+    ],
+    [
+     "pulls",
+     0.14,
+     0.53
+    ],
+    [
+     "with",
+     0.53,
+     0.66
+    ],
+    [
+     "its",
+     0.66,
+     0.85
+    ],
+    [
+     "tusks,",
+     0.85,
+     1.66
+    ],
+    [
+     "heave-ho,",
+     1.66,
+     2.28
+    ],
+    [
+     "and",
+     2.28,
+     2.43
+    ],
+    [
+     "slides",
+     2.43,
+     2.98
+    ],
+    [
+     "up",
+     2.98,
+     3.14
+    ],
+    [
+     "onto",
+     3.14,
+     3.33
+    ],
+    [
+     "the",
+     3.33,
+     3.47
+    ],
+    [
+     "ice,",
+     3.47,
+     3.92
+    ],
+    [
+     "right",
+     4.23,
+     4.56
+    ],
+    [
+     "beside",
+     4.56,
+     4.99
+    ],
+    [
+     "Poppy.",
+     4.99,
+     5.63
+    ],
+    [
+     "Hello",
+     6.18,
+     6.55
+    ],
+    [
+     "again!",
+     6.55,
+     7.09
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "heave-ho: back beside Poppy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Welcome back, walrus! Your whiskers are all dripping wet. Did they find you a good lunch, down on the sea floor?",
+   "t0": 75.3125,
+   "t1": 83.75,
+   "v0": 75.49891666666669,
+   "dur": 7.883958333333333,
+   "words": [
+    [
+     "Welcome",
+     0.0,
+     0.55
+    ],
+    [
+     "back,",
+     0.55,
+     1.01
+    ],
+    [
+     "walrus!",
+     1.01,
+     1.78
+    ],
+    [
+     "Your",
+     2.11,
+     2.29
+    ],
+    [
+     "whiskers",
+     2.29,
+     2.94
+    ],
+    [
+     "are",
+     2.94,
+     3.09
+    ],
+    [
+     "all",
+     3.09,
+     3.37
+    ],
+    [
+     "dripping",
+     3.37,
+     3.92
+    ],
+    [
+     "wet.",
+     3.92,
+     4.32
+    ],
+    [
+     "Did",
+     4.77,
+     4.9
+    ],
+    [
+     "they",
+     4.9,
+     5.03
+    ],
+    [
+     "find",
+     5.03,
+     5.38
+    ],
+    [
+     "you",
+     5.38,
+     5.48
+    ],
+    [
+     "a",
+     5.48,
+     5.54
+    ],
+    [
+     "good",
+     5.54,
+     5.84
+    ],
+    [
+     "lunch,",
+     5.84,
+     6.38
+    ],
+    [
+     "down",
+     6.5,
+     6.84
+    ],
+    [
+     "on",
+     6.84,
+     7.0
+    ],
+    [
+     "the",
+     7.0,
+     7.06
+    ],
+    [
+     "sea",
+     7.06,
+     7.37
+    ],
+    [
+     "floor?",
+     7.37,
+     7.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: welcome back",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "But wait! Two more tusks hook over the edge of the ice, beside the big walrus. Small ones, this time!",
+   "t0": 83.75,
+   "t1": 91.6315416666667,
+   "v0": 83.92287500000003,
+   "dur": 7.288666666666667,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.2
+    ],
+    [
+     "wait!",
+     0.2,
+     0.74
+    ],
+    [
+     "Two",
+     0.97,
+     1.14
+    ],
+    [
+     "more",
+     1.14,
+     1.34
+    ],
+    [
+     "tusks",
+     1.34,
+     1.93
+    ],
+    [
+     "hook",
+     1.93,
+     2.22
+    ],
+    [
+     "over",
+     2.22,
+     2.4
+    ],
+    [
+     "the",
+     2.4,
+     2.54
+    ],
+    [
+     "edge",
+     2.54,
+     2.83
+    ],
+    [
+     "of",
+     2.83,
+     2.92
+    ],
+    [
+     "the",
+     2.92,
+     3.09
+    ],
+    [
+     "ice,",
+     3.09,
+     3.55
+    ],
+    [
+     "beside",
+     3.55,
+     4.03
+    ],
+    [
+     "the",
+     4.03,
+     4.1
+    ],
+    [
+     "big",
+     4.1,
+     4.34
+    ],
+    [
+     "walrus.",
+     4.34,
+     5.13
+    ],
+    [
+     "Small",
+     5.72,
+     6.13
+    ],
+    [
+     "ones,",
+     6.13,
+     6.5
+    ],
+    [
+     "this",
+     6.5,
+     6.73
+    ],
+    [
+     "time!",
+     6.73,
+     7.289
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "two small tusks (part 2 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

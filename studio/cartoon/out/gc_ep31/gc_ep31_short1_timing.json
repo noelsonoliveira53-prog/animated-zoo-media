@@ -1,0 +1,1989 @@
+{
+ "id": "gc_ep31_short1",
+ "total": 93.15762500000002,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.2,
+  "shots": 12,
+  "visual_changes": 75,
+  "mean_gap": 1.24,
+  "longest_gap": 4.53,
+  "longest_gap_at": 42.3,
+  "over_6s": [],
+  "places": [
+   "gnight"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.2,
+  "first_words_at": 0.42,
+  "shot_mean": 7.76,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "245/245",
+  "sync": {
+   "pauses_checked": 23,
+   "onset_err_mean_ms": 26.5,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the night hill hook: is it blinking?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   0.1,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   1.67,
+   "word",
+   "?"
+  ],
+  [
+   2.45,
+   "action",
+   "pal points"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the night hill the star map"
+  ],
+  [
+   6.54,
+   "word",
+   "STAR MAP"
+  ],
+  [
+   7.5,
+   "action",
+   "pal leans"
+  ],
+  [
+   8.79,
+   "action",
+   "it pulses"
+  ],
+  [
+   10.22,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   12.0,
+   "action",
+   "a scribbly star on the map"
+  ],
+  [
+   15.39,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   16.25,
+   "new shot",
+   "the night hill Pal: is it blinking?"
+  ],
+  [
+   16.27,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   17.74,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   19.18,
+   "action",
+   "pal leans"
+  ],
+  [
+   19.18,
+   "word",
+   "BLINK?"
+  ],
+  [
+   22.26,
+   "action",
+   "pal hops"
+  ],
+  [
+   23.44,
+   "new shot",
+   "the night hill Gizmo: tiny points of light"
+  ],
+  [
+   24.38,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   26.5,
+   "action",
+   "Gizmo shrugs"
+  ],
+  [
+   26.5,
+   "word",
+   "NO EYES!"
+  ],
+  [
+   28.75,
+   "action",
+   "gizmo points"
+  ],
+  [
+   29.2,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   31.29,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   31.29,
+   "word",
+   "TINY POINTS"
+  ],
+  [
+   32.81,
+   "new shot",
+   "the night hill the long trip"
+  ],
+  [
+   32.91,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   35.46,
+   "action",
+   "it pulses"
+  ],
+  [
+   35.46,
+   "word",
+   "A LONG TRIP"
+  ],
+  [
+   38.25,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   39.38,
+   "new place",
+   "the picture board (blueprint) board: through space, then the air"
+  ],
+  [
+   40.07,
+   "action",
+   "the light crosses space"
+  ],
+  [
+   41.47,
+   "word",
+   "SPACE"
+  ],
+  [
+   42.31,
+   "action",
+   "it pulses"
+  ],
+  [
+   46.84,
+   "action",
+   "the air's wavy lines"
+  ],
+  [
+   47.37,
+   "action",
+   "the light zig-zags through the air"
+  ],
+  [
+   48.14,
+   "word",
+   "AIR"
+  ],
+  [
+   49.06,
+   "new place",
+   "the night hill Pal: plain air?"
+  ],
+  [
+   49.08,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   50.63,
+   "action",
+   "Pal holds out her hands"
+  ],
+  [
+   50.63,
+   "word",
+   "SEE-THROUGH?"
+  ],
+  [
+   53.25,
+   "action",
+   "pal leans"
+  ],
+  [
+   54.06,
+   "new shot",
+   "the night hill Gizmo: air bends light"
+  ],
+  [
+   54.78,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   54.78,
+   "word",
+   "BEND!"
+  ],
+  [
+   55.89,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   59.09,
+   "action",
+   "gizmo points"
+  ],
+  [
+   60.62,
+   "new place",
+   "the picture board (blueprint) board: the wavy car"
+  ],
+  [
+   62.03,
+   "action",
+   "it pulses"
+  ],
+  [
+   63.12,
+   "action",
+   "shimmering waves over the road"
+  ],
+  [
+   65.25,
+   "action",
+   "it looks wavy"
+  ],
+  [
+   67.07,
+   "word",
+   "WAVY!"
+  ],
+  [
+   69.35,
+   "action",
+   "it pulses"
+  ],
+  [
+   70.94,
+   "new place",
+   "the night hill Gizmo: starlight gets bent"
+  ],
+  [
+   71.93,
+   "action",
+   "gizmo points"
+  ],
+  [
+   71.93,
+   "word",
+   "STARLIGHT"
+  ],
+  [
+   73.78,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   75.46,
+   "action",
+   "Gizmo bends his arms"
+  ],
+  [
+   75.46,
+   "word",
+   "BENT!"
+  ],
+  [
+   77.45,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.71,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   78.71,
+   "word",
+   "AGAIN!"
+  ],
+  [
+   79.69,
+   "new shot",
+   "the night hill Pal: a wiggly window"
+  ],
+  [
+   79.71,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   81.24,
+   "action",
+   "pal hops"
+  ],
+  [
+   81.24,
+   "word",
+   "WIGGLY WINDOW"
+  ],
+  [
+   83.03,
+   "action",
+   "pal points"
+  ],
+  [
+   85.47,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   86.25,
+   "new shot",
+   "the night hill Gizmo: a glass of water"
+  ],
+  [
+   87.76,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   88.89,
+   "action",
+   "pal leans"
+  ],
+  [
+   88.89,
+   "word",
+   "A GLASS!"
+  ],
+  [
+   89.88,
+   "action",
+   "pal hops"
+  ],
+  [
+   91.24,
+   "action",
+   "gizmo points"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gnight",
+   "say": "Is that star blinking at us? Watch it wiggle, bright and dim!",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.811625,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.14
+    ],
+    [
+     "that",
+     0.14,
+     0.35
+    ],
+    [
+     "star",
+     0.35,
+     0.74
+    ],
+    [
+     "blinking",
+     0.74,
+     1.12
+    ],
+    [
+     "at",
+     1.12,
+     1.25
+    ],
+    [
+     "us?",
+     1.25,
+     1.62
+    ],
+    [
+     "Watch",
+     2.03,
+     2.36
+    ],
+    [
+     "it",
+     2.36,
+     2.47
+    ],
+    [
+     "wiggle,",
+     2.47,
+     2.88
+    ],
+    [
+     "bright",
+     2.88,
+     3.29
+    ],
+    [
+     "and",
+     3.29,
+     3.43
+    ],
+    [
+     "dim!",
+     3.43,
+     3.81
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: is it blinking?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Tonight, Pal is making a star map. She draws the dots, and the lines. But the brightest star won't keep still. Bright, then dim, then bright again!",
+   "t0": 4.6875,
+   "t1": 16.25,
+   "v0": 4.771625,
+   "dur": 11.146833333333333,
+   "words": [
+    [
+     "Tonight,",
+     0.0,
+     0.37
+    ],
+    [
+     "Pal",
+     0.37,
+     0.78
+    ],
+    [
+     "is",
+     0.78,
+     0.91
+    ],
+    [
+     "making",
+     0.91,
+     1.28
+    ],
+    [
+     "a",
+     1.28,
+     1.32
+    ],
+    [
+     "star",
+     1.32,
+     1.77
+    ],
+    [
+     "map.",
+     1.77,
+     2.21
+    ],
+    [
+     "She",
+     2.58,
+     2.73
+    ],
+    [
+     "draws",
+     2.73,
+     3.14
+    ],
+    [
+     "the",
+     3.14,
+     3.23
+    ],
+    [
+     "dots,",
+     3.23,
+     3.84
+    ],
+    [
+     "and",
+     3.84,
+     3.96
+    ],
+    [
+     "the",
+     3.96,
+     4.02
+    ],
+    [
+     "lines.",
+     4.02,
+     4.84
+    ],
+    [
+     "But",
+     5.2,
+     5.37
+    ],
+    [
+     "the",
+     5.37,
+     5.45
+    ],
+    [
+     "brightest",
+     5.45,
+     6.12
+    ],
+    [
+     "star",
+     6.12,
+     6.61
+    ],
+    [
+     "won't",
+     6.61,
+     6.93
+    ],
+    [
+     "keep",
+     6.93,
+     7.23
+    ],
+    [
+     "still.",
+     7.23,
+     7.79
+    ],
+    [
+     "Bright,",
+     8.47,
+     9.1
+    ],
+    [
+     "then",
+     9.1,
+     9.44
+    ],
+    [
+     "dim,",
+     9.44,
+     10.04
+    ],
+    [
+     "then",
+     10.04,
+     10.28
+    ],
+    [
+     "bright",
+     10.28,
+     10.62
+    ],
+    [
+     "again!",
+     10.62,
+     11.147
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the star map",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "My star came out all scribbly! Is it blinking on and off, like a flashlight? Or is it winking at me?",
+   "t0": 16.25,
+   "t1": 23.4375,
+   "v0": 16.458458333333336,
+   "dur": 6.599375,
+   "words": [
+    [
+     "My",
+     0.01,
+     0.18
+    ],
+    [
+     "star",
+     0.18,
+     0.56
+    ],
+    [
+     "came",
+     0.56,
+     0.84
+    ],
+    [
+     "out",
+     0.84,
+     1.07
+    ],
+    [
+     "all",
+     1.07,
+     1.28
+    ],
+    [
+     "scribbly!",
+     1.28,
+     1.94
+    ],
+    [
+     "Is",
+     2.5,
+     2.62
+    ],
+    [
+     "it",
+     2.62,
+     2.72
+    ],
+    [
+     "blinking",
+     2.72,
+     3.13
+    ],
+    [
+     "on",
+     3.13,
+     3.35
+    ],
+    [
+     "and",
+     3.35,
+     3.46
+    ],
+    [
+     "off,",
+     3.46,
+     3.86
+    ],
+    [
+     "like",
+     3.86,
+     4.05
+    ],
+    [
+     "a",
+     4.05,
+     4.09
+    ],
+    [
+     "flashlight?",
+     4.09,
+     4.9
+    ],
+    [
+     "Or",
+     5.34,
+     5.54
+    ],
+    [
+     "is",
+     5.54,
+     5.69
+    ],
+    [
+     "it",
+     5.69,
+     5.8
+    ],
+    [
+     "winking",
+     5.8,
+     6.18
+    ],
+    [
+     "at",
+     6.18,
+     6.3
+    ],
+    [
+     "me?",
+     6.3,
+     6.599
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: is it blinking?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Stars don't blink, Pal. They don't even have eyes! Stars are so far away that we see them as tiny points of light.",
+   "t0": 23.4375,
+   "t1": 32.8125,
+   "v0": 23.597833333333337,
+   "dur": 8.764791666666667,
+   "words": [
+    [
+     "Stars",
+     0.01,
+     0.5
+    ],
+    [
+     "don't",
+     0.5,
+     0.78
+    ],
+    [
+     "blink,",
+     0.78,
+     1.16
+    ],
+    [
+     "Pal.",
+     1.16,
+     1.69
+    ],
+    [
+     "They",
+     2.12,
+     2.21
+    ],
+    [
+     "don't",
+     2.21,
+     2.38
+    ],
+    [
+     "even",
+     2.38,
+     2.57
+    ],
+    [
+     "have",
+     2.57,
+     2.9
+    ],
+    [
+     "eyes!",
+     2.9,
+     3.56
+    ],
+    [
+     "Stars",
+     4.1,
+     4.73
+    ],
+    [
+     "are",
+     4.73,
+     4.84
+    ],
+    [
+     "so",
+     4.84,
+     5.15
+    ],
+    [
+     "far",
+     5.15,
+     5.6
+    ],
+    [
+     "away",
+     5.6,
+     6.06
+    ],
+    [
+     "that",
+     6.06,
+     6.19
+    ],
+    [
+     "we",
+     6.19,
+     6.34
+    ],
+    [
+     "see",
+     6.34,
+     6.68
+    ],
+    [
+     "them",
+     6.68,
+     6.92
+    ],
+    [
+     "as",
+     6.92,
+     7.13
+    ],
+    [
+     "tiny",
+     7.13,
+     7.69
+    ],
+    [
+     "points",
+     7.69,
+     8.16
+    ],
+    [
+     "of",
+     8.16,
+     8.3
+    ],
+    [
+     "light.",
+     8.3,
+     8.76
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: tiny points of light",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "And the light from that star has a very long trip to make, before it reaches Pal's eyes.",
+   "t0": 32.8125,
+   "t1": 39.375,
+   "v0": 32.90262500000001,
+   "dur": 5.988583333333334,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.17
+    ],
+    [
+     "light",
+     0.17,
+     0.52
+    ],
+    [
+     "from",
+     0.52,
+     0.74
+    ],
+    [
+     "that",
+     0.74,
+     0.94
+    ],
+    [
+     "star",
+     0.94,
+     1.43
+    ],
+    [
+     "has",
+     1.43,
+     1.64
+    ],
+    [
+     "a",
+     1.64,
+     1.7
+    ],
+    [
+     "very",
+     1.7,
+     2.12
+    ],
+    [
+     "long",
+     2.12,
+     2.56
+    ],
+    [
+     "trip",
+     2.56,
+     2.85
+    ],
+    [
+     "to",
+     2.85,
+     2.96
+    ],
+    [
+     "make,",
+     2.96,
+     3.43
+    ],
+    [
+     "before",
+     3.81,
+     4.2
+    ],
+    [
+     "it",
+     4.2,
+     4.27
+    ],
+    [
+     "reaches",
+     4.27,
+     4.72
+    ],
+    [
+     "Pal's",
+     4.72,
+     5.35
+    ],
+    [
+     "eyes.",
+     5.35,
+     5.989
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the long trip",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "First, it zooms across dark space, in a straight line. Then, just before it reaches us, it has to pass through Earth's air.",
+   "t0": 39.375,
+   "t1": 49.0625,
+   "v0": 39.43120833333334,
+   "dur": 9.201875,
+   "words": [
+    [
+     "First,",
+     0.0,
+     0.48
+    ],
+    [
+     "it",
+     0.48,
+     0.64
+    ],
+    [
+     "zooms",
+     0.64,
+     1.21
+    ],
+    [
+     "across",
+     1.21,
+     1.65
+    ],
+    [
+     "dark",
+     1.65,
+     2.04
+    ],
+    [
+     "space,",
+     2.04,
+     2.66
+    ],
+    [
+     "in",
+     2.66,
+     2.83
+    ],
+    [
+     "a",
+     2.83,
+     2.88
+    ],
+    [
+     "straight",
+     2.88,
+     3.31
+    ],
+    [
+     "line.",
+     3.31,
+     3.9
+    ],
+    [
+     "Then,",
+     4.51,
+     4.97
+    ],
+    [
+     "just",
+     4.97,
+     5.29
+    ],
+    [
+     "before",
+     5.29,
+     5.72
+    ],
+    [
+     "it",
+     5.72,
+     5.78
+    ],
+    [
+     "reaches",
+     5.78,
+     6.28
+    ],
+    [
+     "us,",
+     6.28,
+     6.59
+    ],
+    [
+     "it",
+     6.94,
+     7.04
+    ],
+    [
+     "has",
+     7.04,
+     7.3
+    ],
+    [
+     "to",
+     7.3,
+     7.41
+    ],
+    [
+     "pass",
+     7.41,
+     7.94
+    ],
+    [
+     "through",
+     7.94,
+     8.3
+    ],
+    [
+     "Earth's",
+     8.3,
+     8.71
+    ],
+    [
+     "air.",
+     8.71,
+     9.2
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: through space, then the air",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Through the air? But air is see-through! How can plain air make my star wiggle?",
+   "t0": 49.0625,
+   "t1": 54.0625,
+   "v0": 49.17308333333334,
+   "dur": 4.5259583333333335,
+   "words": [
+    [
+     "Through",
+     0.01,
+     0.21
+    ],
+    [
+     "the",
+     0.21,
+     0.37
+    ],
+    [
+     "air?",
+     0.37,
+     0.72
+    ],
+    [
+     "But",
+     0.92,
+     1.11
+    ],
+    [
+     "air",
+     1.11,
+     1.34
+    ],
+    [
+     "is",
+     1.34,
+     1.46
+    ],
+    [
+     "see-through!",
+     1.46,
+     2.15
+    ],
+    [
+     "How",
+     2.47,
+     2.62
+    ],
+    [
+     "can",
+     2.62,
+     2.78
+    ],
+    [
+     "plain",
+     2.78,
+     3.06
+    ],
+    [
+     "air",
+     3.06,
+     3.29
+    ],
+    [
+     "make",
+     3.29,
+     3.53
+    ],
+    [
+     "my",
+     3.53,
+     3.69
+    ],
+    [
+     "star",
+     3.69,
+     4.08
+    ],
+    [
+     "wiggle?",
+     4.08,
+     4.526
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: plain air?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Air can bend light, just a little. On a hot, sunny day, you can even watch it happen.",
+   "t0": 54.0625,
+   "t1": 60.625,
+   "v0": 54.23904166666667,
+   "dur": 5.897541666666666,
+   "words": [
+    [
+     "Air",
+     0.0,
+     0.26
+    ],
+    [
+     "can",
+     0.26,
+     0.54
+    ],
+    [
+     "bend",
+     0.54,
+     0.87
+    ],
+    [
+     "light,",
+     0.87,
+     1.3
+    ],
+    [
+     "just",
+     1.3,
+     1.62
+    ],
+    [
+     "a",
+     1.62,
+     1.65
+    ],
+    [
+     "little.",
+     1.65,
+     2.04
+    ],
+    [
+     "On",
+     2.6,
+     2.72
+    ],
+    [
+     "a",
+     2.72,
+     2.77
+    ],
+    [
+     "hot,",
+     2.77,
+     3.28
+    ],
+    [
+     "sunny",
+     3.28,
+     3.68
+    ],
+    [
+     "day,",
+     3.68,
+     4.04
+    ],
+    [
+     "you",
+     4.31,
+     4.42
+    ],
+    [
+     "can",
+     4.42,
+     4.58
+    ],
+    [
+     "even",
+     4.58,
+     4.85
+    ],
+    [
+     "watch",
+     4.85,
+     5.31
+    ],
+    [
+     "it",
+     5.31,
+     5.38
+    ],
+    [
+     "happen.",
+     5.38,
+     5.898
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: air bends light",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Look far down a hot road. Shimmering waves rise off it, and a car far away looks all wavy. That's the air, bending the light.",
+   "t0": 60.625,
+   "t1": 70.9375,
+   "v0": 60.67658333333334,
+   "dur": 9.803125,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.2
+    ],
+    [
+     "far",
+     0.2,
+     0.59
+    ],
+    [
+     "down",
+     0.59,
+     0.92
+    ],
+    [
+     "a",
+     0.92,
+     0.97
+    ],
+    [
+     "hot",
+     0.97,
+     1.35
+    ],
+    [
+     "road.",
+     1.35,
+     1.95
+    ],
+    [
+     "Shimmering",
+     2.44,
+     3.0
+    ],
+    [
+     "waves",
+     3.0,
+     3.44
+    ],
+    [
+     "rise",
+     3.44,
+     3.99
+    ],
+    [
+     "off",
+     3.99,
+     4.3
+    ],
+    [
+     "it,",
+     4.3,
+     4.44
+    ],
+    [
+     "and",
+     4.44,
+     4.54
+    ],
+    [
+     "a",
+     4.54,
+     4.57
+    ],
+    [
+     "car",
+     4.57,
+     4.98
+    ],
+    [
+     "far",
+     4.98,
+     5.43
+    ],
+    [
+     "away",
+     5.43,
+     5.82
+    ],
+    [
+     "looks",
+     5.82,
+     6.08
+    ],
+    [
+     "all",
+     6.08,
+     6.39
+    ],
+    [
+     "wavy.",
+     6.39,
+     7.03
+    ],
+    [
+     "That's",
+     7.59,
+     7.86
+    ],
+    [
+     "the",
+     7.86,
+     8.05
+    ],
+    [
+     "air,",
+     8.05,
+     8.5
+    ],
+    [
+     "bending",
+     8.67,
+     9.17
+    ],
+    [
+     "the",
+     9.17,
+     9.25
+    ],
+    [
+     "light.",
+     9.25,
+     9.8
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the wavy car",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "It's the same with starlight. On its way down to us, the light gets bent by the air, just a little, again and again.",
+   "t0": 70.9375,
+   "t1": 79.6875,
+   "v0": 71.01970833333334,
+   "dur": 8.213416666666667,
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.19
+    ],
+    [
+     "the",
+     0.19,
+     0.28
+    ],
+    [
+     "same",
+     0.28,
+     0.76
+    ],
+    [
+     "with",
+     0.76,
+     0.91
+    ],
+    [
+     "starlight.",
+     0.91,
+     1.75
+    ],
+    [
+     "On",
+     2.22,
+     2.39
+    ],
+    [
+     "its",
+     2.39,
+     2.53
+    ],
+    [
+     "way",
+     2.53,
+     2.76
+    ],
+    [
+     "down",
+     2.76,
+     3.18
+    ],
+    [
+     "to",
+     3.18,
+     3.4
+    ],
+    [
+     "us,",
+     3.4,
+     3.7
+    ],
+    [
+     "the",
+     3.7,
+     3.82
+    ],
+    [
+     "light",
+     3.82,
+     4.16
+    ],
+    [
+     "gets",
+     4.16,
+     4.44
+    ],
+    [
+     "bent",
+     4.44,
+     4.83
+    ],
+    [
+     "by",
+     4.83,
+     5.05
+    ],
+    [
+     "the",
+     5.05,
+     5.32
+    ],
+    [
+     "air,",
+     5.32,
+     5.7
+    ],
+    [
+     "just",
+     6.1,
+     6.4
+    ],
+    [
+     "a",
+     6.4,
+     6.43
+    ],
+    [
+     "little,",
+     6.43,
+     6.95
+    ],
+    [
+     "again",
+     6.95,
+     7.51
+    ],
+    [
+     "and",
+     7.51,
+     7.69
+    ],
+    [
+     "again.",
+     7.69,
+     8.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: starlight gets bent",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "So the air is like a wiggly window! But how does it bend the light? I want to see bending, up close.",
+   "t0": 79.6875,
+   "t1": 86.25,
+   "v0": 79.77312500000001,
+   "dur": 6.275333333333333,
+   "words": [
+    [
+     "So",
+     0.0,
+     0.19
+    ],
+    [
+     "the",
+     0.19,
+     0.37
+    ],
+    [
+     "air",
+     0.37,
+     0.68
+    ],
+    [
+     "is",
+     0.68,
+     0.84
+    ],
+    [
+     "like",
+     0.84,
+     1.01
+    ],
+    [
+     "a",
+     1.01,
+     1.06
+    ],
+    [
+     "wiggly",
+     1.06,
+     1.47
+    ],
+    [
+     "window!",
+     1.47,
+     2.03
+    ],
+    [
+     "But",
+     2.6,
+     2.74
+    ],
+    [
+     "how",
+     2.74,
+     2.97
+    ],
+    [
+     "does",
+     2.97,
+     3.15
+    ],
+    [
+     "it",
+     3.15,
+     3.26
+    ],
+    [
+     "bend",
+     3.26,
+     3.5
+    ],
+    [
+     "the",
+     3.5,
+     3.57
+    ],
+    [
+     "light?",
+     3.57,
+     4.06
+    ],
+    [
+     "I",
+     4.41,
+     4.5
+    ],
+    [
+     "want",
+     4.5,
+     4.71
+    ],
+    [
+     "to",
+     4.71,
+     4.77
+    ],
+    [
+     "see",
+     4.77,
+     5.01
+    ],
+    [
+     "bending,",
+     5.01,
+     5.47
+    ],
+    [
+     "up",
+     5.56,
+     5.7
+    ],
+    [
+     "close.",
+     5.7,
+     6.27
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pal: a wiggly window",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Then come to my work bench. A glass of plain water can show us how bending works.",
+   "t0": 86.25,
+   "t1": 92.75762500000002,
+   "v0": 86.58845833333335,
+   "dur": 5.7491666666666665,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.26
+    ],
+    [
+     "come",
+     0.26,
+     0.53
+    ],
+    [
+     "to",
+     0.53,
+     0.63
+    ],
+    [
+     "my",
+     0.63,
+     0.86
+    ],
+    [
+     "work",
+     0.86,
+     1.17
+    ],
+    [
+     "bench.",
+     1.17,
+     1.68
+    ],
+    [
+     "A",
+     2.22,
+     2.3
+    ],
+    [
+     "glass",
+     2.3,
+     2.73
+    ],
+    [
+     "of",
+     2.73,
+     2.84
+    ],
+    [
+     "plain",
+     2.84,
+     3.29
+    ],
+    [
+     "water",
+     3.29,
+     3.74
+    ],
+    [
+     "can",
+     3.74,
+     3.93
+    ],
+    [
+     "show",
+     3.93,
+     4.33
+    ],
+    [
+     "us",
+     4.33,
+     4.44
+    ],
+    [
+     "how",
+     4.44,
+     4.65
+    ],
+    [
+     "bending",
+     4.65,
+     5.22
+    ],
+    [
+     "works.",
+     5.22,
+     5.749
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Gizmo: a glass of water",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

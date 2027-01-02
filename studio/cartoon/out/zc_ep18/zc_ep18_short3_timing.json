@@ -1,0 +1,1890 @@
+{
+ "id": "zc_ep18_short3",
+ "total": 93.01495833333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 93.0,
+  "shots": 20,
+  "visual_changes": 86,
+  "mean_gap": 1.08,
+  "longest_gap": 3.84,
+  "longest_gap_at": 63.7,
+  "over_6s": [],
+  "places": [
+   "arctic",
+   "arctic_eve",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 20.0,
+  "first_words_at": 0.42,
+  "shot_mean": 4.65,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "188/188",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 25.3,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 19,
+   "cuts_on_the_half_beat": 19,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the snowy Arctic hook: penguins here?"
+  ],
+  [
+   0.58,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.35,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new place",
+   "the picture board (blue) neighbour 3"
+  ],
+  [
+   4.61,
+   "word",
+   "3"
+  ],
+  [
+   5.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   6.46,
+   "word",
+   "?"
+  ],
+  [
+   6.88,
+   "new shot",
+   "the picture board (blue) question 3a"
+  ],
+  [
+   7.03,
+   "sign",
+   "YES"
+  ],
+  [
+   7.38,
+   "sign",
+   "NO"
+  ],
+  [
+   10.26,
+   "thinking dot",
+   "1"
+  ],
+  [
+   10.93,
+   "thinking dot",
+   "2"
+  ],
+  [
+   11.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.09,
+   "answer",
+   "NO"
+  ],
+  [
+   13.44,
+   "new place",
+   "the picture board (pink) no penguins"
+  ],
+  [
+   13.52,
+   "word",
+   "NO!"
+  ],
+  [
+   14.91,
+   "action",
+   "a red cross over the penguin"
+  ],
+  [
+   16.88,
+   "new place",
+   "the picture board (blue) where do penguins live"
+  ],
+  [
+   17.17,
+   "word",
+   "WHERE?"
+  ],
+  [
+   19.51,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.31,
+   "new place",
+   "the picture board board: top and bottom"
+  ],
+  [
+   21.58,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.58,
+   "word",
+   "TOP!"
+  ],
+  [
+   23.17,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.98,
+   "action",
+   "a long arrow from the top to the bottom"
+  ],
+  [
+   25.62,
+   "word",
+   "SOUTH!"
+  ],
+  [
+   26.56,
+   "new place",
+   "the picture board (blue) board: far apart"
+  ],
+  [
+   26.66,
+   "action",
+   "the long arrow"
+  ],
+  [
+   27.24,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.8,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   29.63,
+   "word",
+   "FAR APART!"
+  ],
+  [
+   30.62,
+   "new place",
+   "the Arctic shore in the evening an arctic fox!"
+  ],
+  [
+   32.86,
+   "action",
+   "fox walks"
+  ],
+  [
+   33.95,
+   "action",
+   "fox nods"
+  ],
+  [
+   33.95,
+   "word",
+   "FOX!"
+  ],
+  [
+   35.0,
+   "new shot",
+   "the Arctic shore in the evening fox on land and ice"
+  ],
+  [
+   36.68,
+   "action",
+   "fox nods"
+  ],
+  [
+   36.68,
+   "word",
+   "LAND!"
+  ],
+  [
+   38.25,
+   "action",
+   "fox nods"
+  ],
+  [
+   38.25,
+   "word",
+   "ICE!"
+  ],
+  [
+   39.06,
+   "new shot",
+   "the Arctic shore in the evening white in winter"
+  ],
+  [
+   39.42,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   41.38,
+   "action",
+   "fox nods"
+  ],
+  [
+   41.38,
+   "word",
+   "WHITE!"
+  ],
+  [
+   43.75,
+   "new place",
+   "the picture board (blue) board: summer coat"
+  ],
+  [
+   44.03,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   46.14,
+   "action",
+   "fs nods"
+  ],
+  [
+   46.14,
+   "word",
+   "SUMMER!"
+  ],
+  [
+   47.19,
+   "new shot",
+   "the picture board (blue) board: winter and summer"
+  ],
+  [
+   47.25,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   47.25,
+   "word",
+   "WINTER!"
+  ],
+  [
+   47.81,
+   "action",
+   "fw nods"
+  ],
+  [
+   49.77,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   49.77,
+   "action",
+   "fs nods"
+  ],
+  [
+   50.62,
+   "new place",
+   "the zoo gate point white brown"
+  ],
+  [
+   51.86,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.86,
+   "word",
+   "WHITE!"
+  ],
+  [
+   53.82,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.82,
+   "word",
+   "BROWN!"
+  ],
+  [
+   57.5,
+   "new place",
+   "the picture board board: furry feet"
+  ],
+  [
+   58.5,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   59.6,
+   "word",
+   "SNOW BOOTS!"
+  ],
+  [
+   60.62,
+   "new place",
+   "the zoo gate stamp your feet"
+  ],
+  [
+   60.71,
+   "action",
+   "milo hops"
+  ],
+  [
+   60.71,
+   "action",
+   "milo hops"
+  ],
+  [
+   63.66,
+   "word",
+   "STAMP!"
+  ],
+  [
+   67.5,
+   "new place",
+   "the picture board (pink) board: tail blanket"
+  ],
+  [
+   69.52,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   70.31,
+   "word",
+   "BLANKET!"
+  ],
+  [
+   71.25,
+   "new place",
+   "the zoo at sunset curl up small"
+  ],
+  [
+   72.28,
+   "action",
+   "milo hops"
+  ],
+  [
+   74.83,
+   "action",
+   "milo hops"
+  ],
+  [
+   74.83,
+   "word",
+   "SLEEP!"
+  ],
+  [
+   78.44,
+   "new place",
+   "the Arctic shore in the evening say it: fox on the ice"
+  ],
+  [
+   78.54,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   81.52,
+   "action",
+   "fox nods"
+  ],
+  [
+   82.5,
+   "new shot",
+   "the Arctic shore in the evening question 3b"
+  ],
+  [
+   85.94,
+   "sign",
+   "YES"
+  ],
+  [
+   86.29,
+   "sign",
+   "NO"
+  ],
+  [
+   87.48,
+   "thinking dot",
+   "1"
+  ],
+  [
+   88.16,
+   "thinking dot",
+   "2"
+  ],
+  [
+   88.83,
+   "thinking dot",
+   "3"
+  ],
+  [
+   89.32,
+   "answer",
+   "YES"
+  ],
+  [
+   90.62,
+   "new shot",
+   "the Arctic shore in the evening you remembered"
+  ],
+  [
+   90.77,
+   "word",
+   "YES!"
+  ],
+  [
+   91.53,
+   "action",
+   "fox nods"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "arctic",
+   "say": "Do penguins live in the Arctic, with Poppy?",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.932166666666667,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.16
+    ],
+    [
+     "penguins",
+     0.16,
+     0.86
+    ],
+    [
+     "live",
+     0.86,
+     1.2
+    ],
+    [
+     "in",
+     1.2,
+     1.31
+    ],
+    [
+     "the",
+     1.31,
+     1.45
+    ],
+    [
+     "Arctic,",
+     1.45,
+     2.13
+    ],
+    [
+     "with",
+     2.13,
+     2.31
+    ],
+    [
+     "Poppy?",
+     2.31,
+     2.93
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: penguins here?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Neighbour number three! Is it a penguin?",
+   "t0": 3.75,
+   "t1": 6.875,
+   "v0": 3.8921666666666668,
+   "dur": 2.569916666666667,
+   "words": [
+    [
+     "Neighbour",
+     0.01,
+     0.43
+    ],
+    [
+     "number",
+     0.43,
+     0.72
+    ],
+    [
+     "three!",
+     0.72,
+     1.27
+    ],
+    [
+     "Is",
+     1.53,
+     1.69
+    ],
+    [
+     "it",
+     1.69,
+     1.76
+    ],
+    [
+     "a",
+     1.76,
+     1.81
+    ],
+    [
+     "penguin?",
+     1.81,
+     2.57
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "neighbour 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Yes, a penguin? Or no penguins here?",
+   "t0": 6.875,
+   "t1": 13.4375,
+   "v0": 7.002083333333334,
+   "dur": 2.771541666666667,
+   "words": [
+    [
+     "Yes,",
+     0.03,
+     0.46
+    ],
+    [
+     "a",
+     0.46,
+     0.51
+    ],
+    [
+     "penguin?",
+     0.51,
+     1.2
+    ],
+    [
+     "Or",
+     1.51,
+     1.61
+    ],
+    [
+     "no",
+     1.61,
+     1.8
+    ],
+    [
+     "penguins",
+     1.8,
+     2.4
+    ],
+    [
+     "here?",
+     2.4,
+     2.77
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "No! Penguins do not live in the Arctic.",
+   "t0": 13.4375,
+   "t1": 16.875,
+   "v0": 13.513625,
+   "dur": 2.8623333333333334,
+   "words": [
+    [
+     "No!",
+     0.01,
+     0.52
+    ],
+    [
+     "Penguins",
+     0.72,
+     1.29
+    ],
+    [
+     "do",
+     1.29,
+     1.4
+    ],
+    [
+     "not",
+     1.4,
+     1.64
+    ],
+    [
+     "live",
+     1.64,
+     1.96
+    ],
+    [
+     "in",
+     1.96,
+     2.04
+    ],
+    [
+     "the",
+     2.04,
+     2.19
+    ],
+    [
+     "Arctic.",
+     2.19,
+     2.86
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "no penguins",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "So where do penguins live? Let's look at the world!",
+   "t0": 16.875,
+   "t1": 20.3125,
+   "v0": 16.915958333333336,
+   "dur": 3.172083333333333,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.25
+    ],
+    [
+     "where",
+     0.25,
+     0.46
+    ],
+    [
+     "do",
+     0.46,
+     0.64
+    ],
+    [
+     "penguins",
+     0.64,
+     1.27
+    ],
+    [
+     "live?",
+     1.27,
+     1.71
+    ],
+    [
+     "Let's",
+     2.0,
+     2.29
+    ],
+    [
+     "look",
+     2.29,
+     2.44
+    ],
+    [
+     "at",
+     2.44,
+     2.51
+    ],
+    [
+     "the",
+     2.51,
+     2.59
+    ],
+    [
+     "world!",
+     2.59,
+     3.17
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "where do penguins live",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Poppy lives at the top of the world. Penguins live far, far away, in the south!",
+   "t0": 20.3125,
+   "t1": 26.5625,
+   "v0": 20.62804166666667,
+   "dur": 5.6386666666666665,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.47
+    ],
+    [
+     "lives",
+     0.47,
+     0.81
+    ],
+    [
+     "at",
+     0.81,
+     0.88
+    ],
+    [
+     "the",
+     0.88,
+     0.95
+    ],
+    [
+     "top",
+     0.95,
+     1.33
+    ],
+    [
+     "of",
+     1.33,
+     1.42
+    ],
+    [
+     "the",
+     1.42,
+     1.5
+    ],
+    [
+     "world.",
+     1.5,
+     2.03
+    ],
+    [
+     "Penguins",
+     2.54,
+     3.08
+    ],
+    [
+     "live",
+     3.08,
+     3.35
+    ],
+    [
+     "far,",
+     3.35,
+     4.03
+    ],
+    [
+     "far",
+     4.03,
+     4.4
+    ],
+    [
+     "away,",
+     4.4,
+     4.81
+    ],
+    [
+     "in",
+     4.81,
+     4.93
+    ],
+    [
+     "the",
+     4.93,
+     4.99
+    ],
+    [
+     "south!",
+     4.99,
+     5.639
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: top and bottom",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Polar bears and penguins live far, far apart!",
+   "t0": 26.5625,
+   "t1": 30.625,
+   "v0": 26.80670833333334,
+   "dur": 3.3986666666666667,
+   "words": [
+    [
+     "Polar",
+     0.0,
+     0.43
+    ],
+    [
+     "bears",
+     0.43,
+     0.88
+    ],
+    [
+     "and",
+     0.88,
+     0.99
+    ],
+    [
+     "penguins",
+     0.99,
+     1.56
+    ],
+    [
+     "live",
+     1.56,
+     1.76
+    ],
+    [
+     "far,",
+     1.76,
+     2.25
+    ],
+    [
+     "far",
+     2.48,
+     2.82
+    ],
+    [
+     "apart!",
+     2.82,
+     3.399
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: far apart",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "So who is neighbour number three? Look! An Arctic fox!",
+   "t0": 30.625,
+   "t1": 35.0,
+   "v0": 30.74537500000001,
+   "dur": 3.88125,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.27
+    ],
+    [
+     "who",
+     0.27,
+     0.45
+    ],
+    [
+     "is",
+     0.45,
+     0.58
+    ],
+    [
+     "neighbour",
+     0.58,
+     0.94
+    ],
+    [
+     "number",
+     0.94,
+     1.21
+    ],
+    [
+     "three?",
+     1.21,
+     1.78
+    ],
+    [
+     "Look!",
+     2.11,
+     2.48
+    ],
+    [
+     "An",
+     2.48,
+     2.74
+    ],
+    [
+     "Arctic",
+     2.74,
+     3.2
+    ],
+    [
+     "fox!",
+     3.2,
+     3.88
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "an arctic fox!",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Arctic foxes live on the land, and on the sea ice.",
+   "t0": 35.0,
+   "t1": 39.0625,
+   "v0": 35.16662500000001,
+   "dur": 3.53725,
+   "words": [
+    [
+     "Arctic",
+     0.01,
+     0.42
+    ],
+    [
+     "foxes",
+     0.42,
+     1.06
+    ],
+    [
+     "live",
+     1.06,
+     1.31
+    ],
+    [
+     "on",
+     1.31,
+     1.44
+    ],
+    [
+     "the",
+     1.44,
+     1.51
+    ],
+    [
+     "land,",
+     1.51,
+     2.1
+    ],
+    [
+     "and",
+     2.4,
+     2.54
+    ],
+    [
+     "on",
+     2.54,
+     2.67
+    ],
+    [
+     "the",
+     2.67,
+     2.73
+    ],
+    [
+     "sea",
+     2.73,
+     3.08
+    ],
+    [
+     "ice.",
+     3.08,
+     3.537
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fox on land and ice",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "In winter, the Arctic fox has a white coat, like the snow.",
+   "t0": 39.0625,
+   "t1": 43.75,
+   "v0": 39.24387500000001,
+   "dur": 4.067333333333333,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.18
+    ],
+    [
+     "winter,",
+     0.18,
+     0.72
+    ],
+    [
+     "the",
+     0.91,
+     1.07
+    ],
+    [
+     "Arctic",
+     1.07,
+     1.51
+    ],
+    [
+     "fox",
+     1.51,
+     1.93
+    ],
+    [
+     "has",
+     1.93,
+     2.1
+    ],
+    [
+     "a",
+     2.1,
+     2.14
+    ],
+    [
+     "white",
+     2.14,
+     2.5
+    ],
+    [
+     "coat,",
+     2.5,
+     3.01
+    ],
+    [
+     "like",
+     3.15,
+     3.37
+    ],
+    [
+     "the",
+     3.37,
+     3.46
+    ],
+    [
+     "snow.",
+     3.46,
+     4.067
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "white in winter",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "In summer, its coat turns grey and brown!",
+   "t0": 43.75,
+   "t1": 47.1875,
+   "v0": 43.85120833333334,
+   "dur": 2.8562916666666665,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.18
+    ],
+    [
+     "summer,",
+     0.18,
+     0.68
+    ],
+    [
+     "its",
+     0.87,
+     1.05
+    ],
+    [
+     "coat",
+     1.05,
+     1.37
+    ],
+    [
+     "turns",
+     1.37,
+     1.76
+    ],
+    [
+     "grey",
+     1.76,
+     2.16
+    ],
+    [
+     "and",
+     2.16,
+     2.29
+    ],
+    [
+     "brown!",
+     2.29,
+     2.856
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: summer coat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "White in winter. Grey and brown in summer!",
+   "t0": 47.1875,
+   "t1": 50.625,
+   "v0": 47.2475,
+   "dur": 3.0472916666666667,
+   "words": [
+    [
+     "White",
+     0.0,
+     0.42
+    ],
+    [
+     "in",
+     0.42,
+     0.56
+    ],
+    [
+     "winter.",
+     0.56,
+     1.12
+    ],
+    [
+     "Grey",
+     1.49,
+     1.85
+    ],
+    [
+     "and",
+     1.85,
+     1.98
+    ],
+    [
+     "brown",
+     1.98,
+     2.38
+    ],
+    [
+     "in",
+     2.38,
+     2.52
+    ],
+    [
+     "summer!",
+     2.52,
+     3.047
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: winter and summer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Point to something white. Now point to something brown!",
+   "t0": 50.625,
+   "t1": 57.5,
+   "v0": 50.83479166666667,
+   "dur": 3.6199166666666667,
+   "words": [
+    [
+     "Point",
+     0.0,
+     0.35
+    ],
+    [
+     "to",
+     0.35,
+     0.43
+    ],
+    [
+     "something",
+     0.43,
+     1.03
+    ],
+    [
+     "white.",
+     1.03,
+     1.54
+    ],
+    [
+     "Now",
+     1.87,
+     2.14
+    ],
+    [
+     "point",
+     2.14,
+     2.48
+    ],
+    [
+     "to",
+     2.48,
+     2.54
+    ],
+    [
+     "something",
+     2.54,
+     2.99
+    ],
+    [
+     "brown!",
+     2.99,
+     3.62
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "point white brown",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Its feet have thick fur, like snow boots!",
+   "t0": 57.5,
+   "t1": 60.625,
+   "v0": 57.59470833333334,
+   "dur": 2.546666666666667,
+   "words": [
+    [
+     "Its",
+     0.0,
+     0.23
+    ],
+    [
+     "feet",
+     0.23,
+     0.41
+    ],
+    [
+     "have",
+     0.41,
+     0.59
+    ],
+    [
+     "thick",
+     0.59,
+     0.91
+    ],
+    [
+     "fur,",
+     0.91,
+     1.49
+    ],
+    [
+     "like",
+     1.49,
+     1.68
+    ],
+    [
+     "snow",
+     1.68,
+     2.01
+    ],
+    [
+     "boots!",
+     2.01,
+     2.547
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: furry feet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Stamp your feet, like you are wearing snow boots! Stamp, stamp!",
+   "t0": 60.625,
+   "t1": 67.5,
+   "v0": 60.681375,
+   "dur": 4.175791666666667,
+   "words": [
+    [
+     "Stamp",
+     0.03,
+     0.42
+    ],
+    [
+     "your",
+     0.42,
+     0.52
+    ],
+    [
+     "feet,",
+     0.52,
+     0.97
+    ],
+    [
+     "like",
+     0.97,
+     1.16
+    ],
+    [
+     "you",
+     1.16,
+     1.24
+    ],
+    [
+     "are",
+     1.24,
+     1.31
+    ],
+    [
+     "wearing",
+     1.31,
+     1.67
+    ],
+    [
+     "snow",
+     1.67,
+     2.02
+    ],
+    [
+     "boots!",
+     2.02,
+     2.53
+    ],
+    [
+     "Stamp,",
+     2.98,
+     3.56
+    ],
+    [
+     "stamp!",
+     3.56,
+     4.176
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "stamp your feet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "When it sleeps, its fluffy tail is like a blanket.",
+   "t0": 67.5,
+   "t1": 71.25,
+   "v0": 67.79716666666668,
+   "dur": 3.2319166666666668,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.15
+    ],
+    [
+     "it",
+     0.15,
+     0.26
+    ],
+    [
+     "sleeps,",
+     0.26,
+     0.88
+    ],
+    [
+     "its",
+     1.07,
+     1.27
+    ],
+    [
+     "fluffy",
+     1.27,
+     1.72
+    ],
+    [
+     "tail",
+     1.72,
+     2.16
+    ],
+    [
+     "is",
+     2.16,
+     2.3
+    ],
+    [
+     "like",
+     2.3,
+     2.47
+    ],
+    [
+     "a",
+     2.47,
+     2.51
+    ],
+    [
+     "blanket.",
+     2.51,
+     3.23
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: tail blanket",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Can you curl up small, like a sleepy fox? Sleep tight!",
+   "t0": 71.25,
+   "t1": 78.4375,
+   "v0": 71.56908333333335,
+   "dur": 3.8325,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.19
+    ],
+    [
+     "you",
+     0.19,
+     0.29
+    ],
+    [
+     "curl",
+     0.29,
+     0.61
+    ],
+    [
+     "up",
+     0.61,
+     0.71
+    ],
+    [
+     "small,",
+     0.71,
+     1.22
+    ],
+    [
+     "like",
+     1.22,
+     1.39
+    ],
+    [
+     "a",
+     1.39,
+     1.43
+    ],
+    [
+     "sleepy",
+     1.43,
+     1.89
+    ],
+    [
+     "fox?",
+     1.89,
+     2.54
+    ],
+    [
+     "Sleep",
+     2.9,
+     3.26
+    ],
+    [
+     "tight!",
+     3.26,
+     3.83
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "curl up small",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Say it with me. The Arctic fox lives on the ice!",
+   "t0": 78.4375,
+   "t1": 82.5,
+   "v0": 78.54158333333335,
+   "dur": 3.5004166666666667,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "The",
+     1.21,
+     1.37
+    ],
+    [
+     "Arctic",
+     1.37,
+     1.81
+    ],
+    [
+     "fox",
+     1.81,
+     2.28
+    ],
+    [
+     "lives",
+     2.28,
+     2.7
+    ],
+    [
+     "on",
+     2.7,
+     2.84
+    ],
+    [
+     "the",
+     2.84,
+     2.98
+    ],
+    [
+     "ice!",
+     2.98,
+     3.5
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: fox on the ice",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Quick check! Is the Arctic fox white in winter? Yes, or no?",
+   "t0": 82.5,
+   "t1": 90.625,
+   "v0": 82.58200000000002,
+   "dur": 4.416,
+   "words": [
+    [
+     "Quick",
+     0.01,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.64
+    ],
+    [
+     "Is",
+     0.64,
+     0.85
+    ],
+    [
+     "the",
+     0.85,
+     0.98
+    ],
+    [
+     "Arctic",
+     0.98,
+     1.41
+    ],
+    [
+     "fox",
+     1.41,
+     1.88
+    ],
+    [
+     "white",
+     1.88,
+     2.23
+    ],
+    [
+     "in",
+     2.23,
+     2.36
+    ],
+    [
+     "winter?",
+     2.36,
+     2.9
+    ],
+    [
+     "Yes,",
+     3.36,
+     3.85
+    ],
+    [
+     "or",
+     3.85,
+     4.01
+    ],
+    [
+     "no?",
+     4.01,
+     4.416
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_eve",
+   "say": "Yes! You remembered!",
+   "t0": 90.625,
+   "t1": 92.61495833333336,
+   "v0": 90.73800000000003,
+   "dur": 1.4569583333333334,
+   "words": [
+    [
+     "Yes!",
+     0.03,
+     0.69
+    ],
+    [
+     "You",
+     0.69,
+     0.79
+    ],
+    [
+     "remembered!",
+     0.79,
+     1.457
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

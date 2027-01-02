@@ -1,0 +1,1962 @@
+{
+ "id": "gc_ep30_short3",
+ "total": 93.90445833333335,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 93.9,
+  "shots": 13,
+  "visual_changes": 72,
+  "mean_gap": 1.3,
+  "longest_gap": 5.21,
+  "longest_gap_at": 57.1,
+  "over_6s": [],
+  "places": [
+   "gsink",
+   "gkitchen"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.9,
+  "first_words_at": 0.42,
+  "shot_mean": 7.22,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "239/239",
+  "sync": {
+   "pauses_checked": 22,
+   "onset_err_mean_ms": 25.5,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's bathroom hook: how long to wash?"
+  ],
+  [
+   0.02,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   0.1,
+   "action",
+   "the water runs"
+  ],
+  [
+   0.6,
+   "word",
+   "?"
+  ],
+  [
+   1.21,
+   "action",
+   "pal rubs the hands together"
+  ],
+  [
+   4.38,
+   "new shot",
+   "Gizmo's bathroom Pal rinses at once"
+  ],
+  [
+   4.47,
+   "action",
+   "pal walks"
+  ],
+  [
+   4.73,
+   "action",
+   "the water runs"
+  ],
+  [
+   5.99,
+   "action",
+   "a few bubbles"
+  ],
+  [
+   5.99,
+   "action",
+   "pal rubs the hands together"
+  ],
+  [
+   7.58,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   10.48,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   11.25,
+   "new shot",
+   "Gizmo's bathroom Gizmo: not so fast"
+  ],
+  [
+   11.54,
+   "action",
+   "Gizmo lifts a hand"
+  ],
+  [
+   11.54,
+   "word",
+   "WHOA!"
+  ],
+  [
+   12.3,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   16.66,
+   "action",
+   "gizmo rubs the hands together"
+  ],
+  [
+   18.27,
+   "word",
+   "20 SECONDS"
+  ],
+  [
+   19.69,
+   "new shot",
+   "Gizmo's bathroom Pal: how will I know?"
+  ],
+  [
+   19.71,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   21.86,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   21.86,
+   "word",
+   "NO CLOCK?"
+  ],
+  [
+   23.07,
+   "action",
+   "pal leans"
+  ],
+  [
+   24.38,
+   "new shot",
+   "Gizmo's bathroom Gizmo: the birthday trick"
+  ],
+  [
+   25.44,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   27.32,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   29.76,
+   "action",
+   "gizmo points"
+  ],
+  [
+   29.76,
+   "word",
+   "TWO TIMES!"
+  ],
+  [
+   33.44,
+   "new place",
+   "the picture board (blueprint) board: wet and lather"
+  ],
+  [
+   35.11,
+   "action",
+   "step one: wet"
+  ],
+  [
+   35.11,
+   "word",
+   "WET"
+  ],
+  [
+   38.56,
+   "action",
+   "step two: soap and lather"
+  ],
+  [
+   40.96,
+   "action",
+   "it pulses"
+  ],
+  [
+   40.96,
+   "word",
+   "LATHER"
+  ],
+  [
+   41.88,
+   "new shot",
+   "the picture board (blueprint) board: where to scrub"
+  ],
+  [
+   42.54,
+   "action",
+   "the back of the hand"
+  ],
+  [
+   44.71,
+   "action",
+   "between the fingers"
+  ],
+  [
+   46.38,
+   "action",
+   "under the nails"
+  ],
+  [
+   46.38,
+   "word",
+   "NAILS TOO!"
+  ],
+  [
+   47.81,
+   "new place",
+   "Gizmo's bathroom Pal scrubs for twenty seconds"
+  ],
+  [
+   48.64,
+   "action",
+   "bubbles over the sink"
+  ],
+  [
+   48.64,
+   "action",
+   "pal rubs the hands together"
+  ],
+  [
+   52.79,
+   "action",
+   "pal rubs the hands together"
+  ],
+  [
+   54.01,
+   "action",
+   "it pulses"
+  ],
+  [
+   54.01,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   54.01,
+   "word",
+   "BUBBLES!"
+  ],
+  [
+   55.62,
+   "new place",
+   "the picture board (blueprint) board: rinse and dry"
+  ],
+  [
+   55.71,
+   "action",
+   "step three: scrub twenty seconds"
+  ],
+  [
+   57.11,
+   "action",
+   "step four: rinse and dry"
+  ],
+  [
+   62.32,
+   "action",
+   "it pulses"
+  ],
+  [
+   62.32,
+   "word",
+   "DRY!"
+  ],
+  [
+   63.44,
+   "new shot",
+   "the picture board (blueprint) board: a clean hand"
+  ],
+  [
+   68.57,
+   "action",
+   "it sparkles"
+  ],
+  [
+   69.06,
+   "action",
+   "it pulses"
+  ],
+  [
+   69.06,
+   "word",
+   "CLEAN!"
+  ],
+  [
+   70.0,
+   "new place",
+   "Gizmo's bathroom Gizmo: when to wash"
+  ],
+  [
+   71.58,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   73.14,
+   "action",
+   "gizmo points"
+  ],
+  [
+   73.14,
+   "word",
+   "BEFORE YOU EAT"
+  ],
+  [
+   75.33,
+   "action",
+   "pal hops"
+  ],
+  [
+   76.25,
+   "new place",
+   "Gizmo's kitchen the cookies are ready"
+  ],
+  [
+   77.66,
+   "action",
+   "a tray of cookies"
+  ],
+  [
+   77.66,
+   "word",
+   "COOKIES!"
+  ],
+  [
+   79.85,
+   "action",
+   "it pulses"
+  ],
+  [
+   81.45,
+   "action",
+   "pal leans"
+  ],
+  [
+   83.3,
+   "action",
+   "pal hops"
+  ],
+  [
+   84.38,
+   "new shot",
+   "Gizmo's kitchen Pal: tiny tadpoles"
+  ],
+  [
+   84.39,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   88.05,
+   "action",
+   "pal's antenna lights up"
+  ],
+  [
+   90.01,
+   "word",
+   "TADPOLES!"
+  ],
+  [
+   91.07,
+   "action",
+   "gizmo waves"
+  ],
+  [
+   92.58,
+   "action",
+   "pal hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "gsink",
+   "say": "How long should you wash your hands? Longer than Pal thinks!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.455791666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.18
+    ],
+    [
+     "long",
+     0.18,
+     0.5
+    ],
+    [
+     "should",
+     0.5,
+     0.69
+    ],
+    [
+     "you",
+     0.69,
+     0.79
+    ],
+    [
+     "wash",
+     0.79,
+     1.06
+    ],
+    [
+     "your",
+     1.06,
+     1.19
+    ],
+    [
+     "hands?",
+     1.19,
+     1.74
+    ],
+    [
+     "Longer",
+     2.09,
+     2.47
+    ],
+    [
+     "than",
+     2.47,
+     2.65
+    ],
+    [
+     "Pal",
+     2.65,
+     2.93
+    ],
+    [
+     "thinks!",
+     2.93,
+     3.456
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: how long to wash?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "Pal wets her hands, rubs on a little soap, and then, whoosh! She rinses it all off, right away.",
+   "t0": 4.375,
+   "t1": 11.25,
+   "v0": 4.415791666666667,
+   "dur": 6.588916666666667,
+   "words": [
+    [
+     "Pal",
+     0.0,
+     0.31
+    ],
+    [
+     "wets",
+     0.31,
+     0.56
+    ],
+    [
+     "her",
+     0.56,
+     0.67
+    ],
+    [
+     "hands,",
+     0.67,
+     1.29
+    ],
+    [
+     "rubs",
+     1.57,
+     2.0
+    ],
+    [
+     "on",
+     2.0,
+     2.11
+    ],
+    [
+     "a",
+     2.11,
+     2.14
+    ],
+    [
+     "little",
+     2.14,
+     2.37
+    ],
+    [
+     "soap,",
+     2.37,
+     2.84
+    ],
+    [
+     "and",
+     2.84,
+     2.99
+    ],
+    [
+     "then,",
+     2.99,
+     3.16
+    ],
+    [
+     "whoosh!",
+     3.16,
+     3.85
+    ],
+    [
+     "She",
+     4.37,
+     4.55
+    ],
+    [
+     "rinses",
+     4.55,
+     4.99
+    ],
+    [
+     "it",
+     4.99,
+     5.11
+    ],
+    [
+     "all",
+     5.11,
+     5.39
+    ],
+    [
+     "off,",
+     5.39,
+     5.79
+    ],
+    [
+     "right",
+     5.79,
+     6.06
+    ],
+    [
+     "away.",
+     6.06,
+     6.589
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal rinses at once",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "Whoa, not so fast, Pal! The soap needs time to do its work. Scrub your hands for at least twenty seconds.",
+   "t0": 11.25,
+   "t1": 19.6875,
+   "v0": 11.544708333333332,
+   "dur": 7.797583333333334,
+   "words": [
+    [
+     "Whoa,",
+     0.0,
+     0.33
+    ],
+    [
+     "not",
+     0.33,
+     0.57
+    ],
+    [
+     "so",
+     0.57,
+     0.76
+    ],
+    [
+     "fast,",
+     0.76,
+     1.39
+    ],
+    [
+     "Pal!",
+     1.39,
+     1.96
+    ],
+    [
+     "The",
+     2.44,
+     2.54
+    ],
+    [
+     "soap",
+     2.54,
+     2.93
+    ],
+    [
+     "needs",
+     2.93,
+     3.28
+    ],
+    [
+     "time",
+     3.28,
+     3.7
+    ],
+    [
+     "to",
+     3.7,
+     3.81
+    ],
+    [
+     "do",
+     3.81,
+     4.04
+    ],
+    [
+     "its",
+     4.04,
+     4.18
+    ],
+    [
+     "work.",
+     4.18,
+     4.72
+    ],
+    [
+     "Scrub",
+     5.12,
+     5.52
+    ],
+    [
+     "your",
+     5.52,
+     5.66
+    ],
+    [
+     "hands",
+     5.66,
+     6.21
+    ],
+    [
+     "for",
+     6.21,
+     6.38
+    ],
+    [
+     "at",
+     6.38,
+     6.45
+    ],
+    [
+     "least",
+     6.45,
+     6.73
+    ],
+    [
+     "twenty",
+     6.73,
+     7.05
+    ],
+    [
+     "seconds.",
+     7.05,
+     7.798
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: not so fast",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "Twenty whole seconds? But I don't have a clock! How will I know when they're up?",
+   "t0": 19.6875,
+   "t1": 24.375,
+   "v0": 19.88229166666667,
+   "dur": 4.169833333333333,
+   "words": [
+    [
+     "Twenty",
+     0.0,
+     0.32
+    ],
+    [
+     "whole",
+     0.32,
+     0.58
+    ],
+    [
+     "seconds?",
+     0.58,
+     1.21
+    ],
+    [
+     "But",
+     1.4,
+     1.52
+    ],
+    [
+     "I",
+     1.52,
+     1.59
+    ],
+    [
+     "don't",
+     1.59,
+     1.76
+    ],
+    [
+     "have",
+     1.76,
+     1.94
+    ],
+    [
+     "a",
+     1.94,
+     1.98
+    ],
+    [
+     "clock!",
+     1.98,
+     2.57
+    ],
+    [
+     "How",
+     2.78,
+     2.95
+    ],
+    [
+     "will",
+     2.95,
+     3.09
+    ],
+    [
+     "I",
+     3.09,
+     3.19
+    ],
+    [
+     "know",
+     3.19,
+     3.43
+    ],
+    [
+     "when",
+     3.43,
+     3.61
+    ],
+    [
+     "they're",
+     3.61,
+     3.86
+    ],
+    [
+     "up?",
+     3.86,
+     4.17
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: how will I know?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "Here's a handy trick. Hum the Happy Birthday song, from beginning to end, two times. Then your twenty seconds are done!",
+   "t0": 24.375,
+   "t1": 33.4375,
+   "v0": 24.592125000000006,
+   "dur": 8.346458333333333,
+   "words": [
+    [
+     "Here's",
+     0.0,
+     0.26
+    ],
+    [
+     "a",
+     0.26,
+     0.31
+    ],
+    [
+     "handy",
+     0.31,
+     0.85
+    ],
+    [
+     "trick.",
+     0.85,
+     1.4
+    ],
+    [
+     "Hum",
+     1.89,
+     2.15
+    ],
+    [
+     "the",
+     2.15,
+     2.24
+    ],
+    [
+     "Happy",
+     2.24,
+     2.73
+    ],
+    [
+     "Birthday",
+     2.73,
+     3.23
+    ],
+    [
+     "song,",
+     3.23,
+     3.8
+    ],
+    [
+     "from",
+     3.8,
+     4.0
+    ],
+    [
+     "beginning",
+     4.0,
+     4.46
+    ],
+    [
+     "to",
+     4.46,
+     4.59
+    ],
+    [
+     "end,",
+     4.59,
+     5.17
+    ],
+    [
+     "two",
+     5.17,
+     5.43
+    ],
+    [
+     "times.",
+     5.43,
+     6.19
+    ],
+    [
+     "Then",
+     6.63,
+     6.86
+    ],
+    [
+     "your",
+     6.86,
+     6.99
+    ],
+    [
+     "twenty",
+     6.99,
+     7.35
+    ],
+    [
+     "seconds",
+     7.35,
+     7.8
+    ],
+    [
+     "are",
+     7.8,
+     7.88
+    ],
+    [
+     "done!",
+     7.88,
+     8.346
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: the birthday trick",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Step by step! Wet your hands, and turn off the tap. Then add the soap, and rub your hands together, to make a lather.",
+   "t0": 33.4375,
+   "t1": 41.875,
+   "v0": 33.47858333333334,
+   "dur": 8.03725,
+   "words": [
+    [
+     "Step",
+     0.01,
+     0.35
+    ],
+    [
+     "by",
+     0.35,
+     0.59
+    ],
+    [
+     "step!",
+     0.59,
+     1.17
+    ],
+    [
+     "Wet",
+     1.63,
+     1.78
+    ],
+    [
+     "your",
+     1.78,
+     1.96
+    ],
+    [
+     "hands,",
+     1.96,
+     2.53
+    ],
+    [
+     "and",
+     2.53,
+     2.67
+    ],
+    [
+     "turn",
+     2.67,
+     2.94
+    ],
+    [
+     "off",
+     2.94,
+     3.16
+    ],
+    [
+     "the",
+     3.16,
+     3.27
+    ],
+    [
+     "tap.",
+     3.27,
+     3.82
+    ],
+    [
+     "Then",
+     4.32,
+     4.59
+    ],
+    [
+     "add",
+     4.59,
+     5.0
+    ],
+    [
+     "the",
+     5.0,
+     5.08
+    ],
+    [
+     "soap,",
+     5.08,
+     5.65
+    ],
+    [
+     "and",
+     5.65,
+     5.84
+    ],
+    [
+     "rub",
+     5.84,
+     6.06
+    ],
+    [
+     "your",
+     6.06,
+     6.2
+    ],
+    [
+     "hands",
+     6.2,
+     6.59
+    ],
+    [
+     "together,",
+     6.59,
+     7.03
+    ],
+    [
+     "to",
+     7.03,
+     7.16
+    ],
+    [
+     "make",
+     7.16,
+     7.44
+    ],
+    [
+     "a",
+     7.44,
+     7.48
+    ],
+    [
+     "lather.",
+     7.48,
+     8.037
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: wet and lather",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Scrub the backs of your hands, in between your fingers, and under your nails, too.",
+   "t0": 41.875,
+   "t1": 47.8125,
+   "v0": 42.05583333333334,
+   "dur": 5.4794583333333335,
+   "words": [
+    [
+     "Scrub",
+     0.01,
+     0.39
+    ],
+    [
+     "the",
+     0.39,
+     0.48
+    ],
+    [
+     "backs",
+     0.48,
+     0.83
+    ],
+    [
+     "of",
+     0.83,
+     0.93
+    ],
+    [
+     "your",
+     0.93,
+     1.07
+    ],
+    [
+     "hands,",
+     1.07,
+     1.72
+    ],
+    [
+     "in",
+     1.96,
+     2.17
+    ],
+    [
+     "between",
+     2.17,
+     2.52
+    ],
+    [
+     "your",
+     2.52,
+     2.65
+    ],
+    [
+     "fingers,",
+     2.65,
+     3.4
+    ],
+    [
+     "and",
+     3.78,
+     3.92
+    ],
+    [
+     "under",
+     3.92,
+     4.11
+    ],
+    [
+     "your",
+     4.11,
+     4.32
+    ],
+    [
+     "nails,",
+     4.32,
+     4.96
+    ],
+    [
+     "too.",
+     4.96,
+     5.479
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: where to scrub",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "So Pal scrubs, and scrubs, humming her birthday tune, all the way through, twice. Bubbles everywhere!",
+   "t0": 47.8125,
+   "t1": 55.625,
+   "v0": 48.07529166666667,
+   "dur": 7.093458333333333,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.19
+    ],
+    [
+     "Pal",
+     0.19,
+     0.56
+    ],
+    [
+     "scrubs,",
+     0.56,
+     1.25
+    ],
+    [
+     "and",
+     1.25,
+     1.44
+    ],
+    [
+     "scrubs,",
+     1.44,
+     2.1
+    ],
+    [
+     "humming",
+     2.31,
+     2.62
+    ],
+    [
+     "her",
+     2.62,
+     2.73
+    ],
+    [
+     "birthday",
+     2.73,
+     3.21
+    ],
+    [
+     "tune,",
+     3.21,
+     3.72
+    ],
+    [
+     "all",
+     3.72,
+     4.01
+    ],
+    [
+     "the",
+     4.01,
+     4.07
+    ],
+    [
+     "way",
+     4.07,
+     4.31
+    ],
+    [
+     "through,",
+     4.31,
+     4.71
+    ],
+    [
+     "twice.",
+     4.71,
+     5.4
+    ],
+    [
+     "Bubbles",
+     5.93,
+     6.43
+    ],
+    [
+     "everywhere!",
+     6.43,
+     7.09
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal scrubs for twenty seconds",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Last steps! Rinse your hands well, under clean, running water. Then dry them with a clean towel.",
+   "t0": 55.625,
+   "t1": 63.4375,
+   "v0": 55.70875,
+   "dur": 7.280125,
+   "words": [
+    [
+     "Last",
+     0.0,
+     0.41
+    ],
+    [
+     "steps!",
+     0.41,
+     0.98
+    ],
+    [
+     "Rinse",
+     1.4,
+     1.66
+    ],
+    [
+     "your",
+     1.66,
+     1.8
+    ],
+    [
+     "hands",
+     1.8,
+     2.26
+    ],
+    [
+     "well,",
+     2.26,
+     2.68
+    ],
+    [
+     "under",
+     2.68,
+     2.86
+    ],
+    [
+     "clean,",
+     2.86,
+     3.52
+    ],
+    [
+     "running",
+     3.52,
+     3.99
+    ],
+    [
+     "water.",
+     3.99,
+     4.48
+    ],
+    [
+     "Then",
+     4.93,
+     5.21
+    ],
+    [
+     "dry",
+     5.21,
+     5.67
+    ],
+    [
+     "them",
+     5.67,
+     5.92
+    ],
+    [
+     "with",
+     5.92,
+     6.07
+    ],
+    [
+     "a",
+     6.07,
+     6.1
+    ],
+    [
+     "clean",
+     6.1,
+     6.61
+    ],
+    [
+     "towel.",
+     6.61,
+     7.28
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: rinse and dry",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And look at Pal's hand now. The butter is gone, and so are the germs. Squeaky clean!",
+   "t0": 63.4375,
+   "t1": 70.0,
+   "v0": 63.528875,
+   "dur": 6.1714166666666666,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.12
+    ],
+    [
+     "look",
+     0.12,
+     0.29
+    ],
+    [
+     "at",
+     0.29,
+     0.38
+    ],
+    [
+     "Pal's",
+     0.38,
+     0.83
+    ],
+    [
+     "hand",
+     0.83,
+     1.19
+    ],
+    [
+     "now.",
+     1.19,
+     1.59
+    ],
+    [
+     "The",
+     2.0,
+     2.1
+    ],
+    [
+     "butter",
+     2.1,
+     2.47
+    ],
+    [
+     "is",
+     2.47,
+     2.61
+    ],
+    [
+     "gone,",
+     2.61,
+     3.18
+    ],
+    [
+     "and",
+     3.18,
+     3.32
+    ],
+    [
+     "so",
+     3.32,
+     3.62
+    ],
+    [
+     "are",
+     3.62,
+     3.76
+    ],
+    [
+     "the",
+     3.76,
+     3.88
+    ],
+    [
+     "germs.",
+     3.88,
+     4.7
+    ],
+    [
+     "Squeaky",
+     5.04,
+     5.53
+    ],
+    [
+     "clean!",
+     5.53,
+     6.17
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: a clean hand",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsink",
+   "say": "It's a great idea to wash like this before you eat, and after you use the toilet.",
+   "t0": 70.0,
+   "t1": 76.25,
+   "v0": 70.24029166666668,
+   "dur": 5.68575,
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.15
+    ],
+    [
+     "a",
+     0.15,
+     0.2
+    ],
+    [
+     "great",
+     0.2,
+     0.67
+    ],
+    [
+     "idea",
+     0.67,
+     1.24
+    ],
+    [
+     "to",
+     1.24,
+     1.34
+    ],
+    [
+     "wash",
+     1.34,
+     1.8
+    ],
+    [
+     "like",
+     1.8,
+     2.05
+    ],
+    [
+     "this",
+     2.05,
+     2.28
+    ],
+    [
+     "before",
+     2.28,
+     2.68
+    ],
+    [
+     "you",
+     2.68,
+     2.9
+    ],
+    [
+     "eat,",
+     2.9,
+     3.32
+    ],
+    [
+     "and",
+     3.73,
+     3.89
+    ],
+    [
+     "after",
+     3.89,
+     4.32
+    ],
+    [
+     "you",
+     4.32,
+     4.62
+    ],
+    [
+     "use",
+     4.62,
+     4.99
+    ],
+    [
+     "the",
+     4.99,
+     5.09
+    ],
+    [
+     "toilet.",
+     5.09,
+     5.686
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: when to wash",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Back in the kitchen, the cookies are baked, and cooled on the tray. Pal picks one up, with squeaky clean hands.",
+   "t0": 76.25,
+   "t1": 84.375,
+   "v0": 76.46604166666668,
+   "dur": 7.532625,
+   "words": [
+    [
+     "Back",
+     0.0,
+     0.32
+    ],
+    [
+     "in",
+     0.32,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.49
+    ],
+    [
+     "kitchen,",
+     0.49,
+     1.08
+    ],
+    [
+     "the",
+     1.08,
+     1.19
+    ],
+    [
+     "cookies",
+     1.19,
+     1.73
+    ],
+    [
+     "are",
+     1.73,
+     1.84
+    ],
+    [
+     "baked,",
+     1.84,
+     2.43
+    ],
+    [
+     "and",
+     2.43,
+     2.62
+    ],
+    [
+     "cooled",
+     2.62,
+     3.15
+    ],
+    [
+     "on",
+     3.15,
+     3.29
+    ],
+    [
+     "the",
+     3.29,
+     3.38
+    ],
+    [
+     "tray.",
+     3.38,
+     3.99
+    ],
+    [
+     "Pal",
+     4.62,
+     4.98
+    ],
+    [
+     "picks",
+     4.98,
+     5.27
+    ],
+    [
+     "one",
+     5.27,
+     5.53
+    ],
+    [
+     "up,",
+     5.53,
+     5.82
+    ],
+    [
+     "with",
+     5.82,
+     5.96
+    ],
+    [
+     "squeaky",
+     5.96,
+     6.47
+    ],
+    [
+     "clean",
+     6.47,
+     6.83
+    ],
+    [
+     "hands.",
+     6.83,
+     7.53
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the cookies are ready",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "This morning, I thought water could wash off anything. Now I know: soap's tiny tadpoles grab the grease, and the water does the rest!",
+   "t0": 84.375,
+   "t1": 93.50445833333335,
+   "v0": 84.53866666666669,
+   "dur": 8.545791666666666,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.24
+    ],
+    [
+     "morning,",
+     0.24,
+     0.68
+    ],
+    [
+     "I",
+     0.68,
+     0.83
+    ],
+    [
+     "thought",
+     0.83,
+     1.15
+    ],
+    [
+     "water",
+     1.15,
+     1.47
+    ],
+    [
+     "could",
+     1.47,
+     1.63
+    ],
+    [
+     "wash",
+     1.63,
+     2.05
+    ],
+    [
+     "off",
+     2.05,
+     2.25
+    ],
+    [
+     "anything.",
+     2.25,
+     2.82
+    ],
+    [
+     "Now",
+     3.51,
+     3.79
+    ],
+    [
+     "I",
+     3.79,
+     3.91
+    ],
+    [
+     "know:",
+     3.91,
+     4.33
+    ],
+    [
+     "soap's",
+     4.7,
+     5.1
+    ],
+    [
+     "tiny",
+     5.1,
+     5.47
+    ],
+    [
+     "tadpoles",
+     5.47,
+     6.09
+    ],
+    [
+     "grab",
+     6.09,
+     6.45
+    ],
+    [
+     "the",
+     6.45,
+     6.53
+    ],
+    [
+     "grease,",
+     6.53,
+     7.07
+    ],
+    [
+     "and",
+     7.17,
+     7.31
+    ],
+    [
+     "the",
+     7.31,
+     7.37
+    ],
+    [
+     "water",
+     7.37,
+     7.73
+    ],
+    [
+     "does",
+     7.73,
+     7.93
+    ],
+    [
+     "the",
+     7.93,
+     8.04
+    ],
+    [
+     "rest!",
+     8.04,
+     8.546
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Pal: tiny tadpoles",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

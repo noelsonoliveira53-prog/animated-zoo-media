@@ -1,0 +1,75 @@
+{
+ "length": 356.4,
+ "shots": 58,
+ "visual_changes": 508,
+ "mean_gap": 0.7,
+ "longest_gap": 5.48,
+ "longest_gap_at": 231.8,
+ "over_6s": [],
+ "places": [
+  "savnight",
+  "intro_gate",
+  "intro_logo",
+  "acacia",
+  "savdusk",
+  "acacnight",
+  "savdawn",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue",
+  "paper"
+ ],
+ "questions": 3,
+ "longest_without_question": 295.9,
+ "first_words_at": 0.42,
+ "shot_mean": 6.15,
+ "main_intro": {
+  "at": [
+   15.0,
+   340.9
+  ],
+  "seconds": 30.2
+ },
+ "quiz": {
+  "questions": 2,
+  "at": [
+   295.9,
+   310.3
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "808/808",
+ "sync": {
+  "pauses_checked": 59,
+  "onset_err_mean_ms": 27.6,
+  "onset_err_max_ms": 80.0,
+  "suspect_words": [],
+  "cuts": 57,
+  "cuts_on_the_half_beat": 57,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (1ms)
+[initSession:screenshot] page.goto complete (284ms)
+[initSession:screenshot] GSAP proxy flush complete (295ms)
+[Browser:WARN] GSAP target #s4c1,#s4c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s36c1,#s36c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s39c1,#s39c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s56c1,#s56c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s57c1,#s57c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (2160ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (2169ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2169ms)
+[initSession:screenshot] media + fonts + tailwind ready (2174ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (2226ms)
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep47/zc_ep47.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep47/zc_ep47.mp4 356.4 s
+EXIT 0

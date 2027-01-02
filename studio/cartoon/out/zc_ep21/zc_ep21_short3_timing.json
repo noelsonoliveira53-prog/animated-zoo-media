@@ -1,0 +1,1845 @@
+{
+ "id": "zc_ep21_short3",
+ "total": 88.49904166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.5,
+  "shots": 18,
+  "visual_changes": 98,
+  "mean_gap": 0.9,
+  "longest_gap": 3.83,
+  "longest_gap_at": 47.7,
+  "over_6s": [],
+  "places": [
+   "meadow",
+   "zoo",
+   "meadow_gold",
+   "farm",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 11,
+  "longest_without_question": 22.5,
+  "first_words_at": 0.42,
+  "shot_mean": 4.92,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "175/175",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 23.6,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the green meadow hook: a group?"
+  ],
+  [
+   0.83,
+   "action",
+   "daisy nods"
+  ],
+  [
+   1.27,
+   "action",
+   "mama nods"
+  ],
+  [
+   2.19,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "new shot",
+   "the green meadow way 3"
+  ],
+  [
+   3.78,
+   "word",
+   "3"
+  ],
+  [
+   5.0,
+   "action",
+   "woolly nods"
+  ],
+  [
+   5.41,
+   "action",
+   "daisy nods"
+  ],
+  [
+   6.36,
+   "word",
+   "?"
+  ],
+  [
+   6.56,
+   "new shot",
+   "the green meadow question 3a"
+  ],
+  [
+   7.03,
+   "sign",
+   "FLOCK"
+  ],
+  [
+   7.38,
+   "sign",
+   "TEAM"
+  ],
+  [
+   8.94,
+   "thinking dot",
+   "1"
+  ],
+  [
+   9.61,
+   "thinking dot",
+   "2"
+  ],
+  [
+   10.29,
+   "thinking dot",
+   "3"
+  ],
+  [
+   10.77,
+   "answer",
+   "FLOCK"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the green meadow a flock stays together"
+  ],
+  [
+   12.33,
+   "action",
+   "daisy nods"
+  ],
+  [
+   12.33,
+   "word",
+   "FLOCK!"
+  ],
+  [
+   13.91,
+   "action",
+   "clover walks"
+  ],
+  [
+   13.91,
+   "action",
+   "mama walks"
+  ],
+  [
+   15.94,
+   "new place",
+   "the zoo gate huddle up"
+  ],
+  [
+   16.3,
+   "action",
+   "milo hops"
+  ],
+  [
+   18.68,
+   "action",
+   "milo hops"
+  ],
+  [
+   18.68,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   22.19,
+   "new place",
+   "the picture board (blue) board: ewe and lamb"
+  ],
+  [
+   23.93,
+   "action",
+   "bm nods"
+  ],
+  [
+   23.93,
+   "word",
+   "EWE"
+  ],
+  [
+   26.21,
+   "action",
+   "bl nods"
+  ],
+  [
+   26.21,
+   "word",
+   "LAMB"
+  ],
+  [
+   27.19,
+   "new shot",
+   "the picture board (blue) question 3b"
+  ],
+  [
+   29.18,
+   "sign",
+   "EWE"
+  ],
+  [
+   29.53,
+   "sign",
+   "COW"
+  ],
+  [
+   30.9,
+   "thinking dot",
+   "1"
+  ],
+  [
+   31.57,
+   "thinking dot",
+   "2"
+  ],
+  [
+   32.25,
+   "thinking dot",
+   "3"
+  ],
+  [
+   32.73,
+   "answer",
+   "EWE"
+  ],
+  [
+   34.06,
+   "new shot",
+   "the picture board (blue) board: a ewe"
+  ],
+  [
+   34.28,
+   "action",
+   "bm nods"
+  ],
+  [
+   34.28,
+   "word",
+   "EWE!"
+  ],
+  [
+   35.9,
+   "action",
+   "bm nods"
+  ],
+  [
+   36.56,
+   "new place",
+   "the meadow when the sun is low question 3d"
+  ],
+  [
+   37.06,
+   "action",
+   "clover listens"
+  ],
+  [
+   40.12,
+   "sign",
+   "LOOK, CALL"
+  ],
+  [
+   40.47,
+   "sign",
+   "SLEEP"
+  ],
+  [
+   42.95,
+   "thinking dot",
+   "1"
+  ],
+  [
+   43.63,
+   "thinking dot",
+   "2"
+  ],
+  [
+   44.3,
+   "thinking dot",
+   "3"
+  ],
+  [
+   44.79,
+   "answer",
+   "LOOK, CALL"
+  ],
+  [
+   45.94,
+   "new shot",
+   "the meadow when the sun is low far away: look and call"
+  ],
+  [
+   46.22,
+   "action",
+   "Mama's call"
+  ],
+  [
+   46.22,
+   "action",
+   "mama calls"
+  ],
+  [
+   46.34,
+   "action",
+   "clover listens"
+  ],
+  [
+   46.7,
+   "action",
+   "Clover's call"
+  ],
+  [
+   46.7,
+   "action",
+   "clover calls"
+  ],
+  [
+   46.7,
+   "action",
+   "clover lifts her head"
+  ],
+  [
+   47.73,
+   "word",
+   "FAR AWAY!"
+  ],
+  [
+   51.56,
+   "new shot",
+   "the meadow when the sun is low Clover runs to Mama"
+  ],
+  [
+   51.58,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   52.83,
+   "action",
+   "clover listens"
+  ],
+  [
+   52.83,
+   "word",
+   "LISTEN!"
+  ],
+  [
+   53.87,
+   "action",
+   "clover walks"
+  ],
+  [
+   55.31,
+   "new place",
+   "the farm close again"
+  ],
+  [
+   55.33,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   56.45,
+   "action",
+   "mama nods"
+  ],
+  [
+   58.12,
+   "action",
+   "clover hops"
+  ],
+  [
+   58.12,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   59.06,
+   "new place",
+   "the green meadow count the flock"
+  ],
+  [
+   61.48,
+   "action",
+   "clover hops"
+  ],
+  [
+   61.48,
+   "word",
+   "1"
+  ],
+  [
+   61.83,
+   "action",
+   "woolly nods"
+  ],
+  [
+   61.83,
+   "word",
+   "2"
+  ],
+  [
+   62.14,
+   "action",
+   "daisy nods"
+  ],
+  [
+   62.14,
+   "word",
+   "3"
+  ],
+  [
+   62.45,
+   "action",
+   "mama nods"
+  ],
+  [
+   62.45,
+   "word",
+   "4"
+  ],
+  [
+   63.44,
+   "new place",
+   "the zoo gate baa with the flock"
+  ],
+  [
+   65.36,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.36,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.36,
+   "word",
+   "BAA, BAA!"
+  ],
+  [
+   69.06,
+   "new place",
+   "the zoo at sunset look left and right"
+  ],
+  [
+   69.64,
+   "action",
+   "milo hops"
+  ],
+  [
+   71.5,
+   "action",
+   "milo hops"
+  ],
+  [
+   71.5,
+   "word",
+   "BAA!"
+  ],
+  [
+   75.0,
+   "new place",
+   "the green meadow say it: lamb"
+  ],
+  [
+   75.34,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   77.61,
+   "action",
+   "clover nods"
+  ],
+  [
+   78.44,
+   "new place",
+   "the farm question 3c"
+  ],
+  [
+   81.37,
+   "sign",
+   "YES"
+  ],
+  [
+   81.72,
+   "sign",
+   "NO"
+  ],
+  [
+   82.97,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.64,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.32,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.8,
+   "answer",
+   "YES"
+  ],
+  [
+   85.94,
+   "new shot",
+   "the farm you remembered"
+  ],
+  [
+   85.96,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   86.25,
+   "action",
+   "clover hops"
+  ],
+  [
+   86.25,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "meadow",
+   "say": "What is a group of sheep called?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.770375,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.24
+    ],
+    [
+     "is",
+     0.24,
+     0.36
+    ],
+    [
+     "a",
+     0.36,
+     0.41
+    ],
+    [
+     "group",
+     0.41,
+     0.76
+    ],
+    [
+     "of",
+     0.76,
+     0.85
+    ],
+    [
+     "sheep",
+     0.85,
+     1.25
+    ],
+    [
+     "called?",
+     1.25,
+     1.77
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: a group?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Clever way number three! What is a group of sheep called?",
+   "t0": 2.5,
+   "t1": 6.5625,
+   "v0": 2.730375,
+   "dur": 3.6337916666666668,
+   "words": [
+    [
+     "Clever",
+     0.01,
+     0.51
+    ],
+    [
+     "way",
+     0.51,
+     0.76
+    ],
+    [
+     "number",
+     0.76,
+     1.05
+    ],
+    [
+     "three!",
+     1.05,
+     1.6
+    ],
+    [
+     "What",
+     1.96,
+     2.1
+    ],
+    [
+     "is",
+     2.1,
+     2.23
+    ],
+    [
+     "a",
+     2.23,
+     2.27
+    ],
+    [
+     "group",
+     2.27,
+     2.6
+    ],
+    [
+     "of",
+     2.6,
+     2.68
+    ],
+    [
+     "sheep",
+     2.68,
+     3.1
+    ],
+    [
+     "called?",
+     3.1,
+     3.63
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "way 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "A flock? Or a team?",
+   "t0": 6.5625,
+   "t1": 11.875,
+   "v0": 6.904166666666667,
+   "dur": 1.5477916666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.13
+    ],
+    [
+     "flock?",
+     0.13,
+     0.74
+    ],
+    [
+     "Or",
+     0.74,
+     0.9
+    ],
+    [
+     "a",
+     0.9,
+     0.94
+    ],
+    [
+     "team?",
+     0.94,
+     1.548
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "A flock! Sheep like to stay close together, in a flock.",
+   "t0": 11.875,
+   "t1": 15.9375,
+   "v0": 12.191958333333334,
+   "dur": 3.5570416666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.14
+    ],
+    [
+     "flock!",
+     0.14,
+     0.79
+    ],
+    [
+     "Sheep",
+     0.95,
+     1.23
+    ],
+    [
+     "like",
+     1.23,
+     1.38
+    ],
+    [
+     "to",
+     1.38,
+     1.45
+    ],
+    [
+     "stay",
+     1.45,
+     1.72
+    ],
+    [
+     "close",
+     1.72,
+     2.06
+    ],
+    [
+     "together,",
+     2.06,
+     2.63
+    ],
+    [
+     "in",
+     2.77,
+     2.89
+    ],
+    [
+     "a",
+     2.89,
+     2.93
+    ],
+    [
+     "flock.",
+     2.93,
+     3.557
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a flock stays together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Huddle up small, like sheep in a flock! Squeeze!",
+   "t0": 15.9375,
+   "t1": 22.1875,
+   "v0": 16.289,
+   "dur": 3.04725,
+   "words": [
+    [
+     "Huddle",
+     0.01,
+     0.38
+    ],
+    [
+     "up",
+     0.38,
+     0.51
+    ],
+    [
+     "small,",
+     0.51,
+     1.13
+    ],
+    [
+     "like",
+     1.13,
+     1.32
+    ],
+    [
+     "sheep",
+     1.32,
+     1.6
+    ],
+    [
+     "in",
+     1.6,
+     1.69
+    ],
+    [
+     "a",
+     1.69,
+     1.73
+    ],
+    [
+     "flock!",
+     1.73,
+     2.39
+    ],
+    [
+     "Squeeze!",
+     2.39,
+     3.047
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "huddle up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A mama sheep is called a ewe. A baby sheep is called a lamb.",
+   "t0": 22.1875,
+   "t1": 27.1875,
+   "v0": 22.476250000000004,
+   "dur": 4.308458333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.11
+    ],
+    [
+     "mama",
+     0.11,
+     0.55
+    ],
+    [
+     "sheep",
+     0.55,
+     0.92
+    ],
+    [
+     "is",
+     0.92,
+     1.08
+    ],
+    [
+     "called",
+     1.08,
+     1.39
+    ],
+    [
+     "a",
+     1.39,
+     1.45
+    ],
+    [
+     "ewe.",
+     1.45,
+     1.88
+    ],
+    [
+     "A",
+     2.33,
+     2.39
+    ],
+    [
+     "baby",
+     2.39,
+     2.85
+    ],
+    [
+     "sheep",
+     2.85,
+     3.24
+    ],
+    [
+     "is",
+     3.24,
+     3.41
+    ],
+    [
+     "called",
+     3.41,
+     3.68
+    ],
+    [
+     "a",
+     3.68,
+     3.73
+    ],
+    [
+     "lamb.",
+     3.73,
+     4.308
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: ewe and lamb",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. Is a mama sheep called a ewe, or a cow?",
+   "t0": 27.1875,
+   "t1": 34.0625,
+   "v0": 27.32470833333334,
+   "dur": 3.088125,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Is",
+     0.65,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.82
+    ],
+    [
+     "mama",
+     0.82,
+     1.2
+    ],
+    [
+     "sheep",
+     1.2,
+     1.58
+    ],
+    [
+     "called",
+     1.58,
+     1.83
+    ],
+    [
+     "a",
+     1.83,
+     1.86
+    ],
+    [
+     "ewe,",
+     1.86,
+     2.39
+    ],
+    [
+     "or",
+     2.39,
+     2.54
+    ],
+    [
+     "a",
+     2.54,
+     2.57
+    ],
+    [
+     "cow?",
+     2.57,
+     3.088
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A ewe! Ewe sounds just like you!",
+   "t0": 34.0625,
+   "t1": 36.5625,
+   "v0": 34.15283333333334,
+   "dur": 2.123125,
+   "words": [
+    [
+     "A",
+     0.03,
+     0.13
+    ],
+    [
+     "ewe!",
+     0.13,
+     0.62
+    ],
+    [
+     "Ewe",
+     0.76,
+     0.96
+    ],
+    [
+     "sounds",
+     0.96,
+     1.36
+    ],
+    [
+     "just",
+     1.36,
+     1.54
+    ],
+    [
+     "like",
+     1.54,
+     1.75
+    ],
+    [
+     "you!",
+     1.75,
+     2.12
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: a ewe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow_gold",
+   "say": "Hmm. When they are far apart, do Clover and Mama look and call? Or go to sleep?",
+   "t0": 36.5625,
+   "t1": 45.9375,
+   "v0": 36.81595833333334,
+   "dur": 5.6498333333333335,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "When",
+     0.43,
+     0.72
+    ],
+    [
+     "they",
+     0.72,
+     0.87
+    ],
+    [
+     "are",
+     0.87,
+     0.95
+    ],
+    [
+     "far",
+     0.95,
+     1.31
+    ],
+    [
+     "apart,",
+     1.31,
+     2.04
+    ],
+    [
+     "do",
+     2.04,
+     2.2
+    ],
+    [
+     "Clover",
+     2.2,
+     2.82
+    ],
+    [
+     "and",
+     2.82,
+     2.97
+    ],
+    [
+     "Mama",
+     2.97,
+     3.3
+    ],
+    [
+     "look",
+     3.3,
+     3.58
+    ],
+    [
+     "and",
+     3.58,
+     3.69
+    ],
+    [
+     "call?",
+     3.69,
+     4.17
+    ],
+    [
+     "Or",
+     4.7,
+     4.84
+    ],
+    [
+     "go",
+     4.84,
+     4.97
+    ],
+    [
+     "to",
+     4.97,
+     5.06
+    ],
+    [
+     "sleep?",
+     5.06,
+     5.65
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow_gold",
+   "say": "Look and call! From far away, Clover and Mama look for each other, and call!",
+   "t0": 45.9375,
+   "t1": 51.5625,
+   "v0": 46.20579166666668,
+   "dur": 5.122833333333333,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.37
+    ],
+    [
+     "and",
+     0.37,
+     0.49
+    ],
+    [
+     "call!",
+     0.49,
+     0.99
+    ],
+    [
+     "From",
+     1.34,
+     1.52
+    ],
+    [
+     "far",
+     1.52,
+     1.87
+    ],
+    [
+     "away,",
+     1.87,
+     2.34
+    ],
+    [
+     "Clover",
+     2.61,
+     3.11
+    ],
+    [
+     "and",
+     3.11,
+     3.24
+    ],
+    [
+     "Mama",
+     3.24,
+     3.57
+    ],
+    [
+     "look",
+     3.57,
+     3.82
+    ],
+    [
+     "for",
+     3.82,
+     3.97
+    ],
+    [
+     "each",
+     3.97,
+     4.18
+    ],
+    [
+     "other,",
+     4.18,
+     4.48
+    ],
+    [
+     "and",
+     4.48,
+     4.62
+    ],
+    [
+     "call!",
+     4.62,
+     5.12
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "far away: look and call",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow_gold",
+   "say": "Clover looks, and listens, and runs to Mama!",
+   "t0": 51.5625,
+   "t1": 55.3125,
+   "v0": 51.86862500000001,
+   "dur": 3.08425,
+   "words": [
+    [
+     "Clover",
+     0.0,
+     0.41
+    ],
+    [
+     "looks,",
+     0.41,
+     0.81
+    ],
+    [
+     "and",
+     0.81,
+     0.96
+    ],
+    [
+     "listens,",
+     0.96,
+     1.6
+    ],
+    [
+     "and",
+     1.85,
+     2.0
+    ],
+    [
+     "runs",
+     2.0,
+     2.44
+    ],
+    [
+     "to",
+     2.44,
+     2.57
+    ],
+    [
+     "Mama!",
+     2.57,
+     3.08
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Clover runs to Mama",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Now Clover is close to Mama again. Hooray!",
+   "t0": 55.3125,
+   "t1": 59.0625,
+   "v0": 55.492875000000005,
+   "dur": 3.285833333333333,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.32
+    ],
+    [
+     "Clover",
+     0.32,
+     0.83
+    ],
+    [
+     "is",
+     0.83,
+     0.96
+    ],
+    [
+     "close",
+     0.96,
+     1.29
+    ],
+    [
+     "to",
+     1.29,
+     1.39
+    ],
+    [
+     "Mama",
+     1.39,
+     1.77
+    ],
+    [
+     "again.",
+     1.77,
+     2.25
+    ],
+    [
+     "Hooray!",
+     2.63,
+     3.286
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "close again",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Let's count the sheep in this flock! One, two, three, four!",
+   "t0": 59.0625,
+   "t1": 63.4375,
+   "v0": 59.31870833333334,
+   "dur": 3.674,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.68
+    ],
+    [
+     "sheep",
+     0.68,
+     1.0
+    ],
+    [
+     "in",
+     1.0,
+     1.09
+    ],
+    [
+     "this",
+     1.09,
+     1.28
+    ],
+    [
+     "flock!",
+     1.28,
+     1.81
+    ],
+    [
+     "One,",
+     2.16,
+     2.51
+    ],
+    [
+     "two,",
+     2.51,
+     2.82
+    ],
+    [
+     "three,",
+     2.82,
+     3.13
+    ],
+    [
+     "four!",
+     3.13,
+     3.67
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the flock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Now say it with the flock. Baa, baa, baa!",
+   "t0": 63.4375,
+   "t1": 69.0625,
+   "v0": 63.53270833333334,
+   "dur": 2.8974583333333332,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.34
+    ],
+    [
+     "say",
+     0.34,
+     0.65
+    ],
+    [
+     "it",
+     0.65,
+     0.73
+    ],
+    [
+     "with",
+     0.73,
+     0.86
+    ],
+    [
+     "the",
+     0.86,
+     0.93
+    ],
+    [
+     "flock.",
+     0.93,
+     1.57
+    ],
+    [
+     "Baa,",
+     1.83,
+     2.12
+    ],
+    [
+     "baa,",
+     2.12,
+     2.41
+    ],
+    [
+     "baa!",
+     2.41,
+     2.897
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "baa with the flock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Look left, look right, and call. Baa! Baa!",
+   "t0": 69.0625,
+   "t1": 75.0,
+   "v0": 69.37016666666669,
+   "dur": 3.0221666666666667,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.27
+    ],
+    [
+     "left,",
+     0.27,
+     0.69
+    ],
+    [
+     "look",
+     0.69,
+     0.9
+    ],
+    [
+     "right,",
+     0.9,
+     1.18
+    ],
+    [
+     "and",
+     1.18,
+     1.3
+    ],
+    [
+     "call.",
+     1.3,
+     1.75
+    ],
+    [
+     "Baa!",
+     2.13,
+     2.43
+    ],
+    [
+     "Baa!",
+     2.43,
+     3.02
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "look left and right",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Say it with me. A baby sheep is a lamb!",
+   "t0": 75.0,
+   "t1": 78.4375,
+   "v0": 75.33233333333337,
+   "dur": 2.8821666666666665,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.88
+    ],
+    [
+     "A",
+     1.19,
+     1.26
+    ],
+    [
+     "baby",
+     1.26,
+     1.71
+    ],
+    [
+     "sheep",
+     1.71,
+     2.07
+    ],
+    [
+     "is",
+     2.07,
+     2.24
+    ],
+    [
+     "a",
+     2.24,
+     2.28
+    ],
+    [
+     "lamb!",
+     2.28,
+     2.88
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: lamb",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Quick check! Do sheep like to stay together? Yes, or no?",
+   "t0": 78.4375,
+   "t1": 85.9375,
+   "v0": 78.75450000000004,
+   "dur": 3.7275833333333335,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.69
+    ],
+    [
+     "Do",
+     0.69,
+     0.87
+    ],
+    [
+     "sheep",
+     0.87,
+     1.15
+    ],
+    [
+     "like",
+     1.15,
+     1.32
+    ],
+    [
+     "to",
+     1.32,
+     1.4
+    ],
+    [
+     "stay",
+     1.4,
+     1.67
+    ],
+    [
+     "together?",
+     1.67,
+     2.24
+    ],
+    [
+     "Yes,",
+     2.62,
+     3.11
+    ],
+    [
+     "or",
+     3.11,
+     3.29
+    ],
+    [
+     "no?",
+     3.29,
+     3.728
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Yes! You remembered!",
+   "t0": 85.9375,
+   "t1": 88.09904166666671,
+   "v0": 86.22208333333337,
+   "dur": 1.4569583333333334,
+   "words": [
+    [
+     "Yes!",
+     0.03,
+     0.69
+    ],
+    [
+     "You",
+     0.69,
+     0.79
+    ],
+    [
+     "remembered!",
+     0.79,
+     1.457
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

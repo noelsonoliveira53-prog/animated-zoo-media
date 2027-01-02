@@ -1,0 +1,1880 @@
+{
+ "id": "zc_ep52_short1",
+ "total": 88.86162500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 88.9,
+  "shots": 13,
+  "visual_changes": 77,
+  "mean_gap": 1.15,
+  "longest_gap": 4.26,
+  "longest_gap_at": 72.3,
+  "over_6s": [],
+  "places": [
+   "emergent",
+   "canopy"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 88.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.84,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "219/219",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 28.3,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the emergent layer hook: a sloth's breakfast?"
+  ],
+  [
+   0.02,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   0.3,
+   "action",
+   "Sunny moves one arm, very slowly"
+  ],
+  [
+   1.64,
+   "word",
+   "?"
+  ],
+  [
+   5.31,
+   "new place",
+   "the treetops a chilly morning"
+  ],
+  [
+   5.61,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   5.61,
+   "action",
+   "milo flies"
+  ],
+  [
+   6.1,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   9.23,
+   "action",
+   "Sunny opens her eyes"
+  ],
+  [
+   11.89,
+   "action",
+   "Sunny shivers"
+  ],
+  [
+   11.89,
+   "word",
+   "BRRR!"
+  ],
+  [
+   13.55,
+   "action",
+   "sunny looks sleepy"
+  ],
+  [
+   14.38,
+   "new shot",
+   "the treetops Sunny: I need sunshine"
+  ],
+  [
+   14.39,
+   "action",
+   "sunny looks sleepy"
+  ],
+  [
+   14.47,
+   "action",
+   "Sunny shivers"
+  ],
+  [
+   16.78,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   20.78,
+   "action",
+   "Sunny nods, slowly"
+  ],
+  [
+   20.78,
+   "word",
+   "SUNSHINE!"
+  ],
+  [
+   22.19,
+   "new place",
+   "the emergent layer up to the sunshine"
+  ],
+  [
+   22.39,
+   "action",
+   "Sunny moves along the branch, slowly"
+  ],
+  [
+   22.39,
+   "action",
+   "one claw, then the next"
+  ],
+  [
+   24.67,
+   "action",
+   "the sunshine"
+  ],
+  [
+   25.47,
+   "word",
+   "SUNSHINE!"
+  ],
+  [
+   28.62,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   29.96,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   29.96,
+   "word",
+   "WARM!"
+  ],
+  [
+   30.94,
+   "new place",
+   "the picture board (blue) fact: up to the sunshine to warm up"
+  ],
+  [
+   31.24,
+   "action",
+   "the sunshine"
+  ],
+  [
+   31.44,
+   "word",
+   "CHILLY NIGHT"
+  ],
+  [
+   35.7,
+   "word",
+   "WARM UP!"
+  ],
+  [
+   36.88,
+   "new place",
+   "the emergent layer Mango swings in: a party!"
+  ],
+  [
+   36.9,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   36.95,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   36.98,
+   "action",
+   "Mango swings in"
+  ],
+  [
+   36.98,
+   "action",
+   "Mango swishes her tail"
+  ],
+  [
+   40.51,
+   "action",
+   "mango hops"
+  ],
+  [
+   41.84,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   41.84,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   41.84,
+   "word",
+   "A PARTY!"
+  ],
+  [
+   43.15,
+   "action",
+   "mango hops"
+  ],
+  [
+   44.06,
+   "new shot",
+   "the emergent layer Mango: will you come?"
+  ],
+  [
+   44.08,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   44.74,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   45.96,
+   "word",
+   "BEFORE SUNSET"
+  ],
+  [
+   47.33,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   48.3,
+   "action",
+   "Mango swishes her tail"
+  ],
+  [
+   49.38,
+   "new shot",
+   "the emergent layer Sunny: first, breakfast"
+  ],
+  [
+   49.4,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   51.15,
+   "action",
+   "Sunny nods, slowly"
+  ],
+  [
+   52.9,
+   "action",
+   "Sunny moves one arm, very slowly"
+  ],
+  [
+   52.9,
+   "word",
+   "BREAKFAST!"
+  ],
+  [
+   53.76,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   55.62,
+   "new shot",
+   "the emergent layer Milo: why so slow?"
+  ],
+  [
+   55.65,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   56.02,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   59.17,
+   "action",
+   "milo hops"
+  ],
+  [
+   59.17,
+   "word",
+   "WHY SO SLOW?"
+  ],
+  [
+   60.62,
+   "new place",
+   "the picture board fact: leaves give little energy"
+  ],
+  [
+   64.14,
+   "word",
+   "LEAVES"
+  ],
+  [
+   66.03,
+   "action",
+   "only a little energy"
+  ],
+  [
+   66.03,
+   "word",
+   "A LITTLE ENERGY"
+  ],
+  [
+   70.0,
+   "new shot",
+   "the picture board fact: up to a month"
+  ],
+  [
+   72.33,
+   "action",
+   "the leaf goes along, day by day"
+  ],
+  [
+   76.59,
+   "word",
+   "A WHOLE MONTH!"
+  ],
+  [
+   77.5,
+   "new place",
+   "the emergent layer Sunny: I save my energy"
+  ],
+  [
+   77.52,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   79.31,
+   "word",
+   "SAVE ENERGY"
+  ],
+  [
+   80.01,
+   "action",
+   "Sunny nods, slowly"
+  ],
+  [
+   82.09,
+   "action",
+   "Sunny moves one arm, very slowly"
+  ],
+  [
+   84.38,
+   "new shot",
+   "the emergent layer Mango: let's start now"
+  ],
+  [
+   84.39,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   84.39,
+   "action",
+   "sunny looks happy"
+  ],
+  [
+   85.53,
+   "action",
+   "mango hops"
+  ],
+  [
+   85.76,
+   "action",
+   "Sunny nods, slowly"
+  ],
+  [
+   87.28,
+   "action",
+   "Mango swishes her tail"
+  ],
+  [
+   87.28,
+   "word",
+   "FAR AWAY!"
+  ],
+  [
+   87.55,
+   "action",
+   "Milo flaps his wings"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "emergent",
+   "say": "What does a sloth eat for breakfast, way up high in the jungle trees?",
+   "t0": 0.0,
+   "t1": 5.3125,
+   "v0": 0.42,
+   "dur": 4.5380416666666665,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.17
+    ],
+    [
+     "does",
+     0.17,
+     0.33
+    ],
+    [
+     "a",
+     0.33,
+     0.37
+    ],
+    [
+     "sloth",
+     0.37,
+     0.87
+    ],
+    [
+     "eat",
+     0.87,
+     1.07
+    ],
+    [
+     "for",
+     1.07,
+     1.22
+    ],
+    [
+     "breakfast,",
+     1.22,
+     1.99
+    ],
+    [
+     "way",
+     2.32,
+     2.59
+    ],
+    [
+     "up",
+     2.59,
+     2.72
+    ],
+    [
+     "high",
+     2.72,
+     3.16
+    ],
+    [
+     "in",
+     3.16,
+     3.35
+    ],
+    [
+     "the",
+     3.35,
+     3.42
+    ],
+    [
+     "jungle",
+     3.42,
+     3.87
+    ],
+    [
+     "trees?",
+     3.87,
+     4.538
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: a sloth's breakfast?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Early in the morning, high in the jungle trees, Sunny opens her eyes. The night was chilly, and she feels a little cold.",
+   "t0": 5.3125,
+   "t1": 14.375,
+   "v0": 5.4980416666666665,
+   "dur": 8.681375,
+   "words": [
+    [
+     "Early",
+     0.1,
+     0.44
+    ],
+    [
+     "in",
+     0.44,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.6
+    ],
+    [
+     "morning,",
+     0.6,
+     1.27
+    ],
+    [
+     "high",
+     1.27,
+     1.67
+    ],
+    [
+     "in",
+     1.67,
+     1.85
+    ],
+    [
+     "the",
+     1.85,
+     1.93
+    ],
+    [
+     "jungle",
+     1.93,
+     2.37
+    ],
+    [
+     "trees,",
+     2.37,
+     3.01
+    ],
+    [
+     "Sunny",
+     3.25,
+     3.73
+    ],
+    [
+     "opens",
+     3.73,
+     4.22
+    ],
+    [
+     "her",
+     4.22,
+     4.39
+    ],
+    [
+     "eyes.",
+     4.39,
+     4.99
+    ],
+    [
+     "The",
+     5.64,
+     5.74
+    ],
+    [
+     "night",
+     5.74,
+     6.16
+    ],
+    [
+     "was",
+     6.16,
+     6.39
+    ],
+    [
+     "chilly,",
+     6.39,
+     7.13
+    ],
+    [
+     "and",
+     7.13,
+     7.27
+    ],
+    [
+     "she",
+     7.27,
+     7.42
+    ],
+    [
+     "feels",
+     7.42,
+     7.78
+    ],
+    [
+     "a",
+     7.78,
+     7.82
+    ],
+    [
+     "little",
+     7.82,
+     8.05
+    ],
+    [
+     "cold.",
+     8.05,
+     8.68
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "a chilly morning",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Brrr. Good morning, Milo. Before I do anything else, I need some warm sunshine.",
+   "t0": 14.375,
+   "t1": 22.1875,
+   "v0": 14.719416666666664,
+   "dur": 7.0536666666666665,
+   "words": [
+    [
+     "Brrr.",
+     0.4,
+     1.32
+    ],
+    [
+     "Good",
+     1.32,
+     1.54
+    ],
+    [
+     "morning,",
+     1.54,
+     2.06
+    ],
+    [
+     "Milo.",
+     2.06,
+     2.59
+    ],
+    [
+     "Before",
+     3.27,
+     3.64
+    ],
+    [
+     "I",
+     3.64,
+     3.72
+    ],
+    [
+     "do",
+     3.72,
+     3.87
+    ],
+    [
+     "anything",
+     3.87,
+     4.44
+    ],
+    [
+     "else,",
+     4.44,
+     4.84
+    ],
+    [
+     "I",
+     4.84,
+     5.02
+    ],
+    [
+     "need",
+     5.02,
+     5.35
+    ],
+    [
+     "some",
+     5.35,
+     5.71
+    ],
+    [
+     "warm",
+     5.71,
+     6.06
+    ],
+    [
+     "sunshine.",
+     6.06,
+     7.05
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sunny: I need sunshine",
+   "who": "sunny",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "emergent",
+   "say": "So up she climbs, slowly, to a bright patch of sunlight at the very top of the trees. Ahh, nice and warm!",
+   "t0": 22.1875,
+   "t1": 30.9375,
+   "v0": 22.313083333333335,
+   "dur": 8.128166666666667,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.29
+    ],
+    [
+     "up",
+     0.29,
+     0.4
+    ],
+    [
+     "she",
+     0.4,
+     0.57
+    ],
+    [
+     "climbs,",
+     0.57,
+     1.13
+    ],
+    [
+     "slowly,",
+     1.13,
+     1.88
+    ],
+    [
+     "to",
+     2.13,
+     2.3
+    ],
+    [
+     "a",
+     2.3,
+     2.36
+    ],
+    [
+     "bright",
+     2.36,
+     2.74
+    ],
+    [
+     "patch",
+     2.74,
+     3.1
+    ],
+    [
+     "of",
+     3.1,
+     3.16
+    ],
+    [
+     "sunlight",
+     3.16,
+     3.78
+    ],
+    [
+     "at",
+     3.78,
+     3.89
+    ],
+    [
+     "the",
+     3.89,
+     3.97
+    ],
+    [
+     "very",
+     3.97,
+     4.38
+    ],
+    [
+     "top",
+     4.38,
+     4.76
+    ],
+    [
+     "of",
+     4.76,
+     4.85
+    ],
+    [
+     "the",
+     4.85,
+     4.94
+    ],
+    [
+     "trees.",
+     4.94,
+     5.61
+    ],
+    [
+     "Ahh,",
+     6.31,
+     6.71
+    ],
+    [
+     "nice",
+     6.93,
+     7.44
+    ],
+    [
+     "and",
+     7.44,
+     7.65
+    ],
+    [
+     "warm!",
+     7.65,
+     8.128
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "up to the sunshine",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "After a chilly night, a sloth climbs up to a patch of sunshine, to warm up.",
+   "t0": 30.9375,
+   "t1": 36.875,
+   "v0": 30.981250000000006,
+   "dur": 5.426208333333333,
+   "words": [
+    [
+     "After",
+     0.0,
+     0.41
+    ],
+    [
+     "a",
+     0.41,
+     0.46
+    ],
+    [
+     "chilly",
+     0.46,
+     0.84
+    ],
+    [
+     "night,",
+     0.84,
+     1.29
+    ],
+    [
+     "a",
+     1.67,
+     1.72
+    ],
+    [
+     "sloth",
+     1.72,
+     2.26
+    ],
+    [
+     "climbs",
+     2.26,
+     2.72
+    ],
+    [
+     "up",
+     2.72,
+     2.88
+    ],
+    [
+     "to",
+     2.88,
+     3.03
+    ],
+    [
+     "a",
+     3.03,
+     3.09
+    ],
+    [
+     "patch",
+     3.09,
+     3.52
+    ],
+    [
+     "of",
+     3.52,
+     3.59
+    ],
+    [
+     "sunshine,",
+     3.59,
+     4.45
+    ],
+    [
+     "to",
+     4.6,
+     4.72
+    ],
+    [
+     "warm",
+     4.72,
+     5.1
+    ],
+    [
+     "up.",
+     5.1,
+     5.426
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: up to the sunshine to warm up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "emergent",
+   "say": "Whoosh! Mango swings in, branch by branch. Sunny! Milo! There's a party at the big fig tree today!",
+   "t0": 36.875,
+   "t1": 44.0625,
+   "v0": 36.94745833333334,
+   "dur": 6.672208333333334,
+   "words": [
+    [
+     "Whoosh!",
+     0.0,
+     0.51
+    ],
+    [
+     "Mango",
+     0.74,
+     1.14
+    ],
+    [
+     "swings",
+     1.14,
+     1.6
+    ],
+    [
+     "in,",
+     1.6,
+     1.88
+    ],
+    [
+     "branch",
+     1.88,
+     2.28
+    ],
+    [
+     "by",
+     2.28,
+     2.45
+    ],
+    [
+     "branch.",
+     2.45,
+     2.98
+    ],
+    [
+     "Sunny!",
+     3.56,
+     3.92
+    ],
+    [
+     "Milo!",
+     3.92,
+     4.52
+    ],
+    [
+     "There's",
+     4.66,
+     4.84
+    ],
+    [
+     "a",
+     4.84,
+     4.89
+    ],
+    [
+     "party",
+     4.89,
+     5.36
+    ],
+    [
+     "at",
+     5.36,
+     5.44
+    ],
+    [
+     "the",
+     5.44,
+     5.51
+    ],
+    [
+     "big",
+     5.51,
+     5.72
+    ],
+    [
+     "fig",
+     5.72,
+     5.99
+    ],
+    [
+     "tree",
+     5.99,
+     6.2
+    ],
+    [
+     "today!",
+     6.2,
+     6.67
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango swings in: a party!",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "emergent",
+   "say": "It's across the river, and it starts before sunset. Will you come, Sunny? Please?",
+   "t0": 44.0625,
+   "t1": 49.375,
+   "v0": 44.15966666666667,
+   "dur": 4.757458333333333,
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.14
+    ],
+    [
+     "across",
+     0.14,
+     0.48
+    ],
+    [
+     "the",
+     0.48,
+     0.58
+    ],
+    [
+     "river,",
+     0.58,
+     0.96
+    ],
+    [
+     "and",
+     0.96,
+     1.09
+    ],
+    [
+     "it",
+     1.09,
+     1.19
+    ],
+    [
+     "starts",
+     1.19,
+     1.52
+    ],
+    [
+     "before",
+     1.52,
+     1.8
+    ],
+    [
+     "sunset.",
+     1.8,
+     2.45
+    ],
+    [
+     "Will",
+     2.97,
+     3.08
+    ],
+    [
+     "you",
+     3.08,
+     3.17
+    ],
+    [
+     "come,",
+     3.17,
+     3.47
+    ],
+    [
+     "Sunny?",
+     3.47,
+     3.99
+    ],
+    [
+     "Please?",
+     4.14,
+     4.757
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: will you come?",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "emergent",
+   "say": "A party? I'd love to come! But first, breakfast. Mmm, leaves.",
+   "t0": 49.375,
+   "t1": 55.625,
+   "v0": 49.457125000000005,
+   "dur": 5.702583333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.19
+    ],
+    [
+     "party?",
+     0.19,
+     0.91
+    ],
+    [
+     "I'd",
+     0.91,
+     1.19
+    ],
+    [
+     "love",
+     1.19,
+     1.54
+    ],
+    [
+     "to",
+     1.54,
+     1.69
+    ],
+    [
+     "come!",
+     1.69,
+     2.2
+    ],
+    [
+     "But",
+     2.75,
+     2.93
+    ],
+    [
+     "first,",
+     2.93,
+     3.44
+    ],
+    [
+     "breakfast.",
+     3.44,
+     4.16
+    ],
+    [
+     "Mmm,",
+     4.3,
+     4.86
+    ],
+    [
+     "leaves.",
+     4.86,
+     5.7
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sunny: first, breakfast",
+   "who": "sunny",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "emergent",
+   "say": "Just leaves? Nothing else? Then why do you move so slowly, Sunny?",
+   "t0": 55.625,
+   "t1": 60.625,
+   "v0": 55.69970833333334,
+   "dur": 4.527541666666667,
+   "words": [
+    [
+     "Just",
+     0.02,
+     0.32
+    ],
+    [
+     "leaves?",
+     0.32,
+     0.9
+    ],
+    [
+     "Nothing",
+     1.02,
+     1.6
+    ],
+    [
+     "else?",
+     1.6,
+     2.05
+    ],
+    [
+     "Then",
+     2.47,
+     2.68
+    ],
+    [
+     "why",
+     2.68,
+     2.82
+    ],
+    [
+     "do",
+     2.82,
+     2.91
+    ],
+    [
+     "you",
+     2.91,
+     3.04
+    ],
+    [
+     "move",
+     3.04,
+     3.29
+    ],
+    [
+     "so",
+     3.29,
+     3.47
+    ],
+    [
+     "slowly,",
+     3.47,
+     4.04
+    ],
+    [
+     "Sunny?",
+     4.04,
+     4.528
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: why so slow?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Leaves are easy to find in the trees. But leaves give a sloth only a little bit of energy, like a jar that is almost empty.",
+   "t0": 60.625,
+   "t1": 70.0,
+   "v0": 60.767250000000004,
+   "dur": 9.007333333333333,
+   "words": [
+    [
+     "Leaves",
+     0.01,
+     0.57
+    ],
+    [
+     "are",
+     0.57,
+     0.71
+    ],
+    [
+     "easy",
+     0.71,
+     1.2
+    ],
+    [
+     "to",
+     1.2,
+     1.31
+    ],
+    [
+     "find",
+     1.31,
+     1.76
+    ],
+    [
+     "in",
+     1.76,
+     1.85
+    ],
+    [
+     "the",
+     1.85,
+     1.93
+    ],
+    [
+     "trees.",
+     1.93,
+     2.63
+    ],
+    [
+     "But",
+     3.22,
+     3.37
+    ],
+    [
+     "leaves",
+     3.37,
+     3.89
+    ],
+    [
+     "give",
+     3.89,
+     4.05
+    ],
+    [
+     "a",
+     4.05,
+     4.1
+    ],
+    [
+     "sloth",
+     4.1,
+     4.85
+    ],
+    [
+     "only",
+     4.85,
+     5.21
+    ],
+    [
+     "a",
+     5.21,
+     5.26
+    ],
+    [
+     "little",
+     5.26,
+     5.5
+    ],
+    [
+     "bit",
+     5.5,
+     5.63
+    ],
+    [
+     "of",
+     5.63,
+     5.71
+    ],
+    [
+     "energy,",
+     5.71,
+     6.33
+    ],
+    [
+     "like",
+     6.69,
+     6.89
+    ],
+    [
+     "a",
+     6.89,
+     6.94
+    ],
+    [
+     "jar",
+     6.94,
+     7.6
+    ],
+    [
+     "that",
+     7.6,
+     7.79
+    ],
+    [
+     "is",
+     7.79,
+     7.95
+    ],
+    [
+     "almost",
+     7.95,
+     8.45
+    ],
+    [
+     "empty.",
+     8.45,
+     9.007
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: leaves give little energy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "And a tummy full of leaves takes a long, long time to go all the way through. Up to a whole month!",
+   "t0": 70.0,
+   "t1": 77.5,
+   "v0": 70.31458333333335,
+   "dur": 6.770041666666667,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.12
+    ],
+    [
+     "a",
+     0.12,
+     0.17
+    ],
+    [
+     "tummy",
+     0.17,
+     0.61
+    ],
+    [
+     "full",
+     0.61,
+     0.91
+    ],
+    [
+     "of",
+     0.91,
+     1.04
+    ],
+    [
+     "leaves",
+     1.04,
+     1.62
+    ],
+    [
+     "takes",
+     1.62,
+     1.96
+    ],
+    [
+     "a",
+     1.96,
+     2.02
+    ],
+    [
+     "long,",
+     2.02,
+     2.7
+    ],
+    [
+     "long",
+     2.7,
+     3.11
+    ],
+    [
+     "time",
+     3.11,
+     3.62
+    ],
+    [
+     "to",
+     3.62,
+     3.73
+    ],
+    [
+     "go",
+     3.73,
+     3.93
+    ],
+    [
+     "all",
+     3.93,
+     4.18
+    ],
+    [
+     "the",
+     4.18,
+     4.27
+    ],
+    [
+     "way",
+     4.27,
+     4.5
+    ],
+    [
+     "through.",
+     4.5,
+     4.95
+    ],
+    [
+     "Up",
+     5.6,
+     5.81
+    ],
+    [
+     "to",
+     5.81,
+     6.0
+    ],
+    [
+     "a",
+     6.0,
+     6.04
+    ],
+    [
+     "whole",
+     6.04,
+     6.28
+    ],
+    [
+     "month!",
+     6.28,
+     6.77
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: up to a month",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "emergent",
+   "say": "So I move slowly, to save my energy. Slow and steady, I always get there.",
+   "t0": 77.5,
+   "t1": 84.375,
+   "v0": 77.62462500000002,
+   "dur": 6.436,
+   "words": [
+    [
+     "So",
+     0.1,
+     0.31
+    ],
+    [
+     "I",
+     0.31,
+     0.44
+    ],
+    [
+     "move",
+     0.44,
+     0.82
+    ],
+    [
+     "slowly,",
+     0.82,
+     1.54
+    ],
+    [
+     "to",
+     1.54,
+     1.69
+    ],
+    [
+     "save",
+     1.69,
+     2.17
+    ],
+    [
+     "my",
+     2.17,
+     2.39
+    ],
+    [
+     "energy.",
+     2.39,
+     3.2
+    ],
+    [
+     "Slow",
+     3.86,
+     4.33
+    ],
+    [
+     "and",
+     4.33,
+     4.47
+    ],
+    [
+     "steady,",
+     4.47,
+     5.05
+    ],
+    [
+     "I",
+     5.05,
+     5.21
+    ],
+    [
+     "always",
+     5.21,
+     5.69
+    ],
+    [
+     "get",
+     5.69,
+     5.92
+    ],
+    [
+     "there.",
+     5.92,
+     6.436
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Sunny: I save my energy",
+   "who": "sunny",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "emergent",
+   "say": "Then let's start right now, Sunny! The fig tree is far away!",
+   "t0": 84.375,
+   "t1": 88.46162500000003,
+   "v0": 84.60062500000002,
+   "dur": 3.441,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.24
+    ],
+    [
+     "let's",
+     0.24,
+     0.47
+    ],
+    [
+     "start",
+     0.47,
+     0.75
+    ],
+    [
+     "right",
+     0.75,
+     0.93
+    ],
+    [
+     "now,",
+     0.93,
+     1.16
+    ],
+    [
+     "Sunny!",
+     1.16,
+     1.61
+    ],
+    [
+     "The",
+     1.96,
+     2.04
+    ],
+    [
+     "fig",
+     2.04,
+     2.31
+    ],
+    [
+     "tree",
+     2.31,
+     2.53
+    ],
+    [
+     "is",
+     2.53,
+     2.68
+    ],
+    [
+     "far",
+     2.68,
+     2.95
+    ],
+    [
+     "away!",
+     2.95,
+     3.44
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: let's start now",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

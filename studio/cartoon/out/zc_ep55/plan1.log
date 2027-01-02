@@ -1,0 +1,19 @@
+song 2.5s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_b30bd5f8f5e9
+song 2.5s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_d55acebaa0e3
+song 5.0s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_2016cc70fa23
+Traceback (most recent call last):
+  File "/home/claude/animated-zoo-media/studio/cartoon/toon.py", line 885, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/animated-zoo-media/studio/cartoon/toon.py", line 842, in main
+    film = Film(ep, mod.STAGES, shots, portrait); html = film.build_html(total, band)
+                                                         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/claude/animated-zoo-media/studio/cartoon/toon.py", line 592, in build_html
+    self.fx(i, s, ff)
+    ~~~~~~~^^^^^^^^^^
+  File "/home/claude/animated-zoo-media/studio/cartoon/toon.py", line 495, in fx
+    t = when(s, f[1]); self.add(f'tl.to("{f[2].replace("{p}", f"s{i}_")}",{json.dumps(f[3])},{t:.2f});')
+  File "/home/claude/animated-zoo-media/studio/cartoon/toon.py", line 222, in when
+    parts = at.split(":"); key = re.sub(r"[^a-z0-9']", "", parts[1].lower()); nth = int(parts[2]) if len(parts) > 2 else 1; k = 0
+                                                                                    ~~~^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ''

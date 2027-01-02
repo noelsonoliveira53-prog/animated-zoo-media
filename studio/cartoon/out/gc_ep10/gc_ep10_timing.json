@@ -1,0 +1,7003 @@
+{
+ "id": "gc_ep10",
+ "total": 345.8366666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625,
+  181.25,
+  181.875,
+  182.5,
+  183.125,
+  183.75,
+  184.375,
+  185.0,
+  185.625,
+  186.25,
+  186.875,
+  187.5,
+  188.125,
+  188.75,
+  189.375,
+  190.0,
+  190.625,
+  191.25,
+  191.875,
+  192.5,
+  193.125,
+  193.75,
+  194.375,
+  195.0,
+  195.625,
+  196.25,
+  196.875,
+  197.5,
+  198.125,
+  198.75,
+  199.375,
+  200.0,
+  200.625,
+  201.25,
+  201.875,
+  202.5,
+  203.125,
+  203.75,
+  204.375,
+  205.0,
+  205.625,
+  206.25,
+  206.875,
+  207.5,
+  208.125,
+  208.75,
+  209.375,
+  210.0,
+  210.625,
+  211.25,
+  211.875,
+  212.5,
+  213.125,
+  213.75,
+  214.375,
+  215.0,
+  215.625,
+  216.25,
+  216.875,
+  217.5,
+  218.125,
+  218.75,
+  219.375,
+  220.0,
+  220.625,
+  221.25,
+  221.875,
+  222.5,
+  223.125,
+  223.75,
+  224.375,
+  225.0,
+  225.625,
+  226.25,
+  226.875,
+  227.5,
+  228.125,
+  228.75,
+  229.375,
+  230.0,
+  230.625,
+  231.25,
+  231.875,
+  232.5,
+  233.125,
+  233.75,
+  234.375,
+  235.0,
+  235.625,
+  236.25,
+  236.875,
+  237.5,
+  238.125,
+  238.75,
+  239.375,
+  240.0,
+  240.625,
+  241.25,
+  241.875,
+  242.5,
+  243.125,
+  243.75,
+  244.375,
+  245.0,
+  245.625,
+  246.25,
+  246.875,
+  247.5,
+  248.125,
+  248.75,
+  249.375,
+  250.0,
+  250.625,
+  251.25,
+  251.875,
+  252.5,
+  253.125,
+  253.75,
+  254.375,
+  255.0,
+  255.625,
+  256.25,
+  256.875,
+  257.5,
+  258.125,
+  258.75,
+  259.375,
+  260.0,
+  260.625,
+  261.25,
+  261.875,
+  262.5,
+  263.125,
+  263.75,
+  264.375,
+  265.0,
+  265.625,
+  266.25,
+  266.875,
+  267.5,
+  268.125,
+  268.75,
+  269.375,
+  270.0,
+  270.625,
+  271.25,
+  271.875,
+  272.5,
+  273.125,
+  273.75,
+  274.375,
+  275.0,
+  275.625,
+  276.25,
+  276.875,
+  277.5,
+  278.125,
+  278.75,
+  279.375,
+  280.0,
+  280.625,
+  281.25,
+  281.875,
+  282.5,
+  283.125,
+  283.75,
+  284.375,
+  285.0,
+  285.625,
+  286.25,
+  286.875,
+  287.5,
+  288.125,
+  288.75,
+  289.375,
+  290.0,
+  290.625,
+  291.25,
+  291.875,
+  292.5,
+  293.125,
+  293.75,
+  294.375,
+  295.0,
+  295.625,
+  296.25,
+  296.875,
+  297.5,
+  298.125,
+  298.75,
+  299.375,
+  300.0,
+  300.625,
+  301.25,
+  301.875,
+  302.5,
+  303.125,
+  303.75,
+  304.375,
+  305.0,
+  305.625,
+  306.25,
+  306.875,
+  307.5,
+  308.125,
+  308.75,
+  309.375,
+  310.0,
+  310.625,
+  311.25,
+  311.875,
+  312.5,
+  313.125,
+  313.75,
+  314.375,
+  315.0,
+  315.625,
+  316.25,
+  316.875,
+  317.5,
+  318.125,
+  318.75,
+  319.375,
+  320.0,
+  320.625,
+  321.25,
+  321.875,
+  322.5,
+  323.125,
+  323.75,
+  324.375,
+  325.0,
+  325.625,
+  326.25,
+  326.875,
+  327.5,
+  328.125,
+  328.75,
+  329.375,
+  330.0,
+  330.625,
+  331.25,
+  331.875,
+  332.5,
+  333.125,
+  333.75,
+  334.375,
+  335.0,
+  335.625,
+  336.25,
+  336.875,
+  337.5,
+  338.125,
+  338.75,
+  339.375,
+  340.0,
+  340.625,
+  341.25,
+  341.875,
+  342.5,
+  343.125,
+  343.75,
+  344.375,
+  345.0,
+  345.625
+ ],
+ "plan": {
+  "length": 345.8,
+  "shots": 69,
+  "visual_changes": 331,
+  "mean_gap": 1.04,
+  "longest_gap": 4.38,
+  "longest_gap_at": 189.3,
+  "over_6s": [],
+  "places": [
+   "gnight",
+   "glab",
+   "gz_intro",
+   "gz_logo",
+   "gwindow",
+   "gbench",
+   "gyard",
+   "gpark"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 20,
+  "longest_without_question": 41.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.01,
+  "main_intro": {
+   "at": [
+    13.1,
+    330.3
+   ],
+   "seconds": 30.2
+  },
+  "fails": [],
+  "words_placed": "728/728",
+  "sync": {
+   "pauses_checked": 50,
+   "onset_err_mean_ms": 25.6,
+   "onset_err_max_ms": 120.0,
+   "suspect_words": [],
+   "cuts": 68,
+   "cuts_on_the_half_beat": 68,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the night hill hook: the thin Moon"
+  ],
+  [
+   1.61,
+   "word",
+   "?"
+  ],
+  [
+   3.23,
+   "action",
+   "a part lights up"
+  ],
+  [
+   3.97,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   5.0,
+   "new shot",
+   "the night hill hook: the full Moon"
+  ],
+  [
+   6.67,
+   "action",
+   "the Moon becomes full"
+  ],
+  [
+   7.29,
+   "word",
+   "ROUND!"
+  ],
+  [
+   8.12,
+   "new place",
+   "Gizmo's lab hook: Gizmo"
+  ],
+  [
+   8.4,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   9.18,
+   "word",
+   "GIZMO"
+  ],
+  [
+   10.51,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   13.12,
+   "action",
+   "the gears turn"
+  ],
+  [
+   13.12,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   13.18,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   13.94,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   14.25,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   14.57,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   15.31,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   15.31,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   15.31,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   16.56,
+   "action",
+   "the gears turn"
+  ],
+  [
+   16.56,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   16.75,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   18.44,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   19.06,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   19.37,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   19.69,
+   "action",
+   "out of the flash"
+  ],
+  [
+   19.69,
+   "action",
+   "the rays turn"
+  ],
+  [
+   19.69,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   20.13,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   20.45,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   20.76,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.07,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.38,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.58,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   22.19,
+   "action",
+   "confetti"
+  ],
+  [
+   22.19,
+   "action",
+   "the line draws on"
+  ],
+  [
+   22.5,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   22.69,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   22.81,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   23.5,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   23.63,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   24.38,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   25.0,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   25.13,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   25.63,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   26.54,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   26.54,
+   "action",
+   "confetti"
+  ],
+  [
+   26.54,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   26.84,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   27.81,
+   "new place",
+   "Gizmo's lab lab wide"
+  ],
+  [
+   28.08,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   28.81,
+   "word",
+   "HELLO!"
+  ],
+  [
+   30.94,
+   "new place",
+   "the night hill night wide"
+  ],
+  [
+   30.98,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   32.57,
+   "action",
+   "a part lights up"
+  ],
+  [
+   33.19,
+   "word",
+   "REALLY?"
+  ],
+  [
+   35.94,
+   "new shot",
+   "the night hill the glow"
+  ],
+  [
+   36.21,
+   "action",
+   "Gizmo points to the Moon"
+  ],
+  [
+   37.24,
+   "action",
+   "a part lights up"
+  ],
+  [
+   40.11,
+   "word",
+   "ITS OWN?"
+  ],
+  [
+   41.25,
+   "new place",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   41.65,
+   "action",
+   "a part lights up"
+  ],
+  [
+   43.4,
+   "sign",
+   "YES"
+  ],
+  [
+   43.75,
+   "sign",
+   "NO"
+  ],
+  [
+   45.13,
+   "thinking dot",
+   "1"
+  ],
+  [
+   45.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   46.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   46.96,
+   "answer",
+   "NO"
+  ],
+  [
+   48.12,
+   "new shot",
+   "the picture board (blueprint) sunlight"
+  ],
+  [
+   51.52,
+   "action",
+   "sunbeams travel to the Moon"
+  ],
+  [
+   51.52,
+   "word",
+   "SUNLIGHT!"
+  ],
+  [
+   53.14,
+   "action",
+   "a part lights up"
+  ],
+  [
+   54.69,
+   "new place",
+   "the night hill moonlight"
+  ],
+  [
+   56.12,
+   "action",
+   "a part lights up"
+  ],
+  [
+   56.12,
+   "word",
+   "SUNLIGHT!"
+  ],
+  [
+   58.75,
+   "new place",
+   "Gizmo's lab arms wide"
+  ],
+  [
+   59.05,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   61.87,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   61.87,
+   "word",
+   "SHINE!"
+  ],
+  [
+   65.0,
+   "new place",
+   "the picture board (blueprint) one half"
+  ],
+  [
+   67.19,
+   "action",
+   "HALF marks the lit half"
+  ],
+  [
+   69.83,
+   "action",
+   "a part lights up"
+  ],
+  [
+   69.83,
+   "word",
+   "DARK!"
+  ],
+  [
+   70.62,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   73.7,
+   "sign",
+   "HALF"
+  ],
+  [
+   74.05,
+   "sign",
+   "ALL"
+  ],
+  [
+   75.56,
+   "thinking dot",
+   "1"
+  ],
+  [
+   76.24,
+   "thinking dot",
+   "2"
+  ],
+  [
+   76.91,
+   "thinking dot",
+   "3"
+  ],
+  [
+   77.4,
+   "answer",
+   "HALF"
+  ],
+  [
+   78.75,
+   "new shot",
+   "the picture board (blueprint) half answer"
+  ],
+  [
+   78.83,
+   "action",
+   "HALF marks the lit half"
+  ],
+  [
+   80.54,
+   "action",
+   "a part lights up"
+  ],
+  [
+   81.16,
+   "action",
+   "a part lights up"
+  ],
+  [
+   81.88,
+   "new place",
+   "the sunny lab window the window"
+  ],
+  [
+   85.59,
+   "word",
+   "THIN!"
+  ],
+  [
+   86.25,
+   "new place",
+   "the picture board (blueprint) secret"
+  ],
+  [
+   87.04,
+   "word",
+   "SECRET!"
+  ],
+  [
+   88.59,
+   "action",
+   "a part lights up"
+  ],
+  [
+   90.94,
+   "new shot",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   91.34,
+   "action",
+   "a part lights up"
+  ],
+  [
+   94.38,
+   "sign",
+   "YES"
+  ],
+  [
+   94.73,
+   "sign",
+   "NO"
+  ],
+  [
+   96.2,
+   "thinking dot",
+   "1"
+  ],
+  [
+   96.88,
+   "thinking dot",
+   "2"
+  ],
+  [
+   97.55,
+   "thinking dot",
+   "3"
+  ],
+  [
+   98.04,
+   "answer",
+   "YES"
+  ],
+  [
+   99.38,
+   "new shot",
+   "the picture board (blueprint) still there"
+  ],
+  [
+   100.12,
+   "action",
+   "a part lights up"
+  ],
+  [
+   100.12,
+   "word",
+   "ALL THERE!"
+  ],
+  [
+   102.97,
+   "action",
+   "a part lights up"
+  ],
+  [
+   104.69,
+   "new place",
+   "the night hill looks that way"
+  ],
+  [
+   107.99,
+   "action",
+   "a part lights up"
+  ],
+  [
+   107.99,
+   "word",
+   "IT LOOKS!"
+  ],
+  [
+   109.38,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   111.4,
+   "word",
+   "SUN!"
+  ],
+  [
+   112.42,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   113.44,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   113.74,
+   "action",
+   "sunbeams travel to the Moon"
+  ],
+  [
+   116.17,
+   "word",
+   "WHY?"
+  ],
+  [
+   119.38,
+   "new shot",
+   "the picture board (blueprint) the path"
+  ],
+  [
+   119.67,
+   "action",
+   "the ring goes around, Moon by Moon"
+  ],
+  [
+   120.51,
+   "word",
+   "AROUND!"
+  ],
+  [
+   123.75,
+   "new place",
+   "Gizmo's lab draw a circle"
+  ],
+  [
+   123.84,
+   "action",
+   "Gizmo draws a circle in the air"
+  ],
+  [
+   124.45,
+   "word",
+   "CIRCLE!"
+  ],
+  [
+   127.15,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   129.69,
+   "new place",
+   "the picture board (blueprint) different part"
+  ],
+  [
+   130.29,
+   "action",
+   "the ring goes around, Moon by Moon"
+  ],
+  [
+   131.89,
+   "word",
+   "EACH NIGHT!"
+  ],
+  [
+   134.69,
+   "new shot",
+   "the picture board (blueprint) no lit part"
+  ],
+  [
+   136.05,
+   "action",
+   "a part lights up"
+  ],
+  [
+   136.05,
+   "word",
+   "HIDDEN!"
+  ],
+  [
+   138.44,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   140.03,
+   "sign",
+   "NEW MOON"
+  ],
+  [
+   140.38,
+   "sign",
+   "FULL MOON"
+  ],
+  [
+   142.27,
+   "thinking dot",
+   "1"
+  ],
+  [
+   142.94,
+   "thinking dot",
+   "2"
+  ],
+  [
+   143.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   144.1,
+   "answer",
+   "NEW MOON"
+  ],
+  [
+   145.31,
+   "new shot",
+   "the picture board (blueprint) new moon"
+  ],
+  [
+   145.59,
+   "word",
+   "NEW MOON!"
+  ],
+  [
+   146.95,
+   "action",
+   "a part lights up"
+  ],
+  [
+   149.69,
+   "new shot",
+   "the picture board (blueprint) crescent"
+  ],
+  [
+   150.77,
+   "action",
+   "a thin crescent appears"
+  ],
+  [
+   153.36,
+   "word",
+   "CRESCENT!"
+  ],
+  [
+   154.38,
+   "new shot",
+   "the picture board (blueprint) half moon"
+  ],
+  [
+   155.35,
+   "action",
+   "the Moon is half lit"
+  ],
+  [
+   157.66,
+   "word",
+   "HALF MOON!"
+  ],
+  [
+   158.44,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   159.81,
+   "action",
+   "crescent, then half"
+  ],
+  [
+   161.97,
+   "sign",
+   "BIGGER"
+  ],
+  [
+   162.32,
+   "sign",
+   "SMALLER"
+  ],
+  [
+   163.87,
+   "thinking dot",
+   "1"
+  ],
+  [
+   164.54,
+   "thinking dot",
+   "2"
+  ],
+  [
+   165.21,
+   "thinking dot",
+   "3"
+  ],
+  [
+   165.7,
+   "answer",
+   "BIGGER"
+  ],
+  [
+   166.88,
+   "new shot",
+   "the picture board (blueprint) waxing"
+  ],
+  [
+   167.12,
+   "action",
+   "the lit part grows"
+  ],
+  [
+   170.16,
+   "word",
+   "WAXING!"
+  ],
+  [
+   171.25,
+   "new shot",
+   "the picture board (blueprint) gibbous"
+  ],
+  [
+   171.74,
+   "action",
+   "a part lights up"
+  ],
+  [
+   174.45,
+   "word",
+   "GIBBOUS!"
+  ],
+  [
+   175.31,
+   "new shot",
+   "the picture board (blueprint) full moon"
+  ],
+  [
+   176.66,
+   "action",
+   "the Moon is full"
+  ],
+  [
+   179.02,
+   "word",
+   "FULL MOON!"
+  ],
+  [
+   180.31,
+   "new place",
+   "the night hill full moon night"
+  ],
+  [
+   180.51,
+   "action",
+   "Gizmo points to the full Moon"
+  ],
+  [
+   182.64,
+   "word",
+   "SO BRIGHT!"
+  ],
+  [
+   183.57,
+   "action",
+   "a part lights up"
+  ],
+  [
+   183.57,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   184.38,
+   "new place",
+   "Gizmo's lab arms full moon"
+  ],
+  [
+   184.71,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   185.31,
+   "word",
+   "ROUND!"
+  ],
+  [
+   186.69,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   189.06,
+   "new place",
+   "the picture board (blueprint) far side"
+  ],
+  [
+   189.26,
+   "action",
+   "the ring goes from the new Moon to the far side"
+  ],
+  [
+   193.64,
+   "action",
+   "a part lights up"
+  ],
+  [
+   193.64,
+   "word",
+   "ALL LIT!"
+  ],
+  [
+   195.31,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   197.1,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   197.75,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   197.75,
+   "word",
+   "FULL!"
+  ],
+  [
+   199.06,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   199.36,
+   "action",
+   "the ring moves to the next Moon"
+  ],
+  [
+   203.27,
+   "word",
+   "THEN?"
+  ],
+  [
+   204.69,
+   "new shot",
+   "the picture board (blueprint) smaller"
+  ],
+  [
+   207.61,
+   "action",
+   "the ring moves to the next Moon"
+  ],
+  [
+   207.61,
+   "word",
+   "SMALLER!"
+  ],
+  [
+   210.0,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   210.4,
+   "action",
+   "the lit part shrinks"
+  ],
+  [
+   212.1,
+   "sign",
+   "WAXING"
+  ],
+  [
+   212.45,
+   "sign",
+   "WANING"
+  ],
+  [
+   214.16,
+   "thinking dot",
+   "1"
+  ],
+  [
+   214.84,
+   "thinking dot",
+   "2"
+  ],
+  [
+   215.51,
+   "thinking dot",
+   "3"
+  ],
+  [
+   216.0,
+   "answer",
+   "WANING"
+  ],
+  [
+   217.19,
+   "new shot",
+   "the picture board (blueprint) waning"
+  ],
+  [
+   217.42,
+   "word",
+   "WANING!"
+  ],
+  [
+   219.16,
+   "action",
+   "the lit part shrinks"
+  ],
+  [
+   220.62,
+   "new shot",
+   "the picture board (blueprint) less and less"
+  ],
+  [
+   221.49,
+   "action",
+   "the ring goes around, Moon by Moon"
+  ],
+  [
+   224.25,
+   "word",
+   "LESS!"
+  ],
+  [
+   225.94,
+   "new shot",
+   "the picture board (blueprint) back to new"
+  ],
+  [
+   227.68,
+   "action",
+   "a thin crescent"
+  ],
+  [
+   228.83,
+   "action",
+   "a new Moon"
+  ],
+  [
+   229.56,
+   "word",
+   "AGAIN!"
+  ],
+  [
+   230.62,
+   "new place",
+   "Gizmo's lab curl"
+  ],
+  [
+   230.86,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   231.33,
+   "word",
+   "SMALL!"
+  ],
+  [
+   235.62,
+   "new place",
+   "the picture board (blueprint) the days"
+  ],
+  [
+   235.93,
+   "action",
+   "the ring moves to the next Moon"
+  ],
+  [
+   239.57,
+   "action",
+   "a part lights up"
+  ],
+  [
+   239.87,
+   "word",
+   "29 AND A HALF!"
+  ],
+  [
+   240.94,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   241.66,
+   "sign",
+   "A MONTH"
+  ],
+  [
+   242.01,
+   "sign",
+   "A DAY"
+  ],
+  [
+   243.91,
+   "thinking dot",
+   "1"
+  ],
+  [
+   244.58,
+   "thinking dot",
+   "2"
+  ],
+  [
+   245.25,
+   "thinking dot",
+   "3"
+  ],
+  [
+   245.74,
+   "answer",
+   "A MONTH"
+  ],
+  [
+   246.88,
+   "new shot",
+   "the picture board (blueprint) a month"
+  ],
+  [
+   247.49,
+   "action",
+   "ABOUT A MONTH"
+  ],
+  [
+   250.44,
+   "action",
+   "a part lights up"
+  ],
+  [
+   251.25,
+   "new place",
+   "the sunny yard daytime moon"
+  ],
+  [
+   251.87,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   254.75,
+   "action",
+   "a part lights up"
+  ],
+  [
+   254.75,
+   "word",
+   "DAYTIME!"
+  ],
+  [
+   256.25,
+   "new shot",
+   "the sunny yard question 8"
+  ],
+  [
+   257.32,
+   "sign",
+   "BRIGHT"
+  ],
+  [
+   257.67,
+   "sign",
+   "PALE"
+  ],
+  [
+   260.94,
+   "thinking dot",
+   "1"
+  ],
+  [
+   261.61,
+   "thinking dot",
+   "2"
+  ],
+  [
+   262.28,
+   "thinking dot",
+   "3"
+  ],
+  [
+   262.77,
+   "answer",
+   "PALE"
+  ],
+  [
+   264.06,
+   "new shot",
+   "the sunny yard pale"
+  ],
+  [
+   264.72,
+   "action",
+   "a part lights up"
+  ],
+  [
+   264.72,
+   "word",
+   "PALE!"
+  ],
+  [
+   267.68,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   268.44,
+   "new shot",
+   "the sunny yard daytime half"
+  ],
+  [
+   270.74,
+   "action",
+   "a part lights up"
+  ],
+  [
+   270.74,
+   "word",
+   "HALF!"
+  ],
+  [
+   271.88,
+   "new place",
+   "the night hill watch the moon"
+  ],
+  [
+   273.88,
+   "action",
+   "the Moon's lit part changes night by night"
+  ],
+  [
+   275.93,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   275.93,
+   "word",
+   "CHANGE?"
+  ],
+  [
+   278.75,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   280.62,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   281.58,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   281.58,
+   "word",
+   "SHRINKS!"
+  ],
+  [
+   282.5,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   284.76,
+   "action",
+   "the ring goes around, Moon by Moon"
+  ],
+  [
+   287.65,
+   "word",
+   "THAT'S WHY!"
+  ],
+  [
+   288.44,
+   "new place",
+   "Gizmo's lab quiz time"
+  ],
+  [
+   288.74,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   288.74,
+   "word",
+   "QUIZ TIME!"
+  ],
+  [
+   291.56,
+   "new place",
+   "the picture board (blueprint) quiz 1"
+  ],
+  [
+   294.13,
+   "sign",
+   "THE SUN"
+  ],
+  [
+   294.48,
+   "sign",
+   "THE MOON"
+  ],
+  [
+   296.77,
+   "thinking dot",
+   "1"
+  ],
+  [
+   297.44,
+   "thinking dot",
+   "2"
+  ],
+  [
+   298.11,
+   "thinking dot",
+   "3"
+  ],
+  [
+   298.6,
+   "answer",
+   "THE SUN"
+  ],
+  [
+   299.69,
+   "new shot",
+   "the picture board (blueprint) quiz 1 answer"
+  ],
+  [
+   300.12,
+   "word",
+   "THE SUN!"
+  ],
+  [
+   301.01,
+   "action",
+   "sunbeams travel to the Moon"
+  ],
+  [
+   304.06,
+   "new shot",
+   "the picture board (blueprint) quiz 2"
+  ],
+  [
+   306.81,
+   "sign",
+   "YES"
+  ],
+  [
+   307.16,
+   "sign",
+   "NO"
+  ],
+  [
+   308.61,
+   "thinking dot",
+   "1"
+  ],
+  [
+   309.28,
+   "thinking dot",
+   "2"
+  ],
+  [
+   309.95,
+   "thinking dot",
+   "3"
+  ],
+  [
+   310.44,
+   "answer",
+   "NO"
+  ],
+  [
+   311.56,
+   "new shot",
+   "the picture board (blueprint) quiz 2 answer"
+  ],
+  [
+   311.86,
+   "word",
+   "NO!"
+  ],
+  [
+   313.27,
+   "action",
+   "a part lights up"
+  ],
+  [
+   315.0,
+   "new place",
+   "the night hill quiz 3"
+  ],
+  [
+   317.9,
+   "sign",
+   "YES"
+  ],
+  [
+   318.25,
+   "sign",
+   "NO"
+  ],
+  [
+   319.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   320.2,
+   "thinking dot",
+   "2"
+  ],
+  [
+   320.87,
+   "thinking dot",
+   "3"
+  ],
+  [
+   321.36,
+   "answer",
+   "NO"
+  ],
+  [
+   322.5,
+   "new shot",
+   "the night hill quiz 3 answer"
+  ],
+  [
+   322.79,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   322.79,
+   "word",
+   "NO!"
+  ],
+  [
+   324.04,
+   "action",
+   "the lit part grows"
+  ],
+  [
+   325.94,
+   "new place",
+   "the sunny park after the rain goodbye"
+  ],
+  [
+   328.22,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   328.22,
+   "word",
+   "BYE-BYE!"
+  ],
+  [
+   328.73,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   330.31,
+   "action",
+   "the gears turn"
+  ],
+  [
+   330.31,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   330.36,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   331.13,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   331.44,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   331.75,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   332.5,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   332.5,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   332.5,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   333.44,
+   "action",
+   "the gears turn"
+  ],
+  [
+   333.44,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   333.63,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   335.31,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   335.94,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   336.25,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   336.56,
+   "action",
+   "out of the flash"
+  ],
+  [
+   336.56,
+   "action",
+   "the rays turn"
+  ],
+  [
+   336.56,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   337.01,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   337.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   337.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   337.94,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   338.26,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   338.45,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   339.06,
+   "action",
+   "confetti"
+  ],
+  [
+   339.06,
+   "action",
+   "the line draws on"
+  ],
+  [
+   339.37,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   339.57,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   339.69,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   340.37,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   340.5,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   341.25,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   341.88,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   342.0,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   342.5,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   343.42,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   343.42,
+   "action",
+   "confetti"
+  ],
+  [
+   343.42,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   343.72,
+   "action",
+   "the letters do a wave"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "gnight",
+   "say": "Why does the Moon change shape? Tonight, it is thin, like a smile!",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.331416666666667,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.23
+    ],
+    [
+     "does",
+     0.23,
+     0.42
+    ],
+    [
+     "the",
+     0.42,
+     0.5
+    ],
+    [
+     "Moon",
+     0.5,
+     0.85
+    ],
+    [
+     "change",
+     0.85,
+     1.19
+    ],
+    [
+     "shape?",
+     1.19,
+     1.68
+    ],
+    [
+     "Tonight,",
+     2.09,
+     2.52
+    ],
+    [
+     "it",
+     2.52,
+     2.64
+    ],
+    [
+     "is",
+     2.64,
+     2.81
+    ],
+    [
+     "thin,",
+     2.81,
+     3.31
+    ],
+    [
+     "like",
+     3.31,
+     3.51
+    ],
+    [
+     "a",
+     3.51,
+     3.55
+    ],
+    [
+     "smile!",
+     3.55,
+     4.33
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: the thin Moon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "But on other nights, it is big and round!",
+   "t0": 5.0,
+   "t1": 8.125,
+   "v0": 5.291416666666667,
+   "dur": 2.5597083333333335,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.11
+    ],
+    [
+     "on",
+     0.11,
+     0.24
+    ],
+    [
+     "other",
+     0.24,
+     0.46
+    ],
+    [
+     "nights,",
+     0.46,
+     0.99
+    ],
+    [
+     "it",
+     1.12,
+     1.24
+    ],
+    [
+     "is",
+     1.24,
+     1.38
+    ],
+    [
+     "big",
+     1.38,
+     1.85
+    ],
+    [
+     "and",
+     1.85,
+     2.0
+    ],
+    [
+     "round!",
+     2.0,
+     2.56
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: the full Moon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Hi! I'm Gizmo. Let's find out why the Moon changes shape!",
+   "t0": 8.125,
+   "t1": 13.125,
+   "v0": 8.391124999999999,
+   "dur": 4.357083333333334,
+   "words": [
+    [
+     "Hi!",
+     0.01,
+     0.59
+    ],
+    [
+     "I'm",
+     0.59,
+     0.79
+    ],
+    [
+     "Gizmo.",
+     0.79,
+     1.46
+    ],
+    [
+     "Let's",
+     1.88,
+     2.12
+    ],
+    [
+     "find",
+     2.12,
+     2.42
+    ],
+    [
+     "out",
+     2.42,
+     2.57
+    ],
+    [
+     "why",
+     2.57,
+     2.82
+    ],
+    [
+     "the",
+     2.82,
+     2.93
+    ],
+    [
+     "Moon",
+     2.93,
+     3.28
+    ],
+    [
+     "changes",
+     3.28,
+     3.77
+    ],
+    [
+     "shape!",
+     3.77,
+     4.357
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: Gizmo",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 13.125,
+   "t1": 16.5625,
+   "v0": 13.75,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 16.5625,
+   "t1": 19.6875,
+   "v0": 16.875,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 19.6875,
+   "t1": 25.0,
+   "v0": 20.0,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 25.0,
+   "t1": 27.8125,
+   "v0": 25.12,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Welcome to my lab, Moon watchers!",
+   "t0": 27.8125,
+   "t1": 30.9375,
+   "v0": 28.08166666666667,
+   "dur": 2.3611666666666666,
+   "words": [
+    [
+     "Welcome",
+     0.0,
+     0.45
+    ],
+    [
+     "to",
+     0.45,
+     0.55
+    ],
+    [
+     "my",
+     0.55,
+     0.73
+    ],
+    [
+     "lab,",
+     0.73,
+     1.25
+    ],
+    [
+     "Moon",
+     1.25,
+     1.55
+    ],
+    [
+     "watchers!",
+     1.55,
+     2.36
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "lab wide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Today, we find out what the Moon is really doing, up in the sky!",
+   "t0": 30.9375,
+   "t1": 35.9375,
+   "v0": 30.98283333333334,
+   "dur": 4.672958333333334,
+   "words": [
+    [
+     "Today,",
+     0.0,
+     0.5
+    ],
+    [
+     "we",
+     0.68,
+     0.77
+    ],
+    [
+     "find",
+     0.77,
+     1.16
+    ],
+    [
+     "out",
+     1.16,
+     1.34
+    ],
+    [
+     "what",
+     1.34,
+     1.51
+    ],
+    [
+     "the",
+     1.51,
+     1.59
+    ],
+    [
+     "Moon",
+     1.59,
+     2.06
+    ],
+    [
+     "is",
+     2.06,
+     2.21
+    ],
+    [
+     "really",
+     2.21,
+     2.69
+    ],
+    [
+     "doing,",
+     2.69,
+     3.31
+    ],
+    [
+     "up",
+     3.69,
+     3.86
+    ],
+    [
+     "in",
+     3.86,
+     3.98
+    ],
+    [
+     "the",
+     3.98,
+     4.05
+    ],
+    [
+     "sky!",
+     4.05,
+     4.67
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "night wide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Look how the Moon glows at night. But does the Moon make its own light?",
+   "t0": 35.9375,
+   "t1": 41.25,
+   "v0": 36.19579166666667,
+   "dur": 4.632833333333333,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.21
+    ],
+    [
+     "how",
+     0.21,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.51
+    ],
+    [
+     "Moon",
+     0.51,
+     1.04
+    ],
+    [
+     "glows",
+     1.04,
+     1.52
+    ],
+    [
+     "at",
+     1.52,
+     1.61
+    ],
+    [
+     "night.",
+     1.61,
+     2.12
+    ],
+    [
+     "But",
+     2.56,
+     2.71
+    ],
+    [
+     "does",
+     2.71,
+     3.02
+    ],
+    [
+     "the",
+     3.02,
+     3.12
+    ],
+    [
+     "Moon",
+     3.12,
+     3.55
+    ],
+    [
+     "make",
+     3.55,
+     3.76
+    ],
+    [
+     "its",
+     3.76,
+     3.91
+    ],
+    [
+     "own",
+     3.91,
+     4.17
+    ],
+    [
+     "light?",
+     4.17,
+     4.63
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the glow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Does the Moon make its own light? Yes, or no?",
+   "t0": 41.25,
+   "t1": 48.125,
+   "v0": 41.368625,
+   "dur": 3.2710833333333333,
+   "words": [
+    [
+     "Does",
+     0.0,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.31
+    ],
+    [
+     "Moon",
+     0.31,
+     0.65
+    ],
+    [
+     "make",
+     0.65,
+     0.87
+    ],
+    [
+     "its",
+     0.87,
+     1.03
+    ],
+    [
+     "own",
+     1.03,
+     1.26
+    ],
+    [
+     "light?",
+     1.26,
+     1.68
+    ],
+    [
+     "Yes,",
+     2.03,
+     2.52
+    ],
+    [
+     "or",
+     2.52,
+     2.77
+    ],
+    [
+     "no?",
+     2.77,
+     3.27
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "No! The Moon does not make its own light. Sunlight shines on it, and bounces off.",
+   "t0": 48.125,
+   "t1": 54.6875,
+   "v0": 48.37970833333333,
+   "dur": 5.80875,
+   "words": [
+    [
+     "No!",
+     0.01,
+     0.62
+    ],
+    [
+     "The",
+     0.62,
+     0.71
+    ],
+    [
+     "Moon",
+     0.71,
+     1.12
+    ],
+    [
+     "does",
+     1.12,
+     1.32
+    ],
+    [
+     "not",
+     1.32,
+     1.59
+    ],
+    [
+     "make",
+     1.59,
+     1.82
+    ],
+    [
+     "its",
+     1.82,
+     1.97
+    ],
+    [
+     "own",
+     1.97,
+     2.2
+    ],
+    [
+     "light.",
+     2.2,
+     2.64
+    ],
+    [
+     "Sunlight",
+     3.14,
+     3.67
+    ],
+    [
+     "shines",
+     3.67,
+     4.24
+    ],
+    [
+     "on",
+     4.24,
+     4.47
+    ],
+    [
+     "it,",
+     4.47,
+     4.6
+    ],
+    [
+     "and",
+     4.6,
+     4.76
+    ],
+    [
+     "bounces",
+     4.76,
+     5.33
+    ],
+    [
+     "off.",
+     5.33,
+     5.809
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "sunlight",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "So moonlight is really sunlight, bouncing off the Moon!",
+   "t0": 54.6875,
+   "t1": 58.75,
+   "v0": 54.72845833333333,
+   "dur": 3.766625,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.23
+    ],
+    [
+     "moonlight",
+     0.23,
+     0.87
+    ],
+    [
+     "is",
+     0.87,
+     1.03
+    ],
+    [
+     "really",
+     1.03,
+     1.39
+    ],
+    [
+     "sunlight,",
+     1.39,
+     2.09
+    ],
+    [
+     "bouncing",
+     2.48,
+     2.95
+    ],
+    [
+     "off",
+     2.95,
+     3.18
+    ],
+    [
+     "the",
+     3.18,
+     3.28
+    ],
+    [
+     "Moon!",
+     3.28,
+     3.767
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "moonlight",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Hold your arms out wide, like the shining Sun!",
+   "t0": 58.75,
+   "t1": 65.0,
+   "v0": 59.035083333333326,
+   "dur": 3.3461666666666665,
+   "words": [
+    [
+     "Hold",
+     0.01,
+     0.31
+    ],
+    [
+     "your",
+     0.31,
+     0.47
+    ],
+    [
+     "arms",
+     0.47,
+     0.9
+    ],
+    [
+     "out",
+     0.9,
+     1.06
+    ],
+    [
+     "wide,",
+     1.06,
+     1.73
+    ],
+    [
+     "like",
+     2.01,
+     2.18
+    ],
+    [
+     "the",
+     2.18,
+     2.28
+    ],
+    [
+     "shining",
+     2.28,
+     2.83
+    ],
+    [
+     "Sun!",
+     2.83,
+     3.346
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "arms wide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The Sun always lights up one half of the Moon. The other half stays dark.",
+   "t0": 65.0,
+   "t1": 70.625,
+   "v0": 65.32125,
+   "dur": 5.082375,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "Sun",
+     0.1,
+     0.52
+    ],
+    [
+     "always",
+     0.52,
+     1.06
+    ],
+    [
+     "lights",
+     1.06,
+     1.42
+    ],
+    [
+     "up",
+     1.42,
+     1.61
+    ],
+    [
+     "one",
+     1.61,
+     1.87
+    ],
+    [
+     "half",
+     1.87,
+     2.2
+    ],
+    [
+     "of",
+     2.2,
+     2.31
+    ],
+    [
+     "the",
+     2.31,
+     2.37
+    ],
+    [
+     "Moon.",
+     2.37,
+     2.92
+    ],
+    [
+     "The",
+     3.38,
+     3.52
+    ],
+    [
+     "other",
+     3.52,
+     3.76
+    ],
+    [
+     "half",
+     3.76,
+     4.08
+    ],
+    [
+     "stays",
+     4.08,
+     4.51
+    ],
+    [
+     "dark.",
+     4.51,
+     5.08
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "one half",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How much of the Moon does the Sun light up? Half, or all of it?",
+   "t0": 70.625,
+   "t1": 78.75,
+   "v0": 70.94362500000001,
+   "dur": 4.134,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.16
+    ],
+    [
+     "much",
+     0.16,
+     0.46
+    ],
+    [
+     "of",
+     0.46,
+     0.56
+    ],
+    [
+     "the",
+     0.56,
+     0.63
+    ],
+    [
+     "Moon",
+     0.63,
+     1.12
+    ],
+    [
+     "does",
+     1.12,
+     1.33
+    ],
+    [
+     "the",
+     1.33,
+     1.41
+    ],
+    [
+     "Sun",
+     1.41,
+     1.76
+    ],
+    [
+     "light",
+     1.76,
+     2.06
+    ],
+    [
+     "up?",
+     2.06,
+     2.39
+    ],
+    [
+     "Half,",
+     2.76,
+     3.27
+    ],
+    [
+     "or",
+     3.27,
+     3.54
+    ],
+    [
+     "all",
+     3.54,
+     3.91
+    ],
+    [
+     "of",
+     3.91,
+     4.02
+    ],
+    [
+     "it?",
+     4.02,
+     4.11
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Half! Always the half that faces the Sun.",
+   "t0": 78.75,
+   "t1": 81.875,
+   "v0": 78.81762500000002,
+   "dur": 2.8531666666666666,
+   "words": [
+    [
+     "Half!",
+     0.01,
+     0.5
+    ],
+    [
+     "Always",
+     0.5,
+     1.05
+    ],
+    [
+     "the",
+     1.05,
+     1.13
+    ],
+    [
+     "half",
+     1.13,
+     1.53
+    ],
+    [
+     "that",
+     1.53,
+     1.72
+    ],
+    [
+     "faces",
+     1.72,
+     2.22
+    ],
+    [
+     "the",
+     2.22,
+     2.34
+    ],
+    [
+     "Sun.",
+     2.34,
+     2.85
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "half answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "From my window, I can see the Moon. Tonight, it looks thin.",
+   "t0": 81.875,
+   "t1": 86.25,
+   "v0": 82.2107916666667,
+   "dur": 3.8337916666666665,
+   "words": [
+    [
+     "From",
+     0.01,
+     0.19
+    ],
+    [
+     "my",
+     0.19,
+     0.39
+    ],
+    [
+     "window,",
+     0.39,
+     0.99
+    ],
+    [
+     "I",
+     0.99,
+     1.1
+    ],
+    [
+     "can",
+     1.1,
+     1.27
+    ],
+    [
+     "see",
+     1.27,
+     1.52
+    ],
+    [
+     "the",
+     1.52,
+     1.6
+    ],
+    [
+     "Moon.",
+     1.6,
+     2.15
+    ],
+    [
+     "Tonight,",
+     2.58,
+     2.98
+    ],
+    [
+     "it",
+     2.98,
+     3.09
+    ],
+    [
+     "looks",
+     3.09,
+     3.38
+    ],
+    [
+     "thin.",
+     3.38,
+     3.83
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the window",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here is a secret. The Moon's shape is not changing at all!",
+   "t0": 86.25,
+   "t1": 90.9375,
+   "v0": 86.58458333333337,
+   "dur": 4.044416666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.28
+    ],
+    [
+     "is",
+     0.28,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.46
+    ],
+    [
+     "secret.",
+     0.46,
+     1.12
+    ],
+    [
+     "The",
+     1.51,
+     1.62
+    ],
+    [
+     "Moon's",
+     1.62,
+     2.01
+    ],
+    [
+     "shape",
+     2.01,
+     2.42
+    ],
+    [
+     "is",
+     2.42,
+     2.57
+    ],
+    [
+     "not",
+     2.57,
+     2.86
+    ],
+    [
+     "changing",
+     2.86,
+     3.48
+    ],
+    [
+     "at",
+     3.48,
+     3.59
+    ],
+    [
+     "all!",
+     3.59,
+     4.04
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "secret",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When the Moon looks thin, is the whole Moon still there? Yes, or no?",
+   "t0": 90.9375,
+   "t1": 99.375,
+   "v0": 91.16900000000004,
+   "dur": 4.547541666666667,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.12
+    ],
+    [
+     "the",
+     0.12,
+     0.19
+    ],
+    [
+     "Moon",
+     0.19,
+     0.49
+    ],
+    [
+     "looks",
+     0.49,
+     0.77
+    ],
+    [
+     "thin,",
+     0.77,
+     1.15
+    ],
+    [
+     "is",
+     1.15,
+     1.33
+    ],
+    [
+     "the",
+     1.33,
+     1.42
+    ],
+    [
+     "whole",
+     1.42,
+     1.73
+    ],
+    [
+     "Moon",
+     1.73,
+     2.03
+    ],
+    [
+     "still",
+     2.03,
+     2.36
+    ],
+    [
+     "there?",
+     2.36,
+     2.75
+    ],
+    [
+     "Yes,",
+     3.21,
+     3.75
+    ],
+    [
+     "or",
+     3.75,
+     4.05
+    ],
+    [
+     "no?",
+     4.05,
+     4.548
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Yes! The whole Moon is still there. We only see a little of its lit half.",
+   "t0": 99.375,
+   "t1": 104.6875,
+   "v0": 99.45654166666671,
+   "dur": 4.833958333333333,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.53
+    ],
+    [
+     "The",
+     0.53,
+     0.66
+    ],
+    [
+     "whole",
+     0.66,
+     0.97
+    ],
+    [
+     "Moon",
+     0.97,
+     1.43
+    ],
+    [
+     "is",
+     1.43,
+     1.54
+    ],
+    [
+     "still",
+     1.54,
+     1.89
+    ],
+    [
+     "there.",
+     1.89,
+     2.31
+    ],
+    [
+     "We",
+     2.72,
+     2.85
+    ],
+    [
+     "only",
+     2.85,
+     3.17
+    ],
+    [
+     "see",
+     3.17,
+     3.47
+    ],
+    [
+     "a",
+     3.47,
+     3.51
+    ],
+    [
+     "little",
+     3.51,
+     3.81
+    ],
+    [
+     "of",
+     3.81,
+     3.89
+    ],
+    [
+     "its",
+     3.89,
+     4.06
+    ],
+    [
+     "lit",
+     4.06,
+     4.27
+    ],
+    [
+     "half.",
+     4.27,
+     4.83
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "still there",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "So the Moon is not really getting thin. It only looks that way!",
+   "t0": 104.6875,
+   "t1": 109.375,
+   "v0": 104.83050000000004,
+   "dur": 4.120375,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.21
+    ],
+    [
+     "the",
+     0.21,
+     0.29
+    ],
+    [
+     "Moon",
+     0.29,
+     0.78
+    ],
+    [
+     "is",
+     0.78,
+     0.93
+    ],
+    [
+     "not",
+     0.93,
+     1.17
+    ],
+    [
+     "really",
+     1.17,
+     1.48
+    ],
+    [
+     "getting",
+     1.48,
+     1.78
+    ],
+    [
+     "thin.",
+     1.78,
+     2.31
+    ],
+    [
+     "It",
+     2.72,
+     2.81
+    ],
+    [
+     "only",
+     2.81,
+     3.16
+    ],
+    [
+     "looks",
+     3.16,
+     3.43
+    ],
+    [
+     "that",
+     3.43,
+     3.64
+    ],
+    [
+     "way!",
+     3.64,
+     4.12
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "looks that way",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. The Sun lights up the Moon!",
+   "t0": 109.375,
+   "t1": 113.4375,
+   "v0": 109.49087500000005,
+   "dur": 3.5389583333333334,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.54
+    ],
+    [
+     "me,",
+     0.54,
+     0.75
+    ],
+    [
+     "friends.",
+     0.75,
+     1.42
+    ],
+    [
+     "The",
+     1.8,
+     1.91
+    ],
+    [
+     "Sun",
+     1.91,
+     2.33
+    ],
+    [
+     "lights",
+     2.33,
+     2.69
+    ],
+    [
+     "up",
+     2.69,
+     2.84
+    ],
+    [
+     "the",
+     2.84,
+     2.93
+    ],
+    [
+     "Moon!",
+     2.93,
+     3.539
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Half of the Moon is always lit. So why do we see different shapes? Let's see!",
+   "t0": 113.4375,
+   "t1": 119.375,
+   "v0": 113.56983333333339,
+   "dur": 5.380125,
+   "words": [
+    [
+     "Half",
+     0.0,
+     0.34
+    ],
+    [
+     "of",
+     0.34,
+     0.43
+    ],
+    [
+     "the",
+     0.43,
+     0.51
+    ],
+    [
+     "Moon",
+     0.51,
+     0.94
+    ],
+    [
+     "is",
+     0.94,
+     1.08
+    ],
+    [
+     "always",
+     1.08,
+     1.57
+    ],
+    [
+     "lit.",
+     1.57,
+     2.0
+    ],
+    [
+     "So",
+     2.44,
+     2.6
+    ],
+    [
+     "why",
+     2.6,
+     2.89
+    ],
+    [
+     "do",
+     2.89,
+     2.98
+    ],
+    [
+     "we",
+     2.98,
+     3.11
+    ],
+    [
+     "see",
+     3.11,
+     3.34
+    ],
+    [
+     "different",
+     3.34,
+     3.68
+    ],
+    [
+     "shapes?",
+     3.68,
+     4.33
+    ],
+    [
+     "Let's",
+     4.62,
+     4.94
+    ],
+    [
+     "see!",
+     4.94,
+     5.38
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The Moon travels around the Earth, around and around.",
+   "t0": 119.375,
+   "t1": 123.75,
+   "v0": 119.4899583333334,
+   "dur": 3.81375,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "Moon",
+     0.08,
+     0.47
+    ],
+    [
+     "travels",
+     0.47,
+     1.02
+    ],
+    [
+     "around",
+     1.02,
+     1.31
+    ],
+    [
+     "the",
+     1.31,
+     1.49
+    ],
+    [
+     "Earth,",
+     1.49,
+     1.96
+    ],
+    [
+     "around",
+     2.36,
+     3.0
+    ],
+    [
+     "and",
+     3.0,
+     3.12
+    ],
+    [
+     "around.",
+     3.12,
+     3.81
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the path",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Draw a big circle in the air, like the Moon going around!",
+   "t0": 123.75,
+   "t1": 129.6875,
+   "v0": 123.84370833333341,
+   "dur": 3.98025,
+   "words": [
+    [
+     "Draw",
+     0.0,
+     0.28
+    ],
+    [
+     "a",
+     0.28,
+     0.32
+    ],
+    [
+     "big",
+     0.32,
+     0.61
+    ],
+    [
+     "circle",
+     0.61,
+     1.09
+    ],
+    [
+     "in",
+     1.09,
+     1.2
+    ],
+    [
+     "the",
+     1.2,
+     1.35
+    ],
+    [
+     "air,",
+     1.35,
+     1.8
+    ],
+    [
+     "like",
+     2.15,
+     2.38
+    ],
+    [
+     "the",
+     2.38,
+     2.47
+    ],
+    [
+     "Moon",
+     2.47,
+     2.93
+    ],
+    [
+     "going",
+     2.93,
+     3.31
+    ],
+    [
+     "around!",
+     3.31,
+     3.98
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "draw a circle",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "As it travels, we see a different part of its lit half, every night.",
+   "t0": 129.6875,
+   "t1": 134.6875,
+   "v0": 129.9639583333334,
+   "dur": 4.515666666666666,
+   "words": [
+    [
+     "As",
+     0.0,
+     0.23
+    ],
+    [
+     "it",
+     0.23,
+     0.33
+    ],
+    [
+     "travels,",
+     0.33,
+     1.11
+    ],
+    [
+     "we",
+     1.38,
+     1.61
+    ],
+    [
+     "see",
+     1.61,
+     1.88
+    ],
+    [
+     "a",
+     1.88,
+     1.93
+    ],
+    [
+     "different",
+     1.93,
+     2.39
+    ],
+    [
+     "part",
+     2.39,
+     2.66
+    ],
+    [
+     "of",
+     2.66,
+     2.74
+    ],
+    [
+     "its",
+     2.74,
+     2.91
+    ],
+    [
+     "lit",
+     2.91,
+     3.12
+    ],
+    [
+     "half,",
+     3.12,
+     3.75
+    ],
+    [
+     "every",
+     3.75,
+     4.03
+    ],
+    [
+     "night.",
+     4.03,
+     4.516
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "different part",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Sometimes, we cannot see the lit half at all.",
+   "t0": 134.6875,
+   "t1": 138.4375,
+   "v0": 135.01962500000008,
+   "dur": 2.9558333333333335,
+   "words": [
+    [
+     "Sometimes,",
+     0.01,
+     0.84
+    ],
+    [
+     "we",
+     0.84,
+     1.03
+    ],
+    [
+     "cannot",
+     1.03,
+     1.45
+    ],
+    [
+     "see",
+     1.45,
+     1.68
+    ],
+    [
+     "the",
+     1.68,
+     1.76
+    ],
+    [
+     "lit",
+     1.76,
+     2.02
+    ],
+    [
+     "half",
+     2.02,
+     2.43
+    ],
+    [
+     "at",
+     2.43,
+     2.53
+    ],
+    [
+     "all.",
+     2.53,
+     2.956
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "no lit part",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is it called? A new Moon, or a full Moon?",
+   "t0": 138.4375,
+   "t1": 145.3125,
+   "v0": 138.5154583333334,
+   "dur": 3.2640833333333332,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.37
+    ],
+    [
+     "it",
+     0.37,
+     0.47
+    ],
+    [
+     "called?",
+     0.47,
+     1.06
+    ],
+    [
+     "A",
+     1.45,
+     1.51
+    ],
+    [
+     "new",
+     1.51,
+     1.73
+    ],
+    [
+     "Moon,",
+     1.73,
+     2.21
+    ],
+    [
+     "or",
+     2.21,
+     2.38
+    ],
+    [
+     "a",
+     2.38,
+     2.41
+    ],
+    [
+     "full",
+     2.41,
+     2.74
+    ],
+    [
+     "Moon?",
+     2.74,
+     3.26
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A new Moon! We cannot see the Moon when it is a new Moon.",
+   "t0": 145.3125,
+   "t1": 149.6875,
+   "v0": 145.51954166666673,
+   "dur": 3.8475,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "new",
+     0.07,
+     0.34
+    ],
+    [
+     "Moon!",
+     0.34,
+     0.93
+    ],
+    [
+     "We",
+     1.34,
+     1.43
+    ],
+    [
+     "cannot",
+     1.43,
+     1.83
+    ],
+    [
+     "see",
+     1.83,
+     2.08
+    ],
+    [
+     "the",
+     2.08,
+     2.16
+    ],
+    [
+     "Moon",
+     2.16,
+     2.63
+    ],
+    [
+     "when",
+     2.63,
+     2.81
+    ],
+    [
+     "it",
+     2.81,
+     2.89
+    ],
+    [
+     "is",
+     2.89,
+     3.03
+    ],
+    [
+     "a",
+     3.03,
+     3.12
+    ],
+    [
+     "new",
+     3.12,
+     3.39
+    ],
+    [
+     "Moon.",
+     3.39,
+     3.78
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "new moon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Then, a thin sliver of light shows. It is called a crescent!",
+   "t0": 149.6875,
+   "t1": 154.375,
+   "v0": 149.90704166666671,
+   "dur": 4.166541666666666,
+   "words": [
+    [
+     "Then,",
+     0.0,
+     0.37
+    ],
+    [
+     "a",
+     0.37,
+     0.45
+    ],
+    [
+     "thin",
+     0.45,
+     0.86
+    ],
+    [
+     "sliver",
+     0.86,
+     1.41
+    ],
+    [
+     "of",
+     1.41,
+     1.52
+    ],
+    [
+     "light",
+     1.52,
+     1.83
+    ],
+    [
+     "shows.",
+     1.83,
+     2.39
+    ],
+    [
+     "It",
+     2.79,
+     2.92
+    ],
+    [
+     "is",
+     2.92,
+     3.06
+    ],
+    [
+     "called",
+     3.06,
+     3.39
+    ],
+    [
+     "a",
+     3.39,
+     3.45
+    ],
+    [
+     "crescent!",
+     3.45,
+     4.167
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "crescent",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Next, we see half of its face lit up. A half Moon!",
+   "t0": 154.375,
+   "t1": 158.4375,
+   "v0": 154.61358333333337,
+   "dur": 3.60525,
+   "words": [
+    [
+     "Next,",
+     0.0,
+     0.4
+    ],
+    [
+     "we",
+     0.4,
+     0.52
+    ],
+    [
+     "see",
+     0.52,
+     0.74
+    ],
+    [
+     "half",
+     0.74,
+     1.07
+    ],
+    [
+     "of",
+     1.07,
+     1.16
+    ],
+    [
+     "its",
+     1.16,
+     1.32
+    ],
+    [
+     "face",
+     1.32,
+     1.67
+    ],
+    [
+     "lit",
+     1.67,
+     1.86
+    ],
+    [
+     "up.",
+     1.86,
+     2.25
+    ],
+    [
+     "A",
+     2.62,
+     2.69
+    ],
+    [
+     "half",
+     2.69,
+     3.05
+    ],
+    [
+     "Moon!",
+     3.05,
+     3.6
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "half moon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Look, crescent, then half. Is the lit part getting bigger, or smaller?",
+   "t0": 158.4375,
+   "t1": 166.875,
+   "v0": 158.75883333333337,
+   "dur": 4.622208333333333,
+   "words": [
+    [
+     "Look,",
+     0.01,
+     0.32
+    ],
+    [
+     "crescent,",
+     0.32,
+     0.86
+    ],
+    [
+     "then",
+     0.86,
+     1.05
+    ],
+    [
+     "half.",
+     1.05,
+     1.64
+    ],
+    [
+     "Is",
+     2.09,
+     2.24
+    ],
+    [
+     "the",
+     2.24,
+     2.32
+    ],
+    [
+     "lit",
+     2.32,
+     2.57
+    ],
+    [
+     "part",
+     2.57,
+     2.88
+    ],
+    [
+     "getting",
+     2.88,
+     3.21
+    ],
+    [
+     "bigger,",
+     3.21,
+     3.72
+    ],
+    [
+     "or",
+     3.72,
+     3.87
+    ],
+    [
+     "smaller?",
+     3.87,
+     4.62
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Bigger! When it gets bigger, we say the Moon is waxing.",
+   "t0": 166.875,
+   "t1": 171.25,
+   "v0": 167.12104166666668,
+   "dur": 3.742875,
+   "words": [
+    [
+     "Bigger!",
+     0.0,
+     0.57
+    ],
+    [
+     "When",
+     0.57,
+     0.79
+    ],
+    [
+     "it",
+     0.79,
+     0.86
+    ],
+    [
+     "gets",
+     0.86,
+     1.15
+    ],
+    [
+     "bigger,",
+     1.15,
+     1.63
+    ],
+    [
+     "we",
+     2.0,
+     2.12
+    ],
+    [
+     "say",
+     2.12,
+     2.41
+    ],
+    [
+     "the",
+     2.41,
+     2.51
+    ],
+    [
+     "Moon",
+     2.51,
+     2.9
+    ],
+    [
+     "is",
+     2.9,
+     3.04
+    ],
+    [
+     "waxing.",
+     3.04,
+     3.74
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "waxing",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Now, more than half is lit. This shape is called gibbous!",
+   "t0": 171.25,
+   "t1": 175.3125,
+   "v0": 171.40391666666667,
+   "dur": 3.7160416666666665,
+   "words": [
+    [
+     "Now,",
+     0.01,
+     0.34
+    ],
+    [
+     "more",
+     0.34,
+     0.57
+    ],
+    [
+     "than",
+     0.57,
+     0.71
+    ],
+    [
+     "half",
+     0.71,
+     1.07
+    ],
+    [
+     "is",
+     1.07,
+     1.22
+    ],
+    [
+     "lit.",
+     1.22,
+     1.62
+    ],
+    [
+     "This",
+     2.0,
+     2.17
+    ],
+    [
+     "shape",
+     2.17,
+     2.59
+    ],
+    [
+     "is",
+     2.59,
+     2.72
+    ],
+    [
+     "called",
+     2.72,
+     3.05
+    ],
+    [
+     "gibbous!",
+     3.05,
+     3.716
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "gibbous",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "It keeps growing, until we see the whole lit side. A full Moon!",
+   "t0": 175.3125,
+   "t1": 180.3125,
+   "v0": 175.65995833333332,
+   "dur": 4.297541666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.12
+    ],
+    [
+     "keeps",
+     0.12,
+     0.43
+    ],
+    [
+     "growing,",
+     0.43,
+     1.0
+    ],
+    [
+     "until",
+     1.0,
+     1.22
+    ],
+    [
+     "we",
+     1.22,
+     1.33
+    ],
+    [
+     "see",
+     1.33,
+     1.53
+    ],
+    [
+     "the",
+     1.53,
+     1.62
+    ],
+    [
+     "whole",
+     1.62,
+     1.99
+    ],
+    [
+     "lit",
+     1.99,
+     2.2
+    ],
+    [
+     "side.",
+     2.2,
+     2.84
+    ],
+    [
+     "A",
+     3.3,
+     3.36
+    ],
+    [
+     "full",
+     3.36,
+     3.7
+    ],
+    [
+     "Moon!",
+     3.7,
+     4.298
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "full moon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Look at the full Moon tonight. So round, and so bright!",
+   "t0": 180.3125,
+   "t1": 184.375,
+   "v0": 180.49749999999997,
+   "dur": 3.667625,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.19
+    ],
+    [
+     "at",
+     0.19,
+     0.28
+    ],
+    [
+     "the",
+     0.28,
+     0.35
+    ],
+    [
+     "full",
+     0.35,
+     0.7
+    ],
+    [
+     "Moon",
+     0.7,
+     1.03
+    ],
+    [
+     "tonight.",
+     1.03,
+     1.53
+    ],
+    [
+     "So",
+     1.87,
+     2.14
+    ],
+    [
+     "round,",
+     2.14,
+     2.7
+    ],
+    [
+     "and",
+     2.7,
+     2.82
+    ],
+    [
+     "so",
+     2.82,
+     3.07
+    ],
+    [
+     "bright!",
+     3.07,
+     3.668
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "full moon night",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Make a big round full Moon with your arms!",
+   "t0": 184.375,
+   "t1": 189.0625,
+   "v0": 184.70512499999995,
+   "dur": 2.6935416666666665,
+   "words": [
+    [
+     "Make",
+     0.0,
+     0.18
+    ],
+    [
+     "a",
+     0.18,
+     0.23
+    ],
+    [
+     "big",
+     0.23,
+     0.6
+    ],
+    [
+     "round",
+     0.6,
+     0.89
+    ],
+    [
+     "full",
+     0.89,
+     1.2
+    ],
+    [
+     "Moon",
+     1.2,
+     1.64
+    ],
+    [
+     "with",
+     1.64,
+     1.8
+    ],
+    [
+     "your",
+     1.8,
+     1.98
+    ],
+    [
+     "arms!",
+     1.98,
+     2.69
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "arms full moon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When the Moon is on the far side of the Earth from the Sun, we see its whole lit half.",
+   "t0": 189.0625,
+   "t1": 195.3125,
+   "v0": 189.33866666666663,
+   "dur": 5.483333333333333,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.21
+    ],
+    [
+     "Moon",
+     0.21,
+     0.74
+    ],
+    [
+     "is",
+     0.74,
+     0.95
+    ],
+    [
+     "on",
+     0.95,
+     1.09
+    ],
+    [
+     "the",
+     1.09,
+     1.15
+    ],
+    [
+     "far",
+     1.15,
+     1.59
+    ],
+    [
+     "side",
+     1.59,
+     1.96
+    ],
+    [
+     "of",
+     1.96,
+     2.04
+    ],
+    [
+     "the",
+     2.04,
+     2.22
+    ],
+    [
+     "Earth",
+     2.22,
+     2.48
+    ],
+    [
+     "from",
+     2.48,
+     2.67
+    ],
+    [
+     "the",
+     2.67,
+     2.74
+    ],
+    [
+     "Sun,",
+     2.74,
+     3.3
+    ],
+    [
+     "we",
+     3.72,
+     3.84
+    ],
+    [
+     "see",
+     3.84,
+     4.15
+    ],
+    [
+     "its",
+     4.15,
+     4.3
+    ],
+    [
+     "whole",
+     4.3,
+     4.73
+    ],
+    [
+     "lit",
+     4.73,
+     4.92
+    ],
+    [
+     "half.",
+     4.92,
+     5.48
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "far side",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. New Moon, full Moon!",
+   "t0": 195.3125,
+   "t1": 199.0625,
+   "v0": 195.36199999999994,
+   "dur": 3.2057083333333334,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.35
+    ],
+    [
+     "with",
+     0.35,
+     0.52
+    ],
+    [
+     "me,",
+     0.52,
+     0.71
+    ],
+    [
+     "friends.",
+     0.71,
+     1.37
+    ],
+    [
+     "New",
+     1.74,
+     1.97
+    ],
+    [
+     "Moon,",
+     1.97,
+     2.39
+    ],
+    [
+     "full",
+     2.39,
+     2.69
+    ],
+    [
+     "Moon!",
+     2.69,
+     3.206
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "From new Moon to full Moon, the lit part we see grows. And then what happens?",
+   "t0": 199.0625,
+   "t1": 204.6875,
+   "v0": 199.10770833333325,
+   "dur": 5.2508333333333335,
+   "words": [
+    [
+     "From",
+     0.01,
+     0.2
+    ],
+    [
+     "new",
+     0.2,
+     0.37
+    ],
+    [
+     "Moon",
+     0.37,
+     0.71
+    ],
+    [
+     "to",
+     0.71,
+     0.81
+    ],
+    [
+     "full",
+     0.81,
+     1.16
+    ],
+    [
+     "Moon,",
+     1.16,
+     1.71
+    ],
+    [
+     "the",
+     1.71,
+     1.81
+    ],
+    [
+     "lit",
+     1.81,
+     2.08
+    ],
+    [
+     "part",
+     2.08,
+     2.39
+    ],
+    [
+     "we",
+     2.39,
+     2.54
+    ],
+    [
+     "see",
+     2.54,
+     2.81
+    ],
+    [
+     "grows.",
+     2.81,
+     3.57
+    ],
+    [
+     "And",
+     4.02,
+     4.16
+    ],
+    [
+     "then",
+     4.16,
+     4.32
+    ],
+    [
+     "what",
+     4.32,
+     4.51
+    ],
+    [
+     "happens?",
+     4.51,
+     5.25
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "After the full Moon, the lit part we see gets smaller, night after night.",
+   "t0": 204.6875,
+   "t1": 210.0,
+   "v0": 204.89854166666657,
+   "dur": 4.742458333333333,
+   "words": [
+    [
+     "After",
+     0.01,
+     0.3
+    ],
+    [
+     "the",
+     0.3,
+     0.4
+    ],
+    [
+     "full",
+     0.4,
+     0.75
+    ],
+    [
+     "Moon,",
+     0.75,
+     1.31
+    ],
+    [
+     "the",
+     1.31,
+     1.4
+    ],
+    [
+     "lit",
+     1.4,
+     1.65
+    ],
+    [
+     "part",
+     1.65,
+     1.96
+    ],
+    [
+     "we",
+     1.96,
+     2.12
+    ],
+    [
+     "see",
+     2.12,
+     2.42
+    ],
+    [
+     "gets",
+     2.42,
+     2.71
+    ],
+    [
+     "smaller,",
+     2.71,
+     3.38
+    ],
+    [
+     "night",
+     3.75,
+     4.04
+    ],
+    [
+     "after",
+     4.04,
+     4.32
+    ],
+    [
+     "night.",
+     4.32,
+     4.74
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "smaller",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When the Moon gets smaller, is it waxing, or waning?",
+   "t0": 210.0,
+   "t1": 217.1875,
+   "v0": 210.1809999999999,
+   "dur": 3.4965,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.12
+    ],
+    [
+     "the",
+     0.12,
+     0.19
+    ],
+    [
+     "Moon",
+     0.19,
+     0.49
+    ],
+    [
+     "gets",
+     0.49,
+     0.77
+    ],
+    [
+     "smaller,",
+     0.77,
+     1.39
+    ],
+    [
+     "is",
+     1.71,
+     1.85
+    ],
+    [
+     "it",
+     1.85,
+     1.92
+    ],
+    [
+     "waxing,",
+     1.92,
+     2.64
+    ],
+    [
+     "or",
+     2.64,
+     2.9
+    ],
+    [
+     "waning?",
+     2.9,
+     3.497
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Waning! Waning means it is getting smaller.",
+   "t0": 217.1875,
+   "t1": 220.625,
+   "v0": 217.41749999999988,
+   "dur": 2.758375,
+   "words": [
+    [
+     "Waning!",
+     0.0,
+     0.63
+    ],
+    [
+     "Waning",
+     0.8,
+     1.19
+    ],
+    [
+     "means",
+     1.19,
+     1.54
+    ],
+    [
+     "it",
+     1.54,
+     1.61
+    ],
+    [
+     "is",
+     1.61,
+     1.74
+    ],
+    [
+     "getting",
+     1.74,
+     2.05
+    ],
+    [
+     "smaller.",
+     2.05,
+     2.758
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "waning",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The Moon keeps going around, so we see less and less of its lit half.",
+   "t0": 220.625,
+   "t1": 225.9375,
+   "v0": 220.71587499999987,
+   "dur": 4.917833333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "Moon",
+     0.08,
+     0.47
+    ],
+    [
+     "keeps",
+     0.47,
+     0.77
+    ],
+    [
+     "going",
+     0.77,
+     1.13
+    ],
+    [
+     "around,",
+     1.13,
+     1.74
+    ],
+    [
+     "so",
+     2.07,
+     2.26
+    ],
+    [
+     "we",
+     2.26,
+     2.65
+    ],
+    [
+     "see",
+     2.65,
+     2.95
+    ],
+    [
+     "less",
+     2.95,
+     3.39
+    ],
+    [
+     "and",
+     3.39,
+     3.53
+    ],
+    [
+     "less",
+     3.53,
+     3.87
+    ],
+    [
+     "of",
+     3.87,
+     3.96
+    ],
+    [
+     "its",
+     3.96,
+     4.14
+    ],
+    [
+     "lit",
+     4.14,
+     4.35
+    ],
+    [
+     "half.",
+     4.35,
+     4.918
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "less and less",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Half again, then a thin crescent, then a new Moon, once more.",
+   "t0": 225.9375,
+   "t1": 230.625,
+   "v0": 226.1737083333332,
+   "dur": 4.149625,
+   "words": [
+    [
+     "Half",
+     0.0,
+     0.36
+    ],
+    [
+     "again,",
+     0.36,
+     0.82
+    ],
+    [
+     "then",
+     0.82,
+     0.97
+    ],
+    [
+     "a",
+     0.97,
+     1.02
+    ],
+    [
+     "thin",
+     1.02,
+     1.51
+    ],
+    [
+     "crescent,",
+     1.51,
+     2.12
+    ],
+    [
+     "then",
+     2.47,
+     2.62
+    ],
+    [
+     "a",
+     2.62,
+     2.66
+    ],
+    [
+     "new",
+     2.66,
+     2.93
+    ],
+    [
+     "Moon,",
+     2.93,
+     3.39
+    ],
+    [
+     "once",
+     3.39,
+     3.75
+    ],
+    [
+     "more.",
+     3.75,
+     4.15
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "back to new",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Curl up small, like a thin crescent Moon!",
+   "t0": 230.625,
+   "t1": 235.625,
+   "v0": 230.8633333333332,
+   "dur": 2.920375,
+   "words": [
+    [
+     "Curl",
+     0.0,
+     0.35
+    ],
+    [
+     "up",
+     0.35,
+     0.47
+    ],
+    [
+     "small,",
+     0.47,
+     1.28
+    ],
+    [
+     "like",
+     1.28,
+     1.45
+    ],
+    [
+     "a",
+     1.45,
+     1.5
+    ],
+    [
+     "thin",
+     1.5,
+     1.96
+    ],
+    [
+     "crescent",
+     1.96,
+     2.41
+    ],
+    [
+     "Moon!",
+     2.41,
+     2.92
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "curl",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "From one new Moon to the next takes about twenty nine and a half days.",
+   "t0": 235.625,
+   "t1": 240.9375,
+   "v0": 235.7237083333332,
+   "dur": 4.74575,
+   "words": [
+    [
+     "From",
+     0.01,
+     0.29
+    ],
+    [
+     "one",
+     0.29,
+     0.48
+    ],
+    [
+     "new",
+     0.48,
+     0.69
+    ],
+    [
+     "Moon",
+     0.69,
+     1.16
+    ],
+    [
+     "to",
+     1.16,
+     1.28
+    ],
+    [
+     "the",
+     1.28,
+     1.39
+    ],
+    [
+     "next",
+     1.39,
+     1.96
+    ],
+    [
+     "takes",
+     1.96,
+     2.42
+    ],
+    [
+     "about",
+     2.74,
+     3.04
+    ],
+    [
+     "twenty",
+     3.04,
+     3.37
+    ],
+    [
+     "nine",
+     3.37,
+     3.72
+    ],
+    [
+     "and",
+     3.72,
+     3.82
+    ],
+    [
+     "a",
+     3.82,
+     3.85
+    ],
+    [
+     "half",
+     3.85,
+     4.15
+    ],
+    [
+     "days.",
+     4.15,
+     4.746
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the days",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Is that about a month, or about a day?",
+   "t0": 240.9375,
+   "t1": 246.875,
+   "v0": 241.00945833333319,
+   "dur": 2.410041666666667,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.17
+    ],
+    [
+     "that",
+     0.17,
+     0.36
+    ],
+    [
+     "about",
+     0.36,
+     0.61
+    ],
+    [
+     "a",
+     0.61,
+     0.65
+    ],
+    [
+     "month,",
+     0.65,
+     1.37
+    ],
+    [
+     "or",
+     1.37,
+     1.6
+    ],
+    [
+     "about",
+     1.6,
+     1.88
+    ],
+    [
+     "a",
+     1.88,
+     1.93
+    ],
+    [
+     "day?",
+     1.93,
+     2.41
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "About a month! Then the Moon starts it all over again.",
+   "t0": 246.875,
+   "t1": 251.25,
+   "v0": 247.15949999999984,
+   "dur": 3.772875,
+   "words": [
+    [
+     "About",
+     0.01,
+     0.29
+    ],
+    [
+     "a",
+     0.29,
+     0.33
+    ],
+    [
+     "month!",
+     0.33,
+     0.92
+    ],
+    [
+     "Then",
+     1.3,
+     1.6
+    ],
+    [
+     "the",
+     1.6,
+     1.68
+    ],
+    [
+     "Moon",
+     1.68,
+     2.09
+    ],
+    [
+     "starts",
+     2.09,
+     2.5
+    ],
+    [
+     "it",
+     2.5,
+     2.59
+    ],
+    [
+     "all",
+     2.59,
+     2.96
+    ],
+    [
+     "over",
+     2.96,
+     3.28
+    ],
+    [
+     "again.",
+     3.28,
+     3.77
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a month",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Here is a surprise. You can often see the Moon in the daytime, too!",
+   "t0": 251.25,
+   "t1": 256.25,
+   "v0": 251.47237499999983,
+   "dur": 4.475333333333333,
+   "words": [
+    [
+     "Here",
+     0.0,
+     0.26
+    ],
+    [
+     "is",
+     0.26,
+     0.37
+    ],
+    [
+     "a",
+     0.37,
+     0.4
+    ],
+    [
+     "surprise.",
+     0.4,
+     1.31
+    ],
+    [
+     "You",
+     1.67,
+     1.81
+    ],
+    [
+     "can",
+     1.81,
+     1.94
+    ],
+    [
+     "often",
+     1.94,
+     2.39
+    ],
+    [
+     "see",
+     2.39,
+     2.62
+    ],
+    [
+     "the",
+     2.62,
+     2.7
+    ],
+    [
+     "Moon",
+     2.7,
+     3.1
+    ],
+    [
+     "in",
+     3.1,
+     3.21
+    ],
+    [
+     "the",
+     3.21,
+     3.28
+    ],
+    [
+     "daytime,",
+     3.28,
+     3.94
+    ],
+    [
+     "too!",
+     3.94,
+     4.47
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "daytime moon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Does the Moon look bright, or faint and pale, in the blue sky?",
+   "t0": 256.25,
+   "t1": 264.0625,
+   "v0": 256.48770833333316,
+   "dur": 3.961291666666667,
+   "words": [
+    [
+     "Does",
+     0.0,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.31
+    ],
+    [
+     "Moon",
+     0.31,
+     0.65
+    ],
+    [
+     "look",
+     0.65,
+     0.83
+    ],
+    [
+     "bright,",
+     0.83,
+     1.33
+    ],
+    [
+     "or",
+     1.66,
+     1.83
+    ],
+    [
+     "faint",
+     1.83,
+     2.3
+    ],
+    [
+     "and",
+     2.3,
+     2.44
+    ],
+    [
+     "pale,",
+     2.44,
+     2.9
+    ],
+    [
+     "in",
+     2.9,
+     3.04
+    ],
+    [
+     "the",
+     3.04,
+     3.11
+    ],
+    [
+     "blue",
+     3.11,
+     3.37
+    ],
+    [
+     "sky?",
+     3.37,
+     3.96
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Faint and pale! It is often there in the day, if you look.",
+   "t0": 264.0625,
+   "t1": 268.4375,
+   "v0": 264.18899999999985,
+   "dur": 3.911,
+   "words": [
+    [
+     "Faint",
+     0.01,
+     0.4
+    ],
+    [
+     "and",
+     0.4,
+     0.53
+    ],
+    [
+     "pale!",
+     0.53,
+     1.11
+    ],
+    [
+     "It",
+     1.56,
+     1.66
+    ],
+    [
+     "is",
+     1.66,
+     1.8
+    ],
+    [
+     "often",
+     1.8,
+     2.37
+    ],
+    [
+     "there",
+     2.37,
+     2.59
+    ],
+    [
+     "in",
+     2.59,
+     2.7
+    ],
+    [
+     "the",
+     2.7,
+     2.78
+    ],
+    [
+     "day,",
+     2.78,
+     3.2
+    ],
+    [
+     "if",
+     3.2,
+     3.31
+    ],
+    [
+     "you",
+     3.31,
+     3.49
+    ],
+    [
+     "look.",
+     3.49,
+     3.91
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "pale",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Look, today the daytime Moon is a half Moon!",
+   "t0": 268.4375,
+   "t1": 271.875,
+   "v0": 268.6399999999999,
+   "dur": 2.9162916666666665,
+   "words": [
+    [
+     "Look,",
+     0.01,
+     0.34
+    ],
+    [
+     "today",
+     0.34,
+     0.7
+    ],
+    [
+     "the",
+     0.7,
+     0.8
+    ],
+    [
+     "daytime",
+     0.8,
+     1.47
+    ],
+    [
+     "Moon",
+     1.47,
+     1.95
+    ],
+    [
+     "is",
+     1.95,
+     2.06
+    ],
+    [
+     "a",
+     2.06,
+     2.1
+    ],
+    [
+     "half",
+     2.1,
+     2.49
+    ],
+    [
+     "Moon!",
+     2.49,
+     2.916
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "daytime half",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "With a grown-up, look at the Moon each night for a week. Does it change?",
+   "t0": 271.875,
+   "t1": 278.75,
+   "v0": 272.09629166666656,
+   "dur": 4.630958333333333,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.17
+    ],
+    [
+     "a",
+     0.17,
+     0.21
+    ],
+    [
+     "grown-up,",
+     0.21,
+     0.86
+    ],
+    [
+     "look",
+     0.86,
+     1.14
+    ],
+    [
+     "at",
+     1.14,
+     1.23
+    ],
+    [
+     "the",
+     1.23,
+     1.31
+    ],
+    [
+     "Moon",
+     1.31,
+     1.76
+    ],
+    [
+     "each",
+     1.76,
+     2.03
+    ],
+    [
+     "night",
+     2.03,
+     2.29
+    ],
+    [
+     "for",
+     2.29,
+     2.51
+    ],
+    [
+     "a",
+     2.51,
+     2.54
+    ],
+    [
+     "week.",
+     2.54,
+     3.05
+    ],
+    [
+     "Does",
+     3.5,
+     3.73
+    ],
+    [
+     "it",
+     3.73,
+     3.83
+    ],
+    [
+     "change?",
+     3.83,
+     4.63
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "watch the moon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Waxing grows, waning shrinks!",
+   "t0": 278.75,
+   "t1": 282.5,
+   "v0": 278.86724999999996,
+   "dur": 3.380875,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.87
+    ],
+    [
+     "Waxing",
+     1.27,
+     1.75
+    ],
+    [
+     "grows,",
+     1.75,
+     2.28
+    ],
+    [
+     "waning",
+     2.28,
+     2.71
+    ],
+    [
+     "shrinks!",
+     2.71,
+     3.38
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The Sun lights it, the Moon goes around, and we see a different part. That is why!",
+   "t0": 282.5,
+   "t1": 288.4375,
+   "v0": 282.788125,
+   "dur": 5.409166666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "Sun",
+     0.08,
+     0.42
+    ],
+    [
+     "lights",
+     0.42,
+     0.8
+    ],
+    [
+     "it,",
+     0.8,
+     1.05
+    ],
+    [
+     "the",
+     1.05,
+     1.15
+    ],
+    [
+     "Moon",
+     1.15,
+     1.63
+    ],
+    [
+     "goes",
+     1.63,
+     1.97
+    ],
+    [
+     "around,",
+     1.97,
+     2.55
+    ],
+    [
+     "and",
+     2.55,
+     2.66
+    ],
+    [
+     "we",
+     2.66,
+     2.75
+    ],
+    [
+     "see",
+     2.75,
+     3.03
+    ],
+    [
+     "a",
+     3.03,
+     3.07
+    ],
+    [
+     "different",
+     3.07,
+     3.47
+    ],
+    [
+     "part.",
+     3.47,
+     3.99
+    ],
+    [
+     "That",
+     4.51,
+     4.71
+    ],
+    [
+     "is",
+     4.71,
+     4.86
+    ],
+    [
+     "why!",
+     4.86,
+     5.409
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Quiz time! Let's remember what we learned.",
+   "t0": 288.4375,
+   "t1": 291.5625,
+   "v0": 288.7372916666667,
+   "dur": 2.547125,
+   "words": [
+    [
+     "Quiz",
+     0.0,
+     0.25
+    ],
+    [
+     "time!",
+     0.25,
+     0.78
+    ],
+    [
+     "Let's",
+     0.92,
+     1.17
+    ],
+    [
+     "remember",
+     1.17,
+     1.63
+    ],
+    [
+     "what",
+     1.63,
+     1.85
+    ],
+    [
+     "we",
+     1.85,
+     1.98
+    ],
+    [
+     "learned.",
+     1.98,
+     2.547
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz time",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does the Moon's light come from? The Sun, or the Moon itself?",
+   "t0": 291.5625,
+   "t1": 299.6875,
+   "v0": 291.8244166666667,
+   "dur": 4.454833333333333,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.13
+    ],
+    [
+     "does",
+     0.13,
+     0.34
+    ],
+    [
+     "the",
+     0.34,
+     0.43
+    ],
+    [
+     "Moon's",
+     0.43,
+     0.88
+    ],
+    [
+     "light",
+     0.88,
+     1.19
+    ],
+    [
+     "come",
+     1.19,
+     1.45
+    ],
+    [
+     "from?",
+     1.45,
+     1.75
+    ],
+    [
+     "The",
+     2.23,
+     2.31
+    ],
+    [
+     "Sun,",
+     2.31,
+     3.05
+    ],
+    [
+     "or",
+     3.05,
+     3.24
+    ],
+    [
+     "the",
+     3.24,
+     3.35
+    ],
+    [
+     "Moon",
+     3.35,
+     3.69
+    ],
+    [
+     "itself?",
+     3.69,
+     4.45
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The Sun! Sunlight shines on the Moon, and bounces off.",
+   "t0": 299.6875,
+   "t1": 304.0625,
+   "v0": 300.01925000000006,
+   "dur": 3.674541666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "Sun!",
+     0.1,
+     0.7
+    ],
+    [
+     "Sunlight",
+     0.99,
+     1.47
+    ],
+    [
+     "shines",
+     1.47,
+     1.99
+    ],
+    [
+     "on",
+     1.99,
+     2.11
+    ],
+    [
+     "the",
+     2.11,
+     2.18
+    ],
+    [
+     "Moon,",
+     2.18,
+     2.6
+    ],
+    [
+     "and",
+     2.6,
+     2.73
+    ],
+    [
+     "bounces",
+     2.73,
+     3.24
+    ],
+    [
+     "off.",
+     3.24,
+     3.67
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 1 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Can we see the Moon when it is a new Moon? Yes, or no?",
+   "t0": 304.0625,
+   "t1": 311.5625,
+   "v0": 304.2337916666667,
+   "dur": 3.8862916666666667,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.13
+    ],
+    [
+     "we",
+     0.13,
+     0.22
+    ],
+    [
+     "see",
+     0.22,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.53
+    ],
+    [
+     "Moon",
+     0.53,
+     0.94
+    ],
+    [
+     "when",
+     0.94,
+     1.06
+    ],
+    [
+     "it",
+     1.06,
+     1.15
+    ],
+    [
+     "is",
+     1.15,
+     1.28
+    ],
+    [
+     "a",
+     1.28,
+     1.33
+    ],
+    [
+     "new",
+     1.33,
+     1.56
+    ],
+    [
+     "Moon?",
+     1.56,
+     2.12
+    ],
+    [
+     "Yes,",
+     2.58,
+     3.11
+    ],
+    [
+     "or",
+     3.11,
+     3.41
+    ],
+    [
+     "no?",
+     3.41,
+     3.886
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "No! At a new Moon, we cannot see it at all.",
+   "t0": 311.5625,
+   "t1": 315.0,
+   "v0": 311.8600833333334,
+   "dur": 2.9502083333333333,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.6
+    ],
+    [
+     "At",
+     0.6,
+     0.68
+    ],
+    [
+     "a",
+     0.68,
+     0.71
+    ],
+    [
+     "new",
+     0.71,
+     0.88
+    ],
+    [
+     "Moon,",
+     0.88,
+     1.26
+    ],
+    [
+     "we",
+     1.26,
+     1.41
+    ],
+    [
+     "cannot",
+     1.41,
+     1.84
+    ],
+    [
+     "see",
+     1.84,
+     2.19
+    ],
+    [
+     "it",
+     2.19,
+     2.39
+    ],
+    [
+     "at",
+     2.39,
+     2.52
+    ],
+    [
+     "all.",
+     2.52,
+     2.95
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 2 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Is the Moon's real shape changing? Yes, or no?",
+   "t0": 315.0,
+   "t1": 322.5,
+   "v0": 315.35029166666675,
+   "dur": 3.6859583333333332,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.23
+    ],
+    [
+     "Moon's",
+     0.23,
+     0.76
+    ],
+    [
+     "real",
+     0.76,
+     1.14
+    ],
+    [
+     "shape",
+     1.14,
+     1.5
+    ],
+    [
+     "changing?",
+     1.5,
+     2.14
+    ],
+    [
+     "Yes,",
+     2.55,
+     2.96
+    ],
+    [
+     "or",
+     2.96,
+     3.21
+    ],
+    [
+     "no?",
+     3.21,
+     3.686
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "No! We just see a different part of its lit half.",
+   "t0": 322.5,
+   "t1": 325.9375,
+   "v0": 322.7762500000001,
+   "dur": 2.971041666666667,
+   "words": [
+    [
+     "No!",
+     0.01,
+     0.42
+    ],
+    [
+     "We",
+     0.42,
+     0.76
+    ],
+    [
+     "just",
+     0.76,
+     1.01
+    ],
+    [
+     "see",
+     1.01,
+     1.22
+    ],
+    [
+     "a",
+     1.22,
+     1.26
+    ],
+    [
+     "different",
+     1.26,
+     1.67
+    ],
+    [
+     "part",
+     1.67,
+     1.96
+    ],
+    [
+     "of",
+     1.96,
+     2.04
+    ],
+    [
+     "its",
+     2.04,
+     2.21
+    ],
+    [
+     "lit",
+     2.21,
+     2.4
+    ],
+    [
+     "half.",
+     2.4,
+     2.97
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 3 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "The Moon keeps its shape. Thanks for exploring with me!",
+   "t0": 325.9375,
+   "t1": 330.3125,
+   "v0": 326.2872916666668,
+   "dur": 3.64225,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "Moon",
+     0.11,
+     0.55
+    ],
+    [
+     "keeps",
+     0.55,
+     0.9
+    ],
+    [
+     "its",
+     0.9,
+     1.06
+    ],
+    [
+     "shape.",
+     1.06,
+     1.57
+    ],
+    [
+     "Thanks",
+     1.93,
+     2.25
+    ],
+    [
+     "for",
+     2.25,
+     2.44
+    ],
+    [
+     "exploring",
+     2.44,
+     3.14
+    ],
+    [
+     "with",
+     3.14,
+     3.33
+    ],
+    [
+     "me!",
+     3.33,
+     3.64
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "goodbye",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 330.3125,
+   "t1": 333.4375,
+   "v0": 330.625,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 333.4375,
+   "t1": 336.5625,
+   "v0": 333.75,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 336.5625,
+   "t1": 341.875,
+   "v0": 336.875,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 341.875,
+   "t1": 344.8366666666667,
+   "v0": 341.995,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

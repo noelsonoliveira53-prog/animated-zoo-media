@@ -1,0 +1,1782 @@
+{
+ "id": "zc_ep20_short2",
+ "total": 92.54675000000007,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 92.5,
+  "shots": 18,
+  "visual_changes": 84,
+  "mean_gap": 1.1,
+  "longest_gap": 5.46,
+  "longest_gap_at": 26.4,
+  "over_6s": [],
+  "places": [
+   "logglade",
+   "leafwood",
+   "zoo_eve",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper"
+  ],
+  "questions": 9,
+  "longest_without_question": 21.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.14,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "175/175",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 30.0,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the clearing with the big log hook: curl up?"
+  ],
+  [
+   1.52,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   2.9,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new shot",
+   "the clearing with the big log secret 2"
+  ],
+  [
+   4.82,
+   "word",
+   "2"
+  ],
+  [
+   6.6,
+   "action",
+   "hazel looks"
+  ],
+  [
+   7.41,
+   "word",
+   "?"
+  ],
+  [
+   7.81,
+   "new shot",
+   "the clearing with the big log question 2a"
+  ],
+  [
+   8.52,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   8.52,
+   "sign",
+   "SAFE"
+  ],
+  [
+   8.87,
+   "sign",
+   "TICKLE"
+  ],
+  [
+   11.31,
+   "thinking dot",
+   "1"
+  ],
+  [
+   11.98,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.65,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.14,
+   "answer",
+   "SAFE"
+  ],
+  [
+   14.38,
+   "new shot",
+   "the clearing with the big log spines keep her safe"
+  ],
+  [
+   15.06,
+   "action",
+   "hazel nods"
+  ],
+  [
+   15.06,
+   "word",
+   "SAFE!"
+  ],
+  [
+   18.44,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   18.44,
+   "new place",
+   "the leafy path flat, then up"
+  ],
+  [
+   20.98,
+   "word",
+   "FLAT"
+  ],
+  [
+   23.67,
+   "action",
+   "her spines stand up"
+  ],
+  [
+   23.67,
+   "word",
+   "UP!"
+  ],
+  [
+   24.38,
+   "new place",
+   "the zoo at sunset flat hand, spiky fingers"
+  ],
+  [
+   24.93,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.42,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.42,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.42,
+   "word",
+   "SPIKY!"
+  ],
+  [
+   31.88,
+   "new place",
+   "the leafy path she curls up"
+  ],
+  [
+   31.89,
+   "action",
+   "her spines stand up"
+  ],
+  [
+   32.61,
+   "action",
+   "Hazel curls up"
+  ],
+  [
+   32.61,
+   "action",
+   "a spiky ball"
+  ],
+  [
+   34.66,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.66,
+   "word",
+   "BALL!"
+  ],
+  [
+   35.31,
+   "new place",
+   "the picture board (blue) board: tucks in"
+  ],
+  [
+   35.86,
+   "word",
+   "TUCK IN!"
+  ],
+  [
+   36.4,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   37.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   37.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.75,
+   "new place",
+   "the zoo gate curl up like a ball"
+  ],
+  [
+   41.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   41.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   41.39,
+   "word",
+   "TUCK!"
+  ],
+  [
+   44.35,
+   "action",
+   "milo hops"
+  ],
+  [
+   46.25,
+   "new place",
+   "the picture board board: drawstring bag"
+  ],
+  [
+   46.47,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   48.28,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   48.28,
+   "word",
+   "PULL TIGHT!"
+  ],
+  [
+   50.94,
+   "new place",
+   "the zoo at sunset pull the string"
+  ],
+  [
+   51.14,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.78,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.78,
+   "word",
+   "TIGHT!"
+  ],
+  [
+   57.5,
+   "new place",
+   "the clearing with the big log question 2c"
+  ],
+  [
+   57.78,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   61.13,
+   "sign",
+   "OUT"
+  ],
+  [
+   61.48,
+   "sign",
+   "IN"
+  ],
+  [
+   62.44,
+   "thinking dot",
+   "1"
+  ],
+  [
+   63.11,
+   "thinking dot",
+   "2"
+  ],
+  [
+   63.78,
+   "thinking dot",
+   "3"
+  ],
+  [
+   64.27,
+   "answer",
+   "OUT"
+  ],
+  [
+   65.62,
+   "new shot",
+   "the clearing with the big log spines point every way"
+  ],
+  [
+   65.72,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   68.37,
+   "word",
+   "ALL AROUND!"
+  ],
+  [
+   69.38,
+   "new shot",
+   "the clearing with the big log she stays put"
+  ],
+  [
+   73.46,
+   "word",
+   "STAYS PUT!"
+  ],
+  [
+   75.62,
+   "new shot",
+   "the clearing with the big log she uncurls"
+  ],
+  [
+   76.15,
+   "action",
+   "Hazel uncurls"
+  ],
+  [
+   76.15,
+   "action",
+   "the ball opens"
+  ],
+  [
+   77.23,
+   "action",
+   "hazel nods"
+  ],
+  [
+   77.23,
+   "word",
+   "HELLO!"
+  ],
+  [
+   79.06,
+   "new shot",
+   "the clearing with the big log say it: safe"
+  ],
+  [
+   79.2,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   81.67,
+   "action",
+   "hazel nods"
+  ],
+  [
+   82.5,
+   "new place",
+   "the leafy path question 2b"
+  ],
+  [
+   83.66,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   85.73,
+   "sign",
+   "YES"
+  ],
+  [
+   86.08,
+   "sign",
+   "NO"
+  ],
+  [
+   87.27,
+   "thinking dot",
+   "1"
+  ],
+  [
+   87.94,
+   "thinking dot",
+   "2"
+  ],
+  [
+   88.62,
+   "thinking dot",
+   "3"
+  ],
+  [
+   89.1,
+   "answer",
+   "YES"
+  ],
+  [
+   90.31,
+   "new shot",
+   "the leafy path super"
+  ],
+  [
+   91.12,
+   "action",
+   "hazel nods"
+  ],
+  [
+   91.12,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "logglade",
+   "say": "Why do hedgehogs curl up into a ball?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.4793333333333334,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.28
+    ],
+    [
+     "do",
+     0.28,
+     0.42
+    ],
+    [
+     "hedgehogs",
+     0.42,
+     1.1
+    ],
+    [
+     "curl",
+     1.1,
+     1.52
+    ],
+    [
+     "up",
+     1.52,
+     1.67
+    ],
+    [
+     "into",
+     1.67,
+     1.92
+    ],
+    [
+     "a",
+     1.92,
+     1.97
+    ],
+    [
+     "ball?",
+     1.97,
+     2.479
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: curl up?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Spiky secret number two! Why does Hazel have spines?",
+   "t0": 3.125,
+   "t1": 7.8125,
+   "v0": 3.4393333333333334,
+   "dur": 3.9669166666666666,
+   "words": [
+    [
+     "Spiky",
+     0.01,
+     0.59
+    ],
+    [
+     "secret",
+     0.59,
+     1.07
+    ],
+    [
+     "number",
+     1.07,
+     1.38
+    ],
+    [
+     "two!",
+     1.38,
+     1.85
+    ],
+    [
+     "Why",
+     2.22,
+     2.39
+    ],
+    [
+     "does",
+     2.39,
+     2.55
+    ],
+    [
+     "Hazel",
+     2.55,
+     2.95
+    ],
+    [
+     "have",
+     2.95,
+     3.16
+    ],
+    [
+     "spines?",
+     3.16,
+     3.967
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "To keep her safe? Or to tickle her friends?",
+   "t0": 7.8125,
+   "t1": 14.375,
+   "v0": 7.94625,
+   "dur": 2.872875,
+   "words": [
+    [
+     "To",
+     0.03,
+     0.16
+    ],
+    [
+     "keep",
+     0.16,
+     0.46
+    ],
+    [
+     "her",
+     0.46,
+     0.57
+    ],
+    [
+     "safe?",
+     0.57,
+     1.17
+    ],
+    [
+     "Or",
+     1.4,
+     1.56
+    ],
+    [
+     "to",
+     1.56,
+     1.67
+    ],
+    [
+     "tickle",
+     1.67,
+     2.07
+    ],
+    [
+     "her",
+     2.07,
+     2.22
+    ],
+    [
+     "friends?",
+     2.22,
+     2.87
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "To keep her safe! Spines help protect a hedgehog.",
+   "t0": 14.375,
+   "t1": 18.4375,
+   "v0": 14.559125,
+   "dur": 3.525875,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.09
+    ],
+    [
+     "keep",
+     0.09,
+     0.38
+    ],
+    [
+     "her",
+     0.38,
+     0.5
+    ],
+    [
+     "safe!",
+     0.5,
+     1.07
+    ],
+    [
+     "Spines",
+     1.39,
+     2.0
+    ],
+    [
+     "help",
+     2.0,
+     2.26
+    ],
+    [
+     "protect",
+     2.26,
+     2.74
+    ],
+    [
+     "a",
+     2.74,
+     2.77
+    ],
+    [
+     "hedgehog.",
+     2.77,
+     3.526
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "spines keep her safe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "When Hazel is calm, her spines lie flat. When she is worried, they stand up!",
+   "t0": 18.4375,
+   "t1": 24.375,
+   "v0": 18.625000000000004,
+   "dur": 5.332583333333333,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.12
+    ],
+    [
+     "Hazel",
+     0.12,
+     0.53
+    ],
+    [
+     "is",
+     0.53,
+     0.69
+    ],
+    [
+     "calm,",
+     0.69,
+     1.35
+    ],
+    [
+     "her",
+     1.35,
+     1.48
+    ],
+    [
+     "spines",
+     1.48,
+     2.09
+    ],
+    [
+     "lie",
+     2.09,
+     2.35
+    ],
+    [
+     "flat.",
+     2.35,
+     2.95
+    ],
+    [
+     "When",
+     3.42,
+     3.56
+    ],
+    [
+     "she",
+     3.56,
+     3.77
+    ],
+    [
+     "is",
+     3.77,
+     3.9
+    ],
+    [
+     "worried,",
+     3.9,
+     4.46
+    ],
+    [
+     "they",
+     4.46,
+     4.61
+    ],
+    [
+     "stand",
+     4.61,
+     5.04
+    ],
+    [
+     "up!",
+     5.04,
+     5.33
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "flat, then up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Show me a flat hand. Now make spiky fingers! Flat, spiky!",
+   "t0": 24.375,
+   "t1": 31.875,
+   "v0": 24.49758333333334,
+   "dur": 4.588166666666667,
+   "words": [
+    [
+     "Show",
+     0.01,
+     0.26
+    ],
+    [
+     "me",
+     0.26,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.43
+    ],
+    [
+     "flat",
+     0.43,
+     0.78
+    ],
+    [
+     "hand.",
+     0.78,
+     1.29
+    ],
+    [
+     "Now",
+     1.57,
+     1.72
+    ],
+    [
+     "make",
+     1.72,
+     1.92
+    ],
+    [
+     "spiky",
+     1.92,
+     2.45
+    ],
+    [
+     "fingers!",
+     2.45,
+     3.13
+    ],
+    [
+     "Flat,",
+     3.39,
+     3.82
+    ],
+    [
+     "spiky!",
+     3.82,
+     4.588
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "flat hand, spiky fingers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Then she curls up into a tight, spiky ball!",
+   "t0": 31.875,
+   "t1": 35.3125,
+   "v0": 32.225750000000005,
+   "dur": 2.88825,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.2
+    ],
+    [
+     "she",
+     0.2,
+     0.38
+    ],
+    [
+     "curls",
+     0.38,
+     0.78
+    ],
+    [
+     "up",
+     0.78,
+     0.94
+    ],
+    [
+     "into",
+     0.94,
+     1.15
+    ],
+    [
+     "a",
+     1.15,
+     1.23
+    ],
+    [
+     "tight,",
+     1.23,
+     1.81
+    ],
+    [
+     "spiky",
+     1.81,
+     2.43
+    ],
+    [
+     "ball!",
+     2.43,
+     2.888
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "she curls up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "She tucks in her head, her legs and her tail.",
+   "t0": 35.3125,
+   "t1": 38.75,
+   "v0": 35.654,
+   "dur": 2.886833333333333,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.21
+    ],
+    [
+     "tucks",
+     0.21,
+     0.58
+    ],
+    [
+     "in",
+     0.58,
+     0.67
+    ],
+    [
+     "her",
+     0.67,
+     0.75
+    ],
+    [
+     "head,",
+     0.75,
+     1.18
+    ],
+    [
+     "her",
+     1.45,
+     1.56
+    ],
+    [
+     "legs",
+     1.56,
+     2.14
+    ],
+    [
+     "and",
+     2.14,
+     2.24
+    ],
+    [
+     "her",
+     2.24,
+     2.34
+    ],
+    [
+     "tail.",
+     2.34,
+     2.887
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: tucks in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you curl up small, like a ball? Tuck, tuck, tuck!",
+   "t0": 38.75,
+   "t1": 46.25,
+   "v0": 39.08083333333334,
+   "dur": 3.749875,
+   "words": [
+    [
+     "Can",
+     0.04,
+     0.19
+    ],
+    [
+     "you",
+     0.19,
+     0.31
+    ],
+    [
+     "curl",
+     0.31,
+     0.63
+    ],
+    [
+     "up",
+     0.63,
+     0.74
+    ],
+    [
+     "small,",
+     0.74,
+     1.15
+    ],
+    [
+     "like",
+     1.15,
+     1.31
+    ],
+    [
+     "a",
+     1.31,
+     1.36
+    ],
+    [
+     "ball?",
+     1.36,
+     1.89
+    ],
+    [
+     "Tuck,",
+     2.31,
+     2.77
+    ],
+    [
+     "tuck,",
+     2.77,
+     3.24
+    ],
+    [
+     "tuck!",
+     3.24,
+     3.75
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "curl up like a ball",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "A muscle around her body pulls tight, like a bag with a string.",
+   "t0": 46.25,
+   "t1": 50.9375,
+   "v0": 46.37070833333334,
+   "dur": 4.233416666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "muscle",
+     0.1,
+     0.66
+    ],
+    [
+     "around",
+     0.66,
+     0.96
+    ],
+    [
+     "her",
+     0.96,
+     1.06
+    ],
+    [
+     "body",
+     1.06,
+     1.47
+    ],
+    [
+     "pulls",
+     1.47,
+     1.91
+    ],
+    [
+     "tight,",
+     1.91,
+     2.43
+    ],
+    [
+     "like",
+     2.77,
+     2.94
+    ],
+    [
+     "a",
+     2.94,
+     2.99
+    ],
+    [
+     "bag",
+     2.99,
+     3.48
+    ],
+    [
+     "with",
+     3.48,
+     3.61
+    ],
+    [
+     "a",
+     3.61,
+     3.64
+    ],
+    [
+     "string.",
+     3.64,
+     4.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: drawstring bag",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Pull an invisible string, and squeeze! Tight, tight!",
+   "t0": 50.9375,
+   "t1": 57.5,
+   "v0": 51.14412500000001,
+   "dur": 3.4859166666666668,
+   "words": [
+    [
+     "Pull",
+     0.0,
+     0.3
+    ],
+    [
+     "an",
+     0.3,
+     0.4
+    ],
+    [
+     "invisible",
+     0.4,
+     1.0
+    ],
+    [
+     "string,",
+     1.0,
+     1.5
+    ],
+    [
+     "and",
+     1.5,
+     1.63
+    ],
+    [
+     "squeeze!",
+     1.63,
+     2.3
+    ],
+    [
+     "Tight,",
+     2.64,
+     2.96
+    ],
+    [
+     "tight!",
+     2.96,
+     3.486
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "pull the string",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Hmm. When Hazel curls up, do her spines point out, or in?",
+   "t0": 57.5,
+   "t1": 65.625,
+   "v0": 57.77004166666668,
+   "dur": 4.178958333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "When",
+     0.67,
+     0.78
+    ],
+    [
+     "Hazel",
+     0.78,
+     1.2
+    ],
+    [
+     "curls",
+     1.2,
+     1.64
+    ],
+    [
+     "up,",
+     1.64,
+     1.93
+    ],
+    [
+     "do",
+     2.2,
+     2.33
+    ],
+    [
+     "her",
+     2.33,
+     2.44
+    ],
+    [
+     "spines",
+     2.44,
+     3.07
+    ],
+    [
+     "point",
+     3.07,
+     3.36
+    ],
+    [
+     "out,",
+     3.36,
+     3.6
+    ],
+    [
+     "or",
+     3.6,
+     3.78
+    ],
+    [
+     "in?",
+     3.78,
+     4.179
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Out! Her spines point every way, all around her.",
+   "t0": 65.625,
+   "t1": 69.375,
+   "v0": 65.68900000000002,
+   "dur": 3.2517916666666666,
+   "words": [
+    [
+     "Out!",
+     0.03,
+     0.59
+    ],
+    [
+     "Her",
+     0.59,
+     0.71
+    ],
+    [
+     "spines",
+     0.71,
+     1.32
+    ],
+    [
+     "point",
+     1.32,
+     1.75
+    ],
+    [
+     "every",
+     1.75,
+     2.03
+    ],
+    [
+     "way,",
+     2.03,
+     2.46
+    ],
+    [
+     "all",
+     2.46,
+     2.68
+    ],
+    [
+     "around",
+     2.68,
+     3.02
+    ],
+    [
+     "her.",
+     3.02,
+     3.25
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "spines point every way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "A curled-up hedgehog cannot roll along like a ball. She stays put, and waits.",
+   "t0": 69.375,
+   "t1": 75.625,
+   "v0": 69.48079166666669,
+   "dur": 5.715833333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "curled-up",
+     0.08,
+     0.69
+    ],
+    [
+     "hedgehog",
+     0.69,
+     1.37
+    ],
+    [
+     "cannot",
+     1.37,
+     1.84
+    ],
+    [
+     "roll",
+     1.84,
+     2.24
+    ],
+    [
+     "along",
+     2.24,
+     2.56
+    ],
+    [
+     "like",
+     2.56,
+     2.72
+    ],
+    [
+     "a",
+     2.72,
+     2.77
+    ],
+    [
+     "ball.",
+     2.77,
+     3.28
+    ],
+    [
+     "She",
+     3.81,
+     3.98
+    ],
+    [
+     "stays",
+     3.98,
+     4.4
+    ],
+    [
+     "put,",
+     4.4,
+     4.95
+    ],
+    [
+     "and",
+     4.95,
+     5.11
+    ],
+    [
+     "waits.",
+     5.11,
+     5.716
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "she stays put",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Then she uncurls. Hello again, Hazel!",
+   "t0": 75.625,
+   "t1": 79.0625,
+   "v0": 75.73662500000003,
+   "dur": 2.911375,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.19
+    ],
+    [
+     "she",
+     0.19,
+     0.41
+    ],
+    [
+     "uncurls.",
+     0.41,
+     1.19
+    ],
+    [
+     "Hello",
+     1.49,
+     1.85
+    ],
+    [
+     "again,",
+     1.85,
+     2.24
+    ],
+    [
+     "Hazel!",
+     2.24,
+     2.91
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "she uncurls",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Say it with me. Spines keep Hazel safe!",
+   "t0": 79.0625,
+   "t1": 82.5,
+   "v0": 79.18800000000005,
+   "dur": 3.0627916666666666,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.53
+    ],
+    [
+     "me.",
+     0.53,
+     0.87
+    ],
+    [
+     "Spines",
+     1.15,
+     1.77
+    ],
+    [
+     "keep",
+     1.77,
+     2.03
+    ],
+    [
+     "Hazel",
+     2.03,
+     2.48
+    ],
+    [
+     "safe!",
+     2.48,
+     3.06
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: safe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Quick check! Does Hazel curl up into a ball? Yes, or no?",
+   "t0": 82.5,
+   "t1": 90.3125,
+   "v0": 82.79079166666672,
+   "dur": 3.9915833333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.69
+    ],
+    [
+     "Does",
+     0.69,
+     0.87
+    ],
+    [
+     "Hazel",
+     0.87,
+     1.24
+    ],
+    [
+     "curl",
+     1.24,
+     1.59
+    ],
+    [
+     "up",
+     1.59,
+     1.71
+    ],
+    [
+     "into",
+     1.71,
+     1.95
+    ],
+    [
+     "a",
+     1.95,
+     2.0
+    ],
+    [
+     "ball?",
+     2.0,
+     2.52
+    ],
+    [
+     "Yes,",
+     2.94,
+     3.41
+    ],
+    [
+     "or",
+     3.41,
+     3.57
+    ],
+    [
+     "no?",
+     3.57,
+     3.99
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Yes! Super!",
+   "t0": 90.3125,
+   "t1": 92.14675000000007,
+   "v0": 90.52237500000007,
+   "dur": 1.204375,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.6
+    ],
+    [
+     "Super!",
+     0.6,
+     1.2
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1727 @@
+{
+ "id": "gc_ep12_short1",
+ "total": 92.03070833333341,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875
+ ],
+ "plan": {
+  "length": 92.0,
+  "shots": 16,
+  "visual_changes": 73,
+  "mean_gap": 1.26,
+  "longest_gap": 4.99,
+  "longest_gap_at": 64.4,
+  "over_6s": [],
+  "places": [
+   "gkitchen",
+   "glab",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 8,
+  "longest_without_question": 16.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.75,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "182/182",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 36.0,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's kitchen hook: bite and chew"
+  ],
+  [
+   0.3,
+   "action",
+   "it bobs up"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   0.98,
+   "action",
+   "a bite comes out of the apple"
+  ],
+  [
+   4.06,
+   "new place",
+   "the picture board (blueprint) mouth"
+  ],
+  [
+   5.98,
+   "action",
+   "a part lights up"
+  ],
+  [
+   8.81,
+   "action",
+   "every kind of tooth lights up"
+  ],
+  [
+   8.81,
+   "word",
+   "JOBS!"
+  ],
+  [
+   9.69,
+   "new place",
+   "Gizmo's kitchen question 1"
+  ],
+  [
+   9.99,
+   "action",
+   "it bobs up"
+  ],
+  [
+   12.84,
+   "sign",
+   "FRONT"
+  ],
+  [
+   13.19,
+   "sign",
+   "BACK"
+  ],
+  [
+   15.32,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.99,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.67,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.15,
+   "answer",
+   "FRONT"
+  ],
+  [
+   18.44,
+   "new place",
+   "the picture board (blueprint) incisors"
+  ],
+  [
+   18.57,
+   "action",
+   "the front teeth light up"
+  ],
+  [
+   21.37,
+   "action",
+   "a part lights up"
+  ],
+  [
+   22.38,
+   "word",
+   "SCISSORS!"
+  ],
+  [
+   23.44,
+   "new place",
+   "Gizmo's lab smile"
+  ],
+  [
+   25.29,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   25.98,
+   "action",
+   "Gizmo grins"
+  ],
+  [
+   25.98,
+   "word",
+   "CHEESE!"
+  ],
+  [
+   29.38,
+   "new place",
+   "the picture board (blueprint) canines"
+  ],
+  [
+   30.27,
+   "action",
+   "the pointy tooth glows"
+  ],
+  [
+   30.27,
+   "word",
+   "POINTY!"
+  ],
+  [
+   32.41,
+   "action",
+   "a part lights up"
+  ],
+  [
+   33.75,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   35.95,
+   "sign",
+   "TEAR"
+  ],
+  [
+   36.3,
+   "sign",
+   "BUBBLES"
+  ],
+  [
+   38.55,
+   "thinking dot",
+   "1"
+  ],
+  [
+   39.23,
+   "thinking dot",
+   "2"
+  ],
+  [
+   39.9,
+   "thinking dot",
+   "3"
+  ],
+  [
+   40.39,
+   "answer",
+   "TEAR"
+  ],
+  [
+   41.56,
+   "new place",
+   "Gizmo's kitchen tear"
+  ],
+  [
+   41.82,
+   "word",
+   "TEAR!"
+  ],
+  [
+   45.21,
+   "action",
+   "a piece of bread tears off"
+  ],
+  [
+   45.94,
+   "new place",
+   "the picture board (blueprint) molars"
+  ],
+  [
+   46.66,
+   "action",
+   "the back tooth glows"
+  ],
+  [
+   47.59,
+   "word",
+   "FLAT!"
+  ],
+  [
+   49.56,
+   "action",
+   "a part lights up"
+  ],
+  [
+   50.62,
+   "new shot",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   51.67,
+   "sign",
+   "MASH"
+  ],
+  [
+   52.02,
+   "sign",
+   "CUT"
+  ],
+  [
+   55.56,
+   "thinking dot",
+   "1"
+  ],
+  [
+   56.23,
+   "thinking dot",
+   "2"
+  ],
+  [
+   56.91,
+   "thinking dot",
+   "3"
+  ],
+  [
+   57.39,
+   "answer",
+   "MASH"
+  ],
+  [
+   58.75,
+   "new place",
+   "Gizmo's kitchen grind"
+  ],
+  [
+   58.82,
+   "word",
+   "MASH!"
+  ],
+  [
+   62.16,
+   "action",
+   "the big piece becomes tiny pieces"
+  ],
+  [
+   63.75,
+   "new place",
+   "Gizmo's lab chew"
+  ],
+  [
+   64.39,
+   "action",
+   "Gizmo pretends to chew"
+  ],
+  [
+   64.39,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   64.39,
+   "word",
+   "CHEW!"
+  ],
+  [
+   69.38,
+   "new place",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   72.84,
+   "sign",
+   "SWALLOW"
+  ],
+  [
+   73.19,
+   "sign",
+   "FLY"
+  ],
+  [
+   75.59,
+   "thinking dot",
+   "1"
+  ],
+  [
+   76.26,
+   "thinking dot",
+   "2"
+  ],
+  [
+   76.94,
+   "thinking dot",
+   "3"
+  ],
+  [
+   77.42,
+   "answer",
+   "SWALLOW"
+  ],
+  [
+   78.75,
+   "new place",
+   "Gizmo's kitchen swallow"
+  ],
+  [
+   79.05,
+   "action",
+   "it bobs up"
+  ],
+  [
+   81.14,
+   "word",
+   "READY!"
+  ],
+  [
+   82.5,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   84.44,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   84.73,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   85.29,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   85.29,
+   "word",
+   "GRIND!"
+  ],
+  [
+   86.25,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   90.09,
+   "word",
+   "MORE?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "gkitchen",
+   "say": "Which teeth bite, and which teeth chew? Let's find out!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.3380833333333335,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.25
+    ],
+    [
+     "teeth",
+     0.25,
+     0.56
+    ],
+    [
+     "bite,",
+     0.56,
+     0.95
+    ],
+    [
+     "and",
+     0.95,
+     1.11
+    ],
+    [
+     "which",
+     1.11,
+     1.33
+    ],
+    [
+     "teeth",
+     1.33,
+     1.65
+    ],
+    [
+     "chew?",
+     1.65,
+     2.09
+    ],
+    [
+     "Let's",
+     2.41,
+     2.68
+    ],
+    [
+     "find",
+     2.68,
+     3.04
+    ],
+    [
+     "out!",
+     3.04,
+     3.338
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: bite and chew",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here is a mouth with lots of teeth. Each kind of tooth has its own job!",
+   "t0": 4.0625,
+   "t1": 9.6875,
+   "v0": 4.2980833333333335,
+   "dur": 5.172791666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.29
+    ],
+    [
+     "is",
+     0.29,
+     0.41
+    ],
+    [
+     "a",
+     0.41,
+     0.46
+    ],
+    [
+     "mouth",
+     0.46,
+     1.05
+    ],
+    [
+     "with",
+     1.05,
+     1.21
+    ],
+    [
+     "lots",
+     1.21,
+     1.58
+    ],
+    [
+     "of",
+     1.58,
+     1.68
+    ],
+    [
+     "teeth.",
+     1.68,
+     2.29
+    ],
+    [
+     "Each",
+     2.76,
+     3.0
+    ],
+    [
+     "kind",
+     3.0,
+     3.26
+    ],
+    [
+     "of",
+     3.26,
+     3.34
+    ],
+    [
+     "tooth",
+     3.34,
+     3.79
+    ],
+    [
+     "has",
+     3.79,
+     4.0
+    ],
+    [
+     "its",
+     4.0,
+     4.17
+    ],
+    [
+     "own",
+     4.17,
+     4.51
+    ],
+    [
+     "job!",
+     4.51,
+     5.17
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "mouth",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Which teeth take the first bite of an apple? Front teeth, or back teeth?",
+   "t0": 9.6875,
+   "t1": 18.4375,
+   "v0": 10.010874999999999,
+   "dur": 4.823708333333333,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.25
+    ],
+    [
+     "teeth",
+     0.25,
+     0.56
+    ],
+    [
+     "take",
+     0.56,
+     0.87
+    ],
+    [
+     "the",
+     0.87,
+     0.96
+    ],
+    [
+     "first",
+     0.96,
+     1.37
+    ],
+    [
+     "bite",
+     1.37,
+     1.66
+    ],
+    [
+     "of",
+     1.66,
+     1.77
+    ],
+    [
+     "an",
+     1.77,
+     1.88
+    ],
+    [
+     "apple?",
+     1.88,
+     2.4
+    ],
+    [
+     "Front",
+     2.83,
+     3.21
+    ],
+    [
+     "teeth,",
+     3.21,
+     3.7
+    ],
+    [
+     "or",
+     3.7,
+     3.93
+    ],
+    [
+     "back",
+     3.93,
+     4.24
+    ],
+    [
+     "teeth?",
+     4.24,
+     4.82
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Front teeth! They are called incisors. They cut food, like scissors.",
+   "t0": 18.4375,
+   "t1": 23.4375,
+   "v0": 18.574583333333333,
+   "dur": 4.502416666666667,
+   "words": [
+    [
+     "Front",
+     0.0,
+     0.34
+    ],
+    [
+     "teeth!",
+     0.34,
+     0.76
+    ],
+    [
+     "They",
+     0.76,
+     0.97
+    ],
+    [
+     "are",
+     0.97,
+     1.04
+    ],
+    [
+     "called",
+     1.04,
+     1.38
+    ],
+    [
+     "incisors.",
+     1.38,
+     2.35
+    ],
+    [
+     "They",
+     2.68,
+     2.8
+    ],
+    [
+     "cut",
+     2.8,
+     3.04
+    ],
+    [
+     "food,",
+     3.04,
+     3.55
+    ],
+    [
+     "like",
+     3.55,
+     3.81
+    ],
+    [
+     "scissors.",
+     3.81,
+     4.5
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "incisors",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Show me your front teeth, with a big smile! Cheese!",
+   "t0": 23.4375,
+   "t1": 29.375,
+   "v0": 23.617,
+   "dur": 3.060375,
+   "words": [
+    [
+     "Show",
+     0.0,
+     0.22
+    ],
+    [
+     "me",
+     0.22,
+     0.34
+    ],
+    [
+     "your",
+     0.34,
+     0.46
+    ],
+    [
+     "front",
+     0.46,
+     0.81
+    ],
+    [
+     "teeth,",
+     0.81,
+     1.19
+    ],
+    [
+     "with",
+     1.19,
+     1.36
+    ],
+    [
+     "a",
+     1.36,
+     1.41
+    ],
+    [
+     "big",
+     1.41,
+     1.67
+    ],
+    [
+     "smile!",
+     1.67,
+     2.36
+    ],
+    [
+     "Cheese!",
+     2.36,
+     3.06
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "smile",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Next to them are pointy teeth. They are called canines.",
+   "t0": 29.375,
+   "t1": 33.75,
+   "v0": 29.417375000000003,
+   "dur": 3.9805,
+   "words": [
+    [
+     "Next",
+     0.0,
+     0.34
+    ],
+    [
+     "to",
+     0.34,
+     0.48
+    ],
+    [
+     "them",
+     0.48,
+     0.72
+    ],
+    [
+     "are",
+     0.72,
+     0.85
+    ],
+    [
+     "pointy",
+     0.85,
+     1.43
+    ],
+    [
+     "teeth.",
+     1.43,
+     2.03
+    ],
+    [
+     "They",
+     2.4,
+     2.56
+    ],
+    [
+     "are",
+     2.56,
+     2.66
+    ],
+    [
+     "called",
+     2.66,
+     2.99
+    ],
+    [
+     "canines.",
+     2.99,
+     3.98
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "canines",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What do the pointy teeth do? Tear food, or blow bubbles?",
+   "t0": 33.75,
+   "t1": 41.5625,
+   "v0": 33.937875000000005,
+   "dur": 4.129791666666667,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.33
+    ],
+    [
+     "pointy",
+     0.33,
+     0.88
+    ],
+    [
+     "teeth",
+     0.88,
+     1.24
+    ],
+    [
+     "do?",
+     1.24,
+     1.66
+    ],
+    [
+     "Tear",
+     2.01,
+     2.32
+    ],
+    [
+     "food,",
+     2.32,
+     2.9
+    ],
+    [
+     "or",
+     2.9,
+     3.07
+    ],
+    [
+     "blow",
+     3.07,
+     3.46
+    ],
+    [
+     "bubbles?",
+     3.46,
+     4.13
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Tear food! Canines help tear food, like a bite of bread.",
+   "t0": 41.5625,
+   "t1": 45.9375,
+   "v0": 41.80766666666668,
+   "dur": 3.8917916666666668,
+   "words": [
+    [
+     "Tear",
+     0.01,
+     0.27
+    ],
+    [
+     "food!",
+     0.27,
+     0.88
+    ],
+    [
+     "Canines",
+     1.14,
+     1.73
+    ],
+    [
+     "help",
+     1.73,
+     2.01
+    ],
+    [
+     "tear",
+     2.01,
+     2.28
+    ],
+    [
+     "food,",
+     2.28,
+     2.8
+    ],
+    [
+     "like",
+     2.8,
+     3.0
+    ],
+    [
+     "a",
+     3.0,
+     3.05
+    ],
+    [
+     "bite",
+     3.05,
+     3.28
+    ],
+    [
+     "of",
+     3.28,
+     3.4
+    ],
+    [
+     "bread.",
+     3.4,
+     3.89
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "tear",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Way at the back are big, flat teeth. They are called molars.",
+   "t0": 45.9375,
+   "t1": 50.625,
+   "v0": 46.239458333333346,
+   "dur": 4.180291666666666,
+   "words": [
+    [
+     "Way",
+     0.03,
+     0.24
+    ],
+    [
+     "at",
+     0.24,
+     0.34
+    ],
+    [
+     "the",
+     0.34,
+     0.42
+    ],
+    [
+     "back",
+     0.42,
+     0.8
+    ],
+    [
+     "are",
+     0.8,
+     0.91
+    ],
+    [
+     "big,",
+     0.91,
+     1.35
+    ],
+    [
+     "flat",
+     1.35,
+     1.78
+    ],
+    [
+     "teeth.",
+     1.78,
+     2.33
+    ],
+    [
+     "They",
+     2.71,
+     2.87
+    ],
+    [
+     "are",
+     2.87,
+     2.96
+    ],
+    [
+     "called",
+     2.96,
+     3.32
+    ],
+    [
+     "molars.",
+     3.32,
+     4.18
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "molars",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Do molars grind and mash food, or cut it like scissors?",
+   "t0": 50.625,
+   "t1": 58.75,
+   "v0": 50.959750000000014,
+   "dur": 4.113791666666667,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.17
+    ],
+    [
+     "molars",
+     0.17,
+     0.71
+    ],
+    [
+     "grind",
+     0.71,
+     1.23
+    ],
+    [
+     "and",
+     1.23,
+     1.35
+    ],
+    [
+     "mash",
+     1.35,
+     1.73
+    ],
+    [
+     "food,",
+     1.73,
+     2.31
+    ],
+    [
+     "or",
+     2.65,
+     2.8
+    ],
+    [
+     "cut",
+     2.8,
+     3.06
+    ],
+    [
+     "it",
+     3.06,
+     3.15
+    ],
+    [
+     "like",
+     3.15,
+     3.41
+    ],
+    [
+     "scissors?",
+     3.41,
+     4.11
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Grind and mash! Molars grind food, into tiny pieces.",
+   "t0": 58.75,
+   "t1": 63.75,
+   "v0": 58.81354166666668,
+   "dur": 4.533833333333333,
+   "words": [
+    [
+     "Grind",
+     0.01,
+     0.46
+    ],
+    [
+     "and",
+     0.46,
+     0.58
+    ],
+    [
+     "mash!",
+     0.58,
+     1.2
+    ],
+    [
+     "Molars",
+     1.63,
+     2.16
+    ],
+    [
+     "grind",
+     2.16,
+     2.58
+    ],
+    [
+     "food,",
+     2.58,
+     3.12
+    ],
+    [
+     "into",
+     3.12,
+     3.35
+    ],
+    [
+     "tiny",
+     3.35,
+     3.81
+    ],
+    [
+     "pieces.",
+     3.81,
+     4.53
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "grind",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Pretend to chew, like this. Chew, chew, chew!",
+   "t0": 63.75,
+   "t1": 69.375,
+   "v0": 63.88737500000001,
+   "dur": 2.973333333333333,
+   "words": [
+    [
+     "Pretend",
+     0.0,
+     0.41
+    ],
+    [
+     "to",
+     0.41,
+     0.5
+    ],
+    [
+     "chew,",
+     0.5,
+     0.8
+    ],
+    [
+     "like",
+     0.8,
+     1.03
+    ],
+    [
+     "this.",
+     1.03,
+     1.44
+    ],
+    [
+     "Chew,",
+     1.75,
+     2.08
+    ],
+    [
+     "chew,",
+     2.08,
+     2.41
+    ],
+    [
+     "chew!",
+     2.41,
+     2.97
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "chew",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Why do we chew food into tiny pieces? To swallow it, or to make it fly?",
+   "t0": 69.375,
+   "t1": 78.75,
+   "v0": 69.60070833333336,
+   "dur": 5.501708333333333,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.24
+    ],
+    [
+     "do",
+     0.24,
+     0.33
+    ],
+    [
+     "we",
+     0.33,
+     0.46
+    ],
+    [
+     "chew",
+     0.46,
+     0.77
+    ],
+    [
+     "food",
+     0.77,
+     1.22
+    ],
+    [
+     "into",
+     1.22,
+     1.43
+    ],
+    [
+     "tiny",
+     1.43,
+     1.91
+    ],
+    [
+     "pieces?",
+     1.91,
+     2.66
+    ],
+    [
+     "To",
+     3.1,
+     3.24
+    ],
+    [
+     "swallow",
+     3.24,
+     3.96
+    ],
+    [
+     "it,",
+     3.96,
+     4.12
+    ],
+    [
+     "or",
+     4.12,
+     4.39
+    ],
+    [
+     "to",
+     4.39,
+     4.52
+    ],
+    [
+     "make",
+     4.52,
+     4.77
+    ],
+    [
+     "it",
+     4.77,
+     4.86
+    ],
+    [
+     "fly?",
+     4.86,
+     5.5
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "To swallow it! Teeth get our food ready to swallow.",
+   "t0": 78.75,
+   "t1": 82.5,
+   "v0": 78.84241666666671,
+   "dur": 3.3685416666666668,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.09
+    ],
+    [
+     "swallow",
+     0.09,
+     0.75
+    ],
+    [
+     "it!",
+     0.75,
+     0.88
+    ],
+    [
+     "Teeth",
+     1.26,
+     1.56
+    ],
+    [
+     "get",
+     1.56,
+     1.72
+    ],
+    [
+     "our",
+     1.72,
+     1.83
+    ],
+    [
+     "food",
+     1.83,
+     2.3
+    ],
+    [
+     "ready",
+     2.3,
+     2.54
+    ],
+    [
+     "to",
+     2.54,
+     2.65
+    ],
+    [
+     "swallow.",
+     2.65,
+     3.369
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "swallow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. Cut, tear, and grind!",
+   "t0": 82.5,
+   "t1": 86.25,
+   "v0": 82.75095833333339,
+   "dur": 3.1912083333333334,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.34
+    ],
+    [
+     "with",
+     0.34,
+     0.52
+    ],
+    [
+     "me,",
+     0.52,
+     0.71
+    ],
+    [
+     "friends.",
+     0.71,
+     1.33
+    ],
+    [
+     "Cut,",
+     1.69,
+     1.98
+    ],
+    [
+     "tear,",
+     1.98,
+     2.4
+    ],
+    [
+     "and",
+     2.4,
+     2.54
+    ],
+    [
+     "grind!",
+     2.54,
+     3.19
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Front teeth cut, and back teeth grind. But teeth can do more! Let's see!",
+   "t0": 86.25,
+   "t1": 91.6307083333334,
+   "v0": 86.48216666666673,
+   "dur": 4.728541666666667,
+   "words": [
+    [
+     "Front",
+     0.0,
+     0.32
+    ],
+    [
+     "teeth",
+     0.32,
+     0.6
+    ],
+    [
+     "cut,",
+     0.6,
+     0.96
+    ],
+    [
+     "and",
+     0.96,
+     1.11
+    ],
+    [
+     "back",
+     1.11,
+     1.37
+    ],
+    [
+     "teeth",
+     1.37,
+     1.69
+    ],
+    [
+     "grind.",
+     1.69,
+     2.31
+    ],
+    [
+     "But",
+     2.75,
+     2.92
+    ],
+    [
+     "teeth",
+     2.92,
+     3.23
+    ],
+    [
+     "can",
+     3.23,
+     3.45
+    ],
+    [
+     "do",
+     3.45,
+     3.61
+    ],
+    [
+     "more!",
+     3.61,
+     4.0
+    ],
+    [
+     "Let's",
+     4.0,
+     4.34
+    ],
+    [
+     "see!",
+     4.34,
+     4.729
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

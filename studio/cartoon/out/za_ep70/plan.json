@@ -1,0 +1,66 @@
+{
+ "length": 377.9,
+ "shots": 57,
+ "visual_changes": 605,
+ "mean_gap": 0.62,
+ "longest_gap": 5.21,
+ "longest_gap_at": 218.8,
+ "over_6s": [],
+ "places": [
+  "lilypool",
+  "intro_gate",
+  "intro_logo",
+  "puddlepath",
+  "mosslog",
+  "pool_eve",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue"
+ ],
+ "questions": 4,
+ "longest_without_question": 309.1,
+ "first_words_at": 0.42,
+ "shot_mean": 6.63,
+ "main_intro": {
+  "at": [
+   13.1,
+   361.9
+  ],
+  "seconds": 30.7
+ },
+ "beats": {
+  "hook": 2,
+  "song": 7,
+  "goal": 2,
+  "obstacle1": 4,
+  "obstacle2": 5,
+  "obstacle3": 3,
+  "fact": 6,
+  "low": 3,
+  "solution": 11,
+  "ending": 5,
+  "quiz": 7
+ },
+ "quiz": {
+  "questions": 3,
+  "at": [
+   309.1,
+   320.9,
+   332.8
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "857/857",
+ "sync": {
+  "pauses_checked": 87,
+  "onset_err_mean_ms": 32.9,
+  "onset_err_max_ms": 340.0,
+  "suspect_words": [],
+  "cuts": 56,
+  "cuts_on_the_half_beat": 56,
+  "songs_entering_on_a_beat": "7/7",
+  "process": "3D (beat)"
+ }
+}

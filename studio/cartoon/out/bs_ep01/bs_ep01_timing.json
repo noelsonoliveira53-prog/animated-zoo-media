@@ -1,0 +1,3276 @@
+{
+ "id": "bs_ep01",
+ "total": 122.73583333333333,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5
+ ],
+ "plan": {
+  "length": 122.7,
+  "shots": 29,
+  "visual_changes": 322,
+  "mean_gap": 0.38,
+  "longest_gap": 3.15,
+  "longest_gap_at": 32.5,
+  "over_6s": [],
+  "places": [
+   "blab",
+   "bmix",
+   "borchard",
+   "bpond",
+   "bnight"
+  ],
+  "picture_boards": [],
+  "questions": 1,
+  "longest_without_question": 122.7,
+  "first_words_at": 0.42,
+  "shot_mean": 4.23,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "song": {
+   "starts": 4.1,
+   "seconds": 113.9,
+   "bpm": 115.0,
+   "lines": 25,
+   "shots": 27,
+   "singer": "the song engine's sung vocal (ACE-Step), not a voice synthesized onto notes"
+  },
+  "fails": [],
+  "words_placed": "20/20",
+  "sync": {
+   "pauses_checked": 2,
+   "onset_err_mean_ms": 25.0,
+   "onset_err_max_ms": 30.0,
+   "suspect_words": [],
+   "cuts": 28,
+   "cuts_on_the_half_beat": 23,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the Color Lab hook"
+  ],
+  [
+   0.42,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   0.62,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   0.99,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   1.98,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   1.98,
+   "action",
+   "heart jumps"
+  ],
+  [
+   2.22,
+   "action",
+   "star jumps"
+  ],
+  [
+   2.4,
+   "action",
+   "square jumps"
+  ],
+  [
+   2.94,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   2.94,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   2.94,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   2.94,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   2.94,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   2.94,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   2.94,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   2.94,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the Color Lab chorus 1 1"
+  ],
+  [
+   4.2,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   4.2,
+   "action",
+   "heart jumps"
+  ],
+  [
+   4.37,
+   "action",
+   "bloop sways"
+  ],
+  [
+   4.37,
+   "word",
+   "WHAT COLOR?"
+  ],
+  [
+   5.28,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   5.28,
+   "action",
+   "star jumps"
+  ],
+  [
+   6.3,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   6.3,
+   "action",
+   "square jumps"
+  ],
+  [
+   8.02,
+   "new shot",
+   "the Color Lab chorus 1 2"
+  ],
+  [
+   8.92,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   8.92,
+   "word",
+   "CHANGE!"
+  ],
+  [
+   9.3,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   10.64,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   10.64,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   10.64,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   10.64,
+   "action",
+   "bloop sways"
+  ],
+  [
+   10.64,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   12.46,
+   "new shot",
+   "the Color Lab chorus 1 3"
+  ],
+  [
+   12.72,
+   "action",
+   "heart dances"
+  ],
+  [
+   12.72,
+   "action",
+   "square dances"
+  ],
+  [
+   12.72,
+   "action",
+   "star dances"
+  ],
+  [
+   14.78,
+   "action",
+   "heart jumps"
+  ],
+  [
+   14.78,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   14.78,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   14.78,
+   "word",
+   "1"
+  ],
+  [
+   15.32,
+   "action",
+   "star jumps"
+  ],
+  [
+   15.32,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   15.32,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   15.32,
+   "word",
+   "2"
+  ],
+  [
+   15.68,
+   "action",
+   "square jumps"
+  ],
+  [
+   15.68,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   15.68,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   15.68,
+   "word",
+   "3"
+  ],
+  [
+   16.37,
+   "action",
+   "bloop sways"
+  ],
+  [
+   16.37,
+   "new shot",
+   "the Color Lab chorus 1 4"
+  ],
+  [
+   17.02,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   17.44,
+   "word",
+   "?"
+  ],
+  [
+   18.48,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   18.48,
+   "action",
+   "bloop turns clear"
+  ],
+  [
+   18.48,
+   "word",
+   "SING!"
+  ],
+  [
+   19.62,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   19.62,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   20.81,
+   "new place",
+   "the mixing room red goes in"
+  ],
+  [
+   23.0,
+   "picture",
+   "d"
+  ],
+  [
+   23.98,
+   "action",
+   "heart jumps"
+  ],
+  [
+   23.98,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   23.98,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   23.98,
+   "action",
+   "the drop falls"
+  ],
+  [
+   23.98,
+   "word",
+   "RED!"
+  ],
+  [
+   24.4,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   24.4,
+   "action",
+   "red paint goes into bloop"
+  ],
+  [
+   27.07,
+   "new shot",
+   "the mixing room yellow goes in"
+  ],
+  [
+   27.2,
+   "picture",
+   "d"
+  ],
+  [
+   27.6,
+   "action",
+   "the drop falls"
+  ],
+  [
+   28.06,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   28.06,
+   "action",
+   "star jumps"
+  ],
+  [
+   28.06,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   28.06,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   28.06,
+   "action",
+   "yellow paint goes into bloop"
+  ],
+  [
+   28.06,
+   "word",
+   "YELLOW!"
+  ],
+  [
+   29.34,
+   "word",
+   "?"
+  ],
+  [
+   31.24,
+   "new shot",
+   "the mixing room swirl red and yellow"
+  ],
+  [
+   31.4,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   31.4,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   31.4,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   31.4,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   31.5,
+   "action",
+   "bloop sways"
+  ],
+  [
+   32.48,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   35.63,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   35.68,
+   "new place",
+   "the orange grove orange!"
+  ],
+  [
+   35.98,
+   "action",
+   "heart jumps"
+  ],
+  [
+   35.98,
+   "action",
+   "the card shows a"
+  ],
+  [
+   36.46,
+   "action",
+   "star jumps"
+  ],
+  [
+   36.46,
+   "action",
+   "the card shows b"
+  ],
+  [
+   38.1,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   38.1,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   38.1,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   38.1,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   38.1,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   38.1,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   38.1,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   38.1,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   38.1,
+   "action",
+   "the card shows c"
+  ],
+  [
+   38.1,
+   "word",
+   "ORANGE!"
+  ],
+  [
+   39.54,
+   "new shot",
+   "the orange grove chorus 2 1"
+  ],
+  [
+   39.66,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   39.66,
+   "action",
+   "star jumps"
+  ],
+  [
+   39.85,
+   "action",
+   "bloop sways"
+  ],
+  [
+   39.85,
+   "word",
+   "WHAT COLOR?"
+  ],
+  [
+   40.74,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   40.74,
+   "action",
+   "heart jumps"
+  ],
+  [
+   41.78,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   43.76,
+   "new shot",
+   "the orange grove chorus 2 2"
+  ],
+  [
+   44.4,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   44.4,
+   "word",
+   "CHANGE!"
+  ],
+  [
+   44.74,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   46.08,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   46.08,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   46.08,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   46.08,
+   "action",
+   "bloop sways"
+  ],
+  [
+   46.08,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   47.94,
+   "new shot",
+   "the orange grove chorus 2 3"
+  ],
+  [
+   48.2,
+   "action",
+   "heart dances"
+  ],
+  [
+   48.2,
+   "action",
+   "square dances"
+  ],
+  [
+   48.2,
+   "action",
+   "star dances"
+  ],
+  [
+   50.24,
+   "action",
+   "heart jumps"
+  ],
+  [
+   50.24,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   50.24,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   50.24,
+   "word",
+   "1"
+  ],
+  [
+   50.8,
+   "action",
+   "star jumps"
+  ],
+  [
+   50.8,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   50.8,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   50.8,
+   "word",
+   "2"
+  ],
+  [
+   51.22,
+   "action",
+   "square jumps"
+  ],
+  [
+   51.22,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   51.22,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   51.22,
+   "word",
+   "3"
+  ],
+  [
+   51.85,
+   "action",
+   "bloop sways"
+  ],
+  [
+   51.85,
+   "new shot",
+   "the orange grove chorus 2 4"
+  ],
+  [
+   52.5,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   52.92,
+   "word",
+   "?"
+  ],
+  [
+   53.86,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   53.86,
+   "action",
+   "bloop turns clear"
+  ],
+  [
+   53.86,
+   "word",
+   "SING!"
+  ],
+  [
+   55.12,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   55.12,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   56.54,
+   "new place",
+   "the green pond yellow goes in 2"
+  ],
+  [
+   58.5,
+   "picture",
+   "d"
+  ],
+  [
+   59.52,
+   "action",
+   "star jumps"
+  ],
+  [
+   59.52,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   59.52,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   59.52,
+   "action",
+   "the drop falls"
+  ],
+  [
+   59.52,
+   "word",
+   "YELLOW!"
+  ],
+  [
+   60.72,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   60.72,
+   "action",
+   "star sways"
+  ],
+  [
+   60.72,
+   "action",
+   "yellow paint goes into bloop"
+  ],
+  [
+   62.54,
+   "new shot",
+   "the green pond blue goes in"
+  ],
+  [
+   62.72,
+   "picture",
+   "d"
+  ],
+  [
+   63.06,
+   "action",
+   "the drop falls"
+  ],
+  [
+   63.56,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   63.56,
+   "action",
+   "blue paint goes into bloop"
+  ],
+  [
+   63.56,
+   "action",
+   "square jumps"
+  ],
+  [
+   63.56,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   63.56,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   63.56,
+   "word",
+   "BLUE!"
+  ],
+  [
+   64.6,
+   "action",
+   "bloop sways"
+  ],
+  [
+   66.72,
+   "new shot",
+   "the green pond swirl yellow and blue"
+  ],
+  [
+   66.98,
+   "action",
+   "bloop sways"
+  ],
+  [
+   67.02,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   67.02,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   67.02,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   67.02,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   68.0,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   70.84,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   70.89,
+   "new shot",
+   "the green pond green!"
+  ],
+  [
+   71.08,
+   "action",
+   "star jumps"
+  ],
+  [
+   71.08,
+   "action",
+   "the card shows a"
+  ],
+  [
+   71.82,
+   "action",
+   "square jumps"
+  ],
+  [
+   71.82,
+   "action",
+   "the card shows b"
+  ],
+  [
+   73.18,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   73.18,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   73.18,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   73.18,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   73.18,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   73.18,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   73.18,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   73.18,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   73.18,
+   "action",
+   "the card shows c"
+  ],
+  [
+   73.18,
+   "word",
+   "GREEN!"
+  ],
+  [
+   75.07,
+   "new place",
+   "the lab at sunset red and blue"
+  ],
+  [
+   75.16,
+   "action",
+   "heart jumps"
+  ],
+  [
+   75.16,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   75.16,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   75.16,
+   "word",
+   "RED!"
+  ],
+  [
+   76.0,
+   "action",
+   "square jumps"
+  ],
+  [
+   76.0,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   76.0,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   76.0,
+   "word",
+   "BLUE!"
+  ],
+  [
+   76.88,
+   "action",
+   "heart jumps"
+  ],
+  [
+   78.1,
+   "action",
+   "square jumps"
+  ],
+  [
+   79.24,
+   "new shot",
+   "the lab at sunset mix them up"
+  ],
+  [
+   79.24,
+   "picture",
+   "d"
+  ],
+  [
+   79.36,
+   "action",
+   "the drop falls"
+  ],
+  [
+   79.5,
+   "action",
+   "heart dances"
+  ],
+  [
+   79.5,
+   "action",
+   "square dances"
+  ],
+  [
+   79.72,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   79.72,
+   "action",
+   "blue paint goes into bloop"
+  ],
+  [
+   79.72,
+   "action",
+   "red paint goes into bloop"
+  ],
+  [
+   79.72,
+   "picture",
+   "e"
+  ],
+  [
+   80.18,
+   "action",
+   "the drop falls"
+  ],
+  [
+   81.5,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   81.5,
+   "word",
+   "MIX!"
+  ],
+  [
+   83.41,
+   "new shot",
+   "the lab at sunset swirl red and blue"
+  ],
+  [
+   83.46,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   83.62,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   83.68,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   83.68,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   83.68,
+   "action",
+   "bloop sways"
+  ],
+  [
+   85.6,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   87.8,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   87.85,
+   "new shot",
+   "the lab at sunset purple!"
+  ],
+  [
+   87.9,
+   "action",
+   "the card shows a"
+  ],
+  [
+   88.05,
+   "action",
+   "the card shows b"
+  ],
+  [
+   88.14,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   88.14,
+   "action",
+   "the card shows c"
+  ],
+  [
+   88.84,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   88.84,
+   "word",
+   "PURPLE!"
+  ],
+  [
+   89.78,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   89.78,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   89.78,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   89.78,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   89.78,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   89.78,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   91.5,
+   "action",
+   "bloop sways"
+  ],
+  [
+   91.5,
+   "action",
+   "heart dances"
+  ],
+  [
+   91.5,
+   "action",
+   "square dances"
+  ],
+  [
+   91.5,
+   "action",
+   "star dances"
+  ],
+  [
+   91.5,
+   "new place",
+   "the Color Lab last chorus 1"
+  ],
+  [
+   91.88,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   92.92,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   93.96,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   94.74,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   94.74,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   94.74,
+   "word",
+   "YOU!"
+  ],
+  [
+   95.89,
+   "new shot",
+   "the Color Lab find something"
+  ],
+  [
+   96.2,
+   "action",
+   "heart dances"
+  ],
+  [
+   96.2,
+   "action",
+   "square dances"
+  ],
+  [
+   96.2,
+   "action",
+   "star dances"
+  ],
+  [
+   96.94,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   96.94,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   96.94,
+   "picture",
+   "ap"
+  ],
+  [
+   98.02,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   98.02,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   98.02,
+   "picture",
+   "du"
+  ],
+  [
+   98.9,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   98.9,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   98.9,
+   "picture",
+   "ba"
+  ],
+  [
+   100.11,
+   "new shot",
+   "the Color Lab last chorus 3"
+  ],
+  [
+   100.37,
+   "action",
+   "heart dances"
+  ],
+  [
+   100.37,
+   "action",
+   "square dances"
+  ],
+  [
+   100.37,
+   "action",
+   "star dances"
+  ],
+  [
+   102.2,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   102.2,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   102.2,
+   "word",
+   "1"
+  ],
+  [
+   102.98,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   102.98,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   102.98,
+   "word",
+   "2"
+  ],
+  [
+   103.34,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   103.34,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   103.34,
+   "word",
+   "3"
+  ],
+  [
+   104.24,
+   "new shot",
+   "the Color Lab last chorus 4"
+  ],
+  [
+   104.54,
+   "action",
+   "bloop sways"
+  ],
+  [
+   104.66,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   105.08,
+   "word",
+   "?"
+  ],
+  [
+   106.04,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   106.04,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   106.04,
+   "word",
+   "SHOW ME!"
+  ],
+  [
+   107.14,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   107.14,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   108.46,
+   "new shot",
+   "the Color Lab red yellow blue purple"
+  ],
+  [
+   108.5,
+   "action",
+   "heart jumps"
+  ],
+  [
+   108.5,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   108.5,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   109.26,
+   "action",
+   "star jumps"
+  ],
+  [
+   109.26,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   109.26,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   109.78,
+   "action",
+   "square jumps"
+  ],
+  [
+   109.78,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   109.78,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   110.66,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   110.66,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   110.66,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   110.66,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   112.63,
+   "new shot",
+   "the Color Lab dance"
+  ],
+  [
+   112.89,
+   "action",
+   "bloop dances"
+  ],
+  [
+   112.89,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   112.89,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   112.89,
+   "word",
+   "DANCE!"
+  ],
+  [
+   113.41,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   113.94,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   114.46,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   114.98,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   115.24,
+   "new shot",
+   "the Color Lab the last hit"
+  ],
+  [
+   115.5,
+   "action",
+   "bloop dances"
+  ],
+  [
+   115.5,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   115.5,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   115.5,
+   "action",
+   "heart dances"
+  ],
+  [
+   115.5,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   115.5,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   115.5,
+   "action",
+   "square dances"
+  ],
+  [
+   115.5,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   115.5,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   115.5,
+   "action",
+   "star dances"
+  ],
+  [
+   115.5,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   115.5,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   115.5,
+   "word",
+   "YOU DID IT!"
+  ],
+  [
+   118.31,
+   "new shot",
+   "the Color Lab goodbye"
+  ],
+  [
+   118.59,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   118.59,
+   "word",
+   "BYE-BYE!"
+  ],
+  [
+   118.98,
+   "action",
+   "Bloop waves"
+  ],
+  [
+   119.82,
+   "word",
+   "?"
+  ],
+  [
+   120.01,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   120.56,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   120.85,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   120.85,
+   "action",
+   "bloop turns purple"
+  ]
+ ],
+ "song": {
+  "T0": 4.0609166666666665,
+  "end": 113.9,
+  "bpm": 115.0,
+  "beat0": 0.31
+ },
+ "shots": [
+  {
+   "place": "blab",
+   "say": "What color am I? Let's mix some paint, and sing with me!",
+   "t0": 0.0,
+   "t1": 4.0609166666666665,
+   "v0": 0.42,
+   "dur": 3.2909166666666665,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.2
+    ],
+    [
+     "color",
+     0.2,
+     0.57
+    ],
+    [
+     "am",
+     0.57,
+     0.68
+    ],
+    [
+     "I?",
+     0.68,
+     1.0
+    ],
+    [
+     "Let's",
+     1.31,
+     1.56
+    ],
+    [
+     "mix",
+     1.56,
+     1.8
+    ],
+    [
+     "some",
+     1.8,
+     1.98
+    ],
+    [
+     "paint,",
+     1.98,
+     2.38
+    ],
+    [
+     "and",
+     2.38,
+     2.52
+    ],
+    [
+     "sing",
+     2.52,
+     2.82
+    ],
+    [
+     "with",
+     2.82,
+     3.02
+    ],
+    [
+     "me!",
+     3.02,
+     3.29
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook",
+   "who": "bloop",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "blab",
+   "say": "What color, what color, what color am I?",
+   "t0": 4.0609166666666665,
+   "t1": 8.023090579710145,
+   "v0": 4.200916666666666,
+   "dur": 4.0200000000000005,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.08
+    ],
+    [
+     "color,",
+     0.0,
+     0.66
+    ],
+    [
+     "what",
+     1.08,
+     1.16
+    ],
+    [
+     "color,",
+     1.08,
+     1.7
+    ],
+    [
+     "what",
+     1.9,
+     2.1
+    ],
+    [
+     "color",
+     2.1,
+     2.62
+    ],
+    [
+     "am",
+     2.62,
+     3.0
+    ],
+    [
+     "I?",
+     3.0,
+     4.02
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 1 1",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "Bloop can change color, wiggle and try!",
+   "t0": 8.023090579710145,
+   "t1": 12.457873188405799,
+   "v0": 8.220916666666668,
+   "dur": 4.26,
+   "words": [
+    [
+     "Bloop",
+     0.0,
+     0.54
+    ],
+    [
+     "can",
+     0.54,
+     0.7
+    ],
+    [
+     "change",
+     0.7,
+     1.08
+    ],
+    [
+     "color,",
+     1.08,
+     1.94
+    ],
+    [
+     "wiggle",
+     2.42,
+     2.66
+    ],
+    [
+     "and",
+     2.66,
+     3.06
+    ],
+    [
+     "try!",
+     3.06,
+     4.26
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 1 2",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "Mix two paints, one, two, three,",
+   "t0": 12.457873188405799,
+   "t1": 16.370916666666666,
+   "v0": 12.480916666666666,
+   "dur": 3.8599999999999994,
+   "words": [
+    [
+     "Mix",
+     0.0,
+     0.4
+    ],
+    [
+     "two",
+     0.4,
+     1.0
+    ],
+    [
+     "paints,",
+     1.0,
+     1.9
+    ],
+    [
+     "one,",
+     2.3,
+     2.82
+    ],
+    [
+     "two,",
+     2.84,
+     3.18
+    ],
+    [
+     "three,",
+     3.2,
+     3.86
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 1 3",
+   "who": "star",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "What color now? Come and sing with me!",
+   "t0": 16.370916666666666,
+   "t1": 20.80569927536232,
+   "v0": 16.600916666666667,
+   "dur": 4.400000000000002,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.42
+    ],
+    [
+     "color",
+     0.42,
+     0.84
+    ],
+    [
+     "now?",
+     0.84,
+     1.86
+    ],
+    [
+     "Come",
+     1.88,
+     2.0
+    ],
+    [
+     "and",
+     2.0,
+     2.36
+    ],
+    [
+     "sing",
+     2.36,
+     2.54
+    ],
+    [
+     "with",
+     2.54,
+     3.02
+    ],
+    [
+     "me!",
+     3.02,
+     4.4
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 1 4",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bmix",
+   "say": "A drop of red goes into me,",
+   "t0": 20.80569927536232,
+   "t1": 27.06656884057971,
+   "v0": 21.00091666666667,
+   "dur": 5.48,
+   "words": [
+    [
+     "A",
+     0.0,
+     2.0
+    ],
+    [
+     "drop",
+     2.0,
+     2.34
+    ],
+    [
+     "of",
+     2.34,
+     2.98
+    ],
+    [
+     "red",
+     2.98,
+     3.4
+    ],
+    [
+     "goes",
+     3.4,
+     4.06
+    ],
+    [
+     "into",
+     4.06,
+     4.76
+    ],
+    [
+     "me,",
+     4.76,
+     5.48
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "red goes in",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bmix",
+   "say": "Add some yellow, what will it be?",
+   "t0": 27.06656884057971,
+   "t1": 31.24048188405797,
+   "v0": 27.200916666666668,
+   "dur": 3.919999999999998,
+   "words": [
+    [
+     "Add",
+     0.0,
+     0.4
+    ],
+    [
+     "some",
+     0.4,
+     0.86
+    ],
+    [
+     "yellow,",
+     0.86,
+     1.96
+    ],
+    [
+     "what",
+     2.14,
+     2.32
+    ],
+    [
+     "will",
+     2.32,
+     2.68
+    ],
+    [
+     "it",
+     2.68,
+     2.92
+    ],
+    [
+     "be?",
+     2.92,
+     3.92
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "yellow goes in",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bmix",
+   "say": "Swirl it, swirl it, round and round,",
+   "t0": 31.24048188405797,
+   "t1": 35.67526449275362,
+   "v0": 31.400916666666667,
+   "dur": 3.6499999999999986,
+   "words": [
+    [
+     "Swirl",
+     0.0,
+     0.38
+    ],
+    [
+     "it,",
+     0.38,
+     0.98
+    ],
+    [
+     "swirl",
+     1.08,
+     1.3
+    ],
+    [
+     "it,",
+     1.3,
+     2.06
+    ],
+    [
+     "round",
+     2.16,
+     2.46
+    ],
+    [
+     "and",
+     2.64,
+     2.72
+    ],
+    [
+     "round,",
+     2.7,
+     3.65
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "swirl red and yellow",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "borchard",
+   "say": "Red and yellow, orange we found!",
+   "t0": 35.67526449275362,
+   "t1": 39.54091666666666,
+   "v0": 35.980916666666666,
+   "dur": 3.559999999999995,
+   "words": [
+    [
+     "Red",
+     0.0,
+     0.08
+    ],
+    [
+     "and",
+     0.0,
+     0.48
+    ],
+    [
+     "yellow,",
+     0.48,
+     1.36
+    ],
+    [
+     "orange",
+     2.12,
+     2.2
+    ],
+    [
+     "we",
+     2.12,
+     2.4
+    ],
+    [
+     "found!",
+     2.4,
+     3.56
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "orange!",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "borchard",
+   "say": "What color, what color, what color am I?",
+   "t0": 39.54091666666666,
+   "t1": 43.76222101449275,
+   "v0": 39.54091666666666,
+   "dur": 4.260000000000005,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.12
+    ],
+    [
+     "color,",
+     0.12,
+     0.82
+    ],
+    [
+     "what",
+     1.14,
+     1.22
+    ],
+    [
+     "color,",
+     1.2,
+     1.9
+    ],
+    [
+     "what",
+     2.08,
+     2.24
+    ],
+    [
+     "color",
+     2.24,
+     2.7
+    ],
+    [
+     "am",
+     2.7,
+     3.14
+    ],
+    [
+     "I?",
+     3.14,
+     4.26
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 2 1",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "borchard",
+   "say": "Bloop can change color, wiggle and try!",
+   "t0": 43.76222101449275,
+   "t1": 47.93613405797101,
+   "v0": 43.800916666666666,
+   "dur": 4.239999999999995,
+   "words": [
+    [
+     "Bloop",
+     0.0,
+     0.4
+    ],
+    [
+     "can",
+     0.4,
+     0.6
+    ],
+    [
+     "change",
+     0.6,
+     0.94
+    ],
+    [
+     "color,",
+     0.94,
+     1.94
+    ],
+    [
+     "wiggle",
+     2.28,
+     2.56
+    ],
+    [
+     "and",
+     2.56,
+     2.96
+    ],
+    [
+     "try!",
+     2.96,
+     4.24
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 2 2",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "borchard",
+   "say": "Mix two paints, one, two, three,",
+   "t0": 47.93613405797101,
+   "t1": 51.849177536231885,
+   "v0": 48.04091666666666,
+   "dur": 3.8000000000000043,
+   "words": [
+    [
+     "Mix",
+     0.0,
+     0.34
+    ],
+    [
+     "two",
+     0.34,
+     0.88
+    ],
+    [
+     "paints,",
+     0.88,
+     2.0
+    ],
+    [
+     "one,",
+     2.2,
+     2.76
+    ],
+    [
+     "two,",
+     2.76,
+     3.1
+    ],
+    [
+     "three,",
+     3.18,
+     3.8
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 2 3",
+   "who": "star",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "borchard",
+   "say": "What color now? Come and sing with me!",
+   "t0": 51.849177536231885,
+   "t1": 56.544829710144924,
+   "v0": 52.200916666666664,
+   "dur": 4.380000000000003,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.3
+    ],
+    [
+     "color",
+     0.3,
+     0.72
+    ],
+    [
+     "now?",
+     0.72,
+     1.66
+    ],
+    [
+     "Come",
+     1.66,
+     1.86
+    ],
+    [
+     "and",
+     1.86,
+     2.1
+    ],
+    [
+     "sing",
+     2.1,
+     2.4
+    ],
+    [
+     "with",
+     2.4,
+     2.92
+    ],
+    [
+     "me!",
+     2.92,
+     4.38
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 2 4",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bpond",
+   "say": "A drop of yellow, sunny and bright,",
+   "t0": 56.544829710144924,
+   "t1": 62.544829710144924,
+   "v0": 56.58091666666667,
+   "dur": 5.659999999999997,
+   "words": [
+    [
+     "A",
+     0.0,
+     1.92
+    ],
+    [
+     "drop",
+     1.92,
+     2.24
+    ],
+    [
+     "of",
+     2.24,
+     2.94
+    ],
+    [
+     "yellow,",
+     2.94,
+     3.92
+    ],
+    [
+     "sunny",
+     4.14,
+     4.42
+    ],
+    [
+     "and",
+     4.42,
+     4.82
+    ],
+    [
+     "bright,",
+     4.82,
+     5.66
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "yellow goes in 2",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bpond",
+   "say": "Add some blue and mix it right!",
+   "t0": 62.544829710144924,
+   "t1": 66.71874275362319,
+   "v0": 62.72091666666666,
+   "dur": 3.680000000000007,
+   "words": [
+    [
+     "Add",
+     0.0,
+     0.34
+    ],
+    [
+     "some",
+     0.34,
+     0.84
+    ],
+    [
+     "blue",
+     0.84,
+     1.26
+    ],
+    [
+     "and",
+     1.54,
+     1.88
+    ],
+    [
+     "mix",
+     1.88,
+     2.4
+    ],
+    [
+     "it",
+     2.4,
+     2.88
+    ],
+    [
+     "right!",
+     2.88,
+     3.68
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "blue goes in",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bpond",
+   "say": "Swirl it, swirl it, round and round,",
+   "t0": 66.71874275362319,
+   "t1": 70.89265579710145,
+   "v0": 67.02091666666666,
+   "dur": 3.460000000000001,
+   "words": [
+    [
+     "Swirl",
+     0.0,
+     0.26
+    ],
+    [
+     "it,",
+     0.26,
+     0.84
+    ],
+    [
+     "swirl",
+     0.98,
+     1.2
+    ],
+    [
+     "it,",
+     1.2,
+     1.76
+    ],
+    [
+     "round",
+     1.92,
+     2.32
+    ],
+    [
+     "and",
+     2.32,
+     2.7
+    ],
+    [
+     "round,",
+     2.7,
+     3.46
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "swirl yellow and blue",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bpond",
+   "say": "Yellow and blue, green we found!",
+   "t0": 70.89265579710145,
+   "t1": 75.06656884057972,
+   "v0": 71.08091666666667,
+   "dur": 4.079999999999998,
+   "words": [
+    [
+     "Yellow",
+     0.0,
+     0.3
+    ],
+    [
+     "and",
+     0.3,
+     0.74
+    ],
+    [
+     "blue,",
+     0.74,
+     1.34
+    ],
+    [
+     "green",
+     2.1,
+     2.34
+    ],
+    [
+     "we",
+     2.34,
+     2.74
+    ],
+    [
+     "found!",
+     2.74,
+     4.08
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "green!",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bnight",
+   "say": "Red and blue! (Red and blue!)",
+   "t0": 75.06656884057972,
+   "t1": 79.24048188405797,
+   "v0": 75.16091666666667,
+   "dur": 3.980000000000004,
+   "words": [
+    [
+     "Red",
+     0.0,
+     0.42
+    ],
+    [
+     "and",
+     0.42,
+     0.84
+    ],
+    [
+     "blue!",
+     0.84,
+     1.72
+    ],
+    [
+     "(Red",
+     1.72,
+     2.46
+    ],
+    [
+     "and",
+     2.46,
+     2.94
+    ],
+    [
+     "blue!)",
+     2.94,
+     3.98
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "red and blue",
+   "who": "heart",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bnight",
+   "say": "Mix them up! (Mix them up!)",
+   "t0": 79.24048188405797,
+   "t1": 83.41439492753624,
+   "v0": 79.36091666666667,
+   "dur": 3.700000000000003,
+   "words": [
+    [
+     "Mix",
+     0.0,
+     0.36
+    ],
+    [
+     "them",
+     0.36,
+     0.82
+    ],
+    [
+     "up!",
+     0.82,
+     2.04
+    ],
+    [
+     "(Mix",
+     2.14,
+     2.44
+    ],
+    [
+     "them",
+     2.44,
+     2.9
+    ],
+    [
+     "up!)",
+     2.9,
+     3.7
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "mix them up",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bnight",
+   "say": "Swirl, swirl, swirl! (Swirl, swirl, swirl!)",
+   "t0": 83.41439492753624,
+   "t1": 87.84917753623189,
+   "v0": 83.62091666666667,
+   "dur": 4.0,
+   "words": [
+    [
+     "Swirl,",
+     0.0,
+     0.46
+    ],
+    [
+     "swirl,",
+     0.56,
+     0.96
+    ],
+    [
+     "swirl!",
+     1.12,
+     1.98
+    ],
+    [
+     "(Swirl,",
+     1.98,
+     2.56
+    ],
+    [
+     "swirl,",
+     2.64,
+     3.04
+    ],
+    [
+     "swirl!)",
+     3.2,
+     4.0
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "swirl red and blue",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bnight",
+   "say": "Purple, purple, look at you!",
+   "t0": 87.84917753623189,
+   "t1": 91.50135144927536,
+   "v0": 88.14091666666667,
+   "dur": 2.3799999999999955,
+   "words": [
+    [
+     "Purple,",
+     0.0,
+     0.22
+    ],
+    [
+     "purple,",
+     0.7,
+     1.3
+    ],
+    [
+     "look",
+     1.64,
+     1.94
+    ],
+    [
+     "at",
+     2.06,
+     2.28
+    ],
+    [
+     "you!",
+     2.28,
+     2.38
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "purple!",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "What color, what color, what color are you?",
+   "t0": 91.50135144927536,
+   "t1": 95.89091666666667,
+   "v0": 91.66091666666667,
+   "dur": 4.230000000000004,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.22
+    ],
+    [
+     "color,",
+     0.22,
+     1.06
+    ],
+    [
+     "what",
+     1.12,
+     1.26
+    ],
+    [
+     "color,",
+     1.26,
+     1.94
+    ],
+    [
+     "what",
+     2.18,
+     2.3
+    ],
+    [
+     "color",
+     2.3,
+     2.76
+    ],
+    [
+     "are",
+     2.76,
+     3.08
+    ],
+    [
+     "you?",
+     3.08,
+     4.23
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "last chorus 1",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "Find something red, or yellow, or blue!",
+   "t0": 95.89091666666667,
+   "t1": 100.11004710144928,
+   "v0": 95.92091666666667,
+   "dur": 4.159999999999997,
+   "words": [
+    [
+     "Find",
+     0.0,
+     0.42
+    ],
+    [
+     "something",
+     0.42,
+     1.02
+    ],
+    [
+     "red,",
+     1.02,
+     1.68
+    ],
+    [
+     "or",
+     1.68,
+     2.1
+    ],
+    [
+     "yellow,",
+     2.1,
+     2.98
+    ],
+    [
+     "or",
+     2.98,
+     3.06
+    ],
+    [
+     "blue!",
+     2.98,
+     4.16
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "find something",
+   "who": "star",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "Mix two paints, one, two, three,",
+   "t0": 100.11004710144928,
+   "t1": 104.24091666666668,
+   "v0": 100.16091666666667,
+   "dur": 4.0800000000000125,
+   "words": [
+    [
+     "Mix",
+     0.0,
+     0.34
+    ],
+    [
+     "two",
+     0.34,
+     0.94
+    ],
+    [
+     "paints,",
+     0.94,
+     1.98
+    ],
+    [
+     "one,",
+     2.04,
+     2.82
+    ],
+    [
+     "two,",
+     2.82,
+     3.14
+    ],
+    [
+     "three,",
+     3.18,
+     4.08
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "last chorus 3",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "What color now? Come and show me!",
+   "t0": 104.24091666666668,
+   "t1": 108.4578731884058,
+   "v0": 104.24091666666668,
+   "dur": 4.199999999999989,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.42
+    ],
+    [
+     "color",
+     0.42,
+     0.84
+    ],
+    [
+     "now?",
+     0.84,
+     1.78
+    ],
+    [
+     "Come",
+     1.8,
+     1.98
+    ],
+    [
+     "and",
+     1.98,
+     2.4
+    ],
+    [
+     "show",
+     2.4,
+     2.9
+    ],
+    [
+     "me!",
+     2.9,
+     4.2
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "last chorus 4",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "Red, yellow, blue, and purple too!",
+   "t0": 108.4578731884058,
+   "t1": 112.63178623188406,
+   "v0": 108.50091666666667,
+   "dur": 3.969999999999999,
+   "words": [
+    [
+     "Red,",
+     0.0,
+     0.66
+    ],
+    [
+     "yellow,",
+     0.76,
+     1.14
+    ],
+    [
+     "blue,",
+     1.28,
+     1.68
+    ],
+    [
+     "and",
+     1.98,
+     2.16
+    ],
+    [
+     "purple",
+     2.16,
+     2.82
+    ],
+    [
+     "too!",
+     2.82,
+     3.97
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "red yellow blue purple",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "",
+   "t0": 112.63178623188406,
+   "t1": 115.24048188405797,
+   "v0": 112.63178623188406,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "dance",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "",
+   "t0": 115.24048188405797,
+   "t1": 117.96091666666668,
+   "v0": 115.24048188405797,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "the last hit",
+   "who": "bloop",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "blab",
+   "say": "Bye-bye, friends! What color can you find today?",
+   "t0": 118.31091666666667,
+   "t1": 121.73583333333333,
+   "v0": 118.43091666666668,
+   "dur": 2.9549166666666666,
+   "words": [
+    [
+     "Bye-bye,",
+     0.16,
+     0.55
+    ],
+    [
+     "friends!",
+     0.55,
+     1.11
+    ],
+    [
+     "What",
+     1.39,
+     1.58
+    ],
+    [
+     "color",
+     1.58,
+     1.86
+    ],
+    [
+     "can",
+     1.86,
+     2.03
+    ],
+    [
+     "you",
+     2.03,
+     2.13
+    ],
+    [
+     "find",
+     2.13,
+     2.42
+    ],
+    [
+     "today?",
+     2.42,
+     2.95
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "goodbye",
+   "who": "bloop",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

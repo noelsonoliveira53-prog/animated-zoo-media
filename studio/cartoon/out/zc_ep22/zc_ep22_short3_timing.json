@@ -1,0 +1,1635 @@
+{
+ "id": "zc_ep22_short3",
+ "total": 88.99520833333335,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.0,
+  "shots": 16,
+  "visual_changes": 79,
+  "mean_gap": 1.13,
+  "longest_gap": 5.47,
+  "longest_gap_at": 29.2,
+  "over_6s": [],
+  "places": [
+   "snowwood",
+   "zoo_eve",
+   "zoo",
+   "dawn_wood"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 9,
+  "longest_without_question": 18.1,
+  "first_words_at": 0.42,
+  "shot_mean": 5.56,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "158/158",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 22.1,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the edge of the wood on a snowy winter night hook: when?"
+  ],
+  [
+   0.2,
+   "action",
+   "the z's float"
+  ],
+  [
+   2.17,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "new shot",
+   "the edge of the wood on a snowy winter night secret 3"
+  ],
+  [
+   2.8,
+   "action",
+   "the z's float"
+  ],
+  [
+   4.19,
+   "word",
+   "3"
+  ],
+  [
+   7.7,
+   "word",
+   "?"
+  ],
+  [
+   8.12,
+   "new place",
+   "the picture board (blue) question 3a"
+  ],
+  [
+   9.08,
+   "sign",
+   "COOL"
+  ],
+  [
+   9.43,
+   "sign",
+   "HOT"
+  ],
+  [
+   10.85,
+   "thinking dot",
+   "1"
+  ],
+  [
+   11.52,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.2,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.68,
+   "answer",
+   "COOL"
+  ],
+  [
+   13.75,
+   "new shot",
+   "the picture board (blue) board: she cools down"
+  ],
+  [
+   15.2,
+   "action",
+   "the red line goes down"
+  ],
+  [
+   15.2,
+   "word",
+   "COOL!"
+  ],
+  [
+   18.75,
+   "new place",
+   "the picture board (pink) board: her heart slows"
+  ],
+  [
+   22.03,
+   "action",
+   "the heart beats"
+  ],
+  [
+   22.03,
+   "word",
+   "FAST!"
+  ],
+  [
+   24.45,
+   "action",
+   "the heart beats"
+  ],
+  [
+   24.45,
+   "word",
+   "SLOW..."
+  ],
+  [
+   25.62,
+   "new place",
+   "the zoo at sunset pat your chest"
+  ],
+  [
+   25.73,
+   "word",
+   "PAT, PAT!"
+  ],
+  [
+   26.59,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.22,
+   "action",
+   "milo hops"
+  ],
+  [
+   34.69,
+   "new place",
+   "the edge of the wood on a snowy winter night slow breaths"
+  ],
+  [
+   34.99,
+   "action",
+   "the nest breathes slowly"
+  ],
+  [
+   34.99,
+   "action",
+   "the z's float"
+  ],
+  [
+   35.66,
+   "word",
+   "SLOW!"
+  ],
+  [
+   38.44,
+   "new place",
+   "the zoo gate a slow breath"
+  ],
+  [
+   38.82,
+   "action",
+   "milo hops"
+  ],
+  [
+   39.65,
+   "word",
+   "IN, OUT!"
+  ],
+  [
+   41.01,
+   "action",
+   "milo hops"
+  ],
+  [
+   43.0,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.69,
+   "new place",
+   "the edge of the wood on a snowy winter night wakes a little"
+  ],
+  [
+   46.38,
+   "action",
+   "the z's stop"
+  ],
+  [
+   46.88,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   48.11,
+   "action",
+   "the z's come back"
+  ],
+  [
+   48.11,
+   "word",
+   "ZZZ..."
+  ],
+  [
+   48.58,
+   "action",
+   "the z's float"
+  ],
+  [
+   49.38,
+   "new place",
+   "the picture board question 3c"
+  ],
+  [
+   52.02,
+   "sign",
+   "SPRING"
+  ],
+  [
+   52.37,
+   "sign",
+   "SUMMER"
+  ],
+  [
+   53.97,
+   "thinking dot",
+   "1"
+  ],
+  [
+   54.64,
+   "thinking dot",
+   "2"
+  ],
+  [
+   55.31,
+   "thinking dot",
+   "3"
+  ],
+  [
+   55.8,
+   "answer",
+   "SPRING"
+  ],
+  [
+   56.88,
+   "new place",
+   "the edge of the wood at dawn spring: she wakes up"
+  ],
+  [
+   57.42,
+   "word",
+   "SPRING!"
+  ],
+  [
+   59.28,
+   "action",
+   "hazel walks"
+  ],
+  [
+   60.91,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   61.4,
+   "action",
+   "hazel nods"
+  ],
+  [
+   62.5,
+   "new place",
+   "the picture board (blue) board: autumn to spring"
+  ],
+  [
+   62.61,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   63.13,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   63.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   64.99,
+   "word",
+   "ZZZ..."
+  ],
+  [
+   67.5,
+   "new place",
+   "the zoo at sunset big stretch"
+  ],
+  [
+   67.84,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.84,
+   "word",
+   "STRETCH!"
+  ],
+  [
+   68.4,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.59,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.84,
+   "action",
+   "milo hops"
+  ],
+  [
+   74.38,
+   "new place",
+   "the edge of the wood at dawn say it: spring"
+  ],
+  [
+   74.67,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   77.4,
+   "action",
+   "hazel nods"
+  ],
+  [
+   78.12,
+   "new place",
+   "the picture board (pink) question 3b"
+  ],
+  [
+   78.62,
+   "action",
+   "the heart beats"
+  ],
+  [
+   81.53,
+   "sign",
+   "FAST"
+  ],
+  [
+   81.88,
+   "sign",
+   "SLOW"
+  ],
+  [
+   83.46,
+   "thinking dot",
+   "1"
+  ],
+  [
+   84.14,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.81,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.3,
+   "answer",
+   "SLOW"
+  ],
+  [
+   86.56,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   86.56,
+   "new place",
+   "the edge of the wood at dawn you remembered"
+  ],
+  [
+   86.72,
+   "action",
+   "hazel nods"
+  ],
+  [
+   87.49,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "snowwood",
+   "say": "When does a hedgehog wake up?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.75375,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.19
+    ],
+    [
+     "does",
+     0.19,
+     0.36
+    ],
+    [
+     "a",
+     0.36,
+     0.4
+    ],
+    [
+     "hedgehog",
+     0.4,
+     1.14
+    ],
+    [
+     "wake",
+     1.14,
+     1.41
+    ],
+    [
+     "up?",
+     1.41,
+     1.75
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: when?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowwood",
+   "say": "Sleepy secret number three! What happens to Hazel when she hibernates?",
+   "t0": 2.5,
+   "t1": 8.125,
+   "v0": 2.71375,
+   "dur": 4.987708333333333,
+   "words": [
+    [
+     "Sleepy",
+     0.0,
+     0.58
+    ],
+    [
+     "secret",
+     0.58,
+     1.17
+    ],
+    [
+     "number",
+     1.17,
+     1.48
+    ],
+    [
+     "three!",
+     1.48,
+     2.02
+    ],
+    [
+     "What",
+     2.47,
+     2.62
+    ],
+    [
+     "happens",
+     2.62,
+     3.09
+    ],
+    [
+     "to",
+     3.09,
+     3.18
+    ],
+    [
+     "Hazel",
+     3.18,
+     3.77
+    ],
+    [
+     "when",
+     3.77,
+     3.93
+    ],
+    [
+     "she",
+     3.93,
+     4.1
+    ],
+    [
+     "hibernates?",
+     4.1,
+     4.988
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Does her body get cool, or hot?",
+   "t0": 8.125,
+   "t1": 13.75,
+   "v0": 8.241458333333332,
+   "dur": 2.1209166666666666,
+   "words": [
+    [
+     "Does",
+     0.01,
+     0.19
+    ],
+    [
+     "her",
+     0.19,
+     0.27
+    ],
+    [
+     "body",
+     0.27,
+     0.64
+    ],
+    [
+     "get",
+     0.64,
+     0.84
+    ],
+    [
+     "cool,",
+     0.84,
+     1.47
+    ],
+    [
+     "or",
+     1.47,
+     1.56
+    ],
+    [
+     "hot?",
+     1.56,
+     2.12
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Cool! Her body cools down, much cooler than when she is awake.",
+   "t0": 13.75,
+   "t1": 18.75,
+   "v0": 14.102374999999997,
+   "dur": 4.375416666666666,
+   "words": [
+    [
+     "Cool!",
+     0.01,
+     0.6
+    ],
+    [
+     "Her",
+     0.6,
+     0.72
+    ],
+    [
+     "body",
+     0.72,
+     1.1
+    ],
+    [
+     "cools",
+     1.1,
+     1.51
+    ],
+    [
+     "down,",
+     1.51,
+     2.05
+    ],
+    [
+     "much",
+     2.44,
+     2.72
+    ],
+    [
+     "cooler",
+     2.72,
+     3.18
+    ],
+    [
+     "than",
+     3.18,
+     3.33
+    ],
+    [
+     "when",
+     3.33,
+     3.47
+    ],
+    [
+     "she",
+     3.47,
+     3.68
+    ],
+    [
+     "is",
+     3.68,
+     3.81
+    ],
+    [
+     "awake.",
+     3.81,
+     4.37
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: she cools down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Her heart slows down too. Awake, it beats fast! Asleep, it beats very slowly.",
+   "t0": 18.75,
+   "t1": 25.625,
+   "v0": 19.017791666666664,
+   "dur": 6.1695,
+   "words": [
+    [
+     "Her",
+     0.0,
+     0.14
+    ],
+    [
+     "heart",
+     0.14,
+     0.45
+    ],
+    [
+     "slows",
+     0.45,
+     0.93
+    ],
+    [
+     "down",
+     0.93,
+     1.24
+    ],
+    [
+     "too.",
+     1.24,
+     1.68
+    ],
+    [
+     "Awake,",
+     2.11,
+     2.53
+    ],
+    [
+     "it",
+     2.53,
+     2.7
+    ],
+    [
+     "beats",
+     2.7,
+     3.01
+    ],
+    [
+     "fast!",
+     3.01,
+     3.65
+    ],
+    [
+     "Asleep,",
+     4.03,
+     4.6
+    ],
+    [
+     "it",
+     4.6,
+     4.8
+    ],
+    [
+     "beats",
+     4.8,
+     5.09
+    ],
+    [
+     "very",
+     5.09,
+     5.43
+    ],
+    [
+     "slowly.",
+     5.43,
+     6.17
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: her heart slows",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Pat your chest fast, like Hazel awake. Now slowly, like Hazel asleep.",
+   "t0": 25.625,
+   "t1": 34.6875,
+   "v0": 25.727291666666666,
+   "dur": 5.5,
+   "words": [
+    [
+     "Pat",
+     0.0,
+     0.27
+    ],
+    [
+     "your",
+     0.27,
+     0.38
+    ],
+    [
+     "chest",
+     0.38,
+     0.86
+    ],
+    [
+     "fast,",
+     0.86,
+     1.47
+    ],
+    [
+     "like",
+     1.47,
+     1.68
+    ],
+    [
+     "Hazel",
+     1.68,
+     2.09
+    ],
+    [
+     "awake.",
+     2.09,
+     2.62
+    ],
+    [
+     "Now",
+     3.18,
+     3.49
+    ],
+    [
+     "slowly,",
+     3.49,
+     4.3
+    ],
+    [
+     "like",
+     4.3,
+     4.5
+    ],
+    [
+     "Hazel",
+     4.5,
+     4.9
+    ],
+    [
+     "asleep.",
+     4.9,
+     5.5
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "pat your chest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowwood",
+   "say": "She breathes very slowly, too. In, and out.",
+   "t0": 34.6875,
+   "t1": 38.4375,
+   "v0": 34.767291666666665,
+   "dur": 3.2005833333333333,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.22
+    ],
+    [
+     "breathes",
+     0.22,
+     0.59
+    ],
+    [
+     "very",
+     0.59,
+     0.89
+    ],
+    [
+     "slowly,",
+     0.89,
+     1.43
+    ],
+    [
+     "too.",
+     1.43,
+     1.88
+    ],
+    [
+     "In,",
+     2.25,
+     2.59
+    ],
+    [
+     "and",
+     2.59,
+     2.76
+    ],
+    [
+     "out.",
+     2.76,
+     3.2
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "slow breaths",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Take a big, slow breath. In, and out.",
+   "t0": 38.4375,
+   "t1": 44.6875,
+   "v0": 38.507875,
+   "dur": 2.97175,
+   "words": [
+    [
+     "Take",
+     0.0,
+     0.25
+    ],
+    [
+     "a",
+     0.25,
+     0.31
+    ],
+    [
+     "big,",
+     0.31,
+     0.7
+    ],
+    [
+     "slow",
+     0.7,
+     1.14
+    ],
+    [
+     "breath.",
+     1.14,
+     1.65
+    ],
+    [
+     "In,",
+     1.98,
+     2.32
+    ],
+    [
+     "and",
+     2.32,
+     2.5
+    ],
+    [
+     "out.",
+     2.5,
+     2.97
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "a slow breath",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowwood",
+   "say": "Now and then, Hazel wakes up a little, then goes back to sleep.",
+   "t0": 44.6875,
+   "t1": 49.375,
+   "v0": 45.019625,
+   "dur": 4.133916666666667,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.36
+    ],
+    [
+     "and",
+     0.36,
+     0.49
+    ],
+    [
+     "then,",
+     0.49,
+     0.86
+    ],
+    [
+     "Hazel",
+     0.86,
+     1.36
+    ],
+    [
+     "wakes",
+     1.36,
+     1.69
+    ],
+    [
+     "up",
+     1.69,
+     1.83
+    ],
+    [
+     "a",
+     1.83,
+     1.86
+    ],
+    [
+     "little,",
+     1.86,
+     2.19
+    ],
+    [
+     "then",
+     2.56,
+     2.77
+    ],
+    [
+     "goes",
+     2.77,
+     3.09
+    ],
+    [
+     "back",
+     3.09,
+     3.44
+    ],
+    [
+     "to",
+     3.44,
+     3.56
+    ],
+    [
+     "sleep.",
+     3.56,
+     4.13
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "wakes a little",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. When does Hazel wake up? In spring, or in summer?",
+   "t0": 49.375,
+   "t1": 56.875,
+   "v0": 49.69354166666666,
+   "dur": 3.78525,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.47
+    ],
+    [
+     "When",
+     0.47,
+     0.66
+    ],
+    [
+     "does",
+     0.66,
+     0.83
+    ],
+    [
+     "Hazel",
+     0.83,
+     1.22
+    ],
+    [
+     "wake",
+     1.22,
+     1.51
+    ],
+    [
+     "up?",
+     1.51,
+     1.84
+    ],
+    [
+     "In",
+     2.19,
+     2.33
+    ],
+    [
+     "spring,",
+     2.33,
+     2.96
+    ],
+    [
+     "or",
+     2.96,
+     3.15
+    ],
+    [
+     "in",
+     3.15,
+     3.28
+    ],
+    [
+     "summer?",
+     3.28,
+     3.78
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dawn_wood",
+   "say": "In spring! Hazel wakes up, and comes out of her nest. Hello, Hazel!",
+   "t0": 56.875,
+   "t1": 62.5,
+   "v0": 57.21879166666666,
+   "dur": 4.834,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.2
+    ],
+    [
+     "spring!",
+     0.2,
+     0.96
+    ],
+    [
+     "Hazel",
+     0.96,
+     1.37
+    ],
+    [
+     "wakes",
+     1.37,
+     1.67
+    ],
+    [
+     "up,",
+     1.67,
+     1.91
+    ],
+    [
+     "and",
+     1.91,
+     2.06
+    ],
+    [
+     "comes",
+     2.06,
+     2.41
+    ],
+    [
+     "out",
+     2.41,
+     2.49
+    ],
+    [
+     "of",
+     2.49,
+     2.57
+    ],
+    [
+     "her",
+     2.57,
+     2.66
+    ],
+    [
+     "nest.",
+     2.66,
+     3.22
+    ],
+    [
+     "Hello,",
+     3.69,
+     4.18
+    ],
+    [
+     "Hazel!",
+     4.18,
+     4.83
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "spring: she wakes up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Autumn, winter, spring! She sleeps from late autumn until spring.",
+   "t0": 62.5,
+   "t1": 67.5,
+   "v0": 62.59279166666666,
+   "dur": 4.700916666666667,
+   "words": [
+    [
+     "Autumn,",
+     0.02,
+     0.54
+    ],
+    [
+     "winter,",
+     0.54,
+     1.11
+    ],
+    [
+     "spring!",
+     1.11,
+     1.81
+    ],
+    [
+     "She",
+     2.22,
+     2.4
+    ],
+    [
+     "sleeps",
+     2.4,
+     2.8
+    ],
+    [
+     "from",
+     2.8,
+     2.95
+    ],
+    [
+     "late",
+     2.95,
+     3.26
+    ],
+    [
+     "autumn",
+     3.26,
+     3.71
+    ],
+    [
+     "until",
+     3.71,
+     4.05
+    ],
+    [
+     "spring.",
+     4.05,
+     4.7
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: autumn to spring",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Stretch up high, like Hazel waking up! Big stretch!",
+   "t0": 67.5,
+   "t1": 74.375,
+   "v0": 67.83370833333333,
+   "dur": 3.682,
+   "words": [
+    [
+     "Stretch",
+     0.01,
+     0.41
+    ],
+    [
+     "up",
+     0.41,
+     0.57
+    ],
+    [
+     "high,",
+     0.57,
+     1.13
+    ],
+    [
+     "like",
+     1.13,
+     1.3
+    ],
+    [
+     "Hazel",
+     1.3,
+     1.71
+    ],
+    [
+     "waking",
+     1.71,
+     2.17
+    ],
+    [
+     "up!",
+     2.17,
+     2.47
+    ],
+    [
+     "Big",
+     2.76,
+     3.0
+    ],
+    [
+     "stretch!",
+     3.0,
+     3.68
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "big stretch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dawn_wood",
+   "say": "Say it with me. In spring, Hazel wakes up!",
+   "t0": 74.375,
+   "t1": 78.125,
+   "v0": 74.65570833333334,
+   "dur": 3.082291666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.9
+    ],
+    [
+     "In",
+     1.2,
+     1.33
+    ],
+    [
+     "spring,",
+     1.33,
+     1.92
+    ],
+    [
+     "Hazel",
+     1.92,
+     2.4
+    ],
+    [
+     "wakes",
+     2.4,
+     2.74
+    ],
+    [
+     "up!",
+     2.74,
+     3.08
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: spring",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Quick check! When Hazel hibernates, does her heart beat fast, or slow?",
+   "t0": 78.125,
+   "t1": 86.5625,
+   "v0": 78.278,
+   "dur": 4.699208333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.82
+    ],
+    [
+     "When",
+     0.82,
+     0.95
+    ],
+    [
+     "Hazel",
+     0.95,
+     1.37
+    ],
+    [
+     "hibernates,",
+     1.37,
+     2.18
+    ],
+    [
+     "does",
+     2.41,
+     2.57
+    ],
+    [
+     "her",
+     2.57,
+     2.67
+    ],
+    [
+     "heart",
+     2.67,
+     2.99
+    ],
+    [
+     "beat",
+     2.99,
+     3.25
+    ],
+    [
+     "fast,",
+     3.25,
+     3.94
+    ],
+    [
+     "or",
+     3.94,
+     4.1
+    ],
+    [
+     "slow?",
+     4.1,
+     4.699
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dawn_wood",
+   "say": "Slow! You remembered!",
+   "t0": 86.5625,
+   "t1": 88.59520833333335,
+   "v0": 86.71720833333335,
+   "dur": 1.458,
+   "words": [
+    [
+     "Slow!",
+     0.0,
+     0.57
+    ],
+    [
+     "You",
+     0.67,
+     0.77
+    ],
+    [
+     "remembered!",
+     0.77,
+     1.458
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

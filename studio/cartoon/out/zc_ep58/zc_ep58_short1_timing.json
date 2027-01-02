@@ -1,0 +1,2220 @@
+{
+ "id": "zc_ep58_short1",
+ "total": 93.61037500000006,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.6,
+  "shots": 15,
+  "visual_changes": 106,
+  "mean_gap": 0.88,
+  "longest_gap": 3.88,
+  "longest_gap_at": 18.8,
+  "over_6s": [],
+  "places": [
+   "rh_sav",
+   "rh_hole",
+   "rh_bush"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.6,
+  "first_words_at": 0.42,
+  "shot_mean": 6.24,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "250/250",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 42.5,
+   "onset_err_max_ms": 380.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the golden savanna hook: what is it made of?"
+  ],
+  [
+   0.02,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   1.56,
+   "action",
+   "mama nods"
+  ],
+  [
+   3.39,
+   "action",
+   "Mama's ear twitches"
+  ],
+  [
+   3.77,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new place",
+   "the water hole morning: Tumble drinks"
+  ],
+  [
+   4.71,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   4.79,
+   "action",
+   "milo flies"
+  ],
+  [
+   5.17,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   5.17,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   8.86,
+   "action",
+   "Tumble bends down to drink"
+  ],
+  [
+   8.86,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   10.42,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   11.56,
+   "word",
+   "SLURP!"
+  ],
+  [
+   12.5,
+   "new place",
+   "the golden savanna Tumble: something pointy"
+  ],
+  [
+   12.52,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   13.6,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   14.51,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   14.99,
+   "word",
+   "POINTY?"
+  ],
+  [
+   17.0,
+   "action",
+   "tumble hops"
+  ],
+  [
+   17.66,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the golden savanna the pointy thing in the grass"
+  ],
+  [
+   18.54,
+   "action",
+   "it bobs up and down"
+  ],
+  [
+   18.54,
+   "action",
+   "the pointy thing slides along"
+  ],
+  [
+   18.8,
+   "action",
+   "the grass sways"
+  ],
+  [
+   18.8,
+   "word",
+   "SWISH!"
+  ],
+  [
+   22.68,
+   "word",
+   "CLOSER..."
+  ],
+  [
+   24.69,
+   "new shot",
+   "the golden savanna Tumble: trees don't walk"
+  ],
+  [
+   24.71,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   24.98,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   24.98,
+   "word",
+   "A STICK?"
+  ],
+  [
+   26.32,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   26.76,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   27.79,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   27.79,
+   "action",
+   "tumble nods"
+  ],
+  [
+   28.75,
+   "new shot",
+   "the golden savanna Mama Rhino and Juno step out"
+  ],
+  [
+   28.77,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   28.85,
+   "action",
+   "mama walks"
+  ],
+  [
+   29.15,
+   "action",
+   "juno walks"
+  ],
+  [
+   31.06,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   31.06,
+   "word",
+   "A RHINO!"
+  ],
+  [
+   34.64,
+   "action",
+   "juno hops"
+  ],
+  [
+   35.27,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   36.25,
+   "new shot",
+   "the golden savanna Mama: two horns"
+  ],
+  [
+   36.27,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   36.57,
+   "action",
+   "mama nods"
+  ],
+  [
+   38.44,
+   "action",
+   "Mama lifts her horn"
+  ],
+  [
+   39.75,
+   "word",
+   "2 HORNS"
+  ],
+  [
+   42.16,
+   "action",
+   "Mama tips her head to show the small horn"
+  ],
+  [
+   43.75,
+   "new shot",
+   "the golden savanna Juno: a teeny tiny horn"
+  ],
+  [
+   43.77,
+   "action",
+   "juno looks happy"
+  ],
+  [
+   44.59,
+   "action",
+   "juno hops"
+  ],
+  [
+   45.04,
+   "action",
+   "Juno shows her tiny horn"
+  ],
+  [
+   46.1,
+   "word",
+   "TEENY TINY!"
+  ],
+  [
+   47.49,
+   "action",
+   "juno nods"
+  ],
+  [
+   48.44,
+   "new place",
+   "the picture board (blue) fact: born with no horn"
+  ],
+  [
+   49.94,
+   "action",
+   "the newborn"
+  ],
+  [
+   50.99,
+   "word",
+   "NO HORN"
+  ],
+  [
+   53.16,
+   "action",
+   "a little bump shows"
+  ],
+  [
+   54.33,
+   "word",
+   "A BUMP"
+  ],
+  [
+   56.08,
+   "action",
+   "a big horn"
+  ],
+  [
+   57.0,
+   "word",
+   "BIG!"
+  ],
+  [
+   58.12,
+   "new place",
+   "the golden savanna Tumble touches the horn"
+  ],
+  [
+   58.15,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   58.23,
+   "action",
+   "Mama lowers her horn"
+  ],
+  [
+   58.59,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   59.21,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   59.21,
+   "word",
+   "OOH!"
+  ],
+  [
+   59.72,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   61.25,
+   "action",
+   "tumble hops"
+  ],
+  [
+   62.5,
+   "new place",
+   "the picture board fact: keratin, like hair and nails"
+  ],
+  [
+   65.33,
+   "action",
+   "the horn"
+  ],
+  [
+   66.34,
+   "word",
+   "KERATIN"
+  ],
+  [
+   69.11,
+   "action",
+   "a lock of hair"
+  ],
+  [
+   69.11,
+   "word",
+   "HAIR"
+  ],
+  [
+   69.95,
+   "action",
+   "a hand with fingernails"
+  ],
+  [
+   69.95,
+   "word",
+   "NAILS"
+  ],
+  [
+   71.25,
+   "new place",
+   "the golden savanna Mama: it keeps growing"
+  ],
+  [
+   71.27,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   73.38,
+   "action",
+   "Mama holds her horn up high"
+  ],
+  [
+   74.16,
+   "word",
+   "GROWING!"
+  ],
+  [
+   75.36,
+   "action",
+   "mama nods"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the golden savanna Tumble: what can a horn do? (the goal)"
+  ],
+  [
+   76.58,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   77.05,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   78.46,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   79.96,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   80.11,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   80.89,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   80.89,
+   "word",
+   "WHAT FOR?"
+  ],
+  [
+   81.88,
+   "new shot",
+   "the golden savanna Mama: spend the day with us"
+  ],
+  [
+   81.89,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   83.11,
+   "action",
+   "mama nods"
+  ],
+  [
+   84.22,
+   "word",
+   "COME ALONG!"
+  ],
+  [
+   84.89,
+   "action",
+   "Mama's ear twitches"
+  ],
+  [
+   86.37,
+   "action",
+   "mama nods"
+  ],
+  [
+   87.5,
+   "new place",
+   "the bushy savanna off they go"
+  ],
+  [
+   87.52,
+   "action",
+   "juno looks happy"
+  ],
+  [
+   87.52,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   87.6,
+   "action",
+   "juno walks"
+  ],
+  [
+   87.6,
+   "action",
+   "mama walks"
+  ],
+  [
+   87.6,
+   "action",
+   "milo flies"
+  ],
+  [
+   87.6,
+   "action",
+   "tumble walks"
+  ],
+  [
+   87.64,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   90.75,
+   "action",
+   "juno hops"
+  ],
+  [
+   92.26,
+   "action",
+   "tumble's trunk moves"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "rh_sav",
+   "say": "Look at this big, pointy horn! What do you think it's made of?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.9887083333333333,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.32
+    ],
+    [
+     "at",
+     0.32,
+     0.43
+    ],
+    [
+     "this",
+     0.43,
+     0.68
+    ],
+    [
+     "big,",
+     0.68,
+     1.14
+    ],
+    [
+     "pointy",
+     1.14,
+     1.75
+    ],
+    [
+     "horn!",
+     1.75,
+     2.27
+    ],
+    [
+     "What",
+     2.66,
+     2.77
+    ],
+    [
+     "do",
+     2.77,
+     2.84
+    ],
+    [
+     "you",
+     2.84,
+     2.97
+    ],
+    [
+     "think",
+     2.97,
+     3.19
+    ],
+    [
+     "it's",
+     3.19,
+     3.35
+    ],
+    [
+     "made",
+     3.35,
+     3.64
+    ],
+    [
+     "of?",
+     3.64,
+     3.989
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: what is it made of?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_hole",
+   "say": "Good morning, savanna! Tumble the baby elephant is at the water hole, having a long, cool drink.",
+   "t0": 4.6875,
+   "t1": 12.5,
+   "v0": 4.948708333333333,
+   "dur": 7.128916666666667,
+   "words": [
+    [
+     "Good",
+     0.01,
+     0.22
+    ],
+    [
+     "morning,",
+     0.22,
+     0.71
+    ],
+    [
+     "savanna!",
+     0.71,
+     1.41
+    ],
+    [
+     "Tumble",
+     2.02,
+     2.43
+    ],
+    [
+     "the",
+     2.43,
+     2.53
+    ],
+    [
+     "baby",
+     2.53,
+     2.92
+    ],
+    [
+     "elephant",
+     2.92,
+     3.56
+    ],
+    [
+     "is",
+     3.56,
+     3.74
+    ],
+    [
+     "at",
+     3.74,
+     3.83
+    ],
+    [
+     "the",
+     3.83,
+     3.91
+    ],
+    [
+     "water",
+     3.91,
+     4.27
+    ],
+    [
+     "hole,",
+     4.27,
+     4.72
+    ],
+    [
+     "having",
+     5.06,
+     5.41
+    ],
+    [
+     "a",
+     5.41,
+     5.47
+    ],
+    [
+     "long,",
+     5.47,
+     6.15
+    ],
+    [
+     "cool",
+     6.15,
+     6.61
+    ],
+    [
+     "drink.",
+     6.61,
+     7.129
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "morning: Tumble drinks",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Slurp! Milo, look over there. Something pointy is sliding along, right above the tall grass!",
+   "t0": 12.5,
+   "t1": 18.4375,
+   "v0": 12.617625,
+   "dur": 5.630625,
+   "words": [
+    [
+     "Slurp!",
+     0.01,
+     0.46
+    ],
+    [
+     "Milo,",
+     0.46,
+     0.98
+    ],
+    [
+     "look",
+     0.98,
+     1.24
+    ],
+    [
+     "over",
+     1.24,
+     1.49
+    ],
+    [
+     "there.",
+     1.49,
+     1.89
+    ],
+    [
+     "Something",
+     1.89,
+     2.37
+    ],
+    [
+     "pointy",
+     2.37,
+     2.87
+    ],
+    [
+     "is",
+     2.87,
+     2.94
+    ],
+    [
+     "sliding",
+     2.94,
+     3.49
+    ],
+    [
+     "along,",
+     3.49,
+     3.99
+    ],
+    [
+     "right",
+     3.99,
+     4.38
+    ],
+    [
+     "above",
+     4.38,
+     4.65
+    ],
+    [
+     "the",
+     4.65,
+     4.74
+    ],
+    [
+     "tall",
+     4.74,
+     5.04
+    ],
+    [
+     "grass!",
+     5.04,
+     5.63
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble: something pointy",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Swish, swish, goes the grass. And the pointy thing comes closer, and closer.",
+   "t0": 18.4375,
+   "t1": 24.6875,
+   "v0": 18.78825,
+   "dur": 5.413833333333334,
+   "words": [
+    [
+     "Swish,",
+     0.01,
+     0.57
+    ],
+    [
+     "swish,",
+     0.57,
+     1.1
+    ],
+    [
+     "goes",
+     1.1,
+     1.41
+    ],
+    [
+     "the",
+     1.41,
+     1.49
+    ],
+    [
+     "grass.",
+     1.49,
+     2.13
+    ],
+    [
+     "And",
+     2.66,
+     2.78
+    ],
+    [
+     "the",
+     2.78,
+     2.85
+    ],
+    [
+     "pointy",
+     2.85,
+     3.34
+    ],
+    [
+     "thing",
+     3.34,
+     3.58
+    ],
+    [
+     "comes",
+     3.58,
+     3.89
+    ],
+    [
+     "closer,",
+     3.89,
+     4.56
+    ],
+    [
+     "and",
+     4.56,
+     4.76
+    ],
+    [
+     "closer.",
+     4.76,
+     5.41
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the pointy thing in the grass",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Is it a stick? Is it a skinny little tree? No... trees don't walk!",
+   "t0": 24.6875,
+   "t1": 28.75,
+   "v0": 24.742083333333337,
+   "dur": 3.550375,
+   "words": [
+    [
+     "Is",
+     0.0,
+     0.14
+    ],
+    [
+     "it",
+     0.14,
+     0.21
+    ],
+    [
+     "a",
+     0.21,
+     0.24
+    ],
+    [
+     "stick?",
+     0.24,
+     0.67
+    ],
+    [
+     "Is",
+     0.67,
+     0.84
+    ],
+    [
+     "it",
+     0.84,
+     0.9
+    ],
+    [
+     "a",
+     0.9,
+     0.94
+    ],
+    [
+     "skinny",
+     0.94,
+     1.35
+    ],
+    [
+     "little",
+     1.35,
+     1.58
+    ],
+    [
+     "tree?",
+     1.58,
+     2.02
+    ],
+    [
+     "No...",
+     2.02,
+     2.54
+    ],
+    [
+     "trees",
+     2.54,
+     2.87
+    ],
+    [
+     "don't",
+     2.87,
+     3.05
+    ],
+    [
+     "walk!",
+     3.05,
+     3.55
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble: trees don't walk",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Out of the grass steps a big mama rhino. And trotting along beside her comes her little calf, Juno.",
+   "t0": 28.75,
+   "t1": 36.25,
+   "v0": 28.83245833333334,
+   "dur": 6.965708333333334,
+   "words": [
+    [
+     "Out",
+     0.01,
+     0.16
+    ],
+    [
+     "of",
+     0.16,
+     0.27
+    ],
+    [
+     "the",
+     0.27,
+     0.36
+    ],
+    [
+     "grass",
+     0.36,
+     0.98
+    ],
+    [
+     "steps",
+     0.98,
+     1.34
+    ],
+    [
+     "a",
+     1.34,
+     1.38
+    ],
+    [
+     "big",
+     1.38,
+     1.78
+    ],
+    [
+     "mama",
+     1.78,
+     2.23
+    ],
+    [
+     "rhino.",
+     2.23,
+     2.91
+    ],
+    [
+     "And",
+     3.47,
+     3.59
+    ],
+    [
+     "trotting",
+     3.59,
+     4.08
+    ],
+    [
+     "along",
+     4.08,
+     4.46
+    ],
+    [
+     "beside",
+     4.46,
+     4.89
+    ],
+    [
+     "her",
+     4.89,
+     5.12
+    ],
+    [
+     "comes",
+     5.12,
+     5.51
+    ],
+    [
+     "her",
+     5.51,
+     5.58
+    ],
+    [
+     "little",
+     5.58,
+     5.81
+    ],
+    [
+     "calf,",
+     5.81,
+     6.44
+    ],
+    [
+     "Juno.",
+     6.44,
+     6.966
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama Rhino and Juno step out",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Good morning, little elephant! That's my horn. I have two, see? A big one in front, and a small one behind.",
+   "t0": 36.25,
+   "t1": 43.75,
+   "v0": 36.33816666666667,
+   "dur": 6.988958333333334,
+   "words": [
+    [
+     "Good",
+     0.03,
+     0.23
+    ],
+    [
+     "morning,",
+     0.23,
+     0.7
+    ],
+    [
+     "little",
+     0.7,
+     0.93
+    ],
+    [
+     "elephant!",
+     0.93,
+     1.69
+    ],
+    [
+     "That's",
+     1.69,
+     1.95
+    ],
+    [
+     "my",
+     1.95,
+     2.1
+    ],
+    [
+     "horn.",
+     2.1,
+     2.61
+    ],
+    [
+     "I",
+     3.07,
+     3.19
+    ],
+    [
+     "have",
+     3.19,
+     3.41
+    ],
+    [
+     "two,",
+     3.41,
+     3.67
+    ],
+    [
+     "see?",
+     3.67,
+     4.15
+    ],
+    [
+     "A",
+     4.56,
+     4.62
+    ],
+    [
+     "big",
+     4.62,
+     4.85
+    ],
+    [
+     "one",
+     4.85,
+     5.0
+    ],
+    [
+     "in",
+     5.0,
+     5.09
+    ],
+    [
+     "front,",
+     5.09,
+     5.65
+    ],
+    [
+     "and",
+     5.65,
+     5.79
+    ],
+    [
+     "a",
+     5.79,
+     5.82
+    ],
+    [
+     "small",
+     5.82,
+     6.19
+    ],
+    [
+     "one",
+     6.19,
+     6.33
+    ],
+    [
+     "behind.",
+     6.33,
+     6.989
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama: two horns",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "And I have one, too! See? It's teeny tiny, because I'm still a baby.",
+   "t0": 43.75,
+   "t1": 48.4375,
+   "v0": 43.86712500000001,
+   "dur": 4.166166666666666,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.12
+    ],
+    [
+     "I",
+     0.12,
+     0.18
+    ],
+    [
+     "have",
+     0.18,
+     0.49
+    ],
+    [
+     "one,",
+     0.49,
+     0.72
+    ],
+    [
+     "too!",
+     0.72,
+     1.17
+    ],
+    [
+     "See?",
+     1.17,
+     1.67
+    ],
+    [
+     "It's",
+     2.04,
+     2.23
+    ],
+    [
+     "teeny",
+     2.23,
+     2.52
+    ],
+    [
+     "tiny,",
+     2.52,
+     2.93
+    ],
+    [
+     "because",
+     2.93,
+     3.19
+    ],
+    [
+     "I'm",
+     3.19,
+     3.33
+    ],
+    [
+     "still",
+     3.33,
+     3.59
+    ],
+    [
+     "a",
+     3.59,
+     3.62
+    ],
+    [
+     "baby.",
+     3.62,
+     4.166
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Juno: a teeny tiny horn",
+   "who": "juno",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "When a baby rhino is born, it has no horn at all. After a month or two, a little bump shows. And then it grows, and grows!",
+   "t0": 48.4375,
+   "t1": 58.125,
+   "v0": 48.57329166666668,
+   "dur": 9.156375,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.1
+    ],
+    [
+     "a",
+     0.1,
+     0.15
+    ],
+    [
+     "baby",
+     0.15,
+     0.65
+    ],
+    [
+     "rhino",
+     0.65,
+     1.18
+    ],
+    [
+     "is",
+     1.18,
+     1.37
+    ],
+    [
+     "born,",
+     1.37,
+     1.99
+    ],
+    [
+     "it",
+     2.07,
+     2.19
+    ],
+    [
+     "has",
+     2.19,
+     2.42
+    ],
+    [
+     "no",
+     2.42,
+     2.69
+    ],
+    [
+     "horn",
+     2.69,
+     3.07
+    ],
+    [
+     "at",
+     3.07,
+     3.21
+    ],
+    [
+     "all.",
+     3.21,
+     3.56
+    ],
+    [
+     "After",
+     4.24,
+     4.56
+    ],
+    [
+     "a",
+     4.56,
+     4.59
+    ],
+    [
+     "month",
+     4.59,
+     4.89
+    ],
+    [
+     "or",
+     4.89,
+     4.96
+    ],
+    [
+     "two,",
+     4.96,
+     5.43
+    ],
+    [
+     "a",
+     5.43,
+     5.48
+    ],
+    [
+     "little",
+     5.48,
+     5.76
+    ],
+    [
+     "bump",
+     5.76,
+     6.07
+    ],
+    [
+     "shows.",
+     6.07,
+     6.74
+    ],
+    [
+     "And",
+     7.15,
+     7.29
+    ],
+    [
+     "then",
+     7.29,
+     7.41
+    ],
+    [
+     "it",
+     7.41,
+     7.51
+    ],
+    [
+     "grows,",
+     7.51,
+     8.27
+    ],
+    [
+     "and",
+     8.27,
+     8.43
+    ],
+    [
+     "grows!",
+     8.43,
+     9.156
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: born with no horn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "May I touch it? Ooh! It's hard and smooth, just like my toenails!",
+   "t0": 58.125,
+   "t1": 62.5,
+   "v0": 58.26966666666667,
+   "dur": 3.744,
+   "words": [
+    [
+     "May",
+     0.01,
+     0.2
+    ],
+    [
+     "I",
+     0.2,
+     0.32
+    ],
+    [
+     "touch",
+     0.32,
+     0.62
+    ],
+    [
+     "it?",
+     0.62,
+     0.94
+    ],
+    [
+     "Ooh!",
+     0.94,
+     1.27
+    ],
+    [
+     "It's",
+     1.27,
+     1.45
+    ],
+    [
+     "hard",
+     1.45,
+     1.79
+    ],
+    [
+     "and",
+     1.79,
+     1.9
+    ],
+    [
+     "smooth,",
+     1.9,
+     2.45
+    ],
+    [
+     "just",
+     2.45,
+     2.65
+    ],
+    [
+     "like",
+     2.65,
+     2.81
+    ],
+    [
+     "my",
+     2.81,
+     2.98
+    ],
+    [
+     "toenails!",
+     2.98,
+     3.74
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble touches the horn",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Good thinking, Tumble! A rhino's horn is made of keratin. That's the same stuff as your hair, and your fingernails!",
+   "t0": 62.5,
+   "t1": 71.25,
+   "v0": 62.55366666666667,
+   "dur": 8.406416666666667,
+   "words": [
+    [
+     "Good",
+     0.02,
+     0.3
+    ],
+    [
+     "thinking,",
+     0.3,
+     0.88
+    ],
+    [
+     "Tumble!",
+     0.88,
+     1.51
+    ],
+    [
+     "A",
+     2.03,
+     2.21
+    ],
+    [
+     "rhino's",
+     2.21,
+     2.78
+    ],
+    [
+     "horn",
+     2.78,
+     3.26
+    ],
+    [
+     "is",
+     3.26,
+     3.46
+    ],
+    [
+     "made",
+     3.46,
+     3.69
+    ],
+    [
+     "of",
+     3.69,
+     3.79
+    ],
+    [
+     "keratin.",
+     3.79,
+     4.62
+    ],
+    [
+     "That's",
+     5.14,
+     5.44
+    ],
+    [
+     "the",
+     5.44,
+     5.52
+    ],
+    [
+     "same",
+     5.52,
+     5.87
+    ],
+    [
+     "stuff",
+     5.87,
+     6.29
+    ],
+    [
+     "as",
+     6.29,
+     6.45
+    ],
+    [
+     "your",
+     6.45,
+     6.56
+    ],
+    [
+     "hair,",
+     6.56,
+     7.12
+    ],
+    [
+     "and",
+     7.12,
+     7.29
+    ],
+    [
+     "your",
+     7.29,
+     7.4
+    ],
+    [
+     "fingernails!",
+     7.4,
+     8.406
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: keratin, like hair and nails",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "And just like your fingernails, my horn keeps on growing, all my life long.",
+   "t0": 71.25,
+   "t1": 76.5625,
+   "v0": 71.50008333333335,
+   "dur": 4.657541666666667,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.15
+    ],
+    [
+     "just",
+     0.15,
+     0.36
+    ],
+    [
+     "like",
+     0.36,
+     0.53
+    ],
+    [
+     "your",
+     0.53,
+     0.62
+    ],
+    [
+     "fingernails,",
+     0.62,
+     1.43
+    ],
+    [
+     "my",
+     1.72,
+     1.88
+    ],
+    [
+     "horn",
+     1.88,
+     2.21
+    ],
+    [
+     "keeps",
+     2.21,
+     2.52
+    ],
+    [
+     "on",
+     2.52,
+     2.66
+    ],
+    [
+     "growing,",
+     2.66,
+     3.19
+    ],
+    [
+     "all",
+     3.46,
+     3.65
+    ],
+    [
+     "my",
+     3.65,
+     3.86
+    ],
+    [
+     "life",
+     3.86,
+     4.19
+    ],
+    [
+     "long.",
+     4.19,
+     4.658
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama: it keeps growing",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "I can drink with my trunk, and hug with my trunk. But what can you do with a horn?",
+   "t0": 76.5625,
+   "t1": 81.875,
+   "v0": 76.69762500000003,
+   "dur": 4.794041666666667,
+   "words": [
+    [
+     "I",
+     0.01,
+     0.13
+    ],
+    [
+     "can",
+     0.13,
+     0.35
+    ],
+    [
+     "drink",
+     0.35,
+     0.7
+    ],
+    [
+     "with",
+     0.7,
+     0.83
+    ],
+    [
+     "my",
+     0.83,
+     1.07
+    ],
+    [
+     "trunk,",
+     1.07,
+     1.56
+    ],
+    [
+     "and",
+     1.56,
+     1.76
+    ],
+    [
+     "hug",
+     1.76,
+     2.15
+    ],
+    [
+     "with",
+     2.15,
+     2.32
+    ],
+    [
+     "my",
+     2.32,
+     2.53
+    ],
+    [
+     "trunk.",
+     2.53,
+     3.11
+    ],
+    [
+     "But",
+     3.26,
+     3.41
+    ],
+    [
+     "what",
+     3.41,
+     3.58
+    ],
+    [
+     "can",
+     3.58,
+     3.7
+    ],
+    [
+     "you",
+     3.7,
+     3.83
+    ],
+    [
+     "do",
+     3.83,
+     4.01
+    ],
+    [
+     "with",
+     4.01,
+     4.15
+    ],
+    [
+     "a",
+     4.15,
+     4.19
+    ],
+    [
+     "horn?",
+     4.19,
+     4.79
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tumble: what can a horn do? (the goal)",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Oh, all kinds of things! Come and spend the day with us, and you'll see for yourself.",
+   "t0": 81.875,
+   "t1": 87.5,
+   "v0": 82.03166666666671,
+   "dur": 5.050166666666667,
+   "words": [
+    [
+     "Oh,",
+     0.0,
+     0.43
+    ],
+    [
+     "all",
+     0.43,
+     0.67
+    ],
+    [
+     "kinds",
+     0.67,
+     1.01
+    ],
+    [
+     "of",
+     1.01,
+     1.08
+    ],
+    [
+     "things!",
+     1.08,
+     1.64
+    ],
+    [
+     "Come",
+     2.19,
+     2.42
+    ],
+    [
+     "and",
+     2.42,
+     2.52
+    ],
+    [
+     "spend",
+     2.52,
+     2.79
+    ],
+    [
+     "the",
+     2.79,
+     2.86
+    ],
+    [
+     "day",
+     2.86,
+     3.07
+    ],
+    [
+     "with",
+     3.07,
+     3.26
+    ],
+    [
+     "us,",
+     3.26,
+     3.58
+    ],
+    [
+     "and",
+     3.58,
+     3.79
+    ],
+    [
+     "you'll",
+     3.79,
+     3.92
+    ],
+    [
+     "see",
+     3.92,
+     4.2
+    ],
+    [
+     "for",
+     4.2,
+     4.34
+    ],
+    [
+     "yourself.",
+     4.34,
+     5.05
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mama: spend the day with us",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_bush",
+   "say": "Hooray! So off they go, with big steps, little steps, and one bouncy trunk.",
+   "t0": 87.5,
+   "t1": 93.21037500000006,
+   "v0": 87.62183333333338,
+   "dur": 5.168541666666667,
+   "words": [
+    [
+     "Hooray!",
+     0.02,
+     0.63
+    ],
+    [
+     "So",
+     0.73,
+     0.9
+    ],
+    [
+     "off",
+     0.9,
+     1.15
+    ],
+    [
+     "they",
+     1.15,
+     1.28
+    ],
+    [
+     "go,",
+     1.28,
+     1.78
+    ],
+    [
+     "with",
+     1.78,
+     1.94
+    ],
+    [
+     "big",
+     1.94,
+     2.2
+    ],
+    [
+     "steps,",
+     2.2,
+     2.74
+    ],
+    [
+     "little",
+     2.92,
+     3.13
+    ],
+    [
+     "steps,",
+     3.13,
+     3.69
+    ],
+    [
+     "and",
+     3.69,
+     3.87
+    ],
+    [
+     "one",
+     3.87,
+     4.16
+    ],
+    [
+     "bouncy",
+     4.16,
+     4.64
+    ],
+    [
+     "trunk.",
+     4.64,
+     5.169
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "off they go",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

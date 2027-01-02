@@ -1,0 +1,57 @@
+{
+ "length": 362.7,
+ "shots": 62,
+ "visual_changes": 478,
+ "mean_gap": 0.76,
+ "longest_gap": 5.89,
+ "longest_gap_at": 267.6,
+ "over_6s": [],
+ "places": [
+  "hollow",
+  "intro_gate",
+  "intro_logo",
+  "riverbend",
+  "shallows",
+  "reedbed",
+  "grassbank",
+  "river_eve",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper",
+  "paper_blue",
+  "paper_pink"
+ ],
+ "questions": 4,
+ "longest_without_question": 288.4,
+ "first_words_at": 0.42,
+ "shot_mean": 5.85,
+ "main_intro": {
+  "at": [
+   15.0,
+   346.9
+  ],
+  "seconds": 30.5
+ },
+ "quiz": {
+  "questions": 3,
+  "at": [
+   288.4,
+   302.2,
+   315.9
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "871/871",
+ "sync": {
+  "pauses_checked": 75,
+  "onset_err_mean_ms": 25.9,
+  "onset_err_max_ms": 80.0,
+  "suspect_words": [],
+  "cuts": 61,
+  "cuts_on_the_half_beat": 61,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

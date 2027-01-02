@@ -16,3 +16,4 @@ Session: https://claude.ai/code/session_014CFVfVzRTNpefZc32Hhin9, Jan 1 2027. Ow
 - **Upload copy:** AV1, 35 MB, review.py PASS, upload_guard OK TO UPLOAD.
 - **Render 4 (the file used, with the opening intro and closing screen), Jan 1 8:46 PM ET:** 3840x2160, 177.8 s; 84 frames looked at, one a second through both intros; both ends match the channel's card
   (bookends.py of PR 9); no clicks, no silences, -13.6 LUFS, true peak -1.5 dB. The lines above about renders 1 to 3 are the version without the intro; it was never uploaded.
+- **Uploaded Jan 1 2027, 9:18 PM ET:** KeHHocD5b-A, scheduled Jan 3 2027, 1:40 PM ET, made for kids, checks "No issues found". Studio asked to verify the phone for the drawn thumbnail (cancelled): it uses the frame "MY JOB!" from the video. The three frames come about 3 minutes after the upload.

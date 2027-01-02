@@ -328,7 +328,7 @@ SHOTS = [
       actors=[PB(480)], fx=[("face", 0.02, "poppy", "wow"), ("hop", "w:rock!", "poppy"), LOOK("w:You're:2", -10), LOOK("w:you're:3", 4), LOOK("w:Milo,", -14)],
       words=[("w:rock!", "NOT A ROCK!", .3, .22, .56, "sun")]),
     S("tundra_snow", WIDE, "She's a musk ox! Three musk oxen, standing so still that the snow settled on their backs.", beat="fact", tag="three musk oxen",
-      cam2=(960, 580, 1860), actors=[PB(190), MI(560, 420)], props=[M(890, .8, "r1", y=G - 40), M(1290, .8, "r2", rock=True, y=G - 20), M(1690, .8, "r3", rock=True)],
+      cam2=(960, 580, 1860), actors=[PB(190), MI(560, 420)], props=[M(880, .76, "r1", y=G - 40), M(1265, .76, "r2", rock=True, y=G - 20), M(1650, .76, "r3", rock=True)],
       fx=[("face", 0.02, "poppy", "wow"), ("hop", "w:musk:1", "milo"), *SWISH(0.02, "r1", 10, 5), *REVEAL("w:Three", "r2", "another one shakes off the snow"), *REVEAL("w:oxen,", "r3", "and another"), BLINK("w:still", "r1"), ("face", "w:snow", "poppy", "happy"), NOD("w:backs.", "r1")],
       words=[("w:ox!", "MUSK OX!", .5, .2, .8, "sun")]),
     # ------------------------------------------------------------ the coat, and why the wool was flying
@@ -435,9 +435,9 @@ for n, question, options, correct, (line, word) in QS:
         QUIZ.append(S("tundra", (1330, 740, 1080), line, beat="quiz", part=0, tag=tag, actors=[], props=[M(1300, calf=True)],
                       fx=[*CURTAIN(0.3), BLINK(1.6, "oxk"), TILT(1.2, a=-6, n=1), BLINK(3.0, "oxk")], words=[(w0, word, .74, .24, .8, "sun")]))
     elif r == "HUDDLE":
-        QUIZ.append(S("tundra_snow", (1250, 600, 1500), question, q=True, beat="quiz", part=0, tag=f"quiz {n}", pause=3.2, actors=[], props=[M(1780, .86, "r2", y=G - 20), M(1100, .9, "r1")],
+        QUIZ.append(S("tundra_snow", (1310, 600, 1620), question, q=True, beat="quiz", part=0, tag=f"quiz {n}", pause=3.2, actors=[], props=[M(1100, .9, "r1", y=G - 20), M(1740, .86, "r2")],
                       fx=[*SWISH(0.02, "r1", 18, 6), *SWISH(0.02, "r2", 18, 6, what=""), BLINK(1.4, "r1"), sg], words=mark))
-        QUIZ.append(S("tundra_snow", (1250, 620, 1400), line, beat="quiz", part=0, tag=tag, actors=[], props=[M(1780, .86, "r2", y=G - 20), M(1100, .9, "r1")],
+        QUIZ.append(S("tundra_snow", (1280, 620, 1560), line, beat="quiz", part=0, tag=tag, actors=[], props=[M(1100, .9, "r1", y=G - 20), M(1740, .86, "r2")],
                       fx=[*SWISH(0.02, "r1", 12, 6), *SWISH(0.02, "r2", 12, 6, what=""), *WALKOX(0.2, -250, 1.6, "r2", "they huddle"), NOD(2.2, "r1")], words=[(w0, word, .7, .2, .8, "sun")]))
     else:                                    # MUSK OXEN: the snowy rock, then the musk ox
         QUIZ.append(S("tundra_snow", (1200, 620, 1460), question, q=True, beat="quiz", part=0, tag=f"quiz {n}", pause=3.2, actors=[], props=[M(1260, rock=True)],
@@ -459,7 +459,7 @@ SHOTS += QUIZ + [
 
 # thumbnail (thumb.py): one object: the big shaggy musk ox in the falling snow; none of the title's words
 THUMBS = {
-    "za_ep78": {"place": "tundra_snow", "cam": (1180, 640, 1120), "actors": [],
-                "props": [(A.musk, 1330, 930, 1.12)],
-                "words": [("SO", 300, 300, 210, "sun", -6), ("FLUFFY!", 420, 510, 190, "sun", -6)]},
+    "za_ep78": {"place": "tundra_snow", "cam": (1130, 655, 1230), "actors": [],
+                "props": [(A.musk, 1350, 935, 1.04)],
+                "words": [("SO", 310, 235, 210, "sun", -6), ("FLUFFY!", 325, 430, 150, "sun", -6)]},
 }

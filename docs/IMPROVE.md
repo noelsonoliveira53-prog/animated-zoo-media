@@ -796,3 +796,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2027-01-02: The iris wipe's disc goes away when the intro enters on a cut: `*[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())]` at BOTH ends. FIXED (frames).
 - 2027-01-02: A `--draft` render (10 min for 3 min of film) + pace_check before the 4K render: no 4K render was lost this time. Keep it in the song run.
 - 2027-01-02: LEFT: a snow puff drawn in front passes over Poppy's mouth for about a second as she rolls.
+- 2027-01-02: Studio, hidden pane: real clicks on Schedule did nothing (an invisible overlay backdrop over the dialog, elementFromPoint shows it). Read channel, date, time and the button's text in one script and click `#done-button` there; the confirmation came within 7 s. FIXED (zm_ep03 upload).

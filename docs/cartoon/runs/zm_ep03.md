@@ -16,3 +16,5 @@ Session session_014CFVfYXigRRrwMV8wJMPdU (song task, Jan 2 2027, 3:13 AM ET). Sl
 - **Intro on a cut, not the iris**, at both ends: the blue and yellow disc no longer stands on the picture.
 - **Sound, measured, not heard by anybody:** no clicks, no silences, -13.6 LUFS, true peak -1.5 dB.
 - **Left:** for about a second the snow puff passes over Poppy's mouth as she rolls (1:26); in the goodbye the LIKE! pill touches the gate's pink ball.
+- **Upload:** -iAicMlM-VU, scheduled for Jan 3 2027, 4:30 PM ET, made for kids, custom thumbnail, playlists Every Episode and Sing With Milo (toasts read). The pane was hidden: after the time was typed, an invisible
+  backdrop (TP-YT-IRON-OVERLAY-BACKDROP, opacity 0) lay over the dialog and took two real clicks on Schedule; `#done-button` clicked by script, with channel, date and time read in the same script, worked at once.

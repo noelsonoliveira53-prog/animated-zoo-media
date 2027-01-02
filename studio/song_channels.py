@@ -8,15 +8,16 @@ import json, os
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 
 
-def _c(name, cid, prefix, time, tag, ages, series):
-    return {"name": name, "channel_id": cid, "prefix": prefix, "time": time, "tag": tag, "ages": ages, "series": series}
+def _c(name, cid, prefix, time, tag, ages, series, host, intro, places):
+    """host: who says the like-and-subscribe line; intro: the module of the channel's own opening and closing screen; places: how its places' names begin."""
+    return {"name": name, "channel_id": cid, "prefix": prefix, "time": time, "tag": tag, "ages": ages, "series": series, "host": host, "intro": intro, "intro_places": places}
 
 
 SONGS = {
-    "truck": _c("Tiny Truck Town", "UCT9z8wj_nch3Xl6viCbHt2g", "ts_ep", "1:40 PM", "#TinyTruckTown", "2-6", "Sing With Bolt"),
-    "bloop": _c("Bloop's Color Lab", "UCMNBNh0bGzAzJtT0gI-qygQ", "bs_ep", "1:50 PM", "#BloopsColorLab", "1-5", "Sing With Bloop"),
-    "fruity": _c("Fruity Friends", "UC-LLQukUADaTEv4OmoKOf5Q", "fs_ep", "2:20 PM", "#FruityFriends", "2-6", "Sing With Pip and Kiko"),
-    "moon": _c("Moonbeam Bedtime", "UCMyBf9KBVMPgm5cR3ppZTFg", "ms_ep", "7:00 PM", "#MoonbeamBedtime", "2-7", "Sing With Luna"),
+    "truck": _c("Tiny Truck Town", "UCT9z8wj_nch3Xl6viCbHt2g", "ts_ep", "1:40 PM", "#TinyTruckTown", "2-6", "Sing With Bolt", "bolt", "intro_truck", "tt_"),
+    "bloop": _c("Bloop's Color Lab", "UCMNBNh0bGzAzJtT0gI-qygQ", "bs_ep", "1:50 PM", "#BloopsColorLab", "1-5", "Sing With Bloop", "bloop", "intro_bloop", "bs_"),
+    "fruity": _c("Fruity Friends", "UC-LLQukUADaTEv4OmoKOf5Q", "fs_ep", "2:20 PM", "#FruityFriends", "2-6", "Sing With Pip and Kiko", "pip", "intro_fruity", "fr_"),
+    "moon": _c("Moonbeam Bedtime", "UCMyBf9KBVMPgm5cR3ppZTFg", "ms_ep", "7:00 PM", "#MoonbeamBedtime", "2-7", "Sing With Luna", "luna", "intro_moon", "ms_"),
 }
 for _k, _v in SONGS.items():
     _v["key"] = _k; _v["plan"] = f"upload_plan_song_{_k}.json"; _v["brand"] = f"brand/{_k}"
@@ -27,6 +28,11 @@ for _k, _v in SONGS.items():
 def of_plan(path):
     """The channel a plan file belongs to, or None (The Animated Zoo, Gizmo)."""
     b = os.path.basename(path); return next((c for c in SONGS.values() if c["plan"] == b), None)
+
+
+def of_brand(wm):
+    """The channel of an episode's EP "wm" (brand/<key>), or None."""
+    return next((c for c in SONGS.values() if c["brand"] == wm), None)
 
 
 def of_file(fname):

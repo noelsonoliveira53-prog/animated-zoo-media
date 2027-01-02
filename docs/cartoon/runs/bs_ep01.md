@@ -24,3 +24,5 @@ Session session_014CFVfVUfHvazeoADtAGsPW (song task of Bloop's Color Lab, Jan 1 
   two captions over each other for one frame where a line starts exactly at the cut (fixed in toon.py captions()); olive green in the colour changes.
 - Render 2, the one that goes up: 3840x2160, 122.7 s, AV1 30.7 MB, decodes without an error. 128 frames looked at: 1, 2, 3 in order in all three counts, captions light up with the sung words.
   Pace: longest stretch 5.0 s; the mark is on all through; no clicks, no silences, -13.7 LUFS, true peak -0.9 dB, C major. Measured, not heard.
+- **Upload:** 8wVNJU-mYFw, scheduled for Jan 3 2027, 1:50 PM ET on Bloop's Color Lab, made for kids, own thumbnail accepted (no phone question on this channel).
+  Studio warns "We're still checking your content" when Schedule is pressed before its checks end: "Got it", then read the Restrictions column later.

@@ -16,7 +16,7 @@ pinpoint and disk; places gnight (gc_ep10), gspace (gc_ep02), gbench, glab, the 
 landscape_only; two lines; old episodes unchanged, zc_ep02's plan check passes; no episode uses it now).
 Parts 87.8 / 88.4 / 85.6 s; whole file 357.1 s, own content about 327 s (the two Gizmo intros 30.2 s).
 Files: cartoon/gc_ep31.mp4 (AV1, 3840x2160, 357.1 s); Shorts (2160x3840, as rendered): short1 "Is That Star Blinking at Us?" 92.8 s, short2 "How Does Air Bend
-Starlight?" 94.4 s, short3 "Do Stars Twinkle in Space?" (see Upload). Thumbnails brand/gizmo/thumb_gc_ep31*.jpg (WIGGLE!, WIGGLY!, ZIG-ZAG!, STEADY!).
+Starlight?" 94.4 s, short3 "Do Stars Twinkle in Space?" 90.8 s (rendered a second time with the other session's two label moves). Thumbnails brand/gizmo/thumb_gc_ep31*.jpg (WIGGLE!, WIGGLY!, ZIG-ZAG!, STEADY!).
 
 ## FLOW
 Plan check with flow_gate: pass; 0 lines copied from earlier episodes; 817/817 words placed; all cuts on the half-beat. Quiz by quiz.pick (bank of 5): 3
@@ -41,8 +41,8 @@ what a star is made of, how far away stars are, colour changes, the Sun being a 
   same corner picture; only the lab's flowerpots pass under the mark at 4:50), listen.py on the file (-15.8 LUFS, true peak -1.4 dB, no click, no silence) and its
   picture. AV1 file: --check4k yes, MARK yes, BOOKENDS yes, frames of the middle and end of every shot looked at (110 frames; all three quiz questions with both
   signs and their reveals). review.py PASS (no lesson spec or --job: words and scene plan not checked by it).
-- Shorts 1 and 2: --check4k yes, pace longest 7.0 / 6.8 s (0 over 8), MARK yes, corner sheets looked at, frames of the middle and end of every shot, listen.py
-  (-15.9 / -15.7 LUFS, no click, no silence), review.py PASS.
+- Shorts 1, 2 and 3 (final renders): --check4k yes, pace longest 7.0 / 6.8 / 7.6 s (0 over 8), MARK yes, corner sheets looked at, frames of the middle and end of
+  every shot, listen.py (-15.9 / -15.7 / -15.9 LUFS, no click, no silence), review.py PASS.
 - Thumbnails looked at (the main one also at 168x94); none of their words is in their title. upload_guard OK TO UPLOAD for each.
 
 ## Defects
@@ -64,3 +64,7 @@ Noelson's yes). Noelson has not seen the new props (the stars, the planet, the s
 - Scheduled: explainer xT-qD6UKRkY Jan 2 2:10 PM; Short 1 dIB4wpqogyY Jan 3 8:10 AM; Short 2 ACJb0x-xfaU Jan 4 12:10 PM (each Schedule brought "We're still
   checking your content", Got it; the confirmation read the date and time). Made for kids, custom thumbnails. Each id recorded, committed and pushed right after
   its confirmation. Studio switched back to The Animated Zoo (drawer name and id UC1YuY8nqnViTtm85qxE_M1w read) while Short 3 rendered again.
+- Short 3, after its second render: Studio switched to Gizmo Explains again (avatar menu > Switch account; name and id read), zlive live = [] (30 rows, control: Short 2
+  ACJb0x-xfaU Scheduled), __SHA 1449309, scheduled zwXxS_hmnIM Jan 5 7:10 PM (confirmation read), recorded and pushed; Studio switched back to The Animated Zoo
+  (name and UC1YuY8nqnViTtm85qxE_M1w read) and studio/STUDIO_BUSY removed. Uploads in the 24 hours before these: not read from a deep history (the clone is
+  shallow since the Jan 1 restart of main; upload_guard counted the commit messages and said OK); Studio showed no limit message.

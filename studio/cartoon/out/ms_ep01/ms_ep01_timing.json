@@ -1,6 +1,6 @@
 {
  "id": "ms_ep01",
- "total": 129.78129166666668,
+ "total": 172.25208333333336,
  "bpm": 96,
  "beats": [
   0.0,
@@ -210,18 +210,88 @@
   127.5,
   128.125,
   128.75,
-  129.375
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875
  ],
  "plan": {
-  "length": 129.8,
-  "shots": 29,
-  "visual_changes": 137,
-  "mean_gap": 0.95,
-  "longest_gap": 4.98,
-  "longest_gap_at": 7.2,
+  "length": 172.3,
+  "shots": 37,
+  "visual_changes": 234,
+  "mean_gap": 0.74,
+  "longest_gap": 4.99,
+  "longest_gap_at": 24.9,
   "over_6s": [],
   "places": [
    "mroom",
+   "ms_sky",
+   "ms_logo",
    "mhill",
    "msea",
    "mcave",
@@ -231,15 +301,18 @@
   ],
   "picture_boards": [],
   "questions": 1,
-  "longest_without_question": 129.8,
+  "longest_without_question": 172.3,
   "first_words_at": 0.42,
-  "shot_mean": 4.48,
+  "shot_mean": 4.66,
   "main_intro": {
-   "at": [],
-   "seconds": 0
+   "at": [
+    5.0,
+    152.5
+   ],
+   "seconds": 37.5
   },
   "song": {
-   "starts": 5.1,
+   "starts": 22.8,
    "seconds": 117.2,
    "bpm": 72.01,
    "lines": 27,
@@ -247,15 +320,15 @@
    "singer": "the song engine's sung vocal (ACE-Step), not a voice synthesized onto notes"
   },
   "fails": [],
-  "words_placed": "16/16",
+  "words_placed": "34/34",
   "sync": {
-   "pauses_checked": 2,
-   "onset_err_mean_ms": 45.0,
-   "onset_err_max_ms": 70.0,
+   "pauses_checked": 4,
+   "onset_err_mean_ms": 40.0,
+   "onset_err_max_ms": 100.0,
    "suspect_words": [],
-   "cuts": 28,
-   "cuts_on_the_half_beat": 26,
-   "songs_entering_on_a_beat": "0/0",
+   "cuts": 36,
+   "cuts_on_the_half_beat": 34,
+   "songs_entering_on_a_beat": "6/6",
    "process": "3D (beat)"
   }
  },
@@ -281,673 +354,1158 @@
    "a star lights up"
   ],
   [
-   5.15,
+   5.0,
    "action",
-   "bibi rocks"
+   "Luna floats down"
   ],
   [
-   5.15,
+   5.0,
    "action",
-   "bo rocks"
+   "the lantern glows"
   ],
   [
-   5.15,
+   5.0,
+   "action",
+   "the moon glows"
+  ],
+  [
+   5.0,
+   "new place",
+   "the cloud land (Moonbeam's main intro) INTRO 1: the stars light up"
+  ],
+  [
+   5.21,
+   "action",
+   "a star lights up"
+  ],
+  [
+   5.53,
+   "action",
+   "a star lights up"
+  ],
+  [
+   5.84,
+   "action",
+   "a star lights up"
+  ],
+  [
+   6.15,
+   "action",
+   "a star lights up"
+  ],
+  [
+   6.46,
+   "action",
+   "a star lights up"
+  ],
+  [
+   6.78,
+   "action",
+   "a star lights up"
+  ],
+  [
+   8.44,
    "action",
    "luna rocks"
   ],
   [
-   5.15,
+   8.44,
+   "action",
+   "the lantern glows"
+  ],
+  [
+   8.44,
+   "action",
+   "the moon glows"
+  ],
+  [
+   8.44,
    "new shot",
+   "the cloud land (Moonbeam's main intro) INTRO 2: the friends"
+  ],
+  [
+   8.45,
+   "action",
+   "bibi rises out of the clouds"
+  ],
+  [
+   9.08,
+   "action",
+   "bo rises out of the clouds"
+  ],
+  [
+   9.38,
+   "action",
+   "a star lights up"
+  ],
+  [
+   10.0,
+   "action",
+   "a star lights up"
+  ],
+  [
+   11.56,
+   "action",
+   "bibi rocks"
+  ],
+  [
+   11.56,
+   "action",
+   "bo rocks"
+  ],
+  [
+   11.56,
+   "action",
+   "luna rocks"
+  ],
+  [
+   11.56,
+   "action",
+   "the lantern glows"
+  ],
+  [
+   11.56,
+   "action",
+   "the moon glows"
+  ],
+  [
+   11.56,
+   "new place",
+   "the name in the sky (Moonbeam's main intro) INTRO 3: the name in the sky"
+  ],
+  [
+   11.77,
+   "action",
+   "a letter appears"
+  ],
+  [
+   12.06,
+   "action",
+   "a letter appears"
+  ],
+  [
+   12.34,
+   "action",
+   "a letter appears"
+  ],
+  [
+   12.5,
+   "action",
+   "a star lights up"
+  ],
+  [
+   12.62,
+   "action",
+   "a letter appears"
+  ],
+  [
+   12.9,
+   "action",
+   "a letter appears"
+  ],
+  [
+   13.12,
+   "action",
+   "a star lights up"
+  ],
+  [
+   13.18,
+   "action",
+   "a letter appears"
+  ],
+  [
+   13.46,
+   "action",
+   "a letter appears"
+  ],
+  [
+   13.74,
+   "action",
+   "a letter appears"
+  ],
+  [
+   13.75,
+   "action",
+   "a star lights up"
+  ],
+  [
+   14.27,
+   "action",
+   "Bedtime appears"
+  ],
+  [
+   15.0,
+   "action",
+   "a star lights up"
+  ],
+  [
+   15.62,
+   "action",
+   "a star lights up"
+  ],
+  [
+   16.25,
+   "action",
+   "a star lights up"
+  ],
+  [
+   19.38,
+   "action",
+   "bibi rocks"
+  ],
+  [
+   19.38,
+   "action",
+   "bo rocks"
+  ],
+  [
+   19.38,
+   "action",
+   "the lantern dims a little"
+  ],
+  [
+   19.38,
+   "action",
+   "the moon glows"
+  ],
+  [
+   19.38,
+   "new shot",
+   "the name in the sky (Moonbeam's main intro) INTRO 4: Luna says the name"
+  ],
+  [
+   19.55,
+   "action",
+   "the word glows"
+  ],
+  [
+   19.77,
+   "action",
+   "a star lights up"
+  ],
+  [
+   20.14,
+   "action",
+   "the word glows"
+  ],
+  [
+   20.57,
+   "action",
+   "a star lights up"
+  ],
+  [
+   22.75,
+   "new place",
    "Luna's bedroom chorus 1 a"
   ],
   [
-   5.95,
+   22.76,
+   "action",
+   "bibi rocks"
+  ],
+  [
+   22.76,
+   "action",
+   "bo rocks"
+  ],
+  [
+   22.76,
+   "action",
+   "luna rocks"
+  ],
+  [
+   23.55,
    "action",
    "a star lights up"
   ],
   [
-   7.25,
+   24.85,
    "action",
    "a star lights up"
   ],
   [
-   12.23,
+   29.84,
    "new shot",
    "Luna's bedroom chorus 1 b"
   ],
   [
-   12.62,
+   30.23,
    "word",
    "soft..."
   ],
   [
-   12.65,
+   30.26,
    "action",
    "bibi rocks"
   ],
   [
-   13.24,
+   30.85,
    "word",
    "slow..."
   ],
   [
-   15.57,
+   33.17,
    "new shot",
    "Luna's bedroom chorus 1 c"
   ],
   [
-   15.98,
+   33.59,
    "action",
    "luna rocks"
   ],
   [
-   16.56,
+   34.17,
    "action",
    "luna falls asleep"
   ],
   [
-   18.9,
+   36.5,
    "new place",
    "the hill under the moon chorus 1 d"
   ],
   [
-   19.32,
+   36.92,
    "action",
    "bibi rocks"
   ],
   [
-   19.32,
+   36.92,
    "action",
    "bo rocks"
   ],
   [
-   19.32,
+   36.92,
    "action",
    "luna rocks"
   ],
   [
-   19.4,
+   37.0,
    "action",
    "a star lights up"
   ],
   [
-   20.5,
+   38.1,
    "action",
    "a star lights up"
   ],
   [
-   21.6,
+   39.2,
    "action",
    "a star lights up"
   ],
   [
-   23.48,
+   41.09,
    "action",
    "oona rocks"
   ],
   [
-   23.48,
+   41.09,
    "new place",
    "the moonlit sea otter on the sea"
   ],
   [
-   24.68,
+   42.29,
    "action",
    "a star lights up"
   ],
   [
-   25.08,
+   42.69,
    "word",
    "sea otter"
   ],
   [
-   25.98,
+   43.59,
    "action",
    "a star lights up"
   ],
   [
-   28.07,
+   45.67,
    "new shot",
    "the moonlit sea on her back"
   ],
   [
-   28.48,
+   46.09,
    "action",
    "oona rocks"
   ],
   [
-   29.08,
+   46.69,
    "word",
    "on her back"
   ],
   [
-   31.81,
+   49.42,
    "action",
    "oona rocks"
   ],
   [
-   31.81,
+   49.42,
    "new shot",
    "the moonlit sea wrapped in seaweed"
   ],
   [
-   32.4,
+   50.01,
    "action",
    "the kelp moves"
   ],
   [
-   32.4,
+   50.01,
    "word",
    "seaweed"
   ],
   [
-   35.15,
+   52.75,
    "action",
    "oona rocks"
   ],
   [
-   35.15,
+   52.75,
    "new shot",
    "the moonlit sea otter asleep"
   ],
   [
-   35.65,
+   53.25,
    "action",
    "a soft z"
   ],
   [
-   36.0,
+   53.61,
    "action",
    "oona falls asleep"
   ],
   [
-   36.15,
+   53.75,
    "action",
    "a soft z"
   ],
   [
-   36.65,
+   54.25,
    "action",
    "a soft z"
   ],
   [
-   38.48,
+   56.09,
    "action",
    "dot rocks"
   ],
   [
-   38.48,
+   56.09,
    "action",
    "lil rocks"
   ],
   [
-   38.48,
+   56.09,
    "action",
    "pim rocks"
   ],
   [
-   38.48,
+   56.09,
    "new place",
    "the bats' cave in the morning morning in the cave"
   ],
   [
-   40.64,
+   58.25,
    "word",
    "good morning"
   ],
   [
-   43.48,
+   61.08,
    "action",
    "dot rocks"
   ],
   [
-   43.48,
+   61.08,
    "new shot",
    "the bats' cave in the morning upside down"
   ],
   [
-   44.3,
+   61.91,
    "word",
    "upside down"
   ],
   [
-   45.72,
+   63.33,
    "action",
    "dot falls asleep"
   ],
   [
-   47.23,
+   64.83,
    "new shot",
    "the bats' cave in the morning tiny feet"
   ],
   [
-   47.65,
+   65.25,
    "action",
    "dot rocks"
   ],
   [
-   49.1,
+   66.71,
    "word",
    "tiny feet"
   ],
   [
-   50.56,
+   68.17,
    "new shot",
    "the bats' cave in the morning bats asleep"
   ],
   [
-   50.98,
+   68.58,
    "action",
    "dot rocks"
   ],
   [
-   50.98,
+   68.58,
    "action",
    "lil rocks"
   ],
   [
-   50.98,
+   68.58,
    "action",
    "pim rocks"
   ],
   [
-   51.06,
+   68.67,
    "action",
    "a soft z"
   ],
   [
-   51.56,
+   69.17,
    "action",
    "a soft z"
   ],
   [
-   52.06,
+   69.67,
    "action",
    "a soft z"
   ],
   [
-   56.39,
+   74.0,
    "new place",
    "the hill under the moon chorus 2 a"
   ],
   [
-   56.81,
+   74.42,
    "action",
    "bibi rocks"
   ],
   [
-   56.81,
+   74.42,
    "action",
    "bo rocks"
   ],
   [
-   56.81,
+   74.42,
    "action",
    "luna rocks"
   ],
   [
-   56.99,
+   74.6,
    "action",
    "a star lights up"
   ],
   [
-   58.39,
+   76.0,
    "action",
    "a star lights up"
   ],
   [
-   59.79,
+   77.4,
    "action",
    "a star lights up"
   ],
   [
-   60.94,
+   78.55,
    "new shot",
    "the hill under the moon chorus 2 b"
   ],
   [
-   60.94,
+   78.55,
    "word",
    "soft..."
   ],
   [
-   60.98,
+   78.58,
    "action",
    "bo rocks"
   ],
   [
-   61.6,
+   79.21,
    "word",
    "slow..."
   ],
   [
-   64.34,
+   81.95,
    "action",
    "a star lights up"
   ],
   [
-   65.14,
+   82.75,
    "action",
    "bo falls asleep"
   ],
   [
-   65.74,
+   83.35,
    "action",
    "a star lights up"
   ],
   [
-   67.64,
+   85.25,
    "action",
    "rosa rocks"
   ],
   [
-   67.64,
+   85.25,
    "new place",
    "the flamingo lagoon flamingo"
   ],
   [
-   67.84,
+   85.45,
    "word",
    "flamingo"
   ],
   [
-   68.84,
+   86.45,
    "action",
    "a star lights up"
   ],
   [
-   70.14,
+   87.75,
    "action",
    "a star lights up"
   ],
   [
-   70.56,
+   88.16,
    "new shot",
    "the flamingo lagoon a sleepy blink"
   ],
   [
-   70.98,
+   88.58,
    "action",
    "rosa rocks"
   ],
   [
-   72.44,
+   90.05,
    "action",
    "rosa falls asleep"
   ],
   [
-   73.89,
+   91.5,
    "new shot",
    "the flamingo lagoon one leg up"
   ],
   [
-   74.5,
+   92.11,
    "action",
    "one leg goes up"
   ],
   [
-   74.5,
+   92.11,
    "word",
    "one leg"
   ],
   [
-   77.23,
+   94.83,
    "new shot",
    "the flamingo lagoon flamingo asleep"
   ],
   [
-   77.73,
+   95.33,
    "action",
    "a soft z"
   ],
   [
-   78.23,
+   95.83,
    "action",
    "a soft z"
   ],
   [
-   78.73,
+   96.33,
    "action",
    "a soft z"
   ],
   [
-   78.73,
+   96.33,
    "action",
    "a star lights up"
   ],
   [
-   81.39,
+   99.0,
    "new place",
    "the cloud land breathe in"
   ],
   [
-   81.76,
+   99.37,
    "action",
    "everyone breathes in"
   ],
   [
-   81.76,
+   99.37,
    "action",
    "everyone breathes in"
   ],
   [
-   81.76,
+   99.37,
    "action",
    "everyone breathes in"
   ],
   [
-   83.72,
+   101.33,
    "word",
    "in..."
   ],
   [
-   86.81,
+   104.41,
    "action",
    "everyone breathes out"
   ],
   [
-   86.81,
+   104.41,
    "new shot",
    "the cloud land breathe out"
   ],
   [
-   87.24,
+   104.85,
    "word",
    "out..."
   ],
   [
-   87.61,
+   105.21,
    "action",
    "a star lights up"
   ],
   [
-   88.71,
+   106.31,
    "action",
    "a star lights up"
   ],
   [
-   89.81,
+   107.41,
    "action",
    "a star lights up"
   ],
   [
-   90.56,
+   108.16,
    "new place",
    "the big bed rest your head"
   ],
   [
-   90.76,
+   108.37,
    "action",
    "Bibi rests her head"
   ],
   [
-   90.76,
+   108.37,
    "word",
    "rest your head"
   ],
   [
-   93.06,
+   110.66,
    "new shot",
    "the big bed cozy bed"
   ],
   [
-   93.47,
+   111.08,
    "action",
    "bibi rocks"
   ],
   [
-   93.47,
+   111.08,
    "action",
    "bo rocks"
   ],
   [
-   93.47,
+   111.08,
    "action",
    "luna rocks"
   ],
   [
-   93.76,
+   111.36,
    "action",
    "a star lights up"
   ],
   [
-   95.06,
+   112.66,
    "action",
    "a star lights up"
   ],
   [
-   98.06,
+   115.66,
    "new shot",
    "the big bed chorus 3 a"
   ],
   [
-   98.47,
+   116.08,
    "action",
    "bo rocks"
   ],
   [
-   98.47,
+   116.08,
    "action",
    "luna rocks"
   ],
   [
-   99.31,
+   116.91,
    "action",
    "Bo rests his head"
   ],
   [
-   101.81,
+   119.41,
    "new shot",
    "the big bed chorus 3 b"
   ],
   [
-   102.31,
+   119.91,
    "action",
    "the lamp dims"
   ],
   [
-   103.26,
+   120.87,
    "action",
    "the quilt comes up"
   ],
   [
-   104.12,
+   121.73,
    "action",
    "bo falls asleep"
   ],
   [
-   104.72,
+   122.33,
    "new shot",
    "the big bed chorus 3 c"
   ],
   [
-   105.74,
+   123.35,
    "action",
    "luna falls asleep"
   ],
   [
-   108.05,
+   125.66,
    "new place",
    "the hill under the moon the little house"
   ],
   [
-   108.55,
+   126.16,
    "action",
    "a star lights up"
   ],
   [
-   109.65,
+   127.26,
    "action",
    "a star lights up"
   ],
   [
-   110.75,
+   128.36,
    "action",
    "a star lights up"
   ],
   [
-   113.05,
+   130.66,
    "new place",
    "the big bed all asleep"
   ],
   [
-   113.45,
+   131.06,
    "action",
    "the lamp dims"
   ],
   [
-   113.55,
+   131.16,
    "action",
    "a soft z"
   ],
   [
-   114.05,
+   131.66,
    "action",
    "a soft z"
   ],
   [
-   114.55,
+   132.16,
    "action",
    "a soft z"
   ],
   [
-   115.65,
+   133.26,
    "action",
    "a star lights up"
   ],
   [
-   117.85,
+   135.46,
    "action",
    "a star lights up"
   ],
   [
-   120.05,
+   137.66,
    "action",
    "a star lights up"
   ],
   [
-   122.25,
+   139.86,
    "action",
    "a star lights up"
   ],
   [
-   123.24,
+   140.85,
    "new shot",
    "the big bed goodnight"
   ],
   [
-   124.24,
+   141.85,
    "action",
    "the lamp dims"
   ],
   [
-   126.58,
+   142.35,
+   "action",
+   "a star lights up"
+  ],
+  [
+   144.55,
+   "action",
+   "a star lights up"
+  ],
+  [
+   146.75,
+   "action",
+   "a star lights up"
+  ],
+  [
+   151.22,
    "action",
    "luna falls asleep"
+  ],
+  [
+   152.5,
+   "action",
+   "Luna floats down"
+  ],
+  [
+   152.5,
+   "action",
+   "the lantern glows"
+  ],
+  [
+   152.5,
+   "action",
+   "the moon glows"
+  ],
+  [
+   152.5,
+   "new place",
+   "the cloud land (Moonbeam's main intro) INTRO 1: the stars light up"
+  ],
+  [
+   152.71,
+   "action",
+   "a star lights up"
+  ],
+  [
+   153.03,
+   "action",
+   "a star lights up"
+  ],
+  [
+   153.34,
+   "action",
+   "a star lights up"
+  ],
+  [
+   153.65,
+   "action",
+   "a star lights up"
+  ],
+  [
+   153.96,
+   "action",
+   "a star lights up"
+  ],
+  [
+   154.28,
+   "action",
+   "a star lights up"
+  ],
+  [
+   155.94,
+   "action",
+   "luna rocks"
+  ],
+  [
+   155.94,
+   "action",
+   "the lantern glows"
+  ],
+  [
+   155.94,
+   "action",
+   "the moon glows"
+  ],
+  [
+   155.94,
+   "new shot",
+   "the cloud land (Moonbeam's main intro) INTRO 2: the friends"
+  ],
+  [
+   155.95,
+   "action",
+   "bibi rises out of the clouds"
+  ],
+  [
+   156.58,
+   "action",
+   "bo rises out of the clouds"
+  ],
+  [
+   156.88,
+   "action",
+   "a star lights up"
+  ],
+  [
+   157.5,
+   "action",
+   "a star lights up"
+  ],
+  [
+   159.06,
+   "action",
+   "luna rocks"
+  ],
+  [
+   159.06,
+   "action",
+   "the lantern glows"
+  ],
+  [
+   159.06,
+   "action",
+   "the moon glows"
+  ],
+  [
+   159.06,
+   "new place",
+   "the name in the sky (Moonbeam's main intro) INTRO 3: the name in the sky"
+  ],
+  [
+   159.27,
+   "action",
+   "a letter appears"
+  ],
+  [
+   159.56,
+   "action",
+   "a letter appears"
+  ],
+  [
+   159.84,
+   "action",
+   "a letter appears"
+  ],
+  [
+   160.0,
+   "action",
+   "a star lights up"
+  ],
+  [
+   160.12,
+   "action",
+   "a letter appears"
+  ],
+  [
+   160.4,
+   "action",
+   "a letter appears"
+  ],
+  [
+   160.62,
+   "action",
+   "a star lights up"
+  ],
+  [
+   160.68,
+   "action",
+   "a letter appears"
+  ],
+  [
+   160.96,
+   "action",
+   "a letter appears"
+  ],
+  [
+   161.24,
+   "action",
+   "a letter appears"
+  ],
+  [
+   161.25,
+   "action",
+   "a star lights up"
+  ],
+  [
+   161.77,
+   "action",
+   "Bedtime appears"
+  ],
+  [
+   162.5,
+   "action",
+   "a star lights up"
+  ],
+  [
+   163.12,
+   "action",
+   "a star lights up"
+  ],
+  [
+   163.75,
+   "action",
+   "a star lights up"
+  ],
+  [
+   166.88,
+   "action",
+   "the lantern dims a little"
+  ],
+  [
+   166.88,
+   "action",
+   "the moon glows"
+  ],
+  [
+   166.88,
+   "new shot",
+   "the name in the sky (Moonbeam's main intro) INTRO 4: Luna says the name"
+  ],
+  [
+   167.06,
+   "action",
+   "the word glows"
+  ],
+  [
+   167.65,
+   "action",
+   "the word glows"
+  ],
+  [
+   167.68,
+   "action",
+   "a soft z"
+  ],
+  [
+   168.18,
+   "action",
+   "a soft z"
+  ],
+  [
+   168.65,
+   "action",
+   "luna falls asleep"
+  ],
+  [
+   168.68,
+   "action",
+   "a soft z"
   ]
  ],
  "song": {
-  "T0": 5.147125,
+  "T0": 22.752083333333335,
   "end": 117.195,
   "bpm": 72.01,
   "beat0": 0.0048
@@ -957,7 +1515,7 @@
    "place": "mroom",
    "say": "How do animals sleep? Let's sing it softly, you and me.",
    "t0": 0.0,
-   "t1": 5.147125,
+   "t1": 5.0,
    "v0": 0.42,
    "dur": 4.227125,
    "words": [
@@ -1025,11 +1583,82 @@
    "sung": false
   },
   {
+   "place": "ms_sky",
+   "say": "",
+   "t0": 5.0,
+   "t1": 8.4375,
+   "v0": 5.625,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the stars light up",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "ms_sky",
+   "say": "",
+   "t0": 8.4375,
+   "t1": 11.5625,
+   "v0": 8.75,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the friends",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "ms_logo",
+   "say": "",
+   "t0": 11.5625,
+   "t1": 19.375,
+   "v0": 11.875,
+   "dur": 7.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the name in the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "ms_logo",
+   "say": "Moonbeam Bedtime.",
+   "t0": 19.375,
+   "t1": 22.752083333333335,
+   "v0": 19.495,
+   "dur": 1.4570833333333333,
+   "words": [
+    [
+     "Moonbeam",
+     0.06,
+     0.65
+    ],
+    [
+     "Bedtime.",
+     0.65,
+     1.457
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Luna says the name",
+   "who": "luna",
+   "beat": "",
+   "sung": false
+  },
+  {
    "place": "mroom",
    "say": "How do the animals go to sleep?",
-   "t0": 5.147125,
-   "t1": 12.234274673656437,
-   "v0": 9.042125,
+   "t0": 22.752083333333335,
+   "t1": 29.839233006989772,
+   "v0": 26.647083333333335,
    "dur": 2.94,
    "words": [
     [
@@ -1078,9 +1707,9 @@
   {
    "place": "mroom",
    "say": "Soft and slow, not a peep.",
-   "t0": 12.234274673656437,
-   "t1": 15.567145108318286,
-   "v0": 12.622125,
+   "t0": 29.839233006989772,
+   "t1": 33.17210344165162,
+   "v0": 30.227083333333333,
    "dur": 2.76,
    "words": [
     [
@@ -1124,9 +1753,9 @@
   {
    "place": "mroom",
    "say": "Close your eyes and you will see,",
-   "t0": 15.567145108318286,
-   "t1": 18.90001554298014,
-   "v0": 15.982125,
+   "t0": 33.17210344165162,
+   "t1": 36.50497387631347,
+   "v0": 33.58708333333334,
    "dur": 3.039999999999999,
    "words": [
     [
@@ -1175,9 +1804,9 @@
   {
    "place": "mhill",
    "say": "Sleepy friends, sleep with me.",
-   "t0": 18.90001554298014,
-   "t1": 23.482712390640184,
-   "v0": 19.282125,
+   "t0": 36.50497387631347,
+   "t1": 41.08767072397352,
+   "v0": 36.88708333333334,
    "dur": 3.51,
    "words": [
     [
@@ -1216,9 +1845,9 @@
   {
    "place": "msea",
    "say": "The otter floats upon the sea,",
-   "t0": 23.482712390640184,
-   "t1": 28.06540923830023,
-   "v0": 23.782125,
+   "t0": 41.08767072397352,
+   "t1": 45.67036757163356,
+   "v0": 41.38708333333334,
    "dur": 4.18,
    "words": [
     [
@@ -1262,9 +1891,9 @@
   {
    "place": "msea",
    "say": "On her back, as calm can be.",
-   "t0": 28.06540923830023,
-   "t1": 31.814888477294815,
-   "v0": 28.462125,
+   "t0": 45.67036757163356,
+   "t1": 49.41984681062815,
+   "v0": 46.067083333333336,
    "dur": 3.2399999999999984,
    "words": [
     [
@@ -1313,9 +1942,9 @@
   {
    "place": "msea",
    "say": "Wrapped in seaweed, snug and light,",
-   "t0": 31.814888477294815,
-   "t1": 35.14775891195667,
-   "v0": 31.842125,
+   "t0": 49.41984681062815,
+   "t1": 52.75271724529,
+   "v0": 49.44708333333334,
    "dur": 3.0199999999999996,
    "words": [
     [
@@ -1359,9 +1988,9 @@
   {
    "place": "msea",
    "say": "Rocking, rocking, sleep so tight.",
-   "t0": 35.14775891195667,
-   "t1": 38.48062934661853,
-   "v0": 35.162125,
+   "t0": 52.75271724529,
+   "t1": 56.08558767995186,
+   "v0": 52.76708333333333,
    "dur": 3.1700000000000017,
    "words": [
     [
@@ -1400,9 +2029,9 @@
   {
    "place": "mcave",
    "say": "When morning comes, the little bat",
-   "t0": 38.48062934661853,
-   "t1": 43.479934998611306,
-   "v0": 38.642125,
+   "t0": 56.08558767995186,
+   "t1": 61.08489333194464,
+   "v0": 56.247083333333336,
    "dur": 4.960000000000001,
    "words": [
     [
@@ -1446,9 +2075,9 @@
   {
    "place": "mcave",
    "say": "Hangs upside down and sleeps like that.",
-   "t0": 43.479934998611306,
-   "t1": 47.22941423760589,
-   "v0": 43.602125,
+   "t0": 61.08489333194464,
+   "t1": 64.83437257093922,
+   "v0": 61.20708333333333,
    "dur": 3.520000000000003,
    "words": [
     [
@@ -1497,9 +2126,9 @@
   {
    "place": "mcave",
    "say": "Holding on with tiny feet,",
-   "t0": 47.22941423760589,
-   "t1": 50.56228467226774,
-   "v0": 47.602125,
+   "t0": 64.83437257093922,
+   "t1": 68.16724300560107,
+   "v0": 65.20708333333333,
    "dur": 2.700000000000003,
    "words": [
     [
@@ -1538,9 +2167,9 @@
   {
    "place": "mcave",
    "say": "Hush now, hush now, dream so sweet.",
-   "t0": 50.56228467226774,
-   "t1": 56.39480793292598,
-   "v0": 50.942125000000004,
+   "t0": 68.16724300560107,
+   "t1": 73.99976626625931,
+   "v0": 68.54708333333333,
    "dur": 3.3999999999999986,
    "words": [
     [
@@ -1589,9 +2218,9 @@
   {
    "place": "mhill",
    "say": "How do the animals go to sleep?",
-   "t0": 56.39480793292598,
-   "t1": 60.942125000000004,
-   "v0": 56.562125,
+   "t0": 73.99976626625931,
+   "t1": 78.54708333333333,
+   "v0": 74.16708333333334,
    "dur": 4.380000000000003,
    "words": [
     [
@@ -1640,9 +2269,9 @@
   {
    "place": "mhill",
    "say": "Soft and slow, not a peep.",
-   "t0": 60.942125000000004,
-   "t1": 67.64324564990973,
-   "v0": 60.942125000000004,
+   "t0": 78.54708333333333,
+   "t1": 85.24820398324306,
+   "v0": 78.54708333333333,
    "dur": 4.119999999999997,
    "words": [
     [
@@ -1686,9 +2315,9 @@
   {
    "place": "mlagoon",
    "say": "Pink flamingo, oh so pink,",
-   "t0": 67.64324564990973,
-   "t1": 70.55950728023885,
-   "v0": 67.842125,
+   "t0": 85.24820398324306,
+   "t1": 88.16446561357218,
+   "v0": 85.44708333333334,
    "dur": 2.259999999999998,
    "words": [
     [
@@ -1727,9 +2356,9 @@
   {
    "place": "mlagoon",
    "say": "Shuts her eyes, a sleepy blink.",
-   "t0": 70.55950728023885,
-   "t1": 73.8923777149007,
-   "v0": 70.762125,
+   "t0": 88.16446561357218,
+   "t1": 91.49733604823403,
+   "v0": 88.36708333333333,
    "dur": 3.2900000000000063,
    "words": [
     [
@@ -1773,9 +2402,9 @@
   {
    "place": "mlagoon",
    "say": "On one leg she stands to sleep,",
-   "t0": 73.8923777149007,
-   "t1": 77.22524814956256,
-   "v0": 74.262125,
+   "t0": 91.49733604823403,
+   "t1": 94.83020648289589,
+   "v0": 91.86708333333333,
    "dur": 2.940000000000012,
    "words": [
     [
@@ -1824,9 +2453,9 @@
   {
    "place": "mlagoon",
    "say": "Quiet water, still and deep.",
-   "t0": 77.22524814956256,
-   "t1": 81.39133619288987,
-   "v0": 77.542125,
+   "t0": 94.83020648289589,
+   "t1": 98.9962945262232,
+   "v0": 95.14708333333333,
    "dur": 3.6899999999999977,
    "words": [
     [
@@ -1865,9 +2494,9 @@
   {
    "place": "mcloud",
    "say": "Breathe in slow. (Breathe in slow.)",
-   "t0": 81.39133619288987,
-   "t1": 86.80725064921538,
-   "v0": 81.762125,
+   "t0": 98.9962945262232,
+   "t1": 104.4122089825487,
+   "v0": 99.36708333333333,
    "dur": 4.88000000000001,
    "words": [
     [
@@ -1911,9 +2540,9 @@
   {
    "place": "mcloud",
    "say": "Breathe out low. (Breathe out low.)",
-   "t0": 86.80725064921538,
-   "t1": 90.55672988820996,
-   "v0": 87.242125,
+   "t0": 104.4122089825487,
+   "t1": 108.16168822154329,
+   "v0": 104.84708333333333,
    "dur": 2.799999999999997,
    "words": [
     [
@@ -1957,9 +2586,9 @@
   {
    "place": "mbed",
    "say": "Rest your head. (Rest your head.)",
-   "t0": 90.55672988820996,
-   "t1": 93.05638271420635,
-   "v0": 90.762125,
+   "t0": 108.16168822154329,
+   "t1": 110.66134104753968,
+   "v0": 108.36708333333333,
    "dur": 2.460000000000008,
    "words": [
     [
@@ -2003,9 +2632,9 @@
   {
    "place": "mbed",
    "say": "Cozy in your little bed.",
-   "t0": 93.05638271420635,
-   "t1": 98.05568836619913,
-   "v0": 93.402125,
+   "t0": 110.66134104753968,
+   "t1": 115.66064669953246,
+   "v0": 111.00708333333333,
    "dur": 2.960000000000008,
    "words": [
     [
@@ -2044,9 +2673,9 @@
   {
    "place": "mbed",
    "say": "How do you go to sleep at night?",
-   "t0": 98.05568836619913,
-   "t1": 101.80516760519372,
-   "v0": 98.362125,
+   "t0": 115.66064669953246,
+   "t1": 119.41012593852705,
+   "v0": 115.96708333333333,
    "dur": 3.3799999999999955,
    "words": [
     [
@@ -2100,9 +2729,9 @@
   {
    "place": "mbed",
    "say": "Cuddled up and tucked in tight.",
-   "t0": 101.80516760519372,
-   "t1": 104.72142923552283,
-   "v0": 101.822125,
+   "t0": 119.41012593852705,
+   "t1": 122.32638756885616,
+   "v0": 119.42708333333333,
    "dur": 2.8599999999999994,
    "words": [
     [
@@ -2146,9 +2775,9 @@
   {
    "place": "mbed",
    "say": "Close your eyes and you will see,",
-   "t0": 104.72142923552283,
-   "t1": 108.05429967018469,
-   "v0": 105.122125,
+   "t0": 122.32638756885616,
+   "t1": 125.65925800351802,
+   "v0": 122.72708333333333,
    "dur": 2.8000000000000114,
    "words": [
     [
@@ -2197,9 +2826,9 @@
   {
    "place": "mhill",
    "say": "Sleepy friends, sleep with me.",
-   "t0": 108.05429967018469,
-   "t1": 113.05360532217746,
-   "v0": 108.442125,
+   "t0": 125.65925800351802,
+   "t1": 130.6585636555108,
+   "v0": 126.04708333333333,
    "dur": 3.739999999999995,
    "words": [
     [
@@ -2238,9 +2867,9 @@
   {
    "place": "mbed",
    "say": "Goodnight, goodnight, sleep with me.",
-   "t0": 113.05360532217746,
-   "t1": 122.342125,
-   "v0": 113.42212500000001,
+   "t0": 130.6585636555108,
+   "t1": 139.94708333333332,
+   "v0": 131.02708333333334,
    "dur": 6.789999999999992,
    "words": [
     [
@@ -2278,41 +2907,182 @@
   },
   {
    "place": "mbed",
-   "say": "Goodnight, little one. Sweet dreams.",
-   "t0": 123.242125,
-   "t1": 127.78129166666668,
-   "v0": 123.362125,
-   "dur": 2.7191666666666667,
+   "say": "Thank you, friends. If you like Moonbeam Bedtime, don't forget to like and subscribe. Goodnight, little one. Sweet dreams.",
+   "t0": 140.84708333333333,
+   "t1": 152.5,
+   "v0": 140.96708333333333,
+   "dur": 9.757791666666666,
    "words": [
     [
+     "Thank",
+     0.01,
+     0.43
+    ],
+    [
+     "you,",
+     0.43,
+     0.57
+    ],
+    [
+     "friends.",
+     0.57,
+     1.29
+    ],
+    [
+     "If",
+     1.82,
+     1.97
+    ],
+    [
+     "you",
+     1.97,
+     2.12
+    ],
+    [
+     "like",
+     2.12,
+     2.46
+    ],
+    [
+     "Moonbeam",
+     2.46,
+     3.19
+    ],
+    [
+     "Bedtime,",
+     3.19,
+     4.0
+    ],
+    [
+     "don't",
+     4.0,
+     4.23
+    ],
+    [
+     "forget",
+     4.23,
+     4.64
+    ],
+    [
+     "to",
+     4.64,
+     4.74
+    ],
+    [
+     "like",
+     4.74,
+     5.18
+    ],
+    [
+     "and",
+     5.18,
+     5.33
+    ],
+    [
+     "subscribe.",
+     5.33,
+     6.28
+    ],
+    [
      "Goodnight,",
-     0.03,
-     0.72
+     6.9,
+     7.56
     ],
     [
      "little",
-     0.72,
-     0.92
+     7.56,
+     7.81
     ],
     [
      "one.",
-     0.92,
-     1.25
+     7.81,
+     8.18
     ],
     [
      "Sweet",
-     1.66,
-     1.95
+     8.63,
+     9.01
     ],
     [
      "dreams.",
-     1.95,
-     2.719
+     9.01,
+     9.758
     ]
    ],
    "part": 0,
    "q": false,
    "tag": "goodnight",
+   "who": "luna",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ms_sky",
+   "say": "",
+   "t0": 152.5,
+   "t1": 155.9375,
+   "v0": 153.125,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the stars light up",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "ms_sky",
+   "say": "",
+   "t0": 155.9375,
+   "t1": 159.0625,
+   "v0": 156.25,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the friends",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "ms_logo",
+   "say": "",
+   "t0": 159.0625,
+   "t1": 166.875,
+   "v0": 159.375,
+   "dur": 7.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the name in the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "ms_logo",
+   "say": "Moonbeam Bedtime.",
+   "t0": 166.875,
+   "t1": 170.25208333333336,
+   "v0": 166.995,
+   "dur": 1.4570833333333333,
+   "words": [
+    [
+     "Moonbeam",
+     0.06,
+     0.65
+    ],
+    [
+     "Bedtime.",
+     0.65,
+     1.457
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Luna says the name",
    "who": "luna",
    "beat": "",
    "sung": false

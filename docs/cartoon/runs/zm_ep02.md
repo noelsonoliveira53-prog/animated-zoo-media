@@ -11,6 +11,8 @@
   Looked at: 94 frames of the 1st render (two a shot) and the mark's corner sheet, 17 frames of the encoded 2nd (goodbye, every chorus); the captions light up on "trunk", "Hazel" and "snug!" at their times. topcut.py named "Hazel sniffs": a false read on a night shot, Milo is whole.
 - **Sound, measured, not heard by anybody:** no clicks, no silences, -13.5 LUFS, true peak -1.0 dB. listen.py's "outside the key" lines are the main intro (C major).
 - **Left:** in the last wide shot Mango's hand touches the left edge for a moment (2:25); the iris disc into the first intro (engine); WHO IS HERE? / LET'S GO! cover Milo's feet.
+- **Upload:** r7lkiyO0Fls, scheduled for Jan 2 2027, 4:30 PM ET, made for kids, custom thumbnail, playlists Every Episode and Sing With Milo (read back after a reload). The Browser pane was hidden: done by script with the
+  requestAnimationFrame shim of docs/PLAYLISTS.md; only the time was typed.
 - Facts were read on Dec 23, when the lyrics were written; not read again on Jan 1.
 
 (What follows is the notes of Dec 23-24.)

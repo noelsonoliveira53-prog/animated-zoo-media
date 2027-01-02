@@ -23,3 +23,4 @@ asks to like and subscribe: "Yes, same as the Zoo". Version 1 was finished and n
 - Goodbye in two shots: two times two minutes; then all four at the market, Pip says FRUITY_SUBSCRIBE_LINE. Looked at: "THANK YOU!" sat on Pip's leaves and Grandma Pear was cut, both fixed.
 - Finished file (version 2), 161.0 s: 4K yes; a frame of all 43 shots looked at; watermark 5 of 5 places and corner sheet looked at; longest stretch without a change 5.5 s; -13.6 LUFS, peak -1.3 dB,
   no clicks, no silences; `bookends.py` (PR 9) BOOKENDS yes at both ends. listen.py's "outside the key" tones are the intro's own C and F (the song is in D). Nobody has heard it: these checks measure.
+- Uploaded Jan 1 2027, 8:52 PM ET: laWeHezkuzU, scheduled Jan 3 2:20 PM ET, made for kids, custom thumbnail taken.

@@ -1,0 +1,1693 @@
+{
+ "id": "zc_ep32_short3",
+ "total": 88.44237500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.4,
+  "shots": 16,
+  "visual_changes": 102,
+  "mean_gap": 0.87,
+  "longest_gap": 3.86,
+  "longest_gap_at": 74.6,
+  "over_6s": [],
+  "places": [
+   "starhill",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_pink",
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 11,
+  "longest_without_question": 14.1,
+  "first_words_at": 0.42,
+  "shot_mean": 5.53,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "147/147",
+  "sync": {
+   "pauses_checked": 14,
+   "onset_err_mean_ms": 20.7,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the starry hill hook: do they eat worms?"
+  ],
+  [
+   0.1,
+   "action",
+   "the worm sways"
+  ],
+  [
+   1.51,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "new shot",
+   "the starry hill secret 3"
+  ],
+  [
+   4.04,
+   "word",
+   "3"
+  ],
+  [
+   4.95,
+   "action",
+   "hazel looks"
+  ],
+  [
+   5.55,
+   "action",
+   "the worm comes up out of the ground"
+  ],
+  [
+   6.01,
+   "word",
+   "UP!"
+  ],
+  [
+   6.56,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   7.5,
+   "new shot",
+   "the starry hill question 3a"
+  ],
+  [
+   7.6,
+   "action",
+   "the worm sways"
+  ],
+  [
+   9.1,
+   "sign",
+   "WORM"
+  ],
+  [
+   9.45,
+   "sign",
+   "SOCK"
+  ],
+  [
+   10.92,
+   "thinking dot",
+   "1"
+  ],
+  [
+   11.6,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.27,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.76,
+   "answer",
+   "WORM"
+  ],
+  [
+   14.06,
+   "new shot",
+   "the starry hill worm: important food"
+  ],
+  [
+   14.26,
+   "word",
+   "WORM!"
+  ],
+  [
+   15.16,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   15.88,
+   "word",
+   "YUM!"
+  ],
+  [
+   16.46,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   17.03,
+   "action",
+   "she munches"
+  ],
+  [
+   17.03,
+   "action",
+   "she pushes her nose down"
+  ],
+  [
+   17.03,
+   "action",
+   "the snack is gone"
+  ],
+  [
+   18.12,
+   "new place",
+   "the picture board (pink) count the worms"
+  ],
+  [
+   20.05,
+   "picture",
+   "w0"
+  ],
+  [
+   20.05,
+   "word",
+   "1"
+  ],
+  [
+   20.37,
+   "picture",
+   "w1"
+  ],
+  [
+   20.37,
+   "word",
+   "2"
+  ],
+  [
+   20.59,
+   "picture",
+   "w2"
+  ],
+  [
+   20.59,
+   "word",
+   "3"
+  ],
+  [
+   21.56,
+   "new place",
+   "the picture board question 3b"
+  ],
+  [
+   21.66,
+   "action",
+   "its little legs shuffle"
+  ],
+  [
+   21.66,
+   "action",
+   "the millipede walks across the board"
+  ],
+  [
+   25.34,
+   "sign",
+   "YES"
+  ],
+  [
+   25.69,
+   "sign",
+   "NO"
+  ],
+  [
+   27.31,
+   "thinking dot",
+   "1"
+  ],
+  [
+   27.98,
+   "thinking dot",
+   "2"
+  ],
+  [
+   28.65,
+   "thinking dot",
+   "3"
+  ],
+  [
+   29.14,
+   "answer",
+   "YES"
+  ],
+  [
+   30.31,
+   "new place",
+   "the starry hill millipede: yes"
+  ],
+  [
+   30.41,
+   "action",
+   "the snack crawls along"
+  ],
+  [
+   31.13,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   33.47,
+   "word",
+   "SO MANY LEGS!"
+  ],
+  [
+   33.7,
+   "action",
+   "she munches"
+  ],
+  [
+   33.7,
+   "action",
+   "she pushes her nose down"
+  ],
+  [
+   33.7,
+   "action",
+   "the snack is gone"
+  ],
+  [
+   34.69,
+   "new place",
+   "the zoo gate wiggle your fingers"
+  ],
+  [
+   34.84,
+   "action",
+   "milo hops"
+  ],
+  [
+   37.32,
+   "action",
+   "milo hops"
+  ],
+  [
+   37.32,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   39.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   40.94,
+   "new place",
+   "the starry hill snuffle and snort"
+  ],
+  [
+   41.04,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   41.21,
+   "action",
+   "little puffs at her nose"
+  ],
+  [
+   41.21,
+   "word",
+   "SNUFFLE!"
+  ],
+  [
+   41.97,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   41.97,
+   "word",
+   "SNORT!"
+  ],
+  [
+   44.93,
+   "action",
+   "hazel trots along"
+  ],
+  [
+   46.25,
+   "new place",
+   "the picture board (blue) question 3c"
+  ],
+  [
+   46.65,
+   "action",
+   "the little hedgehog walks along the path"
+  ],
+  [
+   47.07,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   50.02,
+   "sign",
+   "A LITTLE"
+  ],
+  [
+   50.37,
+   "sign",
+   "FAR"
+  ],
+  [
+   51.58,
+   "action",
+   "the little hedgehog walks along the path"
+  ],
+  [
+   52.07,
+   "thinking dot",
+   "1"
+  ],
+  [
+   52.74,
+   "thinking dot",
+   "2"
+  ],
+  [
+   53.42,
+   "thinking dot",
+   "3"
+  ],
+  [
+   53.9,
+   "answer",
+   "FAR"
+  ],
+  [
+   55.0,
+   "new shot",
+   "the picture board (blue) board: a long way"
+  ],
+  [
+   55.38,
+   "action",
+   "the little hedgehog walks along the path"
+  ],
+  [
+   56.31,
+   "action",
+   "the little hedgehog walks along the path"
+  ],
+  [
+   56.31,
+   "word",
+   "LONG WAY!"
+  ],
+  [
+   57.29,
+   "action",
+   "the little hedgehog walks along the path"
+  ],
+  [
+   58.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.31,
+   "new place",
+   "the zoo gate walk in place"
+  ],
+  [
+   60.51,
+   "action",
+   "milo hops"
+  ],
+  [
+   63.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   63.91,
+   "word",
+   "WALK!"
+  ],
+  [
+   66.29,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.81,
+   "new place",
+   "the zoo at sunset snuffle like Hazel"
+  ],
+  [
+   68.13,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.69,
+   "word",
+   "SNUFFLE!"
+  ],
+  [
+   72.62,
+   "action",
+   "milo hops"
+  ],
+  [
+   74.38,
+   "new place",
+   "the starry hill say it: worms"
+  ],
+  [
+   74.44,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   74.44,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.58,
+   "action",
+   "the worm comes up out of the ground"
+  ],
+  [
+   78.44,
+   "new shot",
+   "the starry hill question 3d"
+  ],
+  [
+   78.54,
+   "action",
+   "the worm sways"
+  ],
+  [
+   81.36,
+   "sign",
+   "YES"
+  ],
+  [
+   81.71,
+   "sign",
+   "NO"
+  ],
+  [
+   82.91,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.59,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.26,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.75,
+   "answer",
+   "YES"
+  ],
+  [
+   85.94,
+   "new place",
+   "the picture board (pink) you remembered"
+  ],
+  [
+   86.2,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   86.2,
+   "word",
+   "YES!"
+  ],
+  [
+   86.96,
+   "action",
+   "a picture pulses"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "starhill",
+   "say": "Do hedgehogs eat worms?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.7495833333333333,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.22
+    ],
+    [
+     "hedgehogs",
+     0.22,
+     0.86
+    ],
+    [
+     "eat",
+     0.86,
+     1.09
+    ],
+    [
+     "worms?",
+     1.09,
+     1.75
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: do they eat worms?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starhill",
+   "say": "Snack secret number three! Something wiggles up, out of the ground.",
+   "t0": 2.5,
+   "t1": 7.5,
+   "v0": 2.7095833333333332,
+   "dur": 4.494541666666667,
+   "words": [
+    [
+     "Snack",
+     0.01,
+     0.48
+    ],
+    [
+     "secret",
+     0.48,
+     1.04
+    ],
+    [
+     "number",
+     1.04,
+     1.33
+    ],
+    [
+     "three!",
+     1.33,
+     1.87
+    ],
+    [
+     "Something",
+     2.24,
+     2.84
+    ],
+    [
+     "wiggles",
+     2.84,
+     3.3
+    ],
+    [
+     "up,",
+     3.3,
+     3.58
+    ],
+    [
+     "out",
+     3.58,
+     3.68
+    ],
+    [
+     "of",
+     3.68,
+     3.77
+    ],
+    [
+     "the",
+     3.77,
+     3.85
+    ],
+    [
+     "ground.",
+     3.85,
+     4.49
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starhill",
+   "say": "Hmm. What is it? A worm, or a sock?",
+   "t0": 7.5,
+   "t1": 14.0625,
+   "v0": 7.7441249999999995,
+   "dur": 2.69125,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.34
+    ],
+    [
+     "What",
+     0.34,
+     0.57
+    ],
+    [
+     "is",
+     0.57,
+     0.74
+    ],
+    [
+     "it?",
+     0.74,
+     1.01
+    ],
+    [
+     "A",
+     1.3,
+     1.36
+    ],
+    [
+     "worm,",
+     1.36,
+     1.9
+    ],
+    [
+     "or",
+     1.9,
+     2.05
+    ],
+    [
+     "a",
+     2.05,
+     2.08
+    ],
+    [
+     "sock?",
+     2.08,
+     2.69
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starhill",
+   "say": "A worm! Worms are an important food for hedgehogs.",
+   "t0": 14.0625,
+   "t1": 18.125,
+   "v0": 14.175375,
+   "dur": 3.7485833333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "worm!",
+     0.08,
+     0.65
+    ],
+    [
+     "Worms",
+     0.98,
+     1.52
+    ],
+    [
+     "are",
+     1.52,
+     1.61
+    ],
+    [
+     "an",
+     1.61,
+     1.7
+    ],
+    [
+     "important",
+     1.7,
+     2.28
+    ],
+    [
+     "food",
+     2.28,
+     2.7
+    ],
+    [
+     "for",
+     2.7,
+     2.85
+    ],
+    [
+     "hedgehogs.",
+     2.85,
+     3.749
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "worm: important food",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Let's count the worms! One, two, three!",
+   "t0": 18.125,
+   "t1": 21.5625,
+   "v0": 18.463958333333338,
+   "dur": 2.6995833333333334,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.69
+    ],
+    [
+     "worms!",
+     0.69,
+     1.34
+    ],
+    [
+     "One,",
+     1.59,
+     1.91
+    ],
+    [
+     "two,",
+     1.91,
+     2.13
+    ],
+    [
+     "three!",
+     2.13,
+     2.7
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the worms",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. A millipede has lots of legs. Does Hazel eat millipedes, too?",
+   "t0": 21.5625,
+   "t1": 30.3125,
+   "v0": 21.703541666666673,
+   "dur": 5.116666666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.49
+    ],
+    [
+     "A",
+     0.58,
+     0.65
+    ],
+    [
+     "millipede",
+     0.65,
+     1.33
+    ],
+    [
+     "has",
+     1.33,
+     1.57
+    ],
+    [
+     "lots",
+     1.57,
+     1.92
+    ],
+    [
+     "of",
+     1.92,
+     2.03
+    ],
+    [
+     "legs.",
+     2.03,
+     2.61
+    ],
+    [
+     "Does",
+     3.02,
+     3.21
+    ],
+    [
+     "Hazel",
+     3.21,
+     3.64
+    ],
+    [
+     "eat",
+     3.64,
+     3.91
+    ],
+    [
+     "millipedes,",
+     3.91,
+     4.66
+    ],
+    [
+     "too?",
+     4.66,
+     5.117
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starhill",
+   "say": "Yes! Hedgehogs eat millipedes, too. So many legs!",
+   "t0": 30.3125,
+   "t1": 34.6875,
+   "v0": 30.560208333333343,
+   "dur": 3.7401666666666666,
+   "words": [
+    [
+     "Yes!",
+     0.02,
+     0.57
+    ],
+    [
+     "Hedgehogs",
+     0.57,
+     1.15
+    ],
+    [
+     "eat",
+     1.15,
+     1.36
+    ],
+    [
+     "millipedes,",
+     1.36,
+     2.03
+    ],
+    [
+     "too.",
+     2.03,
+     2.48
+    ],
+    [
+     "So",
+     2.73,
+     2.91
+    ],
+    [
+     "many",
+     2.91,
+     3.14
+    ],
+    [
+     "legs!",
+     3.14,
+     3.74
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "millipede: yes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Wiggle your fingers, like lots of little legs!",
+   "t0": 34.6875,
+   "t1": 40.9375,
+   "v0": 34.84037500000001,
+   "dur": 3.019375,
+   "words": [
+    [
+     "Wiggle",
+     0.0,
+     0.39
+    ],
+    [
+     "your",
+     0.39,
+     0.58
+    ],
+    [
+     "fingers,",
+     0.58,
+     1.34
+    ],
+    [
+     "like",
+     1.57,
+     1.78
+    ],
+    [
+     "lots",
+     1.78,
+     2.19
+    ],
+    [
+     "of",
+     2.19,
+     2.28
+    ],
+    [
+     "little",
+     2.28,
+     2.48
+    ],
+    [
+     "legs!",
+     2.48,
+     3.019
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "wiggle your fingers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starhill",
+   "say": "Snuffle, snort! Hazel makes funny noises as she looks for food.",
+   "t0": 40.9375,
+   "t1": 46.25,
+   "v0": 41.19975,
+   "dur": 4.677208333333334,
+   "words": [
+    [
+     "Snuffle,",
+     0.01,
+     0.77
+    ],
+    [
+     "snort!",
+     0.77,
+     1.4
+    ],
+    [
+     "Hazel",
+     1.77,
+     2.11
+    ],
+    [
+     "makes",
+     2.11,
+     2.42
+    ],
+    [
+     "funny",
+     2.42,
+     2.75
+    ],
+    [
+     "noises",
+     2.75,
+     3.42
+    ],
+    [
+     "as",
+     3.42,
+     3.54
+    ],
+    [
+     "she",
+     3.54,
+     3.73
+    ],
+    [
+     "looks",
+     3.73,
+     4.0
+    ],
+    [
+     "for",
+     4.0,
+     4.12
+    ],
+    [
+     "food.",
+     4.12,
+     4.677
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "snuffle and snort",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. How far does Hazel walk for her snacks? Just a little, or a long way?",
+   "t0": 46.25,
+   "t1": 55.0,
+   "v0": 46.41695833333333,
+   "dur": 5.165,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "How",
+     0.43,
+     0.65
+    ],
+    [
+     "far",
+     0.65,
+     0.92
+    ],
+    [
+     "does",
+     0.92,
+     1.08
+    ],
+    [
+     "Hazel",
+     1.08,
+     1.48
+    ],
+    [
+     "walk",
+     1.48,
+     1.79
+    ],
+    [
+     "for",
+     1.79,
+     1.94
+    ],
+    [
+     "her",
+     1.94,
+     2.05
+    ],
+    [
+     "snacks?",
+     2.05,
+     2.78
+    ],
+    [
+     "Just",
+     3.25,
+     3.55
+    ],
+    [
+     "a",
+     3.55,
+     3.6
+    ],
+    [
+     "little,",
+     3.6,
+     3.99
+    ],
+    [
+     "or",
+     4.13,
+     4.33
+    ],
+    [
+     "a",
+     4.33,
+     4.39
+    ],
+    [
+     "long",
+     4.39,
+     4.84
+    ],
+    [
+     "way?",
+     4.84,
+     5.16
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A long, long way! She walks and walks, to find lots of snacks.",
+   "t0": 55.0,
+   "t1": 60.3125,
+   "v0": 55.321958333333335,
+   "dur": 4.641541666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "long,",
+     0.06,
+     0.65
+    ],
+    [
+     "long",
+     0.65,
+     0.99
+    ],
+    [
+     "way!",
+     0.99,
+     1.35
+    ],
+    [
+     "She",
+     1.81,
+     1.97
+    ],
+    [
+     "walks",
+     1.97,
+     2.45
+    ],
+    [
+     "and",
+     2.45,
+     2.59
+    ],
+    [
+     "walks,",
+     2.59,
+     3.08
+    ],
+    [
+     "to",
+     3.08,
+     3.19
+    ],
+    [
+     "find",
+     3.19,
+     3.53
+    ],
+    [
+     "lots",
+     3.53,
+     3.87
+    ],
+    [
+     "of",
+     3.87,
+     3.93
+    ],
+    [
+     "snacks.",
+     3.93,
+     4.64
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: a long way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Walk in place, a long, long way, like Hazel. Walk, walk!",
+   "t0": 60.3125,
+   "t1": 67.8125,
+   "v0": 60.5035,
+   "dur": 4.2683333333333335,
+   "words": [
+    [
+     "Walk",
+     0.01,
+     0.35
+    ],
+    [
+     "in",
+     0.35,
+     0.47
+    ],
+    [
+     "place,",
+     0.47,
+     1.09
+    ],
+    [
+     "a",
+     1.09,
+     1.15
+    ],
+    [
+     "long,",
+     1.15,
+     1.61
+    ],
+    [
+     "long",
+     1.61,
+     1.97
+    ],
+    [
+     "way,",
+     1.97,
+     2.16
+    ],
+    [
+     "like",
+     2.16,
+     2.34
+    ],
+    [
+     "Hazel.",
+     2.34,
+     2.9
+    ],
+    [
+     "Walk,",
+     3.41,
+     3.8
+    ],
+    [
+     "walk!",
+     3.8,
+     4.268
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "walk in place",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Snuffle like Hazel! Snuffle, snuffle!",
+   "t0": 67.8125,
+   "t1": 74.375,
+   "v0": 68.11183333333334,
+   "dur": 2.9897916666666666,
+   "words": [
+    [
+     "Snuffle",
+     0.02,
+     0.47
+    ],
+    [
+     "like",
+     0.47,
+     0.75
+    ],
+    [
+     "Hazel!",
+     0.75,
+     1.3
+    ],
+    [
+     "Snuffle,",
+     1.58,
+     2.22
+    ],
+    [
+     "snuffle!",
+     2.22,
+     2.99
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "snuffle like Hazel",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starhill",
+   "say": "Say it with me. Hedgehogs eat worms and millipedes!",
+   "t0": 74.375,
+   "t1": 78.4375,
+   "v0": 74.441625,
+   "dur": 3.777125,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.89
+    ],
+    [
+     "Hedgehogs",
+     1.28,
+     1.86
+    ],
+    [
+     "eat",
+     1.86,
+     2.15
+    ],
+    [
+     "worms",
+     2.15,
+     2.78
+    ],
+    [
+     "and",
+     2.78,
+     2.89
+    ],
+    [
+     "millipedes!",
+     2.89,
+     3.777
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: worms",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "starhill",
+   "say": "Quick check! Is a worm a hedgehog snack? Yes, or no?",
+   "t0": 78.4375,
+   "t1": 85.9375,
+   "v0": 78.75875,
+   "dur": 3.6666666666666665,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.63
+    ],
+    [
+     "Is",
+     0.63,
+     0.81
+    ],
+    [
+     "a",
+     0.81,
+     0.85
+    ],
+    [
+     "worm",
+     0.85,
+     1.15
+    ],
+    [
+     "a",
+     1.15,
+     1.19
+    ],
+    [
+     "hedgehog",
+     1.19,
+     1.69
+    ],
+    [
+     "snack?",
+     1.69,
+     2.25
+    ],
+    [
+     "Yes,",
+     2.6,
+     3.07
+    ],
+    [
+     "or",
+     3.07,
+     3.24
+    ],
+    [
+     "no?",
+     3.24,
+     3.667
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Yes! You remembered!",
+   "t0": 85.9375,
+   "t1": 88.04237500000002,
+   "v0": 86.16541666666669,
+   "dur": 1.4569583333333334,
+   "words": [
+    [
+     "Yes!",
+     0.03,
+     0.69
+    ],
+    [
+     "You",
+     0.69,
+     0.79
+    ],
+    [
+     "remembered!",
+     0.79,
+     1.457
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

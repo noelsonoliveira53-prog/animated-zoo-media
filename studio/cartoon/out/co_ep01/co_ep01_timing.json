@@ -1,0 +1,930 @@
+{
+ "id": "co_ep01",
+ "total": 38.96283333333333,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75
+ ],
+ "plan": {
+  "length": 39.0,
+  "shots": 8,
+  "visual_changes": 38,
+  "mean_gap": 1.03,
+  "longest_gap": 3.06,
+  "longest_gap_at": 21.0,
+  "over_6s": [],
+  "places": [
+   "rainbowreef",
+   "opensea",
+   "tbeach",
+   "seagrass",
+   "shore",
+   "iceedge",
+   "reef"
+  ],
+  "picture_boards": [],
+  "questions": 0,
+  "longest_without_question": 39.0,
+  "first_words_at": 0.42,
+  "shot_mean": 4.87,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [
+   "only 39 s of its own content (39 s with the main intro; need 300 without it)",
+   "the first shot must be the hook question, spoken in the first 5 seconds"
+  ],
+  "words_placed": "99/99",
+  "sync": {
+   "pauses_checked": 8,
+   "onset_err_mean_ms": 32.5,
+   "onset_err_max_ms": 120.0,
+   "suspect_words": [],
+   "cuts": 7,
+   "cuts_on_the_half_beat": 7,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the rainbow reef opening"
+  ],
+  [
+   0.02,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   0.1,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   2.68,
+   "word",
+   "8 SEA STORIES!"
+  ],
+  [
+   2.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   5.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   6.88,
+   "new place",
+   "the open blue sea, far from the reef bridge 2 whale"
+  ],
+  [
+   6.89,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   6.97,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   7.89,
+   "action",
+   "milo hops"
+  ],
+  [
+   8.99,
+   "word",
+   "SO BIG!"
+  ],
+  [
+   10.94,
+   "new place",
+   "the rainbow reef bridge 3 octopus"
+  ],
+  [
+   10.96,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   11.04,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   13.21,
+   "action",
+   "milo hops"
+  ],
+  [
+   13.21,
+   "word",
+   "WHERE?"
+  ],
+  [
+   14.06,
+   "new place",
+   "the beach at night bridge 4 baby turtles"
+  ],
+  [
+   16.61,
+   "action",
+   "milo hops"
+  ],
+  [
+   16.61,
+   "word",
+   "SO TINY!"
+  ],
+  [
+   18.75,
+   "new place",
+   "the seagrass meadow in the shallow water bridge 5 seahorse"
+  ],
+  [
+   18.77,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   18.85,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   19.44,
+   "word",
+   "CURLY!"
+  ],
+  [
+   21.0,
+   "action",
+   "milo hops"
+  ],
+  [
+   24.06,
+   "new place",
+   "the shallow water bridge 6 reef"
+  ],
+  [
+   24.08,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   24.16,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   25.8,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.62,
+   "word",
+   "LET'S GO!"
+  ],
+  [
+   28.44,
+   "new place",
+   "the edge of the sea ice, the open sea beside it bridge 7 walrus"
+  ],
+  [
+   28.46,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   30.0,
+   "action",
+   "poppy nods"
+  ],
+  [
+   32.25,
+   "action",
+   "milo hops"
+  ],
+  [
+   32.25,
+   "word",
+   "TWO TUSKS!"
+  ],
+  [
+   33.75,
+   "new place",
+   "the coral garden bridge 8 sea garden"
+  ],
+  [
+   33.77,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   33.85,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   36.25,
+   "word",
+   "WIGGLY!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "rainbowreef",
+   "say": "Who lives in the big, blue sea? Eight stories, and lots of splashy friends! Come and see!",
+   "t0": 0.0,
+   "t1": 6.875,
+   "v0": 0.42,
+   "dur": 6.067375,
+   "words": [
+    [
+     "Who",
+     0.01,
+     0.14
+    ],
+    [
+     "lives",
+     0.14,
+     0.48
+    ],
+    [
+     "in",
+     0.48,
+     0.57
+    ],
+    [
+     "the",
+     0.57,
+     0.65
+    ],
+    [
+     "big,",
+     0.65,
+     1.07
+    ],
+    [
+     "blue",
+     1.07,
+     1.36
+    ],
+    [
+     "sea?",
+     1.36,
+     1.82
+    ],
+    [
+     "Eight",
+     2.26,
+     2.49
+    ],
+    [
+     "stories,",
+     2.49,
+     3.24
+    ],
+    [
+     "and",
+     3.24,
+     3.38
+    ],
+    [
+     "lots",
+     3.38,
+     3.71
+    ],
+    [
+     "of",
+     3.71,
+     3.77
+    ],
+    [
+     "splashy",
+     3.77,
+     4.33
+    ],
+    [
+     "friends!",
+     4.33,
+     4.95
+    ],
+    [
+     "Come",
+     5.27,
+     5.5
+    ],
+    [
+     "and",
+     5.5,
+     5.61
+    ],
+    [
+     "see!",
+     5.61,
+     6.067
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "opening",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "opensea",
+   "say": "Next, somebody very, very big is swimming in the sea!",
+   "t0": 6.875,
+   "t1": 10.9375,
+   "v0": 7.007375000000001,
+   "dur": 3.551375,
+   "words": [
+    [
+     "Next,",
+     0.0,
+     0.49
+    ],
+    [
+     "somebody",
+     0.49,
+     0.88
+    ],
+    [
+     "very,",
+     0.88,
+     1.37
+    ],
+    [
+     "very",
+     1.7,
+     1.98
+    ],
+    [
+     "big",
+     1.98,
+     2.25
+    ],
+    [
+     "is",
+     2.25,
+     2.36
+    ],
+    [
+     "swimming",
+     2.36,
+     2.84
+    ],
+    [
+     "in",
+     2.84,
+     2.93
+    ],
+    [
+     "the",
+     2.93,
+     3.01
+    ],
+    [
+     "sea!",
+     3.01,
+     3.55
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 2 whale",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef",
+   "say": "And who can hide by turning a brand new colour?",
+   "t0": 10.9375,
+   "t1": 14.0625,
+   "v0": 11.07875,
+   "dur": 2.6875,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.15
+    ],
+    [
+     "who",
+     0.15,
+     0.26
+    ],
+    [
+     "can",
+     0.26,
+     0.43
+    ],
+    [
+     "hide",
+     0.43,
+     0.92
+    ],
+    [
+     "by",
+     0.92,
+     1.08
+    ],
+    [
+     "turning",
+     1.08,
+     1.49
+    ],
+    [
+     "a",
+     1.49,
+     1.53
+    ],
+    [
+     "brand",
+     1.53,
+     1.91
+    ],
+    [
+     "new",
+     1.91,
+     2.13
+    ],
+    [
+     "colour?",
+     2.13,
+     2.688
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 3 octopus",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "tbeach",
+   "say": "Now, off to the beach! Something tiny is wiggling in the sand!",
+   "t0": 14.0625,
+   "t1": 18.75,
+   "v0": 14.286249999999999,
+   "dur": 4.279,
+   "words": [
+    [
+     "Now,",
+     0.0,
+     0.44
+    ],
+    [
+     "off",
+     0.44,
+     0.81
+    ],
+    [
+     "to",
+     0.81,
+     0.93
+    ],
+    [
+     "the",
+     0.93,
+     1.02
+    ],
+    [
+     "beach!",
+     1.02,
+     1.52
+    ],
+    [
+     "Something",
+     1.88,
+     2.32
+    ],
+    [
+     "tiny",
+     2.32,
+     2.88
+    ],
+    [
+     "is",
+     2.88,
+     3.04
+    ],
+    [
+     "wiggling",
+     3.04,
+     3.53
+    ],
+    [
+     "in",
+     3.53,
+     3.61
+    ],
+    [
+     "the",
+     3.61,
+     3.68
+    ],
+    [
+     "sand!",
+     3.68,
+     4.279
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 4 baby turtles",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "seagrass",
+   "say": "Who has a curly tail, and a very round tummy? Swim along with Tula!",
+   "t0": 18.75,
+   "t1": 24.0625,
+   "v0": 19.08525,
+   "dur": 4.627583333333333,
+   "words": [
+    [
+     "Who",
+     0.01,
+     0.1
+    ],
+    [
+     "has",
+     0.1,
+     0.31
+    ],
+    [
+     "a",
+     0.31,
+     0.35
+    ],
+    [
+     "curly",
+     0.35,
+     0.84
+    ],
+    [
+     "tail,",
+     0.84,
+     1.32
+    ],
+    [
+     "and",
+     1.32,
+     1.49
+    ],
+    [
+     "a",
+     1.49,
+     1.53
+    ],
+    [
+     "very",
+     1.53,
+     1.91
+    ],
+    [
+     "round",
+     1.91,
+     2.25
+    ],
+    [
+     "tummy?",
+     2.25,
+     2.82
+    ],
+    [
+     "Swim",
+     3.15,
+     3.51
+    ],
+    [
+     "along",
+     3.51,
+     3.93
+    ],
+    [
+     "with",
+     3.93,
+     4.09
+    ],
+    [
+     "Tula!",
+     4.09,
+     4.628
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 5 seahorse",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shore",
+   "say": "Tula wants to show me something pretty, far across the sea!",
+   "t0": 24.0625,
+   "t1": 28.4375,
+   "v0": 24.232833333333332,
+   "dur": 3.8434166666666667,
+   "words": [
+    [
+     "Tula",
+     0.0,
+     0.33
+    ],
+    [
+     "wants",
+     0.33,
+     0.64
+    ],
+    [
+     "to",
+     0.64,
+     0.73
+    ],
+    [
+     "show",
+     0.73,
+     0.97
+    ],
+    [
+     "me",
+     0.97,
+     1.11
+    ],
+    [
+     "something",
+     1.11,
+     1.57
+    ],
+    [
+     "pretty,",
+     1.57,
+     2.08
+    ],
+    [
+     "far",
+     2.39,
+     2.83
+    ],
+    [
+     "across",
+     2.83,
+     3.27
+    ],
+    [
+     "the",
+     3.27,
+     3.36
+    ],
+    [
+     "sea!",
+     3.36,
+     3.84
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 6 reef",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "iceedge",
+   "say": "Look, the sea is icy cold up here! And somebody has two long tusks!",
+   "t0": 28.4375,
+   "t1": 33.75,
+   "v0": 28.596249999999998,
+   "dur": 4.905666666666667,
+   "words": [
+    [
+     "Look,",
+     0.01,
+     0.32
+    ],
+    [
+     "the",
+     0.32,
+     0.42
+    ],
+    [
+     "sea",
+     0.42,
+     0.76
+    ],
+    [
+     "is",
+     0.76,
+     0.95
+    ],
+    [
+     "icy",
+     0.95,
+     1.4
+    ],
+    [
+     "cold",
+     1.4,
+     1.81
+    ],
+    [
+     "up",
+     1.81,
+     1.98
+    ],
+    [
+     "here!",
+     1.98,
+     2.37
+    ],
+    [
+     "And",
+     2.74,
+     2.89
+    ],
+    [
+     "somebody",
+     2.89,
+     3.39
+    ],
+    [
+     "has",
+     3.39,
+     3.65
+    ],
+    [
+     "two",
+     3.65,
+     3.89
+    ],
+    [
+     "long",
+     3.89,
+     4.25
+    ],
+    [
+     "tusks!",
+     4.25,
+     4.906
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 7 walrus",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "reef",
+   "say": "One more story! Look, something wiggly is waving in the water!",
+   "t0": 33.75,
+   "t1": 38.56283333333333,
+   "v0": 34.02191666666666,
+   "dur": 4.140916666666667,
+   "words": [
+    [
+     "One",
+     0.03,
+     0.3
+    ],
+    [
+     "more",
+     0.3,
+     0.55
+    ],
+    [
+     "story!",
+     0.55,
+     1.27
+    ],
+    [
+     "Look,",
+     1.47,
+     1.71
+    ],
+    [
+     "something",
+     1.71,
+     2.23
+    ],
+    [
+     "wiggly",
+     2.23,
+     2.65
+    ],
+    [
+     "is",
+     2.65,
+     2.8
+    ],
+    [
+     "waving",
+     2.8,
+     3.31
+    ],
+    [
+     "in",
+     3.31,
+     3.41
+    ],
+    [
+     "the",
+     3.41,
+     3.49
+    ],
+    [
+     "water!",
+     3.49,
+     4.14
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bridge 8 sea garden",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

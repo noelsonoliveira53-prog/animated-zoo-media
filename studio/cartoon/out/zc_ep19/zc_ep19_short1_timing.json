@@ -1,0 +1,1672 @@
+{
+ "id": "zc_ep19_short1",
+ "total": 86.70470833333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25
+ ],
+ "plan": {
+  "length": 86.7,
+  "shots": 17,
+  "visual_changes": 88,
+  "mean_gap": 0.99,
+  "longest_gap": 4.69,
+  "longest_gap_at": 60.3,
+  "over_6s": [],
+  "places": [
+   "meadow",
+   "zoo",
+   "zoo_eve",
+   "kelp"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_pink",
+   "paper_blue"
+  ],
+  "questions": 11,
+  "longest_without_question": 15.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.1,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "154/154",
+  "sync": {
+   "pauses_checked": 13,
+   "onset_err_mean_ms": 16.9,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the seagrass meadow hook: what does she eat?"
+  ],
+  [
+   1.89,
+   "action",
+   "the turtle munches"
+  ],
+  [
+   2.32,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "action",
+   "the turtle paddles"
+  ],
+  [
+   2.81,
+   "new shot",
+   "the seagrass meadow secret 1"
+  ],
+  [
+   4.09,
+   "word",
+   "1"
+  ],
+  [
+   6.31,
+   "action",
+   "tur looks"
+  ],
+  [
+   6.72,
+   "word",
+   "?"
+  ],
+  [
+   7.19,
+   "new shot",
+   "the seagrass meadow question 1a"
+  ],
+  [
+   7.61,
+   "action",
+   "the turtle paddles"
+  ],
+  [
+   7.61,
+   "sign",
+   "FISH"
+  ],
+  [
+   7.96,
+   "sign",
+   "SEAGRASS"
+  ],
+  [
+   9.56,
+   "thinking dot",
+   "1"
+  ],
+  [
+   10.23,
+   "thinking dot",
+   "2"
+  ],
+  [
+   10.9,
+   "thinking dot",
+   "3"
+  ],
+  [
+   11.39,
+   "answer",
+   "SEAGRASS"
+  ],
+  [
+   12.5,
+   "new shot",
+   "the seagrass meadow seagrass!"
+  ],
+  [
+   12.84,
+   "word",
+   "SEAGRASS!"
+  ],
+  [
+   15.9,
+   "action",
+   "a blade of seagrass gets shorter"
+  ],
+  [
+   15.9,
+   "action",
+   "a blade of seagrass gets shorter"
+  ],
+  [
+   15.9,
+   "action",
+   "the turtle munches"
+  ],
+  [
+   17.19,
+   "new place",
+   "the picture board board: seagrass and algae"
+  ],
+  [
+   18.1,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.1,
+   "word",
+   "SEAGRASS!"
+  ],
+  [
+   18.98,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.98,
+   "word",
+   "ALGAE!"
+  ],
+  [
+   22.5,
+   "new place",
+   "the picture board (pink) board: count algae"
+  ],
+  [
+   26.68,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.68,
+   "word",
+   "1"
+  ],
+  [
+   26.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.99,
+   "word",
+   "2"
+  ],
+  [
+   27.23,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.23,
+   "word",
+   "3"
+  ],
+  [
+   28.12,
+   "new place",
+   "the picture board (blue) board: count seagrass"
+  ],
+  [
+   30.02,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.02,
+   "word",
+   "1"
+  ],
+  [
+   30.28,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.28,
+   "word",
+   "2"
+  ],
+  [
+   30.51,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.51,
+   "word",
+   "3"
+  ],
+  [
+   31.56,
+   "action",
+   "the turtle paddles"
+  ],
+  [
+   31.56,
+   "new place",
+   "the seagrass meadow the meadow"
+  ],
+  [
+   35.62,
+   "action",
+   "tur nods"
+  ],
+  [
+   35.62,
+   "word",
+   "BIG FIELD!"
+  ],
+  [
+   37.5,
+   "new place",
+   "the zoo gate sway like seagrass"
+  ],
+  [
+   38.07,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.07,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.07,
+   "word",
+   "SWAY!"
+  ],
+  [
+   41.97,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.06,
+   "new place",
+   "the seagrass meadow question 1c"
+  ],
+  [
+   44.2,
+   "action",
+   "the turtle paddles"
+  ],
+  [
+   45.22,
+   "sign",
+   "PLANTS"
+  ],
+  [
+   45.57,
+   "sign",
+   "FISH"
+  ],
+  [
+   47.81,
+   "thinking dot",
+   "1"
+  ],
+  [
+   48.48,
+   "thinking dot",
+   "2"
+  ],
+  [
+   49.15,
+   "thinking dot",
+   "3"
+  ],
+  [
+   49.64,
+   "answer",
+   "PLANTS"
+  ],
+  [
+   50.94,
+   "new shot",
+   "the seagrass meadow plant eaters"
+  ],
+  [
+   52.84,
+   "action",
+   "tur nods"
+  ],
+  [
+   52.84,
+   "word",
+   "PLANTS!"
+  ],
+  [
+   54.55,
+   "action",
+   "tur nods"
+  ],
+  [
+   55.94,
+   "action",
+   "the turtle paddles"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the seagrass meadow the only one"
+  ],
+  [
+   56.72,
+   "action",
+   "tur nods"
+  ],
+  [
+   56.72,
+   "word",
+   "ONLY ONE!"
+  ],
+  [
+   59.69,
+   "new place",
+   "the zoo gate munch like Tula"
+  ],
+  [
+   60.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   60.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   60.34,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   65.03,
+   "action",
+   "milo hops"
+  ],
+  [
+   66.88,
+   "new place",
+   "the zoo at sunset point to green"
+  ],
+  [
+   67.89,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.89,
+   "word",
+   "GREEN!"
+  ],
+  [
+   69.26,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.81,
+   "new place",
+   "the seagrass meadow say it: seagrass"
+  ],
+  [
+   73.15,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.88,
+   "action",
+   "the turtle munches"
+  ],
+  [
+   75.94,
+   "new place",
+   "the kelp forest question 1b"
+  ],
+  [
+   76.98,
+   "action",
+   "the turtle paddles"
+  ],
+  [
+   79.17,
+   "sign",
+   "YES"
+  ],
+  [
+   79.52,
+   "sign",
+   "NO"
+  ],
+  [
+   80.73,
+   "thinking dot",
+   "1"
+  ],
+  [
+   81.4,
+   "thinking dot",
+   "2"
+  ],
+  [
+   82.07,
+   "thinking dot",
+   "3"
+  ],
+  [
+   82.56,
+   "answer",
+   "YES"
+  ],
+  [
+   83.75,
+   "new shot",
+   "the kelp forest great job 1"
+  ],
+  [
+   84.56,
+   "action",
+   "tur nods"
+  ],
+  [
+   84.56,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "meadow",
+   "say": "What does a green sea turtle eat?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 1.898375,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.14
+    ],
+    [
+     "does",
+     0.14,
+     0.28
+    ],
+    [
+     "a",
+     0.28,
+     0.33
+    ],
+    [
+     "green",
+     0.33,
+     0.75
+    ],
+    [
+     "sea",
+     0.75,
+     1.06
+    ],
+    [
+     "turtle",
+     1.06,
+     1.47
+    ],
+    [
+     "eat?",
+     1.47,
+     1.898
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: what does she eat?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Lunch secret number one! What does a green sea turtle eat?",
+   "t0": 2.8125,
+   "t1": 7.1875,
+   "v0": 2.858375,
+   "dur": 3.8622916666666667,
+   "words": [
+    [
+     "Lunch",
+     0.0,
+     0.34
+    ],
+    [
+     "secret",
+     0.34,
+     0.93
+    ],
+    [
+     "number",
+     0.93,
+     1.23
+    ],
+    [
+     "one!",
+     1.23,
+     1.67
+    ],
+    [
+     "What",
+     2.04,
+     2.14
+    ],
+    [
+     "does",
+     2.14,
+     2.27
+    ],
+    [
+     "a",
+     2.27,
+     2.31
+    ],
+    [
+     "green",
+     2.31,
+     2.72
+    ],
+    [
+     "sea",
+     2.72,
+     3.06
+    ],
+    [
+     "turtle",
+     3.06,
+     3.45
+    ],
+    [
+     "eat?",
+     3.45,
+     3.86
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Is it fish? Or seagrass?",
+   "t0": 7.1875,
+   "t1": 12.5,
+   "v0": 7.260666666666666,
+   "dur": 1.810875,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.22
+    ],
+    [
+     "it",
+     0.22,
+     0.35
+    ],
+    [
+     "fish?",
+     0.35,
+     0.81
+    ],
+    [
+     "Or",
+     0.91,
+     1.07
+    ],
+    [
+     "seagrass?",
+     1.07,
+     1.81
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Seagrass! Green sea turtles eat seagrass. Munch, munch!",
+   "t0": 12.5,
+   "t1": 17.1875,
+   "v0": 12.811541666666665,
+   "dur": 4.0695,
+   "words": [
+    [
+     "Seagrass!",
+     0.03,
+     0.75
+    ],
+    [
+     "Green",
+     0.75,
+     1.18
+    ],
+    [
+     "sea",
+     1.18,
+     1.4
+    ],
+    [
+     "turtles",
+     1.4,
+     1.78
+    ],
+    [
+     "eat",
+     1.78,
+     2.01
+    ],
+    [
+     "seagrass.",
+     2.01,
+     2.7
+    ],
+    [
+     "Munch,",
+     3.09,
+     3.55
+    ],
+    [
+     "munch!",
+     3.55,
+     4.069
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "seagrass!",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Tula eats seagrass, and algae. Algae grow on rocks in the sea.",
+   "t0": 17.1875,
+   "t1": 22.5,
+   "v0": 17.421041666666667,
+   "dur": 4.868416666666667,
+   "words": [
+    [
+     "Tula",
+     0.0,
+     0.33
+    ],
+    [
+     "eats",
+     0.33,
+     0.68
+    ],
+    [
+     "seagrass,",
+     0.68,
+     1.37
+    ],
+    [
+     "and",
+     1.37,
+     1.56
+    ],
+    [
+     "algae.",
+     1.56,
+     2.18
+    ],
+    [
+     "Algae",
+     2.71,
+     3.15
+    ],
+    [
+     "grow",
+     3.15,
+     3.44
+    ],
+    [
+     "on",
+     3.44,
+     3.62
+    ],
+    [
+     "rocks",
+     3.62,
+     4.14
+    ],
+    [
+     "in",
+     4.14,
+     4.26
+    ],
+    [
+     "the",
+     4.26,
+     4.33
+    ],
+    [
+     "sea.",
+     4.33,
+     4.868
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: seagrass and algae",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Look! Green algae, on a rock. Let's count the algae. One, two, three!",
+   "t0": 22.5,
+   "t1": 28.125,
+   "v0": 22.82945833333334,
+   "dur": 4.9555,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.45
+    ],
+    [
+     "Green",
+     0.45,
+     0.79
+    ],
+    [
+     "algae,",
+     0.79,
+     1.29
+    ],
+    [
+     "on",
+     1.29,
+     1.39
+    ],
+    [
+     "a",
+     1.39,
+     1.43
+    ],
+    [
+     "rock.",
+     1.43,
+     1.97
+    ],
+    [
+     "Let's",
+     2.2,
+     2.4
+    ],
+    [
+     "count",
+     2.4,
+     2.72
+    ],
+    [
+     "the",
+     2.72,
+     2.84
+    ],
+    [
+     "algae.",
+     2.84,
+     3.45
+    ],
+    [
+     "One,",
+     3.85,
+     4.16
+    ],
+    [
+     "two,",
+     4.16,
+     4.4
+    ],
+    [
+     "three!",
+     4.4,
+     4.95
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "board: count algae",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Let's count the seagrass. One, two, three!",
+   "t0": 28.125,
+   "t1": 31.5625,
+   "v0": 28.324958333333342,
+   "dur": 2.750541666666667,
+   "words": [
+    [
+     "Let's",
+     0.0,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.68
+    ],
+    [
+     "seagrass.",
+     0.68,
+     1.41
+    ],
+    [
+     "One,",
+     1.7,
+     1.96
+    ],
+    [
+     "two,",
+     1.96,
+     2.19
+    ],
+    [
+     "three!",
+     2.19,
+     2.75
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "board: count seagrass",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Tula eats in a seagrass meadow. It is like a big green field, under the sea!",
+   "t0": 31.5625,
+   "t1": 37.5,
+   "v0": 31.61550000000001,
+   "dur": 5.564125,
+   "words": [
+    [
+     "Tula",
+     0.0,
+     0.51
+    ],
+    [
+     "eats",
+     0.51,
+     0.89
+    ],
+    [
+     "in",
+     0.89,
+     1.0
+    ],
+    [
+     "a",
+     1.0,
+     1.03
+    ],
+    [
+     "seagrass",
+     1.03,
+     1.72
+    ],
+    [
+     "meadow.",
+     1.72,
+     2.2
+    ],
+    [
+     "It",
+     2.69,
+     2.8
+    ],
+    [
+     "is",
+     2.8,
+     2.94
+    ],
+    [
+     "like",
+     2.94,
+     3.14
+    ],
+    [
+     "a",
+     3.14,
+     3.2
+    ],
+    [
+     "big",
+     3.2,
+     3.59
+    ],
+    [
+     "green",
+     3.59,
+     4.0
+    ],
+    [
+     "field,",
+     4.0,
+     4.73
+    ],
+    [
+     "under",
+     4.73,
+     4.96
+    ],
+    [
+     "the",
+     4.96,
+     5.06
+    ],
+    [
+     "sea!",
+     5.06,
+     5.56
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the meadow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you sway like seagrass? Sway, sway!",
+   "t0": 37.5,
+   "t1": 44.0625,
+   "v0": 37.71962500000001,
+   "dur": 2.7306666666666666,
+   "words": [
+    [
+     "Can",
+     0.02,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.35
+    ],
+    [
+     "sway",
+     0.35,
+     0.63
+    ],
+    [
+     "like",
+     0.63,
+     0.84
+    ],
+    [
+     "seagrass?",
+     0.84,
+     1.53
+    ],
+    [
+     "Sway,",
+     1.8,
+     2.15
+    ],
+    [
+     "sway!",
+     2.15,
+     2.73
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "sway like seagrass",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Hmm. Is Tula a plant eater? Or a fish eater?",
+   "t0": 44.0625,
+   "t1": 50.9375,
+   "v0": 44.190291666666674,
+   "dur": 3.129375,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.53
+    ],
+    [
+     "Is",
+     0.53,
+     0.68
+    ],
+    [
+     "Tula",
+     0.68,
+     0.99
+    ],
+    [
+     "a",
+     0.99,
+     1.03
+    ],
+    [
+     "plant",
+     1.03,
+     1.45
+    ],
+    [
+     "eater?",
+     1.45,
+     1.84
+    ],
+    [
+     "Or",
+     2.13,
+     2.32
+    ],
+    [
+     "a",
+     2.32,
+     2.35
+    ],
+    [
+     "fish",
+     2.35,
+     2.69
+    ],
+    [
+     "eater?",
+     2.69,
+     3.129
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Grown-up green sea turtles are plant eaters. No fish for Tula!",
+   "t0": 50.9375,
+   "t1": 55.9375,
+   "v0": 51.05966666666668,
+   "dur": 4.639875,
+   "words": [
+    [
+     "Grown-up",
+     0.01,
+     0.56
+    ],
+    [
+     "green",
+     0.56,
+     0.93
+    ],
+    [
+     "sea",
+     0.93,
+     1.18
+    ],
+    [
+     "turtles",
+     1.18,
+     1.66
+    ],
+    [
+     "are",
+     1.66,
+     1.78
+    ],
+    [
+     "plant",
+     1.78,
+     2.23
+    ],
+    [
+     "eaters.",
+     2.23,
+     2.81
+    ],
+    [
+     "No",
+     3.25,
+     3.49
+    ],
+    [
+     "fish",
+     3.49,
+     3.91
+    ],
+    [
+     "for",
+     3.91,
+     4.05
+    ],
+    [
+     "Tula!",
+     4.05,
+     4.64
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "plant eaters",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "They are the only sea turtles that eat just plants!",
+   "t0": 55.9375,
+   "t1": 59.6875,
+   "v0": 56.239541666666675,
+   "dur": 3.011,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.21
+    ],
+    [
+     "are",
+     0.21,
+     0.31
+    ],
+    [
+     "the",
+     0.31,
+     0.48
+    ],
+    [
+     "only",
+     0.48,
+     0.83
+    ],
+    [
+     "sea",
+     0.83,
+     1.11
+    ],
+    [
+     "turtles",
+     1.11,
+     1.63
+    ],
+    [
+     "that",
+     1.63,
+     1.85
+    ],
+    [
+     "eat",
+     1.85,
+     2.08
+    ],
+    [
+     "just",
+     2.08,
+     2.4
+    ],
+    [
+     "plants!",
+     2.4,
+     3.01
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the only one",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Pretend to munch like Tula. Munch, munch, munch!",
+   "t0": 59.6875,
+   "t1": 66.875,
+   "v0": 59.79054166666668,
+   "dur": 3.7154166666666666,
+   "words": [
+    [
+     "Pretend",
+     0.0,
+     0.47
+    ],
+    [
+     "to",
+     0.47,
+     0.55
+    ],
+    [
+     "munch",
+     0.55,
+     0.89
+    ],
+    [
+     "like",
+     0.89,
+     1.11
+    ],
+    [
+     "Tula.",
+     1.11,
+     1.67
+    ],
+    [
+     "Munch,",
+     2.16,
+     2.64
+    ],
+    [
+     "munch,",
+     2.64,
+     3.12
+    ],
+    [
+     "munch!",
+     3.12,
+     3.71
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "munch like Tula",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Point to something green, green like seagrass!",
+   "t0": 66.875,
+   "t1": 72.8125,
+   "v0": 67.04595833333335,
+   "dur": 2.945375,
+   "words": [
+    [
+     "Point",
+     0.0,
+     0.31
+    ],
+    [
+     "to",
+     0.31,
+     0.39
+    ],
+    [
+     "something",
+     0.39,
+     0.84
+    ],
+    [
+     "green,",
+     0.84,
+     1.4
+    ],
+    [
+     "green",
+     1.64,
+     2.02
+    ],
+    [
+     "like",
+     2.02,
+     2.21
+    ],
+    [
+     "seagrass!",
+     2.21,
+     2.94
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "point to green",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Say it with me. Tula eats seagrass!",
+   "t0": 72.8125,
+   "t1": 75.9375,
+   "v0": 73.13133333333334,
+   "dur": 2.451,
+   "words": [
+    [
+     "Say",
+     0.02,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.54
+    ],
+    [
+     "me.",
+     0.54,
+     0.88
+    ],
+    [
+     "Tula",
+     1.09,
+     1.41
+    ],
+    [
+     "eats",
+     1.41,
+     1.75
+    ],
+    [
+     "seagrass!",
+     1.75,
+     2.45
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: seagrass",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Quick check! Does Tula eat seagrass and algae? Yes, or no?",
+   "t0": 75.9375,
+   "t1": 83.75,
+   "v0": 76.12233333333334,
+   "dur": 4.116708333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.65
+    ],
+    [
+     "Does",
+     0.65,
+     0.86
+    ],
+    [
+     "Tula",
+     0.86,
+     1.16
+    ],
+    [
+     "eat",
+     1.16,
+     1.41
+    ],
+    [
+     "seagrass",
+     1.41,
+     1.98
+    ],
+    [
+     "and",
+     1.98,
+     2.07
+    ],
+    [
+     "algae?",
+     2.07,
+     2.62
+    ],
+    [
+     "Yes,",
+     3.05,
+     3.51
+    ],
+    [
+     "or",
+     3.51,
+     3.69
+    ],
+    [
+     "no?",
+     3.69,
+     4.117
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Yes! Great job, friends!",
+   "t0": 83.75,
+   "t1": 86.30470833333335,
+   "v0": 83.97904166666669,
+   "dur": 1.9056666666666666,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.58
+    ],
+    [
+     "Great",
+     0.58,
+     0.91
+    ],
+    [
+     "job,",
+     0.91,
+     1.28
+    ],
+    [
+     "friends!",
+     1.28,
+     1.906
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1727 @@
+{
+ "id": "zc_ep40_short3",
+ "total": 89.68508333333335,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.7,
+  "shots": 14,
+  "visual_changes": 84,
+  "mean_gap": 1.07,
+  "longest_gap": 4.5,
+  "longest_gap_at": 37.1,
+  "over_6s": [],
+  "places": [
+   "deep",
+   "kelp",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper_pink"
+  ],
+  "questions": 9,
+  "longest_without_question": 16.6,
+  "first_words_at": 0.42,
+  "shot_mean": 6.41,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "178/178",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 31.1,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the deep blue water hook: how far?"
+  ],
+  [
+   0.2,
+   "action",
+   "tur paddles"
+  ],
+  [
+   0.2,
+   "action",
+   "tur swims along"
+  ],
+  [
+   1.74,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new place",
+   "the picture board (blue) secret 3: so far"
+  ],
+  [
+   7.5,
+   "action",
+   "the little turtle swims along the map"
+  ],
+  [
+   10.58,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   10.58,
+   "word",
+   "SO FAR!"
+  ],
+  [
+   12.19,
+   "new shot",
+   "the picture board (blue) question 3a: short or long"
+  ],
+  [
+   12.69,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   14.19,
+   "sign",
+   "SHORT"
+  ],
+  [
+   14.54,
+   "sign",
+   "LONG"
+  ],
+  [
+   16.8,
+   "thinking dot",
+   "1"
+  ],
+  [
+   17.48,
+   "thinking dot",
+   "2"
+  ],
+  [
+   18.15,
+   "thinking dot",
+   "3"
+  ],
+  [
+   18.64,
+   "answer",
+   "LONG"
+  ],
+  [
+   20.0,
+   "new place",
+   "the deep blue water across a whole ocean"
+  ],
+  [
+   20.2,
+   "action",
+   "tur paddles"
+  ],
+  [
+   20.2,
+   "action",
+   "tur swims along"
+  ],
+  [
+   23.21,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   23.21,
+   "word",
+   "WHOLE OCEAN!"
+  ],
+  [
+   24.06,
+   "new shot",
+   "the deep blue water count the strokes"
+  ],
+  [
+   24.26,
+   "action",
+   "tur swims along"
+  ],
+  [
+   27.23,
+   "action",
+   "tur flaps her front flipper like a wing"
+  ],
+  [
+   27.23,
+   "word",
+   "1"
+  ],
+  [
+   27.5,
+   "action",
+   "tur flaps her front flipper like a wing"
+  ],
+  [
+   27.5,
+   "word",
+   "2"
+  ],
+  [
+   27.8,
+   "action",
+   "tur flaps her front flipper like a wing"
+  ],
+  [
+   27.8,
+   "word",
+   "3"
+  ],
+  [
+   28.12,
+   "action",
+   "tur flaps her front flipper like a wing"
+  ],
+  [
+   28.12,
+   "word",
+   "4"
+  ],
+  [
+   29.06,
+   "new place",
+   "the kelp forest question 3b: fast or steady"
+  ],
+  [
+   29.36,
+   "action",
+   "tur paddles"
+  ],
+  [
+   31.04,
+   "sign",
+   "FAST"
+  ],
+  [
+   31.39,
+   "sign",
+   "STEADY"
+  ],
+  [
+   33.97,
+   "thinking dot",
+   "1"
+  ],
+  [
+   34.64,
+   "thinking dot",
+   "2"
+  ],
+  [
+   35.31,
+   "thinking dot",
+   "3"
+  ],
+  [
+   35.8,
+   "answer",
+   "STEADY"
+  ],
+  [
+   36.88,
+   "new place",
+   "the deep blue water slow and steady"
+  ],
+  [
+   37.08,
+   "action",
+   "tur paddles"
+  ],
+  [
+   37.08,
+   "action",
+   "tur swims along"
+  ],
+  [
+   41.58,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   41.58,
+   "word",
+   "SLOW AND STEADY!"
+  ],
+  [
+   45.62,
+   "new place",
+   "the zoo gate swim slow and steady"
+  ],
+  [
+   45.83,
+   "action",
+   "milo hops"
+  ],
+  [
+   47.6,
+   "action",
+   "Milo swims with his wings"
+  ],
+  [
+   48.6,
+   "word",
+   "SWIM!"
+  ],
+  [
+   51.61,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.12,
+   "new place",
+   "the picture board (blue) back to the beach"
+  ],
+  [
+   57.35,
+   "action",
+   "the little turtle swims along the map"
+  ],
+  [
+   57.85,
+   "word",
+   "BEACH!"
+  ],
+  [
+   58.57,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   60.94,
+   "new place",
+   "the picture board (pink) question 3c: beach or tree"
+  ],
+  [
+   61.24,
+   "action",
+   "tur nods"
+  ],
+  [
+   64.74,
+   "sign",
+   "BEACH"
+  ],
+  [
+   65.09,
+   "sign",
+   "TREE"
+  ],
+  [
+   66.88,
+   "thinking dot",
+   "1"
+  ],
+  [
+   67.55,
+   "thinking dot",
+   "2"
+  ],
+  [
+   68.23,
+   "thinking dot",
+   "3"
+  ],
+  [
+   68.71,
+   "answer",
+   "BEACH"
+  ],
+  [
+   70.0,
+   "new shot",
+   "the picture board (pink) on the beach"
+  ],
+  [
+   70.43,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   70.43,
+   "word",
+   "SAND!"
+  ],
+  [
+   71.35,
+   "action",
+   "tur digs with her back flipper"
+  ],
+  [
+   72.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   73.12,
+   "new place",
+   "the kelp forest say it: they swim far"
+  ],
+  [
+   73.48,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   74.58,
+   "action",
+   "tur paddles"
+  ],
+  [
+   75.58,
+   "action",
+   "tur nods"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the kelp forest question 3d"
+  ],
+  [
+   76.86,
+   "action",
+   "tur nods"
+  ],
+  [
+   77.56,
+   "action",
+   "tur paddles"
+  ],
+  [
+   78.72,
+   "sign",
+   "FAR"
+  ],
+  [
+   79.07,
+   "sign",
+   "TINY BIT"
+  ],
+  [
+   81.28,
+   "thinking dot",
+   "1"
+  ],
+  [
+   81.95,
+   "thinking dot",
+   "2"
+  ],
+  [
+   82.62,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.11,
+   "answer",
+   "FAR"
+  ],
+  [
+   84.38,
+   "new place",
+   "the deep blue water hooray for Tula"
+  ],
+  [
+   84.58,
+   "action",
+   "tur flaps her front flipper like a wing"
+  ],
+  [
+   84.58,
+   "action",
+   "tur swims along"
+  ],
+  [
+   86.21,
+   "action",
+   "tur looks happy"
+  ],
+  [
+   87.86,
+   "word",
+   "HOORAY!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "deep",
+   "say": "How far can a sea turtle swim? Follow Tula!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.10575,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.2
+    ],
+    [
+     "far",
+     0.2,
+     0.51
+    ],
+    [
+     "can",
+     0.51,
+     0.67
+    ],
+    [
+     "a",
+     0.67,
+     0.71
+    ],
+    [
+     "sea",
+     0.71,
+     0.97
+    ],
+    [
+     "turtle",
+     0.97,
+     1.32
+    ],
+    [
+     "swim?",
+     1.32,
+     1.79
+    ],
+    [
+     "Follow",
+     2.12,
+     2.52
+    ],
+    [
+     "Tula!",
+     2.52,
+     3.106
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: how far?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Here is the third secret. Sea turtles swim far, far away. Hundreds, and even thousands of miles!",
+   "t0": 3.75,
+   "t1": 12.1875,
+   "v0": 4.0657499999999995,
+   "dur": 7.872125,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.37
+    ],
+    [
+     "is",
+     0.37,
+     0.54
+    ],
+    [
+     "the",
+     0.54,
+     0.63
+    ],
+    [
+     "third",
+     0.63,
+     1.08
+    ],
+    [
+     "secret.",
+     1.08,
+     1.76
+    ],
+    [
+     "Sea",
+     2.22,
+     2.47
+    ],
+    [
+     "turtles",
+     2.47,
+     2.96
+    ],
+    [
+     "swim",
+     2.96,
+     3.43
+    ],
+    [
+     "far,",
+     3.43,
+     3.92
+    ],
+    [
+     "far",
+     3.92,
+     4.31
+    ],
+    [
+     "away.",
+     4.31,
+     4.81
+    ],
+    [
+     "Hundreds,",
+     5.31,
+     6.01
+    ],
+    [
+     "and",
+     6.01,
+     6.17
+    ],
+    [
+     "even",
+     6.17,
+     6.51
+    ],
+    [
+     "thousands",
+     6.51,
+     7.12
+    ],
+    [
+     "of",
+     7.12,
+     7.19
+    ],
+    [
+     "miles!",
+     7.19,
+     7.87
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3: so far",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. Is a sea turtle's trip short, or very, very long?",
+   "t0": 12.1875,
+   "t1": 20.0,
+   "v0": 12.477874999999997,
+   "dur": 3.8382916666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Is",
+     0.65,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.81
+    ],
+    [
+     "sea",
+     0.81,
+     1.06
+    ],
+    [
+     "turtle's",
+     1.06,
+     1.46
+    ],
+    [
+     "trip",
+     1.46,
+     1.71
+    ],
+    [
+     "short,",
+     1.71,
+     2.36
+    ],
+    [
+     "or",
+     2.36,
+     2.49
+    ],
+    [
+     "very,",
+     2.49,
+     2.99
+    ],
+    [
+     "very",
+     2.99,
+     3.36
+    ],
+    [
+     "long?",
+     3.36,
+     3.838
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a: short or long",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "deep",
+   "say": "Very long! Some sea turtles swim across a whole ocean!",
+   "t0": 20.0,
+   "t1": 24.0625,
+   "v0": 20.056166666666666,
+   "dur": 3.7219583333333333,
+   "words": [
+    [
+     "Very",
+     0.01,
+     0.41
+    ],
+    [
+     "long!",
+     0.41,
+     0.9
+    ],
+    [
+     "Some",
+     1.17,
+     1.37
+    ],
+    [
+     "sea",
+     1.37,
+     1.63
+    ],
+    [
+     "turtles",
+     1.63,
+     2.09
+    ],
+    [
+     "swim",
+     2.09,
+     2.43
+    ],
+    [
+     "across",
+     2.43,
+     2.78
+    ],
+    [
+     "a",
+     2.78,
+     2.82
+    ],
+    [
+     "whole",
+     2.82,
+     3.15
+    ],
+    [
+     "ocean!",
+     3.15,
+     3.72
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "across a whole ocean",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "deep",
+   "say": "Let's count Tula's strokes, as she swims. One, two, three, four!",
+   "t0": 24.0625,
+   "t1": 29.0625,
+   "v0": 24.318125000000002,
+   "dur": 4.345375,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.29
+    ],
+    [
+     "count",
+     0.29,
+     0.62
+    ],
+    [
+     "Tula's",
+     0.62,
+     1.03
+    ],
+    [
+     "strokes,",
+     1.03,
+     1.53
+    ],
+    [
+     "as",
+     1.53,
+     1.66
+    ],
+    [
+     "she",
+     1.66,
+     1.84
+    ],
+    [
+     "swims.",
+     1.84,
+     2.47
+    ],
+    [
+     "One,",
+     2.91,
+     3.18
+    ],
+    [
+     "two,",
+     3.18,
+     3.48
+    ],
+    [
+     "three,",
+     3.48,
+     3.8
+    ],
+    [
+     "four!",
+     3.8,
+     4.34
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the strokes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Hmm. Does Tula zoom super fast, or swim slow and steady?",
+   "t0": 29.0625,
+   "t1": 36.875,
+   "v0": 29.203500000000005,
+   "dur": 4.276208333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.39
+    ],
+    [
+     "Does",
+     0.62,
+     0.83
+    ],
+    [
+     "Tula",
+     0.83,
+     1.18
+    ],
+    [
+     "zoom",
+     1.18,
+     1.47
+    ],
+    [
+     "super",
+     1.47,
+     1.84
+    ],
+    [
+     "fast,",
+     1.84,
+     2.47
+    ],
+    [
+     "or",
+     2.66,
+     2.8
+    ],
+    [
+     "swim",
+     2.8,
+     3.22
+    ],
+    [
+     "slow",
+     3.22,
+     3.67
+    ],
+    [
+     "and",
+     3.67,
+     3.78
+    ],
+    [
+     "steady?",
+     3.78,
+     4.276
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b: fast or steady",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "deep",
+   "say": "Slow and steady! Sea turtles are not super fast. They cruise along, and keep on going, and going, and going.",
+   "t0": 36.875,
+   "t1": 45.625,
+   "v0": 37.21970833333334,
+   "dur": 8.036125,
+   "words": [
+    [
+     "Slow",
+     0.01,
+     0.53
+    ],
+    [
+     "and",
+     0.53,
+     0.66
+    ],
+    [
+     "steady!",
+     0.66,
+     1.23
+    ],
+    [
+     "Sea",
+     1.65,
+     1.9
+    ],
+    [
+     "turtles",
+     1.9,
+     2.41
+    ],
+    [
+     "are",
+     2.41,
+     2.48
+    ],
+    [
+     "not",
+     2.48,
+     2.78
+    ],
+    [
+     "super",
+     2.78,
+     3.14
+    ],
+    [
+     "fast.",
+     3.14,
+     3.82
+    ],
+    [
+     "They",
+     4.26,
+     4.36
+    ],
+    [
+     "cruise",
+     4.36,
+     4.73
+    ],
+    [
+     "along,",
+     4.73,
+     5.31
+    ],
+    [
+     "and",
+     5.31,
+     5.52
+    ],
+    [
+     "keep",
+     5.52,
+     5.77
+    ],
+    [
+     "on",
+     5.77,
+     6.01
+    ],
+    [
+     "going,",
+     6.01,
+     6.55
+    ],
+    [
+     "and",
+     6.55,
+     6.74
+    ],
+    [
+     "going,",
+     6.74,
+     7.3
+    ],
+    [
+     "and",
+     7.3,
+     7.49
+    ],
+    [
+     "going.",
+     7.49,
+     8.036
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "slow and steady",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Swim with your arms, slow and steady. Swim, swim, swim!",
+   "t0": 45.625,
+   "t1": 53.125,
+   "v0": 45.795833333333334,
+   "dur": 4.298583333333333,
+   "words": [
+    [
+     "Swim",
+     0.03,
+     0.38
+    ],
+    [
+     "with",
+     0.38,
+     0.51
+    ],
+    [
+     "your",
+     0.51,
+     0.65
+    ],
+    [
+     "arms,",
+     0.65,
+     1.23
+    ],
+    [
+     "slow",
+     1.23,
+     1.68
+    ],
+    [
+     "and",
+     1.68,
+     1.8
+    ],
+    [
+     "steady.",
+     1.8,
+     2.31
+    ],
+    [
+     "Swim,",
+     2.8,
+     3.27
+    ],
+    [
+     "swim,",
+     3.27,
+     3.72
+    ],
+    [
+     "swim!",
+     3.72,
+     4.299
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "swim slow and steady",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Where is she going? Many mama turtles swim all the way back to the beach where they hatched, to lay their eggs!",
+   "t0": 53.125,
+   "t1": 60.9375,
+   "v0": 53.434416666666664,
+   "dur": 7.260875,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.25
+    ],
+    [
+     "is",
+     0.25,
+     0.34
+    ],
+    [
+     "she",
+     0.34,
+     0.55
+    ],
+    [
+     "going?",
+     0.55,
+     1.14
+    ],
+    [
+     "Many",
+     1.64,
+     1.92
+    ],
+    [
+     "mama",
+     1.92,
+     2.31
+    ],
+    [
+     "turtles",
+     2.31,
+     2.87
+    ],
+    [
+     "swim",
+     2.87,
+     3.38
+    ],
+    [
+     "all",
+     3.38,
+     3.62
+    ],
+    [
+     "the",
+     3.62,
+     3.7
+    ],
+    [
+     "way",
+     3.7,
+     3.92
+    ],
+    [
+     "back",
+     3.92,
+     4.25
+    ],
+    [
+     "to",
+     4.25,
+     4.34
+    ],
+    [
+     "the",
+     4.34,
+     4.42
+    ],
+    [
+     "beach",
+     4.42,
+     4.91
+    ],
+    [
+     "where",
+     4.91,
+     5.01
+    ],
+    [
+     "they",
+     5.01,
+     5.14
+    ],
+    [
+     "hatched,",
+     5.14,
+     5.83
+    ],
+    [
+     "to",
+     6.13,
+     6.26
+    ],
+    [
+     "lay",
+     6.26,
+     6.51
+    ],
+    [
+     "their",
+     6.51,
+     6.71
+    ],
+    [
+     "eggs!",
+     6.71,
+     7.26
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "back to the beach",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Hmm. Where does a mama sea turtle lay her eggs? On the beach, or in a tree?",
+   "t0": 60.9375,
+   "t1": 70.0,
+   "v0": 61.23529166666666,
+   "dur": 5.156958333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Where",
+     0.42,
+     0.61
+    ],
+    [
+     "does",
+     0.61,
+     0.75
+    ],
+    [
+     "a",
+     0.75,
+     0.79
+    ],
+    [
+     "mama",
+     0.79,
+     1.19
+    ],
+    [
+     "sea",
+     1.19,
+     1.46
+    ],
+    [
+     "turtle",
+     1.46,
+     1.85
+    ],
+    [
+     "lay",
+     1.85,
+     2.03
+    ],
+    [
+     "her",
+     2.03,
+     2.22
+    ],
+    [
+     "eggs?",
+     2.22,
+     2.75
+    ],
+    [
+     "On",
+     3.22,
+     3.41
+    ],
+    [
+     "the",
+     3.41,
+     3.5
+    ],
+    [
+     "beach,",
+     3.5,
+     4.05
+    ],
+    [
+     "or",
+     4.15,
+     4.42
+    ],
+    [
+     "in",
+     4.42,
+     4.56
+    ],
+    [
+     "a",
+     4.56,
+     4.62
+    ],
+    [
+     "tree?",
+     4.62,
+     5.157
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c: beach or tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "On the beach! In a nest, in the soft sand.",
+   "t0": 70.0,
+   "t1": 73.125,
+   "v0": 70.13225,
+   "dur": 2.8020833333333335,
+   "words": [
+    [
+     "On",
+     0.01,
+     0.21
+    ],
+    [
+     "the",
+     0.21,
+     0.3
+    ],
+    [
+     "beach!",
+     0.3,
+     0.82
+    ],
+    [
+     "In",
+     1.06,
+     1.19
+    ],
+    [
+     "a",
+     1.19,
+     1.22
+    ],
+    [
+     "nest,",
+     1.22,
+     1.69
+    ],
+    [
+     "in",
+     1.69,
+     1.78
+    ],
+    [
+     "the",
+     1.78,
+     1.86
+    ],
+    [
+     "soft",
+     1.86,
+     2.28
+    ],
+    [
+     "sand.",
+     2.28,
+     2.8
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "on the beach",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Say it with me. Sea turtles swim far!",
+   "t0": 73.125,
+   "t1": 76.5625,
+   "v0": 73.47433333333333,
+   "dur": 2.6787083333333332,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.52
+    ],
+    [
+     "me.",
+     0.52,
+     0.86
+    ],
+    [
+     "Sea",
+     1.11,
+     1.32
+    ],
+    [
+     "turtles",
+     1.32,
+     1.77
+    ],
+    [
+     "swim",
+     1.77,
+     2.11
+    ],
+    [
+     "far!",
+     2.11,
+     2.679
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: they swim far",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "kelp",
+   "say": "Quick check! Do sea turtles swim far, or just a tiny bit?",
+   "t0": 76.5625,
+   "t1": 84.375,
+   "v0": 76.69304166666667,
+   "dur": 4.096333333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.25
+    ],
+    [
+     "check!",
+     0.25,
+     0.72
+    ],
+    [
+     "Do",
+     0.86,
+     1.0
+    ],
+    [
+     "sea",
+     1.0,
+     1.23
+    ],
+    [
+     "turtles",
+     1.23,
+     1.69
+    ],
+    [
+     "swim",
+     1.69,
+     2.03
+    ],
+    [
+     "far,",
+     2.03,
+     2.56
+    ],
+    [
+     "or",
+     2.76,
+     2.87
+    ],
+    [
+     "just",
+     2.87,
+     3.14
+    ],
+    [
+     "a",
+     3.14,
+     3.18
+    ],
+    [
+     "tiny",
+     3.18,
+     3.66
+    ],
+    [
+     "bit?",
+     3.66,
+     4.096
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "deep",
+   "say": "Far, far away! Hooray for Tula, the long distance swimmer!",
+   "t0": 84.375,
+   "t1": 89.28508333333335,
+   "v0": 84.52937500000002,
+   "dur": 4.335708333333334,
+   "words": [
+    [
+     "Far,",
+     0.01,
+     0.43
+    ],
+    [
+     "far",
+     0.43,
+     0.77
+    ],
+    [
+     "away!",
+     0.77,
+     1.27
+    ],
+    [
+     "Hooray",
+     1.68,
+     2.0
+    ],
+    [
+     "for",
+     2.0,
+     2.16
+    ],
+    [
+     "Tula,",
+     2.16,
+     2.67
+    ],
+    [
+     "the",
+     2.82,
+     2.91
+    ],
+    [
+     "long",
+     2.91,
+     3.33
+    ],
+    [
+     "distance",
+     3.33,
+     3.84
+    ],
+    [
+     "swimmer!",
+     3.84,
+     4.336
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hooray for Tula",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

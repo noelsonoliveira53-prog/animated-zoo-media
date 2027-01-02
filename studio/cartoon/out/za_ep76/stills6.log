@@ -1,0 +1,97 @@
+{
+ "length": 380.4,
+ "shots": 50,
+ "visual_changes": 570,
+ "mean_gap": 0.67,
+ "longest_gap": 5.8,
+ "longest_gap_at": 76.0,
+ "over_6s": [],
+ "places": [
+  "ottertop",
+  "intro_gate",
+  "intro_logo",
+  "otterkelp",
+  "kelp",
+  "kelpfloor",
+  "ottertop_eve",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue"
+ ],
+ "questions": 4,
+ "longest_without_question": 315.6,
+ "first_words_at": 0.42,
+ "shot_mean": 7.61,
+ "main_intro": {
+  "at": [
+   14.7,
+   364.4
+  ],
+  "seconds": 30.4
+ },
+ "beats": {
+  "hook": 2,
+  "song": 7,
+  "goal": 2,
+  "obstacle1": 3,
+  "obstacle2": 3,
+  "obstacle3": 2,
+  "low": 2,
+  "solution": 7,
+  "fact": 8,
+  "ending": 5,
+  "quiz": 7
+ },
+ "quiz": {
+  "questions": 3,
+  "at": [
+   315.6,
+   326.9,
+   336.9
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "890/890",
+ "sync": {
+  "pauses_checked": 78,
+  "onset_err_mean_ms": 26.9,
+  "onset_err_max_ms": 120.0,
+  "suspect_words": [],
+  "cuts": 49,
+  "cuts_on_the_half_beat": 49,
+  "songs_entering_on_a_beat": "7/7",
+  "process": "3D (beat)"
+ }
+}
+{
+  "ok": true,
+  "outputDir": "/home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/artifacts/snapshots/e9116e75-4252-4d4b-af05-185dbadfe89f",
+  "frames": [
+    {
+      "path": "/home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/artifacts/snapshots/e9116e75-4252-4d4b-af05-185dbadfe89f/frame-00-at-231.29s.png",
+      "time": 231.29
+    },
+    {
+      "path": "/home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/artifacts/snapshots/e9116e75-4252-4d4b-af05-185dbadfe89f/frame-01-at-380.107s.png",
+      "time": 380.107
+    }
+  ],
+  "contactSheets": [
+    "/home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/artifacts/snapshots/e9116e75-4252-4d4b-af05-185dbadfe89f/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.8.231",
+    "latestVersion": "0.10.66",
+    "updateAvailable": true
+  }
+}
+ 14 (recorded-revision)
+   State: /home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/video-state.json
+
+◇  2 snapshots saved to /home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/artifacts/snapshots/e9116e75-4252-4d4b-af05-185dbadfe89f
+   /home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/artifacts/snapshots/e9116e75-4252-4d4b-af05-185dbadfe89f/frame-00-at-231.29s.png
+   /home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/artifacts/snapshots/e9116e75-4252-4d4b-af05-185dbadfe89f/frame-01-at-380.107s.png
+   /home/claude/animated-zoo-media/studio/cartoon/out/za_ep76/proj_l/.hyperframes/artifacts/snapshots/e9116e75-4252-4d4b-af05-185dbadfe89f/contact-sheet.jpg (grid view for AI review)
+

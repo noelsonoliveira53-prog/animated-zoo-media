@@ -1,0 +1,1605 @@
+{
+ "id": "gc_ep20_short3",
+ "total": 87.8820416666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.9,
+  "shots": 14,
+  "visual_changes": 66,
+  "mean_gap": 1.33,
+  "longest_gap": 4.1,
+  "longest_gap_at": 68.4,
+  "over_6s": [],
+  "places": [
+   "gmeadow",
+   "gtrack",
+   "gbench",
+   "glab"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 6,
+  "longest_without_question": 18.1,
+  "first_words_at": 0.42,
+  "shot_mean": 6.28,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "172/172",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 23.1,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: grow"
+  ],
+  [
+   0.4,
+   "action",
+   "the child grows taller"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the picture board (blueprint) alive"
+  ],
+  [
+   5.62,
+   "word",
+   "ALIVE!"
+  ],
+  [
+   6.88,
+   "action",
+   "the child grows taller"
+  ],
+  [
+   7.62,
+   "action",
+   "an arrow points up"
+  ],
+  [
+   8.44,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   10.92,
+   "sign",
+   "YES"
+  ],
+  [
+   11.27,
+   "sign",
+   "NO"
+  ],
+  [
+   12.55,
+   "thinking dot",
+   "1"
+  ],
+  [
+   13.22,
+   "thinking dot",
+   "2"
+  ],
+  [
+   13.89,
+   "thinking dot",
+   "3"
+  ],
+  [
+   14.38,
+   "answer",
+   "YES"
+  ],
+  [
+   15.62,
+   "new place",
+   "the flower meadow grow answer"
+  ],
+  [
+   15.81,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   17.34,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   17.34,
+   "word",
+   "BIGGER!"
+  ],
+  [
+   19.06,
+   "new place",
+   "the picture board (blueprint) join"
+  ],
+  [
+   20.04,
+   "action",
+   "a part lights up"
+  ],
+  [
+   21.06,
+   "action",
+   "a part lights up"
+  ],
+  [
+   25.02,
+   "action",
+   "the two small bones slide together into one"
+  ],
+  [
+   25.02,
+   "word",
+   "JOIN!"
+  ],
+  [
+   25.44,
+   "action",
+   "a ring where they join"
+  ],
+  [
+   26.25,
+   "new shot",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   28.23,
+   "sign",
+   "BABY"
+  ],
+  [
+   28.58,
+   "sign",
+   "GROWN-UP"
+  ],
+  [
+   30.29,
+   "thinking dot",
+   "1"
+  ],
+  [
+   30.97,
+   "thinking dot",
+   "2"
+  ],
+  [
+   31.64,
+   "thinking dot",
+   "3"
+  ],
+  [
+   32.13,
+   "answer",
+   "BABY"
+  ],
+  [
+   33.44,
+   "new shot",
+   "the picture board (blueprint) baby answer"
+  ],
+  [
+   35.85,
+   "word",
+   "206"
+  ],
+  [
+   37.81,
+   "new shot",
+   "the picture board (blueprint) big and small"
+  ],
+  [
+   38.1,
+   "action",
+   "a ring around the thigh bone"
+  ],
+  [
+   38.1,
+   "word",
+   "BIGGEST!"
+  ],
+  [
+   40.57,
+   "action",
+   "a ring around the ear"
+  ],
+  [
+   42.23,
+   "action",
+   "a part lights up"
+  ],
+  [
+   43.12,
+   "new shot",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   45.46,
+   "sign",
+   "THIGH"
+  ],
+  [
+   45.81,
+   "sign",
+   "FINGER"
+  ],
+  [
+   47.56,
+   "thinking dot",
+   "1"
+  ],
+  [
+   48.24,
+   "thinking dot",
+   "2"
+  ],
+  [
+   48.91,
+   "thinking dot",
+   "3"
+  ],
+  [
+   49.4,
+   "answer",
+   "THIGH"
+  ],
+  [
+   50.62,
+   "new place",
+   "the bike path in the park thigh answer"
+  ],
+  [
+   51.12,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   51.12,
+   "word",
+   "THIGH!"
+  ],
+  [
+   52.9,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   54.38,
+   "new place",
+   "Gizmo's work bench ear thigh copy"
+  ],
+  [
+   56.14,
+   "action",
+   "Gizmo touches his side"
+  ],
+  [
+   57.34,
+   "word",
+   "PAT, PAT!"
+  ],
+  [
+   57.77,
+   "action",
+   "Gizmo points down"
+  ],
+  [
+   60.0,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   63.12,
+   "new place",
+   "the picture board (blueprint) grow strong"
+  ],
+  [
+   63.4,
+   "action",
+   "the ball card"
+  ],
+  [
+   66.32,
+   "word",
+   "STRONG!"
+  ],
+  [
+   67.56,
+   "action",
+   "the milk card"
+  ],
+  [
+   68.4,
+   "action",
+   "the beans and greens card"
+  ],
+  [
+   72.5,
+   "new place",
+   "Gizmo's lab hop copy"
+  ],
+  [
+   76.08,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   76.08,
+   "word",
+   "HOP!"
+  ],
+  [
+   77.07,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   80.62,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   81.52,
+   "action",
+   "a part lights up"
+  ],
+  [
+   85.27,
+   "word",
+   "THAT'S WHY!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Do our bones grow? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.5215833333333335,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.2
+    ],
+    [
+     "our",
+     0.2,
+     0.3
+    ],
+    [
+     "bones",
+     0.3,
+     0.81
+    ],
+    [
+     "grow?",
+     0.81,
+     1.27
+    ],
+    [
+     "Let's",
+     1.52,
+     1.77
+    ],
+    [
+     "find",
+     1.77,
+     2.12
+    ],
+    [
+     "out!",
+     2.12,
+     2.52
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: grow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here is a surprise. Your bones are alive! They grow as you grow.",
+   "t0": 3.4375,
+   "t1": 8.4375,
+   "v0": 3.4815833333333335,
+   "dur": 4.662708333333334,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.26
+    ],
+    [
+     "is",
+     0.26,
+     0.38
+    ],
+    [
+     "a",
+     0.38,
+     0.41
+    ],
+    [
+     "surprise.",
+     0.41,
+     1.28
+    ],
+    [
+     "Your",
+     1.28,
+     1.44
+    ],
+    [
+     "bones",
+     1.44,
+     2.01
+    ],
+    [
+     "are",
+     2.01,
+     2.14
+    ],
+    [
+     "alive!",
+     2.14,
+     2.85
+    ],
+    [
+     "They",
+     3.25,
+     3.4
+    ],
+    [
+     "grow",
+     3.4,
+     3.83
+    ],
+    [
+     "as",
+     3.83,
+     4.01
+    ],
+    [
+     "you",
+     4.01,
+     4.14
+    ],
+    [
+     "grow.",
+     4.14,
+     4.66
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "alive",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Do your bones grow as you grow? Yes, or no?",
+   "t0": 8.4375,
+   "t1": 15.625,
+   "v0": 8.684291666666667,
+   "dur": 3.3772083333333334,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.09
+    ],
+    [
+     "your",
+     0.09,
+     0.24
+    ],
+    [
+     "bones",
+     0.24,
+     0.78
+    ],
+    [
+     "grow",
+     0.78,
+     1.15
+    ],
+    [
+     "as",
+     1.15,
+     1.3
+    ],
+    [
+     "you",
+     1.3,
+     1.41
+    ],
+    [
+     "grow?",
+     1.41,
+     1.88
+    ],
+    [
+     "Yes,",
+     2.24,
+     2.69
+    ],
+    [
+     "or",
+     2.69,
+     2.91
+    ],
+    [
+     "no?",
+     2.91,
+     3.377
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Yes! Your bones grow bigger, just like you.",
+   "t0": 15.625,
+   "t1": 19.0625,
+   "v0": 15.801499999999999,
+   "dur": 2.923625,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.59
+    ],
+    [
+     "Your",
+     0.59,
+     0.74
+    ],
+    [
+     "bones",
+     0.74,
+     1.27
+    ],
+    [
+     "grow",
+     1.27,
+     1.54
+    ],
+    [
+     "bigger,",
+     1.54,
+     1.99
+    ],
+    [
+     "just",
+     1.99,
+     2.34
+    ],
+    [
+     "like",
+     2.34,
+     2.59
+    ],
+    [
+     "you.",
+     2.59,
+     2.92
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "grow answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Babies have more bones than grown-ups! As they grow, some small bones join together.",
+   "t0": 19.0625,
+   "t1": 26.25,
+   "v0": 19.265125,
+   "dur": 6.70925,
+   "words": [
+    [
+     "Babies",
+     0.04,
+     0.54
+    ],
+    [
+     "have",
+     0.54,
+     0.77
+    ],
+    [
+     "more",
+     0.77,
+     1.01
+    ],
+    [
+     "bones",
+     1.01,
+     1.62
+    ],
+    [
+     "than",
+     1.62,
+     1.79
+    ],
+    [
+     "grown-ups!",
+     1.79,
+     2.61
+    ],
+    [
+     "As",
+     3.07,
+     3.3
+    ],
+    [
+     "they",
+     3.3,
+     3.48
+    ],
+    [
+     "grow,",
+     3.48,
+     4.1
+    ],
+    [
+     "some",
+     4.43,
+     4.7
+    ],
+    [
+     "small",
+     4.7,
+     5.15
+    ],
+    [
+     "bones",
+     5.15,
+     5.75
+    ],
+    [
+     "join",
+     5.75,
+     6.17
+    ],
+    [
+     "together.",
+     6.17,
+     6.709
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "join",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Who has more bones? A baby, or a grown-up?",
+   "t0": 26.25,
+   "t1": 33.4375,
+   "v0": 26.514375000000005,
+   "dur": 3.292375,
+   "words": [
+    [
+     "Who",
+     0.0,
+     0.14
+    ],
+    [
+     "has",
+     0.14,
+     0.32
+    ],
+    [
+     "more",
+     0.32,
+     0.53
+    ],
+    [
+     "bones?",
+     0.53,
+     1.3
+    ],
+    [
+     "A",
+     1.66,
+     1.72
+    ],
+    [
+     "baby,",
+     1.72,
+     2.33
+    ],
+    [
+     "or",
+     2.33,
+     2.54
+    ],
+    [
+     "a",
+     2.54,
+     2.57
+    ],
+    [
+     "grown-up?",
+     2.57,
+     3.29
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A baby! Most grown-ups have two hundred and six bones.",
+   "t0": 33.4375,
+   "t1": 37.8125,
+   "v0": 33.54675,
+   "dur": 3.852625,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "baby!",
+     0.06,
+     0.6
+    ],
+    [
+     "Most",
+     0.92,
+     1.17
+    ],
+    [
+     "grown-ups",
+     1.17,
+     1.78
+    ],
+    [
+     "have",
+     1.78,
+     2.0
+    ],
+    [
+     "two",
+     2.0,
+     2.3
+    ],
+    [
+     "hundred",
+     2.3,
+     2.7
+    ],
+    [
+     "and",
+     2.7,
+     2.82
+    ],
+    [
+     "six",
+     2.82,
+     3.12
+    ],
+    [
+     "bones.",
+     3.12,
+     3.85
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "baby answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Your biggest bone is in your thigh. The smallest bones are in your ear!",
+   "t0": 37.8125,
+   "t1": 43.125,
+   "v0": 37.939375000000005,
+   "dur": 4.732458333333334,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.16
+    ],
+    [
+     "biggest",
+     0.16,
+     0.58
+    ],
+    [
+     "bone",
+     0.58,
+     1.06
+    ],
+    [
+     "is",
+     1.06,
+     1.23
+    ],
+    [
+     "in",
+     1.23,
+     1.33
+    ],
+    [
+     "your",
+     1.33,
+     1.51
+    ],
+    [
+     "thigh.",
+     1.51,
+     2.1
+    ],
+    [
+     "The",
+     2.56,
+     2.63
+    ],
+    [
+     "smallest",
+     2.63,
+     3.26
+    ],
+    [
+     "bones",
+     3.26,
+     3.82
+    ],
+    [
+     "are",
+     3.82,
+     3.97
+    ],
+    [
+     "in",
+     3.97,
+     4.09
+    ],
+    [
+     "your",
+     4.09,
+     4.29
+    ],
+    [
+     "ear!",
+     4.29,
+     4.73
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "big and small",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where is your biggest bone? In your thigh, or in your finger?",
+   "t0": 43.125,
+   "t1": 50.625,
+   "v0": 43.21183333333334,
+   "dur": 3.8655,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.24
+    ],
+    [
+     "is",
+     0.24,
+     0.35
+    ],
+    [
+     "your",
+     0.35,
+     0.49
+    ],
+    [
+     "biggest",
+     0.49,
+     0.95
+    ],
+    [
+     "bone?",
+     0.95,
+     1.56
+    ],
+    [
+     "In",
+     1.97,
+     2.09
+    ],
+    [
+     "your",
+     2.09,
+     2.25
+    ],
+    [
+     "thigh,",
+     2.25,
+     2.79
+    ],
+    [
+     "or",
+     2.79,
+     3.04
+    ],
+    [
+     "in",
+     3.04,
+     3.17
+    ],
+    [
+     "your",
+     3.17,
+     3.3
+    ],
+    [
+     "finger?",
+     3.3,
+     3.86
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "In your thigh! It is the longest, strongest bone.",
+   "t0": 50.625,
+   "t1": 54.375,
+   "v0": 50.81733333333334,
+   "dur": 3.3285416666666667,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.12
+    ],
+    [
+     "your",
+     0.12,
+     0.3
+    ],
+    [
+     "thigh!",
+     0.3,
+     0.88
+    ],
+    [
+     "It",
+     1.15,
+     1.26
+    ],
+    [
+     "is",
+     1.26,
+     1.38
+    ],
+    [
+     "the",
+     1.38,
+     1.45
+    ],
+    [
+     "longest,",
+     1.45,
+     2.08
+    ],
+    [
+     "strongest",
+     2.08,
+     2.75
+    ],
+    [
+     "bone.",
+     2.75,
+     3.329
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "thigh answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Let's try it. Touch your ear. Now, pat your thigh. The smallest bones, and the biggest!",
+   "t0": 54.375,
+   "t1": 63.125,
+   "v0": 54.685875,
+   "dur": 5.964125,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.28
+    ],
+    [
+     "try",
+     0.28,
+     0.69
+    ],
+    [
+     "it.",
+     0.69,
+     0.99
+    ],
+    [
+     "Touch",
+     0.99,
+     1.3
+    ],
+    [
+     "your",
+     1.3,
+     1.45
+    ],
+    [
+     "ear.",
+     1.45,
+     1.94
+    ],
+    [
+     "Now,",
+     2.41,
+     2.65
+    ],
+    [
+     "pat",
+     2.65,
+     2.93
+    ],
+    [
+     "your",
+     2.93,
+     3.08
+    ],
+    [
+     "thigh.",
+     3.08,
+     3.77
+    ],
+    [
+     "The",
+     3.77,
+     3.87
+    ],
+    [
+     "smallest",
+     3.87,
+     4.51
+    ],
+    [
+     "bones,",
+     4.51,
+     5.14
+    ],
+    [
+     "and",
+     5.14,
+     5.25
+    ],
+    [
+     "the",
+     5.25,
+     5.31
+    ],
+    [
+     "biggest!",
+     5.31,
+     5.96
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "ear thigh copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Running, jumping and playing help your bones grow strong. Milk, beans and leafy greens have calcium, and bones need it.",
+   "t0": 63.125,
+   "t1": 72.5,
+   "v0": 63.39000000000001,
+   "dur": 8.903125,
+   "words": [
+    [
+     "Running,",
+     0.01,
+     0.55
+    ],
+    [
+     "jumping",
+     0.55,
+     1.08
+    ],
+    [
+     "and",
+     1.08,
+     1.2
+    ],
+    [
+     "playing",
+     1.2,
+     1.72
+    ],
+    [
+     "help",
+     1.72,
+     2.03
+    ],
+    [
+     "your",
+     2.03,
+     2.13
+    ],
+    [
+     "bones",
+     2.13,
+     2.67
+    ],
+    [
+     "grow",
+     2.67,
+     2.93
+    ],
+    [
+     "strong.",
+     2.93,
+     3.59
+    ],
+    [
+     "Milk,",
+     4.17,
+     4.67
+    ],
+    [
+     "beans",
+     5.01,
+     5.66
+    ],
+    [
+     "and",
+     5.66,
+     5.77
+    ],
+    [
+     "leafy",
+     5.77,
+     6.15
+    ],
+    [
+     "greens",
+     6.15,
+     6.7
+    ],
+    [
+     "have",
+     6.7,
+     6.91
+    ],
+    [
+     "calcium,",
+     6.91,
+     7.76
+    ],
+    [
+     "and",
+     7.76,
+     7.95
+    ],
+    [
+     "bones",
+     7.95,
+     8.49
+    ],
+    [
+     "need",
+     8.49,
+     8.77
+    ],
+    [
+     "it.",
+     8.77,
+     8.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "grow strong",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Let's practice. Hop in place, three times. Hop, hop, hop! Great hopping!",
+   "t0": 72.5,
+   "t1": 80.625,
+   "v0": 72.83312500000001,
+   "dur": 5.229208333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.22
+    ],
+    [
+     "practice.",
+     0.22,
+     0.96
+    ],
+    [
+     "Hop",
+     1.33,
+     1.59
+    ],
+    [
+     "in",
+     1.59,
+     1.72
+    ],
+    [
+     "place,",
+     1.72,
+     2.07
+    ],
+    [
+     "three",
+     2.07,
+     2.35
+    ],
+    [
+     "times.",
+     2.35,
+     2.98
+    ],
+    [
+     "Hop,",
+     3.25,
+     3.59
+    ],
+    [
+     "hop,",
+     3.59,
+     3.91
+    ],
+    [
+     "hop!",
+     3.91,
+     4.24
+    ],
+    [
+     "Great",
+     4.24,
+     4.64
+    ],
+    [
+     "hopping!",
+     4.64,
+     5.229
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hop copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Bones are alive, they grow, and they get stronger when you play. That is why we have bones!",
+   "t0": 80.625,
+   "t1": 87.48204166666669,
+   "v0": 80.80233333333335,
+   "dur": 6.259708333333333,
+   "words": [
+    [
+     "Bones",
+     0.0,
+     0.55
+    ],
+    [
+     "are",
+     0.55,
+     0.72
+    ],
+    [
+     "alive,",
+     0.72,
+     1.38
+    ],
+    [
+     "they",
+     1.38,
+     1.54
+    ],
+    [
+     "grow,",
+     1.54,
+     2.12
+    ],
+    [
+     "and",
+     2.12,
+     2.28
+    ],
+    [
+     "they",
+     2.28,
+     2.38
+    ],
+    [
+     "get",
+     2.38,
+     2.56
+    ],
+    [
+     "stronger",
+     2.56,
+     3.15
+    ],
+    [
+     "when",
+     3.15,
+     3.33
+    ],
+    [
+     "you",
+     3.33,
+     3.45
+    ],
+    [
+     "play.",
+     3.45,
+     3.93
+    ],
+    [
+     "That",
+     4.47,
+     4.66
+    ],
+    [
+     "is",
+     4.66,
+     4.8
+    ],
+    [
+     "why",
+     4.8,
+     5.1
+    ],
+    [
+     "we",
+     5.1,
+     5.24
+    ],
+    [
+     "have",
+     5.24,
+     5.47
+    ],
+    [
+     "bones!",
+     5.47,
+     6.26
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

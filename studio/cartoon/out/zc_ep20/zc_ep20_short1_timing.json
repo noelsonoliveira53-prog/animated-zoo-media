@@ -1,0 +1,1793 @@
+{
+ "id": "zc_ep20_short1",
+ "total": 93.04950000000002,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 93.0,
+  "shots": 18,
+  "visual_changes": 87,
+  "mean_gap": 1.07,
+  "longest_gap": 3.95,
+  "longest_gap_at": 53.8,
+  "over_6s": [],
+  "places": [
+   "leafwood",
+   "zoo",
+   "logglade",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue",
+   "paper_pink"
+  ],
+  "questions": 10,
+  "longest_without_question": 18.4,
+  "first_words_at": 0.42,
+  "shot_mean": 5.17,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "174/174",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 19.4,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the leafy path hook: made of hair?"
+  ],
+  [
+   1.2,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   1.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   2.41,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   2.81,
+   "new shot",
+   "the leafy path secret 1"
+  ],
+  [
+   4.32,
+   "word",
+   "1"
+  ],
+  [
+   5.89,
+   "action",
+   "hazel looks"
+  ],
+  [
+   6.52,
+   "word",
+   "?"
+  ],
+  [
+   6.88,
+   "new shot",
+   "the leafy path question 1a"
+  ],
+  [
+   7.41,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   7.41,
+   "sign",
+   "HAIR"
+  ],
+  [
+   7.76,
+   "sign",
+   "STICKS"
+  ],
+  [
+   9.58,
+   "thinking dot",
+   "1"
+  ],
+  [
+   10.25,
+   "thinking dot",
+   "2"
+  ],
+  [
+   10.92,
+   "thinking dot",
+   "3"
+  ],
+  [
+   11.41,
+   "answer",
+   "HAIR"
+  ],
+  [
+   12.5,
+   "new shot",
+   "the leafy path spines are hairs"
+  ],
+  [
+   14.22,
+   "action",
+   "hazel nods"
+  ],
+  [
+   14.22,
+   "word",
+   "SPINES!"
+  ],
+  [
+   16.84,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.12,
+   "new place",
+   "the picture board board: hair and nails"
+  ],
+  [
+   20.55,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.55,
+   "word",
+   "HAIR!"
+  ],
+  [
+   21.67,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.67,
+   "word",
+   "NAILS!"
+  ],
+  [
+   23.12,
+   "new place",
+   "the zoo gate touch your hair"
+  ],
+  [
+   24.08,
+   "action",
+   "milo hops"
+  ],
+  [
+   24.08,
+   "word",
+   "TOUCH!"
+  ],
+  [
+   25.08,
+   "action",
+   "milo hops"
+  ],
+  [
+   27.83,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.69,
+   "new place",
+   "the picture board (blue) board: one spine"
+  ],
+  [
+   30.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   33.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   33.62,
+   "word",
+   "STRIPE!"
+  ],
+  [
+   34.69,
+   "new place",
+   "the picture board (pink) board: hollow like a straw"
+  ],
+  [
+   35.65,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   35.65,
+   "word",
+   "HOLLOW!"
+  ],
+  [
+   37.79,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   38.75,
+   "new place",
+   "the zoo gate blow like a straw"
+  ],
+  [
+   40.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   42.78,
+   "action",
+   "milo hops"
+  ],
+  [
+   42.78,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   46.25,
+   "new place",
+   "the picture board question 1c"
+  ],
+  [
+   47.48,
+   "sign",
+   "HOLLOW"
+  ],
+  [
+   47.83,
+   "sign",
+   "FULL"
+  ],
+  [
+   50.73,
+   "thinking dot",
+   "1"
+  ],
+  [
+   51.4,
+   "thinking dot",
+   "2"
+  ],
+  [
+   52.08,
+   "thinking dot",
+   "3"
+  ],
+  [
+   52.56,
+   "answer",
+   "HOLLOW"
+  ],
+  [
+   53.75,
+   "new place",
+   "the leafy path count spines"
+  ],
+  [
+   57.7,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   57.7,
+   "word",
+   "1"
+  ],
+  [
+   58.02,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   58.02,
+   "word",
+   "2"
+  ],
+  [
+   58.3,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   58.3,
+   "word",
+   "3"
+  ],
+  [
+   59.06,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   59.06,
+   "new shot",
+   "the leafy path too many"
+  ],
+  [
+   61.36,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   61.36,
+   "word",
+   "SO MANY!"
+  ],
+  [
+   62.81,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   62.81,
+   "new place",
+   "the clearing with the big log awake at night"
+  ],
+  [
+   64.24,
+   "word",
+   "NIGHT TIME!"
+  ],
+  [
+   66.02,
+   "action",
+   "hazel walks"
+  ],
+  [
+   67.5,
+   "new place",
+   "the leafy path no spines on her face"
+  ],
+  [
+   68.61,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   70.21,
+   "action",
+   "hazel nods"
+  ],
+  [
+   70.82,
+   "word",
+   "NO SPINES!"
+  ],
+  [
+   72.19,
+   "new place",
+   "the zoo at sunset point to your tummy"
+  ],
+  [
+   72.88,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.88,
+   "word",
+   "TUMMY!"
+  ],
+  [
+   75.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   79.06,
+   "new place",
+   "the leafy path say it: stiff hairs"
+  ],
+  [
+   79.13,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   81.34,
+   "action",
+   "hazel nods"
+  ],
+  [
+   82.19,
+   "new place",
+   "the clearing with the big log question 1b"
+  ],
+  [
+   83.28,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   85.43,
+   "sign",
+   "YES"
+  ],
+  [
+   85.78,
+   "sign",
+   "NO"
+  ],
+  [
+   87.07,
+   "thinking dot",
+   "1"
+  ],
+  [
+   87.74,
+   "thinking dot",
+   "2"
+  ],
+  [
+   88.42,
+   "thinking dot",
+   "3"
+  ],
+  [
+   88.9,
+   "answer",
+   "YES"
+  ],
+  [
+   90.0,
+   "new shot",
+   "the clearing with the big log great job 1"
+  ],
+  [
+   90.9,
+   "action",
+   "hazel nods"
+  ],
+  [
+   90.9,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "leafwood",
+   "say": "Are hedgehog spikes made of hair?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 1.9944583333333334,
+   "words": [
+    [
+     "Are",
+     0.0,
+     0.15
+    ],
+    [
+     "hedgehog",
+     0.15,
+     0.78
+    ],
+    [
+     "spikes",
+     0.78,
+     1.32
+    ],
+    [
+     "made",
+     1.32,
+     1.48
+    ],
+    [
+     "of",
+     1.48,
+     1.57
+    ],
+    [
+     "hair?",
+     1.57,
+     1.99
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: made of hair?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Spiky secret number one! What are Hazel's spikes?",
+   "t0": 2.8125,
+   "t1": 6.875,
+   "v0": 2.9544583333333336,
+   "dur": 3.5727083333333334,
+   "words": [
+    [
+     "Spiky",
+     0.01,
+     0.59
+    ],
+    [
+     "secret",
+     0.59,
+     1.07
+    ],
+    [
+     "number",
+     1.07,
+     1.37
+    ],
+    [
+     "one!",
+     1.37,
+     1.83
+    ],
+    [
+     "What",
+     2.19,
+     2.3
+    ],
+    [
+     "are",
+     2.3,
+     2.37
+    ],
+    [
+     "Hazel's",
+     2.37,
+     2.94
+    ],
+    [
+     "spikes?",
+     2.94,
+     3.57
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Are they hair? Or little sticks?",
+   "t0": 6.875,
+   "t1": 12.5,
+   "v0": 7.067166666666667,
+   "dur": 2.0215833333333335,
+   "words": [
+    [
+     "Are",
+     0.07,
+     0.18
+    ],
+    [
+     "they",
+     0.18,
+     0.34
+    ],
+    [
+     "hair?",
+     0.34,
+     0.88
+    ],
+    [
+     "Or",
+     1.02,
+     1.13
+    ],
+    [
+     "little",
+     1.13,
+     1.37
+    ],
+    [
+     "sticks?",
+     1.37,
+     2.02
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Hair! Her spikes are called spines. Spines are special, stiff hairs.",
+   "t0": 12.5,
+   "t1": 18.125,
+   "v0": 12.828750000000001,
+   "dur": 4.90425,
+   "words": [
+    [
+     "Hair!",
+     0.0,
+     0.4
+    ],
+    [
+     "Her",
+     0.4,
+     0.55
+    ],
+    [
+     "spikes",
+     0.55,
+     1.02
+    ],
+    [
+     "are",
+     1.02,
+     1.08
+    ],
+    [
+     "called",
+     1.08,
+     1.39
+    ],
+    [
+     "spines.",
+     1.39,
+     2.15
+    ],
+    [
+     "Spines",
+     2.61,
+     3.18
+    ],
+    [
+     "are",
+     3.18,
+     3.26
+    ],
+    [
+     "special,",
+     3.26,
+     4.01
+    ],
+    [
+     "stiff",
+     4.01,
+     4.35
+    ],
+    [
+     "hairs.",
+     4.35,
+     4.9
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "spines are hairs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Spines are made of the same stuff as your hair, and your fingernails!",
+   "t0": 18.125,
+   "t1": 23.125,
+   "v0": 18.273000000000003,
+   "dur": 4.470541666666667,
+   "words": [
+    [
+     "Spines",
+     0.01,
+     0.66
+    ],
+    [
+     "are",
+     0.66,
+     0.73
+    ],
+    [
+     "made",
+     0.73,
+     0.99
+    ],
+    [
+     "of",
+     0.99,
+     1.07
+    ],
+    [
+     "the",
+     1.07,
+     1.16
+    ],
+    [
+     "same",
+     1.16,
+     1.52
+    ],
+    [
+     "stuff",
+     1.52,
+     1.94
+    ],
+    [
+     "as",
+     1.94,
+     2.16
+    ],
+    [
+     "your",
+     2.16,
+     2.28
+    ],
+    [
+     "hair,",
+     2.28,
+     2.77
+    ],
+    [
+     "and",
+     3.15,
+     3.29
+    ],
+    [
+     "your",
+     3.29,
+     3.4
+    ],
+    [
+     "fingernails!",
+     3.4,
+     4.47
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: hair and nails",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you touch your hair? Now wiggle your fingers!",
+   "t0": 23.125,
+   "t1": 29.6875,
+   "v0": 23.28354166666667,
+   "dur": 3.0216666666666665,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.34
+    ],
+    [
+     "touch",
+     0.34,
+     0.69
+    ],
+    [
+     "your",
+     0.69,
+     0.8
+    ],
+    [
+     "hair?",
+     0.8,
+     1.22
+    ],
+    [
+     "Now",
+     1.54,
+     1.8
+    ],
+    [
+     "wiggle",
+     1.8,
+     2.12
+    ],
+    [
+     "your",
+     2.12,
+     2.26
+    ],
+    [
+     "fingers!",
+     2.26,
+     3.02
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "touch your hair",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Look at one spine, up close. It is long, with a brown stripe.",
+   "t0": 29.6875,
+   "t1": 34.6875,
+   "v0": 29.845208333333343,
+   "dur": 4.377166666666667,
+   "words": [
+    [
+     "Look",
+     0.0,
+     0.21
+    ],
+    [
+     "at",
+     0.21,
+     0.27
+    ],
+    [
+     "one",
+     0.27,
+     0.48
+    ],
+    [
+     "spine,",
+     0.48,
+     1.06
+    ],
+    [
+     "up",
+     1.06,
+     1.29
+    ],
+    [
+     "close.",
+     1.29,
+     1.87
+    ],
+    [
+     "It",
+     2.31,
+     2.42
+    ],
+    [
+     "is",
+     2.42,
+     2.58
+    ],
+    [
+     "long,",
+     2.58,
+     3.12
+    ],
+    [
+     "with",
+     3.12,
+     3.27
+    ],
+    [
+     "a",
+     3.27,
+     3.31
+    ],
+    [
+     "brown",
+     3.31,
+     3.77
+    ],
+    [
+     "stripe.",
+     3.77,
+     4.377
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: one spine",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Each spine is hollow inside, like a tiny straw!",
+   "t0": 34.6875,
+   "t1": 38.75,
+   "v0": 34.762375000000006,
+   "dur": 3.5610833333333334,
+   "words": [
+    [
+     "Each",
+     0.01,
+     0.26
+    ],
+    [
+     "spine",
+     0.26,
+     0.73
+    ],
+    [
+     "is",
+     0.73,
+     0.89
+    ],
+    [
+     "hollow",
+     0.89,
+     1.33
+    ],
+    [
+     "inside,",
+     1.33,
+     2.03
+    ],
+    [
+     "like",
+     2.35,
+     2.51
+    ],
+    [
+     "a",
+     2.51,
+     2.56
+    ],
+    [
+     "tiny",
+     2.56,
+     3.03
+    ],
+    [
+     "straw!",
+     3.03,
+     3.56
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: hollow like a straw",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Pretend to hold a spine. Now blow through it, like a straw! Whoosh!",
+   "t0": 38.75,
+   "t1": 46.25,
+   "v0": 38.86345833333334,
+   "dur": 4.497375,
+   "words": [
+    [
+     "Pretend",
+     0.0,
+     0.39
+    ],
+    [
+     "to",
+     0.39,
+     0.45
+    ],
+    [
+     "hold",
+     0.45,
+     0.7
+    ],
+    [
+     "a",
+     0.7,
+     0.73
+    ],
+    [
+     "spine.",
+     0.73,
+     1.41
+    ],
+    [
+     "Now",
+     1.81,
+     2.04
+    ],
+    [
+     "blow",
+     2.04,
+     2.35
+    ],
+    [
+     "through",
+     2.35,
+     2.69
+    ],
+    [
+     "it,",
+     2.69,
+     2.83
+    ],
+    [
+     "like",
+     2.83,
+     3.01
+    ],
+    [
+     "a",
+     3.01,
+     3.04
+    ],
+    [
+     "straw!",
+     3.04,
+     3.63
+    ],
+    [
+     "Whoosh!",
+     3.92,
+     4.497
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "blow like a straw",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Is a spine hollow inside? Or full, like a stick?",
+   "t0": 46.25,
+   "t1": 53.75,
+   "v0": 46.30083333333334,
+   "dur": 3.9429583333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.52
+    ],
+    [
+     "Is",
+     0.52,
+     0.66
+    ],
+    [
+     "a",
+     0.66,
+     0.69
+    ],
+    [
+     "spine",
+     0.69,
+     1.18
+    ],
+    [
+     "hollow",
+     1.18,
+     1.6
+    ],
+    [
+     "inside?",
+     1.6,
+     2.28
+    ],
+    [
+     "Or",
+     2.65,
+     2.81
+    ],
+    [
+     "full,",
+     2.81,
+     3.21
+    ],
+    [
+     "like",
+     3.21,
+     3.4
+    ],
+    [
+     "a",
+     3.4,
+     3.43
+    ],
+    [
+     "stick?",
+     3.43,
+     3.94
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Hazel has thousands of spines! Let's count some. One, two, three!",
+   "t0": 53.75,
+   "t1": 59.0625,
+   "v0": 53.98379166666667,
+   "dur": 4.856375,
+   "words": [
+    [
+     "Hazel",
+     0.0,
+     0.46
+    ],
+    [
+     "has",
+     0.46,
+     0.76
+    ],
+    [
+     "thousands",
+     0.76,
+     1.3
+    ],
+    [
+     "of",
+     1.3,
+     1.36
+    ],
+    [
+     "spines!",
+     1.36,
+     2.15
+    ],
+    [
+     "Let's",
+     2.28,
+     2.54
+    ],
+    [
+     "count",
+     2.54,
+     2.91
+    ],
+    [
+     "some.",
+     2.91,
+     3.26
+    ],
+    [
+     "One,",
+     3.72,
+     4.04
+    ],
+    [
+     "two,",
+     4.04,
+     4.32
+    ],
+    [
+     "three!",
+     4.32,
+     4.856
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count spines",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Thousands and thousands! Too many to count!",
+   "t0": 59.0625,
+   "t1": 62.8125,
+   "v0": 59.38016666666667,
+   "dur": 3.074625,
+   "words": [
+    [
+     "Thousands",
+     0.01,
+     0.75
+    ],
+    [
+     "and",
+     0.75,
+     0.9
+    ],
+    [
+     "thousands!",
+     0.9,
+     1.73
+    ],
+    [
+     "Too",
+     1.98,
+     2.16
+    ],
+    [
+     "many",
+     2.16,
+     2.36
+    ],
+    [
+     "to",
+     2.36,
+     2.46
+    ],
+    [
+     "count!",
+     2.46,
+     3.07
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "too many",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Hazel is awake at night. Hedgehogs are busy in the dark!",
+   "t0": 62.8125,
+   "t1": 67.5,
+   "v0": 62.994791666666664,
+   "dur": 4.272375,
+   "words": [
+    [
+     "Hazel",
+     0.01,
+     0.54
+    ],
+    [
+     "is",
+     0.54,
+     0.73
+    ],
+    [
+     "awake",
+     0.73,
+     1.15
+    ],
+    [
+     "at",
+     1.15,
+     1.25
+    ],
+    [
+     "night.",
+     1.25,
+     1.76
+    ],
+    [
+     "Hedgehogs",
+     2.12,
+     2.91
+    ],
+    [
+     "are",
+     2.91,
+     3.03
+    ],
+    [
+     "busy",
+     3.03,
+     3.54
+    ],
+    [
+     "in",
+     3.54,
+     3.63
+    ],
+    [
+     "the",
+     3.63,
+     3.71
+    ],
+    [
+     "dark!",
+     3.71,
+     4.27
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "awake at night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "But look! Her face, her legs and her belly have no spines.",
+   "t0": 67.5,
+   "t1": 72.1875,
+   "v0": 67.80716666666667,
+   "dur": 4.033041666666667,
+   "words": [
+    [
+     "But",
+     0.01,
+     0.12
+    ],
+    [
+     "look!",
+     0.12,
+     0.53
+    ],
+    [
+     "Her",
+     0.67,
+     0.8
+    ],
+    [
+     "face,",
+     0.8,
+     1.39
+    ],
+    [
+     "her",
+     1.64,
+     1.76
+    ],
+    [
+     "legs",
+     1.76,
+     2.22
+    ],
+    [
+     "and",
+     2.22,
+     2.31
+    ],
+    [
+     "her",
+     2.31,
+     2.4
+    ],
+    [
+     "belly",
+     2.4,
+     2.77
+    ],
+    [
+     "have",
+     2.77,
+     3.01
+    ],
+    [
+     "no",
+     3.01,
+     3.23
+    ],
+    [
+     "spines.",
+     3.23,
+     4.03
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "no spines on her face",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Point to your tummy. No spines there, just like Hazel!",
+   "t0": 72.1875,
+   "t1": 79.0625,
+   "v0": 72.38020833333334,
+   "dur": 3.5965,
+   "words": [
+    [
+     "Point",
+     0.0,
+     0.31
+    ],
+    [
+     "to",
+     0.31,
+     0.4
+    ],
+    [
+     "your",
+     0.4,
+     0.5
+    ],
+    [
+     "tummy.",
+     0.5,
+     1.07
+    ],
+    [
+     "No",
+     1.49,
+     1.7
+    ],
+    [
+     "spines",
+     1.7,
+     2.34
+    ],
+    [
+     "there,",
+     2.34,
+     2.6
+    ],
+    [
+     "just",
+     2.6,
+     2.83
+    ],
+    [
+     "like",
+     2.83,
+     3.0
+    ],
+    [
+     "Hazel!",
+     3.0,
+     3.596
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "point to your tummy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Say it with me. Spines are stiff hairs!",
+   "t0": 79.0625,
+   "t1": 82.1875,
+   "v0": 79.11670833333335,
+   "dur": 2.8412083333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.87
+    ],
+    [
+     "Spines",
+     1.14,
+     1.74
+    ],
+    [
+     "are",
+     1.74,
+     1.85
+    ],
+    [
+     "stiff",
+     1.85,
+     2.22
+    ],
+    [
+     "hairs!",
+     2.22,
+     2.84
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: stiff hairs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Quick check! Are Hazel's spines a kind of hair? Yes, or no?",
+   "t0": 82.1875,
+   "t1": 90.0,
+   "v0": 82.49791666666668,
+   "dur": 4.085916666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.63
+    ],
+    [
+     "Are",
+     0.63,
+     0.78
+    ],
+    [
+     "Hazel's",
+     0.78,
+     1.33
+    ],
+    [
+     "spines",
+     1.33,
+     1.8
+    ],
+    [
+     "a",
+     1.8,
+     1.84
+    ],
+    [
+     "kind",
+     1.84,
+     2.05
+    ],
+    [
+     "of",
+     2.05,
+     2.13
+    ],
+    [
+     "hair?",
+     2.13,
+     2.51
+    ],
+    [
+     "Yes,",
+     2.93,
+     3.48
+    ],
+    [
+     "or",
+     3.48,
+     3.66
+    ],
+    [
+     "no?",
+     3.66,
+     4.086
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Yes! Great job, friends!",
+   "t0": 90.0,
+   "t1": 92.64950000000002,
+   "v0": 90.32383333333335,
+   "dur": 1.9056666666666666,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.58
+    ],
+    [
+     "Great",
+     0.58,
+     0.91
+    ],
+    [
+     "job,",
+     0.91,
+     1.28
+    ],
+    [
+     "friends!",
+     1.28,
+     1.906
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

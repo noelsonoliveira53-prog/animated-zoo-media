@@ -1,0 +1,63 @@
+{
+ "length": 366.4,
+ "shots": 63,
+ "visual_changes": 512,
+ "mean_gap": 0.72,
+ "longest_gap": 7.3,
+ "longest_gap_at": 168.6,
+ "over_6s": [
+  [
+   168.6,
+   175.9
+  ]
+ ],
+ "places": [
+  "arctic",
+  "intro_gate",
+  "intro_logo",
+  "iceedge",
+  "arctic_sea",
+  "snowbottom",
+  "snowhill",
+  "arctic_eve",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue",
+  "paper",
+  "paper_pink"
+ ],
+ "questions": 3,
+ "longest_without_question": 307.8,
+ "first_words_at": 0.42,
+ "shot_mean": 5.82,
+ "main_intro": {
+  "at": [
+   16.9,
+   350.9
+  ],
+  "seconds": 30.2
+ },
+ "quiz": {
+  "questions": 2,
+  "at": [
+   307.8,
+   320.3
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [
+  "1 stretches over 6 s without a visual change: [(168.6, 175.9)]"
+ ],
+ "words_placed": "872/872",
+ "sync": {
+  "pauses_checked": 67,
+  "onset_err_mean_ms": 26.1,
+  "onset_err_max_ms": 70.0,
+  "suspect_words": [],
+  "cuts": 62,
+  "cuts_on_the_half_beat": 62,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

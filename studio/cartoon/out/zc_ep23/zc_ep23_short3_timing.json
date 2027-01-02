@@ -1,0 +1,1717 @@
+{
+ "id": "zc_ep23_short3",
+ "total": 89.3514166666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.4,
+  "shots": 18,
+  "visual_changes": 86,
+  "mean_gap": 1.04,
+  "longest_gap": 4.55,
+  "longest_gap_at": 71.4,
+  "over_6s": [],
+  "places": [
+   "meadow",
+   "zoo",
+   "farm",
+   "zoo_eve",
+   "barn"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 10,
+  "longest_without_question": 23.1,
+  "first_words_at": 0.42,
+  "shot_mean": 4.96,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "161/161",
+  "sync": {
+   "pauses_checked": 13,
+   "onset_err_mean_ms": 23.1,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: top teeth?"
+  ],
+  [
+   1.22,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   2.35,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "new place",
+   "the green meadow secret 3"
+  ],
+  [
+   2.83,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   4.22,
+   "word",
+   "3"
+  ],
+  [
+   6.2,
+   "action",
+   "clover chews"
+  ],
+  [
+   6.71,
+   "word",
+   "?"
+  ],
+  [
+   7.19,
+   "new place",
+   "the picture board question 3a"
+  ],
+  [
+   9.81,
+   "sign",
+   "YES"
+  ],
+  [
+   10.16,
+   "sign",
+   "NO"
+  ],
+  [
+   11.39,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.06,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.73,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.22,
+   "answer",
+   "NO"
+  ],
+  [
+   14.38,
+   "new shot",
+   "the picture board board: a pad"
+  ],
+  [
+   15.86,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.16,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   18.16,
+   "word",
+   "A PAD!"
+  ],
+  [
+   19.06,
+   "new shot",
+   "the picture board board: bottom teeth"
+  ],
+  [
+   19.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   21.09,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.18,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.18,
+   "word",
+   "GRAB!"
+  ],
+  [
+   24.06,
+   "new shot",
+   "the picture board point to the pad"
+  ],
+  [
+   24.32,
+   "word",
+   "POINT!"
+  ],
+  [
+   28.28,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   29.38,
+   "new place",
+   "the green meadow nibble, nibble"
+  ],
+  [
+   29.71,
+   "action",
+   "clover nibbles"
+  ],
+  [
+   29.71,
+   "word",
+   "NIBBLE!"
+  ],
+  [
+   31.43,
+   "action",
+   "clover chews"
+  ],
+  [
+   33.12,
+   "new shot",
+   "the green meadow Daisy nibbles"
+  ],
+  [
+   33.8,
+   "action",
+   "daisy nibbles"
+  ],
+  [
+   35.43,
+   "action",
+   "woolly chews"
+  ],
+  [
+   35.43,
+   "word",
+   "NIBBLE!"
+  ],
+  [
+   36.56,
+   "new place",
+   "the zoo gate big smile"
+  ],
+  [
+   37.4,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.46,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.46,
+   "word",
+   "SMILE!"
+  ],
+  [
+   42.19,
+   "new place",
+   "the picture board (blue) question 3b"
+  ],
+  [
+   45.39,
+   "sign",
+   "BACK TEETH"
+  ],
+  [
+   45.74,
+   "sign",
+   "PAD"
+  ],
+  [
+   47.59,
+   "thinking dot",
+   "1"
+  ],
+  [
+   48.26,
+   "thinking dot",
+   "2"
+  ],
+  [
+   48.94,
+   "thinking dot",
+   "3"
+  ],
+  [
+   49.42,
+   "answer",
+   "BACK TEETH"
+  ],
+  [
+   50.62,
+   "new shot",
+   "the picture board (blue) board: back teeth"
+  ],
+  [
+   53.35,
+   "action",
+   "the bottom teeth grind"
+  ],
+  [
+   53.35,
+   "action",
+   "the bottom teeth grind"
+  ],
+  [
+   53.35,
+   "word",
+   "GRIND!"
+  ],
+  [
+   57.81,
+   "new place",
+   "the green meadow grab and grind"
+  ],
+  [
+   58.6,
+   "action",
+   "clover chews"
+  ],
+  [
+   58.6,
+   "action",
+   "clover's head bobs"
+  ],
+  [
+   60.89,
+   "word",
+   "CHOMP!"
+  ],
+  [
+   62.19,
+   "new place",
+   "the farm Mama chews"
+  ],
+  [
+   62.95,
+   "action",
+   "mama chews"
+  ],
+  [
+   62.95,
+   "action",
+   "mama's head bobs"
+  ],
+  [
+   64.04,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   65.31,
+   "new shot",
+   "the farm count the chews"
+  ],
+  [
+   67.53,
+   "action",
+   "clover chews"
+  ],
+  [
+   67.53,
+   "word",
+   "1"
+  ],
+  [
+   67.84,
+   "action",
+   "clover chews"
+  ],
+  [
+   67.84,
+   "word",
+   "2"
+  ],
+  [
+   68.06,
+   "action",
+   "clover chews"
+  ],
+  [
+   68.06,
+   "word",
+   "3"
+  ],
+  [
+   68.3,
+   "action",
+   "clover chews"
+  ],
+  [
+   68.3,
+   "action",
+   "clover hops"
+  ],
+  [
+   68.3,
+   "word",
+   "4"
+  ],
+  [
+   69.06,
+   "new place",
+   "the zoo at sunset open wide"
+  ],
+  [
+   69.46,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.46,
+   "word",
+   "OPEN WIDE!"
+  ],
+  [
+   71.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   75.94,
+   "new place",
+   "the green meadow say it: no top teeth"
+  ],
+  [
+   76.05,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   78.63,
+   "action",
+   "clover nods"
+  ],
+  [
+   79.38,
+   "new place",
+   "inside the cosy barn question 3c"
+  ],
+  [
+   82.23,
+   "sign",
+   "YES"
+  ],
+  [
+   82.58,
+   "sign",
+   "NO"
+  ],
+  [
+   83.82,
+   "thinking dot",
+   "1"
+  ],
+  [
+   84.49,
+   "thinking dot",
+   "2"
+  ],
+  [
+   85.17,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.65,
+   "answer",
+   "YES"
+  ],
+  [
+   86.88,
+   "new shot",
+   "inside the cosy barn you remembered"
+  ],
+  [
+   86.89,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   87.1,
+   "action",
+   "clover hops"
+  ],
+  [
+   87.1,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper",
+   "say": "Do sheep have top front teeth?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 1.9315,
+   "words": [
+    [
+     "Do",
+     0.01,
+     0.26
+    ],
+    [
+     "sheep",
+     0.26,
+     0.58
+    ],
+    [
+     "have",
+     0.58,
+     0.8
+    ],
+    [
+     "top",
+     0.8,
+     1.17
+    ],
+    [
+     "front",
+     1.17,
+     1.42
+    ],
+    [
+     "teeth?",
+     1.42,
+     1.93
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: top teeth?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Chewy secret number three! Let's look at Clover's teeth!",
+   "t0": 2.8125,
+   "t1": 7.1875,
+   "v0": 2.8915,
+   "dur": 3.82475,
+   "words": [
+    [
+     "Chewy",
+     0.03,
+     0.51
+    ],
+    [
+     "secret",
+     0.51,
+     1.03
+    ],
+    [
+     "number",
+     1.03,
+     1.33
+    ],
+    [
+     "three!",
+     1.33,
+     1.86
+    ],
+    [
+     "Let's",
+     2.17,
+     2.44
+    ],
+    [
+     "look",
+     2.44,
+     2.62
+    ],
+    [
+     "at",
+     2.62,
+     2.71
+    ],
+    [
+     "Clover's",
+     2.71,
+     3.31
+    ],
+    [
+     "teeth!",
+     3.31,
+     3.82
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Does a sheep have top front teeth? Yes, or no?",
+   "t0": 7.1875,
+   "t1": 14.375,
+   "v0": 7.2562500000000005,
+   "dur": 3.6430833333333332,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Does",
+     0.42,
+     0.6
+    ],
+    [
+     "a",
+     0.6,
+     0.63
+    ],
+    [
+     "sheep",
+     0.63,
+     0.96
+    ],
+    [
+     "have",
+     0.96,
+     1.13
+    ],
+    [
+     "top",
+     1.13,
+     1.47
+    ],
+    [
+     "front",
+     1.47,
+     1.73
+    ],
+    [
+     "teeth?",
+     1.73,
+     2.2
+    ],
+    [
+     "Yes,",
+     2.55,
+     3.02
+    ],
+    [
+     "or",
+     3.02,
+     3.21
+    ],
+    [
+     "no?",
+     3.21,
+     3.64
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "No! Sheep have no top front teeth. Up there, they have a pad!",
+   "t0": 14.375,
+   "t1": 19.0625,
+   "v0": 14.639333333333335,
+   "dur": 4.0895,
+   "words": [
+    [
+     "No!",
+     0.01,
+     0.56
+    ],
+    [
+     "Sheep",
+     0.56,
+     0.88
+    ],
+    [
+     "have",
+     0.88,
+     1.06
+    ],
+    [
+     "no",
+     1.06,
+     1.22
+    ],
+    [
+     "top",
+     1.22,
+     1.58
+    ],
+    [
+     "front",
+     1.58,
+     1.84
+    ],
+    [
+     "teeth.",
+     1.84,
+     2.3
+    ],
+    [
+     "Up",
+     2.67,
+     2.85
+    ],
+    [
+     "there,",
+     2.85,
+     3.15
+    ],
+    [
+     "they",
+     3.15,
+     3.27
+    ],
+    [
+     "have",
+     3.27,
+     3.47
+    ],
+    [
+     "a",
+     3.47,
+     3.52
+    ],
+    [
+     "pad!",
+     3.52,
+     4.09
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: a pad",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "The bottom front teeth and the top pad gather the grass. Grab!",
+   "t0": 19.0625,
+   "t1": 24.0625,
+   "v0": 19.268833333333337,
+   "dur": 4.508333333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.14
+    ],
+    [
+     "bottom",
+     0.14,
+     0.55
+    ],
+    [
+     "front",
+     0.55,
+     0.87
+    ],
+    [
+     "teeth",
+     0.87,
+     1.23
+    ],
+    [
+     "and",
+     1.23,
+     1.36
+    ],
+    [
+     "the",
+     1.36,
+     1.43
+    ],
+    [
+     "top",
+     1.43,
+     1.82
+    ],
+    [
+     "pad",
+     1.82,
+     2.21
+    ],
+    [
+     "gather",
+     2.21,
+     2.63
+    ],
+    [
+     "the",
+     2.63,
+     2.73
+    ],
+    [
+     "grass.",
+     2.73,
+     3.39
+    ],
+    [
+     "Grab!",
+     3.91,
+     4.508
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: bottom teeth",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Point to the pad, at the top!",
+   "t0": 24.0625,
+   "t1": 29.375,
+   "v0": 24.317166666666672,
+   "dur": 1.8424583333333333,
+   "words": [
+    [
+     "Point",
+     0.0,
+     0.3
+    ],
+    [
+     "to",
+     0.3,
+     0.38
+    ],
+    [
+     "the",
+     0.38,
+     0.46
+    ],
+    [
+     "pad,",
+     0.46,
+     0.98
+    ],
+    [
+     "at",
+     0.98,
+     1.19
+    ],
+    [
+     "the",
+     1.19,
+     1.26
+    ],
+    [
+     "top!",
+     1.26,
+     1.84
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "point to the pad",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Nibble, nibble! Clover gathers the grass.",
+   "t0": 29.375,
+   "t1": 33.125,
+   "v0": 29.699625000000008,
+   "dur": 3.101958333333333,
+   "words": [
+    [
+     "Nibble,",
+     0.01,
+     0.49
+    ],
+    [
+     "nibble!",
+     0.49,
+     1.0
+    ],
+    [
+     "Clover",
+     1.31,
+     1.73
+    ],
+    [
+     "gathers",
+     1.73,
+     2.33
+    ],
+    [
+     "the",
+     2.33,
+     2.41
+    ],
+    [
+     "grass.",
+     2.41,
+     3.1
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "nibble, nibble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Daisy nibbles grass too. Nibble, nibble!",
+   "t0": 33.125,
+   "t1": 36.5625,
+   "v0": 33.34158333333334,
+   "dur": 3.016625,
+   "words": [
+    [
+     "Daisy",
+     0.01,
+     0.46
+    ],
+    [
+     "nibbles",
+     0.46,
+     0.91
+    ],
+    [
+     "grass",
+     0.91,
+     1.31
+    ],
+    [
+     "too.",
+     1.31,
+     1.76
+    ],
+    [
+     "Nibble,",
+     2.09,
+     2.5
+    ],
+    [
+     "nibble!",
+     2.5,
+     3.017
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Daisy nibbles",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Show me your teeth, with a big smile!",
+   "t0": 36.5625,
+   "t1": 42.1875,
+   "v0": 36.898208333333336,
+   "dur": 2.192375,
+   "words": [
+    [
+     "Show",
+     0.05,
+     0.26
+    ],
+    [
+     "me",
+     0.26,
+     0.38
+    ],
+    [
+     "your",
+     0.38,
+     0.5
+    ],
+    [
+     "teeth,",
+     0.5,
+     1.05
+    ],
+    [
+     "with",
+     1.05,
+     1.27
+    ],
+    [
+     "a",
+     1.27,
+     1.31
+    ],
+    [
+     "big",
+     1.31,
+     1.56
+    ],
+    [
+     "smile!",
+     1.56,
+     2.19
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "big smile",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. What grinds the grass into little pieces? Back teeth, or the pad?",
+   "t0": 42.1875,
+   "t1": 50.625,
+   "v0": 42.230583333333335,
+   "dur": 4.87275,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "What",
+     0.4,
+     0.63
+    ],
+    [
+     "grinds",
+     0.63,
+     1.06
+    ],
+    [
+     "the",
+     1.06,
+     1.14
+    ],
+    [
+     "grass",
+     1.14,
+     1.63
+    ],
+    [
+     "into",
+     1.63,
+     1.8
+    ],
+    [
+     "little",
+     1.8,
+     2.0
+    ],
+    [
+     "pieces?",
+     2.0,
+     2.68
+    ],
+    [
+     "Back",
+     3.16,
+     3.45
+    ],
+    [
+     "teeth,",
+     3.45,
+     4.0
+    ],
+    [
+     "or",
+     4.0,
+     4.23
+    ],
+    [
+     "the",
+     4.23,
+     4.31
+    ],
+    [
+     "pad?",
+     4.31,
+     4.87
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Back teeth! Big back teeth chew and grind the grass, into little pieces. Grind, grind!",
+   "t0": 50.625,
+   "t1": 57.8125,
+   "v0": 50.84333333333334,
+   "dur": 6.55975,
+   "words": [
+    [
+     "Back",
+     0.0,
+     0.32
+    ],
+    [
+     "teeth!",
+     0.32,
+     0.89
+    ],
+    [
+     "Big",
+     0.89,
+     1.22
+    ],
+    [
+     "back",
+     1.22,
+     1.56
+    ],
+    [
+     "teeth",
+     1.56,
+     1.9
+    ],
+    [
+     "chew",
+     1.9,
+     2.37
+    ],
+    [
+     "and",
+     2.37,
+     2.51
+    ],
+    [
+     "grind",
+     2.51,
+     2.87
+    ],
+    [
+     "the",
+     2.87,
+     2.93
+    ],
+    [
+     "grass,",
+     2.93,
+     3.47
+    ],
+    [
+     "into",
+     3.47,
+     3.69
+    ],
+    [
+     "little",
+     3.69,
+     3.92
+    ],
+    [
+     "pieces.",
+     3.92,
+     4.57
+    ],
+    [
+     "Grind,",
+     5.12,
+     5.8
+    ],
+    [
+     "grind!",
+     5.8,
+     6.56
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: back teeth",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Front teeth grab, and back teeth grind. Chomp, chomp!",
+   "t0": 57.8125,
+   "t1": 62.1875,
+   "v0": 57.94308333333334,
+   "dur": 4.045416666666667,
+   "words": [
+    [
+     "Front",
+     0.03,
+     0.35
+    ],
+    [
+     "teeth",
+     0.35,
+     0.66
+    ],
+    [
+     "grab,",
+     0.66,
+     1.11
+    ],
+    [
+     "and",
+     1.11,
+     1.29
+    ],
+    [
+     "back",
+     1.29,
+     1.54
+    ],
+    [
+     "teeth",
+     1.54,
+     1.94
+    ],
+    [
+     "grind.",
+     1.94,
+     2.52
+    ],
+    [
+     "Chomp,",
+     2.95,
+     3.44
+    ],
+    [
+     "chomp!",
+     3.44,
+     4.04
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "grab and grind",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Mama chews too. Munch, munch!",
+   "t0": 62.1875,
+   "t1": 65.3125,
+   "v0": 62.52850000000001,
+   "dur": 2.48575,
+   "words": [
+    [
+     "Mama",
+     0.01,
+     0.42
+    ],
+    [
+     "chews",
+     0.42,
+     0.85
+    ],
+    [
+     "too.",
+     0.85,
+     1.24
+    ],
+    [
+     "Munch,",
+     1.51,
+     1.96
+    ],
+    [
+     "munch!",
+     1.96,
+     2.486
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama chews",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Let's count Clover's chews! One, two, three, four!",
+   "t0": 65.3125,
+   "t1": 69.0625,
+   "v0": 65.55425000000001,
+   "dur": 3.2980416666666668,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.63
+    ],
+    [
+     "Clover's",
+     0.63,
+     1.1
+    ],
+    [
+     "chews!",
+     1.1,
+     1.67
+    ],
+    [
+     "One,",
+     1.98,
+     2.29
+    ],
+    [
+     "two,",
+     2.29,
+     2.51
+    ],
+    [
+     "three,",
+     2.51,
+     2.75
+    ],
+    [
+     "four!",
+     2.75,
+     3.298
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the chews",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Open wide, and close. Open wide, and close!",
+   "t0": 69.0625,
+   "t1": 75.9375,
+   "v0": 69.39229166666668,
+   "dur": 3.507791666666667,
+   "words": [
+    [
+     "Open",
+     0.07,
+     0.47
+    ],
+    [
+     "wide,",
+     0.47,
+     0.88
+    ],
+    [
+     "and",
+     0.88,
+     1.02
+    ],
+    [
+     "close.",
+     1.02,
+     1.6
+    ],
+    [
+     "Open",
+     2.0,
+     2.37
+    ],
+    [
+     "wide,",
+     2.37,
+     2.79
+    ],
+    [
+     "and",
+     2.79,
+     2.92
+    ],
+    [
+     "close!",
+     2.92,
+     3.508
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "open wide",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Say it with me. Sheep have no top front teeth!",
+   "t0": 75.9375,
+   "t1": 79.375,
+   "v0": 76.04008333333334,
+   "dur": 3.1047083333333334,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.55
+    ],
+    [
+     "me.",
+     0.55,
+     0.91
+    ],
+    [
+     "Sheep",
+     1.21,
+     1.52
+    ],
+    [
+     "have",
+     1.52,
+     1.73
+    ],
+    [
+     "no",
+     1.73,
+     1.93
+    ],
+    [
+     "top",
+     1.93,
+     2.32
+    ],
+    [
+     "front",
+     2.32,
+     2.59
+    ],
+    [
+     "teeth!",
+     2.59,
+     3.1
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: no top teeth",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "Quick check! Do sheep have a pad on top? Yes, or no?",
+   "t0": 79.375,
+   "t1": 86.875,
+   "v0": 79.68479166666668,
+   "dur": 3.6496666666666666,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.64
+    ],
+    [
+     "Do",
+     0.64,
+     0.77
+    ],
+    [
+     "sheep",
+     0.77,
+     1.05
+    ],
+    [
+     "have",
+     1.05,
+     1.19
+    ],
+    [
+     "a",
+     1.19,
+     1.24
+    ],
+    [
+     "pad",
+     1.24,
+     1.53
+    ],
+    [
+     "on",
+     1.53,
+     1.7
+    ],
+    [
+     "top?",
+     1.7,
+     2.19
+    ],
+    [
+     "Yes,",
+     2.55,
+     3.05
+    ],
+    [
+     "or",
+     3.05,
+     3.21
+    ],
+    [
+     "no?",
+     3.21,
+     3.65
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "Yes! You remembered!",
+   "t0": 86.875,
+   "t1": 88.95141666666669,
+   "v0": 87.07445833333335,
+   "dur": 1.4569583333333334,
+   "words": [
+    [
+     "Yes!",
+     0.03,
+     0.69
+    ],
+    [
+     "You",
+     0.69,
+     0.79
+    ],
+    [
+     "remembered!",
+     0.79,
+     1.457
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

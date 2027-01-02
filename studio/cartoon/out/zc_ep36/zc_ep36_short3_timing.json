@@ -1,0 +1,1830 @@
+{
+ "id": "zc_ep36_short3",
+ "total": 89.95820833333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 90.0,
+  "shots": 16,
+  "visual_changes": 101,
+  "mean_gap": 0.89,
+  "longest_gap": 4.44,
+  "longest_gap_at": 52.3,
+  "over_6s": [],
+  "places": [
+   "arctic",
+   "zoo"
+  ],
+  "picture_boards": [],
+  "questions": 9,
+  "longest_without_question": 27.5,
+  "first_words_at": 0.42,
+  "shot_mean": 5.62,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "176/176",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 27.6,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the snowy Arctic hook: whose black nose?"
+  ],
+  [
+   0.1,
+   "action",
+   "air goes in, sniff"
+  ],
+  [
+   0.4,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.76,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the snowy Arctic nose 3"
+  ],
+  [
+   4.79,
+   "action",
+   "it drifts"
+  ],
+  [
+   7.55,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   7.55,
+   "word",
+   "BLACK!"
+  ],
+  [
+   9.95,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   9.95,
+   "action",
+   "air goes in, sniff"
+  ],
+  [
+   9.95,
+   "action",
+   "sniff lines show"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the snowy Arctic question 3a"
+  ],
+  [
+   11.86,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   12.26,
+   "sign",
+   "ZEBRA"
+  ],
+  [
+   12.61,
+   "sign",
+   "POLAR BEAR"
+  ],
+  [
+   15.28,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.95,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.63,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.11,
+   "answer",
+   "POLAR BEAR"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the snowy Arctic it is Poppy"
+  ],
+  [
+   18.49,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   18.53,
+   "action",
+   "the snow bank goes: it is Poppy"
+  ],
+  [
+   19.05,
+   "word",
+   "POLAR BEAR!"
+  ],
+  [
+   20.61,
+   "action",
+   "bear nods"
+  ],
+  [
+   22.81,
+   "new shot",
+   "the snowy Arctic a super nose"
+  ],
+  [
+   22.86,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   26.36,
+   "word",
+   "BLACK NOSE!"
+  ],
+  [
+   28.1,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   29.03,
+   "action",
+   "smell lines show"
+  ],
+  [
+   29.03,
+   "action",
+   "the smell lines wave"
+  ],
+  [
+   30.0,
+   "new shot",
+   "the snowy Arctic a black nose"
+  ],
+  [
+   30.05,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   31.63,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   33.57,
+   "action",
+   "bear nods"
+  ],
+  [
+   33.57,
+   "word",
+   "BOOP!"
+  ],
+  [
+   34.38,
+   "new shot",
+   "the snowy Arctic sniffs the wind"
+  ],
+  [
+   34.48,
+   "action",
+   "it drifts"
+  ],
+  [
+   34.58,
+   "action",
+   "air goes in, sniff"
+  ],
+  [
+   34.6,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   36.91,
+   "word",
+   "WIND!"
+  ],
+  [
+   37.59,
+   "action",
+   "Poppy walks after the smell"
+  ],
+  [
+   37.59,
+   "action",
+   "the sniff lines go"
+  ],
+  [
+   39.06,
+   "new shot",
+   "the snowy Arctic question 3b"
+  ],
+  [
+   40.32,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   42.6,
+   "sign",
+   "YES"
+  ],
+  [
+   42.95,
+   "sign",
+   "NO"
+  ],
+  [
+   44.1,
+   "thinking dot",
+   "1"
+  ],
+  [
+   44.77,
+   "thinking dot",
+   "2"
+  ],
+  [
+   45.44,
+   "thinking dot",
+   "3"
+  ],
+  [
+   45.93,
+   "answer",
+   "YES"
+  ],
+  [
+   47.19,
+   "new shot",
+   "the snowy Arctic far far away"
+  ],
+  [
+   47.29,
+   "action",
+   "the smell lines wave"
+  ],
+  [
+   47.86,
+   "action",
+   "bear walks"
+  ],
+  [
+   47.86,
+   "word",
+   "FAR, FAR!"
+  ],
+  [
+   51.08,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   52.19,
+   "new place",
+   "the zoo gate sniff like Poppy"
+  ],
+  [
+   52.31,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.31,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.31,
+   "word",
+   "SNIFF!"
+  ],
+  [
+   56.75,
+   "action",
+   "milo hops"
+  ],
+  [
+   58.44,
+   "new place",
+   "the snowy Arctic question 3c"
+  ],
+  [
+   59.38,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   61.28,
+   "sign",
+   "YES"
+  ],
+  [
+   61.63,
+   "sign",
+   "NO"
+  ],
+  [
+   62.8,
+   "thinking dot",
+   "1"
+  ],
+  [
+   63.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   64.15,
+   "thinking dot",
+   "3"
+  ],
+  [
+   64.63,
+   "answer",
+   "YES"
+  ],
+  [
+   65.94,
+   "new shot",
+   "the snowy Arctic under the snow"
+  ],
+  [
+   66.83,
+   "action",
+   "smell lines rise from the snow"
+  ],
+  [
+   66.83,
+   "action",
+   "the smell lines wave"
+  ],
+  [
+   66.83,
+   "word",
+   "UNDER THE SNOW!"
+  ],
+  [
+   68.08,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   68.99,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   68.99,
+   "action",
+   "bear nods"
+  ],
+  [
+   70.0,
+   "new shot",
+   "the snowy Arctic count the sniffs"
+  ],
+  [
+   72.26,
+   "action",
+   "air goes in, sniff"
+  ],
+  [
+   72.26,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   72.26,
+   "action",
+   "sniff lines"
+  ],
+  [
+   72.26,
+   "word",
+   "1"
+  ],
+  [
+   72.58,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   72.58,
+   "word",
+   "2"
+  ],
+  [
+   72.81,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   72.81,
+   "word",
+   "3"
+  ],
+  [
+   73.75,
+   "new shot",
+   "the snowy Arctic say it: a super nose"
+  ],
+  [
+   73.8,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   73.88,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   76.25,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   77.81,
+   "new shot",
+   "the snowy Arctic question 3d"
+  ],
+  [
+   80.07,
+   "action",
+   "bear lifts her nose and sniffs"
+  ],
+  [
+   80.92,
+   "sign",
+   "BLACK"
+  ],
+  [
+   81.27,
+   "sign",
+   "PINK"
+  ],
+  [
+   82.54,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.21,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.89,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.37,
+   "answer",
+   "BLACK"
+  ],
+  [
+   85.62,
+   "new shot",
+   "the snowy Arctic you remembered"
+  ],
+  [
+   85.64,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   87.59,
+   "action",
+   "bear nods"
+  ],
+  [
+   87.59,
+   "word",
+   "YES!"
+  ],
+  [
+   88.5,
+   "action",
+   "bear lifts her nose and sniffs"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "arctic",
+   "say": "A black nose is sniffing over the snow! Can you guess whose?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.8790833333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "black",
+     0.08,
+     0.53
+    ],
+    [
+     "nose",
+     0.53,
+     0.94
+    ],
+    [
+     "is",
+     0.94,
+     1.05
+    ],
+    [
+     "sniffing",
+     1.05,
+     1.56
+    ],
+    [
+     "over",
+     1.56,
+     1.68
+    ],
+    [
+     "the",
+     1.68,
+     1.76
+    ],
+    [
+     "snow!",
+     1.76,
+     2.34
+    ],
+    [
+     "Can",
+     2.72,
+     2.88
+    ],
+    [
+     "you",
+     2.88,
+     2.99
+    ],
+    [
+     "guess",
+     2.99,
+     3.34
+    ],
+    [
+     "whose?",
+     3.34,
+     3.879
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: whose black nose?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Here is the third nose. It is big and black, and it peeks over the snow. Sniff, sniff!",
+   "t0": 4.6875,
+   "t1": 11.5625,
+   "v0": 4.839083333333334,
+   "dur": 6.366916666666667,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.59
+    ],
+    [
+     "third",
+     0.59,
+     1.02
+    ],
+    [
+     "nose.",
+     1.02,
+     1.58
+    ],
+    [
+     "It",
+     1.84,
+     1.96
+    ],
+    [
+     "is",
+     1.96,
+     2.14
+    ],
+    [
+     "big",
+     2.14,
+     2.56
+    ],
+    [
+     "and",
+     2.56,
+     2.71
+    ],
+    [
+     "black,",
+     2.71,
+     3.16
+    ],
+    [
+     "and",
+     3.16,
+     3.31
+    ],
+    [
+     "it",
+     3.31,
+     3.4
+    ],
+    [
+     "peeks",
+     3.4,
+     3.71
+    ],
+    [
+     "over",
+     3.71,
+     3.83
+    ],
+    [
+     "the",
+     3.83,
+     3.91
+    ],
+    [
+     "snow.",
+     3.91,
+     4.48
+    ],
+    [
+     "Sniff,",
+     5.11,
+     5.71
+    ],
+    [
+     "sniff!",
+     5.71,
+     6.367
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "nose 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Is it the zebra? Or is it the polar bear?",
+   "t0": 11.5625,
+   "t1": 18.4375,
+   "v0": 11.745999999999999,
+   "dur": 3.047416666666667,
+   "words": [
+    [
+     "Is",
+     0.08,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.42
+    ],
+    [
+     "the",
+     0.42,
+     0.51
+    ],
+    [
+     "zebra?",
+     0.51,
+     1.13
+    ],
+    [
+     "Or",
+     1.5,
+     1.72
+    ],
+    [
+     "is",
+     1.72,
+     1.9
+    ],
+    [
+     "it",
+     1.9,
+     2.01
+    ],
+    [
+     "the",
+     2.01,
+     2.08
+    ],
+    [
+     "polar",
+     2.08,
+     2.59
+    ],
+    [
+     "bear?",
+     2.59,
+     3.047
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "It is the polar bear! Hello, Poppy!",
+   "t0": 18.4375,
+   "t1": 22.8125,
+   "v0": 18.533416666666668,
+   "dur": 2.8224583333333335,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.25
+    ],
+    [
+     "is",
+     0.25,
+     0.44
+    ],
+    [
+     "the",
+     0.44,
+     0.52
+    ],
+    [
+     "polar",
+     0.52,
+     0.97
+    ],
+    [
+     "bear!",
+     0.97,
+     1.39
+    ],
+    [
+     "Hello,",
+     1.69,
+     2.08
+    ],
+    [
+     "Poppy!",
+     2.08,
+     2.82
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "it is Poppy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Here is the fun fact. A polar bear has a black nose, and a very strong sense of smell!",
+   "t0": 22.8125,
+   "t1": 30.0,
+   "v0": 23.095875000000003,
+   "dur": 6.479625,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.34
+    ],
+    [
+     "is",
+     0.34,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.98
+    ],
+    [
+     "fact.",
+     0.98,
+     1.59
+    ],
+    [
+     "A",
+     2.12,
+     2.19
+    ],
+    [
+     "polar",
+     2.19,
+     2.68
+    ],
+    [
+     "bear",
+     2.68,
+     3.02
+    ],
+    [
+     "has",
+     3.02,
+     3.22
+    ],
+    [
+     "a",
+     3.22,
+     3.26
+    ],
+    [
+     "black",
+     3.26,
+     3.67
+    ],
+    [
+     "nose,",
+     3.67,
+     4.28
+    ],
+    [
+     "and",
+     4.42,
+     4.59
+    ],
+    [
+     "a",
+     4.59,
+     4.63
+    ],
+    [
+     "very",
+     4.63,
+     5.0
+    ],
+    [
+     "strong",
+     5.0,
+     5.5
+    ],
+    [
+     "sense",
+     5.5,
+     5.85
+    ],
+    [
+     "of",
+     5.85,
+     5.93
+    ],
+    [
+     "smell!",
+     5.93,
+     6.48
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a super nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Look at her nose. It is black, like a shiny button. Boop!",
+   "t0": 30.0,
+   "t1": 34.375,
+   "v0": 30.115500000000008,
+   "dur": 3.935625,
+   "words": [
+    [
+     "Look",
+     0.02,
+     0.25
+    ],
+    [
+     "at",
+     0.25,
+     0.31
+    ],
+    [
+     "her",
+     0.31,
+     0.41
+    ],
+    [
+     "nose.",
+     0.41,
+     1.04
+    ],
+    [
+     "It",
+     1.2,
+     1.34
+    ],
+    [
+     "is",
+     1.34,
+     1.51
+    ],
+    [
+     "black,",
+     1.51,
+     1.94
+    ],
+    [
+     "like",
+     1.94,
+     2.09
+    ],
+    [
+     "a",
+     2.09,
+     2.12
+    ],
+    [
+     "shiny",
+     2.12,
+     2.62
+    ],
+    [
+     "button.",
+     2.62,
+     3.09
+    ],
+    [
+     "Boop!",
+     3.45,
+     3.936
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a black nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Sniff, sniff! Poppy sniffs the wind, and follows her nose.",
+   "t0": 34.375,
+   "t1": 39.0625,
+   "v0": 34.591125000000005,
+   "dur": 4.18725,
+   "words": [
+    [
+     "Sniff,",
+     0.01,
+     0.45
+    ],
+    [
+     "sniff!",
+     0.45,
+     1.02
+    ],
+    [
+     "Poppy",
+     1.34,
+     1.78
+    ],
+    [
+     "sniffs",
+     1.78,
+     2.22
+    ],
+    [
+     "the",
+     2.22,
+     2.32
+    ],
+    [
+     "wind,",
+     2.32,
+     2.8
+    ],
+    [
+     "and",
+     2.8,
+     3.0
+    ],
+    [
+     "follows",
+     3.0,
+     3.49
+    ],
+    [
+     "her",
+     3.49,
+     3.59
+    ],
+    [
+     "nose.",
+     3.59,
+     4.187
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sniffs the wind",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Hmm. Can Poppy smell food far, far away? Yes, or no?",
+   "t0": 39.0625,
+   "t1": 47.1875,
+   "v0": 39.318375,
+   "dur": 4.291083333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.36
+    ],
+    [
+     "Can",
+     0.36,
+     0.59
+    ],
+    [
+     "Poppy",
+     0.59,
+     1.0
+    ],
+    [
+     "smell",
+     1.0,
+     1.35
+    ],
+    [
+     "food",
+     1.35,
+     1.64
+    ],
+    [
+     "far,",
+     1.64,
+     2.05
+    ],
+    [
+     "far",
+     2.05,
+     2.39
+    ],
+    [
+     "away?",
+     2.39,
+     2.84
+    ],
+    [
+     "Yes,",
+     3.28,
+     3.72
+    ],
+    [
+     "or",
+     3.72,
+     3.89
+    ],
+    [
+     "no?",
+     3.89,
+     4.29
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Yes! Far, far away, across the snow. Poppy can smell it!",
+   "t0": 47.1875,
+   "t1": 52.1875,
+   "v0": 47.34945833333334,
+   "dur": 4.399541666666667,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.51
+    ],
+    [
+     "Far,",
+     0.51,
+     0.93
+    ],
+    [
+     "far",
+     0.93,
+     1.29
+    ],
+    [
+     "away,",
+     1.29,
+     1.67
+    ],
+    [
+     "across",
+     1.67,
+     2.1
+    ],
+    [
+     "the",
+     2.1,
+     2.18
+    ],
+    [
+     "snow.",
+     2.18,
+     2.72
+    ],
+    [
+     "Poppy",
+     3.14,
+     3.55
+    ],
+    [
+     "can",
+     3.55,
+     3.73
+    ],
+    [
+     "smell",
+     3.73,
+     4.12
+    ],
+    [
+     "it!",
+     4.12,
+     4.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "far far away",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Sniff the air, like Poppy. Sniff, sniff!",
+   "t0": 52.1875,
+   "t1": 58.4375,
+   "v0": 52.289,
+   "dur": 2.940625,
+   "words": [
+    [
+     "Sniff",
+     0.02,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.57
+    ],
+    [
+     "air,",
+     0.57,
+     0.85
+    ],
+    [
+     "like",
+     0.85,
+     1.06
+    ],
+    [
+     "Poppy.",
+     1.06,
+     1.67
+    ],
+    [
+     "Sniff,",
+     1.96,
+     2.35
+    ],
+    [
+     "sniff!",
+     2.35,
+     2.94
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "sniff like Poppy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Hmm. Can she smell food under the snow? Yes, or no?",
+   "t0": 58.4375,
+   "t1": 65.9375,
+   "v0": 58.569624999999995,
+   "dur": 3.74225,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Can",
+     0.42,
+     0.65
+    ],
+    [
+     "she",
+     0.65,
+     0.81
+    ],
+    [
+     "smell",
+     0.81,
+     1.14
+    ],
+    [
+     "food",
+     1.14,
+     1.49
+    ],
+    [
+     "under",
+     1.49,
+     1.63
+    ],
+    [
+     "the",
+     1.63,
+     1.72
+    ],
+    [
+     "snow?",
+     1.72,
+     2.3
+    ],
+    [
+     "Yes,",
+     2.71,
+     3.16
+    ],
+    [
+     "or",
+     3.16,
+     3.34
+    ],
+    [
+     "no?",
+     3.34,
+     3.74
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Yes! Even under the snow. Sniff, sniff! Here it is!",
+   "t0": 65.9375,
+   "t1": 70.0,
+   "v0": 66.051875,
+   "dur": 3.675708333333333,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.45
+    ],
+    [
+     "Even",
+     0.45,
+     0.78
+    ],
+    [
+     "under",
+     0.78,
+     0.97
+    ],
+    [
+     "the",
+     0.97,
+     1.06
+    ],
+    [
+     "snow.",
+     1.06,
+     1.65
+    ],
+    [
+     "Sniff,",
+     2.03,
+     2.41
+    ],
+    [
+     "sniff!",
+     2.41,
+     2.94
+    ],
+    [
+     "Here",
+     2.94,
+     3.19
+    ],
+    [
+     "it",
+     3.19,
+     3.25
+    ],
+    [
+     "is!",
+     3.25,
+     3.65
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "under the snow",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Let's count Poppy's sniffs. One, two, three!",
+   "t0": 70.0,
+   "t1": 73.75,
+   "v0": 70.26758333333333,
+   "dur": 3.075,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.35
+    ],
+    [
+     "count",
+     0.35,
+     0.66
+    ],
+    [
+     "Poppy's",
+     0.66,
+     1.09
+    ],
+    [
+     "sniffs.",
+     1.09,
+     1.69
+    ],
+    [
+     "One,",
+     1.99,
+     2.31
+    ],
+    [
+     "two,",
+     2.31,
+     2.54
+    ],
+    [
+     "three!",
+     2.54,
+     3.07
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the sniffs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Say it with me. A polar bear has a super nose!",
+   "t0": 73.75,
+   "t1": 77.8125,
+   "v0": 73.88258333333334,
+   "dur": 3.4350416666666668,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.91
+    ],
+    [
+     "A",
+     1.31,
+     1.34
+    ],
+    [
+     "polar",
+     1.34,
+     1.82
+    ],
+    [
+     "bear",
+     1.82,
+     2.12
+    ],
+    [
+     "has",
+     2.12,
+     2.34
+    ],
+    [
+     "a",
+     2.34,
+     2.37
+    ],
+    [
+     "super",
+     2.37,
+     2.82
+    ],
+    [
+     "nose!",
+     2.82,
+     3.43
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: a super nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Quick check! What color is a polar bear's nose? Black, or pink?",
+   "t0": 77.8125,
+   "t1": 85.625,
+   "v0": 77.85762500000001,
+   "dur": 4.195541666666666,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.62
+    ],
+    [
+     "What",
+     0.62,
+     0.91
+    ],
+    [
+     "color",
+     0.91,
+     1.23
+    ],
+    [
+     "is",
+     1.23,
+     1.36
+    ],
+    [
+     "a",
+     1.36,
+     1.39
+    ],
+    [
+     "polar",
+     1.39,
+     1.84
+    ],
+    [
+     "bear's",
+     1.84,
+     2.21
+    ],
+    [
+     "nose?",
+     2.21,
+     2.73
+    ],
+    [
+     "Black,",
+     3.06,
+     3.55
+    ],
+    [
+     "or",
+     3.55,
+     3.68
+    ],
+    [
+     "pink?",
+     3.68,
+     4.19
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Black! A big black nose. You remembered! Hooray!",
+   "t0": 85.625,
+   "t1": 89.55820833333335,
+   "v0": 85.79316666666669,
+   "dur": 3.3450416666666665,
+   "words": [
+    [
+     "Black!",
+     0.0,
+     0.5
+    ],
+    [
+     "A",
+     0.5,
+     0.56
+    ],
+    [
+     "big",
+     0.56,
+     0.83
+    ],
+    [
+     "black",
+     0.83,
+     1.21
+    ],
+    [
+     "nose.",
+     1.21,
+     1.69
+    ],
+    [
+     "You",
+     1.69,
+     1.8
+    ],
+    [
+     "remembered!",
+     1.8,
+     2.45
+    ],
+    [
+     "Hooray!",
+     2.71,
+     3.34
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

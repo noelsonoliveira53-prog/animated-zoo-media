@@ -1,0 +1,1859 @@
+{
+ "id": "zc_ep32_short1",
+ "total": 88.63408333333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.6,
+  "shots": 17,
+  "visual_changes": 106,
+  "mean_gap": 0.84,
+  "longest_gap": 3.56,
+  "longest_gap_at": 76.8,
+  "over_6s": [],
+  "places": [
+   "darkwood",
+   "dusk_wood",
+   "leafwood",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 10,
+  "longest_without_question": 20.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.21,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "173/173",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 34.4,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "under the tall trees hook: how does it find food?"
+  ],
+  [
+   0.1,
+   "action",
+   "smell lines rise"
+  ],
+  [
+   0.1,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   1.89,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new place",
+   "the edge of the wood at dusk secret 1"
+  ],
+  [
+   3.35,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   4.72,
+   "word",
+   "1"
+  ],
+  [
+   7.38,
+   "action",
+   "she lifts her nose and sniffs the air"
+  ],
+  [
+   7.93,
+   "word",
+   "?"
+  ],
+  [
+   8.12,
+   "new place",
+   "the picture board (blue) question 1a"
+  ],
+  [
+   9.28,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   9.28,
+   "sign",
+   "DAY"
+  ],
+  [
+   9.63,
+   "sign",
+   "NIGHT"
+  ],
+  [
+   9.81,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   10.33,
+   "action",
+   "the day card slides aside"
+  ],
+  [
+   10.33,
+   "action",
+   "the night card slides aside"
+  ],
+  [
+   10.81,
+   "thinking dot",
+   "1"
+  ],
+  [
+   11.49,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.16,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.65,
+   "answer",
+   "NIGHT"
+  ],
+  [
+   13.75,
+   "new place",
+   "the edge of the wood at dusk night"
+  ],
+  [
+   14.26,
+   "word",
+   "NIGHT!"
+  ],
+  [
+   16.9,
+   "action",
+   "hazel walks"
+  ],
+  [
+   17.46,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the edge of the wood at dusk sleeps by day"
+  ],
+  [
+   18.54,
+   "action",
+   "she breathes, asleep"
+  ],
+  [
+   21.72,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   21.72,
+   "action",
+   "her eyes open"
+  ],
+  [
+   21.72,
+   "action",
+   "no more z"
+  ],
+  [
+   22.74,
+   "action",
+   "hazel trots along"
+  ],
+  [
+   22.74,
+   "word",
+   "AWAKE!"
+  ],
+  [
+   23.75,
+   "new place",
+   "under the tall trees question 1b"
+  ],
+  [
+   24.64,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   27.3,
+   "sign",
+   "EYES"
+  ],
+  [
+   27.65,
+   "sign",
+   "NOSE"
+  ],
+  [
+   29.26,
+   "thinking dot",
+   "1"
+  ],
+  [
+   29.93,
+   "thinking dot",
+   "2"
+  ],
+  [
+   30.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   31.09,
+   "answer",
+   "NOSE"
+  ],
+  [
+   32.19,
+   "new place",
+   "the picture board (blue) board: eyes and nose"
+  ],
+  [
+   32.65,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   33.66,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   34.12,
+   "action",
+   "the eye card fades a little"
+  ],
+  [
+   36.04,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   36.04,
+   "word",
+   "SUPER!"
+  ],
+  [
+   36.88,
+   "new place",
+   "under the tall trees sniffs the air"
+  ],
+  [
+   38.06,
+   "action",
+   "she lifts her nose and sniffs the air"
+  ],
+  [
+   38.66,
+   "action",
+   "smell lines rise"
+  ],
+  [
+   39.39,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   39.39,
+   "word",
+   "SNIFF!"
+  ],
+  [
+   40.94,
+   "new place",
+   "the leafy path nose in the leaves"
+  ],
+  [
+   41.22,
+   "action",
+   "hazel trots along"
+  ],
+  [
+   41.73,
+   "action",
+   "she pushes her nose down"
+  ],
+  [
+   42.4,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   43.4,
+   "action",
+   "a beetle peeks out"
+  ],
+  [
+   43.4,
+   "action",
+   "the snack crawls along"
+  ],
+  [
+   43.84,
+   "word",
+   "BUGS!"
+  ],
+  [
+   44.69,
+   "new place",
+   "the zoo gate wiggle your nose"
+  ],
+  [
+   44.91,
+   "action",
+   "milo hops"
+  ],
+  [
+   46.98,
+   "word",
+   "SNIFF!"
+  ],
+  [
+   47.46,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.96,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.56,
+   "new place",
+   "the leafy path count the sniffs"
+  ],
+  [
+   53.79,
+   "action",
+   "smell lines"
+  ],
+  [
+   53.79,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   53.79,
+   "word",
+   "1"
+  ],
+  [
+   54.09,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   54.09,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   54.09,
+   "word",
+   "2"
+  ],
+  [
+   54.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   54.33,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   54.33,
+   "word",
+   "3"
+  ],
+  [
+   55.31,
+   "new place",
+   "under the tall trees question 1c"
+  ],
+  [
+   56.43,
+   "action",
+   "her ear perks up"
+  ],
+  [
+   58.02,
+   "sign",
+   "YES"
+  ],
+  [
+   58.37,
+   "sign",
+   "NO"
+  ],
+  [
+   59.5,
+   "thinking dot",
+   "1"
+  ],
+  [
+   60.17,
+   "thinking dot",
+   "2"
+  ],
+  [
+   60.85,
+   "thinking dot",
+   "3"
+  ],
+  [
+   61.33,
+   "answer",
+   "YES"
+  ],
+  [
+   62.5,
+   "new place",
+   "the picture board (blue) board: ears"
+  ],
+  [
+   63.88,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   63.88,
+   "word",
+   "EARS!"
+  ],
+  [
+   64.57,
+   "action",
+   "a beetle in the leaves"
+  ],
+  [
+   65.13,
+   "action",
+   "the beetle moves"
+  ],
+  [
+   65.66,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   66.56,
+   "new place",
+   "the zoo at sunset cup your ear"
+  ],
+  [
+   66.87,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.73,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.73,
+   "word",
+   "LISTEN!"
+  ],
+  [
+   71.26,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.81,
+   "new place",
+   "the leafy path say it: super nose"
+  ],
+  [
+   73.09,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   73.09,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.65,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   76.56,
+   "new place",
+   "under the tall trees question 1d"
+  ],
+  [
+   76.77,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   80.33,
+   "sign",
+   "NOSE"
+  ],
+  [
+   80.68,
+   "sign",
+   "TAIL"
+  ],
+  [
+   82.41,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.09,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.76,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.25,
+   "answer",
+   "NOSE"
+  ],
+  [
+   85.62,
+   "new place",
+   "the picture board (blue) great job 1"
+  ],
+  [
+   85.82,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   86.56,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "darkwood",
+   "say": "How does a hedgehog find food at night?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.3793333333333333,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.23
+    ],
+    [
+     "does",
+     0.23,
+     0.37
+    ],
+    [
+     "a",
+     0.37,
+     0.4
+    ],
+    [
+     "hedgehog",
+     0.4,
+     1.08
+    ],
+    [
+     "find",
+     1.08,
+     1.47
+    ],
+    [
+     "food",
+     1.47,
+     1.83
+    ],
+    [
+     "at",
+     1.83,
+     1.91
+    ],
+    [
+     "night?",
+     1.91,
+     2.379
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: how does it find food?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "Snack secret number one! When does Hazel go out to find her food?",
+   "t0": 3.125,
+   "t1": 8.125,
+   "v0": 3.3393333333333333,
+   "dur": 4.5945833333333335,
+   "words": [
+    [
+     "Snack",
+     0.01,
+     0.51
+    ],
+    [
+     "secret",
+     0.51,
+     1.07
+    ],
+    [
+     "number",
+     1.07,
+     1.38
+    ],
+    [
+     "one!",
+     1.38,
+     1.87
+    ],
+    [
+     "When",
+     2.34,
+     2.52
+    ],
+    [
+     "does",
+     2.52,
+     2.74
+    ],
+    [
+     "Hazel",
+     2.74,
+     3.16
+    ],
+    [
+     "go",
+     3.16,
+     3.37
+    ],
+    [
+     "out",
+     3.37,
+     3.55
+    ],
+    [
+     "to",
+     3.55,
+     3.64
+    ],
+    [
+     "find",
+     3.64,
+     3.96
+    ],
+    [
+     "her",
+     3.96,
+     4.04
+    ],
+    [
+     "food?",
+     4.04,
+     4.59
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. In the day, or at night?",
+   "t0": 8.125,
+   "t1": 13.75,
+   "v0": 8.473916666666666,
+   "dur": 1.8526666666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.44
+    ],
+    [
+     "In",
+     0.62,
+     0.74
+    ],
+    [
+     "the",
+     0.74,
+     0.81
+    ],
+    [
+     "day,",
+     0.81,
+     1.15
+    ],
+    [
+     "or",
+     1.15,
+     1.27
+    ],
+    [
+     "at",
+     1.27,
+     1.34
+    ],
+    [
+     "night?",
+     1.34,
+     1.85
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "At night! Hedgehogs sleep in the day, and come out to eat at night.",
+   "t0": 13.75,
+   "t1": 18.4375,
+   "v0": 14.066583333333332,
+   "dur": 4.120291666666667,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.19
+    ],
+    [
+     "night!",
+     0.19,
+     0.73
+    ],
+    [
+     "Hedgehogs",
+     0.92,
+     1.53
+    ],
+    [
+     "sleep",
+     1.53,
+     1.89
+    ],
+    [
+     "in",
+     1.89,
+     1.98
+    ],
+    [
+     "the",
+     1.98,
+     2.06
+    ],
+    [
+     "day,",
+     2.06,
+     2.47
+    ],
+    [
+     "and",
+     2.66,
+     2.83
+    ],
+    [
+     "come",
+     2.83,
+     3.07
+    ],
+    [
+     "out",
+     3.07,
+     3.24
+    ],
+    [
+     "to",
+     3.24,
+     3.39
+    ],
+    [
+     "eat",
+     3.39,
+     3.56
+    ],
+    [
+     "at",
+     3.56,
+     3.63
+    ],
+    [
+     "night.",
+     3.63,
+     4.12
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk_wood",
+   "say": "In the day, Hazel sleeps under the bush. Now she is wide awake!",
+   "t0": 18.4375,
+   "t1": 23.75,
+   "v0": 18.726875000000003,
+   "dur": 4.546541666666666,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.26
+    ],
+    [
+     "day,",
+     0.26,
+     0.77
+    ],
+    [
+     "Hazel",
+     0.77,
+     1.28
+    ],
+    [
+     "sleeps",
+     1.28,
+     1.75
+    ],
+    [
+     "under",
+     1.75,
+     1.93
+    ],
+    [
+     "the",
+     1.93,
+     2.03
+    ],
+    [
+     "bush.",
+     2.03,
+     2.55
+    ],
+    [
+     "Now",
+     2.99,
+     3.3
+    ],
+    [
+     "she",
+     3.3,
+     3.51
+    ],
+    [
+     "is",
+     3.51,
+     3.64
+    ],
+    [
+     "wide",
+     3.64,
+     4.01
+    ],
+    [
+     "awake!",
+     4.01,
+     4.547
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "sleeps by day",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Hmm. It is dark! Does Hazel find snacks with her eyes, or her nose?",
+   "t0": 23.75,
+   "t1": 32.1875,
+   "v0": 23.813416666666672,
+   "dur": 4.958333333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.53
+    ],
+    [
+     "It",
+     0.53,
+     0.65
+    ],
+    [
+     "is",
+     0.65,
+     0.83
+    ],
+    [
+     "dark!",
+     0.83,
+     1.39
+    ],
+    [
+     "Does",
+     1.73,
+     1.91
+    ],
+    [
+     "Hazel",
+     1.91,
+     2.27
+    ],
+    [
+     "find",
+     2.27,
+     2.62
+    ],
+    [
+     "snacks",
+     2.62,
+     3.2
+    ],
+    [
+     "with",
+     3.2,
+     3.32
+    ],
+    [
+     "her",
+     3.32,
+     3.49
+    ],
+    [
+     "eyes,",
+     3.49,
+     4.02
+    ],
+    [
+     "or",
+     4.02,
+     4.16
+    ],
+    [
+     "her",
+     4.16,
+     4.3
+    ],
+    [
+     "nose?",
+     4.3,
+     4.958
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Her nose! Her eyes are not very good, but her nose is super!",
+   "t0": 32.1875,
+   "t1": 36.875,
+   "v0": 32.511750000000006,
+   "dur": 4.105666666666667,
+   "words": [
+    [
+     "Her",
+     0.01,
+     0.14
+    ],
+    [
+     "nose!",
+     0.14,
+     0.78
+    ],
+    [
+     "Her",
+     0.95,
+     1.15
+    ],
+    [
+     "eyes",
+     1.15,
+     1.56
+    ],
+    [
+     "are",
+     1.56,
+     1.61
+    ],
+    [
+     "not",
+     1.61,
+     1.83
+    ],
+    [
+     "very",
+     1.83,
+     2.12
+    ],
+    [
+     "good,",
+     2.12,
+     2.54
+    ],
+    [
+     "but",
+     2.78,
+     2.9
+    ],
+    [
+     "her",
+     2.9,
+     2.99
+    ],
+    [
+     "nose",
+     2.99,
+     3.44
+    ],
+    [
+     "is",
+     3.44,
+     3.53
+    ],
+    [
+     "super!",
+     3.53,
+     4.106
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: eyes and nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "She stops, and sniffs the air. Sniff, sniff!",
+   "t0": 36.875,
+   "t1": 40.9375,
+   "v0": 37.15741666666667,
+   "dur": 3.3297083333333335,
+   "words": [
+    [
+     "She",
+     0.05,
+     0.23
+    ],
+    [
+     "stops,",
+     0.23,
+     0.75
+    ],
+    [
+     "and",
+     0.75,
+     0.9
+    ],
+    [
+     "sniffs",
+     0.9,
+     1.33
+    ],
+    [
+     "the",
+     1.33,
+     1.5
+    ],
+    [
+     "air.",
+     1.5,
+     1.87
+    ],
+    [
+     "Sniff,",
+     2.23,
+     2.71
+    ],
+    [
+     "sniff!",
+     2.71,
+     3.33
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "sniffs the air",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "She pushes her nose into the leaves, to find bugs.",
+   "t0": 40.9375,
+   "t1": 44.6875,
+   "v0": 41.027125000000005,
+   "dur": 3.347541666666667,
+   "words": [
+    [
+     "She",
+     0.03,
+     0.19
+    ],
+    [
+     "pushes",
+     0.19,
+     0.6
+    ],
+    [
+     "her",
+     0.6,
+     0.7
+    ],
+    [
+     "nose",
+     0.7,
+     1.13
+    ],
+    [
+     "into",
+     1.13,
+     1.28
+    ],
+    [
+     "the",
+     1.28,
+     1.37
+    ],
+    [
+     "leaves,",
+     1.37,
+     2.02
+    ],
+    [
+     "to",
+     2.26,
+     2.37
+    ],
+    [
+     "find",
+     2.37,
+     2.81
+    ],
+    [
+     "bugs.",
+     2.81,
+     3.348
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "nose in the leaves",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Wiggle your nose, like Hazel. Sniff, sniff, sniff!",
+   "t0": 44.6875,
+   "t1": 51.5625,
+   "v0": 44.91466666666667,
+   "dur": 3.5244166666666668,
+   "words": [
+    [
+     "Wiggle",
+     0.0,
+     0.37
+    ],
+    [
+     "your",
+     0.37,
+     0.52
+    ],
+    [
+     "nose,",
+     0.52,
+     0.96
+    ],
+    [
+     "like",
+     0.96,
+     1.14
+    ],
+    [
+     "Hazel.",
+     1.14,
+     1.68
+    ],
+    [
+     "Sniff,",
+     2.07,
+     2.55
+    ],
+    [
+     "sniff,",
+     2.55,
+     2.92
+    ],
+    [
+     "sniff!",
+     2.92,
+     3.52
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "wiggle your nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Let's count Hazel's sniffs! One, two, three!",
+   "t0": 51.5625,
+   "t1": 55.3125,
+   "v0": 51.77908333333333,
+   "dur": 3.058291666666667,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.35
+    ],
+    [
+     "count",
+     0.35,
+     0.64
+    ],
+    [
+     "Hazel's",
+     0.64,
+     1.17
+    ],
+    [
+     "sniffs!",
+     1.17,
+     1.71
+    ],
+    [
+     "One,",
+     2.01,
+     2.31
+    ],
+    [
+     "two,",
+     2.31,
+     2.55
+    ],
+    [
+     "three!",
+     2.55,
+     3.058
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the sniffs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Hmm. Can Hazel hear little bugs, too? Yes, or no?",
+   "t0": 55.3125,
+   "t1": 62.5,
+   "v0": 55.377375,
+   "dur": 3.6361666666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Can",
+     0.43,
+     0.65
+    ],
+    [
+     "Hazel",
+     0.65,
+     1.05
+    ],
+    [
+     "hear",
+     1.05,
+     1.28
+    ],
+    [
+     "little",
+     1.28,
+     1.5
+    ],
+    [
+     "bugs,",
+     1.5,
+     1.88
+    ],
+    [
+     "too?",
+     1.88,
+     2.24
+    ],
+    [
+     "Yes,",
+     2.64,
+     3.1
+    ],
+    [
+     "or",
+     3.1,
+     3.23
+    ],
+    [
+     "no?",
+     3.23,
+     3.636
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Yes! Her good ears hear the bugs moving in the leaves.",
+   "t0": 62.5,
+   "t1": 66.5625,
+   "v0": 62.75354166666667,
+   "dur": 3.574375,
+   "words": [
+    [
+     "Yes!",
+     0.02,
+     0.54
+    ],
+    [
+     "Her",
+     0.68,
+     0.8
+    ],
+    [
+     "good",
+     0.8,
+     1.13
+    ],
+    [
+     "ears",
+     1.13,
+     1.51
+    ],
+    [
+     "hear",
+     1.51,
+     1.7
+    ],
+    [
+     "the",
+     1.7,
+     1.82
+    ],
+    [
+     "bugs",
+     1.82,
+     2.38
+    ],
+    [
+     "moving",
+     2.38,
+     2.75
+    ],
+    [
+     "in",
+     2.75,
+     2.83
+    ],
+    [
+     "the",
+     2.83,
+     2.91
+    ],
+    [
+     "leaves.",
+     2.91,
+     3.57
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: ears",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Cup your hand by your ear, and listen, listen!",
+   "t0": 66.5625,
+   "t1": 72.8125,
+   "v0": 66.86791666666667,
+   "dur": 2.8670833333333334,
+   "words": [
+    [
+     "Cup",
+     0.0,
+     0.23
+    ],
+    [
+     "your",
+     0.23,
+     0.33
+    ],
+    [
+     "hand",
+     0.33,
+     0.66
+    ],
+    [
+     "by",
+     0.66,
+     0.82
+    ],
+    [
+     "your",
+     0.82,
+     0.98
+    ],
+    [
+     "ear,",
+     0.98,
+     1.42
+    ],
+    [
+     "and",
+     1.7,
+     1.86
+    ],
+    [
+     "listen,",
+     1.86,
+     2.3
+    ],
+    [
+     "listen!",
+     2.3,
+     2.867
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "cup your ear",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Say it with me. Hedgehogs have a super nose!",
+   "t0": 72.8125,
+   "t1": 76.5625,
+   "v0": 73.07500000000002,
+   "dur": 3.1594583333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.9
+    ],
+    [
+     "Hedgehogs",
+     1.2,
+     1.91
+    ],
+    [
+     "have",
+     1.91,
+     2.08
+    ],
+    [
+     "a",
+     2.08,
+     2.12
+    ],
+    [
+     "super",
+     2.12,
+     2.57
+    ],
+    [
+     "nose!",
+     2.57,
+     3.159
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: super nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "darkwood",
+   "say": "Quick check! What does Hazel use to find snacks? Her nose, or her tail?",
+   "t0": 76.5625,
+   "t1": 85.625,
+   "v0": 76.77445833333336,
+   "dur": 5.153625,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.25
+    ],
+    [
+     "check!",
+     0.25,
+     0.68
+    ],
+    [
+     "What",
+     0.68,
+     0.9
+    ],
+    [
+     "does",
+     0.9,
+     1.06
+    ],
+    [
+     "Hazel",
+     1.06,
+     1.53
+    ],
+    [
+     "use",
+     1.53,
+     1.79
+    ],
+    [
+     "to",
+     1.79,
+     1.88
+    ],
+    [
+     "find",
+     1.88,
+     2.26
+    ],
+    [
+     "snacks?",
+     2.26,
+     2.96
+    ],
+    [
+     "Her",
+     3.42,
+     3.56
+    ],
+    [
+     "nose,",
+     3.56,
+     4.25
+    ],
+    [
+     "or",
+     4.25,
+     4.43
+    ],
+    [
+     "her",
+     4.43,
+     4.58
+    ],
+    [
+     "tail?",
+     4.58,
+     5.15
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Her nose! Great job, friends!",
+   "t0": 85.625,
+   "t1": 88.23408333333337,
+   "v0": 85.66808333333337,
+   "dur": 2.146,
+   "words": [
+    [
+     "Her",
+     0.0,
+     0.15
+    ],
+    [
+     "nose!",
+     0.15,
+     0.77
+    ],
+    [
+     "Great",
+     0.89,
+     1.14
+    ],
+    [
+     "job,",
+     1.14,
+     1.5
+    ],
+    [
+     "friends!",
+     1.5,
+     2.146
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

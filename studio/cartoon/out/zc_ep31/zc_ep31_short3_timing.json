@@ -1,0 +1,1892 @@
+{
+ "id": "zc_ep31_short3",
+ "total": 93.39637500000006,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.4,
+  "shots": 17,
+  "visual_changes": 109,
+  "mean_gap": 0.86,
+  "longest_gap": 3.25,
+  "longest_gap_at": 45.9,
+  "over_6s": [],
+  "places": [
+   "denhill",
+   "zoo_eve",
+   "denroom",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 11,
+  "longest_without_question": 16.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.49,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "175/175",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 27.5,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the snowdrift with the den's round door hook: when do they come out?"
+  ],
+  [
+   0.3,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   2.36,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the snowdrift with the den's round door secret 3"
+  ],
+  [
+   3.54,
+   "action",
+   "snow falls"
+  ],
+  [
+   4.92,
+   "word",
+   "3"
+  ],
+  [
+   6.16,
+   "word",
+   "?"
+  ],
+  [
+   6.83,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   8.12,
+   "new shot",
+   "the snowdrift with the den's round door question 3a"
+  ],
+  [
+   8.22,
+   "action",
+   "snow falls"
+  ],
+  [
+   9.27,
+   "action",
+   "bear looks"
+  ],
+  [
+   9.62,
+   "sign",
+   "WARM"
+  ],
+  [
+   9.97,
+   "sign",
+   "COLD"
+  ],
+  [
+   13.07,
+   "thinking dot",
+   "1"
+  ],
+  [
+   13.74,
+   "thinking dot",
+   "2"
+  ],
+  [
+   14.42,
+   "thinking dot",
+   "3"
+  ],
+  [
+   14.9,
+   "answer",
+   "WARM"
+  ],
+  [
+   16.25,
+   "new place",
+   "the picture board board: warmer inside"
+  ],
+  [
+   16.32,
+   "action",
+   "a thermometer moves"
+  ],
+  [
+   16.32,
+   "word",
+   "INSIDE!"
+  ],
+  [
+   16.35,
+   "action",
+   "a thermometer moves"
+  ],
+  [
+   18.77,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.55,
+   "word",
+   "OUTSIDE"
+  ],
+  [
+   20.98,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   20.98,
+   "word",
+   "COZY!"
+  ],
+  [
+   21.88,
+   "new place",
+   "the zoo at sunset rub your hands"
+  ],
+  [
+   22.28,
+   "action",
+   "milo hops"
+  ],
+  [
+   25.13,
+   "action",
+   "milo hops"
+  ],
+  [
+   25.13,
+   "word",
+   "RUB!"
+  ],
+  [
+   27.6,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.38,
+   "new place",
+   "inside the snow den question 3b"
+  ],
+  [
+   29.96,
+   "action",
+   "cub1 bounces"
+  ],
+  [
+   31.85,
+   "sign",
+   "ONE DAY"
+  ],
+  [
+   32.2,
+   "sign",
+   "MONTHS"
+  ],
+  [
+   33.64,
+   "thinking dot",
+   "1"
+  ],
+  [
+   34.27,
+   "action",
+   "cub2 bounces"
+  ],
+  [
+   34.31,
+   "thinking dot",
+   "2"
+  ],
+  [
+   34.98,
+   "thinking dot",
+   "3"
+  ],
+  [
+   35.47,
+   "answer",
+   "MONTHS"
+  ],
+  [
+   36.56,
+   "new place",
+   "the picture board (blue) board: months"
+  ],
+  [
+   39.63,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   39.63,
+   "word",
+   "1"
+  ],
+  [
+   39.91,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   39.91,
+   "word",
+   "2"
+  ],
+  [
+   40.18,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   40.18,
+   "word",
+   "3"
+  ],
+  [
+   41.25,
+   "new place",
+   "inside the snow den cubs walk"
+  ],
+  [
+   41.3,
+   "action",
+   "cub1 looks happy"
+  ],
+  [
+   43.69,
+   "action",
+   "cub1 walks"
+  ],
+  [
+   43.69,
+   "action",
+   "cub2 walks"
+  ],
+  [
+   43.69,
+   "word",
+   "WALK!"
+  ],
+  [
+   45.62,
+   "new place",
+   "the zoo gate walk in place"
+  ],
+  [
+   45.92,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.17,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.17,
+   "word",
+   "STEP!"
+  ],
+  [
+   51.23,
+   "action",
+   "milo hops"
+  ],
+  [
+   52.81,
+   "new place",
+   "the snowdrift with the den's round door spring: the door opens"
+  ],
+  [
+   52.91,
+   "action",
+   "spring sunshine"
+  ],
+  [
+   53.27,
+   "word",
+   "SPRING!"
+  ],
+  [
+   55.06,
+   "action",
+   "snow puffs fly"
+  ],
+  [
+   55.06,
+   "action",
+   "the snow in the door is dug away"
+  ],
+  [
+   55.63,
+   "action",
+   "snow puffs fly"
+  ],
+  [
+   56.56,
+   "new shot",
+   "the snowdrift with the den's round door question 3c"
+  ],
+  [
+   57.37,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   59.55,
+   "sign",
+   "SUN"
+  ],
+  [
+   59.9,
+   "sign",
+   "MOON"
+  ],
+  [
+   61.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.85,
+   "action",
+   "the sun rays turn"
+  ],
+  [
+   62.19,
+   "thinking dot",
+   "2"
+  ],
+  [
+   62.86,
+   "thinking dot",
+   "3"
+  ],
+  [
+   63.35,
+   "answer",
+   "SUN"
+  ],
+  [
+   64.69,
+   "new shot",
+   "the snowdrift with the den's round door out in the sun"
+  ],
+  [
+   64.74,
+   "action",
+   "cub1 looks wow"
+  ],
+  [
+   64.74,
+   "action",
+   "cub2 looks happy"
+  ],
+  [
+   64.87,
+   "word",
+   "SUNSHINE!"
+  ],
+  [
+   64.99,
+   "action",
+   "cub1 looks"
+  ],
+  [
+   65.19,
+   "action",
+   "cub2 looks"
+  ],
+  [
+   66.49,
+   "action",
+   "mama nods"
+  ],
+  [
+   67.21,
+   "action",
+   "cub2 hops"
+  ],
+  [
+   68.75,
+   "new shot",
+   "the snowdrift with the den's round door play and sleep inside"
+  ],
+  [
+   69.19,
+   "action",
+   "cub1 hops"
+  ],
+  [
+   69.19,
+   "word",
+   "PLAY!"
+  ],
+  [
+   69.48,
+   "action",
+   "cub2 hops"
+  ],
+  [
+   69.76,
+   "action",
+   "cub1 hops"
+  ],
+  [
+   71.94,
+   "action",
+   "cub2 hops"
+  ],
+  [
+   71.94,
+   "word",
+   "NIGHT!"
+  ],
+  [
+   72.81,
+   "new place",
+   "the zoo at sunset wave to the sun"
+  ],
+  [
+   72.95,
+   "action",
+   "milo hops"
+  ],
+  [
+   73.31,
+   "word",
+   "HELLO!"
+  ],
+  [
+   75.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   77.41,
+   "action",
+   "milo hops"
+  ],
+  [
+   79.06,
+   "new place",
+   "the snowdrift with the den's round door say it: cubs sleep"
+  ],
+  [
+   79.24,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   80.37,
+   "action",
+   "mama nods"
+  ],
+  [
+   80.68,
+   "action",
+   "cub1 hops"
+  ],
+  [
+   81.62,
+   "action",
+   "cub2 hops"
+  ],
+  [
+   82.5,
+   "new shot",
+   "the snowdrift with the den's round door question 3d"
+  ],
+  [
+   82.6,
+   "action",
+   "snow falls"
+  ],
+  [
+   84.05,
+   "action",
+   "bear looks"
+  ],
+  [
+   85.03,
+   "sign",
+   "SNOW DEN"
+  ],
+  [
+   85.38,
+   "sign",
+   "TREE"
+  ],
+  [
+   87.38,
+   "thinking dot",
+   "1"
+  ],
+  [
+   88.05,
+   "thinking dot",
+   "2"
+  ],
+  [
+   88.73,
+   "thinking dot",
+   "3"
+  ],
+  [
+   89.21,
+   "answer",
+   "SNOW DEN"
+  ],
+  [
+   90.31,
+   "new place",
+   "the picture board (blue) hooray 3"
+  ],
+  [
+   91.24,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   91.98,
+   "action",
+   "fresh air goes in and out"
+  ],
+  [
+   91.98,
+   "word",
+   "HOORAY!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "denhill",
+   "say": "When do polar bear cubs come out of the den?",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.67675,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.27
+    ],
+    [
+     "do",
+     0.27,
+     0.46
+    ],
+    [
+     "polar",
+     0.46,
+     1.01
+    ],
+    [
+     "bear",
+     1.01,
+     1.29
+    ],
+    [
+     "cubs",
+     1.29,
+     1.74
+    ],
+    [
+     "come",
+     1.74,
+     1.94
+    ],
+    [
+     "out",
+     1.94,
+     2.03
+    ],
+    [
+     "of",
+     2.03,
+     2.12
+    ],
+    [
+     "the",
+     2.12,
+     2.2
+    ],
+    [
+     "den?",
+     2.2,
+     2.677
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: when do they come out?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denhill",
+   "say": "Sleepy secret number three! Is it cold, inside the den?",
+   "t0": 3.4375,
+   "t1": 8.125,
+   "v0": 3.63675,
+   "dur": 4.290416666666666,
+   "words": [
+    [
+     "Sleepy",
+     0.01,
+     0.52
+    ],
+    [
+     "secret",
+     0.52,
+     1.0
+    ],
+    [
+     "number",
+     1.0,
+     1.28
+    ],
+    [
+     "three!",
+     1.28,
+     1.89
+    ],
+    [
+     "Is",
+     2.26,
+     2.4
+    ],
+    [
+     "it",
+     2.4,
+     2.52
+    ],
+    [
+     "cold,",
+     2.52,
+     3.19
+    ],
+    [
+     "inside",
+     3.19,
+     3.73
+    ],
+    [
+     "the",
+     3.73,
+     3.8
+    ],
+    [
+     "den?",
+     3.8,
+     4.29
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denhill",
+   "say": "Hmm. Is the den warm inside? Or cold, like outside?",
+   "t0": 8.125,
+   "t1": 16.25,
+   "v0": 8.467166666666666,
+   "dur": 4.11675,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.55
+    ],
+    [
+     "Is",
+     0.55,
+     0.71
+    ],
+    [
+     "the",
+     0.71,
+     0.8
+    ],
+    [
+     "den",
+     0.8,
+     1.15
+    ],
+    [
+     "warm",
+     1.15,
+     1.41
+    ],
+    [
+     "inside?",
+     1.41,
+     2.15
+    ],
+    [
+     "Or",
+     2.53,
+     2.67
+    ],
+    [
+     "cold,",
+     2.67,
+     3.24
+    ],
+    [
+     "like",
+     3.24,
+     3.42
+    ],
+    [
+     "outside?",
+     3.42,
+     4.117
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Warmer inside! Mama's warm body, and the snow, keep the den cozy.",
+   "t0": 16.25,
+   "t1": 21.875,
+   "v0": 16.323916666666666,
+   "dur": 5.35325,
+   "words": [
+    [
+     "Warmer",
+     0.0,
+     0.4
+    ],
+    [
+     "inside!",
+     0.4,
+     1.15
+    ],
+    [
+     "Mama's",
+     1.59,
+     2.13
+    ],
+    [
+     "warm",
+     2.13,
+     2.45
+    ],
+    [
+     "body,",
+     2.45,
+     3.04
+    ],
+    [
+     "and",
+     3.04,
+     3.17
+    ],
+    [
+     "the",
+     3.17,
+     3.23
+    ],
+    [
+     "snow,",
+     3.23,
+     3.88
+    ],
+    [
+     "keep",
+     4.01,
+     4.26
+    ],
+    [
+     "the",
+     4.26,
+     4.34
+    ],
+    [
+     "den",
+     4.34,
+     4.66
+    ],
+    [
+     "cozy.",
+     4.66,
+     5.35
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: warmer inside",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Rub your hands together, and make them warm. Rub, rub!",
+   "t0": 21.875,
+   "t1": 29.375,
+   "v0": 22.217166666666667,
+   "dur": 3.8604583333333333,
+   "words": [
+    [
+     "Rub",
+     0.06,
+     0.29
+    ],
+    [
+     "your",
+     0.29,
+     0.4
+    ],
+    [
+     "hands",
+     0.4,
+     0.77
+    ],
+    [
+     "together,",
+     0.77,
+     1.21
+    ],
+    [
+     "and",
+     1.21,
+     1.44
+    ],
+    [
+     "make",
+     1.44,
+     1.64
+    ],
+    [
+     "them",
+     1.64,
+     1.87
+    ],
+    [
+     "warm.",
+     1.87,
+     2.35
+    ],
+    [
+     "Rub,",
+     2.91,
+     3.37
+    ],
+    [
+     "rub!",
+     3.37,
+     3.86
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "rub your hands",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "Hmm. How long do they stay inside? One day, or months?",
+   "t0": 29.375,
+   "t1": 36.5625,
+   "v0": 29.417625000000005,
+   "dur": 3.7325833333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.34
+    ],
+    [
+     "How",
+     0.34,
+     0.54
+    ],
+    [
+     "long",
+     0.54,
+     0.85
+    ],
+    [
+     "do",
+     0.85,
+     0.95
+    ],
+    [
+     "they",
+     0.95,
+     1.07
+    ],
+    [
+     "stay",
+     1.07,
+     1.34
+    ],
+    [
+     "inside?",
+     1.34,
+     2.03
+    ],
+    [
+     "One",
+     2.43,
+     2.67
+    ],
+    [
+     "day,",
+     2.67,
+     2.94
+    ],
+    [
+     "or",
+     2.94,
+     3.09
+    ],
+    [
+     "months?",
+     3.09,
+     3.73
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Months! All winter long. Let's count. One, two, three months!",
+   "t0": 36.5625,
+   "t1": 41.25,
+   "v0": 36.89020833333334,
+   "dur": 4.019375,
+   "words": [
+    [
+     "Months!",
+     0.01,
+     0.5
+    ],
+    [
+     "All",
+     0.5,
+     0.73
+    ],
+    [
+     "winter",
+     0.73,
+     0.98
+    ],
+    [
+     "long.",
+     0.98,
+     1.39
+    ],
+    [
+     "Let's",
+     1.58,
+     1.85
+    ],
+    [
+     "count.",
+     1.85,
+     2.39
+    ],
+    [
+     "One,",
+     2.74,
+     3.02
+    ],
+    [
+     "two,",
+     3.02,
+     3.29
+    ],
+    [
+     "three",
+     3.29,
+     3.5
+    ],
+    [
+     "months!",
+     3.5,
+     4.019
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "board: months",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denroom",
+   "say": "At about two months, the cubs start to walk, inside the den.",
+   "t0": 41.25,
+   "t1": 45.625,
+   "v0": 41.449583333333344,
+   "dur": 3.9352916666666666,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.19
+    ],
+    [
+     "about",
+     0.19,
+     0.49
+    ],
+    [
+     "two",
+     0.49,
+     0.71
+    ],
+    [
+     "months,",
+     0.71,
+     1.2
+    ],
+    [
+     "the",
+     1.2,
+     1.47
+    ],
+    [
+     "cubs",
+     1.47,
+     1.83
+    ],
+    [
+     "start",
+     1.83,
+     2.14
+    ],
+    [
+     "to",
+     2.14,
+     2.24
+    ],
+    [
+     "walk,",
+     2.24,
+     2.86
+    ],
+    [
+     "inside",
+     2.86,
+     3.39
+    ],
+    [
+     "the",
+     3.39,
+     3.46
+    ],
+    [
+     "den.",
+     3.46,
+     3.93
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "cubs walk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Walk in place, with tiny cub steps. Step, step!",
+   "t0": 45.625,
+   "t1": 52.8125,
+   "v0": 45.92487500000001,
+   "dur": 3.787333333333333,
+   "words": [
+    [
+     "Walk",
+     0.0,
+     0.35
+    ],
+    [
+     "in",
+     0.35,
+     0.51
+    ],
+    [
+     "place,",
+     0.51,
+     1.01
+    ],
+    [
+     "with",
+     1.01,
+     1.18
+    ],
+    [
+     "tiny",
+     1.18,
+     1.66
+    ],
+    [
+     "cub",
+     1.66,
+     1.95
+    ],
+    [
+     "steps.",
+     1.95,
+     2.5
+    ],
+    [
+     "Step,",
+     2.88,
+     3.25
+    ],
+    [
+     "step!",
+     3.25,
+     3.787
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "walk in place",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denhill",
+   "say": "Then spring comes! Mama digs out the door.",
+   "t0": 52.8125,
+   "t1": 56.5625,
+   "v0": 53.05220833333334,
+   "dur": 3.101,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.22
+    ],
+    [
+     "spring",
+     0.22,
+     0.71
+    ],
+    [
+     "comes!",
+     0.71,
+     1.31
+    ],
+    [
+     "Mama",
+     1.62,
+     2.01
+    ],
+    [
+     "digs",
+     2.01,
+     2.36
+    ],
+    [
+     "out",
+     2.36,
+     2.5
+    ],
+    [
+     "the",
+     2.5,
+     2.58
+    ],
+    [
+     "door.",
+     2.58,
+     3.1
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "spring: the door opens",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denhill",
+   "say": "Hmm. What do the cubs see, for the first time? The sun, or the moon?",
+   "t0": 56.5625,
+   "t1": 64.6875,
+   "v0": 56.69320833333334,
+   "dur": 4.335541666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.32
+    ],
+    [
+     "What",
+     0.32,
+     0.49
+    ],
+    [
+     "do",
+     0.49,
+     0.59
+    ],
+    [
+     "the",
+     0.59,
+     0.68
+    ],
+    [
+     "cubs",
+     0.68,
+     1.01
+    ],
+    [
+     "see,",
+     1.01,
+     1.3
+    ],
+    [
+     "for",
+     1.3,
+     1.43
+    ],
+    [
+     "the",
+     1.43,
+     1.52
+    ],
+    [
+     "first",
+     1.52,
+     1.93
+    ],
+    [
+     "time?",
+     1.93,
+     2.34
+    ],
+    [
+     "The",
+     2.79,
+     2.86
+    ],
+    [
+     "sun,",
+     2.86,
+     3.43
+    ],
+    [
+     "or",
+     3.56,
+     3.7
+    ],
+    [
+     "the",
+     3.7,
+     3.79
+    ],
+    [
+     "moon?",
+     3.79,
+     4.33
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denhill",
+   "say": "The sunshine! They see the sun, for the very first time.",
+   "t0": 64.6875,
+   "t1": 68.75,
+   "v0": 64.76875000000001,
+   "dur": 3.683333333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "sunshine!",
+     0.1,
+     0.93
+    ],
+    [
+     "They",
+     1.25,
+     1.41
+    ],
+    [
+     "see",
+     1.41,
+     1.64
+    ],
+    [
+     "the",
+     1.64,
+     1.72
+    ],
+    [
+     "sun,",
+     1.72,
+     2.21
+    ],
+    [
+     "for",
+     2.21,
+     2.34
+    ],
+    [
+     "the",
+     2.34,
+     2.44
+    ],
+    [
+     "very",
+     2.44,
+     2.79
+    ],
+    [
+     "first",
+     2.79,
+     3.18
+    ],
+    [
+     "time.",
+     3.18,
+     3.68
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "out in the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denhill",
+   "say": "They play near the den, and still sleep inside at night.",
+   "t0": 68.75,
+   "t1": 72.8125,
+   "v0": 68.99208333333335,
+   "dur": 3.4225833333333333,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.2
+    ],
+    [
+     "play",
+     0.2,
+     0.49
+    ],
+    [
+     "near",
+     0.49,
+     0.66
+    ],
+    [
+     "the",
+     0.66,
+     0.77
+    ],
+    [
+     "den,",
+     0.77,
+     1.26
+    ],
+    [
+     "and",
+     1.53,
+     1.67
+    ],
+    [
+     "still",
+     1.67,
+     1.98
+    ],
+    [
+     "sleep",
+     1.98,
+     2.36
+    ],
+    [
+     "inside",
+     2.36,
+     2.87
+    ],
+    [
+     "at",
+     2.87,
+     2.95
+    ],
+    [
+     "night.",
+     2.95,
+     3.42
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "play and sleep inside",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Wave hello to the sunshine! Hello, sun!",
+   "t0": 72.8125,
+   "t1": 79.0625,
+   "v0": 72.9546666666667,
+   "dur": 2.94025,
+   "words": [
+    [
+     "Wave",
+     0.0,
+     0.36
+    ],
+    [
+     "hello",
+     0.36,
+     0.71
+    ],
+    [
+     "to",
+     0.71,
+     0.84
+    ],
+    [
+     "the",
+     0.84,
+     0.91
+    ],
+    [
+     "sunshine!",
+     0.91,
+     1.68
+    ],
+    [
+     "Hello,",
+     2.01,
+     2.43
+    ],
+    [
+     "sun!",
+     2.43,
+     2.94
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "wave to the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denhill",
+   "say": "Say it with me. Cubs sleep in a snow den!",
+   "t0": 79.0625,
+   "t1": 82.5,
+   "v0": 79.2349166666667,
+   "dur": 2.9284166666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.36
+    ],
+    [
+     "with",
+     0.36,
+     0.52
+    ],
+    [
+     "me.",
+     0.52,
+     0.84
+    ],
+    [
+     "Cubs",
+     1.14,
+     1.45
+    ],
+    [
+     "sleep",
+     1.45,
+     1.86
+    ],
+    [
+     "in",
+     1.86,
+     1.95
+    ],
+    [
+     "a",
+     1.95,
+     1.98
+    ],
+    [
+     "snow",
+     1.98,
+     2.39
+    ],
+    [
+     "den!",
+     2.39,
+     2.928
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: cubs sleep",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "denhill",
+   "say": "Quick check! Where do the cubs sleep? A snow den, or a tree house?",
+   "t0": 82.5,
+   "t1": 90.3125,
+   "v0": 82.70333333333338,
+   "dur": 4.189541666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.69
+    ],
+    [
+     "Where",
+     0.69,
+     0.84
+    ],
+    [
+     "do",
+     0.84,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.03
+    ],
+    [
+     "cubs",
+     1.03,
+     1.35
+    ],
+    [
+     "sleep?",
+     1.35,
+     1.85
+    ],
+    [
+     "A",
+     2.28,
+     2.33
+    ],
+    [
+     "snow",
+     2.33,
+     2.79
+    ],
+    [
+     "den,",
+     2.79,
+     3.22
+    ],
+    [
+     "or",
+     3.22,
+     3.36
+    ],
+    [
+     "a",
+     3.36,
+     3.4
+    ],
+    [
+     "tree",
+     3.4,
+     3.67
+    ],
+    [
+     "house?",
+     3.67,
+     4.19
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "In a snow den! Hooray!",
+   "t0": 90.3125,
+   "t1": 92.99637500000006,
+   "v0": 90.63287500000006,
+   "dur": 1.9435,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.14
+    ],
+    [
+     "a",
+     0.14,
+     0.18
+    ],
+    [
+     "snow",
+     0.18,
+     0.61
+    ],
+    [
+     "den!",
+     0.61,
+     1.11
+    ],
+    [
+     "Hooray!",
+     1.35,
+     1.94
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hooray 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

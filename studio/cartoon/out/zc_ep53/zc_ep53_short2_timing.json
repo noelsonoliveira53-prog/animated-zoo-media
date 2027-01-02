@@ -1,0 +1,2071 @@
+{
+ "id": "zc_ep53_short2",
+ "total": 89.99508333333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 90.0,
+  "shots": 13,
+  "visual_changes": 93,
+  "mean_gap": 0.97,
+  "longest_gap": 4.7,
+  "longest_gap_at": 81.1,
+  "over_6s": [],
+  "places": [
+   "sandflat",
+   "oasis",
+   "dusk"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.0,
+  "first_words_at": 0.42,
+  "shot_mean": 6.92,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "241/241",
+  "sync": {
+   "pauses_checked": 23,
+   "onset_err_mean_ms": 27.0,
+   "onset_err_max_ms": 140.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sandy spot hook: where does it sleep?"
+  ],
+  [
+   0.05,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   0.2,
+   "action",
+   "finn walks"
+  ],
+  [
+   1.74,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   1.74,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the sandy spot Finn's den"
+  ],
+  [
+   4.42,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   4.58,
+   "action",
+   "finn walks"
+  ],
+  [
+   4.88,
+   "action",
+   "sandy walks"
+  ],
+  [
+   7.4,
+   "word",
+   "A ROUND DOOR!"
+  ],
+  [
+   9.92,
+   "action",
+   "finn hops"
+  ],
+  [
+   9.92,
+   "word",
+   "FINN'S DEN"
+  ],
+  [
+   11.63,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   12.81,
+   "new shot",
+   "the sandy spot Finn digs"
+  ],
+  [
+   12.86,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   13.02,
+   "action",
+   "Finn's paws dig"
+  ],
+  [
+   13.02,
+   "action",
+   "sand flies as Finn digs"
+  ],
+  [
+   13.02,
+   "word",
+   "DIG, DIG, DIG!"
+  ],
+  [
+   13.83,
+   "action",
+   "finn nods"
+  ],
+  [
+   17.27,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   18.75,
+   "new shot",
+   "the sandy spot Milo peeks into the den"
+  ],
+  [
+   18.95,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   18.95,
+   "action",
+   "milo flies"
+  ],
+  [
+   22.45,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   23.79,
+   "word",
+   "SO COOL!"
+  ],
+  [
+   24.89,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   25.97,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.88,
+   "new place",
+   "the picture board (blue) fact: a cool den"
+  ],
+  [
+   27.19,
+   "action",
+   "the hot sun pulses"
+  ],
+  [
+   27.19,
+   "word",
+   "THE HOT DAY"
+  ],
+  [
+   29.96,
+   "action",
+   "the little fox breathes"
+  ],
+  [
+   34.41,
+   "action",
+   "cool signs in the den"
+  ],
+  [
+   34.41,
+   "word",
+   "COOL!"
+  ],
+  [
+   35.31,
+   "new place",
+   "the sandy spot Sandy: the door is too little"
+  ],
+  [
+   35.33,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   36.0,
+   "action",
+   "sandy looks"
+  ],
+  [
+   36.87,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   38.56,
+   "action",
+   "sandy looks"
+  ],
+  [
+   40.32,
+   "action",
+   "sandy hops"
+  ],
+  [
+   40.32,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   40.32,
+   "word",
+   "TOO BIG!"
+  ],
+  [
+   41.25,
+   "new shot",
+   "the sandy spot Finn: rest now, play later"
+  ],
+  [
+   41.27,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   41.3,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   41.35,
+   "action",
+   "finn hops"
+  ],
+  [
+   42.84,
+   "action",
+   "sandy hops"
+  ],
+  [
+   44.22,
+   "action",
+   "finn nods"
+  ],
+  [
+   45.84,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   46.25,
+   "action",
+   "finn hops"
+  ],
+  [
+   46.25,
+   "word",
+   "PLAY LATER!"
+  ],
+  [
+   46.88,
+   "new shot",
+   "the sandy spot Finn goes into his den"
+  ],
+  [
+   46.92,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   47.08,
+   "action",
+   "finn walks"
+  ],
+  [
+   50.15,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   51.71,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   51.71,
+   "action",
+   "milo flies"
+  ],
+  [
+   51.71,
+   "word",
+   "SLEEP WELL!"
+  ],
+  [
+   53.12,
+   "new place",
+   "the oasis the oasis: shade with Mama"
+  ],
+  [
+   53.15,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   53.33,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   53.33,
+   "action",
+   "milo flies"
+  ],
+  [
+   53.33,
+   "action",
+   "sandy walks"
+  ],
+  [
+   55.16,
+   "word",
+   "THE OASIS"
+  ],
+  [
+   56.45,
+   "action",
+   "mama nods"
+  ],
+  [
+   60.44,
+   "action",
+   "sandy hops"
+  ],
+  [
+   60.44,
+   "word",
+   "SHADE!"
+  ],
+  [
+   61.88,
+   "new shot",
+   "the oasis Sandy: wake me at sunset"
+  ],
+  [
+   61.9,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   61.94,
+   "action",
+   "sandy looks"
+  ],
+  [
+   65.87,
+   "action",
+   "sandy looks"
+  ],
+  [
+   66.54,
+   "word",
+   "WAKE ME UP!"
+  ],
+  [
+   67.77,
+   "action",
+   "sandy looks sleepy"
+  ],
+  [
+   68.75,
+   "new shot",
+   "the oasis a sleepy afternoon"
+  ],
+  [
+   68.95,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   68.95,
+   "action",
+   "milo flies"
+  ],
+  [
+   71.31,
+   "action",
+   "sandy looks sleepy"
+  ],
+  [
+   71.31,
+   "word",
+   "SLEEPY..."
+  ],
+  [
+   72.96,
+   "action",
+   "sandy looks"
+  ],
+  [
+   73.69,
+   "action",
+   "sandy looks sleepy"
+  ],
+  [
+   75.31,
+   "new shot",
+   "the oasis Milo: wake up, it's time!"
+  ],
+  [
+   75.33,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   76.02,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   76.02,
+   "word",
+   "WAKE UP!"
+  ],
+  [
+   77.75,
+   "action",
+   "milo hops"
+  ],
+  [
+   78.52,
+   "action",
+   "milo hops"
+  ],
+  [
+   79.38,
+   "new place",
+   "the dunes at sunset sunset: the ears come up"
+  ],
+  [
+   79.42,
+   "action",
+   "finn looks happy"
+  ],
+  [
+   81.11,
+   "word",
+   "SUNSET!"
+  ],
+  [
+   85.81,
+   "action",
+   "the ears, then the face, come up over the hill"
+  ],
+  [
+   86.84,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   88.6,
+   "action",
+   "finn hops"
+  ],
+  [
+   88.6,
+   "action",
+   "the ears twitch"
+  ],
+  [
+   88.6,
+   "word",
+   "FINN IS UP!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "sandflat",
+   "say": "Where does a fennec fox sleep, all through the hot, hot day?",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.6468333333333334,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.17
+    ],
+    [
+     "does",
+     0.17,
+     0.32
+    ],
+    [
+     "a",
+     0.32,
+     0.36
+    ],
+    [
+     "fennec",
+     0.36,
+     0.84
+    ],
+    [
+     "fox",
+     0.84,
+     1.32
+    ],
+    [
+     "sleep,",
+     1.32,
+     1.78
+    ],
+    [
+     "all",
+     2.09,
+     2.3
+    ],
+    [
+     "through",
+     2.3,
+     2.5
+    ],
+    [
+     "the",
+     2.5,
+     2.58
+    ],
+    [
+     "hot,",
+     2.58,
+     2.97
+    ],
+    [
+     "hot",
+     2.97,
+     3.25
+    ],
+    [
+     "day?",
+     3.25,
+     3.647
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: where does it sleep?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Over the next dune, there's a little sand hill, with a round door. It's Finn's den, and he dug it all by himself!",
+   "t0": 4.375,
+   "t1": 12.8125,
+   "v0": 4.606833333333333,
+   "dur": 7.76575,
+   "words": [
+    [
+     "Over",
+     0.0,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.33
+    ],
+    [
+     "next",
+     0.33,
+     0.7
+    ],
+    [
+     "dune,",
+     0.7,
+     1.17
+    ],
+    [
+     "there's",
+     1.17,
+     1.44
+    ],
+    [
+     "a",
+     1.44,
+     1.48
+    ],
+    [
+     "little",
+     1.48,
+     1.7
+    ],
+    [
+     "sand",
+     1.7,
+     2.15
+    ],
+    [
+     "hill,",
+     2.15,
+     2.6
+    ],
+    [
+     "with",
+     2.6,
+     2.76
+    ],
+    [
+     "a",
+     2.76,
+     2.79
+    ],
+    [
+     "round",
+     2.79,
+     3.38
+    ],
+    [
+     "door.",
+     3.38,
+     3.84
+    ],
+    [
+     "It's",
+     4.55,
+     4.82
+    ],
+    [
+     "Finn's",
+     4.82,
+     5.31
+    ],
+    [
+     "den,",
+     5.31,
+     5.79
+    ],
+    [
+     "and",
+     6.0,
+     6.14
+    ],
+    [
+     "he",
+     6.14,
+     6.27
+    ],
+    [
+     "dug",
+     6.27,
+     6.54
+    ],
+    [
+     "it",
+     6.54,
+     6.64
+    ],
+    [
+     "all",
+     6.64,
+     6.84
+    ],
+    [
+     "by",
+     6.84,
+     7.02
+    ],
+    [
+     "himself!",
+     7.02,
+     7.766
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Finn's den",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "I dig with my front paws. Dig, dig, dig! My tunnel goes down, deep under the sand.",
+   "t0": 12.8125,
+   "t1": 18.75,
+   "v0": 12.912583333333332,
+   "dur": 5.358625,
+   "words": [
+    [
+     "I",
+     0.0,
+     0.11
+    ],
+    [
+     "dig",
+     0.11,
+     0.35
+    ],
+    [
+     "with",
+     0.35,
+     0.49
+    ],
+    [
+     "my",
+     0.49,
+     0.65
+    ],
+    [
+     "front",
+     0.65,
+     0.92
+    ],
+    [
+     "paws.",
+     0.92,
+     1.51
+    ],
+    [
+     "Dig,",
+     1.74,
+     2.09
+    ],
+    [
+     "dig,",
+     2.09,
+     2.4
+    ],
+    [
+     "dig!",
+     2.4,
+     2.88
+    ],
+    [
+     "My",
+     3.14,
+     3.3
+    ],
+    [
+     "tunnel",
+     3.3,
+     3.65
+    ],
+    [
+     "goes",
+     3.65,
+     3.91
+    ],
+    [
+     "down,",
+     3.91,
+     4.36
+    ],
+    [
+     "deep",
+     4.36,
+     4.61
+    ],
+    [
+     "under",
+     4.61,
+     4.75
+    ],
+    [
+     "the",
+     4.75,
+     4.82
+    ],
+    [
+     "sand.",
+     4.82,
+     5.359
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Finn digs",
+   "who": "finn",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Milo peeks in at the round door. Inside, it's dark, and quiet, and cool. What a nice place for a nap!",
+   "t0": 18.75,
+   "t1": 26.875,
+   "v0": 18.811208333333337,
+   "dur": 7.629666666666667,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.53
+    ],
+    [
+     "peeks",
+     0.53,
+     0.92
+    ],
+    [
+     "in",
+     0.92,
+     1.04
+    ],
+    [
+     "at",
+     1.04,
+     1.12
+    ],
+    [
+     "the",
+     1.12,
+     1.21
+    ],
+    [
+     "round",
+     1.21,
+     1.53
+    ],
+    [
+     "door.",
+     1.53,
+     1.98
+    ],
+    [
+     "Inside,",
+     2.54,
+     3.4
+    ],
+    [
+     "it's",
+     3.4,
+     3.64
+    ],
+    [
+     "dark,",
+     3.64,
+     4.11
+    ],
+    [
+     "and",
+     4.11,
+     4.23
+    ],
+    [
+     "quiet,",
+     4.23,
+     4.84
+    ],
+    [
+     "and",
+     4.84,
+     4.98
+    ],
+    [
+     "cool.",
+     4.98,
+     5.47
+    ],
+    [
+     "What",
+     5.92,
+     6.04
+    ],
+    [
+     "a",
+     6.04,
+     6.08
+    ],
+    [
+     "nice",
+     6.08,
+     6.52
+    ],
+    [
+     "place",
+     6.52,
+     6.94
+    ],
+    [
+     "for",
+     6.94,
+     7.13
+    ],
+    [
+     "a",
+     7.13,
+     7.16
+    ],
+    [
+     "nap!",
+     7.16,
+     7.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo peeks into the den",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "In the hottest part of the day, a fennec fox rests in its den, under the sand. Down there, the den stays cool.",
+   "t0": 26.875,
+   "t1": 35.3125,
+   "v0": 26.980875000000008,
+   "dur": 7.957541666666667,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.21
+    ],
+    [
+     "hottest",
+     0.21,
+     0.83
+    ],
+    [
+     "part",
+     0.83,
+     1.06
+    ],
+    [
+     "of",
+     1.06,
+     1.15
+    ],
+    [
+     "the",
+     1.15,
+     1.23
+    ],
+    [
+     "day,",
+     1.23,
+     1.63
+    ],
+    [
+     "a",
+     1.91,
+     1.97
+    ],
+    [
+     "fennec",
+     1.97,
+     2.46
+    ],
+    [
+     "fox",
+     2.46,
+     2.98
+    ],
+    [
+     "rests",
+     2.98,
+     3.4
+    ],
+    [
+     "in",
+     3.4,
+     3.54
+    ],
+    [
+     "its",
+     3.54,
+     3.76
+    ],
+    [
+     "den,",
+     3.76,
+     4.34
+    ],
+    [
+     "under",
+     4.34,
+     4.58
+    ],
+    [
+     "the",
+     4.58,
+     4.67
+    ],
+    [
+     "sand.",
+     4.67,
+     5.25
+    ],
+    [
+     "Down",
+     5.89,
+     6.2
+    ],
+    [
+     "there,",
+     6.2,
+     6.49
+    ],
+    [
+     "the",
+     6.49,
+     6.63
+    ],
+    [
+     "den",
+     6.63,
+     6.98
+    ],
+    [
+     "stays",
+     6.98,
+     7.43
+    ],
+    [
+     "cool.",
+     7.43,
+     7.958
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: a cool den",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Can I come in, too? Oh! That door is little, and I'm a big camel. My head won't fit!",
+   "t0": 35.3125,
+   "t1": 41.25,
+   "v0": 35.478416666666675,
+   "dur": 5.336,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.15
+    ],
+    [
+     "I",
+     0.15,
+     0.26
+    ],
+    [
+     "come",
+     0.26,
+     0.52
+    ],
+    [
+     "in,",
+     0.52,
+     0.68
+    ],
+    [
+     "too?",
+     0.68,
+     1.11
+    ],
+    [
+     "Oh!",
+     1.39,
+     1.64
+    ],
+    [
+     "That",
+     1.64,
+     1.87
+    ],
+    [
+     "door",
+     1.87,
+     2.1
+    ],
+    [
+     "is",
+     2.1,
+     2.23
+    ],
+    [
+     "little,",
+     2.23,
+     2.55
+    ],
+    [
+     "and",
+     2.55,
+     2.71
+    ],
+    [
+     "I'm",
+     2.71,
+     2.82
+    ],
+    [
+     "a",
+     2.82,
+     2.86
+    ],
+    [
+     "big",
+     2.86,
+     3.08
+    ],
+    [
+     "camel.",
+     3.08,
+     3.6
+    ],
+    [
+     "My",
+     4.15,
+     4.29
+    ],
+    [
+     "head",
+     4.29,
+     4.56
+    ],
+    [
+     "won't",
+     4.56,
+     4.84
+    ],
+    [
+     "fit!",
+     4.84,
+     5.336
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Sandy: the door is too little",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Ha, ha! Then you rest in the shade, and I'll rest in my den. When the sun goes down, we play!",
+   "t0": 41.25,
+   "t1": 46.875,
+   "v0": 41.35441666666667,
+   "dur": 5.320416666666667,
+   "words": [
+    [
+     "Ha,",
+     0.0,
+     0.28
+    ],
+    [
+     "ha!",
+     0.28,
+     0.65
+    ],
+    [
+     "Then",
+     0.81,
+     0.94
+    ],
+    [
+     "you",
+     0.94,
+     1.06
+    ],
+    [
+     "rest",
+     1.06,
+     1.34
+    ],
+    [
+     "in",
+     1.34,
+     1.42
+    ],
+    [
+     "the",
+     1.42,
+     1.49
+    ],
+    [
+     "shade,",
+     1.49,
+     1.96
+    ],
+    [
+     "and",
+     1.96,
+     2.14
+    ],
+    [
+     "I'll",
+     2.14,
+     2.32
+    ],
+    [
+     "rest",
+     2.32,
+     2.65
+    ],
+    [
+     "in",
+     2.65,
+     2.71
+    ],
+    [
+     "my",
+     2.71,
+     2.87
+    ],
+    [
+     "den.",
+     2.87,
+     3.31
+    ],
+    [
+     "When",
+     3.75,
+     3.84
+    ],
+    [
+     "the",
+     3.84,
+     3.91
+    ],
+    [
+     "sun",
+     3.91,
+     4.21
+    ],
+    [
+     "goes",
+     4.21,
+     4.49
+    ],
+    [
+     "down,",
+     4.49,
+     4.81
+    ],
+    [
+     "we",
+     4.81,
+     4.9
+    ],
+    [
+     "play!",
+     4.9,
+     5.32
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Finn: rest now, play later",
+   "who": "finn",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Finn trots round to his little door, and in he goes, ears last. Sleep well, Finn!",
+   "t0": 46.875,
+   "t1": 53.125,
+   "v0": 47.21483333333334,
+   "dur": 5.634541666666666,
+   "words": [
+    [
+     "Finn",
+     0.01,
+     0.34
+    ],
+    [
+     "trots",
+     0.34,
+     0.75
+    ],
+    [
+     "round",
+     0.75,
+     1.02
+    ],
+    [
+     "to",
+     1.02,
+     1.09
+    ],
+    [
+     "his",
+     1.09,
+     1.22
+    ],
+    [
+     "little",
+     1.22,
+     1.44
+    ],
+    [
+     "door,",
+     1.44,
+     1.91
+    ],
+    [
+     "and",
+     1.91,
+     2.23
+    ],
+    [
+     "in",
+     2.23,
+     2.31
+    ],
+    [
+     "he",
+     2.31,
+     2.44
+    ],
+    [
+     "goes,",
+     2.44,
+     2.94
+    ],
+    [
+     "ears",
+     2.94,
+     3.41
+    ],
+    [
+     "last.",
+     3.41,
+     4.04
+    ],
+    [
+     "Sleep",
+     4.5,
+     4.9
+    ],
+    [
+     "well,",
+     4.9,
+     5.15
+    ],
+    [
+     "Finn!",
+     5.15,
+     5.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Finn goes into his den",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "oasis",
+   "say": "So Sandy and Milo go to the oasis, where Mama is resting, in the shade of the palm trees. Ahh, shade!",
+   "t0": 53.125,
+   "t1": 61.875,
+   "v0": 53.389375,
+   "dur": 8.006083333333333,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.16
+    ],
+    [
+     "Sandy",
+     0.16,
+     0.69
+    ],
+    [
+     "and",
+     0.69,
+     0.78
+    ],
+    [
+     "Milo",
+     0.78,
+     1.27
+    ],
+    [
+     "go",
+     1.27,
+     1.49
+    ],
+    [
+     "to",
+     1.49,
+     1.61
+    ],
+    [
+     "the",
+     1.61,
+     1.77
+    ],
+    [
+     "oasis,",
+     1.77,
+     2.61
+    ],
+    [
+     "where",
+     2.92,
+     3.06
+    ],
+    [
+     "Mama",
+     3.06,
+     3.49
+    ],
+    [
+     "is",
+     3.49,
+     3.68
+    ],
+    [
+     "resting,",
+     3.68,
+     4.35
+    ],
+    [
+     "in",
+     4.53,
+     4.64
+    ],
+    [
+     "the",
+     4.64,
+     4.7
+    ],
+    [
+     "shade",
+     4.7,
+     5.14
+    ],
+    [
+     "of",
+     5.14,
+     5.22
+    ],
+    [
+     "the",
+     5.22,
+     5.31
+    ],
+    [
+     "palm",
+     5.31,
+     5.71
+    ],
+    [
+     "trees.",
+     5.71,
+     6.32
+    ],
+    [
+     "Ahh,",
+     7.05,
+     7.35
+    ],
+    [
+     "shade!",
+     7.35,
+     8.006
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the oasis: shade with Mama",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "oasis",
+   "say": "Mama, Finn sleeps all afternoon, so I'll rest too. Milo, wake me up when the sun goes down!",
+   "t0": 61.875,
+   "t1": 68.75,
+   "v0": 61.93545833333334,
+   "dur": 6.326708333333333,
+   "words": [
+    [
+     "Mama,",
+     0.0,
+     0.47
+    ],
+    [
+     "Finn",
+     0.58,
+     0.86
+    ],
+    [
+     "sleeps",
+     0.86,
+     1.35
+    ],
+    [
+     "all",
+     1.35,
+     1.6
+    ],
+    [
+     "afternoon,",
+     1.6,
+     2.29
+    ],
+    [
+     "so",
+     2.29,
+     2.5
+    ],
+    [
+     "I'll",
+     2.5,
+     2.61
+    ],
+    [
+     "rest",
+     2.61,
+     2.87
+    ],
+    [
+     "too.",
+     2.87,
+     3.24
+    ],
+    [
+     "Milo,",
+     3.93,
+     4.6
+    ],
+    [
+     "wake",
+     4.6,
+     4.83
+    ],
+    [
+     "me",
+     4.83,
+     4.98
+    ],
+    [
+     "up",
+     4.98,
+     5.13
+    ],
+    [
+     "when",
+     5.13,
+     5.23
+    ],
+    [
+     "the",
+     5.23,
+     5.29
+    ],
+    [
+     "sun",
+     5.29,
+     5.59
+    ],
+    [
+     "goes",
+     5.59,
+     5.83
+    ],
+    [
+     "down!",
+     5.83,
+     6.327
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Sandy: wake me at sunset",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "oasis",
+   "say": "The afternoon is long, and hot, and sleepy. Sandy yawns, and closes her eyes.",
+   "t0": 68.75,
+   "t1": 75.3125,
+   "v0": 68.80216666666668,
+   "dur": 6.141125,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.14
+    ],
+    [
+     "afternoon",
+     0.14,
+     0.86
+    ],
+    [
+     "is",
+     0.86,
+     1.03
+    ],
+    [
+     "long,",
+     1.03,
+     1.55
+    ],
+    [
+     "and",
+     1.55,
+     1.89
+    ],
+    [
+     "hot,",
+     1.89,
+     2.37
+    ],
+    [
+     "and",
+     2.37,
+     2.51
+    ],
+    [
+     "sleepy.",
+     2.51,
+     3.12
+    ],
+    [
+     "Sandy",
+     3.7,
+     4.16
+    ],
+    [
+     "yawns,",
+     4.16,
+     4.76
+    ],
+    [
+     "and",
+     4.76,
+     4.89
+    ],
+    [
+     "closes",
+     4.89,
+     5.43
+    ],
+    [
+     "her",
+     5.43,
+     5.58
+    ],
+    [
+     "eyes.",
+     5.58,
+     6.14
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a sleepy afternoon",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "oasis",
+   "say": "Sandy, wake up! The sun is going down. It's time!",
+   "t0": 75.3125,
+   "t1": 79.375,
+   "v0": 75.48329166666669,
+   "dur": 3.60775,
+   "words": [
+    [
+     "Sandy,",
+     0.01,
+     0.54
+    ],
+    [
+     "wake",
+     0.54,
+     0.84
+    ],
+    [
+     "up!",
+     0.84,
+     1.17
+    ],
+    [
+     "The",
+     1.38,
+     1.47
+    ],
+    [
+     "sun",
+     1.47,
+     1.79
+    ],
+    [
+     "is",
+     1.79,
+     1.92
+    ],
+    [
+     "going",
+     1.92,
+     2.27
+    ],
+    [
+     "down.",
+     2.27,
+     2.83
+    ],
+    [
+     "It's",
+     2.83,
+     3.04
+    ],
+    [
+     "time!",
+     3.04,
+     3.608
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: wake up, it's time!",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "dusk",
+   "say": "At last, the sun goes low, and the air gets cooler. Over the den hill come two tall ears, then a little face. Finn is awake!",
+   "t0": 79.375,
+   "t1": 89.59508333333336,
+   "v0": 79.63104166666669,
+   "dur": 9.544041666666667,
+   "words": [
+    [
+     "At",
+     0.01,
+     0.16
+    ],
+    [
+     "last,",
+     0.16,
+     0.68
+    ],
+    [
+     "the",
+     0.68,
+     0.76
+    ],
+    [
+     "sun",
+     0.76,
+     1.15
+    ],
+    [
+     "goes",
+     1.15,
+     1.48
+    ],
+    [
+     "low,",
+     1.48,
+     2.0
+    ],
+    [
+     "and",
+     2.2,
+     2.31
+    ],
+    [
+     "the",
+     2.31,
+     2.44
+    ],
+    [
+     "air",
+     2.44,
+     2.75
+    ],
+    [
+     "gets",
+     2.75,
+     3.07
+    ],
+    [
+     "cooler.",
+     3.07,
+     3.66
+    ],
+    [
+     "Over",
+     4.18,
+     4.43
+    ],
+    [
+     "the",
+     4.43,
+     4.54
+    ],
+    [
+     "den",
+     4.54,
+     4.9
+    ],
+    [
+     "hill",
+     4.9,
+     5.25
+    ],
+    [
+     "come",
+     5.25,
+     5.51
+    ],
+    [
+     "two",
+     5.51,
+     5.78
+    ],
+    [
+     "tall",
+     5.78,
+     6.18
+    ],
+    [
+     "ears,",
+     6.18,
+     6.79
+    ],
+    [
+     "then",
+     6.79,
+     6.98
+    ],
+    [
+     "a",
+     6.98,
+     7.02
+    ],
+    [
+     "little",
+     7.02,
+     7.21
+    ],
+    [
+     "face.",
+     7.21,
+     7.81
+    ],
+    [
+     "Finn",
+     8.38,
+     8.75
+    ],
+    [
+     "is",
+     8.75,
+     8.97
+    ],
+    [
+     "awake!",
+     8.97,
+     9.54
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "sunset: the ears come up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

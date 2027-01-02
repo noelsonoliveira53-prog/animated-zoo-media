@@ -1,0 +1,1887 @@
+{
+ "id": "zc_ep36_short2",
+ "total": 94.00712500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 94.0,
+  "shots": 17,
+  "visual_changes": 113,
+  "mean_gap": 0.83,
+  "longest_gap": 5.05,
+  "longest_gap_at": 73.6,
+  "over_6s": [],
+  "places": [
+   "wind",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_pink",
+   "paper_blue"
+  ],
+  "questions": 9,
+  "longest_without_question": 21.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.53,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "170/170",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 26.3,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the windy dunes hook: whose nose closes?"
+  ],
+  [
+   0.1,
+   "action",
+   "it drifts"
+  ],
+  [
+   0.1,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   1.03,
+   "action",
+   "the nostrils close"
+  ],
+  [
+   3.43,
+   "action",
+   "the nostrils open"
+  ],
+  [
+   3.76,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the windy dunes nose 2"
+  ],
+  [
+   4.79,
+   "action",
+   "it drifts"
+  ],
+  [
+   9.57,
+   "word",
+   "THIN!"
+  ],
+  [
+   9.9,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   9.9,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   11.25,
+   "new shot",
+   "the windy dunes the nose closes"
+  ],
+  [
+   11.35,
+   "action",
+   "it drifts"
+  ],
+  [
+   11.35,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   11.41,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   13.85,
+   "action",
+   "the nostrils close"
+  ],
+  [
+   13.85,
+   "word",
+   "CLOSED!"
+  ],
+  [
+   15.0,
+   "new shot",
+   "the windy dunes question 2a"
+  ],
+  [
+   15.05,
+   "action",
+   "the nostrils close"
+  ],
+  [
+   15.1,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   15.67,
+   "action",
+   "the nostrils open"
+  ],
+  [
+   15.67,
+   "sign",
+   "CAMEL"
+  ],
+  [
+   16.02,
+   "sign",
+   "MONKEY"
+  ],
+  [
+   17.13,
+   "action",
+   "the nostrils close"
+  ],
+  [
+   18.29,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.96,
+   "thinking dot",
+   "2"
+  ],
+  [
+   19.63,
+   "thinking dot",
+   "3"
+  ],
+  [
+   20.12,
+   "answer",
+   "CAMEL"
+  ],
+  [
+   21.25,
+   "new shot",
+   "the windy dunes it is Sandy"
+  ],
+  [
+   21.3,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   21.54,
+   "action",
+   "the dune moves away: it is Sandy"
+  ],
+  [
+   22.07,
+   "word",
+   "CAMEL!"
+  ],
+  [
+   23.28,
+   "action",
+   "sandy nods"
+  ],
+  [
+   25.62,
+   "new place",
+   "the picture board (pink) board: close the nostrils"
+  ],
+  [
+   25.73,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   28.65,
+   "action",
+   "the nostrils close"
+  ],
+  [
+   28.65,
+   "word",
+   "CLOSE!"
+  ],
+  [
+   31.1,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   31.88,
+   "new shot",
+   "the picture board (pink) board: open, closed"
+  ],
+  [
+   32.12,
+   "action",
+   "the nostrils open"
+  ],
+  [
+   32.12,
+   "word",
+   "OPEN"
+  ],
+  [
+   32.61,
+   "action",
+   "the nostrils close"
+  ],
+  [
+   32.61,
+   "word",
+   "CLOSED!"
+  ],
+  [
+   33.4,
+   "action",
+   "the nostrils open"
+  ],
+  [
+   33.81,
+   "action",
+   "the nostrils close"
+  ],
+  [
+   34.93,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   36.25,
+   "new place",
+   "the zoo gate scrunch your nose"
+  ],
+  [
+   36.63,
+   "action",
+   "milo hops"
+  ],
+  [
+   36.63,
+   "action",
+   "milo hops"
+  ],
+  [
+   36.63,
+   "word",
+   "SCRUNCH!"
+  ],
+  [
+   41.66,
+   "action",
+   "milo hops"
+  ],
+  [
+   43.12,
+   "new place",
+   "the windy dunes question 2b"
+  ],
+  [
+   43.23,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   44.63,
+   "action",
+   "sandy nods"
+  ],
+  [
+   46.41,
+   "sign",
+   "WINDY"
+  ],
+  [
+   46.76,
+   "sign",
+   "EATING"
+  ],
+  [
+   48.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   49.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   50.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   50.63,
+   "answer",
+   "WINDY"
+  ],
+  [
+   51.88,
+   "new shot",
+   "the windy dunes windy: close"
+  ],
+  [
+   51.98,
+   "action",
+   "it drifts"
+  ],
+  [
+   51.98,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   53.3,
+   "action",
+   "blink"
+  ],
+  [
+   53.3,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   54.0,
+   "action",
+   "blink"
+  ],
+  [
+   54.61,
+   "action",
+   "sandy's nostril closes"
+  ],
+  [
+   55.94,
+   "new shot",
+   "the windy dunes the wind stops"
+  ],
+  [
+   55.96,
+   "action",
+   "sandy's nostril closes"
+  ],
+  [
+   56.37,
+   "action",
+   "Sandy steps along"
+  ],
+  [
+   58.06,
+   "action",
+   "sandy's nostril opens"
+  ],
+  [
+   58.06,
+   "word",
+   "OPEN!"
+  ],
+  [
+   58.95,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   58.95,
+   "action",
+   "sandy nods"
+  ],
+  [
+   59.69,
+   "new shot",
+   "the windy dunes question 2c"
+  ],
+  [
+   59.79,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   61.7,
+   "action",
+   "blink"
+  ],
+  [
+   62.4,
+   "action",
+   "blink"
+  ],
+  [
+   63.02,
+   "sign",
+   "LASHES"
+  ],
+  [
+   63.37,
+   "sign",
+   "HAT"
+  ],
+  [
+   65.13,
+   "thinking dot",
+   "1"
+  ],
+  [
+   65.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   66.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   66.96,
+   "answer",
+   "LASHES"
+  ],
+  [
+   68.12,
+   "new place",
+   "the picture board (blue) board: long eyelashes"
+  ],
+  [
+   68.22,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   68.77,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   68.77,
+   "word",
+   "LASHES!"
+  ],
+  [
+   72.42,
+   "action",
+   "the eye blinks"
+  ],
+  [
+   73.44,
+   "new place",
+   "the zoo at sunset blink like Sandy"
+  ],
+  [
+   73.58,
+   "action",
+   "milo hops"
+  ],
+  [
+   73.58,
+   "action",
+   "milo hops"
+  ],
+  [
+   73.58,
+   "word",
+   "BLINK!"
+  ],
+  [
+   78.63,
+   "action",
+   "milo hops"
+  ],
+  [
+   80.31,
+   "new place",
+   "the windy dunes say it: close its nose"
+  ],
+  [
+   80.36,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   80.46,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   82.42,
+   "action",
+   "sandy's nostril closes"
+  ],
+  [
+   82.99,
+   "action",
+   "sandy's nostril opens"
+  ],
+  [
+   84.06,
+   "new shot",
+   "the windy dunes question 2d"
+  ],
+  [
+   84.16,
+   "action",
+   "the wind blows sand"
+  ],
+  [
+   86.76,
+   "sign",
+   "YES"
+  ],
+  [
+   87.11,
+   "sign",
+   "NO"
+  ],
+  [
+   88.26,
+   "thinking dot",
+   "1"
+  ],
+  [
+   88.93,
+   "thinking dot",
+   "2"
+  ],
+  [
+   89.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   90.09,
+   "answer",
+   "YES"
+  ],
+  [
+   91.25,
+   "new shot",
+   "the windy dunes super 2"
+  ],
+  [
+   91.27,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   91.52,
+   "action",
+   "sandy's nostril closes"
+  ],
+  [
+   92.14,
+   "action",
+   "sandy nods"
+  ],
+  [
+   92.14,
+   "word",
+   "SUPER!"
+  ],
+  [
+   92.55,
+   "action",
+   "sandy's nostril opens"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "wind",
+   "say": "A nose closes in the blowing sand! Can you guess whose?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.853625,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "nose",
+     0.09,
+     0.61
+    ],
+    [
+     "closes",
+     0.61,
+     1.19
+    ],
+    [
+     "in",
+     1.19,
+     1.31
+    ],
+    [
+     "the",
+     1.31,
+     1.38
+    ],
+    [
+     "blowing",
+     1.38,
+     1.82
+    ],
+    [
+     "sand!",
+     1.82,
+     2.39
+    ],
+    [
+     "Can",
+     2.74,
+     2.9
+    ],
+    [
+     "you",
+     2.9,
+     3.01
+    ],
+    [
+     "guess",
+     3.01,
+     3.34
+    ],
+    [
+     "whose?",
+     3.34,
+     3.85
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: whose nose closes?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "Here is the second nose. It peeks over the sand. Look at the long, thin nostrils!",
+   "t0": 4.6875,
+   "t1": 11.25,
+   "v0": 4.813625,
+   "dur": 6.051958333333333,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.39
+    ],
+    [
+     "is",
+     0.39,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.64
+    ],
+    [
+     "second",
+     0.64,
+     1.09
+    ],
+    [
+     "nose.",
+     1.09,
+     1.7
+    ],
+    [
+     "It",
+     2.03,
+     2.18
+    ],
+    [
+     "peeks",
+     2.18,
+     2.49
+    ],
+    [
+     "over",
+     2.49,
+     2.61
+    ],
+    [
+     "the",
+     2.61,
+     2.69
+    ],
+    [
+     "sand.",
+     2.69,
+     3.3
+    ],
+    [
+     "Look",
+     3.79,
+     3.97
+    ],
+    [
+     "at",
+     3.97,
+     4.06
+    ],
+    [
+     "the",
+     4.06,
+     4.13
+    ],
+    [
+     "long,",
+     4.13,
+     4.76
+    ],
+    [
+     "thin",
+     4.76,
+     5.09
+    ],
+    [
+     "nostrils!",
+     5.09,
+     6.05
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "nose 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "Whoosh! Blowing sand! And the nose closes!",
+   "t0": 11.25,
+   "t1": 15.0,
+   "v0": 11.405583333333333,
+   "dur": 3.233375,
+   "words": [
+    [
+     "Whoosh!",
+     0.0,
+     0.5
+    ],
+    [
+     "Blowing",
+     0.5,
+     0.93
+    ],
+    [
+     "sand!",
+     0.93,
+     1.51
+    ],
+    [
+     "And",
+     1.83,
+     1.95
+    ],
+    [
+     "the",
+     1.95,
+     2.01
+    ],
+    [
+     "nose",
+     2.01,
+     2.44
+    ],
+    [
+     "closes!",
+     2.44,
+     3.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the nose closes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "Is it the camel? Or is it the monkey?",
+   "t0": 15.0,
+   "t1": 21.25,
+   "v0": 15.178958333333332,
+   "dur": 2.6220416666666666,
+   "words": [
+    [
+     "Is",
+     0.07,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.49
+    ],
+    [
+     "camel?",
+     0.49,
+     1.09
+    ],
+    [
+     "Or",
+     1.37,
+     1.61
+    ],
+    [
+     "is",
+     1.61,
+     1.78
+    ],
+    [
+     "it",
+     1.78,
+     1.88
+    ],
+    [
+     "the",
+     1.88,
+     1.95
+    ],
+    [
+     "monkey?",
+     1.95,
+     2.62
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "It is the camel! Hello, Sandy!",
+   "t0": 21.25,
+   "t1": 25.625,
+   "v0": 21.541,
+   "dur": 2.4292083333333334,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.27
+    ],
+    [
+     "is",
+     0.27,
+     0.46
+    ],
+    [
+     "the",
+     0.46,
+     0.53
+    ],
+    [
+     "camel!",
+     0.53,
+     1.14
+    ],
+    [
+     "Hello,",
+     1.42,
+     1.74
+    ],
+    [
+     "Sandy!",
+     1.74,
+     2.429
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it is Sandy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Here is the fun fact. A camel can close its nostrils, to keep the sand out!",
+   "t0": 25.625,
+   "t1": 31.875,
+   "v0": 25.710208333333334,
+   "dur": 5.797791666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.98
+    ],
+    [
+     "fact.",
+     0.98,
+     1.58
+    ],
+    [
+     "A",
+     2.12,
+     2.18
+    ],
+    [
+     "camel",
+     2.18,
+     2.73
+    ],
+    [
+     "can",
+     2.73,
+     2.94
+    ],
+    [
+     "close",
+     2.94,
+     3.36
+    ],
+    [
+     "its",
+     3.36,
+     3.56
+    ],
+    [
+     "nostrils,",
+     3.56,
+     4.45
+    ],
+    [
+     "to",
+     4.45,
+     4.62
+    ],
+    [
+     "keep",
+     4.62,
+     4.89
+    ],
+    [
+     "the",
+     4.89,
+     4.96
+    ],
+    [
+     "sand",
+     4.96,
+     5.39
+    ],
+    [
+     "out!",
+     5.39,
+     5.798
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: close the nostrils",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Open. Closed! Open. Closed! No sand gets in.",
+   "t0": 31.875,
+   "t1": 36.25,
+   "v0": 32.048,
+   "dur": 3.99675,
+   "words": [
+    [
+     "Open.",
+     0.07,
+     0.56
+    ],
+    [
+     "Closed!",
+     0.56,
+     1.19
+    ],
+    [
+     "Open.",
+     1.35,
+     1.76
+    ],
+    [
+     "Closed!",
+     1.76,
+     2.41
+    ],
+    [
+     "No",
+     2.67,
+     2.88
+    ],
+    [
+     "sand",
+     2.88,
+     3.32
+    ],
+    [
+     "gets",
+     3.32,
+     3.66
+    ],
+    [
+     "in.",
+     3.66,
+     3.997
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: open, closed",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Scrunch up your nose, like Sandy. Scrunch, scrunch!",
+   "t0": 36.25,
+   "t1": 43.125,
+   "v0": 36.58475,
+   "dur": 3.550708333333333,
+   "words": [
+    [
+     "Scrunch",
+     0.05,
+     0.46
+    ],
+    [
+     "up",
+     0.46,
+     0.58
+    ],
+    [
+     "your",
+     0.58,
+     0.69
+    ],
+    [
+     "nose,",
+     0.69,
+     1.11
+    ],
+    [
+     "like",
+     1.11,
+     1.31
+    ],
+    [
+     "Sandy.",
+     1.31,
+     1.97
+    ],
+    [
+     "Scrunch,",
+     2.32,
+     2.86
+    ],
+    [
+     "scrunch!",
+     2.86,
+     3.55
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "scrunch your nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "Hmm. When does Sandy close her nose? When it is windy, or when she eats?",
+   "t0": 43.125,
+   "t1": 51.875,
+   "v0": 43.47545833333333,
+   "dur": 4.830708333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "When",
+     0.43,
+     0.64
+    ],
+    [
+     "does",
+     0.64,
+     0.76
+    ],
+    [
+     "Sandy",
+     0.76,
+     1.15
+    ],
+    [
+     "close",
+     1.15,
+     1.41
+    ],
+    [
+     "her",
+     1.41,
+     1.52
+    ],
+    [
+     "nose?",
+     1.52,
+     2.09
+    ],
+    [
+     "When",
+     2.55,
+     2.69
+    ],
+    [
+     "it",
+     2.69,
+     2.78
+    ],
+    [
+     "is",
+     2.78,
+     2.93
+    ],
+    [
+     "windy,",
+     2.93,
+     3.55
+    ],
+    [
+     "or",
+     3.69,
+     3.91
+    ],
+    [
+     "when",
+     3.91,
+     4.1
+    ],
+    [
+     "she",
+     4.1,
+     4.36
+    ],
+    [
+     "eats?",
+     4.36,
+     4.83
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "When it is windy! Whoosh! Her nose closes tight.",
+   "t0": 51.875,
+   "t1": 55.9375,
+   "v0": 52.046166666666664,
+   "dur": 3.664041666666667,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.16
+    ],
+    [
+     "it",
+     0.16,
+     0.27
+    ],
+    [
+     "is",
+     0.27,
+     0.46
+    ],
+    [
+     "windy!",
+     0.46,
+     1.03
+    ],
+    [
+     "Whoosh!",
+     1.25,
+     1.77
+    ],
+    [
+     "Her",
+     2.02,
+     2.14
+    ],
+    [
+     "nose",
+     2.14,
+     2.56
+    ],
+    [
+     "closes",
+     2.56,
+     3.13
+    ],
+    [
+     "tight.",
+     3.13,
+     3.66
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "windy: close",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "The wind stops. Her nose opens. Ahh!",
+   "t0": 55.9375,
+   "t1": 59.6875,
+   "v0": 56.25020833333333,
+   "dur": 3.1647083333333335,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "wind",
+     0.12,
+     0.48
+    ],
+    [
+     "stops.",
+     0.48,
+     1.14
+    ],
+    [
+     "Her",
+     1.27,
+     1.38
+    ],
+    [
+     "nose",
+     1.38,
+     1.81
+    ],
+    [
+     "opens.",
+     1.81,
+     2.46
+    ],
+    [
+     "Ahh!",
+     2.7,
+     3.16
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the wind stops",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "Hmm. What keeps the sand out of her eyes? Long eyelashes, or a hat?",
+   "t0": 59.6875,
+   "t1": 68.125,
+   "v0": 59.95491666666667,
+   "dur": 4.683916666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.52
+    ],
+    [
+     "What",
+     0.52,
+     0.66
+    ],
+    [
+     "keeps",
+     0.66,
+     0.93
+    ],
+    [
+     "the",
+     0.93,
+     1.02
+    ],
+    [
+     "sand",
+     1.02,
+     1.43
+    ],
+    [
+     "out",
+     1.43,
+     1.52
+    ],
+    [
+     "of",
+     1.52,
+     1.6
+    ],
+    [
+     "her",
+     1.6,
+     1.75
+    ],
+    [
+     "eyes?",
+     1.75,
+     2.28
+    ],
+    [
+     "Long",
+     2.7,
+     3.07
+    ],
+    [
+     "eyelashes,",
+     3.07,
+     3.95
+    ],
+    [
+     "or",
+     3.95,
+     4.12
+    ],
+    [
+     "a",
+     4.12,
+     4.15
+    ],
+    [
+     "hat?",
+     4.15,
+     4.68
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Long eyelashes! They keep the blowing sand out of her eyes. Blink!",
+   "t0": 68.125,
+   "t1": 73.4375,
+   "v0": 68.37883333333335,
+   "dur": 4.634375,
+   "words": [
+    [
+     "Long",
+     0.01,
+     0.39
+    ],
+    [
+     "eyelashes!",
+     0.39,
+     1.25
+    ],
+    [
+     "They",
+     1.45,
+     1.55
+    ],
+    [
+     "keep",
+     1.55,
+     1.8
+    ],
+    [
+     "the",
+     1.8,
+     1.89
+    ],
+    [
+     "blowing",
+     1.89,
+     2.38
+    ],
+    [
+     "sand",
+     2.38,
+     2.87
+    ],
+    [
+     "out",
+     2.87,
+     2.96
+    ],
+    [
+     "of",
+     2.96,
+     3.04
+    ],
+    [
+     "her",
+     3.04,
+     3.19
+    ],
+    [
+     "eyes.",
+     3.19,
+     3.72
+    ],
+    [
+     "Blink!",
+     4.04,
+     4.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: long eyelashes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Blink your eyes, like Sandy. Blink, blink, blink!",
+   "t0": 73.4375,
+   "t1": 80.3125,
+   "v0": 73.55320833333336,
+   "dur": 3.5532083333333335,
+   "words": [
+    [
+     "Blink",
+     0.03,
+     0.35
+    ],
+    [
+     "your",
+     0.35,
+     0.54
+    ],
+    [
+     "eyes,",
+     0.54,
+     0.99
+    ],
+    [
+     "like",
+     0.99,
+     1.17
+    ],
+    [
+     "Sandy.",
+     1.17,
+     1.82
+    ],
+    [
+     "Blink,",
+     2.17,
+     2.62
+    ],
+    [
+     "blink,",
+     2.62,
+     3.02
+    ],
+    [
+     "blink!",
+     3.02,
+     3.55
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "blink like Sandy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "Say it with me. A camel can close its nose!",
+   "t0": 80.3125,
+   "t1": 84.0625,
+   "v0": 80.44641666666669,
+   "dur": 3.19725,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "A",
+     1.27,
+     1.3
+    ],
+    [
+     "camel",
+     1.3,
+     1.78
+    ],
+    [
+     "can",
+     1.78,
+     1.97
+    ],
+    [
+     "close",
+     1.97,
+     2.36
+    ],
+    [
+     "its",
+     2.36,
+     2.54
+    ],
+    [
+     "nose!",
+     2.54,
+     3.197
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: close its nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "Quick check! Can a camel close its nose? Yes, or no?",
+   "t0": 84.0625,
+   "t1": 91.25,
+   "v0": 84.1836666666667,
+   "dur": 3.5882916666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.54
+    ],
+    [
+     "Can",
+     0.54,
+     0.77
+    ],
+    [
+     "a",
+     0.77,
+     0.81
+    ],
+    [
+     "camel",
+     0.81,
+     1.26
+    ],
+    [
+     "close",
+     1.26,
+     1.56
+    ],
+    [
+     "its",
+     1.56,
+     1.72
+    ],
+    [
+     "nose?",
+     1.72,
+     2.26
+    ],
+    [
+     "Yes,",
+     2.58,
+     3.04
+    ],
+    [
+     "or",
+     3.04,
+     3.17
+    ],
+    [
+     "no?",
+     3.17,
+     3.588
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "wind",
+   "say": "Yes! Super, friends!",
+   "t0": 91.25,
+   "t1": 93.60712500000004,
+   "v0": 91.51195833333337,
+   "dur": 1.6751666666666667,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.63
+    ],
+    [
+     "Super,",
+     0.63,
+     1.04
+    ],
+    [
+     "friends!",
+     1.04,
+     1.67
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

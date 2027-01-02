@@ -1,0 +1,2017 @@
+{
+ "id": "zc_ep50_short1",
+ "total": 90.70454166666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625
+ ],
+ "plan": {
+  "length": 90.7,
+  "shots": 14,
+  "visual_changes": 84,
+  "mean_gap": 1.08,
+  "longest_gap": 3.69,
+  "longest_gap_at": 63.1,
+  "over_6s": [],
+  "places": [
+   "farm_dawn"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.7,
+  "first_words_at": 0.42,
+  "shot_mean": 6.48,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "236/236",
+  "sync": {
+   "pauses_checked": 23,
+   "onset_err_mean_ms": 30.0,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the farm at sunrise hook: why so much sniffing?"
+  ],
+  [
+   0.02,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   0.1,
+   "action",
+   "Rosie puts her nose down"
+  ],
+  [
+   0.3,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   2.39,
+   "word",
+   "?"
+  ],
+  [
+   5.31,
+   "new shot",
+   "the farm at sunrise sunrise: a funny sound"
+  ],
+  [
+   5.33,
+   "action",
+   "clover looks sleepy"
+  ],
+  [
+   5.51,
+   "action",
+   "clover walks"
+  ],
+  [
+   5.66,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   8.66,
+   "action",
+   "milo flies"
+  ],
+  [
+   11.74,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   14.06,
+   "new shot",
+   "the farm at sunrise Clover: who's making that noise?"
+  ],
+  [
+   14.08,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   14.23,
+   "word",
+   "SNUFFLE!"
+  ],
+  [
+   16.16,
+   "action",
+   "clover hops"
+  ],
+  [
+   18.98,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   20.62,
+   "new shot",
+   "the farm at sunrise a pig with her nose down"
+  ],
+  [
+   20.64,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   20.73,
+   "action",
+   "clover walks"
+  ],
+  [
+   21.49,
+   "action",
+   "milo flies"
+  ],
+  [
+   22.77,
+   "action",
+   "rosie walks"
+  ],
+  [
+   24.69,
+   "word",
+   "A PINK PIG!"
+  ],
+  [
+   26.76,
+   "action",
+   "Rosie puts her nose down"
+  ],
+  [
+   28.18,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   29.06,
+   "new shot",
+   "the farm at sunrise Rosie: I'm Rosie"
+  ],
+  [
+   29.08,
+   "action",
+   "rosie looks wow"
+  ],
+  [
+   29.11,
+   "action",
+   "Rosie lifts her head"
+  ],
+  [
+   29.93,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   30.8,
+   "word",
+   "ROSIE!"
+  ],
+  [
+   33.68,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   35.62,
+   "new shot",
+   "the farm at sunrise Clover: hello, Rosie"
+  ],
+  [
+   35.65,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   35.86,
+   "action",
+   "clover hops"
+  ],
+  [
+   37.5,
+   "word",
+   "HELLO!"
+  ],
+  [
+   41.17,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   42.19,
+   "new shot",
+   "the farm at sunrise Clover: you're not even looking"
+  ],
+  [
+   42.21,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   44.97,
+   "action",
+   "clover hops"
+  ],
+  [
+   44.97,
+   "word",
+   "NOT LOOKING?"
+  ],
+  [
+   45.48,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   46.25,
+   "new shot",
+   "the farm at sunrise Rosie: my nose is wonderful"
+  ],
+  [
+   46.27,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   47.42,
+   "action",
+   "Rosie blinks"
+  ],
+  [
+   50.79,
+   "action",
+   "rosie hops"
+  ],
+  [
+   50.79,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   50.79,
+   "word",
+   "WONDERFUL NOSE!"
+  ],
+  [
+   51.88,
+   "new shot",
+   "the farm at sunrise fact: a great sense of smell"
+  ],
+  [
+   51.9,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   54.59,
+   "action",
+   "the smell drifts"
+  ],
+  [
+   54.59,
+   "picture",
+   "wf"
+  ],
+  [
+   54.59,
+   "word",
+   "GREAT SENSE OF SMELL"
+  ],
+  [
+   55.47,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   58.96,
+   "word",
+   "THE BEST NOSE!"
+  ],
+  [
+   59.56,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   60.31,
+   "new place",
+   "the picture board (blue) fact: the nostrils are on the snout"
+  ],
+  [
+   63.1,
+   "action",
+   "the nostrils sniff"
+  ],
+  [
+   63.1,
+   "word",
+   "TWO NOSTRILS"
+  ],
+  [
+   66.79,
+   "action",
+   "the nostrils sniff"
+  ],
+  [
+   67.81,
+   "new place",
+   "the farm at sunrise Clover tries to sniff"
+  ],
+  [
+   67.83,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   69.04,
+   "action",
+   "Clover sniffs"
+  ],
+  [
+   70.79,
+   "action",
+   "clover hops"
+  ],
+  [
+   73.01,
+   "word",
+   "JUST FLOWERS!"
+  ],
+  [
+   74.69,
+   "new shot",
+   "the farm at sunrise Rosie: something yummy under the ground"
+  ],
+  [
+   74.71,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   74.79,
+   "action",
+   "Rosie puts her nose down"
+  ],
+  [
+   74.89,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   76.68,
+   "action",
+   "the smell drifts"
+  ],
+  [
+   76.68,
+   "picture",
+   "wf"
+  ],
+  [
+   78.24,
+   "action",
+   "rosie looks wow"
+  ],
+  [
+   78.24,
+   "word",
+   "UNDER THE GROUND!"
+  ],
+  [
+   79.38,
+   "new shot",
+   "the farm at sunrise Milo: how will you get it out?"
+  ],
+  [
+   79.39,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   79.55,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   82.11,
+   "word",
+   "HOW?"
+  ],
+  [
+   82.37,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   83.44,
+   "new shot",
+   "the farm at sunrise Rosie: follow me"
+  ],
+  [
+   83.46,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   83.46,
+   "action",
+   "rosie looks happy"
+  ],
+  [
+   83.91,
+   "action",
+   "sniff, sniff"
+  ],
+  [
+   87.5,
+   "action",
+   "clover hops"
+  ],
+  [
+   87.5,
+   "word",
+   "FOLLOW ME!"
+  ],
+  [
+   88.04,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   88.58,
+   "action",
+   "rosie walks"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "farm_dawn",
+   "say": "Why does this pig keep sniffing the grass? Look at her pink nose go!",
+   "t0": 0.0,
+   "t1": 5.3125,
+   "v0": 0.42,
+   "dur": 4.586791666666667,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.28
+    ],
+    [
+     "does",
+     0.28,
+     0.48
+    ],
+    [
+     "this",
+     0.48,
+     0.71
+    ],
+    [
+     "pig",
+     0.71,
+     1.05
+    ],
+    [
+     "keep",
+     1.05,
+     1.38
+    ],
+    [
+     "sniffing",
+     1.38,
+     1.9
+    ],
+    [
+     "the",
+     1.9,
+     1.97
+    ],
+    [
+     "grass?",
+     1.97,
+     2.62
+    ],
+    [
+     "Look",
+     2.98,
+     3.18
+    ],
+    [
+     "at",
+     3.18,
+     3.24
+    ],
+    [
+     "her",
+     3.24,
+     3.36
+    ],
+    [
+     "pink",
+     3.36,
+     3.73
+    ],
+    [
+     "nose",
+     3.73,
+     4.13
+    ],
+    [
+     "go!",
+     4.13,
+     4.587
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why so much sniffing?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "The sun is just coming up over the farm. Clover is still a little sleepy, when she hears a funny sound by the fence.",
+   "t0": 5.3125,
+   "t1": 14.0625,
+   "v0": 5.546791666666667,
+   "dur": 8.029875,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "sun",
+     0.11,
+     0.61
+    ],
+    [
+     "is",
+     0.61,
+     0.83
+    ],
+    [
+     "just",
+     0.83,
+     1.06
+    ],
+    [
+     "coming",
+     1.06,
+     1.44
+    ],
+    [
+     "up",
+     1.44,
+     1.61
+    ],
+    [
+     "over",
+     1.61,
+     1.79
+    ],
+    [
+     "the",
+     1.79,
+     1.88
+    ],
+    [
+     "farm.",
+     1.88,
+     2.45
+    ],
+    [
+     "Clover",
+     3.11,
+     3.62
+    ],
+    [
+     "is",
+     3.62,
+     3.79
+    ],
+    [
+     "still",
+     3.79,
+     4.24
+    ],
+    [
+     "a",
+     4.24,
+     4.27
+    ],
+    [
+     "little",
+     4.27,
+     4.52
+    ],
+    [
+     "sleepy,",
+     4.52,
+     5.19
+    ],
+    [
+     "when",
+     5.53,
+     5.65
+    ],
+    [
+     "she",
+     5.65,
+     5.85
+    ],
+    [
+     "hears",
+     5.85,
+     6.14
+    ],
+    [
+     "a",
+     6.14,
+     6.19
+    ],
+    [
+     "funny",
+     6.19,
+     6.7
+    ],
+    [
+     "sound",
+     6.7,
+     7.16
+    ],
+    [
+     "by",
+     7.16,
+     7.34
+    ],
+    [
+     "the",
+     7.34,
+     7.43
+    ],
+    [
+     "fence.",
+     7.43,
+     8.03
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "sunrise: a funny sound",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "Snuffle, snort, sniff! Who's making that noise, Milo? It sounds like a tickly sneeze!",
+   "t0": 14.0625,
+   "t1": 20.625,
+   "v0": 14.116666666666667,
+   "dur": 6.008416666666666,
+   "words": [
+    [
+     "Snuffle,",
+     0.11,
+     0.6
+    ],
+    [
+     "snort,",
+     0.6,
+     1.13
+    ],
+    [
+     "sniff!",
+     1.13,
+     1.64
+    ],
+    [
+     "Who's",
+     2.04,
+     2.22
+    ],
+    [
+     "making",
+     2.22,
+     2.52
+    ],
+    [
+     "that",
+     2.52,
+     2.71
+    ],
+    [
+     "noise,",
+     2.71,
+     3.2
+    ],
+    [
+     "Milo?",
+     3.2,
+     3.72
+    ],
+    [
+     "It",
+     4.21,
+     4.35
+    ],
+    [
+     "sounds",
+     4.35,
+     4.66
+    ],
+    [
+     "like",
+     4.66,
+     4.81
+    ],
+    [
+     "a",
+     4.81,
+     4.86
+    ],
+    [
+     "tickly",
+     4.86,
+     5.3
+    ],
+    [
+     "sneeze!",
+     5.3,
+     6.008
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover: who's making that noise?",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "So they tiptoe closer. There, by the fence, a pink pig is walking along, with her nose right down by the grass.",
+   "t0": 20.625,
+   "t1": 29.0625,
+   "v0": 20.665083333333335,
+   "dur": 8.199791666666666,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.15
+    ],
+    [
+     "they",
+     0.15,
+     0.3
+    ],
+    [
+     "tiptoe",
+     0.3,
+     0.82
+    ],
+    [
+     "closer.",
+     0.82,
+     1.52
+    ],
+    [
+     "There,",
+     2.1,
+     2.45
+    ],
+    [
+     "by",
+     2.45,
+     2.69
+    ],
+    [
+     "the",
+     2.69,
+     2.77
+    ],
+    [
+     "fence,",
+     2.77,
+     3.38
+    ],
+    [
+     "a",
+     3.48,
+     3.56
+    ],
+    [
+     "pink",
+     3.56,
+     4.02
+    ],
+    [
+     "pig",
+     4.02,
+     4.42
+    ],
+    [
+     "is",
+     4.42,
+     4.57
+    ],
+    [
+     "walking",
+     4.57,
+     5.03
+    ],
+    [
+     "along,",
+     5.03,
+     5.54
+    ],
+    [
+     "with",
+     5.84,
+     5.99
+    ],
+    [
+     "her",
+     5.99,
+     6.09
+    ],
+    [
+     "nose",
+     6.09,
+     6.61
+    ],
+    [
+     "right",
+     6.61,
+     6.95
+    ],
+    [
+     "down",
+     6.95,
+     7.28
+    ],
+    [
+     "by",
+     7.28,
+     7.43
+    ],
+    [
+     "the",
+     7.43,
+     7.51
+    ],
+    [
+     "grass.",
+     7.51,
+     8.2
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "a pig with her nose down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "Oh! Good morning! I'm Rosie. I'm looking for my breakfast, and my snout always knows the way.",
+   "t0": 29.0625,
+   "t1": 35.625,
+   "v0": 29.404875000000004,
+   "dur": 5.9042916666666665,
+   "words": [
+    [
+     "Oh!",
+     0.01,
+     0.32
+    ],
+    [
+     "Good",
+     0.32,
+     0.53
+    ],
+    [
+     "morning!",
+     0.53,
+     1.03
+    ],
+    [
+     "I'm",
+     1.21,
+     1.4
+    ],
+    [
+     "Rosie.",
+     1.4,
+     2.02
+    ],
+    [
+     "I'm",
+     2.52,
+     2.66
+    ],
+    [
+     "looking",
+     2.66,
+     2.95
+    ],
+    [
+     "for",
+     2.95,
+     3.09
+    ],
+    [
+     "my",
+     3.09,
+     3.27
+    ],
+    [
+     "breakfast,",
+     3.27,
+     3.97
+    ],
+    [
+     "and",
+     3.97,
+     4.14
+    ],
+    [
+     "my",
+     4.14,
+     4.28
+    ],
+    [
+     "snout",
+     4.28,
+     4.79
+    ],
+    [
+     "always",
+     4.79,
+     5.18
+    ],
+    [
+     "knows",
+     5.18,
+     5.44
+    ],
+    [
+     "the",
+     5.44,
+     5.53
+    ],
+    [
+     "way.",
+     5.53,
+     5.9
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Rosie: I'm Rosie",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "Hello, Rosie! I'm Clover, and this is my friend Milo. What are you having for breakfast?",
+   "t0": 35.625,
+   "t1": 42.1875,
+   "v0": 35.84916666666667,
+   "dur": 6.038625,
+   "words": [
+    [
+     "Hello,",
+     0.01,
+     0.51
+    ],
+    [
+     "Rosie!",
+     0.51,
+     1.11
+    ],
+    [
+     "I'm",
+     1.48,
+     1.65
+    ],
+    [
+     "Clover,",
+     1.65,
+     2.27
+    ],
+    [
+     "and",
+     2.27,
+     2.52
+    ],
+    [
+     "this",
+     2.52,
+     2.74
+    ],
+    [
+     "is",
+     2.74,
+     2.89
+    ],
+    [
+     "my",
+     2.89,
+     3.05
+    ],
+    [
+     "friend",
+     3.05,
+     3.44
+    ],
+    [
+     "Milo.",
+     3.44,
+     3.98
+    ],
+    [
+     "What",
+     4.56,
+     4.67
+    ],
+    [
+     "are",
+     4.67,
+     4.7
+    ],
+    [
+     "you",
+     4.7,
+     4.85
+    ],
+    [
+     "having",
+     4.85,
+     5.17
+    ],
+    [
+     "for",
+     5.17,
+     5.32
+    ],
+    [
+     "breakfast?",
+     5.32,
+     6.039
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover: hello, Rosie",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "Your snout? But Rosie, you're not even looking where you're going!",
+   "t0": 42.1875,
+   "t1": 46.25,
+   "v0": 42.42779166666667,
+   "dur": 3.5592916666666667,
+   "words": [
+    [
+     "Your",
+     0.0,
+     0.2
+    ],
+    [
+     "snout?",
+     0.2,
+     0.82
+    ],
+    [
+     "But",
+     1.22,
+     1.35
+    ],
+    [
+     "Rosie,",
+     1.35,
+     2.1
+    ],
+    [
+     "you're",
+     2.1,
+     2.2
+    ],
+    [
+     "not",
+     2.2,
+     2.36
+    ],
+    [
+     "even",
+     2.36,
+     2.54
+    ],
+    [
+     "looking",
+     2.54,
+     2.84
+    ],
+    [
+     "where",
+     2.84,
+     2.93
+    ],
+    [
+     "you're",
+     2.93,
+     3.05
+    ],
+    [
+     "going!",
+     3.05,
+     3.559
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover: you're not even looking",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "That's right. My eyes don't see very well. But my nose? My nose is wonderful!",
+   "t0": 46.25,
+   "t1": 51.875,
+   "v0": 46.52708333333334,
+   "dur": 4.869458333333333,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.25
+    ],
+    [
+     "right.",
+     0.25,
+     0.66
+    ],
+    [
+     "My",
+     0.66,
+     0.89
+    ],
+    [
+     "eyes",
+     0.89,
+     1.21
+    ],
+    [
+     "don't",
+     1.21,
+     1.38
+    ],
+    [
+     "see",
+     1.38,
+     1.55
+    ],
+    [
+     "very",
+     1.55,
+     1.81
+    ],
+    [
+     "well.",
+     1.81,
+     2.22
+    ],
+    [
+     "But",
+     2.67,
+     2.81
+    ],
+    [
+     "my",
+     2.81,
+     2.98
+    ],
+    [
+     "nose?",
+     2.98,
+     3.61
+    ],
+    [
+     "My",
+     3.61,
+     3.78
+    ],
+    [
+     "nose",
+     3.78,
+     4.12
+    ],
+    [
+     "is",
+     4.12,
+     4.26
+    ],
+    [
+     "wonderful!",
+     4.26,
+     4.869
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Rosie: my nose is wonderful",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "Pigs don't see very well, but they have a great sense of smell. No animal on the farm can smell better than a pig!",
+   "t0": 51.875,
+   "t1": 60.3125,
+   "v0": 51.93654166666667,
+   "dur": 8.11525,
+   "words": [
+    [
+     "Pigs",
+     0.0,
+     0.49
+    ],
+    [
+     "don't",
+     0.49,
+     0.7
+    ],
+    [
+     "see",
+     0.7,
+     0.92
+    ],
+    [
+     "very",
+     0.92,
+     1.29
+    ],
+    [
+     "well,",
+     1.29,
+     1.75
+    ],
+    [
+     "but",
+     2.08,
+     2.23
+    ],
+    [
+     "they",
+     2.23,
+     2.37
+    ],
+    [
+     "have",
+     2.37,
+     2.59
+    ],
+    [
+     "a",
+     2.59,
+     2.65
+    ],
+    [
+     "great",
+     2.65,
+     3.11
+    ],
+    [
+     "sense",
+     3.11,
+     3.47
+    ],
+    [
+     "of",
+     3.47,
+     3.53
+    ],
+    [
+     "smell.",
+     3.53,
+     4.05
+    ],
+    [
+     "No",
+     4.79,
+     5.1
+    ],
+    [
+     "animal",
+     5.1,
+     5.63
+    ],
+    [
+     "on",
+     5.63,
+     5.77
+    ],
+    [
+     "the",
+     5.77,
+     5.84
+    ],
+    [
+     "farm",
+     5.84,
+     6.34
+    ],
+    [
+     "can",
+     6.34,
+     6.55
+    ],
+    [
+     "smell",
+     6.55,
+     7.02
+    ],
+    [
+     "better",
+     7.02,
+     7.41
+    ],
+    [
+     "than",
+     7.41,
+     7.57
+    ],
+    [
+     "a",
+     7.57,
+     7.62
+    ],
+    [
+     "pig!",
+     7.62,
+     8.11
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: a great sense of smell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Look at the end of her snout. Her two nostrils are right there, on the very tip, ready for sniffing!",
+   "t0": 60.3125,
+   "t1": 67.8125,
+   "v0": 60.59179166666667,
+   "dur": 6.881083333333334,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.28
+    ],
+    [
+     "at",
+     0.28,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.5
+    ],
+    [
+     "end",
+     0.5,
+     0.73
+    ],
+    [
+     "of",
+     0.73,
+     0.81
+    ],
+    [
+     "her",
+     0.81,
+     0.92
+    ],
+    [
+     "snout.",
+     0.92,
+     1.54
+    ],
+    [
+     "Her",
+     2.09,
+     2.25
+    ],
+    [
+     "two",
+     2.25,
+     2.51
+    ],
+    [
+     "nostrils",
+     2.51,
+     3.24
+    ],
+    [
+     "are",
+     3.24,
+     3.38
+    ],
+    [
+     "right",
+     3.38,
+     3.74
+    ],
+    [
+     "there,",
+     3.74,
+     4.15
+    ],
+    [
+     "on",
+     4.42,
+     4.59
+    ],
+    [
+     "the",
+     4.59,
+     4.67
+    ],
+    [
+     "very",
+     4.67,
+     5.14
+    ],
+    [
+     "tip,",
+     5.14,
+     5.74
+    ],
+    [
+     "ready",
+     5.74,
+     6.04
+    ],
+    [
+     "for",
+     6.04,
+     6.2
+    ],
+    [
+     "sniffing!",
+     6.2,
+     6.88
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: the nostrils are on the snout",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "Let me try! Sniff, sniff, sniff... Hee hee! I can only smell the pretty flowers, Rosie.",
+   "t0": 67.8125,
+   "t1": 74.6875,
+   "v0": 68.01287500000001,
+   "dur": 6.199375,
+   "words": [
+    [
+     "Let",
+     0.01,
+     0.14
+    ],
+    [
+     "me",
+     0.14,
+     0.25
+    ],
+    [
+     "try!",
+     0.25,
+     0.8
+    ],
+    [
+     "Sniff,",
+     1.03,
+     1.45
+    ],
+    [
+     "sniff,",
+     1.45,
+     1.85
+    ],
+    [
+     "sniff...",
+     1.85,
+     2.28
+    ],
+    [
+     "Hee",
+     2.78,
+     2.9
+    ],
+    [
+     "hee!",
+     2.9,
+     3.31
+    ],
+    [
+     "I",
+     3.74,
+     3.83
+    ],
+    [
+     "can",
+     3.83,
+     3.98
+    ],
+    [
+     "only",
+     3.98,
+     4.23
+    ],
+    [
+     "smell",
+     4.23,
+     4.61
+    ],
+    [
+     "the",
+     4.61,
+     4.69
+    ],
+    [
+     "pretty",
+     4.69,
+     5.0
+    ],
+    [
+     "flowers,",
+     5.0,
+     5.64
+    ],
+    [
+     "Rosie.",
+     5.64,
+     6.199
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover tries to sniff",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "Sniff, sniff! I smell something yummy. And it's hiding under the ground!",
+   "t0": 74.6875,
+   "t1": 79.375,
+   "v0": 74.75225000000002,
+   "dur": 4.2515,
+   "words": [
+    [
+     "Sniff,",
+     0.01,
+     0.36
+    ],
+    [
+     "sniff!",
+     0.36,
+     0.87
+    ],
+    [
+     "I",
+     1.02,
+     1.12
+    ],
+    [
+     "smell",
+     1.12,
+     1.48
+    ],
+    [
+     "something",
+     1.48,
+     1.93
+    ],
+    [
+     "yummy.",
+     1.93,
+     2.37
+    ],
+    [
+     "And",
+     2.78,
+     2.9
+    ],
+    [
+     "it's",
+     2.9,
+     3.03
+    ],
+    [
+     "hiding",
+     3.03,
+     3.49
+    ],
+    [
+     "under",
+     3.49,
+     3.64
+    ],
+    [
+     "the",
+     3.64,
+     3.72
+    ],
+    [
+     "ground!",
+     3.72,
+     4.25
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Rosie: something yummy under the ground",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "Under the ground? But how will you ever get it out, Rosie?",
+   "t0": 79.375,
+   "t1": 83.4375,
+   "v0": 79.54375000000003,
+   "dur": 3.4575833333333335,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.31
+    ],
+    [
+     "the",
+     0.31,
+     0.41
+    ],
+    [
+     "ground?",
+     0.41,
+     1.07
+    ],
+    [
+     "But",
+     1.37,
+     1.51
+    ],
+    [
+     "how",
+     1.51,
+     1.74
+    ],
+    [
+     "will",
+     1.74,
+     1.88
+    ],
+    [
+     "you",
+     1.88,
+     1.99
+    ],
+    [
+     "ever",
+     1.99,
+     2.26
+    ],
+    [
+     "get",
+     2.26,
+     2.48
+    ],
+    [
+     "it",
+     2.48,
+     2.57
+    ],
+    [
+     "out,",
+     2.57,
+     2.83
+    ],
+    [
+     "Rosie?",
+     2.83,
+     3.458
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: how will you get it out?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm_dawn",
+   "say": "With my snout, of course! It's the best digger on the farm. Follow me, friends, breakfast is this way!",
+   "t0": 83.4375,
+   "t1": 90.30454166666671,
+   "v0": 83.54133333333337,
+   "dur": 6.343208333333333,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.18
+    ],
+    [
+     "my",
+     0.18,
+     0.37
+    ],
+    [
+     "snout,",
+     0.37,
+     0.82
+    ],
+    [
+     "of",
+     0.82,
+     0.91
+    ],
+    [
+     "course!",
+     0.91,
+     1.45
+    ],
+    [
+     "It's",
+     1.72,
+     1.9
+    ],
+    [
+     "the",
+     1.9,
+     1.99
+    ],
+    [
+     "best",
+     1.99,
+     2.31
+    ],
+    [
+     "digger",
+     2.31,
+     2.62
+    ],
+    [
+     "on",
+     2.62,
+     2.74
+    ],
+    [
+     "the",
+     2.74,
+     2.81
+    ],
+    [
+     "farm.",
+     2.81,
+     3.33
+    ],
+    [
+     "Follow",
+     3.96,
+     4.29
+    ],
+    [
+     "me,",
+     4.29,
+     4.5
+    ],
+    [
+     "friends,",
+     4.5,
+     5.04
+    ],
+    [
+     "breakfast",
+     5.04,
+     5.6
+    ],
+    [
+     "is",
+     5.6,
+     5.74
+    ],
+    [
+     "this",
+     5.74,
+     5.97
+    ],
+    [
+     "way!",
+     5.97,
+     6.34
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Rosie: follow me",
+   "who": "rosie",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

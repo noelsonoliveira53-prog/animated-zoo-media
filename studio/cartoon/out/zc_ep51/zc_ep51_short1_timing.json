@@ -1,0 +1,2020 @@
+{
+ "id": "zc_ep51_short1",
+ "total": 91.82108333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.8,
+  "shots": 14,
+  "visual_changes": 72,
+  "mean_gap": 1.28,
+  "longest_gap": 5.55,
+  "longest_gap_at": 16.8,
+  "over_6s": [],
+  "places": [
+   "opensea_eve",
+   "rainbowreef_eve"
+  ],
+  "picture_boards": [
+   "paper_sea",
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 91.8,
+  "first_words_at": 0.42,
+  "shot_mean": 6.56,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "248/248",
+  "sync": {
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 25.0,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the open blue sea in the evening hook: why swim up before bed?"
+  ],
+  [
+   0.02,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   0.1,
+   "action",
+   "Tula comes up"
+  ],
+  [
+   4.79,
+   "word",
+   "?"
+  ],
+  [
+   5.62,
+   "new place",
+   "the rainbow reef in the evening sunset: a big yawn"
+  ],
+  [
+   5.72,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   5.72,
+   "action",
+   "Tula swims"
+  ],
+  [
+   5.83,
+   "word",
+   "SUNSET"
+  ],
+  [
+   7.41,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   10.22,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   12.2,
+   "action",
+   "tula nods"
+  ],
+  [
+   15.2,
+   "action",
+   "Tula yawns"
+  ],
+  [
+   15.2,
+   "action",
+   "tula looks sleepy"
+  ],
+  [
+   15.2,
+   "word",
+   "YAWN!"
+  ],
+  [
+   16.25,
+   "new shot",
+   "the rainbow reef in the evening Milo: is it bedtime?"
+  ],
+  [
+   16.27,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   16.78,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   22.33,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   22.33,
+   "word",
+   "A NEST?"
+  ],
+  [
+   23.26,
+   "action",
+   "milo hops"
+  ],
+  [
+   24.06,
+   "new shot",
+   "the rainbow reef in the evening Tula: I sleep under the water"
+  ],
+  [
+   24.08,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   27.01,
+   "action",
+   "tula nods"
+  ],
+  [
+   29.36,
+   "word",
+   "UNDER THE WATER!"
+  ],
+  [
+   30.62,
+   "new shot",
+   "the rainbow reef in the evening Milo: you can't breathe there"
+  ],
+  [
+   30.64,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   30.79,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   33.65,
+   "action",
+   "milo hops"
+  ],
+  [
+   33.65,
+   "word",
+   "NO AIR?"
+  ],
+  [
+   35.0,
+   "new shot",
+   "the rainbow reef in the evening Tula: I breathe air"
+  ],
+  [
+   35.02,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   35.56,
+   "action",
+   "tula nods"
+  ],
+  [
+   37.31,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   37.63,
+   "word",
+   "BREATHES AIR"
+  ],
+  [
+   42.5,
+   "new place",
+   "the open blue sea in the evening up to the top"
+  ],
+  [
+   42.52,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   42.6,
+   "action",
+   "Tula paddles"
+  ],
+  [
+   42.6,
+   "action",
+   "Tula swims"
+  ],
+  [
+   42.99,
+   "word",
+   "UP, UP, UP!"
+  ],
+  [
+   46.35,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   46.35,
+   "word",
+   "TO THE TOP!"
+  ],
+  [
+   50.62,
+   "new shot",
+   "the open blue sea in the evening her head pops out: a breath"
+  ],
+  [
+   50.65,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   50.67,
+   "action",
+   "Tula comes up"
+  ],
+  [
+   50.74,
+   "word",
+   "POP!"
+  ],
+  [
+   54.48,
+   "picture",
+   "pf"
+  ],
+  [
+   54.91,
+   "word",
+   "A BIG BREATH!"
+  ],
+  [
+   56.25,
+   "new place",
+   "the picture board (air and water) fact: they come up for air"
+  ],
+  [
+   57.32,
+   "word",
+   "NOT UNDER WATER"
+  ],
+  [
+   61.84,
+   "word",
+   "UP FOR AIR!"
+  ],
+  [
+   62.5,
+   "new place",
+   "the open blue sea in the evening Milo: a long time?"
+  ],
+  [
+   62.52,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   62.6,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   66.47,
+   "word",
+   "A LONG TIME?"
+  ],
+  [
+   67.81,
+   "new shot",
+   "the open blue sea in the evening Tula: one breath lasts for hours"
+  ],
+  [
+   67.83,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   68.46,
+   "action",
+   "tula nods"
+  ],
+  [
+   72.21,
+   "word",
+   "FOR HOURS!"
+  ],
+  [
+   73.12,
+   "new place",
+   "the picture board (blue) fact: a resting turtle holds its breath for hours"
+  ],
+  [
+   75.53,
+   "word",
+   "HOLDS ITS BREATH"
+  ],
+  [
+   76.12,
+   "action",
+   "the clock's hand goes round and round"
+  ],
+  [
+   76.12,
+   "word",
+   "HOURS!"
+  ],
+  [
+   78.07,
+   "action",
+   "the clock's hand goes round and round"
+  ],
+  [
+   80.62,
+   "new place",
+   "the open blue sea in the evening Milo: where is your bed?"
+  ],
+  [
+   80.64,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   81.44,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   82.8,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   82.8,
+   "word",
+   "WHERE?"
+  ],
+  [
+   84.06,
+   "new shot",
+   "the open blue sea in the evening Tula: let's find my bed"
+  ],
+  [
+   84.08,
+   "action",
+   "tula looks happy"
+  ],
+  [
+   85.3,
+   "word",
+   "QUIET AND COSY"
+  ],
+  [
+   88.99,
+   "action",
+   "Tula dives down"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "opensea_eve",
+   "say": "Why does this sea turtle swim all the way up to the top, right before bed?",
+   "t0": 0.0,
+   "t1": 5.625,
+   "v0": 0.42,
+   "dur": 4.776208333333333,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.28
+    ],
+    [
+     "does",
+     0.28,
+     0.48
+    ],
+    [
+     "this",
+     0.48,
+     0.69
+    ],
+    [
+     "sea",
+     0.69,
+     0.96
+    ],
+    [
+     "turtle",
+     0.96,
+     1.41
+    ],
+    [
+     "swim",
+     1.41,
+     1.92
+    ],
+    [
+     "all",
+     1.92,
+     2.21
+    ],
+    [
+     "the",
+     2.21,
+     2.29
+    ],
+    [
+     "way",
+     2.29,
+     2.53
+    ],
+    [
+     "up",
+     2.53,
+     2.64
+    ],
+    [
+     "to",
+     2.64,
+     2.76
+    ],
+    [
+     "the",
+     2.76,
+     2.83
+    ],
+    [
+     "top,",
+     2.83,
+     3.38
+    ],
+    [
+     "right",
+     3.76,
+     4.05
+    ],
+    [
+     "before",
+     4.05,
+     4.37
+    ],
+    [
+     "bed?",
+     4.37,
+     4.776
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why swim up before bed?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef_eve",
+   "say": "The sun is going down over the reef. Tula has been swimming and munching seagrass all day long, and now she gives a big, slow yawn.",
+   "t0": 5.625,
+   "t1": 16.25,
+   "v0": 5.736208333333333,
+   "dur": 10.027541666666666,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "sun",
+     0.09,
+     0.5
+    ],
+    [
+     "is",
+     0.5,
+     0.67
+    ],
+    [
+     "going",
+     0.67,
+     1.05
+    ],
+    [
+     "down",
+     1.05,
+     1.38
+    ],
+    [
+     "over",
+     1.38,
+     1.56
+    ],
+    [
+     "the",
+     1.56,
+     1.67
+    ],
+    [
+     "reef.",
+     1.67,
+     2.14
+    ],
+    [
+     "Tula",
+     2.83,
+     3.14
+    ],
+    [
+     "has",
+     3.14,
+     3.4
+    ],
+    [
+     "been",
+     3.4,
+     3.63
+    ],
+    [
+     "swimming",
+     3.63,
+     4.31
+    ],
+    [
+     "and",
+     4.31,
+     4.48
+    ],
+    [
+     "munching",
+     4.48,
+     5.04
+    ],
+    [
+     "seagrass",
+     5.04,
+     5.81
+    ],
+    [
+     "all",
+     5.81,
+     6.19
+    ],
+    [
+     "day",
+     6.19,
+     6.46
+    ],
+    [
+     "long,",
+     6.46,
+     6.94
+    ],
+    [
+     "and",
+     7.35,
+     7.47
+    ],
+    [
+     "now",
+     7.47,
+     7.81
+    ],
+    [
+     "she",
+     7.81,
+     8.01
+    ],
+    [
+     "gives",
+     8.01,
+     8.25
+    ],
+    [
+     "a",
+     8.25,
+     8.3
+    ],
+    [
+     "big,",
+     8.3,
+     8.75
+    ],
+    [
+     "slow",
+     8.94,
+     9.46
+    ],
+    [
+     "yawn.",
+     9.46,
+     10.028
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "sunset: a big yawn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef_eve",
+   "say": "What a big yawn, Tula! Is it bedtime for sea turtles, too? I sleep in my cosy nest, up in a tree.",
+   "t0": 16.25,
+   "t1": 24.0625,
+   "v0": 16.30375,
+   "dur": 7.476791666666666,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.14
+    ],
+    [
+     "a",
+     0.14,
+     0.19
+    ],
+    [
+     "big",
+     0.19,
+     0.48
+    ],
+    [
+     "yawn,",
+     0.48,
+     0.92
+    ],
+    [
+     "Tula!",
+     0.92,
+     1.47
+    ],
+    [
+     "Is",
+     1.87,
+     2.0
+    ],
+    [
+     "it",
+     2.0,
+     2.1
+    ],
+    [
+     "bedtime",
+     2.1,
+     2.7
+    ],
+    [
+     "for",
+     2.7,
+     2.86
+    ],
+    [
+     "sea",
+     2.86,
+     3.2
+    ],
+    [
+     "turtles,",
+     3.2,
+     3.74
+    ],
+    [
+     "too?",
+     3.74,
+     4.17
+    ],
+    [
+     "I",
+     4.68,
+     4.83
+    ],
+    [
+     "sleep",
+     4.83,
+     5.2
+    ],
+    [
+     "in",
+     5.2,
+     5.27
+    ],
+    [
+     "my",
+     5.27,
+     5.42
+    ],
+    [
+     "cosy",
+     5.42,
+     6.03
+    ],
+    [
+     "nest,",
+     6.03,
+     6.63
+    ],
+    [
+     "up",
+     6.63,
+     6.81
+    ],
+    [
+     "in",
+     6.81,
+     6.91
+    ],
+    [
+     "a",
+     6.91,
+     6.96
+    ],
+    [
+     "tree.",
+     6.96,
+     7.477
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: is it bedtime?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef_eve",
+   "say": "It's nearly bedtime! But I don't sleep in a tree, Milo. I sleep down here, under the water.",
+   "t0": 24.0625,
+   "t1": 30.625,
+   "v0": 24.32054166666667,
+   "dur": 5.907708333333333,
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.27
+    ],
+    [
+     "nearly",
+     0.27,
+     0.59
+    ],
+    [
+     "bedtime!",
+     0.59,
+     1.4
+    ],
+    [
+     "But",
+     1.66,
+     1.82
+    ],
+    [
+     "I",
+     1.82,
+     1.91
+    ],
+    [
+     "don't",
+     1.91,
+     2.18
+    ],
+    [
+     "sleep",
+     2.18,
+     2.57
+    ],
+    [
+     "in",
+     2.57,
+     2.64
+    ],
+    [
+     "a",
+     2.64,
+     2.69
+    ],
+    [
+     "tree,",
+     2.69,
+     3.04
+    ],
+    [
+     "Milo.",
+     3.04,
+     3.68
+    ],
+    [
+     "I",
+     3.93,
+     4.04
+    ],
+    [
+     "sleep",
+     4.04,
+     4.43
+    ],
+    [
+     "down",
+     4.43,
+     4.72
+    ],
+    [
+     "here,",
+     4.72,
+     5.04
+    ],
+    [
+     "under",
+     5.04,
+     5.21
+    ],
+    [
+     "the",
+     5.21,
+     5.3
+    ],
+    [
+     "water.",
+     5.3,
+     5.908
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: I sleep under the water",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef_eve",
+   "say": "Under the water? But Tula, you can't breathe under the water!",
+   "t0": 30.625,
+   "t1": 35.0,
+   "v0": 30.768250000000005,
+   "dur": 3.9556666666666667,
+   "words": [
+    [
+     "Under",
+     0.02,
+     0.34
+    ],
+    [
+     "the",
+     0.34,
+     0.44
+    ],
+    [
+     "water?",
+     0.44,
+     1.03
+    ],
+    [
+     "But",
+     1.45,
+     1.65
+    ],
+    [
+     "Tula,",
+     1.65,
+     2.23
+    ],
+    [
+     "you",
+     2.43,
+     2.51
+    ],
+    [
+     "can't",
+     2.51,
+     2.88
+    ],
+    [
+     "breathe",
+     2.88,
+     3.2
+    ],
+    [
+     "under",
+     3.2,
+     3.35
+    ],
+    [
+     "the",
+     3.35,
+     3.44
+    ],
+    [
+     "water!",
+     3.44,
+     3.956
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: you can't breathe there",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rainbowreef_eve",
+   "say": "That's true! I'm a reptile, and I breathe air, just like you. So before bed, I always go up for one big breath.",
+   "t0": 35.0,
+   "t1": 42.5,
+   "v0": 35.263916666666674,
+   "dur": 6.848333333333334,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.3
+    ],
+    [
+     "true!",
+     0.3,
+     0.82
+    ],
+    [
+     "I'm",
+     0.82,
+     1.0
+    ],
+    [
+     "a",
+     1.0,
+     1.05
+    ],
+    [
+     "reptile,",
+     1.05,
+     1.81
+    ],
+    [
+     "and",
+     1.81,
+     1.94
+    ],
+    [
+     "I",
+     1.94,
+     2.05
+    ],
+    [
+     "breathe",
+     2.05,
+     2.37
+    ],
+    [
+     "air,",
+     2.37,
+     2.68
+    ],
+    [
+     "just",
+     2.68,
+     2.93
+    ],
+    [
+     "like",
+     2.93,
+     3.19
+    ],
+    [
+     "you.",
+     3.19,
+     3.44
+    ],
+    [
+     "So",
+     3.98,
+     4.13
+    ],
+    [
+     "before",
+     4.13,
+     4.5
+    ],
+    [
+     "bed,",
+     4.5,
+     4.85
+    ],
+    [
+     "I",
+     4.85,
+     4.99
+    ],
+    [
+     "always",
+     4.99,
+     5.28
+    ],
+    [
+     "go",
+     5.28,
+     5.5
+    ],
+    [
+     "up",
+     5.5,
+     5.65
+    ],
+    [
+     "for",
+     5.65,
+     5.77
+    ],
+    [
+     "one",
+     5.77,
+     6.06
+    ],
+    [
+     "big",
+     6.06,
+     6.31
+    ],
+    [
+     "breath.",
+     6.31,
+     6.848
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: I breathe air",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "opensea_eve",
+   "say": "So up, up, up swims Tula, all the way to the top of the sea, where the water meets the evening sky.",
+   "t0": 42.5,
+   "t1": 50.625,
+   "v0": 42.65225000000001,
+   "dur": 7.550666666666666,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.34
+    ],
+    [
+     "up,",
+     0.34,
+     0.67
+    ],
+    [
+     "up,",
+     0.67,
+     1.08
+    ],
+    [
+     "up",
+     1.08,
+     1.27
+    ],
+    [
+     "swims",
+     1.27,
+     1.87
+    ],
+    [
+     "Tula,",
+     1.87,
+     2.42
+    ],
+    [
+     "all",
+     2.85,
+     3.1
+    ],
+    [
+     "the",
+     3.1,
+     3.19
+    ],
+    [
+     "way",
+     3.19,
+     3.5
+    ],
+    [
+     "to",
+     3.5,
+     3.61
+    ],
+    [
+     "the",
+     3.61,
+     3.7
+    ],
+    [
+     "top",
+     3.7,
+     4.11
+    ],
+    [
+     "of",
+     4.11,
+     4.22
+    ],
+    [
+     "the",
+     4.22,
+     4.31
+    ],
+    [
+     "sea,",
+     4.31,
+     4.85
+    ],
+    [
+     "where",
+     5.24,
+     5.35
+    ],
+    [
+     "the",
+     5.35,
+     5.44
+    ],
+    [
+     "water",
+     5.44,
+     5.92
+    ],
+    [
+     "meets",
+     5.92,
+     6.29
+    ],
+    [
+     "the",
+     6.29,
+     6.47
+    ],
+    [
+     "evening",
+     6.47,
+     6.9
+    ],
+    [
+     "sky.",
+     6.9,
+     7.55
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "up to the top",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "opensea_eve",
+   "say": "Pop! Her head comes out of the water, and she takes a big, deep breath of air.",
+   "t0": 50.625,
+   "t1": 56.25,
+   "v0": 50.74291666666667,
+   "dur": 5.087666666666666,
+   "words": [
+    [
+     "Pop!",
+     0.0,
+     0.6
+    ],
+    [
+     "Her",
+     0.6,
+     0.72
+    ],
+    [
+     "head",
+     0.72,
+     0.99
+    ],
+    [
+     "comes",
+     0.99,
+     1.36
+    ],
+    [
+     "out",
+     1.36,
+     1.46
+    ],
+    [
+     "of",
+     1.46,
+     1.52
+    ],
+    [
+     "the",
+     1.52,
+     1.59
+    ],
+    [
+     "water,",
+     1.59,
+     2.15
+    ],
+    [
+     "and",
+     2.55,
+     2.68
+    ],
+    [
+     "she",
+     2.68,
+     2.8
+    ],
+    [
+     "takes",
+     2.8,
+     3.16
+    ],
+    [
+     "a",
+     3.16,
+     3.21
+    ],
+    [
+     "big,",
+     3.21,
+     3.74
+    ],
+    [
+     "deep",
+     3.74,
+     4.17
+    ],
+    [
+     "breath",
+     4.17,
+     4.52
+    ],
+    [
+     "of",
+     4.52,
+     4.62
+    ],
+    [
+     "air.",
+     4.62,
+     5.088
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "her head pops out: a breath",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_sea",
+   "say": "Sea turtles can't breathe under the water. They must come up to the top of the sea for air.",
+   "t0": 56.25,
+   "t1": 62.5,
+   "v0": 56.370583333333336,
+   "dur": 5.895208333333334,
+   "words": [
+    [
+     "Sea",
+     0.01,
+     0.33
+    ],
+    [
+     "turtles",
+     0.33,
+     0.95
+    ],
+    [
+     "can't",
+     0.95,
+     1.36
+    ],
+    [
+     "breathe",
+     1.36,
+     1.83
+    ],
+    [
+     "under",
+     1.83,
+     2.02
+    ],
+    [
+     "the",
+     2.02,
+     2.11
+    ],
+    [
+     "water.",
+     2.11,
+     2.69
+    ],
+    [
+     "They",
+     3.18,
+     3.29
+    ],
+    [
+     "must",
+     3.29,
+     3.68
+    ],
+    [
+     "come",
+     3.68,
+     3.92
+    ],
+    [
+     "up",
+     3.92,
+     4.06
+    ],
+    [
+     "to",
+     4.06,
+     4.18
+    ],
+    [
+     "the",
+     4.18,
+     4.26
+    ],
+    [
+     "top",
+     4.26,
+     4.67
+    ],
+    [
+     "of",
+     4.67,
+     4.79
+    ],
+    [
+     "the",
+     4.79,
+     4.88
+    ],
+    [
+     "sea",
+     4.88,
+     5.25
+    ],
+    [
+     "for",
+     5.25,
+     5.47
+    ],
+    [
+     "air.",
+     5.47,
+     5.89
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: they come up for air",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "opensea_eve",
+   "say": "One big breath, and now you can stay under the water for a long time?",
+   "t0": 62.5,
+   "t1": 67.8125,
+   "v0": 62.80579166666667,
+   "dur": 4.573125,
+   "words": [
+    [
+     "One",
+     0.0,
+     0.36
+    ],
+    [
+     "big",
+     0.36,
+     0.62
+    ],
+    [
+     "breath,",
+     0.62,
+     1.19
+    ],
+    [
+     "and",
+     1.46,
+     1.62
+    ],
+    [
+     "now",
+     1.62,
+     2.0
+    ],
+    [
+     "you",
+     2.0,
+     2.18
+    ],
+    [
+     "can",
+     2.18,
+     2.34
+    ],
+    [
+     "stay",
+     2.34,
+     2.7
+    ],
+    [
+     "under",
+     2.7,
+     2.84
+    ],
+    [
+     "the",
+     2.84,
+     2.94
+    ],
+    [
+     "water",
+     2.94,
+     3.38
+    ],
+    [
+     "for",
+     3.38,
+     3.62
+    ],
+    [
+     "a",
+     3.62,
+     3.66
+    ],
+    [
+     "long",
+     3.66,
+     4.04
+    ],
+    [
+     "time?",
+     4.04,
+     4.57
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: a long time?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "opensea_eve",
+   "say": "A very long time! When I'm resting, one big breath lasts me for hours.",
+   "t0": 67.8125,
+   "t1": 73.125,
+   "v0": 67.91891666666668,
+   "dur": 4.914208333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.14
+    ],
+    [
+     "very",
+     0.14,
+     0.54
+    ],
+    [
+     "long",
+     0.54,
+     0.84
+    ],
+    [
+     "time!",
+     0.84,
+     1.39
+    ],
+    [
+     "When",
+     1.83,
+     1.95
+    ],
+    [
+     "I'm",
+     1.95,
+     2.09
+    ],
+    [
+     "resting,",
+     2.09,
+     2.72
+    ],
+    [
+     "one",
+     2.72,
+     2.96
+    ],
+    [
+     "big",
+     2.96,
+     3.17
+    ],
+    [
+     "breath",
+     3.17,
+     3.55
+    ],
+    [
+     "lasts",
+     3.55,
+     3.97
+    ],
+    [
+     "me",
+     3.97,
+     4.1
+    ],
+    [
+     "for",
+     4.1,
+     4.29
+    ],
+    [
+     "hours.",
+     4.29,
+     4.91
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: one breath lasts for hours",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A resting sea turtle can hold its breath for hours and hours. Round and round goes the clock!",
+   "t0": 73.125,
+   "t1": 80.625,
+   "v0": 73.37312500000002,
+   "dur": 6.869625,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "resting",
+     0.1,
+     0.66
+    ],
+    [
+     "sea",
+     0.66,
+     0.95
+    ],
+    [
+     "turtle",
+     0.95,
+     1.58
+    ],
+    [
+     "can",
+     1.58,
+     1.74
+    ],
+    [
+     "hold",
+     1.74,
+     1.99
+    ],
+    [
+     "its",
+     1.99,
+     2.16
+    ],
+    [
+     "breath",
+     2.16,
+     2.53
+    ],
+    [
+     "for",
+     2.53,
+     2.75
+    ],
+    [
+     "hours",
+     2.75,
+     3.34
+    ],
+    [
+     "and",
+     3.34,
+     3.51
+    ],
+    [
+     "hours.",
+     3.51,
+     4.12
+    ],
+    [
+     "Round",
+     4.7,
+     5.22
+    ],
+    [
+     "and",
+     5.22,
+     5.38
+    ],
+    [
+     "round",
+     5.38,
+     5.91
+    ],
+    [
+     "goes",
+     5.91,
+     6.22
+    ],
+    [
+     "the",
+     6.22,
+     6.3
+    ],
+    [
+     "clock!",
+     6.3,
+     6.87
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: a resting turtle holds its breath for hours",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "opensea_eve",
+   "say": "Hours? Wow! Then where is your bed, Tula?",
+   "t0": 80.625,
+   "t1": 84.0625,
+   "v0": 80.78275000000002,
+   "dur": 2.7997083333333332,
+   "words": [
+    [
+     "Hours?",
+     0.08,
+     0.66
+    ],
+    [
+     "Wow!",
+     0.66,
+     1.18
+    ],
+    [
+     "Then",
+     1.47,
+     1.64
+    ],
+    [
+     "where",
+     1.64,
+     1.81
+    ],
+    [
+     "is",
+     1.81,
+     1.93
+    ],
+    [
+     "your",
+     1.93,
+     2.02
+    ],
+    [
+     "bed,",
+     2.02,
+     2.32
+    ],
+    [
+     "Tula?",
+     2.32,
+     2.8
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: where is your bed?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "opensea_eve",
+   "say": "Somewhere quiet and cosy, where I won't float away. Come on, Milo! Let's find it before it gets dark.",
+   "t0": 84.0625,
+   "t1": 91.42108333333336,
+   "v0": 84.12245833333336,
+   "dur": 6.878625,
+   "words": [
+    [
+     "Somewhere",
+     0.01,
+     0.48
+    ],
+    [
+     "quiet",
+     0.48,
+     1.04
+    ],
+    [
+     "and",
+     1.04,
+     1.18
+    ],
+    [
+     "cosy,",
+     1.18,
+     1.71
+    ],
+    [
+     "where",
+     1.71,
+     1.92
+    ],
+    [
+     "I",
+     1.92,
+     2.02
+    ],
+    [
+     "won't",
+     2.02,
+     2.25
+    ],
+    [
+     "float",
+     2.25,
+     2.6
+    ],
+    [
+     "away.",
+     2.6,
+     3.08
+    ],
+    [
+     "Come",
+     3.7,
+     3.96
+    ],
+    [
+     "on,",
+     3.96,
+     4.18
+    ],
+    [
+     "Milo!",
+     4.18,
+     4.74
+    ],
+    [
+     "Let's",
+     4.87,
+     5.14
+    ],
+    [
+     "find",
+     5.14,
+     5.45
+    ],
+    [
+     "it",
+     5.45,
+     5.58
+    ],
+    [
+     "before",
+     5.58,
+     5.92
+    ],
+    [
+     "it",
+     5.92,
+     5.99
+    ],
+    [
+     "gets",
+     5.99,
+     6.29
+    ],
+    [
+     "dark.",
+     6.29,
+     6.879
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Tula: let's find my bed",
+   "who": "tula",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

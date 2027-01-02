@@ -1,0 +1,1883 @@
+{
+ "id": "gc_ep23_short2",
+ "total": 87.69687500000003,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.7,
+  "shots": 14,
+  "visual_changes": 66,
+  "mean_gap": 1.33,
+  "longest_gap": 5.76,
+  "longest_gap_at": 12.5,
+  "over_6s": [],
+  "places": [
+   "gmount",
+   "ghills"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 87.7,
+  "first_words_at": 0.42,
+  "shot_mean": 6.26,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "228/228",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 23.3,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: salt from rocks?"
+  ],
+  [
+   0.1,
+   "action",
+   "it appears"
+  ],
+  [
+   0.1,
+   "action",
+   "the rain falls"
+  ],
+  [
+   1.81,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new place",
+   "the rocky mountain top where the stream begins the mountain top"
+  ],
+  [
+   3.85,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   4.05,
+   "action",
+   "pal flies"
+  ],
+  [
+   9.44,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   9.44,
+   "word",
+   "ROCKS!"
+  ],
+  [
+   10.94,
+   "new shot",
+   "the rocky mountain top where the stream begins Pal: the stream begins"
+  ],
+  [
+   12.47,
+   "action",
+   "it pulses"
+  ],
+  [
+   12.47,
+   "word",
+   "A STREAM!"
+  ],
+  [
+   18.23,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   19.06,
+   "new shot",
+   "the rocky mountain top where the stream begins Gizmo: a rain cloud"
+  ],
+  [
+   19.26,
+   "action",
+   "it drifts"
+  ],
+  [
+   21.81,
+   "action",
+   "gizmo points"
+  ],
+  [
+   21.81,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   21.81,
+   "word",
+   "RAIN CLOUD"
+  ],
+  [
+   24.06,
+   "new shot",
+   "the rocky mountain top where the stream begins the rain falls"
+  ],
+  [
+   24.16,
+   "action",
+   "it appears"
+  ],
+  [
+   24.16,
+   "action",
+   "the rain falls"
+  ],
+  [
+   24.26,
+   "word",
+   "PITTER, PATTER!"
+  ],
+  [
+   27.75,
+   "action",
+   "tiny bits ride down the stream"
+  ],
+  [
+   30.0,
+   "new place",
+   "the picture board (blueprint) board: rain dissolves salt"
+  ],
+  [
+   30.1,
+   "action",
+   "it appears"
+  ],
+  [
+   30.1,
+   "action",
+   "the rain falls"
+  ],
+  [
+   35.41,
+   "action",
+   "tiny bits of salt come out of the rock"
+  ],
+  [
+   36.99,
+   "word",
+   "SALT FROM ROCKS"
+  ],
+  [
+   39.38,
+   "new place",
+   "the rocky mountain top where the stream begins Pal: so tiny"
+  ],
+  [
+   39.4,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   41.07,
+   "action",
+   "pal hops"
+  ],
+  [
+   41.07,
+   "word",
+   "SO TINY!"
+  ],
+  [
+   43.12,
+   "new shot",
+   "the rocky mountain top where the stream begins Gizmo: zoom screen"
+  ],
+  [
+   43.73,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   43.73,
+   "word",
+   "ZOOM!"
+  ],
+  [
+   45.16,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   47.81,
+   "new place",
+   "the picture board (blueprint) board: the zoomed raindrop"
+  ],
+  [
+   48.11,
+   "action",
+   "the tiny bits of salt in the drop"
+  ],
+  [
+   48.11,
+   "word",
+   "THERE!"
+  ],
+  [
+   51.95,
+   "action",
+   "it pulses"
+  ],
+  [
+   54.06,
+   "new place",
+   "the rocky mountain top where the stream begins Pal: along for a ride"
+  ],
+  [
+   54.08,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   56.56,
+   "action",
+   "pal hops"
+  ],
+  [
+   56.56,
+   "action",
+   "pal moves the arms"
+  ],
+  [
+   56.56,
+   "word",
+   "WHEE!"
+  ],
+  [
+   57.5,
+   "new place",
+   "the hills with a river down the river to the sea"
+  ],
+  [
+   57.7,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   57.9,
+   "action",
+   "pal flies"
+  ],
+  [
+   62.08,
+   "action",
+   "pal hops"
+  ],
+  [
+   65.15,
+   "action",
+   "arrows down the river to the sea"
+  ],
+  [
+   65.15,
+   "word",
+   "TO THE SEA!"
+  ],
+  [
+   65.94,
+   "new place",
+   "the picture board (blueprint) board: four billion tons"
+  ],
+  [
+   71.5,
+   "word",
+   "4 BILLION TONS!"
+  ],
+  [
+   72.09,
+   "action",
+   "salt from every river into the sea"
+  ],
+  [
+   74.38,
+   "new place",
+   "the rocky mountain top where the stream begins Pal: how does the sea get so salty?"
+  ],
+  [
+   74.39,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   75.27,
+   "action",
+   "pal hops"
+  ],
+  [
+   77.45,
+   "action",
+   "pal looks sad"
+  ],
+  [
+   82.0,
+   "action",
+   "pal points"
+  ],
+  [
+   82.0,
+   "word",
+   "SO SALTY?"
+  ],
+  [
+   83.12,
+   "new shot",
+   "the rocky mountain top where the stream begins Gizmo: the sun's secret trick"
+  ],
+  [
+   83.63,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   84.1,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   84.1,
+   "word",
+   "A SECRET TRICK!"
+  ],
+  [
+   85.1,
+   "action",
+   "gizmo flies"
+  ],
+  [
+   85.1,
+   "action",
+   "pal flies"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Can rain take salt out of a rock? Look closely!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.0874166666666665,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.16
+    ],
+    [
+     "rain",
+     0.16,
+     0.48
+    ],
+    [
+     "take",
+     0.48,
+     0.75
+    ],
+    [
+     "salt",
+     0.75,
+     1.17
+    ],
+    [
+     "out",
+     1.17,
+     1.27
+    ],
+    [
+     "of",
+     1.27,
+     1.35
+    ],
+    [
+     "a",
+     1.35,
+     1.39
+    ],
+    [
+     "rock?",
+     1.39,
+     1.85
+    ],
+    [
+     "Look",
+     2.24,
+     2.41
+    ],
+    [
+     "closely!",
+     2.41,
+     3.087
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: salt from rocks?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Up, up, up they fly, to the top of the mountain. The air is cool, and there are rocks everywhere.",
+   "t0": 3.75,
+   "t1": 10.9375,
+   "v0": 4.047416666666666,
+   "dur": 6.581916666666666,
+   "words": [
+    [
+     "Up,",
+     0.01,
+     0.22
+    ],
+    [
+     "up,",
+     0.22,
+     0.51
+    ],
+    [
+     "up",
+     0.51,
+     0.67
+    ],
+    [
+     "they",
+     0.67,
+     0.83
+    ],
+    [
+     "fly,",
+     0.83,
+     1.4
+    ],
+    [
+     "to",
+     1.4,
+     1.52
+    ],
+    [
+     "the",
+     1.52,
+     1.6
+    ],
+    [
+     "top",
+     1.6,
+     1.91
+    ],
+    [
+     "of",
+     1.91,
+     2.01
+    ],
+    [
+     "the",
+     2.01,
+     2.08
+    ],
+    [
+     "mountain.",
+     2.08,
+     2.75
+    ],
+    [
+     "The",
+     3.31,
+     3.49
+    ],
+    [
+     "air",
+     3.49,
+     3.83
+    ],
+    [
+     "is",
+     3.83,
+     3.98
+    ],
+    [
+     "cool,",
+     3.98,
+     4.72
+    ],
+    [
+     "and",
+     4.91,
+     5.08
+    ],
+    [
+     "there",
+     5.08,
+     5.28
+    ],
+    [
+     "are",
+     5.28,
+     5.39
+    ],
+    [
+     "rocks",
+     5.39,
+     5.88
+    ],
+    [
+     "everywhere.",
+     5.88,
+     6.58
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the mountain top",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Look, Gizmo! A little stream, trickling down between the rocks. This is where the river begins! But I can't see any salt.",
+   "t0": 10.9375,
+   "t1": 19.0625,
+   "v0": 11.16933333333333,
+   "dur": 7.5917916666666665,
+   "words": [
+    [
+     "Look,",
+     0.01,
+     0.27
+    ],
+    [
+     "Gizmo!",
+     0.27,
+     0.88
+    ],
+    [
+     "A",
+     1.0,
+     1.06
+    ],
+    [
+     "little",
+     1.06,
+     1.3
+    ],
+    [
+     "stream,",
+     1.3,
+     1.89
+    ],
+    [
+     "trickling",
+     1.89,
+     2.39
+    ],
+    [
+     "down",
+     2.39,
+     2.64
+    ],
+    [
+     "between",
+     2.64,
+     2.91
+    ],
+    [
+     "the",
+     2.91,
+     2.99
+    ],
+    [
+     "rocks.",
+     2.99,
+     3.56
+    ],
+    [
+     "This",
+     4.11,
+     4.34
+    ],
+    [
+     "is",
+     4.34,
+     4.5
+    ],
+    [
+     "where",
+     4.5,
+     4.68
+    ],
+    [
+     "the",
+     4.68,
+     4.79
+    ],
+    [
+     "river",
+     4.79,
+     5.06
+    ],
+    [
+     "begins!",
+     5.06,
+     5.74
+    ],
+    [
+     "But",
+     6.12,
+     6.23
+    ],
+    [
+     "I",
+     6.23,
+     6.31
+    ],
+    [
+     "can't",
+     6.31,
+     6.66
+    ],
+    [
+     "see",
+     6.66,
+     6.89
+    ],
+    [
+     "any",
+     6.89,
+     7.06
+    ],
+    [
+     "salt.",
+     7.06,
+     7.59
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: the stream begins",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Wait and watch, Pal. A rain cloud is coming over the mountain.",
+   "t0": 19.0625,
+   "t1": 24.0625,
+   "v0": 19.301125,
+   "dur": 4.419708333333333,
+   "words": [
+    [
+     "Wait",
+     0.0,
+     0.35
+    ],
+    [
+     "and",
+     0.35,
+     0.46
+    ],
+    [
+     "watch,",
+     0.46,
+     0.94
+    ],
+    [
+     "Pal.",
+     0.94,
+     1.49
+    ],
+    [
+     "A",
+     1.97,
+     2.03
+    ],
+    [
+     "rain",
+     2.03,
+     2.51
+    ],
+    [
+     "cloud",
+     2.51,
+     3.07
+    ],
+    [
+     "is",
+     3.07,
+     3.21
+    ],
+    [
+     "coming",
+     3.21,
+     3.54
+    ],
+    [
+     "over",
+     3.54,
+     3.73
+    ],
+    [
+     "the",
+     3.73,
+     3.83
+    ],
+    [
+     "mountain.",
+     3.83,
+     4.42
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: a rain cloud",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Pitter, patter! The rain falls on the rocks, and runs down into the little stream.",
+   "t0": 24.0625,
+   "t1": 30.0,
+   "v0": 24.260833333333334,
+   "dur": 5.538458333333334,
+   "words": [
+    [
+     "Pitter,",
+     0.0,
+     0.33
+    ],
+    [
+     "patter!",
+     0.33,
+     0.92
+    ],
+    [
+     "The",
+     1.45,
+     1.53
+    ],
+    [
+     "rain",
+     1.53,
+     1.97
+    ],
+    [
+     "falls",
+     1.97,
+     2.5
+    ],
+    [
+     "on",
+     2.5,
+     2.64
+    ],
+    [
+     "the",
+     2.64,
+     2.71
+    ],
+    [
+     "rocks,",
+     2.71,
+     3.34
+    ],
+    [
+     "and",
+     3.34,
+     3.49
+    ],
+    [
+     "runs",
+     3.49,
+     3.99
+    ],
+    [
+     "down",
+     3.99,
+     4.42
+    ],
+    [
+     "into",
+     4.42,
+     4.59
+    ],
+    [
+     "the",
+     4.59,
+     4.69
+    ],
+    [
+     "little",
+     4.69,
+     4.93
+    ],
+    [
+     "stream.",
+     4.93,
+     5.538
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the rain falls",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Rain water is a tiny bit acidic. So, little by little, it dissolves tiny bits of salt right out of the rocks!",
+   "t0": 30.0,
+   "t1": 39.375,
+   "v0": 30.33929166666667,
+   "dur": 8.594833333333334,
+   "words": [
+    [
+     "Rain",
+     0.01,
+     0.5
+    ],
+    [
+     "water",
+     0.5,
+     0.94
+    ],
+    [
+     "is",
+     0.94,
+     1.08
+    ],
+    [
+     "a",
+     1.08,
+     1.16
+    ],
+    [
+     "tiny",
+     1.16,
+     1.75
+    ],
+    [
+     "bit",
+     1.75,
+     1.92
+    ],
+    [
+     "acidic.",
+     1.92,
+     2.56
+    ],
+    [
+     "So,",
+     3.1,
+     3.67
+    ],
+    [
+     "little",
+     3.67,
+     3.9
+    ],
+    [
+     "by",
+     3.9,
+     4.18
+    ],
+    [
+     "little,",
+     4.18,
+     4.58
+    ],
+    [
+     "it",
+     4.95,
+     5.07
+    ],
+    [
+     "dissolves",
+     5.07,
+     5.7
+    ],
+    [
+     "tiny",
+     5.7,
+     6.22
+    ],
+    [
+     "bits",
+     6.22,
+     6.53
+    ],
+    [
+     "of",
+     6.53,
+     6.65
+    ],
+    [
+     "salt",
+     6.65,
+     7.12
+    ],
+    [
+     "right",
+     7.12,
+     7.52
+    ],
+    [
+     "out",
+     7.52,
+     7.69
+    ],
+    [
+     "of",
+     7.69,
+     7.8
+    ],
+    [
+     "the",
+     7.8,
+     7.87
+    ],
+    [
+     "rocks!",
+     7.87,
+     8.59
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: rain dissolves salt",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Out of the rocks? But they're so tiny! How can we see them?",
+   "t0": 39.375,
+   "t1": 43.125,
+   "v0": 39.47412500000001,
+   "dur": 3.3161666666666667,
+   "words": [
+    [
+     "Out",
+     0.04,
+     0.18
+    ],
+    [
+     "of",
+     0.18,
+     0.26
+    ],
+    [
+     "the",
+     0.26,
+     0.35
+    ],
+    [
+     "rocks?",
+     0.35,
+     0.93
+    ],
+    [
+     "But",
+     1.03,
+     1.17
+    ],
+    [
+     "they're",
+     1.17,
+     1.32
+    ],
+    [
+     "so",
+     1.32,
+     1.6
+    ],
+    [
+     "tiny!",
+     1.6,
+     2.21
+    ],
+    [
+     "How",
+     2.35,
+     2.57
+    ],
+    [
+     "can",
+     2.57,
+     2.71
+    ],
+    [
+     "we",
+     2.71,
+     2.81
+    ],
+    [
+     "see",
+     2.81,
+     3.03
+    ],
+    [
+     "them?",
+     3.03,
+     3.316
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: so tiny",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "With my zoom screen! Beep, boop, zoom in on a raindrop...",
+   "t0": 43.125,
+   "t1": 47.8125,
+   "v0": 43.330291666666675,
+   "dur": 4.241208333333334,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.15
+    ],
+    [
+     "my",
+     0.15,
+     0.4
+    ],
+    [
+     "zoom",
+     0.4,
+     0.73
+    ],
+    [
+     "screen!",
+     0.73,
+     1.41
+    ],
+    [
+     "Beep,",
+     1.83,
+     2.13
+    ],
+    [
+     "boop,",
+     2.13,
+     2.57
+    ],
+    [
+     "zoom",
+     2.57,
+     3.03
+    ],
+    [
+     "in",
+     3.03,
+     3.13
+    ],
+    [
+     "on",
+     3.13,
+     3.28
+    ],
+    [
+     "a",
+     3.28,
+     3.31
+    ],
+    [
+     "raindrop...",
+     3.31,
+     4.24
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: zoom screen",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "There they are! Tiny bits of salt, taken from the rocks, floating in the rain water.",
+   "t0": 47.8125,
+   "t1": 54.0625,
+   "v0": 48.11150000000001,
+   "dur": 5.547458333333333,
+   "words": [
+    [
+     "There",
+     0.0,
+     0.22
+    ],
+    [
+     "they",
+     0.22,
+     0.44
+    ],
+    [
+     "are!",
+     0.44,
+     0.85
+    ],
+    [
+     "Tiny",
+     1.28,
+     1.66
+    ],
+    [
+     "bits",
+     1.66,
+     1.93
+    ],
+    [
+     "of",
+     1.93,
+     2.02
+    ],
+    [
+     "salt,",
+     2.02,
+     2.59
+    ],
+    [
+     "taken",
+     2.59,
+     2.95
+    ],
+    [
+     "from",
+     2.95,
+     3.15
+    ],
+    [
+     "the",
+     3.15,
+     3.21
+    ],
+    [
+     "rocks,",
+     3.21,
+     3.84
+    ],
+    [
+     "floating",
+     3.84,
+     4.46
+    ],
+    [
+     "in",
+     4.46,
+     4.56
+    ],
+    [
+     "the",
+     4.56,
+     4.64
+    ],
+    [
+     "rain",
+     4.64,
+     5.12
+    ],
+    [
+     "water.",
+     5.12,
+     5.547
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the zoomed raindrop",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "And the stream takes the salty bits along for a ride!",
+   "t0": 54.0625,
+   "t1": 57.5,
+   "v0": 54.19895833333334,
+   "dur": 2.9044166666666666,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.17
+    ],
+    [
+     "stream",
+     0.17,
+     0.58
+    ],
+    [
+     "takes",
+     0.58,
+     0.91
+    ],
+    [
+     "the",
+     0.91,
+     1.01
+    ],
+    [
+     "salty",
+     1.01,
+     1.54
+    ],
+    [
+     "bits",
+     1.54,
+     1.81
+    ],
+    [
+     "along",
+     1.81,
+     2.17
+    ],
+    [
+     "for",
+     2.17,
+     2.33
+    ],
+    [
+     "a",
+     2.33,
+     2.36
+    ],
+    [
+     "ride!",
+     2.36,
+     2.9
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: along for a ride",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghills",
+   "say": "Down the mountain, little streams join together, and the river grows bigger and bigger, all the way down to the sea.",
+   "t0": 57.5,
+   "t1": 65.9375,
+   "v0": 57.643375000000006,
+   "dur": 8.013916666666667,
+   "words": [
+    [
+     "Down",
+     0.01,
+     0.26
+    ],
+    [
+     "the",
+     0.26,
+     0.32
+    ],
+    [
+     "mountain,",
+     0.32,
+     0.96
+    ],
+    [
+     "little",
+     1.11,
+     1.33
+    ],
+    [
+     "streams",
+     1.33,
+     1.97
+    ],
+    [
+     "join",
+     1.97,
+     2.39
+    ],
+    [
+     "together,",
+     2.39,
+     2.95
+    ],
+    [
+     "and",
+     3.41,
+     3.53
+    ],
+    [
+     "the",
+     3.53,
+     3.6
+    ],
+    [
+     "river",
+     3.6,
+     3.95
+    ],
+    [
+     "grows",
+     3.95,
+     4.44
+    ],
+    [
+     "bigger",
+     4.44,
+     5.05
+    ],
+    [
+     "and",
+     5.05,
+     5.26
+    ],
+    [
+     "bigger,",
+     5.26,
+     5.8
+    ],
+    [
+     "all",
+     6.26,
+     6.56
+    ],
+    [
+     "the",
+     6.56,
+     6.64
+    ],
+    [
+     "way",
+     6.64,
+     6.91
+    ],
+    [
+     "down",
+     6.91,
+     7.3
+    ],
+    [
+     "to",
+     7.3,
+     7.4
+    ],
+    [
+     "the",
+     7.4,
+     7.51
+    ],
+    [
+     "sea.",
+     7.51,
+     8.01
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "down the river to the sea",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "And there are rivers all over the world. Every year, they carry about four billion tons of salt into the sea!",
+   "t0": 65.9375,
+   "t1": 74.375,
+   "v0": 66.19729166666669,
+   "dur": 7.802708333333333,
+   "words": [
+    [
+     "And",
+     0.04,
+     0.19
+    ],
+    [
+     "there",
+     0.19,
+     0.35
+    ],
+    [
+     "are",
+     0.35,
+     0.46
+    ],
+    [
+     "rivers",
+     0.46,
+     1.03
+    ],
+    [
+     "all",
+     1.03,
+     1.41
+    ],
+    [
+     "over",
+     1.41,
+     1.62
+    ],
+    [
+     "the",
+     1.62,
+     1.72
+    ],
+    [
+     "world.",
+     1.72,
+     2.39
+    ],
+    [
+     "Every",
+     3.01,
+     3.28
+    ],
+    [
+     "year,",
+     3.28,
+     3.89
+    ],
+    [
+     "they",
+     3.89,
+     4.01
+    ],
+    [
+     "carry",
+     4.01,
+     4.41
+    ],
+    [
+     "about",
+     4.41,
+     4.74
+    ],
+    [
+     "four",
+     4.74,
+     5.3
+    ],
+    [
+     "billion",
+     5.3,
+     5.89
+    ],
+    [
+     "tons",
+     5.89,
+     6.37
+    ],
+    [
+     "of",
+     6.37,
+     6.46
+    ],
+    [
+     "salt",
+     6.46,
+     7.0
+    ],
+    [
+     "into",
+     7.0,
+     7.17
+    ],
+    [
+     "the",
+     7.17,
+     7.28
+    ],
+    [
+     "sea!",
+     7.28,
+     7.8
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: four billion tons",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "Four billion tons! That's so much salt! But wait. River water has only a teeny bit. So how does the sea get so salty?",
+   "t0": 74.375,
+   "t1": 83.125,
+   "v0": 74.54000000000002,
+   "dur": 8.162833333333333,
+   "words": [
+    [
+     "Four",
+     0.0,
+     0.33
+    ],
+    [
+     "billion",
+     0.33,
+     0.73
+    ],
+    [
+     "tons!",
+     0.73,
+     1.28
+    ],
+    [
+     "That's",
+     1.45,
+     1.68
+    ],
+    [
+     "so",
+     1.68,
+     1.8
+    ],
+    [
+     "much",
+     1.8,
+     1.98
+    ],
+    [
+     "salt!",
+     1.98,
+     2.51
+    ],
+    [
+     "But",
+     2.75,
+     2.91
+    ],
+    [
+     "wait.",
+     2.91,
+     3.4
+    ],
+    [
+     "River",
+     3.86,
+     4.12
+    ],
+    [
+     "water",
+     4.12,
+     4.42
+    ],
+    [
+     "has",
+     4.42,
+     4.68
+    ],
+    [
+     "only",
+     4.68,
+     5.04
+    ],
+    [
+     "a",
+     5.04,
+     5.08
+    ],
+    [
+     "teeny",
+     5.08,
+     5.46
+    ],
+    [
+     "bit.",
+     5.46,
+     5.86
+    ],
+    [
+     "So",
+     6.19,
+     6.35
+    ],
+    [
+     "how",
+     6.35,
+     6.57
+    ],
+    [
+     "does",
+     6.57,
+     6.76
+    ],
+    [
+     "the",
+     6.76,
+     6.84
+    ],
+    [
+     "sea",
+     6.84,
+     7.11
+    ],
+    [
+     "get",
+     7.11,
+     7.3
+    ],
+    [
+     "so",
+     7.3,
+     7.46
+    ],
+    [
+     "salty?",
+     7.46,
+     8.16
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: how does the sea get so salty?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmount",
+   "say": "That's the sun's secret trick. Back to the beach, Pal!",
+   "t0": 83.125,
+   "t1": 87.29687500000003,
+   "v0": 83.24283333333337,
+   "dur": 3.6340416666666666,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.28
+    ],
+    [
+     "the",
+     0.28,
+     0.39
+    ],
+    [
+     "sun's",
+     0.39,
+     0.86
+    ],
+    [
+     "secret",
+     0.86,
+     1.36
+    ],
+    [
+     "trick.",
+     1.36,
+     1.86
+    ],
+    [
+     "Back",
+     1.86,
+     2.46
+    ],
+    [
+     "to",
+     2.46,
+     2.58
+    ],
+    [
+     "the",
+     2.58,
+     2.67
+    ],
+    [
+     "beach,",
+     2.67,
+     3.08
+    ],
+    [
+     "Pal!",
+     3.08,
+     3.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: the sun's secret trick",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

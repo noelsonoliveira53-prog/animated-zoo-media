@@ -1,0 +1,37 @@
+# za_ep58 "Who Lives in the Wiggly Sea Garden?" (cartoon adventure, Ocean week: Tula, Milo and a clownfish)
+
+Built Dec 15 2026, about 9:00-11:45 AM ET, by the scheduled 8:43 AM adventure build (https://claude.ai/code/session_014CFVfVWZeDatWYmGYNu1Ry). `upload_guard.py --next adventure`: unfinished_first empty, za_ep58, slot Dec 20 5:30 AM ET. Claimed at once (commit b2d8356).
+
+The FIRST adventure under FLOW (owner, Dec 14 2026 9:33 PM): one story told without stopping, no answer signs and no thinking pauses inside it, ONE quiz at the end (quiz.pick drew 3 questions: colour ORANGE/GREEN, stripes 3/10, do the arms bother it NO/YES; right signs on the left, right, right).
+
+## The story
+A flash of orange zips into the wiggly sea garden (hook, on frame one); Tula wants to meet whoever lives there (goal). Three obstacles of different kinds: rushing in (the water swirls and the friend dives deep), looking from the sky (the waves turn the orange into a wobbly blur), sneaking through the seagrass (a crowd of little fish swims in front of her nose). Guesses along the way: a flower, a sunbeam, seaweed, each ruled out by what happens. Low moment: "Maybe it doesn't want a friend like me" (a little sad; Milo comes close). Solution: they float and rest, Milo sees the friend always goes back to the same garden, "That garden is its home!", Tula is a kind neighbour, floats still by the door and says hello softly; the clownfish peeks out. Tula SAYS the rhyme, the tune is played by instruments. Evening, callback to the morning's question, goodnight with a little heart. Quiz, goodbye, like-and-subscribe, the main intro.
+
+## Facts
+Read at the source Dec 15 2026 about 9:05 AM ET (all five pages loaded; quotes in the episode file's docstring): National Geographic Kids, Georgia Aquarium, Aquarium of the Pacific, Ocean Conservancy, Florida Museum. Said: bright orange with three white stripes; lives among the wiggly arms (tentacles) of a sea anemone; the arms sting other fish but the clownfish isn't bothered by them; its home keeps it safe; it stays close to home. No page says a clownfish hides from a fast swimmer or comes out for a still one: that part is the story's and is not said as a fact.
+
+## New drawings (art_za_ep58.py; the owner has not seen them)
+A clownfish with three white bands outlined in black (art_za_ep24's clownfish had two stripes), a big two-layer anemone ("the wiggly sea garden") the fish hides inside, an orange blur, wobble lines, a small heart.
+
+## Checks
+- Plan check (`toon.py --plan`, FLOW gate included): exit 0, no fails after round 1 (round 1 found two stretches over 6 s at 64 s and 169 s; fixed). 339.7 s with both intros, about 310 s of its own content, 55 shots, 7 real places, 0 lines copied from the 8 adventures before it, 710/710 words placed, 54/54 cuts on the half-beat.
+- `listen.py --episode za_ep58` before rendering: no clicks; key C major; 4 CLASH lines at 167, 277 and 287 s are the lesson bed's own E over F (the known bed clash), none inside the tune shot (240-250 s). Picture looked at. listen.py measures, it does not hear: nobody has heard the voices or the tune.
+- Stills: r1 one still of every shot (55) looked at. Found and fixed: Milo cut at the frame top in the two sky shots; the blur read as a tan loaf (redrawn orange); Tula facing away and cut at the top beside the rock (moved left of the garden, cameras widened); the clownfish cut at the bottom in the stripe close-ups (camera); OTHER FISH / CLOWNFISH words overlapping and "OUCH" (changed to "OTHER FISH: NO!" / "CLOWNFISH: OKAY!": nobody is hurt); the fish crowd hidden behind the seagrass and too small; QUIZ TIME! over Milo. r2 every shot again, r3 the fixed shots plus each quiz question at its signs and frames 0.2 s / 1 s of the hook (the orange fish is whole on frame one).
+- Render 1 (4K): --check4k, pace, mark, bookends all passed; 106 frames looked at (middle and 1 s before the end of every non-intro shot, each intro shot, each quiz question 0.4 s before its end, the last frame). Found: the clownfish cut in half at the right edge in the four close Tula shots (hello, safe at home, the rhyme), and NO fish on screen in "Excuse me, little fish! I can't see past you at all"; also the borrowed reef-fish crowd has an orange-and-white fish that reads as a second clownfish. FIXED in the file (wider cameras, the crowd kept in front of Tula, that fish hidden in the three crowd shots), stills r4-r5 looked at, render 2.
+- Render 2 (4K, tmux, about 10:15-10:50 AM ET) is the final render: --check4k 3840x2160; pace_check 0 stretches over 8 s (longest 7.0 s; SAME SHOT 9 over 8 s, 31%); MARK yes; BOOKENDS yes. Corner sheet looked at: sky, water, clouds, ripples; at 2:00 a red crowd fish swims under the mark for a moment (no face, no word). 107 frames looked at (look/fin2_0-3.jpg): the clownfish whole in every shot it is in, the crowd in front of Tula's nose, every quiz reveal on the right sign (ORANGE on the left, 3 on the right, NO on the right), the rhyme shot and the tune shot as planned, the film ends on the logo with the whole cast.
+- listen.py on the file: no clicks, no silences, LUFS -15.3, true peak -1.4 dB, key C major; a short level dip at about 33 s where the first intro joins (the OPEN toon.mix_parts dip, as in every build). Picture looked at. It measures, it does not hear.
+- AV1 encode (cartoon/za_ep58.mp4, 86 MB, 339.7 s): --check4k, MARK, BOOKENDS again; 57 frames looked at (first frame, the middle of every shot, last frame): same as the render.
+- Thumbnail (brand/zoo/thumb_za_ep58.jpg, "PEEK-A-BOO!", none of the title's words): round 1 had the fish small and the word touching its fin; camera moved in, round 2 looked at full size and at 168x94: one clownfish in the pink arms, the word clear.
+- review.py PASS (its contact sheet looked at). upload_guard.py: OK TO UPLOAD (14 of 20 uploads in the last 24 hours by the commit log). Status "to_upload", slot Dec 20 5:30 AM ET; the 6:31 AM daily run uploads it and puts it into its playlists.
+
+## Not checked
+- Nobody has HEARD the voices, the pronunciation or the tune (listen.py measures only). The new clownfish and anemone drawings have not been seen by the owner.
+- No 9:16 stills: an adventure has no Shorts.
+- Frames were looked at at two moments per shot, not every frame; the moving crowd fish and the clownfish's loop were seen only at those moments.
+
+## Defects found (for docs/IMPROVE.md)
+- (za_ep58) stills r1: Milo cut at the frame top when he flies "up" (a fly target y under about 250 in a WIDE camera cuts him); a flipped Tula beside Milo's rock faced away from the garden and was cut at the top; the borrowed reef-fish crowd sat behind the seagrass prop and read too small; two words overlapping; the soft "blur" first read as a tan loaf. FIXED before render.
+- (za_ep58) render 1 frames: TCL close cameras on Tula in the reef cut the clownfish in half at the right edge (four shots); the "excuse me" shot had no fish in it (the crowd tween ran off-screen). FIXED, render 2. Rule: a close shot that names an animal keeps that animal whole in the frame; a prop that must be seen through a line keeps its tween inside the camera.
+- (za_ep58) art_za_ep24.reeffish has an orange-and-white fish (f1) that reads as a clownfish: hide #rf-f1 when a clownfish story uses the crowd. FIXED here.
+- (za_ep58) left: Tula's shell top close to the frame top in "a kind neighbour" (179-182 s); a crowd fish under the mark at 2:00.
+- OPEN, as in every build: the short level dip where the first intro joins (toon.mix_parts).

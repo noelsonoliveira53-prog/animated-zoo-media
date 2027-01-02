@@ -1,0 +1,1957 @@
+{
+ "id": "zc_ep43_short2",
+ "total": 94.62850000000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.6,
+  "shots": 16,
+  "visual_changes": 101,
+  "mean_gap": 0.94,
+  "longest_gap": 3.71,
+  "longest_gap_at": 47.3,
+  "over_6s": [],
+  "places": [
+   "shellbed",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper_pink"
+  ],
+  "questions": 9,
+  "longest_without_question": 20.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.91,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "199/199",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 28.6,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the shell bed hook: who lives in this shell?"
+  ],
+  [
+   0.02,
+   "action",
+   "the eyes go in"
+  ],
+  [
+   1.3,
+   "action",
+   "two eyes peek out"
+  ],
+  [
+   3.25,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.62,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the shell bed shell 2"
+  ],
+  [
+   4.39,
+   "action",
+   "the eyes go in"
+  ],
+  [
+   6.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   6.62,
+   "word",
+   "SWIRLY!"
+  ],
+  [
+   8.49,
+   "action",
+   "two eyes peek out"
+  ],
+  [
+   9.63,
+   "word",
+   "EYES!"
+  ],
+  [
+   11.25,
+   "new shot",
+   "the shell bed question 2a"
+  ],
+  [
+   11.65,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   11.92,
+   "sign",
+   "CRAB"
+  ],
+  [
+   12.27,
+   "sign",
+   "OWL"
+  ],
+  [
+   13.27,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   14.21,
+   "thinking dot",
+   "1"
+  ],
+  [
+   14.88,
+   "thinking dot",
+   "2"
+  ],
+  [
+   15.56,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.04,
+   "answer",
+   "CRAB"
+  ],
+  [
+   17.19,
+   "new shot",
+   "the shell bed it is the crab"
+  ],
+  [
+   17.84,
+   "word",
+   "HERMIT CRAB!"
+  ],
+  [
+   18.88,
+   "action",
+   "the crab comes out"
+  ],
+  [
+   18.88,
+   "action",
+   "the eyes come out: it is a hermit crab"
+  ],
+  [
+   20.07,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   20.07,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   22.81,
+   "new shot",
+   "the shell bed lives in a snail shell"
+  ],
+  [
+   22.86,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   26.3,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   26.78,
+   "word",
+   "SNAIL SHELL!"
+  ],
+  [
+   28.12,
+   "new place",
+   "the picture board (blue) board: soft tummy"
+  ],
+  [
+   29.07,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   29.07,
+   "word",
+   "SOFT!"
+  ],
+  [
+   30.11,
+   "action",
+   "the hard shell slides over the soft tummy"
+  ],
+  [
+   31.24,
+   "action",
+   "cs looks happy"
+  ],
+  [
+   31.24,
+   "word",
+   "SAFE!"
+  ],
+  [
+   32.19,
+   "new place",
+   "the shell bed question 2b"
+  ],
+  [
+   33.89,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   35.52,
+   "sign",
+   "HIDE"
+  ],
+  [
+   35.87,
+   "sign",
+   "FLY"
+  ],
+  [
+   38.12,
+   "thinking dot",
+   "1"
+  ],
+  [
+   38.79,
+   "thinking dot",
+   "2"
+  ],
+  [
+   39.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   39.95,
+   "answer",
+   "HIDE"
+  ],
+  [
+   41.25,
+   "new shot",
+   "the shell bed hides inside"
+  ],
+  [
+   41.47,
+   "word",
+   "HIDE!"
+  ],
+  [
+   42.88,
+   "action",
+   "only the shell is left"
+  ],
+  [
+   42.88,
+   "action",
+   "the crab goes inside its shell"
+  ],
+  [
+   42.88,
+   "action",
+   "the eyes go in"
+  ],
+  [
+   44.9,
+   "action",
+   "two eyes peek out"
+  ],
+  [
+   44.9,
+   "word",
+   "PEEK!"
+  ],
+  [
+   46.21,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   47.19,
+   "new place",
+   "the zoo at sunset curl up small"
+  ],
+  [
+   47.33,
+   "action",
+   "Milo curls up small"
+  ],
+  [
+   51.04,
+   "action",
+   "Milo peeks out"
+  ],
+  [
+   51.04,
+   "word",
+   "PEEK!"
+  ],
+  [
+   53.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   55.0,
+   "new place",
+   "the shell bed question 2c"
+  ],
+  [
+   56.27,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   59.47,
+   "sign",
+   "BIGGER"
+  ],
+  [
+   59.82,
+   "sign",
+   "SQUISHED"
+  ],
+  [
+   61.92,
+   "thinking dot",
+   "1"
+  ],
+  [
+   62.59,
+   "thinking dot",
+   "2"
+  ],
+  [
+   63.26,
+   "thinking dot",
+   "3"
+  ],
+  [
+   63.75,
+   "answer",
+   "BIGGER"
+  ],
+  [
+   65.0,
+   "new place",
+   "the picture board (pink) board: a bigger shell"
+  ],
+  [
+   66.86,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   66.86,
+   "word",
+   "TOO SMALL!"
+  ],
+  [
+   67.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   69.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   69.62,
+   "word",
+   "JUST RIGHT!"
+  ],
+  [
+   70.31,
+   "new place",
+   "the shell bed count the shells"
+  ],
+  [
+   72.3,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   72.3,
+   "word",
+   "1"
+  ],
+  [
+   72.58,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   72.58,
+   "word",
+   "2"
+  ],
+  [
+   72.82,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   72.82,
+   "word",
+   "3"
+  ],
+  [
+   73.49,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   73.49,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   74.38,
+   "new shot",
+   "the shell bed carries its shell"
+  ],
+  [
+   74.6,
+   "action",
+   "crab walks"
+  ],
+  [
+   77.04,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   77.04,
+   "word",
+   "TIP, TAP!"
+  ],
+  [
+   79.06,
+   "new shot",
+   "the shell bed say it: a bigger shell"
+  ],
+  [
+   79.11,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   79.17,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   82.15,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   83.44,
+   "new shot",
+   "the shell bed question 2d"
+  ],
+  [
+   85.84,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   87.18,
+   "sign",
+   "YES"
+  ],
+  [
+   87.53,
+   "sign",
+   "NO"
+  ],
+  [
+   88.88,
+   "thinking dot",
+   "1"
+  ],
+  [
+   89.55,
+   "thinking dot",
+   "2"
+  ],
+  [
+   90.23,
+   "thinking dot",
+   "3"
+  ],
+  [
+   90.71,
+   "answer",
+   "YES"
+  ],
+  [
+   91.88,
+   "new shot",
+   "the shell bed super 2"
+  ],
+  [
+   91.89,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   92.76,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   92.76,
+   "word",
+   "SUPER!"
+  ],
+  [
+   93.17,
+   "action",
+   "crab nods"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "shellbed",
+   "say": "Two little eyes peek out of a gold shell! Can you guess who?",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.550125,
+   "words": [
+    [
+     "Two",
+     0.01,
+     0.18
+    ],
+    [
+     "little",
+     0.18,
+     0.43
+    ],
+    [
+     "eyes",
+     0.43,
+     0.88
+    ],
+    [
+     "peek",
+     0.88,
+     1.16
+    ],
+    [
+     "out",
+     1.16,
+     1.25
+    ],
+    [
+     "of",
+     1.25,
+     1.32
+    ],
+    [
+     "a",
+     1.32,
+     1.37
+    ],
+    [
+     "gold",
+     1.37,
+     1.68
+    ],
+    [
+     "shell!",
+     1.68,
+     2.18
+    ],
+    [
+     "Can",
+     2.56,
+     2.72
+    ],
+    [
+     "you",
+     2.72,
+     2.83
+    ],
+    [
+     "guess",
+     2.83,
+     3.2
+    ],
+    [
+     "who?",
+     3.2,
+     3.55
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: who lives in this shell?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Here is the second shell. It is swirly and gold. And look! Two little eyes are peeking out!",
+   "t0": 4.375,
+   "t1": 11.25,
+   "v0": 4.510125,
+   "dur": 6.435958333333334,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.59
+    ],
+    [
+     "second",
+     0.59,
+     1.06
+    ],
+    [
+     "shell.",
+     1.06,
+     1.51
+    ],
+    [
+     "It",
+     1.89,
+     1.99
+    ],
+    [
+     "is",
+     1.99,
+     2.11
+    ],
+    [
+     "swirly",
+     2.11,
+     2.84
+    ],
+    [
+     "and",
+     2.84,
+     3.02
+    ],
+    [
+     "gold.",
+     3.02,
+     3.55
+    ],
+    [
+     "And",
+     3.83,
+     3.98
+    ],
+    [
+     "look!",
+     3.98,
+     4.38
+    ],
+    [
+     "Two",
+     4.69,
+     4.89
+    ],
+    [
+     "little",
+     4.89,
+     5.12
+    ],
+    [
+     "eyes",
+     5.12,
+     5.5
+    ],
+    [
+     "are",
+     5.5,
+     5.57
+    ],
+    [
+     "peeking",
+     5.57,
+     6.05
+    ],
+    [
+     "out!",
+     6.05,
+     6.436
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "shell 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Is it the crab? Or is it the owl?",
+   "t0": 11.25,
+   "t1": 17.1875,
+   "v0": 11.486083333333333,
+   "dur": 2.2385,
+   "words": [
+    [
+     "Is",
+     0.06,
+     0.25
+    ],
+    [
+     "it",
+     0.25,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.43
+    ],
+    [
+     "crab?",
+     0.43,
+     1.03
+    ],
+    [
+     "Or",
+     1.25,
+     1.44
+    ],
+    [
+     "is",
+     1.44,
+     1.58
+    ],
+    [
+     "it",
+     1.58,
+     1.65
+    ],
+    [
+     "the",
+     1.65,
+     1.78
+    ],
+    [
+     "owl?",
+     1.78,
+     2.239
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "It is a hermit crab! Out it comes. Hello, little crab!",
+   "t0": 17.1875,
+   "t1": 22.8125,
+   "v0": 17.464583333333334,
+   "dur": 3.86875,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.2
+    ],
+    [
+     "is",
+     0.2,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.38
+    ],
+    [
+     "hermit",
+     0.38,
+     0.81
+    ],
+    [
+     "crab!",
+     0.81,
+     1.42
+    ],
+    [
+     "Out",
+     1.42,
+     1.57
+    ],
+    [
+     "it",
+     1.57,
+     1.67
+    ],
+    [
+     "comes.",
+     1.67,
+     2.24
+    ],
+    [
+     "Hello,",
+     2.61,
+     3.01
+    ],
+    [
+     "little",
+     3.01,
+     3.28
+    ],
+    [
+     "crab!",
+     3.28,
+     3.869
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it is the crab",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Here is the fun fact. A hermit crab lives in an empty snail shell!",
+   "t0": 22.8125,
+   "t1": 28.125,
+   "v0": 22.873333333333335,
+   "dur": 4.8780833333333335,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.3
+    ],
+    [
+     "is",
+     0.3,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.53
+    ],
+    [
+     "fun",
+     0.53,
+     0.93
+    ],
+    [
+     "fact.",
+     0.93,
+     1.53
+    ],
+    [
+     "A",
+     1.96,
+     2.01
+    ],
+    [
+     "hermit",
+     2.01,
+     2.42
+    ],
+    [
+     "crab",
+     2.42,
+     2.85
+    ],
+    [
+     "lives",
+     2.85,
+     3.24
+    ],
+    [
+     "in",
+     3.24,
+     3.34
+    ],
+    [
+     "an",
+     3.34,
+     3.43
+    ],
+    [
+     "empty",
+     3.43,
+     3.91
+    ],
+    [
+     "snail",
+     3.91,
+     4.37
+    ],
+    [
+     "shell!",
+     4.37,
+     4.878
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "lives in a snail shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Its tummy is soft. The hard shell keeps it safe!",
+   "t0": 28.125,
+   "t1": 32.1875,
+   "v0": 28.29141666666667,
+   "dur": 3.535875,
+   "words": [
+    [
+     "Its",
+     0.0,
+     0.25
+    ],
+    [
+     "tummy",
+     0.25,
+     0.67
+    ],
+    [
+     "is",
+     0.67,
+     0.78
+    ],
+    [
+     "soft.",
+     0.78,
+     1.44
+    ],
+    [
+     "The",
+     1.73,
+     1.82
+    ],
+    [
+     "hard",
+     1.82,
+     2.15
+    ],
+    [
+     "shell",
+     2.15,
+     2.45
+    ],
+    [
+     "keeps",
+     2.45,
+     2.81
+    ],
+    [
+     "it",
+     2.81,
+     2.95
+    ],
+    [
+     "safe!",
+     2.95,
+     3.536
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: soft tummy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Hmm. When the crab feels shy, what does it do? Hide inside, or fly away?",
+   "t0": 32.1875,
+   "t1": 41.25,
+   "v0": 32.36729166666667,
+   "dur": 5.266666666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "When",
+     0.61,
+     0.72
+    ],
+    [
+     "the",
+     0.72,
+     0.79
+    ],
+    [
+     "crab",
+     0.79,
+     1.15
+    ],
+    [
+     "feels",
+     1.15,
+     1.52
+    ],
+    [
+     "shy,",
+     1.52,
+     1.92
+    ],
+    [
+     "what",
+     1.92,
+     2.11
+    ],
+    [
+     "does",
+     2.11,
+     2.26
+    ],
+    [
+     "it",
+     2.26,
+     2.35
+    ],
+    [
+     "do?",
+     2.35,
+     2.66
+    ],
+    [
+     "Hide",
+     3.15,
+     3.47
+    ],
+    [
+     "inside,",
+     3.47,
+     4.21
+    ],
+    [
+     "or",
+     4.21,
+     4.34
+    ],
+    [
+     "fly",
+     4.34,
+     4.77
+    ],
+    [
+     "away?",
+     4.77,
+     5.267
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "It hides inside! Whoosh, all the way in. Then, peek! Out come the eyes.",
+   "t0": 41.25,
+   "t1": 47.1875,
+   "v0": 41.373958333333334,
+   "dur": 5.415875,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.1
+    ],
+    [
+     "hides",
+     0.1,
+     0.58
+    ],
+    [
+     "inside!",
+     0.58,
+     1.31
+    ],
+    [
+     "Whoosh,",
+     1.51,
+     1.93
+    ],
+    [
+     "all",
+     1.93,
+     2.16
+    ],
+    [
+     "the",
+     2.16,
+     2.24
+    ],
+    [
+     "way",
+     2.24,
+     2.49
+    ],
+    [
+     "in.",
+     2.49,
+     2.82
+    ],
+    [
+     "Then,",
+     3.2,
+     3.53
+    ],
+    [
+     "peek!",
+     3.53,
+     4.06
+    ],
+    [
+     "Out",
+     4.26,
+     4.51
+    ],
+    [
+     "come",
+     4.51,
+     4.69
+    ],
+    [
+     "the",
+     4.69,
+     4.84
+    ],
+    [
+     "eyes.",
+     4.84,
+     5.416
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "hides inside",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Curl up small, like a hermit crab in its shell. Now peek out!",
+   "t0": 47.1875,
+   "t1": 55.0,
+   "v0": 47.32983333333333,
+   "dur": 4.487708333333333,
+   "words": [
+    [
+     "Curl",
+     0.0,
+     0.33
+    ],
+    [
+     "up",
+     0.33,
+     0.48
+    ],
+    [
+     "small,",
+     0.48,
+     1.15
+    ],
+    [
+     "like",
+     1.15,
+     1.32
+    ],
+    [
+     "a",
+     1.32,
+     1.36
+    ],
+    [
+     "hermit",
+     1.36,
+     1.82
+    ],
+    [
+     "crab",
+     1.82,
+     2.24
+    ],
+    [
+     "in",
+     2.24,
+     2.32
+    ],
+    [
+     "its",
+     2.32,
+     2.51
+    ],
+    [
+     "shell.",
+     2.51,
+     2.92
+    ],
+    [
+     "Now",
+     3.46,
+     3.71
+    ],
+    [
+     "peek",
+     3.71,
+     4.04
+    ],
+    [
+     "out!",
+     4.04,
+     4.488
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "curl up small",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Hmm. The crab grows, and its shell is too small. Will it find a bigger shell, or stay squished?",
+   "t0": 55.0,
+   "t1": 65.0,
+   "v0": 55.15754166666666,
+   "dur": 6.2716666666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "The",
+     0.43,
+     0.69
+    ],
+    [
+     "crab",
+     0.69,
+     1.11
+    ],
+    [
+     "grows,",
+     1.11,
+     1.72
+    ],
+    [
+     "and",
+     1.72,
+     1.85
+    ],
+    [
+     "its",
+     1.85,
+     1.98
+    ],
+    [
+     "shell",
+     1.98,
+     2.27
+    ],
+    [
+     "is",
+     2.27,
+     2.44
+    ],
+    [
+     "too",
+     2.44,
+     2.67
+    ],
+    [
+     "small.",
+     2.67,
+     3.2
+    ],
+    [
+     "Will",
+     3.81,
+     3.95
+    ],
+    [
+     "it",
+     3.95,
+     4.04
+    ],
+    [
+     "find",
+     4.04,
+     4.28
+    ],
+    [
+     "a",
+     4.28,
+     4.31
+    ],
+    [
+     "bigger",
+     4.31,
+     4.63
+    ],
+    [
+     "shell,",
+     4.63,
+     5.15
+    ],
+    [
+     "or",
+     5.15,
+     5.26
+    ],
+    [
+     "stay",
+     5.26,
+     5.58
+    ],
+    [
+     "squished?",
+     5.58,
+     6.27
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "A bigger shell! As it grows, it finds a bigger shell, and moves in.",
+   "t0": 65.0,
+   "t1": 70.3125,
+   "v0": 65.16920833333333,
+   "dur": 4.807416666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "bigger",
+     0.1,
+     0.49
+    ],
+    [
+     "shell!",
+     0.49,
+     0.99
+    ],
+    [
+     "As",
+     1.4,
+     1.6
+    ],
+    [
+     "it",
+     1.6,
+     1.69
+    ],
+    [
+     "grows,",
+     1.69,
+     2.35
+    ],
+    [
+     "it",
+     2.56,
+     2.68
+    ],
+    [
+     "finds",
+     2.68,
+     3.0
+    ],
+    [
+     "a",
+     3.0,
+     3.04
+    ],
+    [
+     "bigger",
+     3.04,
+     3.39
+    ],
+    [
+     "shell,",
+     3.39,
+     3.87
+    ],
+    [
+     "and",
+     3.87,
+     4.02
+    ],
+    [
+     "moves",
+     4.02,
+     4.45
+    ],
+    [
+     "in.",
+     4.45,
+     4.807
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: a bigger shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Count the empty shells. One, two, three! So many!",
+   "t0": 70.3125,
+   "t1": 74.375,
+   "v0": 70.516625,
+   "dur": 3.391,
+   "words": [
+    [
+     "Count",
+     0.0,
+     0.3
+    ],
+    [
+     "the",
+     0.3,
+     0.42
+    ],
+    [
+     "empty",
+     0.42,
+     0.78
+    ],
+    [
+     "shells.",
+     0.78,
+     1.46
+    ],
+    [
+     "One,",
+     1.78,
+     2.06
+    ],
+    [
+     "two,",
+     2.06,
+     2.3
+    ],
+    [
+     "three!",
+     2.3,
+     2.76
+    ],
+    [
+     "So",
+     2.76,
+     2.97
+    ],
+    [
+     "many!",
+     2.97,
+     3.39
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the shells",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "It carries its shell wherever it goes. Tip, tap, tip, tap!",
+   "t0": 74.375,
+   "t1": 79.0625,
+   "v0": 74.44762500000002,
+   "dur": 4.1727083333333335,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.15
+    ],
+    [
+     "carries",
+     0.15,
+     0.55
+    ],
+    [
+     "its",
+     0.55,
+     0.72
+    ],
+    [
+     "shell",
+     0.72,
+     1.07
+    ],
+    [
+     "wherever",
+     1.07,
+     1.46
+    ],
+    [
+     "it",
+     1.46,
+     1.54
+    ],
+    [
+     "goes.",
+     1.54,
+     2.14
+    ],
+    [
+     "Tip,",
+     2.59,
+     3.01
+    ],
+    [
+     "tap,",
+     3.01,
+     3.32
+    ],
+    [
+     "tip,",
+     3.32,
+     3.69
+    ],
+    [
+     "tap!",
+     3.69,
+     4.17
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "carries its shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Say it with me. A hermit crab moves into a bigger shell!",
+   "t0": 79.0625,
+   "t1": 83.4375,
+   "v0": 79.16033333333336,
+   "dur": 3.86725,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.59
+    ],
+    [
+     "me.",
+     0.59,
+     0.92
+    ],
+    [
+     "A",
+     1.32,
+     1.37
+    ],
+    [
+     "hermit",
+     1.37,
+     1.81
+    ],
+    [
+     "crab",
+     1.81,
+     2.28
+    ],
+    [
+     "moves",
+     2.28,
+     2.71
+    ],
+    [
+     "into",
+     2.71,
+     2.93
+    ],
+    [
+     "a",
+     2.93,
+     2.99
+    ],
+    [
+     "bigger",
+     2.99,
+     3.36
+    ],
+    [
+     "shell!",
+     3.36,
+     3.867
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: a bigger shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Quick check! Does a hermit crab move into a bigger shell? Yes, or no?",
+   "t0": 83.4375,
+   "t1": 91.875,
+   "v0": 83.56758333333336,
+   "dur": 4.82575,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.76
+    ],
+    [
+     "Does",
+     0.76,
+     0.95
+    ],
+    [
+     "a",
+     0.95,
+     0.99
+    ],
+    [
+     "hermit",
+     0.99,
+     1.36
+    ],
+    [
+     "crab",
+     1.36,
+     1.7
+    ],
+    [
+     "move",
+     1.7,
+     1.98
+    ],
+    [
+     "into",
+     1.98,
+     2.21
+    ],
+    [
+     "a",
+     2.21,
+     2.27
+    ],
+    [
+     "bigger",
+     2.27,
+     2.64
+    ],
+    [
+     "shell?",
+     2.64,
+     3.14
+    ],
+    [
+     "Yes,",
+     3.61,
+     4.21
+    ],
+    [
+     "or",
+     4.21,
+     4.4
+    ],
+    [
+     "no?",
+     4.4,
+     4.826
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Yes! Super, friends!",
+   "t0": 91.875,
+   "t1": 94.22850000000004,
+   "v0": 92.13333333333337,
+   "dur": 1.6751666666666667,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.63
+    ],
+    [
+     "Super,",
+     0.63,
+     1.04
+    ],
+    [
+     "friends!",
+     1.04,
+     1.67
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+# zc_ep64 "Why Does a Seahorse Dad Carry the Babies?" (fact lesson + 3 Shorts, Ocean week: Tula, Milo, a seahorse dad and his babies; built by FLOW)
+
+Claimed and built Dec 24 2026, about 3:50 AM - 8 AM ET, by the scheduled 1:47 AM lesson build (it started about 23 minutes late; https://claude.ai/code/session_014CFVfVCD6HhYvnAwtyhQg9), claim commit a111d09. Not uploaded: the daily run schedules it.
+
+## Slots and titles
+- `upload_guard.py --next lesson`: zc_ep64, lesson Dec 30 2026 9:30 AM; Shorts Jan 20, 21, 22 2027 at 11:30 AM. "unfinished_first" was empty.
+- Shorts: 1 "How Does a Seahorse Hold On?" (HOW DOES IT / HOLD ON?), 2 "What Is in a Seahorse Dad's Tummy?" (WHAT IS IN / HIS TUMMY?), 3 "How Big Is a Baby Seahorse?" (HOW BIG IS / A BABY?).
+- Setup: the container again held a full (not sparse) checkout with 23 GB of committed videos in cartoon/ and 5 GB free; `git sparse-checkout set` with the light patterns (plus /cartoon/zintro.mp4 and /cartoon/gzintro.mp4) took the videos out of the working tree (28 GB free after). setup.sh run (setup ok); hyperframes 0.8.231 installed with npm. 2 CPUs: lesson render about 37-40 min, each Short about 15 min, AV1 about 30 min.
+- Same animal as za_ep43 (adventure, Dec 8: "Who Is Carrying the Baby Seahorses?"): the art (seahorse, babies, seagrass meadow, seagrass board) is reused; the story, the words and the facts' wording are new (the plan check's copy check covers only the 8 episodes before; the lines were written new on purpose, not checked against za_ep43 by a tool).
+
+## FLOW
+- One whole day in the seagrass meadow. Hook: the seahorse with the round tummy on his blade; Milo's name; main intro. Part 1 (morning, a problem of the moving water): Tula paddles to the meadow, finds a tiny "horse"; it swims standing up, back fin fluttering; card: a seahorse is a fish that swims upright, pushed by the fin on its back; Tula asks him to swim to the reef (goal); the water gives a big push, Tula drifts, he curls his tail and holds on (board); Milo: he's holding on, look at the tummy; Tula: a giant breakfast? I'll stay. Part 2 (lunch, a problem of reach): teeny shrimps drift by; he cannot let go to chase; slurp, the snout like a vacuum (board); one more and one more, never letting go; the tummy is still round: not food; Milo: it's a pouch; board: the mom put her eggs into the dad's pouch, he carries them; the eggs stay until the babies are ready; the pouch gives a tiny wiggle. Part 3 (evening, a problem of patience): Tula settles beside him instead of going to the reef (callback); Milo keeps watch; at sunset the pouch wiggles hard; out swim the babies; Tula: babies!; board: as big as a jelly bean; Tula: smaller than my flipper; the babies float together holding on with their tails; Milo's answer; Tula: glad I stayed; good night.
+- Quiz: `quiz.pick("zc_ep64", BANK)` drew 2 of 5: how does a seahorse swim (STANDING UP, right sign on the right), how does a seahorse eat its lunch (SNOUT, right sign on the left).
+- Main intro after the hook and as the last four shots; SUBSCRIBE_LINE right before the closing intro; no "Bye-bye"; `"beat": True`; all cuts, no iris. No tune shot. Voices: Milo af_heart, Tula bf_emma (as in za_ep43 / zc_ep57). The seahorses have no voice.
+
+## Facts (read at the source today, about 4:05 AM ET by the session's page reader; verbatim quotes in the episode docstring)
+National Geographic Kids Seahorse (stored copy Dec 23 2026); National Geographic Seahorses (stored copy Dec 23); IFAW Seahorses (live); EBSCO Research Starters Seahorses (live); Smithsonian Ocean "A Pregnant Seahorse" (live, a short page); Scripps Oceanography, How does the tail of a seahorse work (live, Nov 2009). All six loaded.
+- Read but not said: how many eggs, how long they stay (the pages disagree: ten days to six weeks), fin beats per second, eyes that move on their own, predators, whether the dad looks after the babies afterwards.
+
+## Art (studio/cartoon/art_zc_ep64.py, new props only)
+krill (six teeny shrimps, art_zc_ep59's shrimp), slurp arcs, push (whoosh lines), eggboard (a pink mom seahorse, a cartoon colour choice, and the dad; six eggs that travel into his pouch), snoutboard, beanboard (a jelly bean beside a baby), fishcard (art_za_ep43's card drawn again with each animal in its own wrapper; see defects). No existing character, place or prop is drawn differently; no engine change.
+
+## Checks
+- Plan check passes: 353.3 s (about 323 s of own content), 777/777 words placed, all 47 cuts on the half-beat, no suspect word, no lines copied from the 8 episodes before, no FLOW fail. Parts 90.6 -> 88.9 / 85.3 / 83.8 s after edits; Shorts 94.4 / 91.7 / 90.4 s. (First plan: "wheee!" could not be placed; parts 2 and 3 were 78 s: one shot added to each, two lines of part 1 shortened.)
+- `listen.py --episode` before the render: no clicks, no silences, C major (fit .95), 95 bpm; one CLASH E4 + F2 0.26 s at 337.4 s, at the join into the closing intro (the bed, not a tune; there is no tune shot). Picture looked at.
+- Stills: 16:9 every shot, then re-looks after each fix (three rounds on the changed shots); 9:16 every shot of the three Shorts twice, then targeted re-looks. Fixed before the render: LIKE A VACUUM / ONE MORE! / LUNCH? / NOT FOOD! / WHEN? / TOGETHER! on the seahorse or Tula; shrimps drifting onto the seahorse's body; Tula cut at the left in the shrimp shot; Milo's head cut at the top in the goodnight and goodbye pull-ins; the fish card too small in the quiz; in 9:16: the "?" on the seahorse's crown, Milo behind the title band, the seahorse cut at the right in the meadow shot, SWISH on Tula, Tula and the dad cut at the edges in the sunset and babies shots.
+- Lesson render 1: pace_check failed (9.0 s at 1:06 on the fish card board); frames showed the whoosh lines over Tula and the fish card's animals jumping out of place (see defects). Not used. Render 2: 4K yes, pace 0 over 8 s (longest 7.8 s), MARK yes, corner sheet looked at (sky, water, boards only), BOOKENDS yes at both ends, frames looked at (middle and end of every shot, both quiz reveals: the check on STANDING UP on the right, on SNOUT on the left), listen.py: no clicks, no silences, -15.3 LUFS, true peak -1.4 dB, picture looked at (the known level dip at the first intro join, about 19 s).
+- Final file `cartoon/zc_ep64.mp4` (AV1 + AAC, 353.3 s, 82 MB): 4K yes, pace 0 over 8 s (longest 7.0 s), MARK yes, BOOKENDS yes, listen.py the same numbers; decoded frames (middle and end of every shot) looked at.
+- Shorts (2160x3840, into cartoon/ as rendered, compared byte for byte): 4K yes, pace 0 over 8 s (longest 6.8 / 6.5 / 5.2 s), MARK yes, corner sheets looked at (sky and boards only), frames (middle and end of every shot) looked at, listen.py: no clicks, no silences, -14.9 LUFS each, true peak -1.4 dB, pictures looked at.
+- Thumbnails looked at (also at 168x94 for the lesson): POUCH! (the seahorse dad on his blade), CURLY TAIL! (the tail board), EGGS! (redrawn once: the eggs were hidden and the mom cut at the edge; now the dad with the eggs in his pouch), JELLY BEAN! (redrawn once: the bean and the baby were cut; wider camera). thumb.py: none of the title's words.
+- Hashtags: #TheAnimatedZoo #Seahorse #OceanAnimals #AnimalFacts #KidsLearning (+ #Shorts). No "AI", no "subscribe", no '<' '>' in titles or descriptions.
+- `upload_guard.py`: OK TO UPLOAD for all four. review.py PASS on all four; their contact sheets looked at.
+
+## Not checked / for the owner's ears and eyes
+- listen.py measures, it does not hear: nobody listened to the voices or the music.
+- Frames were looked at two moments per shot, not every frame.
+- The new boards (the pink mom seahorse, the snout, the jelly bean) are new pictures the owner has not seen.
+- PLAYBOOK.md's Cartoon notes were not read end to end in this run (CLAUDE.md, docs/CARTOON_RUN.md, quiz.py, zc_ep63's run note, docs/IMPROVE.md's newest entries and the youtube-network-channels skill were).
+
+## Defects for docs/IMPROVE.md (the daily run folds them in)
+- (zc_ep64) art: GSAP writes the transform of the element it tweens: a "to y" on art_za_ep43.fishcard's -sh / -fi parts (which carry their own translate and scale) threw the animals out of place. FIXED with a wrapper copy (art_zc_ep64.fishcard); the old card is still unsafe to tween.
+- (zc_ep64) pace: a 10 s board shot whose only motion is small bobs on a 1.0-scale card failed pace_check (render 1 lost, about 40 min): cam2 pull-out to 1920 and a third word.
+- (zc_ep64) process: a check script started in a 10-minute foreground call is cut off; long checks of 4K files go in tmux.
+- (zc_ep64) LEFT: the quiz 2 snout board's lower edge touches the caption line; in Short 3 the babies' huddle touches the right edge at 1:20 (the dad is outside the 9:16 view there); BACK FIN! sits close to the card's FISH labels in Short 1's 9:16 view; the level dip at the first intro join.

@@ -1,0 +1,1910 @@
+{
+ "id": "zc_ep39_short1",
+ "total": 90.25950000000005,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.3,
+  "shots": 15,
+  "visual_changes": 108,
+  "mean_gap": 0.84,
+  "longest_gap": 5.25,
+  "longest_gap_at": 53.6,
+  "over_6s": [],
+  "places": [
+   "meadow",
+   "zoo"
+  ],
+  "picture_boards": [],
+  "questions": 8,
+  "longest_without_question": 23.8,
+  "first_words_at": 0.42,
+  "shot_mean": 6.02,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "188/188",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 24.4,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the green meadow hook: why a flock?"
+  ],
+  [
+   0.05,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   1.87,
+   "action",
+   "woolly nods"
+  ],
+  [
+   1.87,
+   "word",
+   "?"
+  ],
+  [
+   3.24,
+   "action",
+   "clover bounces"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the green meadow reason 1: safe together"
+  ],
+  [
+   7.62,
+   "action",
+   "bramble nods"
+  ],
+  [
+   7.62,
+   "action",
+   "daisy nods"
+  ],
+  [
+   7.62,
+   "action",
+   "woolly nods"
+  ],
+  [
+   9.65,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   9.65,
+   "word",
+   "SAFE!"
+  ],
+  [
+   10.6,
+   "action",
+   "clover bounces"
+  ],
+  [
+   11.56,
+   "new shot",
+   "the green meadow question 1a: friends or by itself"
+  ],
+  [
+   11.86,
+   "action",
+   "clover flicks an ear"
+  ],
+  [
+   12.36,
+   "action",
+   "woolly nods"
+  ],
+  [
+   13.97,
+   "sign",
+   "FRIENDS"
+  ],
+  [
+   14.32,
+   "sign",
+   "ALONE"
+  ],
+  [
+   17.69,
+   "thinking dot",
+   "1"
+  ],
+  [
+   18.36,
+   "thinking dot",
+   "2"
+  ],
+  [
+   19.03,
+   "thinking dot",
+   "3"
+  ],
+  [
+   19.52,
+   "answer",
+   "FRIENDS"
+  ],
+  [
+   20.62,
+   "new shot",
+   "the green meadow safety in numbers"
+  ],
+  [
+   20.68,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   21.29,
+   "action",
+   "woolly nods"
+  ],
+  [
+   25.74,
+   "action",
+   "clover nods"
+  ],
+  [
+   26.39,
+   "action",
+   "clover bounces"
+  ],
+  [
+   26.39,
+   "word",
+   "HAPPY!"
+  ],
+  [
+   27.19,
+   "new shot",
+   "the green meadow count the flock"
+  ],
+  [
+   30.25,
+   "action",
+   "clover nods"
+  ],
+  [
+   30.25,
+   "word",
+   "1"
+  ],
+  [
+   30.59,
+   "action",
+   "woolly nods"
+  ],
+  [
+   30.59,
+   "word",
+   "2"
+  ],
+  [
+   31.0,
+   "action",
+   "daisy nods"
+  ],
+  [
+   31.0,
+   "word",
+   "3"
+  ],
+  [
+   31.4,
+   "action",
+   "bramble nods"
+  ],
+  [
+   31.4,
+   "word",
+   "4"
+  ],
+  [
+   31.81,
+   "action",
+   "mama nods"
+  ],
+  [
+   31.81,
+   "word",
+   "5"
+  ],
+  [
+   32.81,
+   "new shot",
+   "the green meadow munching near friends"
+  ],
+  [
+   32.96,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   33.01,
+   "action",
+   "clover munches the grass"
+  ],
+  [
+   35.0,
+   "action",
+   "clover munches the grass"
+  ],
+  [
+   36.63,
+   "action",
+   "clover lifts her head"
+  ],
+  [
+   36.97,
+   "action",
+   "woolly nods"
+  ],
+  [
+   38.44,
+   "new shot",
+   "the green meadow question 1b: see other sheep"
+  ],
+  [
+   38.64,
+   "action",
+   "clover munches the grass"
+  ],
+  [
+   40.04,
+   "action",
+   "clover flicks an ear"
+  ],
+  [
+   42.28,
+   "sign",
+   "YES"
+  ],
+  [
+   42.63,
+   "sign",
+   "NO"
+  ],
+  [
+   43.83,
+   "thinking dot",
+   "1"
+  ],
+  [
+   44.51,
+   "thinking dot",
+   "2"
+  ],
+  [
+   45.18,
+   "thinking dot",
+   "3"
+  ],
+  [
+   45.67,
+   "answer",
+   "YES"
+  ],
+  [
+   46.88,
+   "new shot",
+   "the green meadow there they are"
+  ],
+  [
+   47.09,
+   "word",
+   "YES!"
+  ],
+  [
+   48.18,
+   "action",
+   "clover lifts her head"
+  ],
+  [
+   48.97,
+   "action",
+   "bramble nods"
+  ],
+  [
+   48.97,
+   "action",
+   "daisy nods"
+  ],
+  [
+   48.97,
+   "action",
+   "mama nods"
+  ],
+  [
+   48.97,
+   "action",
+   "woolly nods"
+  ],
+  [
+   51.26,
+   "action",
+   "clover bounces"
+  ],
+  [
+   52.19,
+   "new place",
+   "the zoo gate give yourself a hug"
+  ],
+  [
+   52.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   53.58,
+   "action",
+   "Milo hugs himself"
+  ],
+  [
+   53.58,
+   "word",
+   "HUG!"
+  ],
+  [
+   58.83,
+   "action",
+   "milo hops"
+  ],
+  [
+   60.31,
+   "new place",
+   "the green meadow Clover and Woolly snuggle"
+  ],
+  [
+   61.66,
+   "action",
+   "clover walks"
+  ],
+  [
+   63.24,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   63.24,
+   "action",
+   "woolly nods"
+  ],
+  [
+   63.24,
+   "word",
+   "SNUG!"
+  ],
+  [
+   64.19,
+   "action",
+   "clover bounces"
+  ],
+  [
+   65.0,
+   "new shot",
+   "the green meadow huddle to stay warm"
+  ],
+  [
+   67.81,
+   "action",
+   "bramble walks"
+  ],
+  [
+   67.81,
+   "action",
+   "daisy walks"
+  ],
+  [
+   67.81,
+   "action",
+   "mama walks"
+  ],
+  [
+   67.81,
+   "action",
+   "woolly walks"
+  ],
+  [
+   69.43,
+   "action",
+   "bramble nods"
+  ],
+  [
+   69.43,
+   "action",
+   "daisy bounces"
+  ],
+  [
+   69.43,
+   "word",
+   "WARM!"
+  ],
+  [
+   70.31,
+   "new shot",
+   "the green meadow Daisy and Bramble munch"
+  ],
+  [
+   71.6,
+   "action",
+   "daisy munches the grass"
+  ],
+  [
+   72.72,
+   "action",
+   "bramble munches the grass"
+  ],
+  [
+   74.4,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   74.87,
+   "action",
+   "daisy munches the grass"
+  ],
+  [
+   75.94,
+   "new shot",
+   "the green meadow say it: together is safe"
+  ],
+  [
+   76.02,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   77.1,
+   "action",
+   "bramble nods"
+  ],
+  [
+   77.1,
+   "action",
+   "daisy nods"
+  ],
+  [
+   77.1,
+   "action",
+   "mama nods"
+  ],
+  [
+   77.1,
+   "action",
+   "woolly nods"
+  ],
+  [
+   77.67,
+   "action",
+   "clover bounces"
+  ],
+  [
+   78.75,
+   "new shot",
+   "the green meadow question 1c"
+  ],
+  [
+   79.05,
+   "action",
+   "daisy nods"
+  ],
+  [
+   79.75,
+   "action",
+   "clover flicks an ear"
+  ],
+  [
+   81.81,
+   "sign",
+   "FLOCK"
+  ],
+  [
+   82.16,
+   "sign",
+   "ALONE"
+  ],
+  [
+   83.75,
+   "thinking dot",
+   "1"
+  ],
+  [
+   84.42,
+   "thinking dot",
+   "2"
+  ],
+  [
+   85.1,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.58,
+   "answer",
+   "FLOCK"
+  ],
+  [
+   86.88,
+   "new shot",
+   "the green meadow great job 1"
+  ],
+  [
+   87.36,
+   "action",
+   "clover bounces"
+  ],
+  [
+   88.05,
+   "action",
+   "bramble nods"
+  ],
+  [
+   88.05,
+   "action",
+   "daisy nods"
+  ],
+  [
+   88.05,
+   "action",
+   "mama nods"
+  ],
+  [
+   88.05,
+   "action",
+   "woolly nods"
+  ],
+  [
+   88.05,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "meadow",
+   "say": "Why do sheep like to be in a flock? Look how close they stay!",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.949708333333333,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.3
+    ],
+    [
+     "do",
+     0.3,
+     0.47
+    ],
+    [
+     "sheep",
+     0.47,
+     0.79
+    ],
+    [
+     "like",
+     0.79,
+     0.99
+    ],
+    [
+     "to",
+     0.99,
+     1.12
+    ],
+    [
+     "be",
+     1.12,
+     1.31
+    ],
+    [
+     "in",
+     1.31,
+     1.4
+    ],
+    [
+     "a",
+     1.4,
+     1.45
+    ],
+    [
+     "flock?",
+     1.45,
+     2.07
+    ],
+    [
+     "Look",
+     2.37,
+     2.57
+    ],
+    [
+     "how",
+     2.57,
+     2.82
+    ],
+    [
+     "close",
+     2.82,
+     3.27
+    ],
+    [
+     "they",
+     3.27,
+     3.44
+    ],
+    [
+     "stay!",
+     3.44,
+     3.95
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why a flock?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Here is the first reason. Sheep are flock animals. They feel safe when they are together.",
+   "t0": 4.6875,
+   "t1": 11.5625,
+   "v0": 4.909708333333334,
+   "dur": 6.308541666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.4
+    ],
+    [
+     "is",
+     0.4,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.71
+    ],
+    [
+     "first",
+     0.71,
+     1.23
+    ],
+    [
+     "reason.",
+     1.23,
+     1.8
+    ],
+    [
+     "Sheep",
+     2.2,
+     2.57
+    ],
+    [
+     "are",
+     2.57,
+     2.71
+    ],
+    [
+     "flock",
+     2.71,
+     3.21
+    ],
+    [
+     "animals.",
+     3.21,
+     3.98
+    ],
+    [
+     "They",
+     4.28,
+     4.45
+    ],
+    [
+     "feel",
+     4.45,
+     4.74
+    ],
+    [
+     "safe",
+     4.74,
+     5.27
+    ],
+    [
+     "when",
+     5.27,
+     5.42
+    ],
+    [
+     "they",
+     5.42,
+     5.58
+    ],
+    [
+     "are",
+     5.58,
+     5.69
+    ],
+    [
+     "together.",
+     5.69,
+     6.309
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "reason 1: safe together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Hmm. Does a sheep feel safe with its friends, or all by itself? What do you think?",
+   "t0": 11.5625,
+   "t1": 20.625,
+   "v0": 11.75825,
+   "dur": 5.441458333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Does",
+     0.43,
+     0.74
+    ],
+    [
+     "a",
+     0.74,
+     0.77
+    ],
+    [
+     "sheep",
+     0.77,
+     1.15
+    ],
+    [
+     "feel",
+     1.15,
+     1.48
+    ],
+    [
+     "safe",
+     1.48,
+     1.92
+    ],
+    [
+     "with",
+     1.92,
+     2.04
+    ],
+    [
+     "its",
+     2.04,
+     2.21
+    ],
+    [
+     "friends,",
+     2.21,
+     2.82
+    ],
+    [
+     "or",
+     2.82,
+     3.07
+    ],
+    [
+     "all",
+     3.07,
+     3.29
+    ],
+    [
+     "by",
+     3.29,
+     3.52
+    ],
+    [
+     "itself?",
+     3.52,
+     4.2
+    ],
+    [
+     "What",
+     4.66,
+     4.79
+    ],
+    [
+     "do",
+     4.79,
+     4.88
+    ],
+    [
+     "you",
+     4.88,
+     5.0
+    ],
+    [
+     "think?",
+     5.0,
+     5.44
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a: friends or by itself",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "With its friends! There is safety in numbers. Together, the flock feels safe and happy.",
+   "t0": 20.625,
+   "t1": 27.1875,
+   "v0": 20.939708333333336,
+   "dur": 6.038083333333334,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.35
+    ],
+    [
+     "friends!",
+     0.35,
+     0.97
+    ],
+    [
+     "There",
+     1.25,
+     1.43
+    ],
+    [
+     "is",
+     1.43,
+     1.51
+    ],
+    [
+     "safety",
+     1.51,
+     2.1
+    ],
+    [
+     "in",
+     2.1,
+     2.23
+    ],
+    [
+     "numbers.",
+     2.23,
+     2.87
+    ],
+    [
+     "Together,",
+     3.3,
+     3.94
+    ],
+    [
+     "the",
+     3.94,
+     4.08
+    ],
+    [
+     "flock",
+     4.08,
+     4.5
+    ],
+    [
+     "feels",
+     4.5,
+     4.8
+    ],
+    [
+     "safe",
+     4.8,
+     5.31
+    ],
+    [
+     "and",
+     5.31,
+     5.45
+    ],
+    [
+     "happy.",
+     5.45,
+     6.038
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "safety in numbers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Let's count the sheep in Clover's flock. One, two, three, four, five!",
+   "t0": 27.1875,
+   "t1": 32.8125,
+   "v0": 27.51779166666667,
+   "dur": 4.906625,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.31
+    ],
+    [
+     "count",
+     0.31,
+     0.6
+    ],
+    [
+     "the",
+     0.6,
+     0.66
+    ],
+    [
+     "sheep",
+     0.66,
+     1.03
+    ],
+    [
+     "in",
+     1.03,
+     1.2
+    ],
+    [
+     "Clover's",
+     1.2,
+     1.76
+    ],
+    [
+     "flock.",
+     1.76,
+     2.29
+    ],
+    [
+     "One,",
+     2.73,
+     3.07
+    ],
+    [
+     "two,",
+     3.07,
+     3.48
+    ],
+    [
+     "three,",
+     3.48,
+     3.88
+    ],
+    [
+     "four,",
+     3.88,
+     4.29
+    ],
+    [
+     "five!",
+     4.29,
+     4.907
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the flock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Munch, munch! When Clover eats grass, she likes to see her friends nearby.",
+   "t0": 32.8125,
+   "t1": 38.4375,
+   "v0": 32.96441666666667,
+   "dur": 5.142458333333333,
+   "words": [
+    [
+     "Munch,",
+     0.0,
+     0.51
+    ],
+    [
+     "munch!",
+     0.51,
+     1.02
+    ],
+    [
+     "When",
+     1.42,
+     1.57
+    ],
+    [
+     "Clover",
+     1.57,
+     2.04
+    ],
+    [
+     "eats",
+     2.04,
+     2.38
+    ],
+    [
+     "grass,",
+     2.38,
+     3.06
+    ],
+    [
+     "she",
+     3.18,
+     3.32
+    ],
+    [
+     "likes",
+     3.32,
+     3.57
+    ],
+    [
+     "to",
+     3.57,
+     3.67
+    ],
+    [
+     "see",
+     3.67,
+     3.91
+    ],
+    [
+     "her",
+     3.91,
+     4.01
+    ],
+    [
+     "friends",
+     4.01,
+     4.46
+    ],
+    [
+     "nearby.",
+     4.46,
+     5.14
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "munching near friends",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Hmm. When sheep eat grass, do they like to see other sheep? Yes, or no?",
+   "t0": 38.4375,
+   "t1": 46.875,
+   "v0": 38.646875,
+   "dur": 4.698291666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "When",
+     0.46,
+     0.69
+    ],
+    [
+     "sheep",
+     0.69,
+     1.03
+    ],
+    [
+     "eat",
+     1.03,
+     1.24
+    ],
+    [
+     "grass,",
+     1.24,
+     1.75
+    ],
+    [
+     "do",
+     1.75,
+     1.88
+    ],
+    [
+     "they",
+     1.88,
+     1.98
+    ],
+    [
+     "like",
+     1.98,
+     2.14
+    ],
+    [
+     "to",
+     2.14,
+     2.24
+    ],
+    [
+     "see",
+     2.24,
+     2.44
+    ],
+    [
+     "other",
+     2.44,
+     2.65
+    ],
+    [
+     "sheep?",
+     2.65,
+     3.18
+    ],
+    [
+     "Yes,",
+     3.63,
+     4.04
+    ],
+    [
+     "or",
+     4.04,
+     4.27
+    ],
+    [
+     "no?",
+     4.27,
+     4.698
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b: see other sheep",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Yes! Clover looks up, and there they are. Her flock is right beside her!",
+   "t0": 46.875,
+   "t1": 52.1875,
+   "v0": 47.08516666666667,
+   "dur": 4.90625,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.59
+    ],
+    [
+     "Clover",
+     0.59,
+     1.09
+    ],
+    [
+     "looks",
+     1.09,
+     1.41
+    ],
+    [
+     "up,",
+     1.41,
+     1.68
+    ],
+    [
+     "and",
+     1.68,
+     1.88
+    ],
+    [
+     "there",
+     1.88,
+     2.1
+    ],
+    [
+     "they",
+     2.1,
+     2.32
+    ],
+    [
+     "are.",
+     2.32,
+     2.62
+    ],
+    [
+     "Her",
+     3.07,
+     3.18
+    ],
+    [
+     "flock",
+     3.18,
+     3.71
+    ],
+    [
+     "is",
+     3.71,
+     3.88
+    ],
+    [
+     "right",
+     3.88,
+     4.17
+    ],
+    [
+     "beside",
+     4.17,
+     4.66
+    ],
+    [
+     "her!",
+     4.66,
+     4.906
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "there they are",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Give yourself a big hug, like a cozy flock all together. Hug!",
+   "t0": 52.1875,
+   "t1": 60.3125,
+   "v0": 52.53141666666667,
+   "dur": 4.774958333333333,
+   "words": [
+    [
+     "Give",
+     0.02,
+     0.26
+    ],
+    [
+     "yourself",
+     0.26,
+     0.69
+    ],
+    [
+     "a",
+     0.69,
+     0.74
+    ],
+    [
+     "big",
+     0.74,
+     1.05
+    ],
+    [
+     "hug,",
+     1.05,
+     1.67
+    ],
+    [
+     "like",
+     1.67,
+     1.84
+    ],
+    [
+     "a",
+     1.84,
+     1.88
+    ],
+    [
+     "cozy",
+     1.88,
+     2.46
+    ],
+    [
+     "flock",
+     2.46,
+     2.95
+    ],
+    [
+     "all",
+     2.95,
+     3.18
+    ],
+    [
+     "together.",
+     3.18,
+     3.77
+    ],
+    [
+     "Hug!",
+     4.3,
+     4.77
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "give yourself a hug",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Clover and Woolly snuggle up close. Snug as can be!",
+   "t0": 60.3125,
+   "t1": 65.0,
+   "v0": 60.646375,
+   "dur": 3.9414583333333333,
+   "words": [
+    [
+     "Clover",
+     0.0,
+     0.5
+    ],
+    [
+     "and",
+     0.5,
+     0.69
+    ],
+    [
+     "Woolly",
+     0.69,
+     1.01
+    ],
+    [
+     "snuggle",
+     1.01,
+     1.48
+    ],
+    [
+     "up",
+     1.48,
+     1.63
+    ],
+    [
+     "close.",
+     1.63,
+     2.19
+    ],
+    [
+     "Snug",
+     2.59,
+     3.09
+    ],
+    [
+     "as",
+     3.09,
+     3.32
+    ],
+    [
+     "can",
+     3.32,
+     3.54
+    ],
+    [
+     "be!",
+     3.54,
+     3.94
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover and Woolly snuggle",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Brr! On a chilly day, sheep huddle close together, to stay warm.",
+   "t0": 65.0,
+   "t1": 70.3125,
+   "v0": 65.12783333333334,
+   "dur": 4.894958333333333,
+   "words": [
+    [
+     "Brr!",
+     0.44,
+     0.92
+    ],
+    [
+     "On",
+     1.31,
+     1.41
+    ],
+    [
+     "a",
+     1.41,
+     1.46
+    ],
+    [
+     "chilly",
+     1.46,
+     1.85
+    ],
+    [
+     "day,",
+     1.85,
+     2.26
+    ],
+    [
+     "sheep",
+     2.36,
+     2.68
+    ],
+    [
+     "huddle",
+     2.68,
+     2.97
+    ],
+    [
+     "close",
+     2.97,
+     3.32
+    ],
+    [
+     "together,",
+     3.32,
+     3.81
+    ],
+    [
+     "to",
+     3.81,
+     3.94
+    ],
+    [
+     "stay",
+     3.94,
+     4.3
+    ],
+    [
+     "warm.",
+     4.3,
+     4.89
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "huddle to stay warm",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Daisy and Bramble munch the grass, side by side. Munch, munch!",
+   "t0": 70.3125,
+   "t1": 75.9375,
+   "v0": 70.56279166666668,
+   "dur": 4.904958333333333,
+   "words": [
+    [
+     "Daisy",
+     0.01,
+     0.49
+    ],
+    [
+     "and",
+     0.49,
+     0.62
+    ],
+    [
+     "Bramble",
+     0.62,
+     1.04
+    ],
+    [
+     "munch",
+     1.04,
+     1.41
+    ],
+    [
+     "the",
+     1.41,
+     1.49
+    ],
+    [
+     "grass,",
+     1.49,
+     2.16
+    ],
+    [
+     "side",
+     2.16,
+     2.56
+    ],
+    [
+     "by",
+     2.56,
+     2.81
+    ],
+    [
+     "side.",
+     2.81,
+     3.37
+    ],
+    [
+     "Munch,",
+     3.84,
+     4.31
+    ],
+    [
+     "munch!",
+     4.31,
+     4.9
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Daisy and Bramble munch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Say it with me. Together is safe!",
+   "t0": 75.9375,
+   "t1": 78.75,
+   "v0": 76.00775000000003,
+   "dur": 2.3256666666666668,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.4
+    ],
+    [
+     "with",
+     0.4,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.89
+    ],
+    [
+     "Together",
+     1.09,
+     1.55
+    ],
+    [
+     "is",
+     1.55,
+     1.66
+    ],
+    [
+     "safe!",
+     1.66,
+     2.326
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: together is safe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Quick check! Where does a sheep feel safe? In its flock, or all alone?",
+   "t0": 78.75,
+   "t1": 86.875,
+   "v0": 78.8734166666667,
+   "dur": 4.39075,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.64
+    ],
+    [
+     "Where",
+     0.64,
+     0.85
+    ],
+    [
+     "does",
+     0.85,
+     0.99
+    ],
+    [
+     "a",
+     0.99,
+     1.02
+    ],
+    [
+     "sheep",
+     1.02,
+     1.37
+    ],
+    [
+     "feel",
+     1.37,
+     1.7
+    ],
+    [
+     "safe?",
+     1.7,
+     2.26
+    ],
+    [
+     "In",
+     2.64,
+     2.75
+    ],
+    [
+     "its",
+     2.75,
+     2.94
+    ],
+    [
+     "flock,",
+     2.94,
+     3.43
+    ],
+    [
+     "or",
+     3.43,
+     3.67
+    ],
+    [
+     "all",
+     3.67,
+     3.84
+    ],
+    [
+     "alone?",
+     3.84,
+     4.39
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "In its flock! Great job, friends!",
+   "t0": 86.875,
+   "t1": 89.85950000000004,
+   "v0": 87.0041666666667,
+   "dur": 2.4353333333333333,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.36
+    ],
+    [
+     "flock!",
+     0.36,
+     0.92
+    ],
+    [
+     "Great",
+     1.05,
+     1.36
+    ],
+    [
+     "job,",
+     1.36,
+     1.78
+    ],
+    [
+     "friends!",
+     1.78,
+     2.43
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1667 @@
+{
+ "id": "gc_ep21_short1",
+ "total": 89.00908333333338,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 89.0,
+  "shots": 14,
+  "visual_changes": 69,
+  "mean_gap": 1.29,
+  "longest_gap": 5.39,
+  "longest_gap_at": 22.8,
+  "over_6s": [],
+  "places": [
+   "gpark",
+   "gmeadow",
+   "gtrack",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 6,
+  "longest_without_question": 27.5,
+  "first_words_at": 0.42,
+  "shot_mean": 6.36,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "181/181",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 15.6,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: where from"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   1.0,
+   "action",
+   "a part lights up"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the picture board (blueprint) egg"
+  ],
+  [
+   5.78,
+   "word",
+   "TINY!"
+  ],
+  [
+   6.4,
+   "action",
+   "a ring around the tiny egg"
+  ],
+  [
+   8.16,
+   "action",
+   "a part lights up"
+  ],
+  [
+   9.69,
+   "new shot",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   12.51,
+   "sign",
+   "LEAF"
+  ],
+  [
+   12.86,
+   "sign",
+   "ROCK"
+  ],
+  [
+   14.66,
+   "thinking dot",
+   "1"
+  ],
+  [
+   15.34,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.01,
+   "thinking dot",
+   "3"
+  ],
+  [
+   16.5,
+   "answer",
+   "LEAF"
+  ],
+  [
+   17.81,
+   "new place",
+   "the sunny park after the rain leaf answer"
+  ],
+  [
+   18.15,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   18.15,
+   "word",
+   "LEAF!"
+  ],
+  [
+   20.58,
+   "action",
+   "Gizmo points down"
+  ],
+  [
+   22.81,
+   "new place",
+   "the picture board (blueprint) milkweed"
+  ],
+  [
+   28.2,
+   "action",
+   "a part lights up"
+  ],
+  [
+   28.2,
+   "word",
+   "MILKWEED!"
+  ],
+  [
+   29.38,
+   "new shot",
+   "the picture board (blueprint) hatch"
+  ],
+  [
+   30.71,
+   "word",
+   "4 DAYS!"
+  ],
+  [
+   31.52,
+   "action",
+   "the egg opens"
+  ],
+  [
+   31.52,
+   "action",
+   "the empty shell"
+  ],
+  [
+   32.17,
+   "action",
+   "a tiny caterpillar comes out"
+  ],
+  [
+   36.21,
+   "action",
+   "the shell is eaten"
+  ],
+  [
+   37.19,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   39.11,
+   "sign",
+   "CATERPILLAR"
+  ],
+  [
+   39.46,
+   "sign",
+   "FISH"
+  ],
+  [
+   41.34,
+   "thinking dot",
+   "1"
+  ],
+  [
+   42.01,
+   "thinking dot",
+   "2"
+  ],
+  [
+   42.68,
+   "thinking dot",
+   "3"
+  ],
+  [
+   43.17,
+   "answer",
+   "CATERPILLAR"
+  ],
+  [
+   44.38,
+   "new place",
+   "the flower meadow caterpillar answer"
+  ],
+  [
+   44.67,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   44.67,
+   "word",
+   "HELLO!"
+  ],
+  [
+   47.59,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   48.75,
+   "new place",
+   "the picture board (blueprint) munch"
+  ],
+  [
+   50.55,
+   "word",
+   "EAT!"
+  ],
+  [
+   51.8,
+   "action",
+   "the caterpillar grows bigger"
+  ],
+  [
+   52.66,
+   "action",
+   "a piece of leaf is eaten"
+  ],
+  [
+   52.66,
+   "action",
+   "the caterpillar munches"
+  ],
+  [
+   54.38,
+   "new shot",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   54.88,
+   "action",
+   "the caterpillar munches"
+  ],
+  [
+   57.26,
+   "sign",
+   "EAT"
+  ],
+  [
+   57.61,
+   "sign",
+   "SLEEP"
+  ],
+  [
+   60.27,
+   "thinking dot",
+   "1"
+  ],
+  [
+   60.94,
+   "thinking dot",
+   "2"
+  ],
+  [
+   61.61,
+   "thinking dot",
+   "3"
+  ],
+  [
+   62.1,
+   "answer",
+   "EAT"
+  ],
+  [
+   63.44,
+   "new place",
+   "the bike path in the park eat answer"
+  ],
+  [
+   63.73,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   63.73,
+   "word",
+   "GROW!"
+  ],
+  [
+   64.18,
+   "action",
+   "Gizmo reaches up"
+  ],
+  [
+   69.06,
+   "new place",
+   "Gizmo's work bench munch copy"
+  ],
+  [
+   70.46,
+   "action",
+   "Gizmo pretends to munch"
+  ],
+  [
+   72.99,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   72.99,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   72.99,
+   "word",
+   "MUNCH!"
+  ],
+  [
+   76.88,
+   "new shot",
+   "Gizmo's work bench say it"
+  ],
+  [
+   78.22,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.58,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   78.58,
+   "word",
+   "EAT AND GROW!"
+  ],
+  [
+   79.59,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   80.58,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   81.25,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   86.63,
+   "action",
+   "a part lights up"
+  ],
+  [
+   86.63,
+   "word",
+   "TOO BIG?"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Where do caterpillars come from? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.07925,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.14
+    ],
+    [
+     "do",
+     0.14,
+     0.38
+    ],
+    [
+     "caterpillars",
+     0.38,
+     1.19
+    ],
+    [
+     "come",
+     1.19,
+     1.43
+    ],
+    [
+     "from?",
+     1.43,
+     1.74
+    ],
+    [
+     "Let's",
+     2.05,
+     2.31
+    ],
+    [
+     "find",
+     2.31,
+     2.68
+    ],
+    [
+     "out!",
+     2.68,
+     3.079
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: where from",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "First, a butterfly lays a tiny egg on a leaf. Look how small it is!",
+   "t0": 3.75,
+   "t1": 9.6875,
+   "v0": 4.03925,
+   "dur": 5.28375,
+   "words": [
+    [
+     "First,",
+     0.0,
+     0.52
+    ],
+    [
+     "a",
+     0.52,
+     0.58
+    ],
+    [
+     "butterfly",
+     0.58,
+     1.4
+    ],
+    [
+     "lays",
+     1.4,
+     1.68
+    ],
+    [
+     "a",
+     1.68,
+     1.74
+    ],
+    [
+     "tiny",
+     1.74,
+     2.36
+    ],
+    [
+     "egg",
+     2.36,
+     2.64
+    ],
+    [
+     "on",
+     2.64,
+     2.73
+    ],
+    [
+     "a",
+     2.73,
+     2.76
+    ],
+    [
+     "leaf.",
+     2.76,
+     3.29
+    ],
+    [
+     "Look",
+     3.78,
+     3.94
+    ],
+    [
+     "how",
+     3.94,
+     4.12
+    ],
+    [
+     "small",
+     4.12,
+     4.7
+    ],
+    [
+     "it",
+     4.7,
+     4.8
+    ],
+    [
+     "is!",
+     4.8,
+     5.26
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "egg",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does a butterfly lay its egg? On a leaf, or on a rock?",
+   "t0": 9.6875,
+   "t1": 17.8125,
+   "v0": 9.863,
+   "dur": 4.315,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.13
+    ],
+    [
+     "does",
+     0.13,
+     0.29
+    ],
+    [
+     "a",
+     0.29,
+     0.34
+    ],
+    [
+     "butterfly",
+     0.34,
+     1.13
+    ],
+    [
+     "lay",
+     1.13,
+     1.35
+    ],
+    [
+     "its",
+     1.35,
+     1.55
+    ],
+    [
+     "egg?",
+     1.55,
+     2.03
+    ],
+    [
+     "On",
+     2.45,
+     2.61
+    ],
+    [
+     "a",
+     2.61,
+     2.65
+    ],
+    [
+     "leaf,",
+     2.65,
+     3.21
+    ],
+    [
+     "or",
+     3.21,
+     3.5
+    ],
+    [
+     "on",
+     3.5,
+     3.67
+    ],
+    [
+     "a",
+     3.67,
+     3.7
+    ],
+    [
+     "rock?",
+     3.7,
+     4.31
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "On a leaf! Later, the leaf will be food for the baby caterpillar.",
+   "t0": 17.8125,
+   "t1": 22.8125,
+   "v0": 17.918000000000003,
+   "dur": 4.585458333333333,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.19
+    ],
+    [
+     "a",
+     0.19,
+     0.23
+    ],
+    [
+     "leaf!",
+     0.23,
+     0.87
+    ],
+    [
+     "Later,",
+     1.37,
+     1.94
+    ],
+    [
+     "the",
+     1.94,
+     2.03
+    ],
+    [
+     "leaf",
+     2.03,
+     2.41
+    ],
+    [
+     "will",
+     2.41,
+     2.51
+    ],
+    [
+     "be",
+     2.51,
+     2.66
+    ],
+    [
+     "food",
+     2.66,
+     3.17
+    ],
+    [
+     "for",
+     3.17,
+     3.3
+    ],
+    [
+     "the",
+     3.3,
+     3.4
+    ],
+    [
+     "baby",
+     3.4,
+     3.8
+    ],
+    [
+     "caterpillar.",
+     3.8,
+     4.58
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "leaf answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Monarch butterflies lay their eggs on just one kind of plant. It is called milkweed!",
+   "t0": 22.8125,
+   "t1": 29.375,
+   "v0": 23.043458333333337,
+   "dur": 6.111166666666667,
+   "words": [
+    [
+     "Monarch",
+     0.0,
+     0.49
+    ],
+    [
+     "butterflies",
+     0.49,
+     1.39
+    ],
+    [
+     "lay",
+     1.39,
+     1.61
+    ],
+    [
+     "their",
+     1.61,
+     1.84
+    ],
+    [
+     "eggs",
+     1.84,
+     2.35
+    ],
+    [
+     "on",
+     2.35,
+     2.49
+    ],
+    [
+     "just",
+     2.49,
+     2.82
+    ],
+    [
+     "one",
+     2.82,
+     3.09
+    ],
+    [
+     "kind",
+     3.09,
+     3.33
+    ],
+    [
+     "of",
+     3.33,
+     3.41
+    ],
+    [
+     "plant.",
+     3.41,
+     3.98
+    ],
+    [
+     "It",
+     4.47,
+     4.61
+    ],
+    [
+     "is",
+     4.61,
+     4.76
+    ],
+    [
+     "called",
+     4.76,
+     5.16
+    ],
+    [
+     "milkweed!",
+     5.16,
+     6.11
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "milkweed",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "After about four days, out comes a tiny caterpillar! Many caterpillars eat their eggshell first.",
+   "t0": 29.375,
+   "t1": 37.1875,
+   "v0": 29.694625000000006,
+   "dur": 7.159666666666666,
+   "words": [
+    [
+     "After",
+     0.0,
+     0.35
+    ],
+    [
+     "about",
+     0.35,
+     0.63
+    ],
+    [
+     "four",
+     0.63,
+     1.02
+    ],
+    [
+     "days,",
+     1.02,
+     1.59
+    ],
+    [
+     "out",
+     1.83,
+     2.13
+    ],
+    [
+     "comes",
+     2.13,
+     2.4
+    ],
+    [
+     "a",
+     2.4,
+     2.48
+    ],
+    [
+     "tiny",
+     2.48,
+     3.03
+    ],
+    [
+     "caterpillar!",
+     3.03,
+     3.84
+    ],
+    [
+     "Many",
+     4.39,
+     4.7
+    ],
+    [
+     "caterpillars",
+     4.7,
+     5.52
+    ],
+    [
+     "eat",
+     5.52,
+     5.81
+    ],
+    [
+     "their",
+     5.81,
+     6.02
+    ],
+    [
+     "eggshell",
+     6.02,
+     6.52
+    ],
+    [
+     "first.",
+     6.52,
+     7.16
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "hatch",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What comes out of the egg? A caterpillar, or a fish?",
+   "t0": 37.1875,
+   "t1": 44.375,
+   "v0": 37.39429166666667,
+   "dur": 3.4540416666666665,
+   "words": [
+    [
+     "What",
+     0.03,
+     0.16
+    ],
+    [
+     "comes",
+     0.16,
+     0.48
+    ],
+    [
+     "out",
+     0.48,
+     0.58
+    ],
+    [
+     "of",
+     0.58,
+     0.68
+    ],
+    [
+     "the",
+     0.68,
+     0.84
+    ],
+    [
+     "egg?",
+     0.84,
+     1.28
+    ],
+    [
+     "A",
+     1.63,
+     1.72
+    ],
+    [
+     "caterpillar,",
+     1.72,
+     2.52
+    ],
+    [
+     "or",
+     2.52,
+     2.78
+    ],
+    [
+     "a",
+     2.78,
+     2.81
+    ],
+    [
+     "fish?",
+     2.81,
+     3.45
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "A caterpillar! A tiny caterpillar, ready to eat leaves.",
+   "t0": 44.375,
+   "t1": 48.75,
+   "v0": 44.58833333333334,
+   "dur": 3.968625,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "caterpillar!",
+     0.08,
+     0.91
+    ],
+    [
+     "A",
+     1.29,
+     1.36
+    ],
+    [
+     "tiny",
+     1.36,
+     1.81
+    ],
+    [
+     "caterpillar,",
+     1.81,
+     2.58
+    ],
+    [
+     "ready",
+     2.58,
+     2.88
+    ],
+    [
+     "to",
+     2.88,
+     3.0
+    ],
+    [
+     "eat",
+     3.0,
+     3.29
+    ],
+    [
+     "leaves.",
+     3.29,
+     3.969
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "caterpillar answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A caterpillar has one big job. Eat and grow! Munch, munch, munch.",
+   "t0": 48.75,
+   "t1": 54.375,
+   "v0": 49.09695833333334,
+   "dur": 5.000416666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "caterpillar",
+     0.07,
+     0.76
+    ],
+    [
+     "has",
+     0.76,
+     0.97
+    ],
+    [
+     "one",
+     0.97,
+     1.25
+    ],
+    [
+     "big",
+     1.25,
+     1.45
+    ],
+    [
+     "job.",
+     1.45,
+     2.02
+    ],
+    [
+     "Eat",
+     2.37,
+     2.56
+    ],
+    [
+     "and",
+     2.56,
+     2.7
+    ],
+    [
+     "grow!",
+     2.7,
+     3.23
+    ],
+    [
+     "Munch,",
+     3.56,
+     4.03
+    ],
+    [
+     "munch,",
+     4.03,
+     4.47
+    ],
+    [
+     "munch.",
+     4.47,
+     5.0
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "munch",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is a caterpillar's big job? To eat and grow, or to sleep all day?",
+   "t0": 54.375,
+   "t1": 63.4375,
+   "v0": 54.637375000000006,
+   "dur": 5.1422083333333335,
+   "words": [
+    [
+     "What",
+     0.03,
+     0.18
+    ],
+    [
+     "is",
+     0.18,
+     0.31
+    ],
+    [
+     "a",
+     0.31,
+     0.36
+    ],
+    [
+     "caterpillar's",
+     0.36,
+     1.14
+    ],
+    [
+     "big",
+     1.14,
+     1.4
+    ],
+    [
+     "job?",
+     1.4,
+     2.06
+    ],
+    [
+     "To",
+     2.45,
+     2.62
+    ],
+    [
+     "eat",
+     2.62,
+     2.98
+    ],
+    [
+     "and",
+     2.98,
+     3.16
+    ],
+    [
+     "grow,",
+     3.16,
+     3.76
+    ],
+    [
+     "or",
+     3.76,
+     3.93
+    ],
+    [
+     "to",
+     3.93,
+     4.04
+    ],
+    [
+     "sleep",
+     4.04,
+     4.43
+    ],
+    [
+     "all",
+     4.43,
+     4.75
+    ],
+    [
+     "day?",
+     4.75,
+     5.14
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "To eat and grow! Monarch caterpillars eat only milkweed leaves. Yum!",
+   "t0": 63.4375,
+   "t1": 69.0625,
+   "v0": 63.519583333333344,
+   "dur": 5.303833333333333,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.21
+    ],
+    [
+     "eat",
+     0.21,
+     0.51
+    ],
+    [
+     "and",
+     0.51,
+     0.66
+    ],
+    [
+     "grow!",
+     0.66,
+     1.23
+    ],
+    [
+     "Monarch",
+     1.58,
+     1.93
+    ],
+    [
+     "caterpillars",
+     1.93,
+     2.69
+    ],
+    [
+     "eat",
+     2.69,
+     2.93
+    ],
+    [
+     "only",
+     2.93,
+     3.27
+    ],
+    [
+     "milkweed",
+     3.27,
+     3.85
+    ],
+    [
+     "leaves.",
+     3.85,
+     4.51
+    ],
+    [
+     "Yum!",
+     4.79,
+     5.3
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "eat answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Let's try it. Pretend you are a hungry caterpillar. Munch, munch, munch!",
+   "t0": 69.0625,
+   "t1": 76.875,
+   "v0": 69.36341666666668,
+   "dur": 5.117708333333334,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.3
+    ],
+    [
+     "try",
+     0.3,
+     0.7
+    ],
+    [
+     "it.",
+     0.7,
+     1.1
+    ],
+    [
+     "Pretend",
+     1.1,
+     1.58
+    ],
+    [
+     "you",
+     1.58,
+     1.75
+    ],
+    [
+     "are",
+     1.75,
+     1.9
+    ],
+    [
+     "a",
+     1.9,
+     1.93
+    ],
+    [
+     "hungry",
+     1.93,
+     2.39
+    ],
+    [
+     "caterpillar.",
+     2.39,
+     3.19
+    ],
+    [
+     "Munch,",
+     3.63,
+     4.11
+    ],
+    [
+     "munch,",
+     4.11,
+     4.58
+    ],
+    [
+     "munch!",
+     4.58,
+     5.118
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "munch copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Eat and grow! One more time. Eat and grow!",
+   "t0": 76.875,
+   "t1": 81.25,
+   "v0": 77.22112500000003,
+   "dur": 3.8413333333333335,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.35
+    ],
+    [
+     "with",
+     0.35,
+     0.55
+    ],
+    [
+     "me.",
+     0.55,
+     0.8
+    ],
+    [
+     "Eat",
+     1.0,
+     1.22
+    ],
+    [
+     "and",
+     1.22,
+     1.36
+    ],
+    [
+     "grow!",
+     1.36,
+     1.96
+    ],
+    [
+     "One",
+     1.96,
+     2.11
+    ],
+    [
+     "more",
+     2.11,
+     2.37
+    ],
+    [
+     "time.",
+     2.37,
+     2.93
+    ],
+    [
+     "Eat",
+     3.02,
+     3.22
+    ],
+    [
+     "and",
+     3.22,
+     3.36
+    ],
+    [
+     "grow!",
+     3.36,
+     3.84
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "First a tiny egg, then a hungry caterpillar. But what happens when it gets too big? Let's see!",
+   "t0": 81.25,
+   "t1": 88.60908333333337,
+   "v0": 81.60245833333337,
+   "dur": 6.586625,
+   "words": [
+    [
+     "First",
+     0.0,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.48
+    ],
+    [
+     "tiny",
+     0.48,
+     1.09
+    ],
+    [
+     "egg,",
+     1.09,
+     1.5
+    ],
+    [
+     "then",
+     1.5,
+     1.66
+    ],
+    [
+     "a",
+     1.66,
+     1.7
+    ],
+    [
+     "hungry",
+     1.7,
+     2.18
+    ],
+    [
+     "caterpillar.",
+     2.18,
+     3.02
+    ],
+    [
+     "But",
+     3.47,
+     3.58
+    ],
+    [
+     "what",
+     3.58,
+     3.77
+    ],
+    [
+     "happens",
+     3.77,
+     4.29
+    ],
+    [
+     "when",
+     4.29,
+     4.42
+    ],
+    [
+     "it",
+     4.42,
+     4.48
+    ],
+    [
+     "gets",
+     4.48,
+     4.77
+    ],
+    [
+     "too",
+     4.77,
+     5.03
+    ],
+    [
+     "big?",
+     5.03,
+     5.5
+    ],
+    [
+     "Let's",
+     5.85,
+     6.18
+    ],
+    [
+     "see!",
+     6.18,
+     6.587
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1785 @@
+{
+ "id": "zc_ep27_short2",
+ "total": 87.40808333333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.4,
+  "shots": 17,
+  "visual_changes": 102,
+  "mean_gap": 0.86,
+  "longest_gap": 5.06,
+  "longest_gap_at": 51.2,
+  "over_6s": [],
+  "places": [
+   "arctic_sea",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 11,
+  "longest_without_question": 20.3,
+  "first_words_at": 0.42,
+  "shot_mean": 5.14,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "163/163",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 37.3,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the Arctic sea, above and under the water hook: steer?"
+  ],
+  [
+   0.2,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   1.63,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new shot",
+   "the Arctic sea, above and under the water secret 2"
+  ],
+  [
+   4.5,
+   "word",
+   "2"
+  ],
+  [
+   5.31,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   6.47,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   6.47,
+   "word",
+   "LEGS!"
+  ],
+  [
+   7.5,
+   "new shot",
+   "the Arctic sea, above and under the water question 2a"
+  ],
+  [
+   7.59,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   7.59,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   8.95,
+   "sign",
+   "PADDLE"
+  ],
+  [
+   9.3,
+   "sign",
+   "FLAT"
+  ],
+  [
+   11.95,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.63,
+   "thinking dot",
+   "2"
+  ],
+  [
+   13.3,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.79,
+   "answer",
+   "FLAT"
+  ],
+  [
+   15.0,
+   "new shot",
+   "the Arctic sea, above and under the water flat and steer"
+  ],
+  [
+   15.69,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   15.69,
+   "word",
+   "FLAT!"
+  ],
+  [
+   17.98,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   17.98,
+   "word",
+   "STEER!"
+  ],
+  [
+   18.75,
+   "new place",
+   "the picture board (blue) question 2r"
+  ],
+  [
+   20.84,
+   "action",
+   "the rudder turns"
+  ],
+  [
+   22.71,
+   "sign",
+   "FRONT"
+  ],
+  [
+   23.06,
+   "sign",
+   "BACK"
+  ],
+  [
+   24.68,
+   "thinking dot",
+   "1"
+  ],
+  [
+   25.35,
+   "thinking dot",
+   "2"
+  ],
+  [
+   26.03,
+   "thinking dot",
+   "3"
+  ],
+  [
+   26.51,
+   "answer",
+   "BACK"
+  ],
+  [
+   27.81,
+   "new shot",
+   "the picture board (blue) board: rudder"
+  ],
+  [
+   28.2,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.2,
+   "action",
+   "an arrow points at the rudder"
+  ],
+  [
+   28.92,
+   "word",
+   "RUDDER!"
+  ],
+  [
+   29.97,
+   "action",
+   "the rudder turns"
+  ],
+  [
+   31.25,
+   "new shot",
+   "the picture board (blue) board: the boat turns"
+  ],
+  [
+   31.5,
+   "action",
+   "the rudder turns"
+  ],
+  [
+   32.78,
+   "action",
+   "a turning arrow"
+  ],
+  [
+   32.78,
+   "action",
+   "the boat leans into the turn"
+  ],
+  [
+   34.44,
+   "word",
+   "WHOOSH!"
+  ],
+  [
+   34.69,
+   "new place",
+   "the Arctic sea, above and under the water legs like a rudder"
+  ],
+  [
+   36.67,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   36.67,
+   "word",
+   "LIKE A RUDDER!"
+  ],
+  [
+   37.58,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   39.06,
+   "new place",
+   "the zoo gate wiggle your feet"
+  ],
+  [
+   39.18,
+   "action",
+   "milo hops"
+  ],
+  [
+   40.45,
+   "action",
+   "milo hops"
+  ],
+  [
+   40.45,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   45.2,
+   "action",
+   "milo hops"
+  ],
+  [
+   46.88,
+   "new place",
+   "the Arctic sea, above and under the water count the turns"
+  ],
+  [
+   49.0,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   49.0,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   49.0,
+   "word",
+   "1"
+  ],
+  [
+   49.28,
+   "action",
+   "bear bobs in the water"
+  ],
+  [
+   49.28,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   49.28,
+   "word",
+   "2"
+  ],
+  [
+   50.0,
+   "new place",
+   "the zoo at sunset hands flat"
+  ],
+  [
+   50.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.24,
+   "action",
+   "milo hops"
+  ],
+  [
+   51.24,
+   "word",
+   "FLAT!"
+  ],
+  [
+   56.3,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.81,
+   "new place",
+   "the Arctic sea, above and under the water question 2b"
+  ],
+  [
+   60.64,
+   "sign",
+   "LEGS"
+  ],
+  [
+   60.99,
+   "sign",
+   "EARS"
+  ],
+  [
+   61.45,
+   "action",
+   "her ear wiggles"
+  ],
+  [
+   62.55,
+   "thinking dot",
+   "1"
+  ],
+  [
+   63.22,
+   "thinking dot",
+   "2"
+  ],
+  [
+   63.89,
+   "thinking dot",
+   "3"
+  ],
+  [
+   64.38,
+   "answer",
+   "LEGS"
+  ],
+  [
+   65.62,
+   "new shot",
+   "the Arctic sea, above and under the water paddle and steer"
+  ],
+  [
+   67.78,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   67.78,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   67.78,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   67.78,
+   "word",
+   "PADDLE!"
+  ],
+  [
+   69.08,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   69.08,
+   "word",
+   "STEER!"
+  ],
+  [
+   70.0,
+   "new shot",
+   "the Arctic sea, above and under the water swim with Poppy"
+  ],
+  [
+   71.8,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   71.8,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   71.8,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   71.8,
+   "word",
+   "1"
+  ],
+  [
+   72.3,
+   "action",
+   "bear swims forward"
+  ],
+  [
+   72.3,
+   "action",
+   "the front paw paddles"
+  ],
+  [
+   72.3,
+   "action",
+   "the other front paw paddles"
+  ],
+  [
+   72.3,
+   "word",
+   "2"
+  ],
+  [
+   72.93,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   72.93,
+   "word",
+   "STEER!"
+  ],
+  [
+   73.75,
+   "new shot",
+   "the Arctic sea, above and under the water say it: steer"
+  ],
+  [
+   74.03,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.07,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the Arctic sea, above and under the water question 2c"
+  ],
+  [
+   79.06,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   79.92,
+   "sign",
+   "YES"
+  ],
+  [
+   80.27,
+   "sign",
+   "NO"
+  ],
+  [
+   81.45,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.12,
+   "thinking dot",
+   "2"
+  ],
+  [
+   82.8,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.28,
+   "answer",
+   "YES"
+  ],
+  [
+   84.38,
+   "new shot",
+   "the Arctic sea, above and under the water super"
+  ],
+  [
+   84.39,
+   "action",
+   "bear looks happy"
+  ],
+  [
+   85.3,
+   "action",
+   "the back legs steer"
+  ],
+  [
+   85.98,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "arctic_sea",
+   "say": "How does a polar bear steer in the water?",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.2847916666666666,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.19
+    ],
+    [
+     "does",
+     0.19,
+     0.33
+    ],
+    [
+     "a",
+     0.33,
+     0.37
+    ],
+    [
+     "polar",
+     0.37,
+     0.88
+    ],
+    [
+     "bear",
+     0.88,
+     1.21
+    ],
+    [
+     "steer",
+     1.21,
+     1.6
+    ],
+    [
+     "in",
+     1.6,
+     1.69
+    ],
+    [
+     "the",
+     1.69,
+     1.76
+    ],
+    [
+     "water?",
+     1.76,
+     2.28
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: steer?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Swim secret number two! Look at Poppy's back legs.",
+   "t0": 3.125,
+   "t1": 7.5,
+   "v0": 3.2447916666666665,
+   "dur": 3.7976666666666667,
+   "words": [
+    [
+     "Swim",
+     0.01,
+     0.45
+    ],
+    [
+     "secret",
+     0.45,
+     0.95
+    ],
+    [
+     "number",
+     0.95,
+     1.26
+    ],
+    [
+     "two!",
+     1.26,
+     1.75
+    ],
+    [
+     "Look",
+     2.07,
+     2.25
+    ],
+    [
+     "at",
+     2.25,
+     2.35
+    ],
+    [
+     "Poppy's",
+     2.35,
+     2.93
+    ],
+    [
+     "back",
+     2.93,
+     3.23
+    ],
+    [
+     "legs.",
+     3.23,
+     3.798
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "secret 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Hmm. Do her back legs paddle too? Or do they stay flat?",
+   "t0": 7.5,
+   "t1": 15.0,
+   "v0": 7.582458333333333,
+   "dur": 3.8855,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.48
+    ],
+    [
+     "Do",
+     0.48,
+     0.67
+    ],
+    [
+     "her",
+     0.67,
+     0.77
+    ],
+    [
+     "back",
+     0.77,
+     1.09
+    ],
+    [
+     "legs",
+     1.09,
+     1.37
+    ],
+    [
+     "paddle",
+     1.37,
+     1.81
+    ],
+    [
+     "too?",
+     1.81,
+     2.29
+    ],
+    [
+     "Or",
+     2.65,
+     2.76
+    ],
+    [
+     "do",
+     2.76,
+     2.87
+    ],
+    [
+     "they",
+     2.87,
+     3.01
+    ],
+    [
+     "stay",
+     3.01,
+     3.28
+    ],
+    [
+     "flat?",
+     3.28,
+     3.88
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "They stay flat, behind her. Her back legs steer!",
+   "t0": 15.0,
+   "t1": 18.75,
+   "v0": 15.207958333333332,
+   "dur": 3.3349166666666665,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.2
+    ],
+    [
+     "stay",
+     0.2,
+     0.48
+    ],
+    [
+     "flat,",
+     0.48,
+     0.96
+    ],
+    [
+     "behind",
+     0.96,
+     1.42
+    ],
+    [
+     "her.",
+     1.42,
+     1.65
+    ],
+    [
+     "Her",
+     2.01,
+     2.12
+    ],
+    [
+     "back",
+     2.12,
+     2.46
+    ],
+    [
+     "legs",
+     2.46,
+     2.77
+    ],
+    [
+     "steer!",
+     2.77,
+     3.33
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "flat and steer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Hmm. A boat steers with a rudder. Is the rudder at the front, or at the back?",
+   "t0": 18.75,
+   "t1": 27.8125,
+   "v0": 19.082875,
+   "dur": 5.109708333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.57
+    ],
+    [
+     "A",
+     0.57,
+     0.64
+    ],
+    [
+     "boat",
+     0.64,
+     1.05
+    ],
+    [
+     "steers",
+     1.05,
+     1.6
+    ],
+    [
+     "with",
+     1.6,
+     1.72
+    ],
+    [
+     "a",
+     1.72,
+     1.76
+    ],
+    [
+     "rudder.",
+     1.76,
+     2.29
+    ],
+    [
+     "Is",
+     2.8,
+     3.0
+    ],
+    [
+     "the",
+     3.0,
+     3.1
+    ],
+    [
+     "rudder",
+     3.1,
+     3.48
+    ],
+    [
+     "at",
+     3.48,
+     3.56
+    ],
+    [
+     "the",
+     3.56,
+     3.63
+    ],
+    [
+     "front,",
+     3.63,
+     4.24
+    ],
+    [
+     "or",
+     4.24,
+     4.45
+    ],
+    [
+     "at",
+     4.45,
+     4.54
+    ],
+    [
+     "the",
+     4.54,
+     4.62
+    ],
+    [
+     "back?",
+     4.62,
+     5.11
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2r",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "At the back! The rudder turns, and steers the boat.",
+   "t0": 27.8125,
+   "t1": 31.25,
+   "v0": 27.932583333333337,
+   "dur": 3.03,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.27
+    ],
+    [
+     "back!",
+     0.27,
+     0.75
+    ],
+    [
+     "The",
+     0.75,
+     0.99
+    ],
+    [
+     "rudder",
+     0.99,
+     1.32
+    ],
+    [
+     "turns,",
+     1.32,
+     1.92
+    ],
+    [
+     "and",
+     1.92,
+     2.04
+    ],
+    [
+     "steers",
+     2.04,
+     2.49
+    ],
+    [
+     "the",
+     2.49,
+     2.57
+    ],
+    [
+     "boat.",
+     2.57,
+     3.03
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: rudder",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Turn the rudder, and the boat turns. Whoosh!",
+   "t0": 31.25,
+   "t1": 34.6875,
+   "v0": 31.50258333333334,
+   "dur": 2.938375,
+   "words": [
+    [
+     "Turn",
+     0.0,
+     0.26
+    ],
+    [
+     "the",
+     0.26,
+     0.35
+    ],
+    [
+     "rudder,",
+     0.35,
+     0.79
+    ],
+    [
+     "and",
+     0.79,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.0
+    ],
+    [
+     "boat",
+     1.0,
+     1.28
+    ],
+    [
+     "turns.",
+     1.28,
+     1.92
+    ],
+    [
+     "Whoosh!",
+     2.3,
+     2.938
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the boat turns",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Poppy's back legs work like a rudder. Steer, steer!",
+   "t0": 34.6875,
+   "t1": 39.0625,
+   "v0": 34.98095833333334,
+   "dur": 3.66075,
+   "words": [
+    [
+     "Poppy's",
+     0.0,
+     0.55
+    ],
+    [
+     "back",
+     0.55,
+     0.87
+    ],
+    [
+     "legs",
+     0.87,
+     1.27
+    ],
+    [
+     "work",
+     1.27,
+     1.5
+    ],
+    [
+     "like",
+     1.5,
+     1.64
+    ],
+    [
+     "a",
+     1.64,
+     1.69
+    ],
+    [
+     "rudder.",
+     1.69,
+     2.21
+    ],
+    [
+     "Steer,",
+     2.6,
+     3.07
+    ],
+    [
+     "steer!",
+     3.07,
+     3.66
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "legs like a rudder",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Put your feet together, and wiggle them, like a rudder. Wiggle, wiggle!",
+   "t0": 39.0625,
+   "t1": 46.875,
+   "v0": 39.18170833333334,
+   "dur": 4.495583333333333,
+   "words": [
+    [
+     "Put",
+     0.0,
+     0.16
+    ],
+    [
+     "your",
+     0.16,
+     0.25
+    ],
+    [
+     "feet",
+     0.25,
+     0.51
+    ],
+    [
+     "together,",
+     0.51,
+     1.06
+    ],
+    [
+     "and",
+     1.06,
+     1.27
+    ],
+    [
+     "wiggle",
+     1.27,
+     1.7
+    ],
+    [
+     "them,",
+     1.7,
+     1.97
+    ],
+    [
+     "like",
+     1.97,
+     2.19
+    ],
+    [
+     "a",
+     2.19,
+     2.24
+    ],
+    [
+     "rudder.",
+     2.24,
+     2.8
+    ],
+    [
+     "Wiggle,",
+     3.33,
+     3.93
+    ],
+    [
+     "wiggle!",
+     3.93,
+     4.49
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "wiggle your feet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Let's count Poppy's turns! One, two!",
+   "t0": 46.875,
+   "t1": 50.0,
+   "v0": 47.01729166666667,
+   "dur": 2.7717916666666667,
+   "words": [
+    [
+     "Let's",
+     0.02,
+     0.35
+    ],
+    [
+     "count",
+     0.35,
+     0.66
+    ],
+    [
+     "Poppy's",
+     0.66,
+     1.13
+    ],
+    [
+     "turns!",
+     1.13,
+     1.74
+    ],
+    [
+     "One,",
+     1.98,
+     2.26
+    ],
+    [
+     "two!",
+     2.26,
+     2.77
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the turns",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Hold your hands out flat, like Poppy's back legs. Flat, flat!",
+   "t0": 50.0,
+   "t1": 57.8125,
+   "v0": 50.32908333333334,
+   "dur": 4.448958333333334,
+   "words": [
+    [
+     "Hold",
+     0.01,
+     0.28
+    ],
+    [
+     "your",
+     0.28,
+     0.38
+    ],
+    [
+     "hands",
+     0.38,
+     0.71
+    ],
+    [
+     "out",
+     0.71,
+     0.91
+    ],
+    [
+     "flat,",
+     0.91,
+     1.37
+    ],
+    [
+     "like",
+     1.37,
+     1.55
+    ],
+    [
+     "Poppy's",
+     1.55,
+     2.11
+    ],
+    [
+     "back",
+     2.11,
+     2.4
+    ],
+    [
+     "legs.",
+     2.4,
+     2.97
+    ],
+    [
+     "Flat,",
+     3.37,
+     3.85
+    ],
+    [
+     "flat!",
+     3.85,
+     4.449
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hands flat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Hmm. Which part steers? Her back legs, or her ears?",
+   "t0": 57.8125,
+   "t1": 65.625,
+   "v0": 58.11804166666666,
+   "dur": 3.9419583333333335,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Which",
+     0.4,
+     0.74
+    ],
+    [
+     "part",
+     0.74,
+     1.05
+    ],
+    [
+     "steers?",
+     1.05,
+     1.69
+    ],
+    [
+     "Her",
+     2.06,
+     2.19
+    ],
+    [
+     "back",
+     2.19,
+     2.52
+    ],
+    [
+     "legs,",
+     2.52,
+     3.07
+    ],
+    [
+     "or",
+     3.07,
+     3.18
+    ],
+    [
+     "her",
+     3.18,
+     3.33
+    ],
+    [
+     "ears?",
+     3.33,
+     3.94
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Her back legs! Front paws paddle, and back legs steer.",
+   "t0": 65.625,
+   "t1": 70.0,
+   "v0": 65.8,
+   "dur": 3.76575,
+   "words": [
+    [
+     "Her",
+     0.0,
+     0.15
+    ],
+    [
+     "back",
+     0.15,
+     0.5
+    ],
+    [
+     "legs!",
+     0.5,
+     1.05
+    ],
+    [
+     "Front",
+     1.3,
+     1.6
+    ],
+    [
+     "paws",
+     1.6,
+     1.98
+    ],
+    [
+     "paddle,",
+     1.98,
+     2.52
+    ],
+    [
+     "and",
+     2.52,
+     2.7
+    ],
+    [
+     "back",
+     2.7,
+     3.0
+    ],
+    [
+     "legs",
+     3.0,
+     3.28
+    ],
+    [
+     "steer.",
+     3.28,
+     3.766
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "paddle and steer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Let's swim with Poppy! Paddle, paddle, and steer!",
+   "t0": 70.0,
+   "t1": 73.75,
+   "v0": 70.10575,
+   "dur": 3.3725,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.34
+    ],
+    [
+     "swim",
+     0.34,
+     0.61
+    ],
+    [
+     "with",
+     0.61,
+     0.76
+    ],
+    [
+     "Poppy!",
+     0.76,
+     1.43
+    ],
+    [
+     "Paddle,",
+     1.69,
+     2.19
+    ],
+    [
+     "paddle,",
+     2.19,
+     2.67
+    ],
+    [
+     "and",
+     2.67,
+     2.82
+    ],
+    [
+     "steer!",
+     2.82,
+     3.37
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "swim with Poppy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Say it with me. Back legs steer!",
+   "t0": 73.75,
+   "t1": 76.5625,
+   "v0": 74.01825000000001,
+   "dur": 2.254,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.39
+    ],
+    [
+     "with",
+     0.39,
+     0.54
+    ],
+    [
+     "me.",
+     0.54,
+     0.88
+    ],
+    [
+     "Back",
+     1.05,
+     1.37
+    ],
+    [
+     "legs",
+     1.37,
+     1.69
+    ],
+    [
+     "steer!",
+     1.69,
+     2.25
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: steer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Quick check! Do a polar bear's back legs steer? Yes, or no?",
+   "t0": 76.5625,
+   "t1": 84.375,
+   "v0": 76.81225000000002,
+   "dur": 4.151541666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.68
+    ],
+    [
+     "Do",
+     0.68,
+     0.85
+    ],
+    [
+     "a",
+     0.85,
+     0.89
+    ],
+    [
+     "polar",
+     0.89,
+     1.29
+    ],
+    [
+     "bear's",
+     1.29,
+     1.64
+    ],
+    [
+     "back",
+     1.64,
+     1.95
+    ],
+    [
+     "legs",
+     1.95,
+     2.25
+    ],
+    [
+     "steer?",
+     2.25,
+     2.71
+    ],
+    [
+     "Yes,",
+     3.11,
+     3.56
+    ],
+    [
+     "or",
+     3.56,
+     3.73
+    ],
+    [
+     "no?",
+     3.73,
+     4.15
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_sea",
+   "say": "Yes! They steer. Super!",
+   "t0": 84.375,
+   "t1": 87.00808333333336,
+   "v0": 84.70379166666669,
+   "dur": 1.8842916666666667,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.44
+    ],
+    [
+     "They",
+     0.44,
+     0.6
+    ],
+    [
+     "steer.",
+     0.6,
+     1.08
+    ],
+    [
+     "Super!",
+     1.28,
+     1.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

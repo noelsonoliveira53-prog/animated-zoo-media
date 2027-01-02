@@ -1,0 +1,55 @@
+{
+ "length": 93.6,
+ "shots": 15,
+ "visual_changes": 106,
+ "mean_gap": 0.88,
+ "longest_gap": 3.88,
+ "longest_gap_at": 18.8,
+ "over_6s": [],
+ "places": [
+  "rh_sav",
+  "rh_hole",
+  "rh_bush"
+ ],
+ "picture_boards": [
+  "paper_blue",
+  "paper"
+ ],
+ "questions": 1,
+ "longest_without_question": 93.6,
+ "first_words_at": 0.42,
+ "shot_mean": 6.24,
+ "main_intro": {
+  "at": [],
+  "seconds": 0
+ },
+ "fails": [],
+ "words_placed": "250/250",
+ "sync": {
+  "pauses_checked": 16,
+  "onset_err_mean_ms": 42.5,
+  "onset_err_max_ms": 380.0,
+  "suspect_words": [],
+  "cuts": 14,
+  "cuts_on_the_half_beat": 14,
+  "songs_entering_on_a_beat": "0/0",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (223ms)
+[initSession:screenshot] GSAP proxy flush complete (230ms)
+[Browser:WARN] GSAP target #s8c1,#s8c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s10c1,#s10c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (562ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (568ms)
+[initSession:screenshot] applyVideoMetadataHints complete (570ms)
+[initSession:screenshot] media + fonts + tailwind ready (575ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (605ms)
+4K 2160x3840 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep58/zc_ep58_short1.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep58/zc_ep58_short1.mp4 93.6 s
+EXIT 0

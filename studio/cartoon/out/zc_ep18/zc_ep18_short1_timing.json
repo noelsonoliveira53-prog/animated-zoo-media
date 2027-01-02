@@ -1,0 +1,1986 @@
+{
+ "id": "zc_ep18_short1",
+ "total": 91.4866666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.5,
+  "shots": 20,
+  "visual_changes": 96,
+  "mean_gap": 0.95,
+  "longest_gap": 4.38,
+  "longest_gap_at": 57.8,
+  "over_6s": [],
+  "places": [
+   "arctic",
+   "arctic_low",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 17.8,
+  "first_words_at": 0.42,
+  "shot_mean": 4.57,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "198/198",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 25.9,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 19,
+   "cuts_on_the_half_beat": 19,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "action",
+   "the seal is under the water"
+  ],
+  [
+   0.0,
+   "new place",
+   "the snowy Arctic hook: who pops up?"
+  ],
+  [
+   0.6,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   0.6,
+   "action",
+   "ripples on the water"
+  ],
+  [
+   2.11,
+   "word",
+   "?"
+  ],
+  [
+   2.5,
+   "action",
+   "the seal is under the water"
+  ],
+  [
+   2.5,
+   "new shot",
+   "the snowy Arctic neighbour 1"
+  ],
+  [
+   3.42,
+   "word",
+   "1"
+  ],
+  [
+   5.22,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   5.22,
+   "action",
+   "ripples on the water"
+  ],
+  [
+   6.32,
+   "word",
+   "?"
+  ],
+  [
+   6.56,
+   "action",
+   "the seal is under the water"
+  ],
+  [
+   6.56,
+   "new shot",
+   "the snowy Arctic question 1a"
+  ],
+  [
+   7.19,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   7.19,
+   "action",
+   "ripples on the water"
+  ],
+  [
+   7.19,
+   "sign",
+   "FISH"
+  ],
+  [
+   7.54,
+   "sign",
+   "SEAL"
+  ],
+  [
+   9.18,
+   "thinking dot",
+   "1"
+  ],
+  [
+   9.85,
+   "thinking dot",
+   "2"
+  ],
+  [
+   10.52,
+   "thinking dot",
+   "3"
+  ],
+  [
+   11.01,
+   "answer",
+   "SEAL"
+  ],
+  [
+   12.19,
+   "action",
+   "the seal is under the water"
+  ],
+  [
+   12.19,
+   "new shot",
+   "the snowy Arctic a seal!"
+  ],
+  [
+   12.56,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   12.56,
+   "action",
+   "ripples on the water"
+  ],
+  [
+   12.56,
+   "action",
+   "the seal's head comes up through the hole"
+  ],
+  [
+   13.3,
+   "word",
+   "SEAL!"
+  ],
+  [
+   14.69,
+   "new place",
+   "the Arctic ice with the sun low on the horizon ringed seal"
+  ],
+  [
+   15.43,
+   "action",
+   "seal nods"
+  ],
+  [
+   18.27,
+   "action",
+   "seal nods"
+  ],
+  [
+   18.27,
+   "word",
+   "ARCTIC!"
+  ],
+  [
+   20.31,
+   "new shot",
+   "the Arctic ice with the sun low on the horizon most common seal"
+  ],
+  [
+   21.38,
+   "action",
+   "seal nods"
+  ],
+  [
+   21.38,
+   "word",
+   "LOTS!"
+  ],
+  [
+   23.75,
+   "new shot",
+   "the Arctic ice with the sun low on the horizon count the rings"
+  ],
+  [
+   24.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   26.43,
+   "word",
+   "3"
+  ],
+  [
+   27.67,
+   "word",
+   "1"
+  ],
+  [
+   28.05,
+   "word",
+   "2"
+  ],
+  [
+   29.38,
+   "new place",
+   "the snowy Arctic up to breathe"
+  ],
+  [
+   29.68,
+   "action",
+   "the seal's head goes down under the water"
+  ],
+  [
+   32.0,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   32.0,
+   "action",
+   "ripples on the water"
+  ],
+  [
+   32.0,
+   "action",
+   "the seal's head comes up through the hole"
+  ],
+  [
+   33.33,
+   "word",
+   "BREATHE!"
+  ],
+  [
+   34.38,
+   "new shot",
+   "the snowy Arctic breathing hole"
+  ],
+  [
+   35.2,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   35.68,
+   "word",
+   "HOLE!"
+  ],
+  [
+   36.56,
+   "new shot",
+   "the snowy Arctic peekaboo"
+  ],
+  [
+   36.71,
+   "action",
+   "the seal's head goes down under the water"
+  ],
+  [
+   39.07,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   39.07,
+   "action",
+   "ripples on the water"
+  ],
+  [
+   39.07,
+   "action",
+   "the seal's head comes up through the hole"
+  ],
+  [
+   40.33,
+   "word",
+   "PEEKABOO!"
+  ],
+  [
+   41.56,
+   "new place",
+   "the zoo gate big breath"
+  ],
+  [
+   43.92,
+   "action",
+   "milo hops"
+  ],
+  [
+   43.92,
+   "word",
+   "IN!"
+  ],
+  [
+   44.48,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.48,
+   "word",
+   "OUT!"
+  ],
+  [
+   47.81,
+   "new place",
+   "the picture board (blue) board: claws"
+  ],
+  [
+   51.37,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   51.37,
+   "word",
+   "CLAWS!"
+  ],
+  [
+   52.5,
+   "new place",
+   "the picture board board: scratch"
+  ],
+  [
+   52.61,
+   "action",
+   "scratch lines in the ice"
+  ],
+  [
+   52.61,
+   "action",
+   "the flipper scratches"
+  ],
+  [
+   52.61,
+   "word",
+   "SCRATCH!"
+  ],
+  [
+   56.25,
+   "new place",
+   "the zoo gate show your claws"
+  ],
+  [
+   56.99,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.81,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.81,
+   "word",
+   "SCRATCH!"
+  ],
+  [
+   62.19,
+   "new place",
+   "the picture board (blue) board: who keeps it open"
+  ],
+  [
+   62.29,
+   "action",
+   "scratch lines"
+  ],
+  [
+   64.37,
+   "word",
+   "THE SEAL!"
+  ],
+  [
+   65.41,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   66.56,
+   "new place",
+   "the Arctic ice with the sun low on the horizon resting in the sun"
+  ],
+  [
+   67.81,
+   "action",
+   "blink"
+  ],
+  [
+   67.81,
+   "word",
+   "REST!"
+  ],
+  [
+   68.51,
+   "action",
+   "blink"
+  ],
+  [
+   69.76,
+   "action",
+   "seal nods"
+  ],
+  [
+   70.62,
+   "new place",
+   "the zoo gate rest like a seal"
+  ],
+  [
+   70.79,
+   "action",
+   "milo hops"
+  ],
+  [
+   73.21,
+   "word",
+   "STRETCH!"
+  ],
+  [
+   73.76,
+   "action",
+   "milo hops"
+  ],
+  [
+   77.19,
+   "new place",
+   "the Arctic ice with the sun low on the horizon say it: seal on the ice"
+  ],
+  [
+   77.42,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   79.91,
+   "action",
+   "seal nods"
+  ],
+  [
+   80.94,
+   "new place",
+   "the snowy Arctic question 1b"
+  ],
+  [
+   84.19,
+   "sign",
+   "YES"
+  ],
+  [
+   84.54,
+   "sign",
+   "NO"
+  ],
+  [
+   85.91,
+   "thinking dot",
+   "1"
+  ],
+  [
+   86.58,
+   "thinking dot",
+   "2"
+  ],
+  [
+   87.25,
+   "thinking dot",
+   "3"
+  ],
+  [
+   87.74,
+   "answer",
+   "YES"
+  ],
+  [
+   89.06,
+   "new place",
+   "the Arctic ice with the sun low on the horizon great job 1"
+  ],
+  [
+   89.75,
+   "action",
+   "seal nods"
+  ],
+  [
+   89.75,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "arctic",
+   "say": "Who pops up through the ice?",
+   "t0": 0.0,
+   "t1": 2.5,
+   "v0": 0.42,
+   "dur": 1.6877916666666666,
+   "words": [
+    [
+     "Who",
+     0.03,
+     0.18
+    ],
+    [
+     "pops",
+     0.18,
+     0.66
+    ],
+    [
+     "up",
+     0.66,
+     0.83
+    ],
+    [
+     "through",
+     0.83,
+     1.04
+    ],
+    [
+     "the",
+     1.04,
+     1.19
+    ],
+    [
+     "ice?",
+     1.19,
+     1.688
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: who pops up?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Neighbour number one! Who comes up through this hole in the ice?",
+   "t0": 2.5,
+   "t1": 6.5625,
+   "v0": 2.6477916666666665,
+   "dur": 3.6758333333333333,
+   "words": [
+    [
+     "Neighbour",
+     0.01,
+     0.45
+    ],
+    [
+     "number",
+     0.45,
+     0.77
+    ],
+    [
+     "one!",
+     0.77,
+     1.22
+    ],
+    [
+     "Who",
+     1.55,
+     1.66
+    ],
+    [
+     "comes",
+     1.66,
+     1.97
+    ],
+    [
+     "up",
+     1.97,
+     2.13
+    ],
+    [
+     "through",
+     2.13,
+     2.36
+    ],
+    [
+     "this",
+     2.36,
+     2.57
+    ],
+    [
+     "hole",
+     2.57,
+     2.88
+    ],
+    [
+     "in",
+     2.88,
+     3.01
+    ],
+    [
+     "the",
+     3.01,
+     3.16
+    ],
+    [
+     "ice?",
+     3.16,
+     3.676
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "neighbour 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Is it a fish? Or a seal?",
+   "t0": 6.5625,
+   "t1": 12.1875,
+   "v0": 6.863625,
+   "dur": 1.8262916666666666,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.21
+    ],
+    [
+     "it",
+     0.21,
+     0.29
+    ],
+    [
+     "a",
+     0.29,
+     0.33
+    ],
+    [
+     "fish?",
+     0.33,
+     0.89
+    ],
+    [
+     "Or",
+     1.01,
+     1.2
+    ],
+    [
+     "a",
+     1.2,
+     1.23
+    ],
+    [
+     "seal?",
+     1.23,
+     1.826
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "A seal! Hello, little seal!",
+   "t0": 12.1875,
+   "t1": 14.6875,
+   "v0": 12.429916666666665,
+   "dur": 1.8980416666666666,
+   "words": [
+    [
+     "A",
+     0.06,
+     0.13
+    ],
+    [
+     "seal!",
+     0.13,
+     0.7
+    ],
+    [
+     "Hello,",
+     0.87,
+     1.19
+    ],
+    [
+     "little",
+     1.19,
+     1.39
+    ],
+    [
+     "seal!",
+     1.39,
+     1.898
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "a seal!",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_low",
+   "say": "This is a ringed seal. Ringed seals live in the Arctic, where there is ice.",
+   "t0": 14.6875,
+   "t1": 20.3125,
+   "v0": 14.86795833333333,
+   "dur": 5.21075,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.29
+    ],
+    [
+     "is",
+     0.29,
+     0.5
+    ],
+    [
+     "a",
+     0.5,
+     0.56
+    ],
+    [
+     "ringed",
+     0.56,
+     0.94
+    ],
+    [
+     "seal.",
+     0.94,
+     1.5
+    ],
+    [
+     "Ringed",
+     2.07,
+     2.37
+    ],
+    [
+     "seals",
+     2.37,
+     2.85
+    ],
+    [
+     "live",
+     2.85,
+     3.16
+    ],
+    [
+     "in",
+     3.16,
+     3.25
+    ],
+    [
+     "the",
+     3.25,
+     3.4
+    ],
+    [
+     "Arctic,",
+     3.4,
+     4.18
+    ],
+    [
+     "where",
+     4.18,
+     4.33
+    ],
+    [
+     "there",
+     4.33,
+     4.52
+    ],
+    [
+     "is",
+     4.52,
+     4.68
+    ],
+    [
+     "ice.",
+     4.68,
+     5.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "ringed seal",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_low",
+   "say": "It is the most common seal in the Arctic!",
+   "t0": 20.3125,
+   "t1": 23.75,
+   "v0": 20.618708333333334,
+   "dur": 2.637166666666667,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.21
+    ],
+    [
+     "is",
+     0.21,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.49
+    ],
+    [
+     "most",
+     0.49,
+     0.76
+    ],
+    [
+     "common",
+     0.76,
+     1.24
+    ],
+    [
+     "seal",
+     1.24,
+     1.7
+    ],
+    [
+     "in",
+     1.7,
+     1.84
+    ],
+    [
+     "the",
+     1.84,
+     1.98
+    ],
+    [
+     "Arctic!",
+     1.98,
+     2.637
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "most common seal",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_low",
+   "say": "Can you see the rings on its back? Let's count three rings. One, two, three!",
+   "t0": 23.75,
+   "t1": 29.375,
+   "v0": 23.795875000000002,
+   "dur": 5.098375,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.17
+    ],
+    [
+     "you",
+     0.17,
+     0.28
+    ],
+    [
+     "see",
+     0.28,
+     0.51
+    ],
+    [
+     "the",
+     0.51,
+     0.61
+    ],
+    [
+     "rings",
+     0.61,
+     1.03
+    ],
+    [
+     "on",
+     1.03,
+     1.14
+    ],
+    [
+     "its",
+     1.14,
+     1.31
+    ],
+    [
+     "back?",
+     1.31,
+     1.78
+    ],
+    [
+     "Let's",
+     2.07,
+     2.32
+    ],
+    [
+     "count",
+     2.32,
+     2.63
+    ],
+    [
+     "three",
+     2.63,
+     2.99
+    ],
+    [
+     "rings.",
+     2.99,
+     3.53
+    ],
+    [
+     "One,",
+     3.87,
+     4.25
+    ],
+    [
+     "two,",
+     4.25,
+     4.53
+    ],
+    [
+     "three!",
+     4.53,
+     5.098
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the rings",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "A seal swims under the ice. It comes up at its hole, to breathe!",
+   "t0": 29.375,
+   "t1": 34.375,
+   "v0": 29.434250000000006,
+   "dur": 4.5132916666666665,
+   "words": [
+    [
+     "A",
+     0.0,
+     0.13
+    ],
+    [
+     "seal",
+     0.13,
+     0.64
+    ],
+    [
+     "swims",
+     0.64,
+     1.15
+    ],
+    [
+     "under",
+     1.15,
+     1.31
+    ],
+    [
+     "the",
+     1.31,
+     1.46
+    ],
+    [
+     "ice.",
+     1.46,
+     1.95
+    ],
+    [
+     "It",
+     2.44,
+     2.57
+    ],
+    [
+     "comes",
+     2.57,
+     2.86
+    ],
+    [
+     "up",
+     2.86,
+     3.02
+    ],
+    [
+     "at",
+     3.02,
+     3.15
+    ],
+    [
+     "its",
+     3.15,
+     3.31
+    ],
+    [
+     "hole,",
+     3.31,
+     3.74
+    ],
+    [
+     "to",
+     3.74,
+     3.9
+    ],
+    [
+     "breathe!",
+     3.9,
+     4.51
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "up to breathe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "This is its breathing hole.",
+   "t0": 34.375,
+   "t1": 36.5625,
+   "v0": 34.48754166666667,
+   "dur": 1.6719166666666667,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.29
+    ],
+    [
+     "is",
+     0.29,
+     0.51
+    ],
+    [
+     "its",
+     0.51,
+     0.71
+    ],
+    [
+     "breathing",
+     0.71,
+     1.19
+    ],
+    [
+     "hole.",
+     1.19,
+     1.67
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "breathing hole",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Down it goes, under the ice. And up it comes again! Peekaboo!",
+   "t0": 36.5625,
+   "t1": 41.5625,
+   "v0": 36.69945833333334,
+   "dur": 4.417291666666666,
+   "words": [
+    [
+     "Down",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.43
+    ],
+    [
+     "goes,",
+     0.43,
+     0.95
+    ],
+    [
+     "under",
+     0.95,
+     1.19
+    ],
+    [
+     "the",
+     1.19,
+     1.35
+    ],
+    [
+     "ice.",
+     1.35,
+     1.84
+    ],
+    [
+     "And",
+     2.22,
+     2.37
+    ],
+    [
+     "up",
+     2.37,
+     2.51
+    ],
+    [
+     "it",
+     2.51,
+     2.61
+    ],
+    [
+     "comes",
+     2.61,
+     2.94
+    ],
+    [
+     "again!",
+     2.94,
+     3.46
+    ],
+    [
+     "Peekaboo!",
+     3.63,
+     4.417
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "peekaboo",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Take a big breath, like the seal. In, and out!",
+   "t0": 41.5625,
+   "t1": 47.8125,
+   "v0": 41.65675,
+   "dur": 3.335625,
+   "words": [
+    [
+     "Take",
+     0.01,
+     0.27
+    ],
+    [
+     "a",
+     0.27,
+     0.33
+    ],
+    [
+     "big",
+     0.33,
+     0.63
+    ],
+    [
+     "breath,",
+     0.63,
+     1.02
+    ],
+    [
+     "like",
+     1.02,
+     1.2
+    ],
+    [
+     "the",
+     1.2,
+     1.29
+    ],
+    [
+     "seal.",
+     1.29,
+     1.84
+    ],
+    [
+     "In,",
+     2.26,
+     2.65
+    ],
+    [
+     "and",
+     2.65,
+     2.82
+    ],
+    [
+     "out!",
+     2.82,
+     3.336
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "big breath",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "How does the seal keep its hole open? With its strong claws!",
+   "t0": 47.8125,
+   "t1": 52.5,
+   "v0": 48.132375,
+   "dur": 3.9273333333333333,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.25
+    ],
+    [
+     "does",
+     0.25,
+     0.39
+    ],
+    [
+     "the",
+     0.39,
+     0.46
+    ],
+    [
+     "seal",
+     0.46,
+     0.85
+    ],
+    [
+     "keep",
+     0.85,
+     1.11
+    ],
+    [
+     "its",
+     1.11,
+     1.26
+    ],
+    [
+     "hole",
+     1.26,
+     1.62
+    ],
+    [
+     "open?",
+     1.62,
+     2.14
+    ],
+    [
+     "With",
+     2.5,
+     2.63
+    ],
+    [
+     "its",
+     2.63,
+     2.78
+    ],
+    [
+     "strong",
+     2.78,
+     3.24
+    ],
+    [
+     "claws!",
+     3.24,
+     3.927
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "board: claws",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Scratch, scratch! Its claws keep the hole open.",
+   "t0": 52.5,
+   "t1": 56.25,
+   "v0": 52.59970833333333,
+   "dur": 3.3600833333333333,
+   "words": [
+    [
+     "Scratch,",
+     0.01,
+     0.55
+    ],
+    [
+     "scratch!",
+     0.55,
+     1.23
+    ],
+    [
+     "Its",
+     1.52,
+     1.69
+    ],
+    [
+     "claws",
+     1.69,
+     2.2
+    ],
+    [
+     "keep",
+     2.2,
+     2.39
+    ],
+    [
+     "the",
+     2.39,
+     2.46
+    ],
+    [
+     "hole",
+     2.46,
+     2.82
+    ],
+    [
+     "open.",
+     2.82,
+     3.36
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: scratch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Show me your claws! Scratch, scratch, scratch!",
+   "t0": 56.25,
+   "t1": 62.1875,
+   "v0": 56.49979166666667,
+   "dur": 3.086708333333333,
+   "words": [
+    [
+     "Show",
+     0.06,
+     0.26
+    ],
+    [
+     "me",
+     0.26,
+     0.37
+    ],
+    [
+     "your",
+     0.37,
+     0.49
+    ],
+    [
+     "claws!",
+     0.49,
+     1.15
+    ],
+    [
+     "Scratch,",
+     1.31,
+     1.89
+    ],
+    [
+     "scratch,",
+     1.89,
+     2.39
+    ],
+    [
+     "scratch!",
+     2.39,
+     3.087
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "show your claws",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Who keeps the hole open? The seal does, with its claws!",
+   "t0": 62.1875,
+   "t1": 66.5625,
+   "v0": 62.5265,
+   "dur": 3.579875,
+   "words": [
+    [
+     "Who",
+     0.02,
+     0.17
+    ],
+    [
+     "keeps",
+     0.17,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "hole",
+     0.58,
+     0.93
+    ],
+    [
+     "open?",
+     0.93,
+     1.45
+    ],
+    [
+     "The",
+     1.78,
+     1.84
+    ],
+    [
+     "seal",
+     1.84,
+     2.26
+    ],
+    [
+     "does,",
+     2.26,
+     2.59
+    ],
+    [
+     "with",
+     2.59,
+     2.72
+    ],
+    [
+     "its",
+     2.72,
+     2.88
+    ],
+    [
+     "claws!",
+     2.88,
+     3.58
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: who keeps it open",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_low",
+   "say": "Sometimes the seal rests on the ice, in the warm sun.",
+   "t0": 66.5625,
+   "t1": 70.625,
+   "v0": 66.646375,
+   "dur": 3.588416666666667,
+   "words": [
+    [
+     "Sometimes",
+     0.01,
+     0.65
+    ],
+    [
+     "the",
+     0.65,
+     0.74
+    ],
+    [
+     "seal",
+     0.74,
+     1.16
+    ],
+    [
+     "rests",
+     1.16,
+     1.51
+    ],
+    [
+     "on",
+     1.51,
+     1.62
+    ],
+    [
+     "the",
+     1.62,
+     1.76
+    ],
+    [
+     "ice,",
+     1.76,
+     2.24
+    ],
+    [
+     "in",
+     2.51,
+     2.62
+    ],
+    [
+     "the",
+     2.62,
+     2.7
+    ],
+    [
+     "warm",
+     2.7,
+     3.11
+    ],
+    [
+     "sun.",
+     3.11,
+     3.588
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "resting in the sun",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Rest like the seal. Lie down, and stretch out long!",
+   "t0": 70.625,
+   "t1": 77.1875,
+   "v0": 70.77479166666667,
+   "dur": 3.497916666666667,
+   "words": [
+    [
+     "Rest",
+     0.02,
+     0.36
+    ],
+    [
+     "like",
+     0.36,
+     0.51
+    ],
+    [
+     "the",
+     0.51,
+     0.59
+    ],
+    [
+     "seal.",
+     0.59,
+     1.1
+    ],
+    [
+     "Lie",
+     1.52,
+     1.83
+    ],
+    [
+     "down,",
+     1.83,
+     2.32
+    ],
+    [
+     "and",
+     2.32,
+     2.44
+    ],
+    [
+     "stretch",
+     2.44,
+     2.83
+    ],
+    [
+     "out",
+     2.83,
+     2.99
+    ],
+    [
+     "long!",
+     2.99,
+     3.498
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "rest like a seal",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_low",
+   "say": "Say it with me. A seal lives where there is ice!",
+   "t0": 77.1875,
+   "t1": 80.9375,
+   "v0": 77.41270833333334,
+   "dur": 3.02675,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.89
+    ],
+    [
+     "A",
+     1.23,
+     1.28
+    ],
+    [
+     "seal",
+     1.28,
+     1.71
+    ],
+    [
+     "lives",
+     1.71,
+     2.06
+    ],
+    [
+     "where",
+     2.06,
+     2.16
+    ],
+    [
+     "there",
+     2.16,
+     2.34
+    ],
+    [
+     "is",
+     2.34,
+     2.5
+    ],
+    [
+     "ice!",
+     2.5,
+     3.027
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: seal on the ice",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Quick check! Does a seal come up at its hole to breathe? Yes, or no?",
+   "t0": 80.9375,
+   "t1": 89.0625,
+   "v0": 80.97945833333334,
+   "dur": 4.439166666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.68
+    ],
+    [
+     "Does",
+     0.68,
+     0.86
+    ],
+    [
+     "a",
+     0.86,
+     0.89
+    ],
+    [
+     "seal",
+     0.89,
+     1.26
+    ],
+    [
+     "come",
+     1.26,
+     1.46
+    ],
+    [
+     "up",
+     1.46,
+     1.61
+    ],
+    [
+     "at",
+     1.61,
+     1.74
+    ],
+    [
+     "its",
+     1.74,
+     1.88
+    ],
+    [
+     "hole",
+     1.88,
+     2.11
+    ],
+    [
+     "to",
+     2.11,
+     2.23
+    ],
+    [
+     "breathe?",
+     2.23,
+     2.78
+    ],
+    [
+     "Yes,",
+     3.21,
+     3.78
+    ],
+    [
+     "or",
+     3.78,
+     4.0
+    ],
+    [
+     "no?",
+     4.0,
+     4.439
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic_low",
+   "say": "Yes! Great job!",
+   "t0": 89.0625,
+   "t1": 91.08666666666669,
+   "v0": 89.15862500000001,
+   "dur": 1.5080416666666667,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.59
+    ],
+    [
+     "Great",
+     0.59,
+     0.91
+    ],
+    [
+     "job!",
+     0.91,
+     1.508
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

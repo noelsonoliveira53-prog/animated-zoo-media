@@ -1,0 +1,6897 @@
+{
+ "id": "gc_ep07",
+ "total": 356.4616666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625,
+  181.25,
+  181.875,
+  182.5,
+  183.125,
+  183.75,
+  184.375,
+  185.0,
+  185.625,
+  186.25,
+  186.875,
+  187.5,
+  188.125,
+  188.75,
+  189.375,
+  190.0,
+  190.625,
+  191.25,
+  191.875,
+  192.5,
+  193.125,
+  193.75,
+  194.375,
+  195.0,
+  195.625,
+  196.25,
+  196.875,
+  197.5,
+  198.125,
+  198.75,
+  199.375,
+  200.0,
+  200.625,
+  201.25,
+  201.875,
+  202.5,
+  203.125,
+  203.75,
+  204.375,
+  205.0,
+  205.625,
+  206.25,
+  206.875,
+  207.5,
+  208.125,
+  208.75,
+  209.375,
+  210.0,
+  210.625,
+  211.25,
+  211.875,
+  212.5,
+  213.125,
+  213.75,
+  214.375,
+  215.0,
+  215.625,
+  216.25,
+  216.875,
+  217.5,
+  218.125,
+  218.75,
+  219.375,
+  220.0,
+  220.625,
+  221.25,
+  221.875,
+  222.5,
+  223.125,
+  223.75,
+  224.375,
+  225.0,
+  225.625,
+  226.25,
+  226.875,
+  227.5,
+  228.125,
+  228.75,
+  229.375,
+  230.0,
+  230.625,
+  231.25,
+  231.875,
+  232.5,
+  233.125,
+  233.75,
+  234.375,
+  235.0,
+  235.625,
+  236.25,
+  236.875,
+  237.5,
+  238.125,
+  238.75,
+  239.375,
+  240.0,
+  240.625,
+  241.25,
+  241.875,
+  242.5,
+  243.125,
+  243.75,
+  244.375,
+  245.0,
+  245.625,
+  246.25,
+  246.875,
+  247.5,
+  248.125,
+  248.75,
+  249.375,
+  250.0,
+  250.625,
+  251.25,
+  251.875,
+  252.5,
+  253.125,
+  253.75,
+  254.375,
+  255.0,
+  255.625,
+  256.25,
+  256.875,
+  257.5,
+  258.125,
+  258.75,
+  259.375,
+  260.0,
+  260.625,
+  261.25,
+  261.875,
+  262.5,
+  263.125,
+  263.75,
+  264.375,
+  265.0,
+  265.625,
+  266.25,
+  266.875,
+  267.5,
+  268.125,
+  268.75,
+  269.375,
+  270.0,
+  270.625,
+  271.25,
+  271.875,
+  272.5,
+  273.125,
+  273.75,
+  274.375,
+  275.0,
+  275.625,
+  276.25,
+  276.875,
+  277.5,
+  278.125,
+  278.75,
+  279.375,
+  280.0,
+  280.625,
+  281.25,
+  281.875,
+  282.5,
+  283.125,
+  283.75,
+  284.375,
+  285.0,
+  285.625,
+  286.25,
+  286.875,
+  287.5,
+  288.125,
+  288.75,
+  289.375,
+  290.0,
+  290.625,
+  291.25,
+  291.875,
+  292.5,
+  293.125,
+  293.75,
+  294.375,
+  295.0,
+  295.625,
+  296.25,
+  296.875,
+  297.5,
+  298.125,
+  298.75,
+  299.375,
+  300.0,
+  300.625,
+  301.25,
+  301.875,
+  302.5,
+  303.125,
+  303.75,
+  304.375,
+  305.0,
+  305.625,
+  306.25,
+  306.875,
+  307.5,
+  308.125,
+  308.75,
+  309.375,
+  310.0,
+  310.625,
+  311.25,
+  311.875,
+  312.5,
+  313.125,
+  313.75,
+  314.375,
+  315.0,
+  315.625,
+  316.25,
+  316.875,
+  317.5,
+  318.125,
+  318.75,
+  319.375,
+  320.0,
+  320.625,
+  321.25,
+  321.875,
+  322.5,
+  323.125,
+  323.75,
+  324.375,
+  325.0,
+  325.625,
+  326.25,
+  326.875,
+  327.5,
+  328.125,
+  328.75,
+  329.375,
+  330.0,
+  330.625,
+  331.25,
+  331.875,
+  332.5,
+  333.125,
+  333.75,
+  334.375,
+  335.0,
+  335.625,
+  336.25,
+  336.875,
+  337.5,
+  338.125,
+  338.75,
+  339.375,
+  340.0,
+  340.625,
+  341.25,
+  341.875,
+  342.5,
+  343.125,
+  343.75,
+  344.375,
+  345.0,
+  345.625,
+  346.25,
+  346.875,
+  347.5,
+  348.125,
+  348.75,
+  349.375,
+  350.0,
+  350.625,
+  351.25,
+  351.875,
+  352.5,
+  353.125,
+  353.75,
+  354.375,
+  355.0,
+  355.625,
+  356.25
+ ],
+ "plan": {
+  "length": 356.5,
+  "shots": 71,
+  "visual_changes": 351,
+  "mean_gap": 1.02,
+  "longest_gap": 5.84,
+  "longest_gap_at": 169.2,
+  "over_6s": [],
+  "places": [
+   "gkitchen",
+   "glab",
+   "gz_intro",
+   "gz_logo",
+   "gbench",
+   "gpark",
+   "gwindow",
+   "gsnow"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 23,
+  "longest_without_question": 40.0,
+  "first_words_at": 0.42,
+  "shot_mean": 5.02,
+  "main_intro": {
+   "at": [
+    11.2,
+    340.9
+   ],
+   "seconds": 30.2
+  },
+  "fails": [],
+  "words_placed": "677/677",
+  "sync": {
+   "pauses_checked": 53,
+   "onset_err_mean_ms": 28.3,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 70,
+   "cuts_on_the_half_beat": 70,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "Gizmo's kitchen hook: the ice cube"
+  ],
+  [
+   0.3,
+   "action",
+   "a part lights up"
+  ],
+  [
+   1.26,
+   "word",
+   "?"
+  ],
+  [
+   2.96,
+   "action",
+   "drops run down the ice"
+  ],
+  [
+   3.75,
+   "new shot",
+   "Gizmo's kitchen hook: it melts"
+  ],
+  [
+   3.95,
+   "action",
+   "the ice melts into a puddle"
+  ],
+  [
+   4.1,
+   "word",
+   "DRIP DRIP!"
+  ],
+  [
+   7.19,
+   "new place",
+   "Gizmo's lab hook: Gizmo"
+  ],
+  [
+   7.26,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   7.92,
+   "word",
+   "GIZMO"
+  ],
+  [
+   9.18,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   11.25,
+   "action",
+   "the gears turn"
+  ],
+  [
+   11.25,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   11.3,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   12.07,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   12.38,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   12.69,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   13.44,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   13.44,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   13.44,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   14.69,
+   "action",
+   "the gears turn"
+  ],
+  [
+   14.69,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   14.88,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   16.56,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   17.19,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   17.5,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   17.81,
+   "action",
+   "out of the flash"
+  ],
+  [
+   17.81,
+   "action",
+   "the rays turn"
+  ],
+  [
+   17.81,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   18.26,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   18.57,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   18.88,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   19.19,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   19.51,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   19.7,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   20.31,
+   "action",
+   "confetti"
+  ],
+  [
+   20.31,
+   "action",
+   "the line draws on"
+  ],
+  [
+   20.62,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   20.82,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   20.94,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   21.62,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   21.75,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   22.5,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   23.12,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   23.26,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   23.76,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   24.67,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   24.67,
+   "action",
+   "confetti"
+  ],
+  [
+   24.67,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   24.97,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   25.94,
+   "new place",
+   "Gizmo's lab lab wide"
+  ],
+  [
+   26.22,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   26.97,
+   "word",
+   "HELLO!"
+  ],
+  [
+   29.06,
+   "action",
+   "the ice cube bobs on the water"
+  ],
+  [
+   29.06,
+   "new place",
+   "Gizmo's work bench bench wide"
+  ],
+  [
+   30.6,
+   "action",
+   "a part lights up"
+  ],
+  [
+   30.6,
+   "word",
+   "ICE!"
+  ],
+  [
+   35.31,
+   "new place",
+   "Gizmo's kitchen cold and hard"
+  ],
+  [
+   37.18,
+   "action",
+   "a part lights up"
+  ],
+  [
+   39.01,
+   "word",
+   "WHAT?"
+  ],
+  [
+   40.0,
+   "new place",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   40.3,
+   "action",
+   "a part lights up"
+  ],
+  [
+   41.76,
+   "sign",
+   "WATER"
+  ],
+  [
+   42.11,
+   "sign",
+   "GLASS"
+  ],
+  [
+   43.59,
+   "thinking dot",
+   "1"
+  ],
+  [
+   44.27,
+   "thinking dot",
+   "2"
+  ],
+  [
+   44.94,
+   "thinking dot",
+   "3"
+  ],
+  [
+   45.43,
+   "answer",
+   "WATER"
+  ],
+  [
+   46.56,
+   "new shot",
+   "the picture board (blueprint) solid water"
+  ],
+  [
+   48.98,
+   "action",
+   "a part lights up"
+  ],
+  [
+   48.98,
+   "word",
+   "SOLID WATER!"
+  ],
+  [
+   50.31,
+   "new shot",
+   "the picture board (blueprint) holds its shape"
+  ],
+  [
+   53.67,
+   "word",
+   "A CUBE!"
+  ],
+  [
+   54.04,
+   "action",
+   "the cube rocks and keeps its shape"
+  ],
+  [
+   55.31,
+   "new shot",
+   "the picture board (blueprint) question 1b"
+  ],
+  [
+   59.22,
+   "sign",
+   "YES"
+  ],
+  [
+   59.57,
+   "sign",
+   "NO"
+  ],
+  [
+   61.08,
+   "thinking dot",
+   "1"
+  ],
+  [
+   61.76,
+   "thinking dot",
+   "2"
+  ],
+  [
+   62.43,
+   "thinking dot",
+   "3"
+  ],
+  [
+   62.92,
+   "answer",
+   "NO"
+  ],
+  [
+   64.06,
+   "new shot",
+   "the picture board (blueprint) still a cube"
+  ],
+  [
+   65.26,
+   "action",
+   "a part lights up"
+  ],
+  [
+   66.84,
+   "word",
+   "STILL A CUBE!"
+  ],
+  [
+   68.75,
+   "new place",
+   "Gizmo's kitchen pour"
+  ],
+  [
+   69.72,
+   "word",
+   "LIQUID!"
+  ],
+  [
+   71.35,
+   "action",
+   "water pours out"
+  ],
+  [
+   73.12,
+   "new shot",
+   "Gizmo's kitchen it spreads"
+  ],
+  [
+   73.45,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   74.74,
+   "action",
+   "the water spreads to the sides of the bowl"
+  ],
+  [
+   78.44,
+   "new place",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   78.74,
+   "action",
+   "a part lights up"
+  ],
+  [
+   81.1,
+   "sign",
+   "YES"
+  ],
+  [
+   81.45,
+   "sign",
+   "NO"
+  ],
+  [
+   82.85,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.52,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.2,
+   "thinking dot",
+   "3"
+  ],
+  [
+   84.68,
+   "answer",
+   "NO"
+  ],
+  [
+   85.94,
+   "new shot",
+   "the picture board (blueprint) takes the shape"
+  ],
+  [
+   87.98,
+   "action",
+   "a part lights up"
+  ],
+  [
+   87.98,
+   "word",
+   "ITS SHAPE!"
+  ],
+  [
+   88.64,
+   "action",
+   "a part lights up"
+  ],
+  [
+   89.69,
+   "new shot",
+   "the picture board (blueprint) tall and wide"
+  ],
+  [
+   89.95,
+   "action",
+   "a part lights up"
+  ],
+  [
+   89.95,
+   "word",
+   "TALL!"
+  ],
+  [
+   91.78,
+   "action",
+   "a part lights up"
+  ],
+  [
+   91.78,
+   "word",
+   "WIDE!"
+  ],
+  [
+   93.75,
+   "new place",
+   "the sunny park after the rain question 3"
+  ],
+  [
+   94.05,
+   "action",
+   "a part lights up"
+  ],
+  [
+   95.92,
+   "sign",
+   "SOLID"
+  ],
+  [
+   96.27,
+   "sign",
+   "LIQUID"
+  ],
+  [
+   98.09,
+   "thinking dot",
+   "1"
+  ],
+  [
+   98.77,
+   "thinking dot",
+   "2"
+  ],
+  [
+   99.44,
+   "thinking dot",
+   "3"
+  ],
+  [
+   99.93,
+   "answer",
+   "LIQUID"
+  ],
+  [
+   101.25,
+   "new shot",
+   "the sunny park after the rain a liquid"
+  ],
+  [
+   101.42,
+   "action",
+   "gizmo looks wow"
+  ],
+  [
+   101.42,
+   "word",
+   "LIQUID!"
+  ],
+  [
+   102.27,
+   "action",
+   "a part lights up"
+  ],
+  [
+   105.31,
+   "new place",
+   "Gizmo's lab stiff"
+  ],
+  [
+   105.62,
+   "action",
+   "Gizmo stands up stiff"
+  ],
+  [
+   106.72,
+   "word",
+   "STIFF!"
+  ],
+  [
+   110.94,
+   "new shot",
+   "Gizmo's lab flow"
+  ],
+  [
+   111.45,
+   "action",
+   "Gizmo wiggles his arms like flowing water"
+  ],
+  [
+   112.19,
+   "word",
+   "FLOW!"
+  ],
+  [
+   115.62,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   117.45,
+   "word",
+   "SOLID!"
+  ],
+  [
+   117.98,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   119.06,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   119.7,
+   "action",
+   "a part lights up"
+  ],
+  [
+   122.84,
+   "action",
+   "drops run down the ice"
+  ],
+  [
+   122.84,
+   "word",
+   "WHY?"
+  ],
+  [
+   123.75,
+   "new place",
+   "the sunny lab window the sunny window"
+  ],
+  [
+   126.49,
+   "action",
+   "a part lights up"
+  ],
+  [
+   126.49,
+   "word",
+   "SUNNY!"
+  ],
+  [
+   127.81,
+   "new shot",
+   "the sunny lab window melting"
+  ],
+  [
+   128.54,
+   "action",
+   "warm heat lines rise"
+  ],
+  [
+   130.71,
+   "action",
+   "the ice melts into a puddle"
+  ],
+  [
+   130.71,
+   "word",
+   "MELTING!"
+  ],
+  [
+   131.88,
+   "new place",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   132.18,
+   "action",
+   "a part lights up"
+  ],
+  [
+   133.6,
+   "sign",
+   "HEAT"
+  ],
+  [
+   133.95,
+   "sign",
+   "COLD"
+  ],
+  [
+   135.36,
+   "thinking dot",
+   "1"
+  ],
+  [
+   136.03,
+   "thinking dot",
+   "2"
+  ],
+  [
+   136.7,
+   "thinking dot",
+   "3"
+  ],
+  [
+   137.19,
+   "answer",
+   "HEAT"
+  ],
+  [
+   138.44,
+   "new shot",
+   "the picture board (blueprint) heat"
+  ],
+  [
+   138.61,
+   "action",
+   "a part lights up"
+  ],
+  [
+   138.61,
+   "word",
+   "HEAT!"
+  ],
+  [
+   141.08,
+   "action",
+   "the ice melts into a puddle"
+  ],
+  [
+   143.12,
+   "new place",
+   "Gizmo's lab rub hands"
+  ],
+  [
+   143.22,
+   "action",
+   "Gizmo rubs his hands together"
+  ],
+  [
+   143.22,
+   "word",
+   "RUB RUB!"
+  ],
+  [
+   148.44,
+   "new place",
+   "the picture board (blueprint) zero degrees"
+  ],
+  [
+   148.81,
+   "action",
+   "the red line rises to the mark"
+  ],
+  [
+   152.06,
+   "action",
+   "a part lights up"
+  ],
+  [
+   154.06,
+   "action",
+   "the tiny bits move a little"
+  ],
+  [
+   154.06,
+   "new shot",
+   "the picture board (blueprint) tiny bits"
+  ],
+  [
+   155.22,
+   "word",
+   "TINY BITS!"
+  ],
+  [
+   159.74,
+   "action",
+   "a part lights up"
+  ],
+  [
+   160.62,
+   "action",
+   "the tiny bits move a little"
+  ],
+  [
+   160.62,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   163.92,
+   "sign",
+   "FASTER"
+  ],
+  [
+   164.27,
+   "sign",
+   "STOP"
+  ],
+  [
+   165.9,
+   "thinking dot",
+   "1"
+  ],
+  [
+   166.57,
+   "thinking dot",
+   "2"
+  ],
+  [
+   167.25,
+   "thinking dot",
+   "3"
+  ],
+  [
+   167.73,
+   "answer",
+   "FASTER"
+  ],
+  [
+   169.06,
+   "new shot",
+   "the picture board (blueprint) faster"
+  ],
+  [
+   169.16,
+   "action",
+   "the tiny bits move fast"
+  ],
+  [
+   169.16,
+   "word",
+   "FASTER!"
+  ],
+  [
+   175.0,
+   "new place",
+   "Gizmo's lab wiggle"
+  ],
+  [
+   175.07,
+   "action",
+   "Gizmo wiggles his hands fast"
+  ],
+  [
+   176.17,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   180.94,
+   "new place",
+   "the snowy yard the snowy yard"
+  ],
+  [
+   181.09,
+   "action",
+   "gizmo looks wow"
+  ],
+  [
+   181.09,
+   "word",
+   "SNOW!"
+  ],
+  [
+   183.43,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   185.31,
+   "new place",
+   "the picture board (blueprint) snowflake"
+  ],
+  [
+   185.61,
+   "action",
+   "the snowflake turns slowly"
+  ],
+  [
+   188.31,
+   "word",
+   "200!"
+  ],
+  [
+   189.03,
+   "action",
+   "a part lights up"
+  ],
+  [
+   190.0,
+   "new place",
+   "the snowy yard question 6"
+  ],
+  [
+   190.2,
+   "action",
+   "the sun comes up"
+  ],
+  [
+   194.77,
+   "sign",
+   "MELT"
+  ],
+  [
+   195.12,
+   "sign",
+   "GROW"
+  ],
+  [
+   196.68,
+   "thinking dot",
+   "1"
+  ],
+  [
+   197.35,
+   "thinking dot",
+   "2"
+  ],
+  [
+   198.03,
+   "thinking dot",
+   "3"
+  ],
+  [
+   198.51,
+   "answer",
+   "MELT"
+  ],
+  [
+   199.69,
+   "new shot",
+   "the snowy yard snow melts"
+  ],
+  [
+   200.05,
+   "action",
+   "the snow melts into water"
+  ],
+  [
+   200.05,
+   "word",
+   "IT MELTS!"
+  ],
+  [
+   203.44,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   204.88,
+   "word",
+   "HEAT!"
+  ],
+  [
+   205.88,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   206.88,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   210.81,
+   "action",
+   "a part lights up"
+  ],
+  [
+   210.81,
+   "word",
+   "BACK?"
+  ],
+  [
+   212.19,
+   "new place",
+   "Gizmo's lab back into ice"
+  ],
+  [
+   213.98,
+   "word",
+   "ICE?"
+  ],
+  [
+   215.24,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   216.88,
+   "new place",
+   "Gizmo's kitchen the tray"
+  ],
+  [
+   217.31,
+   "action",
+   "the tray fills with water"
+  ],
+  [
+   217.31,
+   "action",
+   "water pours out"
+  ],
+  [
+   219.27,
+   "word",
+   "WATER!"
+  ],
+  [
+   220.0,
+   "new place",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   223.11,
+   "sign",
+   "FREEZER"
+  ],
+  [
+   223.46,
+   "sign",
+   "THE SUN"
+  ],
+  [
+   225.35,
+   "thinking dot",
+   "1"
+  ],
+  [
+   226.02,
+   "thinking dot",
+   "2"
+  ],
+  [
+   226.7,
+   "thinking dot",
+   "3"
+  ],
+  [
+   227.18,
+   "answer",
+   "FREEZER"
+  ],
+  [
+   228.44,
+   "new shot",
+   "the picture board (blueprint) the freezer"
+  ],
+  [
+   230.37,
+   "action",
+   "cold snowflake marks drift"
+  ],
+  [
+   230.37,
+   "word",
+   "BRRR!"
+  ],
+  [
+   231.88,
+   "new shot",
+   "the picture board (blueprint) it freezes"
+  ],
+  [
+   233.69,
+   "action",
+   "the water turns to ice"
+  ],
+  [
+   233.69,
+   "word",
+   "FREEZE!"
+  ],
+  [
+   236.25,
+   "new shot",
+   "the picture board (blueprint) question 7b"
+  ],
+  [
+   239.56,
+   "sign",
+   "SOLID"
+  ],
+  [
+   239.91,
+   "sign",
+   "LIQUID"
+  ],
+  [
+   241.77,
+   "thinking dot",
+   "1"
+  ],
+  [
+   242.44,
+   "thinking dot",
+   "2"
+  ],
+  [
+   243.12,
+   "thinking dot",
+   "3"
+  ],
+  [
+   243.6,
+   "answer",
+   "SOLID"
+  ],
+  [
+   244.69,
+   "new shot",
+   "the picture board (blueprint) solid again"
+  ],
+  [
+   245.08,
+   "word",
+   "SOLID!"
+  ],
+  [
+   246.23,
+   "action",
+   "a part lights up"
+  ],
+  [
+   249.69,
+   "new shot",
+   "the picture board (blueprint) zero again"
+  ],
+  [
+   252.87,
+   "word",
+   "SAME!"
+  ],
+  [
+   253.22,
+   "action",
+   "a part lights up"
+  ],
+  [
+   254.06,
+   "new place",
+   "Gizmo's lab shiver"
+  ],
+  [
+   254.3,
+   "action",
+   "Gizmo shivers"
+  ],
+  [
+   256.47,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   256.47,
+   "word",
+   "BRRR!"
+  ],
+  [
+   258.75,
+   "new place",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   261.5,
+   "sign",
+   "YES"
+  ],
+  [
+   261.85,
+   "sign",
+   "NO"
+  ],
+  [
+   263.16,
+   "thinking dot",
+   "1"
+  ],
+  [
+   263.83,
+   "thinking dot",
+   "2"
+  ],
+  [
+   264.5,
+   "thinking dot",
+   "3"
+  ],
+  [
+   264.99,
+   "answer",
+   "YES"
+  ],
+  [
+   266.25,
+   "new shot",
+   "the picture board (blueprint) again and again"
+  ],
+  [
+   267.45,
+   "action",
+   "the ice melts into a puddle"
+  ],
+  [
+   268.82,
+   "action",
+   "it freezes back into a cube"
+  ],
+  [
+   268.82,
+   "word",
+   "AGAIN!"
+  ],
+  [
+   270.31,
+   "new place",
+   "the snowy yard icicles"
+  ],
+  [
+   270.87,
+   "word",
+   "ICICLES!"
+  ],
+  [
+   272.95,
+   "action",
+   "the icicles get shorter"
+  ],
+  [
+   273.85,
+   "action",
+   "drops fall"
+  ],
+  [
+   275.62,
+   "action",
+   "the ice cube bobs on the water"
+  ],
+  [
+   275.62,
+   "new place",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   276.84,
+   "sign",
+   "FLOAT"
+  ],
+  [
+   277.19,
+   "sign",
+   "SINK"
+  ],
+  [
+   280.14,
+   "thinking dot",
+   "1"
+  ],
+  [
+   280.81,
+   "thinking dot",
+   "2"
+  ],
+  [
+   281.48,
+   "thinking dot",
+   "3"
+  ],
+  [
+   281.97,
+   "answer",
+   "FLOAT"
+  ],
+  [
+   283.12,
+   "action",
+   "the ice cube bobs on the water"
+  ],
+  [
+   283.12,
+   "new place",
+   "Gizmo's kitchen it floats"
+  ],
+  [
+   283.51,
+   "word",
+   "IT FLOATS!"
+  ],
+  [
+   285.06,
+   "action",
+   "a part lights up"
+  ],
+  [
+   286.88,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   288.49,
+   "word",
+   "COLD!"
+  ],
+  [
+   289.45,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   290.62,
+   "new place",
+   "Gizmo's kitchen watch it melt"
+  ],
+  [
+   290.93,
+   "action",
+   "the ice melts into a puddle"
+  ],
+  [
+   293.75,
+   "word",
+   "WATCH IT!"
+  ],
+  [
+   295.0,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   295.3,
+   "action",
+   "a part lights up"
+  ],
+  [
+   297.16,
+   "action",
+   "a part lights up"
+  ],
+  [
+   297.16,
+   "word",
+   "WARM AND COLD!"
+  ],
+  [
+   300.94,
+   "new place",
+   "Gizmo's lab quiz time"
+  ],
+  [
+   301.07,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   301.07,
+   "word",
+   "QUIZ TIME!"
+  ],
+  [
+   304.06,
+   "new place",
+   "Gizmo's kitchen quiz 1"
+  ],
+  [
+   304.36,
+   "action",
+   "a part lights up"
+  ],
+  [
+   305.37,
+   "sign",
+   "WATER"
+  ],
+  [
+   305.72,
+   "sign",
+   "MILK"
+  ],
+  [
+   308.03,
+   "thinking dot",
+   "1"
+  ],
+  [
+   308.7,
+   "thinking dot",
+   "2"
+  ],
+  [
+   309.38,
+   "thinking dot",
+   "3"
+  ],
+  [
+   309.86,
+   "answer",
+   "WATER"
+  ],
+  [
+   310.94,
+   "new shot",
+   "Gizmo's kitchen quiz 1 answer"
+  ],
+  [
+   311.29,
+   "word",
+   "SOLID!"
+  ],
+  [
+   313.4,
+   "action",
+   "a part lights up"
+  ],
+  [
+   314.38,
+   "new place",
+   "the picture board (blueprint) quiz 2"
+  ],
+  [
+   316.07,
+   "sign",
+   "HEAT"
+  ],
+  [
+   316.42,
+   "sign",
+   "A HAT"
+  ],
+  [
+   317.78,
+   "thinking dot",
+   "1"
+  ],
+  [
+   318.46,
+   "thinking dot",
+   "2"
+  ],
+  [
+   319.13,
+   "thinking dot",
+   "3"
+  ],
+  [
+   319.62,
+   "answer",
+   "HEAT"
+  ],
+  [
+   320.94,
+   "new shot",
+   "the picture board (blueprint) quiz 2 answer"
+  ],
+  [
+   321.04,
+   "word",
+   "HEAT!"
+  ],
+  [
+   322.43,
+   "action",
+   "the ice melts into a puddle"
+  ],
+  [
+   324.06,
+   "new shot",
+   "the picture board (blueprint) quiz 3"
+  ],
+  [
+   326.77,
+   "sign",
+   "FREEZER"
+  ],
+  [
+   327.12,
+   "sign",
+   "THE BATH"
+  ],
+  [
+   329.0,
+   "thinking dot",
+   "1"
+  ],
+  [
+   329.67,
+   "thinking dot",
+   "2"
+  ],
+  [
+   330.34,
+   "thinking dot",
+   "3"
+  ],
+  [
+   330.83,
+   "answer",
+   "FREEZER"
+  ],
+  [
+   332.19,
+   "new shot",
+   "the picture board (blueprint) quiz 3 answer"
+  ],
+  [
+   332.44,
+   "word",
+   "BRRR!"
+  ],
+  [
+   334.39,
+   "action",
+   "the water turns to ice"
+  ],
+  [
+   336.25,
+   "new place",
+   "the snowy yard goodbye"
+  ],
+  [
+   338.89,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   338.89,
+   "word",
+   "BYE-BYE!"
+  ],
+  [
+   339.38,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   340.94,
+   "action",
+   "the gears turn"
+  ],
+  [
+   340.94,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   340.99,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   341.76,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   342.07,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   342.38,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   343.13,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   343.13,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   343.13,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   344.06,
+   "action",
+   "the gears turn"
+  ],
+  [
+   344.06,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   344.25,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   345.94,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   346.56,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   346.87,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   347.19,
+   "action",
+   "out of the flash"
+  ],
+  [
+   347.19,
+   "action",
+   "the rays turn"
+  ],
+  [
+   347.19,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   347.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   347.95,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   348.26,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   348.57,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   348.88,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   349.08,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   349.69,
+   "action",
+   "confetti"
+  ],
+  [
+   349.69,
+   "action",
+   "the line draws on"
+  ],
+  [
+   350.0,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   350.19,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   350.31,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   351.0,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   351.13,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   351.88,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   352.5,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   352.63,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   353.13,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   354.04,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   354.04,
+   "action",
+   "confetti"
+  ],
+  [
+   354.04,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   354.34,
+   "action",
+   "the letters do a wave"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "gkitchen",
+   "say": "Why does ice melt? Look at this ice cube!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 3.12925,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.26
+    ],
+    [
+     "does",
+     0.26,
+     0.5
+    ],
+    [
+     "ice",
+     0.5,
+     0.84
+    ],
+    [
+     "melt?",
+     0.84,
+     1.64
+    ],
+    [
+     "Look",
+     1.64,
+     1.89
+    ],
+    [
+     "at",
+     1.89,
+     1.97
+    ],
+    [
+     "this",
+     1.97,
+     2.26
+    ],
+    [
+     "ice",
+     2.26,
+     2.54
+    ],
+    [
+     "cube!",
+     2.54,
+     3.129
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: the ice cube",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Drip, drip! It is turning into water!",
+   "t0": 3.75,
+   "t1": 7.1875,
+   "v0": 4.08925,
+   "dur": 2.6260416666666666,
+   "words": [
+    [
+     "Drip,",
+     0.01,
+     0.39
+    ],
+    [
+     "drip!",
+     0.39,
+     0.88
+    ],
+    [
+     "It",
+     1.14,
+     1.26
+    ],
+    [
+     "is",
+     1.26,
+     1.41
+    ],
+    [
+     "turning",
+     1.41,
+     1.81
+    ],
+    [
+     "into",
+     1.81,
+     2.0
+    ],
+    [
+     "water!",
+     2.0,
+     2.626
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: it melts",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Hi! I'm Gizmo. Let's find out why ice melts!",
+   "t0": 7.1875,
+   "t1": 11.25,
+   "v0": 7.2552916666666665,
+   "dur": 3.694,
+   "words": [
+    [
+     "Hi!",
+     0.0,
+     0.45
+    ],
+    [
+     "I'm",
+     0.45,
+     0.66
+    ],
+    [
+     "Gizmo.",
+     0.66,
+     1.29
+    ],
+    [
+     "Let's",
+     1.68,
+     1.92
+    ],
+    [
+     "find",
+     1.92,
+     2.23
+    ],
+    [
+     "out",
+     2.23,
+     2.37
+    ],
+    [
+     "why",
+     2.37,
+     2.65
+    ],
+    [
+     "ice",
+     2.65,
+     3.02
+    ],
+    [
+     "melts!",
+     3.02,
+     3.69
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: Gizmo",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 11.25,
+   "t1": 14.6875,
+   "v0": 11.875,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 14.6875,
+   "t1": 17.8125,
+   "v0": 15.0,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 17.8125,
+   "t1": 23.125,
+   "v0": 18.125,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 23.125,
+   "t1": 25.9375,
+   "v0": 23.245,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Welcome to my lab, science fans!",
+   "t0": 25.9375,
+   "t1": 29.0625,
+   "v0": 26.20666666666667,
+   "dur": 2.5085,
+   "words": [
+    [
+     "Welcome",
+     0.01,
+     0.46
+    ],
+    [
+     "to",
+     0.46,
+     0.56
+    ],
+    [
+     "my",
+     0.56,
+     0.76
+    ],
+    [
+     "lab,",
+     0.76,
+     1.33
+    ],
+    [
+     "science",
+     1.33,
+     1.81
+    ],
+    [
+     "fans!",
+     1.81,
+     2.509
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "lab wide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Today, we see how ice turns into water, and how water turns back into ice!",
+   "t0": 29.0625,
+   "t1": 35.3125,
+   "v0": 29.255166666666675,
+   "dur": 5.638833333333333,
+   "words": [
+    [
+     "Today,",
+     0.01,
+     0.52
+    ],
+    [
+     "we",
+     0.67,
+     0.78
+    ],
+    [
+     "see",
+     0.78,
+     1.03
+    ],
+    [
+     "how",
+     1.03,
+     1.21
+    ],
+    [
+     "ice",
+     1.34,
+     1.7
+    ],
+    [
+     "turns",
+     1.7,
+     2.08
+    ],
+    [
+     "into",
+     2.08,
+     2.27
+    ],
+    [
+     "water,",
+     2.27,
+     2.88
+    ],
+    [
+     "and",
+     3.3,
+     3.42
+    ],
+    [
+     "how",
+     3.42,
+     3.6
+    ],
+    [
+     "water",
+     3.6,
+     4.14
+    ],
+    [
+     "turns",
+     4.14,
+     4.51
+    ],
+    [
+     "back",
+     4.51,
+     4.83
+    ],
+    [
+     "into",
+     4.83,
+     5.04
+    ],
+    [
+     "ice!",
+     5.04,
+     5.639
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bench wide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "This ice cube is cold and hard. But what is ice made of?",
+   "t0": 35.3125,
+   "t1": 40.0,
+   "v0": 35.434000000000005,
+   "dur": 4.206875,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.28
+    ],
+    [
+     "ice",
+     0.28,
+     0.53
+    ],
+    [
+     "cube",
+     0.53,
+     0.86
+    ],
+    [
+     "is",
+     0.86,
+     1.01
+    ],
+    [
+     "cold",
+     1.01,
+     1.64
+    ],
+    [
+     "and",
+     1.64,
+     1.75
+    ],
+    [
+     "hard.",
+     1.75,
+     2.36
+    ],
+    [
+     "But",
+     2.73,
+     2.84
+    ],
+    [
+     "what",
+     2.84,
+     3.03
+    ],
+    [
+     "is",
+     3.03,
+     3.22
+    ],
+    [
+     "ice",
+     3.22,
+     3.58
+    ],
+    [
+     "made",
+     3.58,
+     3.88
+    ],
+    [
+     "of?",
+     3.88,
+     4.207
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "cold and hard",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is ice made of? Water, or glass?",
+   "t0": 40.0,
+   "t1": 46.5625,
+   "v0": 40.18087500000001,
+   "dur": 2.925,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.41
+    ],
+    [
+     "ice",
+     0.41,
+     0.74
+    ],
+    [
+     "made",
+     0.74,
+     1.0
+    ],
+    [
+     "of?",
+     1.0,
+     1.25
+    ],
+    [
+     "Water,",
+     1.58,
+     2.09
+    ],
+    [
+     "or",
+     2.09,
+     2.24
+    ],
+    [
+     "glass?",
+     2.24,
+     2.92
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Water! Ice is water, in its solid form.",
+   "t0": 46.5625,
+   "t1": 50.3125,
+   "v0": 46.84587500000001,
+   "dur": 3.1668333333333334,
+   "words": [
+    [
+     "Water!",
+     0.01,
+     0.69
+    ],
+    [
+     "Ice",
+     0.69,
+     0.97
+    ],
+    [
+     "is",
+     0.97,
+     1.11
+    ],
+    [
+     "water,",
+     1.11,
+     1.85
+    ],
+    [
+     "in",
+     1.85,
+     1.96
+    ],
+    [
+     "its",
+     1.96,
+     2.13
+    ],
+    [
+     "solid",
+     2.13,
+     2.59
+    ],
+    [
+     "form.",
+     2.59,
+     3.167
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "solid water",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A solid can hold its own shape. This ice cube stays a cube!",
+   "t0": 50.3125,
+   "t1": 55.3125,
+   "v0": 50.55270833333334,
+   "dur": 4.539791666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "solid",
+     0.07,
+     0.63
+    ],
+    [
+     "can",
+     0.63,
+     0.82
+    ],
+    [
+     "hold",
+     0.82,
+     1.15
+    ],
+    [
+     "its",
+     1.15,
+     1.3
+    ],
+    [
+     "own",
+     1.3,
+     1.57
+    ],
+    [
+     "shape.",
+     1.57,
+     2.11
+    ],
+    [
+     "This",
+     2.55,
+     2.83
+    ],
+    [
+     "ice",
+     2.83,
+     3.12
+    ],
+    [
+     "cube",
+     3.12,
+     3.49
+    ],
+    [
+     "stays",
+     3.49,
+     3.84
+    ],
+    [
+     "a",
+     3.84,
+     3.9
+    ],
+    [
+     "cube!",
+     3.9,
+     4.54
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "holds its shape",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "If we put the ice cube in a cup, does it change its shape? Yes, or no?",
+   "t0": 55.3125,
+   "t1": 64.0625,
+   "v0": 55.63250000000001,
+   "dur": 4.9630833333333335,
+   "words": [
+    [
+     "If",
+     0.0,
+     0.13
+    ],
+    [
+     "we",
+     0.13,
+     0.23
+    ],
+    [
+     "put",
+     0.23,
+     0.44
+    ],
+    [
+     "the",
+     0.44,
+     0.61
+    ],
+    [
+     "ice",
+     0.61,
+     0.9
+    ],
+    [
+     "cube",
+     0.9,
+     1.18
+    ],
+    [
+     "in",
+     1.18,
+     1.26
+    ],
+    [
+     "a",
+     1.26,
+     1.32
+    ],
+    [
+     "cup,",
+     1.32,
+     1.7
+    ],
+    [
+     "does",
+     1.7,
+     1.94
+    ],
+    [
+     "it",
+     1.94,
+     2.02
+    ],
+    [
+     "change",
+     2.02,
+     2.42
+    ],
+    [
+     "its",
+     2.42,
+     2.56
+    ],
+    [
+     "shape?",
+     2.56,
+     3.11
+    ],
+    [
+     "Yes,",
+     3.59,
+     4.14
+    ],
+    [
+     "or",
+     4.14,
+     4.44
+    ],
+    [
+     "no?",
+     4.44,
+     4.96
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "No! It is a solid, so it stays a cube, even in the cup.",
+   "t0": 64.0625,
+   "t1": 68.75,
+   "v0": 64.33558333333335,
+   "dur": 4.149958333333333,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.62
+    ],
+    [
+     "It",
+     0.62,
+     0.74
+    ],
+    [
+     "is",
+     0.74,
+     0.87
+    ],
+    [
+     "a",
+     0.87,
+     0.92
+    ],
+    [
+     "solid,",
+     0.92,
+     1.67
+    ],
+    [
+     "so",
+     1.89,
+     2.04
+    ],
+    [
+     "it",
+     2.04,
+     2.11
+    ],
+    [
+     "stays",
+     2.11,
+     2.45
+    ],
+    [
+     "a",
+     2.45,
+     2.5
+    ],
+    [
+     "cube,",
+     2.5,
+     3.24
+    ],
+    [
+     "even",
+     3.24,
+     3.51
+    ],
+    [
+     "in",
+     3.51,
+     3.61
+    ],
+    [
+     "the",
+     3.61,
+     3.68
+    ],
+    [
+     "cup.",
+     3.68,
+     4.15
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "still a cube",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Now look at liquid water. Let's pour some into a bowl!",
+   "t0": 68.75,
+   "t1": 73.125,
+   "v0": 69.02554166666668,
+   "dur": 3.8842916666666665,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.3
+    ],
+    [
+     "look",
+     0.3,
+     0.58
+    ],
+    [
+     "at",
+     0.58,
+     0.69
+    ],
+    [
+     "liquid",
+     0.69,
+     1.12
+    ],
+    [
+     "water.",
+     1.12,
+     1.7
+    ],
+    [
+     "Let's",
+     2.08,
+     2.32
+    ],
+    [
+     "pour",
+     2.32,
+     2.66
+    ],
+    [
+     "some",
+     2.66,
+     2.94
+    ],
+    [
+     "into",
+     2.94,
+     3.22
+    ],
+    [
+     "a",
+     3.22,
+     3.25
+    ],
+    [
+     "bowl!",
+     3.25,
+     3.88
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "pour",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Splash! The water spreads out, all the way to the sides of the bowl.",
+   "t0": 73.125,
+   "t1": 78.4375,
+   "v0": 73.44983333333336,
+   "dur": 4.517083333333333,
+   "words": [
+    [
+     "Splash!",
+     0.0,
+     0.79
+    ],
+    [
+     "The",
+     0.79,
+     0.92
+    ],
+    [
+     "water",
+     0.92,
+     1.29
+    ],
+    [
+     "spreads",
+     1.29,
+     1.74
+    ],
+    [
+     "out,",
+     1.74,
+     2.07
+    ],
+    [
+     "all",
+     2.44,
+     2.68
+    ],
+    [
+     "the",
+     2.68,
+     2.76
+    ],
+    [
+     "way",
+     2.76,
+     3.08
+    ],
+    [
+     "to",
+     3.08,
+     3.19
+    ],
+    [
+     "the",
+     3.19,
+     3.28
+    ],
+    [
+     "sides",
+     3.28,
+     3.8
+    ],
+    [
+     "of",
+     3.8,
+     3.9
+    ],
+    [
+     "the",
+     3.9,
+     3.97
+    ],
+    [
+     "bowl.",
+     3.97,
+     4.517
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "it spreads",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Does liquid water keep its own shape? Yes, or no?",
+   "t0": 78.4375,
+   "t1": 85.9375,
+   "v0": 78.5069166666667,
+   "dur": 3.8571666666666666,
+   "words": [
+    [
+     "Does",
+     0.0,
+     0.22
+    ],
+    [
+     "liquid",
+     0.22,
+     0.61
+    ],
+    [
+     "water",
+     0.61,
+     1.03
+    ],
+    [
+     "keep",
+     1.03,
+     1.3
+    ],
+    [
+     "its",
+     1.3,
+     1.45
+    ],
+    [
+     "own",
+     1.45,
+     1.67
+    ],
+    [
+     "shape?",
+     1.67,
+     2.2
+    ],
+    [
+     "Yes,",
+     2.59,
+     3.1
+    ],
+    [
+     "or",
+     3.1,
+     3.37
+    ],
+    [
+     "no?",
+     3.37,
+     3.857
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "No! Liquid water takes the shape of its container.",
+   "t0": 85.9375,
+   "t1": 89.6875,
+   "v0": 86.10408333333338,
+   "dur": 3.307166666666667,
+   "words": [
+    [
+     "No!",
+     0.01,
+     0.73
+    ],
+    [
+     "Liquid",
+     0.73,
+     1.08
+    ],
+    [
+     "water",
+     1.08,
+     1.45
+    ],
+    [
+     "takes",
+     1.45,
+     1.79
+    ],
+    [
+     "the",
+     1.79,
+     1.88
+    ],
+    [
+     "shape",
+     1.88,
+     2.29
+    ],
+    [
+     "of",
+     2.29,
+     2.4
+    ],
+    [
+     "its",
+     2.4,
+     2.54
+    ],
+    [
+     "container.",
+     2.54,
+     3.307
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "takes the shape",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Tall in a tall glass, and wide in a round bowl!",
+   "t0": 89.6875,
+   "t1": 93.75,
+   "v0": 89.95125000000004,
+   "dur": 3.355,
+   "words": [
+    [
+     "Tall",
+     0.0,
+     0.35
+    ],
+    [
+     "in",
+     0.35,
+     0.42
+    ],
+    [
+     "a",
+     0.42,
+     0.48
+    ],
+    [
+     "tall",
+     0.48,
+     0.83
+    ],
+    [
+     "glass,",
+     0.83,
+     1.42
+    ],
+    [
+     "and",
+     1.68,
+     1.83
+    ],
+    [
+     "wide",
+     1.83,
+     2.31
+    ],
+    [
+     "in",
+     2.31,
+     2.41
+    ],
+    [
+     "a",
+     2.41,
+     2.44
+    ],
+    [
+     "round",
+     2.44,
+     2.87
+    ],
+    [
+     "bowl!",
+     2.87,
+     3.35
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "tall and wide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "What about a puddle? Is a puddle a solid, or a liquid?",
+   "t0": 93.75,
+   "t1": 101.25,
+   "v0": 93.84625000000005,
+   "dur": 3.761416666666667,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.19
+    ],
+    [
+     "about",
+     0.19,
+     0.43
+    ],
+    [
+     "a",
+     0.43,
+     0.49
+    ],
+    [
+     "puddle?",
+     0.49,
+     1.01
+    ],
+    [
+     "Is",
+     1.44,
+     1.56
+    ],
+    [
+     "a",
+     1.56,
+     1.61
+    ],
+    [
+     "puddle",
+     1.61,
+     2.04
+    ],
+    [
+     "a",
+     2.04,
+     2.07
+    ],
+    [
+     "solid,",
+     2.07,
+     2.81
+    ],
+    [
+     "or",
+     2.81,
+     3.07
+    ],
+    [
+     "a",
+     3.07,
+     3.11
+    ],
+    [
+     "liquid?",
+     3.11,
+     3.76
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "A liquid! A puddle is liquid water, flat on the ground.",
+   "t0": 101.25,
+   "t1": 105.3125,
+   "v0": 101.34766666666673,
+   "dur": 3.72725,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "liquid!",
+     0.07,
+     0.85
+    ],
+    [
+     "A",
+     0.85,
+     0.92
+    ],
+    [
+     "puddle",
+     0.92,
+     1.33
+    ],
+    [
+     "is",
+     1.33,
+     1.48
+    ],
+    [
+     "liquid",
+     1.48,
+     1.83
+    ],
+    [
+     "water,",
+     1.83,
+     2.54
+    ],
+    [
+     "flat",
+     2.54,
+     2.92
+    ],
+    [
+     "on",
+     2.92,
+     3.04
+    ],
+    [
+     "the",
+     3.04,
+     3.11
+    ],
+    [
+     "ground.",
+     3.11,
+     3.727
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "a liquid",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Stand up tall and stiff, like a solid ice cube!",
+   "t0": 105.3125,
+   "t1": 110.9375,
+   "v0": 105.61491666666673,
+   "dur": 3.6475833333333334,
+   "words": [
+    [
+     "Stand",
+     0.01,
+     0.38
+    ],
+    [
+     "up",
+     0.38,
+     0.52
+    ],
+    [
+     "tall",
+     0.52,
+     0.99
+    ],
+    [
+     "and",
+     0.99,
+     1.11
+    ],
+    [
+     "stiff,",
+     1.11,
+     1.66
+    ],
+    [
+     "like",
+     1.96,
+     2.14
+    ],
+    [
+     "a",
+     2.14,
+     2.2
+    ],
+    [
+     "solid",
+     2.2,
+     2.81
+    ],
+    [
+     "ice",
+     2.81,
+     3.1
+    ],
+    [
+     "cube!",
+     3.1,
+     3.648
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "stiff",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Now wiggle, and flow, like runny water!",
+   "t0": 110.9375,
+   "t1": 115.625,
+   "v0": 111.20250000000007,
+   "dur": 2.685416666666667,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.25
+    ],
+    [
+     "wiggle,",
+     0.25,
+     0.84
+    ],
+    [
+     "and",
+     0.84,
+     0.99
+    ],
+    [
+     "flow,",
+     0.99,
+     1.65
+    ],
+    [
+     "like",
+     1.65,
+     1.89
+    ],
+    [
+     "runny",
+     1.89,
+     2.16
+    ],
+    [
+     "water!",
+     2.16,
+     2.68
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "flow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Ice is solid water!",
+   "t0": 115.625,
+   "t1": 119.0625,
+   "v0": 115.82791666666675,
+   "dur": 2.7535833333333333,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.25
+    ],
+    [
+     "it",
+     0.25,
+     0.32
+    ],
+    [
+     "with",
+     0.32,
+     0.52
+    ],
+    [
+     "me.",
+     0.52,
+     0.82
+    ],
+    [
+     "Ice",
+     1.16,
+     1.51
+    ],
+    [
+     "is",
+     1.51,
+     1.62
+    ],
+    [
+     "solid",
+     1.62,
+     2.15
+    ],
+    [
+     "water!",
+     2.15,
+     2.75
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Ice is a solid. It keeps its shape. So, why does it melt?",
+   "t0": 119.0625,
+   "t1": 123.75,
+   "v0": 119.1215000000001,
+   "dur": 4.242958333333333,
+   "words": [
+    [
+     "Ice",
+     0.0,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.52
+    ],
+    [
+     "a",
+     0.52,
+     0.58
+    ],
+    [
+     "solid.",
+     0.58,
+     1.4
+    ],
+    [
+     "It",
+     1.4,
+     1.52
+    ],
+    [
+     "keeps",
+     1.52,
+     1.85
+    ],
+    [
+     "its",
+     1.85,
+     2.01
+    ],
+    [
+     "shape.",
+     2.01,
+     2.49
+    ],
+    [
+     "So,",
+     2.85,
+     3.08
+    ],
+    [
+     "why",
+     3.08,
+     3.41
+    ],
+    [
+     "does",
+     3.41,
+     3.63
+    ],
+    [
+     "it",
+     3.63,
+     3.72
+    ],
+    [
+     "melt?",
+     3.72,
+     4.24
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Let's put an ice cube on a plate, by the sunny window.",
+   "t0": 123.75,
+   "t1": 127.8125,
+   "v0": 123.90445833333344,
+   "dur": 3.6058333333333334,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.32
+    ],
+    [
+     "put",
+     0.32,
+     0.48
+    ],
+    [
+     "an",
+     0.48,
+     0.63
+    ],
+    [
+     "ice",
+     0.63,
+     0.94
+    ],
+    [
+     "cube",
+     0.94,
+     1.29
+    ],
+    [
+     "on",
+     1.29,
+     1.41
+    ],
+    [
+     "a",
+     1.41,
+     1.46
+    ],
+    [
+     "plate,",
+     1.46,
+     1.97
+    ],
+    [
+     "by",
+     2.3,
+     2.47
+    ],
+    [
+     "the",
+     2.47,
+     2.59
+    ],
+    [
+     "sunny",
+     2.59,
+     2.98
+    ],
+    [
+     "window.",
+     2.98,
+     3.606
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the sunny window",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "The sun warms the ice. Look, it is melting!",
+   "t0": 127.8125,
+   "t1": 131.875,
+   "v0": 128.05029166666677,
+   "dur": 3.3289583333333335,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "sun",
+     0.11,
+     0.49
+    ],
+    [
+     "warms",
+     0.49,
+     1.0
+    ],
+    [
+     "the",
+     1.0,
+     1.16
+    ],
+    [
+     "ice.",
+     1.16,
+     1.65
+    ],
+    [
+     "Look,",
+     2.04,
+     2.33
+    ],
+    [
+     "it",
+     2.33,
+     2.52
+    ],
+    [
+     "is",
+     2.52,
+     2.66
+    ],
+    [
+     "melting!",
+     2.66,
+     3.329
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "melting",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What makes the ice melt? Heat, or cold?",
+   "t0": 131.875,
+   "t1": 138.4375,
+   "v0": 131.9192500000001,
+   "dur": 2.950458333333333,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.18
+    ],
+    [
+     "makes",
+     0.18,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.62
+    ],
+    [
+     "ice",
+     0.62,
+     0.95
+    ],
+    [
+     "melt?",
+     0.95,
+     1.42
+    ],
+    [
+     "Heat,",
+     1.68,
+     2.04
+    ],
+    [
+     "or",
+     2.04,
+     2.2
+    ],
+    [
+     "cold?",
+     2.2,
+     2.95
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Heat! When heat is added, ice melts into liquid water.",
+   "t0": 138.4375,
+   "t1": 143.125,
+   "v0": 138.6097083333334,
+   "dur": 4.063208333333334,
+   "words": [
+    [
+     "Heat!",
+     0.0,
+     0.38
+    ],
+    [
+     "When",
+     0.38,
+     0.68
+    ],
+    [
+     "heat",
+     0.68,
+     0.96
+    ],
+    [
+     "is",
+     0.96,
+     1.14
+    ],
+    [
+     "added,",
+     1.14,
+     1.71
+    ],
+    [
+     "ice",
+     2.09,
+     2.47
+    ],
+    [
+     "melts",
+     2.47,
+     2.89
+    ],
+    [
+     "into",
+     2.89,
+     3.08
+    ],
+    [
+     "liquid",
+     3.08,
+     3.51
+    ],
+    [
+     "water.",
+     3.51,
+     4.06
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "heat",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Rub your hands together. Can you feel them get warm?",
+   "t0": 143.125,
+   "t1": 148.4375,
+   "v0": 143.21291666666673,
+   "dur": 3.3522916666666664,
+   "words": [
+    [
+     "Rub",
+     0.01,
+     0.29
+    ],
+    [
+     "your",
+     0.29,
+     0.42
+    ],
+    [
+     "hands",
+     0.42,
+     0.83
+    ],
+    [
+     "together.",
+     0.83,
+     1.39
+    ],
+    [
+     "Can",
+     1.72,
+     1.87
+    ],
+    [
+     "you",
+     1.87,
+     1.98
+    ],
+    [
+     "feel",
+     1.98,
+     2.37
+    ],
+    [
+     "them",
+     2.37,
+     2.56
+    ],
+    [
+     "get",
+     2.56,
+     2.72
+    ],
+    [
+     "warm?",
+     2.72,
+     3.35
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "rub hands",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Ice melts at zero degrees Celsius. That is thirty-two degrees Fahrenheit!",
+   "t0": 148.4375,
+   "t1": 154.0625,
+   "v0": 148.5052083333334,
+   "dur": 5.278125,
+   "words": [
+    [
+     "Ice",
+     0.0,
+     0.3
+    ],
+    [
+     "melts",
+     0.3,
+     0.77
+    ],
+    [
+     "at",
+     0.77,
+     0.97
+    ],
+    [
+     "zero",
+     0.97,
+     1.43
+    ],
+    [
+     "degrees",
+     1.43,
+     1.82
+    ],
+    [
+     "Celsius.",
+     1.82,
+     2.58
+    ],
+    [
+     "That",
+     3.08,
+     3.26
+    ],
+    [
+     "is",
+     3.26,
+     3.55
+    ],
+    [
+     "thirty-two",
+     3.55,
+     4.16
+    ],
+    [
+     "degrees",
+     4.16,
+     4.62
+    ],
+    [
+     "Fahrenheit!",
+     4.62,
+     5.278
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "zero degrees",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Ice is made of tiny bits, much too small to see. Here they are, very, very big!",
+   "t0": 154.0625,
+   "t1": 160.625,
+   "v0": 154.32333333333338,
+   "dur": 5.904083333333333,
+   "words": [
+    [
+     "Ice",
+     0.0,
+     0.39
+    ],
+    [
+     "is",
+     0.39,
+     0.54
+    ],
+    [
+     "made",
+     0.54,
+     0.78
+    ],
+    [
+     "of",
+     0.78,
+     0.9
+    ],
+    [
+     "tiny",
+     0.9,
+     1.39
+    ],
+    [
+     "bits,",
+     1.39,
+     1.89
+    ],
+    [
+     "much",
+     2.03,
+     2.29
+    ],
+    [
+     "too",
+     2.29,
+     2.45
+    ],
+    [
+     "small",
+     2.45,
+     2.82
+    ],
+    [
+     "to",
+     2.82,
+     2.93
+    ],
+    [
+     "see.",
+     2.93,
+     3.44
+    ],
+    [
+     "Here",
+     3.9,
+     4.1
+    ],
+    [
+     "they",
+     4.1,
+     4.31
+    ],
+    [
+     "are,",
+     4.31,
+     4.54
+    ],
+    [
+     "very,",
+     4.54,
+     5.03
+    ],
+    [
+     "very",
+     5.03,
+     5.42
+    ],
+    [
+     "big!",
+     5.42,
+     5.9
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "tiny bits",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When the ice gets warmer, do the tiny bits move faster, or stop?",
+   "t0": 160.625,
+   "t1": 169.0625,
+   "v0": 160.76741666666672,
+   "dur": 4.64575,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.13
+    ],
+    [
+     "the",
+     0.13,
+     0.28
+    ],
+    [
+     "ice",
+     0.28,
+     0.6
+    ],
+    [
+     "gets",
+     0.6,
+     0.86
+    ],
+    [
+     "warmer,",
+     0.86,
+     1.53
+    ],
+    [
+     "do",
+     1.91,
+     2.05
+    ],
+    [
+     "the",
+     2.05,
+     2.14
+    ],
+    [
+     "tiny",
+     2.14,
+     2.62
+    ],
+    [
+     "bits",
+     2.62,
+     2.89
+    ],
+    [
+     "move",
+     2.89,
+     3.15
+    ],
+    [
+     "faster,",
+     3.15,
+     3.83
+    ],
+    [
+     "or",
+     3.83,
+     4.01
+    ],
+    [
+     "stop?",
+     4.01,
+     4.646
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Faster! When it gets warmer, the tiny bits move faster, and the ice melts.",
+   "t0": 169.0625,
+   "t1": 175.0,
+   "v0": 169.1531666666667,
+   "dur": 5.363833333333333,
+   "words": [
+    [
+     "Faster!",
+     0.01,
+     0.61
+    ],
+    [
+     "When",
+     0.61,
+     0.98
+    ],
+    [
+     "it",
+     0.98,
+     1.04
+    ],
+    [
+     "gets",
+     1.04,
+     1.3
+    ],
+    [
+     "warmer,",
+     1.3,
+     1.97
+    ],
+    [
+     "the",
+     2.36,
+     2.46
+    ],
+    [
+     "tiny",
+     2.46,
+     2.95
+    ],
+    [
+     "bits",
+     2.95,
+     3.24
+    ],
+    [
+     "move",
+     3.24,
+     3.48
+    ],
+    [
+     "faster,",
+     3.48,
+     4.2
+    ],
+    [
+     "and",
+     4.2,
+     4.3
+    ],
+    [
+     "the",
+     4.3,
+     4.44
+    ],
+    [
+     "ice",
+     4.44,
+     4.76
+    ],
+    [
+     "melts.",
+     4.76,
+     5.36
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "faster",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Wiggle your fingers fast, like tiny bits of warm ice!",
+   "t0": 175.0,
+   "t1": 180.9375,
+   "v0": 175.05700000000002,
+   "dur": 4.0797083333333335,
+   "words": [
+    [
+     "Wiggle",
+     0.01,
+     0.37
+    ],
+    [
+     "your",
+     0.37,
+     0.53
+    ],
+    [
+     "fingers",
+     0.53,
+     1.11
+    ],
+    [
+     "fast,",
+     1.11,
+     1.76
+    ],
+    [
+     "like",
+     2.08,
+     2.33
+    ],
+    [
+     "tiny",
+     2.33,
+     2.75
+    ],
+    [
+     "bits",
+     2.75,
+     3.03
+    ],
+    [
+     "of",
+     3.03,
+     3.16
+    ],
+    [
+     "warm",
+     3.16,
+     3.57
+    ],
+    [
+     "ice!",
+     3.57,
+     4.08
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "wiggle",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsnow",
+   "say": "Snow is frozen water, too. Look at all this snow!",
+   "t0": 180.9375,
+   "t1": 185.3125,
+   "v0": 181.07670833333336,
+   "dur": 3.74075,
+   "words": [
+    [
+     "Snow",
+     0.01,
+     0.49
+    ],
+    [
+     "is",
+     0.49,
+     0.63
+    ],
+    [
+     "frozen",
+     0.63,
+     1.11
+    ],
+    [
+     "water,",
+     1.11,
+     1.53
+    ],
+    [
+     "too.",
+     1.53,
+     1.99
+    ],
+    [
+     "Look",
+     2.35,
+     2.57
+    ],
+    [
+     "at",
+     2.57,
+     2.69
+    ],
+    [
+     "all",
+     2.69,
+     2.95
+    ],
+    [
+     "this",
+     2.95,
+     3.21
+    ],
+    [
+     "snow!",
+     3.21,
+     3.74
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the snowy yard",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "One snowflake is made of as many as two hundred ice crystals!",
+   "t0": 185.3125,
+   "t1": 190.0,
+   "v0": 185.35745833333334,
+   "dur": 4.442833333333334,
+   "words": [
+    [
+     "One",
+     0.01,
+     0.27
+    ],
+    [
+     "snowflake",
+     0.27,
+     1.13
+    ],
+    [
+     "is",
+     1.13,
+     1.34
+    ],
+    [
+     "made",
+     1.34,
+     1.64
+    ],
+    [
+     "of",
+     1.64,
+     1.83
+    ],
+    [
+     "as",
+     1.83,
+     2.06
+    ],
+    [
+     "many",
+     2.06,
+     2.53
+    ],
+    [
+     "as",
+     2.53,
+     2.69
+    ],
+    [
+     "two",
+     2.69,
+     2.95
+    ],
+    [
+     "hundred",
+     2.95,
+     3.38
+    ],
+    [
+     "ice",
+     3.38,
+     3.67
+    ],
+    [
+     "crystals!",
+     3.67,
+     4.44
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "snowflake",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsnow",
+   "say": "Now the warm sun comes out. What happens to the snow? Does it melt, or grow?",
+   "t0": 190.0,
+   "t1": 199.6875,
+   "v0": 190.34029166666667,
+   "dur": 5.851541666666667,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.43
+    ],
+    [
+     "warm",
+     0.43,
+     0.86
+    ],
+    [
+     "sun",
+     0.86,
+     1.2
+    ],
+    [
+     "comes",
+     1.2,
+     1.55
+    ],
+    [
+     "out.",
+     1.55,
+     1.9
+    ],
+    [
+     "What",
+     2.3,
+     2.45
+    ],
+    [
+     "happens",
+     2.45,
+     2.86
+    ],
+    [
+     "to",
+     2.86,
+     2.95
+    ],
+    [
+     "the",
+     2.95,
+     3.05
+    ],
+    [
+     "snow?",
+     3.05,
+     3.77
+    ],
+    [
+     "Does",
+     4.11,
+     4.34
+    ],
+    [
+     "it",
+     4.34,
+     4.43
+    ],
+    [
+     "melt,",
+     4.43,
+     4.98
+    ],
+    [
+     "or",
+     4.98,
+     5.23
+    ],
+    [
+     "grow?",
+     5.23,
+     5.85
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsnow",
+   "say": "It melts! The heat turns the snow into water.",
+   "t0": 199.6875,
+   "t1": 203.4375,
+   "v0": 199.93183333333332,
+   "dur": 3.2784583333333335,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.12
+    ],
+    [
+     "melts!",
+     0.12,
+     0.76
+    ],
+    [
+     "The",
+     1.04,
+     1.19
+    ],
+    [
+     "heat",
+     1.19,
+     1.54
+    ],
+    [
+     "turns",
+     1.54,
+     1.91
+    ],
+    [
+     "the",
+     1.91,
+     2.01
+    ],
+    [
+     "snow",
+     2.01,
+     2.5
+    ],
+    [
+     "into",
+     2.5,
+     2.67
+    ],
+    [
+     "water.",
+     2.67,
+     3.278
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "snow melts",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Heat makes ice melt!",
+   "t0": 203.4375,
+   "t1": 206.875,
+   "v0": 203.75029166666664,
+   "dur": 2.655,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.55
+    ],
+    [
+     "me.",
+     0.55,
+     0.87
+    ],
+    [
+     "Heat",
+     1.13,
+     1.4
+    ],
+    [
+     "makes",
+     1.4,
+     1.8
+    ],
+    [
+     "ice",
+     1.8,
+     2.13
+    ],
+    [
+     "melt!",
+     2.13,
+     2.65
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Heat makes ice melt into water. But can water turn back into ice?",
+   "t0": 206.875,
+   "t1": 212.1875,
+   "v0": 206.94529166666663,
+   "dur": 4.959291666666667,
+   "words": [
+    [
+     "Heat",
+     0.01,
+     0.27
+    ],
+    [
+     "makes",
+     0.27,
+     0.67
+    ],
+    [
+     "ice",
+     0.67,
+     1.05
+    ],
+    [
+     "melt",
+     1.05,
+     1.46
+    ],
+    [
+     "into",
+     1.46,
+     1.67
+    ],
+    [
+     "water.",
+     1.67,
+     2.28
+    ],
+    [
+     "But",
+     2.68,
+     2.86
+    ],
+    [
+     "can",
+     2.86,
+     3.01
+    ],
+    [
+     "water",
+     3.01,
+     3.5
+    ],
+    [
+     "turn",
+     3.5,
+     3.86
+    ],
+    [
+     "back",
+     3.86,
+     4.15
+    ],
+    [
+     "into",
+     4.15,
+     4.36
+    ],
+    [
+     "ice?",
+     4.36,
+     4.959
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Can water turn back into ice? Let's find out in the kitchen!",
+   "t0": 212.1875,
+   "t1": 216.875,
+   "v0": 212.4445833333333,
+   "dur": 4.182083333333333,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.16
+    ],
+    [
+     "water",
+     0.16,
+     0.67
+    ],
+    [
+     "turn",
+     0.67,
+     1.03
+    ],
+    [
+     "back",
+     1.03,
+     1.32
+    ],
+    [
+     "into",
+     1.32,
+     1.54
+    ],
+    [
+     "ice?",
+     1.54,
+     2.14
+    ],
+    [
+     "Let's",
+     2.54,
+     2.8
+    ],
+    [
+     "find",
+     2.8,
+     3.16
+    ],
+    [
+     "out",
+     3.16,
+     3.39
+    ],
+    [
+     "in",
+     3.39,
+     3.49
+    ],
+    [
+     "the",
+     3.49,
+     3.56
+    ],
+    [
+     "kitchen!",
+     3.56,
+     4.18
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "back into ice",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "We pour water into an ice cube tray.",
+   "t0": 216.875,
+   "t1": 220.0,
+   "v0": 217.16666666666663,
+   "dur": 2.569875,
+   "words": [
+    [
+     "We",
+     0.0,
+     0.14
+    ],
+    [
+     "pour",
+     0.14,
+     0.46
+    ],
+    [
+     "water",
+     0.46,
+     0.98
+    ],
+    [
+     "into",
+     0.98,
+     1.28
+    ],
+    [
+     "an",
+     1.28,
+     1.45
+    ],
+    [
+     "ice",
+     1.45,
+     1.76
+    ],
+    [
+     "cube",
+     1.76,
+     2.1
+    ],
+    [
+     "tray.",
+     2.1,
+     2.57
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the tray",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where do we put the tray, to make ice? In the freezer, or in the sun?",
+   "t0": 220.0,
+   "t1": 228.4375,
+   "v0": 220.27654166666662,
+   "dur": 4.588125,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.21
+    ],
+    [
+     "do",
+     0.21,
+     0.3
+    ],
+    [
+     "we",
+     0.3,
+     0.43
+    ],
+    [
+     "put",
+     0.43,
+     0.64
+    ],
+    [
+     "the",
+     0.64,
+     0.74
+    ],
+    [
+     "tray,",
+     0.74,
+     1.22
+    ],
+    [
+     "to",
+     1.22,
+     1.35
+    ],
+    [
+     "make",
+     1.35,
+     1.67
+    ],
+    [
+     "ice?",
+     1.67,
+     2.18
+    ],
+    [
+     "In",
+     2.64,
+     2.75
+    ],
+    [
+     "the",
+     2.75,
+     2.83
+    ],
+    [
+     "freezer,",
+     2.83,
+     3.64
+    ],
+    [
+     "or",
+     3.64,
+     3.83
+    ],
+    [
+     "in",
+     3.83,
+     3.95
+    ],
+    [
+     "the",
+     3.95,
+     4.03
+    ],
+    [
+     "sun?",
+     4.03,
+     4.588
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In the freezer! It is very cold in there.",
+   "t0": 228.4375,
+   "t1": 231.875,
+   "v0": 228.6046666666666,
+   "dur": 2.8832916666666666,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.12
+    ],
+    [
+     "the",
+     0.12,
+     0.19
+    ],
+    [
+     "freezer!",
+     0.19,
+     0.85
+    ],
+    [
+     "It",
+     1.17,
+     1.27
+    ],
+    [
+     "is",
+     1.27,
+     1.43
+    ],
+    [
+     "very",
+     1.43,
+     1.77
+    ],
+    [
+     "cold",
+     1.77,
+     2.36
+    ],
+    [
+     "in",
+     2.36,
+     2.5
+    ],
+    [
+     "there.",
+     2.5,
+     2.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the freezer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Taking away heat makes water freeze, and turn into ice.",
+   "t0": 231.875,
+   "t1": 236.25,
+   "v0": 232.02795833333326,
+   "dur": 3.944625,
+   "words": [
+    [
+     "Taking",
+     0.0,
+     0.35
+    ],
+    [
+     "away",
+     0.35,
+     0.74
+    ],
+    [
+     "heat",
+     0.74,
+     1.04
+    ],
+    [
+     "makes",
+     1.04,
+     1.32
+    ],
+    [
+     "water",
+     1.32,
+     1.66
+    ],
+    [
+     "freeze,",
+     1.66,
+     2.31
+    ],
+    [
+     "and",
+     2.59,
+     2.75
+    ],
+    [
+     "turn",
+     2.75,
+     3.12
+    ],
+    [
+     "into",
+     3.12,
+     3.33
+    ],
+    [
+     "ice.",
+     3.33,
+     3.94
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "it freezes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Now the water in the tray is ice. Is it a solid, or a liquid?",
+   "t0": 236.25,
+   "t1": 244.6875,
+   "v0": 236.51258333333325,
+   "dur": 4.769833333333334,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.43
+    ],
+    [
+     "water",
+     0.43,
+     0.93
+    ],
+    [
+     "in",
+     0.93,
+     1.03
+    ],
+    [
+     "the",
+     1.03,
+     1.11
+    ],
+    [
+     "tray",
+     1.11,
+     1.52
+    ],
+    [
+     "is",
+     1.52,
+     1.74
+    ],
+    [
+     "ice.",
+     1.74,
+     2.29
+    ],
+    [
+     "Is",
+     2.79,
+     2.93
+    ],
+    [
+     "it",
+     2.93,
+     3.01
+    ],
+    [
+     "a",
+     3.01,
+     3.05
+    ],
+    [
+     "solid,",
+     3.05,
+     3.8
+    ],
+    [
+     "or",
+     3.8,
+     4.1
+    ],
+    [
+     "a",
+     4.1,
+     4.14
+    ],
+    [
+     "liquid?",
+     4.14,
+     4.77
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7b",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A solid! Hard, cold ice cubes, each one keeping its shape.",
+   "t0": 244.6875,
+   "t1": 249.6875,
+   "v0": 245.02241666666657,
+   "dur": 4.408625,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "solid!",
+     0.06,
+     0.8
+    ],
+    [
+     "Hard,",
+     1.21,
+     1.62
+    ],
+    [
+     "cold",
+     1.62,
+     2.08
+    ],
+    [
+     "ice",
+     2.08,
+     2.35
+    ],
+    [
+     "cubes,",
+     2.35,
+     2.89
+    ],
+    [
+     "each",
+     2.89,
+     3.15
+    ],
+    [
+     "one",
+     3.15,
+     3.34
+    ],
+    [
+     "keeping",
+     3.34,
+     3.74
+    ],
+    [
+     "its",
+     3.74,
+     3.88
+    ],
+    [
+     "shape.",
+     3.88,
+     4.409
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "solid again",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Water freezes at zero degrees, too. The same mark!",
+   "t0": 249.6875,
+   "t1": 254.0625,
+   "v0": 249.97104166666657,
+   "dur": 3.783333333333333,
+   "words": [
+    [
+     "Water",
+     0.01,
+     0.36
+    ],
+    [
+     "freezes",
+     0.36,
+     0.94
+    ],
+    [
+     "at",
+     0.94,
+     1.11
+    ],
+    [
+     "zero",
+     1.11,
+     1.52
+    ],
+    [
+     "degrees,",
+     1.52,
+     1.98
+    ],
+    [
+     "too.",
+     1.98,
+     2.44
+    ],
+    [
+     "The",
+     2.81,
+     2.9
+    ],
+    [
+     "same",
+     2.9,
+     3.25
+    ],
+    [
+     "mark!",
+     3.25,
+     3.78
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "zero again",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Shiver, like you are inside a cold freezer!",
+   "t0": 254.0625,
+   "t1": 258.75,
+   "v0": 254.2943749999999,
+   "dur": 2.8223333333333334,
+   "words": [
+    [
+     "Shiver,",
+     0.01,
+     0.49
+    ],
+    [
+     "like",
+     0.62,
+     0.87
+    ],
+    [
+     "you",
+     0.87,
+     1.01
+    ],
+    [
+     "are",
+     1.01,
+     1.12
+    ],
+    [
+     "inside",
+     1.12,
+     1.69
+    ],
+    [
+     "a",
+     1.69,
+     1.74
+    ],
+    [
+     "cold",
+     1.74,
+     2.18
+    ],
+    [
+     "freezer!",
+     2.18,
+     2.82
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "shiver",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Can ice melt, and then freeze again? Yes, or no?",
+   "t0": 258.75,
+   "t1": 266.25,
+   "v0": 259.05670833333323,
+   "dur": 3.614333333333333,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.23
+    ],
+    [
+     "ice",
+     0.23,
+     0.57
+    ],
+    [
+     "melt,",
+     0.57,
+     0.98
+    ],
+    [
+     "and",
+     0.98,
+     1.1
+    ],
+    [
+     "then",
+     1.1,
+     1.25
+    ],
+    [
+     "freeze",
+     1.25,
+     1.64
+    ],
+    [
+     "again?",
+     1.64,
+     2.06
+    ],
+    [
+     "Yes,",
+     2.44,
+     2.86
+    ],
+    [
+     "or",
+     2.86,
+     3.12
+    ],
+    [
+     "no?",
+     3.12,
+     3.61
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Yes! Water can melt and freeze, again and again.",
+   "t0": 266.25,
+   "t1": 270.3125,
+   "v0": 266.41104166666656,
+   "dur": 3.5210833333333333,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.48
+    ],
+    [
+     "Water",
+     0.48,
+     0.85
+    ],
+    [
+     "can",
+     0.85,
+     1.04
+    ],
+    [
+     "melt",
+     1.04,
+     1.4
+    ],
+    [
+     "and",
+     1.4,
+     1.52
+    ],
+    [
+     "freeze,",
+     1.52,
+     2.16
+    ],
+    [
+     "again",
+     2.41,
+     2.89
+    ],
+    [
+     "and",
+     2.89,
+     3.02
+    ],
+    [
+     "again.",
+     3.02,
+     3.52
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "again and again",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsnow",
+   "say": "Look at the icicles on the shed. On a warm day, they drip, drip, drip!",
+   "t0": 270.3125,
+   "t1": 275.625,
+   "v0": 270.4721249999999,
+   "dur": 4.834208333333334,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.17
+    ],
+    [
+     "at",
+     0.17,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.4
+    ],
+    [
+     "icicles",
+     0.4,
+     1.03
+    ],
+    [
+     "on",
+     1.03,
+     1.14
+    ],
+    [
+     "the",
+     1.14,
+     1.22
+    ],
+    [
+     "shed.",
+     1.22,
+     1.8
+    ],
+    [
+     "On",
+     2.32,
+     2.45
+    ],
+    [
+     "a",
+     2.45,
+     2.48
+    ],
+    [
+     "warm",
+     2.48,
+     3.0
+    ],
+    [
+     "day,",
+     3.0,
+     3.22
+    ],
+    [
+     "they",
+     3.22,
+     3.38
+    ],
+    [
+     "drip,",
+     3.38,
+     3.85
+    ],
+    [
+     "drip,",
+     3.85,
+     4.28
+    ],
+    [
+     "drip!",
+     4.28,
+     4.83
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "icicles",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Does an ice cube float on water, or sink to the bottom?",
+   "t0": 275.625,
+   "t1": 283.125,
+   "v0": 275.84633333333323,
+   "dur": 3.80475,
+   "words": [
+    [
+     "Does",
+     0.01,
+     0.19
+    ],
+    [
+     "an",
+     0.19,
+     0.33
+    ],
+    [
+     "ice",
+     0.33,
+     0.65
+    ],
+    [
+     "cube",
+     0.65,
+     0.99
+    ],
+    [
+     "float",
+     0.99,
+     1.38
+    ],
+    [
+     "on",
+     1.38,
+     1.5
+    ],
+    [
+     "water,",
+     1.5,
+     2.1
+    ],
+    [
+     "or",
+     2.45,
+     2.62
+    ],
+    [
+     "sink",
+     2.62,
+     2.99
+    ],
+    [
+     "to",
+     2.99,
+     3.11
+    ],
+    [
+     "the",
+     3.11,
+     3.19
+    ],
+    [
+     "bottom?",
+     3.19,
+     3.8
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "It floats! Ice is lighter than liquid water.",
+   "t0": 283.125,
+   "t1": 286.875,
+   "v0": 283.39108333333326,
+   "dur": 3.28975,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.12
+    ],
+    [
+     "floats!",
+     0.12,
+     0.81
+    ],
+    [
+     "Ice",
+     1.15,
+     1.52
+    ],
+    [
+     "is",
+     1.52,
+     1.67
+    ],
+    [
+     "lighter",
+     1.67,
+     2.13
+    ],
+    [
+     "than",
+     2.13,
+     2.36
+    ],
+    [
+     "liquid",
+     2.36,
+     2.72
+    ],
+    [
+     "water.",
+     2.72,
+     3.29
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "it floats",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Cold makes water freeze!",
+   "t0": 286.875,
+   "t1": 290.625,
+   "v0": 287.2208333333333,
+   "dur": 2.9640833333333334,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.63
+    ],
+    [
+     "me.",
+     0.63,
+     0.93
+    ],
+    [
+     "Cold",
+     1.27,
+     1.64
+    ],
+    [
+     "makes",
+     1.64,
+     1.91
+    ],
+    [
+     "water",
+     1.91,
+     2.23
+    ],
+    [
+     "freeze!",
+     2.23,
+     2.96
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "With a grown-up, put an ice cube on a plate, and watch it melt!",
+   "t0": 290.625,
+   "t1": 295.0,
+   "v0": 290.7249166666667,
+   "dur": 4.038583333333333,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.17
+    ],
+    [
+     "a",
+     0.17,
+     0.21
+    ],
+    [
+     "grown-up,",
+     0.21,
+     0.95
+    ],
+    [
+     "put",
+     1.28,
+     1.42
+    ],
+    [
+     "an",
+     1.42,
+     1.55
+    ],
+    [
+     "ice",
+     1.55,
+     1.87
+    ],
+    [
+     "cube",
+     1.87,
+     2.2
+    ],
+    [
+     "on",
+     2.2,
+     2.32
+    ],
+    [
+     "a",
+     2.32,
+     2.36
+    ],
+    [
+     "plate,",
+     2.36,
+     2.86
+    ],
+    [
+     "and",
+     2.86,
+     3.03
+    ],
+    [
+     "watch",
+     3.03,
+     3.37
+    ],
+    [
+     "it",
+     3.37,
+     3.46
+    ],
+    [
+     "melt!",
+     3.46,
+     4.039
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "watch it melt",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Heat makes ice melt. Cold makes water freeze. That is why ice melts!",
+   "t0": 295.0,
+   "t1": 300.9375,
+   "v0": 295.30350000000004,
+   "dur": 5.224625,
+   "words": [
+    [
+     "Heat",
+     0.0,
+     0.26
+    ],
+    [
+     "makes",
+     0.26,
+     0.66
+    ],
+    [
+     "ice",
+     0.66,
+     0.99
+    ],
+    [
+     "melt.",
+     0.99,
+     1.46
+    ],
+    [
+     "Cold",
+     1.86,
+     2.23
+    ],
+    [
+     "makes",
+     2.23,
+     2.5
+    ],
+    [
+     "water",
+     2.5,
+     2.82
+    ],
+    [
+     "freeze.",
+     2.82,
+     3.44
+    ],
+    [
+     "That",
+     3.61,
+     3.79
+    ],
+    [
+     "is",
+     3.79,
+     3.93
+    ],
+    [
+     "why",
+     3.93,
+     4.27
+    ],
+    [
+     "ice",
+     4.27,
+     4.68
+    ],
+    [
+     "melts!",
+     4.68,
+     5.22
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Quiz time! Let's remember what we learned.",
+   "t0": 300.9375,
+   "t1": 304.0625,
+   "v0": 301.06812500000007,
+   "dur": 2.547125,
+   "words": [
+    [
+     "Quiz",
+     0.0,
+     0.25
+    ],
+    [
+     "time!",
+     0.25,
+     0.78
+    ],
+    [
+     "Let's",
+     0.92,
+     1.17
+    ],
+    [
+     "remember",
+     1.17,
+     1.63
+    ],
+    [
+     "what",
+     1.63,
+     1.85
+    ],
+    [
+     "we",
+     1.85,
+     1.98
+    ],
+    [
+     "learned.",
+     1.98,
+     2.547
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz time",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "What is ice? Solid water, or frozen milk?",
+   "t0": 304.0625,
+   "t1": 310.9375,
+   "v0": 304.1552500000001,
+   "dur": 3.3865,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.4
+    ],
+    [
+     "ice?",
+     0.4,
+     0.88
+    ],
+    [
+     "Solid",
+     1.21,
+     1.66
+    ],
+    [
+     "water,",
+     1.66,
+     2.23
+    ],
+    [
+     "or",
+     2.23,
+     2.32
+    ],
+    [
+     "frozen",
+     2.32,
+     2.93
+    ],
+    [
+     "milk?",
+     2.93,
+     3.386
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gkitchen",
+   "say": "Solid water! It keeps its own shape.",
+   "t0": 310.9375,
+   "t1": 314.375,
+   "v0": 311.2817500000001,
+   "dur": 2.6950833333333333,
+   "words": [
+    [
+     "Solid",
+     0.01,
+     0.49
+    ],
+    [
+     "water!",
+     0.49,
+     1.03
+    ],
+    [
+     "It",
+     1.26,
+     1.38
+    ],
+    [
+     "keeps",
+     1.38,
+     1.7
+    ],
+    [
+     "its",
+     1.7,
+     1.84
+    ],
+    [
+     "own",
+     1.84,
+     2.12
+    ],
+    [
+     "shape.",
+     2.12,
+     2.69
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 1 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What makes ice melt? Heat, or a hat?",
+   "t0": 314.375,
+   "t1": 320.9375,
+   "v0": 314.51683333333347,
+   "dur": 2.779,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.18
+    ],
+    [
+     "makes",
+     0.18,
+     0.5
+    ],
+    [
+     "ice",
+     0.5,
+     0.8
+    ],
+    [
+     "melt?",
+     0.8,
+     1.29
+    ],
+    [
+     "Heat,",
+     1.55,
+     2.0
+    ],
+    [
+     "or",
+     2.0,
+     2.21
+    ],
+    [
+     "a",
+     2.21,
+     2.24
+    ],
+    [
+     "hat?",
+     2.24,
+     2.779
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Heat! The warm ice melts into water.",
+   "t0": 320.9375,
+   "t1": 324.0625,
+   "v0": 321.03583333333347,
+   "dur": 2.610375,
+   "words": [
+    [
+     "Heat!",
+     0.0,
+     0.51
+    ],
+    [
+     "The",
+     0.51,
+     0.6
+    ],
+    [
+     "warm",
+     0.6,
+     1.03
+    ],
+    [
+     "ice",
+     1.03,
+     1.39
+    ],
+    [
+     "melts",
+     1.39,
+     1.81
+    ],
+    [
+     "into",
+     1.81,
+     2.03
+    ],
+    [
+     "water.",
+     2.03,
+     2.61
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 2 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does water freeze into ice? In the freezer, or in the bath?",
+   "t0": 324.0625,
+   "t1": 332.1875,
+   "v0": 324.18620833333347,
+   "dur": 4.323791666666667,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.13
+    ],
+    [
+     "does",
+     0.13,
+     0.35
+    ],
+    [
+     "water",
+     0.35,
+     0.77
+    ],
+    [
+     "freeze",
+     0.77,
+     1.17
+    ],
+    [
+     "into",
+     1.17,
+     1.35
+    ],
+    [
+     "ice?",
+     1.35,
+     1.95
+    ],
+    [
+     "In",
+     2.39,
+     2.5
+    ],
+    [
+     "the",
+     2.5,
+     2.58
+    ],
+    [
+     "freezer,",
+     2.58,
+     3.31
+    ],
+    [
+     "or",
+     3.31,
+     3.56
+    ],
+    [
+     "in",
+     3.56,
+     3.68
+    ],
+    [
+     "the",
+     3.68,
+     3.75
+    ],
+    [
+     "bath?",
+     3.75,
+     4.32
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In the cold freezer! The water freezes into ice.",
+   "t0": 332.1875,
+   "t1": 336.25,
+   "v0": 332.25000000000017,
+   "dur": 3.5584166666666666,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.19
+    ],
+    [
+     "cold",
+     0.19,
+     0.62
+    ],
+    [
+     "freezer!",
+     0.62,
+     1.31
+    ],
+    [
+     "The",
+     1.65,
+     1.73
+    ],
+    [
+     "water",
+     1.73,
+     2.14
+    ],
+    [
+     "freezes",
+     2.14,
+     2.73
+    ],
+    [
+     "into",
+     2.73,
+     2.9
+    ],
+    [
+     "ice.",
+     2.9,
+     3.558
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 3 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsnow",
+   "say": "Ice melts, and water freezes. Thanks for exploring with me!",
+   "t0": 336.25,
+   "t1": 340.9375,
+   "v0": 336.3484166666669,
+   "dur": 4.234916666666667,
+   "words": [
+    [
+     "Ice",
+     0.0,
+     0.33
+    ],
+    [
+     "melts,",
+     0.33,
+     0.85
+    ],
+    [
+     "and",
+     0.85,
+     1.04
+    ],
+    [
+     "water",
+     1.04,
+     1.34
+    ],
+    [
+     "freezes.",
+     1.34,
+     2.16
+    ],
+    [
+     "Thanks",
+     2.54,
+     2.85
+    ],
+    [
+     "for",
+     2.85,
+     3.03
+    ],
+    [
+     "exploring",
+     3.03,
+     3.77
+    ],
+    [
+     "with",
+     3.77,
+     3.93
+    ],
+    [
+     "me!",
+     3.93,
+     4.23
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "goodbye",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 340.9375,
+   "t1": 344.0625,
+   "v0": 341.25,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 344.0625,
+   "t1": 347.1875,
+   "v0": 344.375,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 347.1875,
+   "t1": 352.5,
+   "v0": 347.5,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 352.5,
+   "t1": 355.4616666666667,
+   "v0": 352.62,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

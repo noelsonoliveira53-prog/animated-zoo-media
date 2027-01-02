@@ -1,0 +1,2059 @@
+{
+ "id": "zc_ep48_short2",
+ "total": 90.81341666666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625
+ ],
+ "plan": {
+  "length": 90.8,
+  "shots": 18,
+  "visual_changes": 90,
+  "mean_gap": 1.01,
+  "longest_gap": 4.53,
+  "longest_gap_at": 82.3,
+  "over_6s": [],
+  "places": [
+   "hotdunes"
+  ],
+  "picture_boards": [],
+  "questions": 1,
+  "longest_without_question": 90.8,
+  "first_words_at": 0.42,
+  "shot_mean": 5.05,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "226/226",
+  "sync": {
+   "pauses_checked": 22,
+   "onset_err_mean_ms": 30.0,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the hot dunes at midday hook: which legs first?"
+  ],
+  [
+   0.6,
+   "action",
+   "mama: front"
+  ],
+  [
+   2.11,
+   "word",
+   "?"
+  ],
+  [
+   4.38,
+   "new shot",
+   "the hot dunes at midday Sandy watches closely"
+  ],
+  [
+   4.39,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   5.83,
+   "action",
+   "sandy looks"
+  ],
+  [
+   7.53,
+   "word",
+   "WATCH!"
+  ],
+  [
+   8.18,
+   "action",
+   "sandy looks"
+  ],
+  [
+   9.06,
+   "new shot",
+   "the hot dunes at midday front legs first"
+  ],
+  [
+   10.29,
+   "action",
+   "mama: front"
+  ],
+  [
+   10.74,
+   "word",
+   "FRONT LEGS"
+  ],
+  [
+   13.06,
+   "action",
+   "it pulses"
+  ],
+  [
+   15.62,
+   "new shot",
+   "the hot dunes at midday knees down, back end up"
+  ],
+  [
+   17.15,
+   "action",
+   "milo hops"
+  ],
+  [
+   17.92,
+   "action",
+   "it pulses"
+  ],
+  [
+   19.05,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   19.05,
+   "word",
+   "STILL UP HIGH!"
+  ],
+  [
+   20.0,
+   "new shot",
+   "the hot dunes at midday Sandy: like a slide"
+  ],
+  [
+   20.02,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   20.11,
+   "action",
+   "sandy hops"
+  ],
+  [
+   22.59,
+   "action",
+   "sandy hops"
+  ],
+  [
+   22.59,
+   "word",
+   "WHEE!"
+  ],
+  [
+   23.44,
+   "new shot",
+   "the hot dunes at midday Mama: next, the back legs"
+  ],
+  [
+   23.46,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   24.21,
+   "action",
+   "mama: down"
+  ],
+  [
+   24.62,
+   "word",
+   "BACK LEGS"
+  ],
+  [
+   26.88,
+   "new shot",
+   "the hot dunes at midday Mama rests on her chest pad"
+  ],
+  [
+   28.52,
+   "action",
+   "milo hops"
+  ],
+  [
+   28.52,
+   "word",
+   "FLUMP!"
+  ],
+  [
+   30.98,
+   "action",
+   "it pulses"
+  ],
+  [
+   30.98,
+   "word",
+   "CHEST PAD"
+  ],
+  [
+   32.85,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   34.06,
+   "new shot",
+   "the hot dunes at midday Milo looks at the chest pad"
+  ],
+  [
+   34.96,
+   "action",
+   "milo hops"
+  ],
+  [
+   36.44,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   38.24,
+   "action",
+   "it pulses"
+  ],
+  [
+   38.24,
+   "word",
+   "CHEST PAD"
+  ],
+  [
+   42.19,
+   "new shot",
+   "the hot dunes at midday Mama: your turn"
+  ],
+  [
+   42.21,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   42.76,
+   "action",
+   "mama nods"
+  ],
+  [
+   43.85,
+   "word",
+   "YOUR TURN!"
+  ],
+  [
+   45.0,
+   "new shot",
+   "the hot dunes at midday Sandy: back legs first?"
+  ],
+  [
+   45.02,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   46.09,
+   "action",
+   "sandy hops"
+  ],
+  [
+   47.07,
+   "action",
+   "sandy nods"
+  ],
+  [
+   47.07,
+   "word",
+   "BACK FIRST?"
+  ],
+  [
+   48.75,
+   "new shot",
+   "the hot dunes at midday oops: sitting like a puppy"
+  ],
+  [
+   48.86,
+   "word",
+   "OOPS!"
+  ],
+  [
+   50.12,
+   "action",
+   "sandy: sit"
+  ],
+  [
+   52.99,
+   "action",
+   "sandy looks wow"
+  ],
+  [
+   53.8,
+   "action",
+   "sandy looks"
+  ],
+  [
+   54.69,
+   "new shot",
+   "the hot dunes at midday a funny way to sit"
+  ],
+  [
+   54.71,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   58.3,
+   "action",
+   "milo hops"
+  ],
+  [
+   58.3,
+   "word",
+   "SO FUNNY!"
+  ],
+  [
+   59.08,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   60.0,
+   "new shot",
+   "the hot dunes at midday Sandy: that's not how"
+  ],
+  [
+   60.02,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   60.16,
+   "action",
+   "sandy hops"
+  ],
+  [
+   61.8,
+   "word",
+   "SILLY ME!"
+  ],
+  [
+   62.81,
+   "action",
+   "sandy looks"
+  ],
+  [
+   63.75,
+   "new shot",
+   "the hot dunes at midday Mama: try again"
+  ],
+  [
+   63.77,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   65.61,
+   "action",
+   "mama nods"
+  ],
+  [
+   66.65,
+   "action",
+   "mama looks"
+  ],
+  [
+   66.65,
+   "word",
+   "FRONT, THEN BACK"
+  ],
+  [
+   68.09,
+   "action",
+   "mama looks"
+  ],
+  [
+   69.38,
+   "new shot",
+   "the hot dunes at midday Sandy kneels the right way"
+  ],
+  [
+   69.58,
+   "action",
+   "sandy: stand"
+  ],
+  [
+   72.45,
+   "action",
+   "sandy: front"
+  ],
+  [
+   72.45,
+   "word",
+   "1"
+  ],
+  [
+   73.85,
+   "action",
+   "sandy: down"
+  ],
+  [
+   73.85,
+   "word",
+   "2"
+  ],
+  [
+   75.66,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the hot dunes at midday Mama: well done"
+  ],
+  [
+   76.58,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   77.71,
+   "action",
+   "mama nods"
+  ],
+  [
+   77.71,
+   "word",
+   "CLEVER GIRL!"
+  ],
+  [
+   80.56,
+   "action",
+   "mama nods"
+  ],
+  [
+   81.25,
+   "new shot",
+   "the hot dunes at midday hooray: two camels kneeling"
+  ],
+  [
+   81.27,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   81.27,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   81.6,
+   "action",
+   "milo hops"
+  ],
+  [
+   81.6,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   82.35,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   86.88,
+   "new shot",
+   "the hot dunes at midday Sandy: like a big camel"
+  ],
+  [
+   86.89,
+   "action",
+   "sandy looks happy"
+  ],
+  [
+   88.28,
+   "action",
+   "sandy nods"
+  ],
+  [
+   89.26,
+   "word",
+   "BIG CAMEL!"
+  ],
+  [
+   89.46,
+   "action",
+   "sandy looks"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "hotdunes",
+   "say": "Which legs does a camel bend first? Watch Mama!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.606375,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.26
+    ],
+    [
+     "legs",
+     0.26,
+     0.68
+    ],
+    [
+     "does",
+     0.68,
+     0.85
+    ],
+    [
+     "a",
+     0.85,
+     0.89
+    ],
+    [
+     "camel",
+     0.89,
+     1.36
+    ],
+    [
+     "bend",
+     1.36,
+     1.69
+    ],
+    [
+     "first?",
+     1.69,
+     2.29
+    ],
+    [
+     "Watch",
+     2.62,
+     3.03
+    ],
+    [
+     "Mama!",
+     3.03,
+     3.606
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: which legs first?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Sandy watches very closely, with her big, curious eyes.",
+   "t0": 4.375,
+   "t1": 9.0625,
+   "v0": 4.566375,
+   "dur": 4.155541666666666,
+   "words": [
+    [
+     "Sandy",
+     0.01,
+     0.46
+    ],
+    [
+     "watches",
+     0.46,
+     0.97
+    ],
+    [
+     "very",
+     0.97,
+     1.26
+    ],
+    [
+     "closely,",
+     1.26,
+     1.96
+    ],
+    [
+     "with",
+     2.25,
+     2.4
+    ],
+    [
+     "her",
+     2.4,
+     2.51
+    ],
+    [
+     "big,",
+     2.51,
+     2.96
+    ],
+    [
+     "curious",
+     2.96,
+     3.61
+    ],
+    [
+     "eyes.",
+     3.61,
+     4.15
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Sandy watches closely",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "First, Mama bends her front legs. Down go her front knees, softly, onto the sand!",
+   "t0": 9.0625,
+   "t1": 15.625,
+   "v0": 9.261916666666664,
+   "dur": 6.1029583333333335,
+   "words": [
+    [
+     "First,",
+     0.0,
+     0.62
+    ],
+    [
+     "Mama",
+     0.62,
+     1.03
+    ],
+    [
+     "bends",
+     1.03,
+     1.39
+    ],
+    [
+     "her",
+     1.39,
+     1.48
+    ],
+    [
+     "front",
+     1.48,
+     1.76
+    ],
+    [
+     "legs.",
+     1.76,
+     2.33
+    ],
+    [
+     "Down",
+     2.84,
+     3.2
+    ],
+    [
+     "go",
+     3.2,
+     3.39
+    ],
+    [
+     "her",
+     3.39,
+     3.51
+    ],
+    [
+     "front",
+     3.51,
+     3.8
+    ],
+    [
+     "knees,",
+     3.8,
+     4.39
+    ],
+    [
+     "softly,",
+     4.5,
+     5.23
+    ],
+    [
+     "onto",
+     5.23,
+     5.46
+    ],
+    [
+     "the",
+     5.46,
+     5.54
+    ],
+    [
+     "sand!",
+     5.54,
+     6.1
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "front legs first",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Her knees are down, but look, her back end is still up high!",
+   "t0": 15.625,
+   "t1": 20.0,
+   "v0": 15.904874999999997,
+   "dur": 3.655666666666667,
+   "words": [
+    [
+     "Her",
+     0.01,
+     0.14
+    ],
+    [
+     "knees",
+     0.14,
+     0.46
+    ],
+    [
+     "are",
+     0.46,
+     0.55
+    ],
+    [
+     "down,",
+     0.55,
+     1.11
+    ],
+    [
+     "but",
+     1.11,
+     1.25
+    ],
+    [
+     "look,",
+     1.25,
+     1.62
+    ],
+    [
+     "her",
+     1.92,
+     2.02
+    ],
+    [
+     "back",
+     2.02,
+     2.38
+    ],
+    [
+     "end",
+     2.38,
+     2.62
+    ],
+    [
+     "is",
+     2.62,
+     2.68
+    ],
+    [
+     "still",
+     2.68,
+     3.0
+    ],
+    [
+     "up",
+     3.0,
+     3.15
+    ],
+    [
+     "high!",
+     3.15,
+     3.656
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "knees down, back end up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Hee hee! Mama, you look like a big, sandy slide!",
+   "t0": 20.0,
+   "t1": 23.4375,
+   "v0": 20.10054166666667,
+   "dur": 3.0625833333333334,
+   "words": [
+    [
+     "Hee",
+     0.01,
+     0.18
+    ],
+    [
+     "hee!",
+     0.18,
+     0.53
+    ],
+    [
+     "Mama,",
+     0.68,
+     1.18
+    ],
+    [
+     "you",
+     1.18,
+     1.29
+    ],
+    [
+     "look",
+     1.29,
+     1.45
+    ],
+    [
+     "like",
+     1.45,
+     1.61
+    ],
+    [
+     "a",
+     1.61,
+     1.64
+    ],
+    [
+     "big,",
+     1.64,
+     2.04
+    ],
+    [
+     "sandy",
+     2.04,
+     2.49
+    ],
+    [
+     "slide!",
+     2.49,
+     3.06
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Sandy: like a slide",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Next, I fold my back legs, and down I go.",
+   "t0": 23.4375,
+   "t1": 26.875,
+   "v0": 23.703125000000004,
+   "dur": 2.813833333333333,
+   "words": [
+    [
+     "Next,",
+     0.01,
+     0.42
+    ],
+    [
+     "I",
+     0.42,
+     0.51
+    ],
+    [
+     "fold",
+     0.51,
+     0.78
+    ],
+    [
+     "my",
+     0.78,
+     0.92
+    ],
+    [
+     "back",
+     0.92,
+     1.24
+    ],
+    [
+     "legs,",
+     1.24,
+     1.75
+    ],
+    [
+     "and",
+     1.88,
+     2.02
+    ],
+    [
+     "down",
+     2.02,
+     2.27
+    ],
+    [
+     "I",
+     2.27,
+     2.37
+    ],
+    [
+     "go.",
+     2.37,
+     2.81
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: next, the back legs",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Fold, fold, and flump! Mama rests on her big chest pad, with her legs tucked under her.",
+   "t0": 26.875,
+   "t1": 34.0625,
+   "v0": 27.056958333333338,
+   "dur": 6.816375,
+   "words": [
+    [
+     "Fold,",
+     0.0,
+     0.66
+    ],
+    [
+     "fold,",
+     0.66,
+     1.29
+    ],
+    [
+     "and",
+     1.29,
+     1.46
+    ],
+    [
+     "flump!",
+     1.46,
+     1.99
+    ],
+    [
+     "Mama",
+     2.52,
+     2.95
+    ],
+    [
+     "rests",
+     2.95,
+     3.38
+    ],
+    [
+     "on",
+     3.38,
+     3.47
+    ],
+    [
+     "her",
+     3.47,
+     3.58
+    ],
+    [
+     "big",
+     3.58,
+     3.92
+    ],
+    [
+     "chest",
+     3.92,
+     4.37
+    ],
+    [
+     "pad,",
+     4.37,
+     4.85
+    ],
+    [
+     "with",
+     5.08,
+     5.22
+    ],
+    [
+     "her",
+     5.22,
+     5.31
+    ],
+    [
+     "legs",
+     5.31,
+     5.79
+    ],
+    [
+     "tucked",
+     5.79,
+     6.23
+    ],
+    [
+     "under",
+     6.23,
+     6.53
+    ],
+    [
+     "her.",
+     6.53,
+     6.79
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama rests on her chest pad",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Milo hops over for a closer look. Mama's tough chest pad is resting right on the warm sand.",
+   "t0": 34.0625,
+   "t1": 42.1875,
+   "v0": 34.413333333333334,
+   "dur": 7.303583333333333,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.55
+    ],
+    [
+     "hops",
+     0.55,
+     0.96
+    ],
+    [
+     "over",
+     0.96,
+     1.22
+    ],
+    [
+     "for",
+     1.22,
+     1.46
+    ],
+    [
+     "a",
+     1.46,
+     1.49
+    ],
+    [
+     "closer",
+     1.49,
+     2.03
+    ],
+    [
+     "look.",
+     2.03,
+     2.43
+    ],
+    [
+     "Mama's",
+     2.97,
+     3.52
+    ],
+    [
+     "tough",
+     3.52,
+     3.83
+    ],
+    [
+     "chest",
+     3.83,
+     4.34
+    ],
+    [
+     "pad",
+     4.34,
+     5.0
+    ],
+    [
+     "is",
+     5.0,
+     5.16
+    ],
+    [
+     "resting",
+     5.16,
+     5.78
+    ],
+    [
+     "right",
+     5.78,
+     6.11
+    ],
+    [
+     "on",
+     6.11,
+     6.27
+    ],
+    [
+     "the",
+     6.27,
+     6.34
+    ],
+    [
+     "warm",
+     6.34,
+     6.73
+    ],
+    [
+     "sand.",
+     6.73,
+     7.3
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo looks at the chest pad",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Ahh. That's better. Now it's your turn, Sandy!",
+   "t0": 42.1875,
+   "t1": 45.0,
+   "v0": 42.25691666666667,
+   "dur": 2.4738333333333333,
+   "words": [
+    [
+     "Ahh.",
+     0.0,
+     0.19
+    ],
+    [
+     "That's",
+     0.19,
+     0.5
+    ],
+    [
+     "better.",
+     0.5,
+     0.88
+    ],
+    [
+     "Now",
+     1.19,
+     1.39
+    ],
+    [
+     "it's",
+     1.39,
+     1.5
+    ],
+    [
+     "your",
+     1.5,
+     1.59
+    ],
+    [
+     "turn,",
+     1.59,
+     1.91
+    ],
+    [
+     "Sandy!",
+     1.91,
+     2.47
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: your turn",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "My turn! I know! I'll fold my back legs first!",
+   "t0": 45.0,
+   "t1": 48.75,
+   "v0": 45.27075,
+   "dur": 3.007375,
+   "words": [
+    [
+     "My",
+     0.0,
+     0.19
+    ],
+    [
+     "turn!",
+     0.19,
+     0.71
+    ],
+    [
+     "I",
+     0.71,
+     0.82
+    ],
+    [
+     "know!",
+     0.82,
+     1.19
+    ],
+    [
+     "I'll",
+     1.36,
+     1.45
+    ],
+    [
+     "fold",
+     1.45,
+     1.66
+    ],
+    [
+     "my",
+     1.66,
+     1.8
+    ],
+    [
+     "back",
+     1.8,
+     2.12
+    ],
+    [
+     "legs",
+     2.12,
+     2.46
+    ],
+    [
+     "first!",
+     2.46,
+     3.007
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Sandy: back legs first?",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Oops! Sandy's back end goes down first, and now she is sitting up, like a puppy!",
+   "t0": 48.75,
+   "t1": 54.6875,
+   "v0": 48.818125,
+   "dur": 5.563583333333334,
+   "words": [
+    [
+     "Oops!",
+     0.04,
+     0.57
+    ],
+    [
+     "Sandy's",
+     0.73,
+     1.3
+    ],
+    [
+     "back",
+     1.3,
+     1.6
+    ],
+    [
+     "end",
+     1.6,
+     1.89
+    ],
+    [
+     "goes",
+     1.89,
+     2.21
+    ],
+    [
+     "down",
+     2.21,
+     2.5
+    ],
+    [
+     "first,",
+     2.5,
+     3.1
+    ],
+    [
+     "and",
+     3.47,
+     3.62
+    ],
+    [
+     "now",
+     3.62,
+     3.91
+    ],
+    [
+     "she",
+     3.91,
+     4.1
+    ],
+    [
+     "is",
+     4.1,
+     4.17
+    ],
+    [
+     "sitting",
+     4.17,
+     4.5
+    ],
+    [
+     "up,",
+     4.5,
+     4.75
+    ],
+    [
+     "like",
+     4.75,
+     4.94
+    ],
+    [
+     "a",
+     4.94,
+     4.98
+    ],
+    [
+     "puppy!",
+     4.98,
+     5.56
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "oops: sitting like a puppy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Front legs straight, back legs folded up. What a funny way to sit!",
+   "t0": 54.6875,
+   "t1": 60.0,
+   "v0": 54.921708333333335,
+   "dur": 4.686125,
+   "words": [
+    [
+     "Front",
+     0.03,
+     0.33
+    ],
+    [
+     "legs",
+     0.33,
+     0.6
+    ],
+    [
+     "straight,",
+     0.6,
+     1.28
+    ],
+    [
+     "back",
+     1.28,
+     1.58
+    ],
+    [
+     "legs",
+     1.58,
+     2.04
+    ],
+    [
+     "folded",
+     2.04,
+     2.46
+    ],
+    [
+     "up.",
+     2.46,
+     2.79
+    ],
+    [
+     "What",
+     3.2,
+     3.35
+    ],
+    [
+     "a",
+     3.35,
+     3.38
+    ],
+    [
+     "funny",
+     3.38,
+     3.82
+    ],
+    [
+     "way",
+     3.82,
+     4.05
+    ],
+    [
+     "to",
+     4.05,
+     4.16
+    ],
+    [
+     "sit!",
+     4.16,
+     4.686
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a funny way to sit",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Hee hee! Mama, that's not how camels do it, is it?",
+   "t0": 60.0,
+   "t1": 63.75,
+   "v0": 60.14783333333333,
+   "dur": 3.1987916666666667,
+   "words": [
+    [
+     "Hee",
+     0.01,
+     0.2
+    ],
+    [
+     "hee!",
+     0.2,
+     0.62
+    ],
+    [
+     "Mama,",
+     0.8,
+     1.24
+    ],
+    [
+     "that's",
+     1.4,
+     1.65
+    ],
+    [
+     "not",
+     1.65,
+     1.84
+    ],
+    [
+     "how",
+     1.84,
+     1.99
+    ],
+    [
+     "camels",
+     1.99,
+     2.47
+    ],
+    [
+     "do",
+     2.47,
+     2.66
+    ],
+    [
+     "it,",
+     2.66,
+     2.76
+    ],
+    [
+     "is",
+     2.76,
+     2.94
+    ],
+    [
+     "it?",
+     2.94,
+     3.199
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Sandy: that's not how",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "No, my funny little one. Try again. Front legs first, and then the back legs.",
+   "t0": 63.75,
+   "t1": 69.375,
+   "v0": 63.886624999999995,
+   "dur": 5.0240833333333335,
+   "words": [
+    [
+     "No,",
+     0.01,
+     0.35
+    ],
+    [
+     "my",
+     0.35,
+     0.51
+    ],
+    [
+     "funny",
+     0.51,
+     0.86
+    ],
+    [
+     "little",
+     0.86,
+     1.07
+    ],
+    [
+     "one.",
+     1.07,
+     1.43
+    ],
+    [
+     "Try",
+     1.43,
+     1.72
+    ],
+    [
+     "again.",
+     1.72,
+     2.16
+    ],
+    [
+     "Front",
+     2.76,
+     3.03
+    ],
+    [
+     "legs",
+     3.03,
+     3.36
+    ],
+    [
+     "first,",
+     3.36,
+     3.84
+    ],
+    [
+     "and",
+     3.84,
+     4.01
+    ],
+    [
+     "then",
+     4.01,
+     4.13
+    ],
+    [
+     "the",
+     4.13,
+     4.2
+    ],
+    [
+     "back",
+     4.2,
+     4.52
+    ],
+    [
+     "legs.",
+     4.52,
+     5.02
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: try again",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Sandy stands up tall, and tries again. Front legs... then back legs... and down she goes!",
+   "t0": 69.375,
+   "t1": 76.5625,
+   "v0": 69.45070833333334,
+   "dur": 6.816625,
+   "words": [
+    [
+     "Sandy",
+     0.01,
+     0.51
+    ],
+    [
+     "stands",
+     0.51,
+     0.9
+    ],
+    [
+     "up",
+     0.9,
+     1.06
+    ],
+    [
+     "tall,",
+     1.06,
+     1.52
+    ],
+    [
+     "and",
+     1.52,
+     1.66
+    ],
+    [
+     "tries",
+     1.66,
+     2.06
+    ],
+    [
+     "again.",
+     2.06,
+     2.54
+    ],
+    [
+     "Front",
+     3.0,
+     3.27
+    ],
+    [
+     "legs...",
+     3.27,
+     3.83
+    ],
+    [
+     "then",
+     4.1,
+     4.4
+    ],
+    [
+     "back",
+     4.4,
+     4.72
+    ],
+    [
+     "legs...",
+     4.72,
+     5.33
+    ],
+    [
+     "and",
+     5.55,
+     5.71
+    ],
+    [
+     "down",
+     5.71,
+     6.03
+    ],
+    [
+     "she",
+     6.03,
+     6.21
+    ],
+    [
+     "goes!",
+     6.21,
+     6.817
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Sandy kneels the right way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Well done, my clever girl! You knelt down just the way a camel should.",
+   "t0": 76.5625,
+   "t1": 81.25,
+   "v0": 76.80733333333335,
+   "dur": 4.227916666666666,
+   "words": [
+    [
+     "Well",
+     0.0,
+     0.26
+    ],
+    [
+     "done,",
+     0.26,
+     0.76
+    ],
+    [
+     "my",
+     0.76,
+     0.9
+    ],
+    [
+     "clever",
+     0.9,
+     1.26
+    ],
+    [
+     "girl!",
+     1.26,
+     1.64
+    ],
+    [
+     "You",
+     2.1,
+     2.22
+    ],
+    [
+     "knelt",
+     2.22,
+     2.46
+    ],
+    [
+     "down",
+     2.46,
+     2.77
+    ],
+    [
+     "just",
+     2.77,
+     3.06
+    ],
+    [
+     "the",
+     3.06,
+     3.14
+    ],
+    [
+     "way",
+     3.14,
+     3.3
+    ],
+    [
+     "a",
+     3.3,
+     3.37
+    ],
+    [
+     "camel",
+     3.37,
+     3.75
+    ],
+    [
+     "should.",
+     3.75,
+     4.228
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mama: well done",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Hooray! She did it! Two camels, kneeling side by side on the sand.",
+   "t0": 81.25,
+   "t1": 86.875,
+   "v0": 81.57525000000003,
+   "dur": 4.955791666666666,
+   "words": [
+    [
+     "Hooray!",
+     0.02,
+     0.59
+    ],
+    [
+     "She",
+     0.59,
+     0.77
+    ],
+    [
+     "did",
+     0.77,
+     0.95
+    ],
+    [
+     "it!",
+     0.95,
+     1.24
+    ],
+    [
+     "Two",
+     1.66,
+     1.88
+    ],
+    [
+     "camels,",
+     1.88,
+     2.61
+    ],
+    [
+     "kneeling",
+     2.7,
+     3.19
+    ],
+    [
+     "side",
+     3.19,
+     3.62
+    ],
+    [
+     "by",
+     3.62,
+     3.81
+    ],
+    [
+     "side",
+     3.81,
+     4.2
+    ],
+    [
+     "on",
+     4.2,
+     4.32
+    ],
+    [
+     "the",
+     4.32,
+     4.38
+    ],
+    [
+     "sand.",
+     4.38,
+     4.956
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "hooray: two camels kneeling",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "hotdunes",
+   "say": "Look, Mama! I'm kneeling, just like a big camel!",
+   "t0": 86.875,
+   "t1": 90.4134166666667,
+   "v0": 87.0710416666667,
+   "dur": 2.922375,
+   "words": [
+    [
+     "Look,",
+     0.01,
+     0.31
+    ],
+    [
+     "Mama!",
+     0.31,
+     0.75
+    ],
+    [
+     "I'm",
+     1.06,
+     1.21
+    ],
+    [
+     "kneeling,",
+     1.21,
+     1.7
+    ],
+    [
+     "just",
+     1.7,
+     1.99
+    ],
+    [
+     "like",
+     1.99,
+     2.14
+    ],
+    [
+     "a",
+     2.14,
+     2.19
+    ],
+    [
+     "big",
+     2.19,
+     2.39
+    ],
+    [
+     "camel!",
+     2.39,
+     2.92
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Sandy: like a big camel",
+   "who": "sandy",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

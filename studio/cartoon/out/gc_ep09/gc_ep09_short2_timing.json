@@ -1,0 +1,1689 @@
+{
+ "id": "gc_ep09_short2",
+ "total": 87.11229166666672,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.1,
+  "shots": 16,
+  "visual_changes": 66,
+  "mean_gap": 1.32,
+  "longest_gap": 4.33,
+  "longest_gap_at": 35.4,
+  "over_6s": [],
+  "places": [
+   "gwindow",
+   "gshow",
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 7,
+  "longest_without_question": 20.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.44,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "183/183",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 31.3,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: through glass"
+  ],
+  [
+   0.2,
+   "action",
+   "straight light rays go out"
+  ],
+  [
+   1.42,
+   "word",
+   "?"
+  ],
+  [
+   3.12,
+   "new place",
+   "the sunny lab window the window"
+  ],
+  [
+   5.26,
+   "word",
+   "SUNNY!"
+  ],
+  [
+   6.88,
+   "new shot",
+   "the sunny lab window question 4a"
+  ],
+  [
+   9.81,
+   "sign",
+   "YES"
+  ],
+  [
+   10.16,
+   "sign",
+   "NO"
+  ],
+  [
+   11.45,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.12,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.79,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.28,
+   "answer",
+   "YES"
+  ],
+  [
+   14.38,
+   "new shot",
+   "the sunny lab window through the glass"
+  ],
+  [
+   15.5,
+   "action",
+   "sunlight comes through the glass"
+  ],
+  [
+   16.36,
+   "word",
+   "THROUGH!"
+  ],
+  [
+   18.75,
+   "new place",
+   "the picture board (blueprint) wooden block"
+  ],
+  [
+   22.06,
+   "action",
+   "a dark shadow"
+  ],
+  [
+   22.06,
+   "word",
+   "DARK!"
+  ],
+  [
+   23.44,
+   "new shot",
+   "the picture board (blueprint) clear glass"
+  ],
+  [
+   23.93,
+   "word",
+   "CLEAR!"
+  ],
+  [
+   25.89,
+   "action",
+   "straight light rays go out"
+  ],
+  [
+   27.5,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   27.9,
+   "action",
+   "a part lights up"
+  ],
+  [
+   29.04,
+   "sign",
+   "DARK"
+  ],
+  [
+   29.39,
+   "sign",
+   "FAINT"
+  ],
+  [
+   32.05,
+   "thinking dot",
+   "1"
+  ],
+  [
+   32.72,
+   "thinking dot",
+   "2"
+  ],
+  [
+   33.4,
+   "thinking dot",
+   "3"
+  ],
+  [
+   33.88,
+   "answer",
+   "FAINT"
+  ],
+  [
+   35.0,
+   "new shot",
+   "the picture board (blueprint) faint shadow"
+  ],
+  [
+   35.36,
+   "action",
+   "a very faint shadow"
+  ],
+  [
+   35.36,
+   "word",
+   "FAINT!"
+  ],
+  [
+   39.69,
+   "new shot",
+   "the picture board (blueprint) pink bottle"
+  ],
+  [
+   40.57,
+   "action",
+   "a part lights up"
+  ],
+  [
+   43.13,
+   "word",
+   "A LITTLE!"
+  ],
+  [
+   44.06,
+   "new shot",
+   "the picture board (blueprint) question 4b"
+  ],
+  [
+   47.07,
+   "sign",
+   "YES"
+  ],
+  [
+   47.42,
+   "sign",
+   "NO"
+  ],
+  [
+   48.84,
+   "thinking dot",
+   "1"
+  ],
+  [
+   49.52,
+   "thinking dot",
+   "2"
+  ],
+  [
+   50.19,
+   "thinking dot",
+   "3"
+  ],
+  [
+   50.68,
+   "answer",
+   "YES"
+  ],
+  [
+   51.88,
+   "new shot",
+   "the picture board (blueprint) pink shadow"
+  ],
+  [
+   52.55,
+   "action",
+   "straight light rays go out"
+  ],
+  [
+   54.3,
+   "action",
+   "a faint pink shadow"
+  ],
+  [
+   55.49,
+   "word",
+   "PINK!"
+  ],
+  [
+   56.25,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   59.16,
+   "sign",
+   "BLOCK"
+  ],
+  [
+   59.51,
+   "sign",
+   "GLASS"
+  ],
+  [
+   61.41,
+   "thinking dot",
+   "1"
+  ],
+  [
+   62.09,
+   "thinking dot",
+   "2"
+  ],
+  [
+   62.76,
+   "thinking dot",
+   "3"
+  ],
+  [
+   63.25,
+   "answer",
+   "BLOCK"
+  ],
+  [
+   64.38,
+   "new shot",
+   "the picture board (blueprint) the block"
+  ],
+  [
+   64.77,
+   "action",
+   "the block's dark shadow"
+  ],
+  [
+   65.62,
+   "word",
+   "STOPS IT!"
+  ],
+  [
+   67.48,
+   "action",
+   "the glass's faint shadow"
+  ],
+  [
+   69.69,
+   "new place",
+   "Gizmo's shadow-show corner hand bird"
+  ],
+  [
+   71.9,
+   "action",
+   "the shadow bird flaps"
+  ],
+  [
+   73.71,
+   "word",
+   "FLAP!"
+  ],
+  [
+   77.19,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   79.11,
+   "word",
+   "CLEAR!"
+  ],
+  [
+   80.28,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   81.25,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   85.52,
+   "action",
+   "a part lights up"
+  ],
+  [
+   85.52,
+   "word",
+   "THE SUN?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Can light pass through glass? Let's see!",
+   "t0": 0.0,
+   "t1": 3.125,
+   "v0": 0.42,
+   "dur": 2.436125,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.17
+    ],
+    [
+     "light",
+     0.17,
+     0.46
+    ],
+    [
+     "pass",
+     0.46,
+     0.8
+    ],
+    [
+     "through",
+     0.8,
+     1.0
+    ],
+    [
+     "glass?",
+     1.0,
+     1.56
+    ],
+    [
+     "Let's",
+     1.73,
+     2.07
+    ],
+    [
+     "see!",
+     2.07,
+     2.436
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: through glass",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Look at my window. The Sun is shining outside!",
+   "t0": 3.125,
+   "t1": 6.875,
+   "v0": 3.396125,
+   "dur": 3.2452916666666667,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.2
+    ],
+    [
+     "at",
+     0.2,
+     0.26
+    ],
+    [
+     "my",
+     0.26,
+     0.42
+    ],
+    [
+     "window.",
+     0.42,
+     1.02
+    ],
+    [
+     "The",
+     1.34,
+     1.42
+    ],
+    [
+     "Sun",
+     1.42,
+     1.78
+    ],
+    [
+     "is",
+     1.78,
+     1.86
+    ],
+    [
+     "shining",
+     1.86,
+     2.4
+    ],
+    [
+     "outside!",
+     2.4,
+     3.24
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the window",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Can sunlight pass through clear glass? Yes, or no?",
+   "t0": 6.875,
+   "t1": 14.375,
+   "v0": 7.181416666666666,
+   "dur": 3.7800416666666665,
+   "words": [
+    [
+     "Can",
+     0.0,
+     0.19
+    ],
+    [
+     "sunlight",
+     0.19,
+     0.73
+    ],
+    [
+     "pass",
+     0.73,
+     1.12
+    ],
+    [
+     "through",
+     1.12,
+     1.33
+    ],
+    [
+     "clear",
+     1.33,
+     1.64
+    ],
+    [
+     "glass?",
+     1.64,
+     2.23
+    ],
+    [
+     "Yes,",
+     2.63,
+     3.06
+    ],
+    [
+     "or",
+     3.06,
+     3.29
+    ],
+    [
+     "no?",
+     3.29,
+     3.78
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4a",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Yes! It shines right through the glass, onto the floor.",
+   "t0": 14.375,
+   "t1": 18.75,
+   "v0": 14.701458333333333,
+   "dur": 3.6297083333333333,
+   "words": [
+    [
+     "Yes!",
+     0.0,
+     0.51
+    ],
+    [
+     "It",
+     0.68,
+     0.8
+    ],
+    [
+     "shines",
+     0.8,
+     1.3
+    ],
+    [
+     "right",
+     1.3,
+     1.66
+    ],
+    [
+     "through",
+     1.66,
+     1.83
+    ],
+    [
+     "the",
+     1.83,
+     1.9
+    ],
+    [
+     "glass,",
+     1.9,
+     2.47
+    ],
+    [
+     "onto",
+     2.47,
+     2.91
+    ],
+    [
+     "the",
+     2.91,
+     3.0
+    ],
+    [
+     "floor.",
+     3.0,
+     3.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "through the glass",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "This wooden block stops all the light. It makes a dark shadow.",
+   "t0": 18.75,
+   "t1": 23.4375,
+   "v0": 18.87116666666667,
+   "dur": 4.27475,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.26
+    ],
+    [
+     "wooden",
+     0.26,
+     0.67
+    ],
+    [
+     "block",
+     0.67,
+     1.05
+    ],
+    [
+     "stops",
+     1.05,
+     1.49
+    ],
+    [
+     "all",
+     1.49,
+     1.81
+    ],
+    [
+     "the",
+     1.81,
+     1.89
+    ],
+    [
+     "light.",
+     1.89,
+     2.38
+    ],
+    [
+     "It",
+     2.77,
+     2.87
+    ],
+    [
+     "makes",
+     2.87,
+     3.13
+    ],
+    [
+     "a",
+     3.13,
+     3.19
+    ],
+    [
+     "dark",
+     3.19,
+     3.64
+    ],
+    [
+     "shadow.",
+     3.64,
+     4.27
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "wooden block",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "This clear glass lets most of the light pass through.",
+   "t0": 23.4375,
+   "t1": 27.5,
+   "v0": 23.685916666666675,
+   "dur": 3.4564166666666667,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.24
+    ],
+    [
+     "clear",
+     0.24,
+     0.62
+    ],
+    [
+     "glass",
+     0.62,
+     1.22
+    ],
+    [
+     "lets",
+     1.51,
+     1.74
+    ],
+    [
+     "most",
+     1.74,
+     2.06
+    ],
+    [
+     "of",
+     2.06,
+     2.14
+    ],
+    [
+     "the",
+     2.14,
+     2.2
+    ],
+    [
+     "light",
+     2.2,
+     2.54
+    ],
+    [
+     "pass",
+     2.54,
+     2.98
+    ],
+    [
+     "through.",
+     2.98,
+     3.456
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "clear glass",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Does the clear glass make a dark shadow, or a faint shadow?",
+   "t0": 27.5,
+   "t1": 35.0,
+   "v0": 27.682333333333343,
+   "dur": 3.881125,
+   "words": [
+    [
+     "Does",
+     0.01,
+     0.22
+    ],
+    [
+     "the",
+     0.22,
+     0.29
+    ],
+    [
+     "clear",
+     0.29,
+     0.67
+    ],
+    [
+     "glass",
+     0.67,
+     1.12
+    ],
+    [
+     "make",
+     1.12,
+     1.32
+    ],
+    [
+     "a",
+     1.32,
+     1.36
+    ],
+    [
+     "dark",
+     1.36,
+     1.75
+    ],
+    [
+     "shadow,",
+     1.75,
+     2.36
+    ],
+    [
+     "or",
+     2.71,
+     2.86
+    ],
+    [
+     "a",
+     2.86,
+     2.89
+    ],
+    [
+     "faint",
+     2.89,
+     3.3
+    ],
+    [
+     "shadow?",
+     3.3,
+     3.88
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A faint one! The light goes through, so its shadow is very faint.",
+   "t0": 35.0,
+   "t1": 39.6875,
+   "v0": 35.303458333333346,
+   "dur": 4.193666666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "faint",
+     0.06,
+     0.47
+    ],
+    [
+     "one!",
+     0.47,
+     0.8
+    ],
+    [
+     "The",
+     1.12,
+     1.18
+    ],
+    [
+     "light",
+     1.18,
+     1.49
+    ],
+    [
+     "goes",
+     1.49,
+     1.88
+    ],
+    [
+     "through,",
+     1.88,
+     2.31
+    ],
+    [
+     "so",
+     2.31,
+     2.51
+    ],
+    [
+     "its",
+     2.51,
+     2.64
+    ],
+    [
+     "shadow",
+     2.64,
+     3.16
+    ],
+    [
+     "is",
+     3.16,
+     3.3
+    ],
+    [
+     "very",
+     3.3,
+     3.57
+    ],
+    [
+     "faint.",
+     3.57,
+     4.19
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "faint shadow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here is a pink bottle. You can see through it, a little bit.",
+   "t0": 39.6875,
+   "t1": 44.0625,
+   "v0": 40.03712500000001,
+   "dur": 3.8265,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.46
+    ],
+    [
+     "a",
+     0.46,
+     0.53
+    ],
+    [
+     "pink",
+     0.53,
+     0.89
+    ],
+    [
+     "bottle.",
+     0.89,
+     1.45
+    ],
+    [
+     "You",
+     1.82,
+     1.94
+    ],
+    [
+     "can",
+     1.94,
+     2.11
+    ],
+    [
+     "see",
+     2.11,
+     2.42
+    ],
+    [
+     "through",
+     2.42,
+     2.89
+    ],
+    [
+     "it,",
+     2.89,
+     3.06
+    ],
+    [
+     "a",
+     3.06,
+     3.09
+    ],
+    [
+     "little",
+     3.09,
+     3.38
+    ],
+    [
+     "bit.",
+     3.38,
+     3.826
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "pink bottle",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Does the pink bottle let some light through? Yes, or no?",
+   "t0": 44.0625,
+   "t1": 51.875,
+   "v0": 44.40362500000001,
+   "dur": 3.9541666666666666,
+   "words": [
+    [
+     "Does",
+     0.0,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.31
+    ],
+    [
+     "pink",
+     0.31,
+     0.66
+    ],
+    [
+     "bottle",
+     0.66,
+     1.1
+    ],
+    [
+     "let",
+     1.1,
+     1.32
+    ],
+    [
+     "some",
+     1.32,
+     1.53
+    ],
+    [
+     "light",
+     1.53,
+     1.81
+    ],
+    [
+     "through?",
+     1.81,
+     2.26
+    ],
+    [
+     "Yes,",
+     2.67,
+     3.15
+    ],
+    [
+     "or",
+     3.15,
+     3.44
+    ],
+    [
+     "no?",
+     3.44,
+     3.95
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4b",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Yes! Some light gets through. Its shadow is faint, and pink!",
+   "t0": 51.875,
+   "t1": 56.25,
+   "v0": 52.09779166666668,
+   "dur": 3.8866666666666667,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.45
+    ],
+    [
+     "Some",
+     0.45,
+     0.67
+    ],
+    [
+     "light",
+     0.67,
+     0.92
+    ],
+    [
+     "gets",
+     0.92,
+     1.24
+    ],
+    [
+     "through.",
+     1.24,
+     1.68
+    ],
+    [
+     "Its",
+     2.02,
+     2.2
+    ],
+    [
+     "shadow",
+     2.2,
+     2.67
+    ],
+    [
+     "is",
+     2.67,
+     2.79
+    ],
+    [
+     "faint,",
+     2.79,
+     3.22
+    ],
+    [
+     "and",
+     3.22,
+     3.39
+    ],
+    [
+     "pink!",
+     3.39,
+     3.887
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "pink shadow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Which makes the darker shadow? The wooden block, or the clear glass?",
+   "t0": 56.25,
+   "t1": 64.375,
+   "v0": 56.52445833333335,
+   "dur": 4.401416666666667,
+   "words": [
+    [
+     "Which",
+     0.0,
+     0.23
+    ],
+    [
+     "makes",
+     0.23,
+     0.51
+    ],
+    [
+     "the",
+     0.51,
+     0.61
+    ],
+    [
+     "darker",
+     0.61,
+     1.04
+    ],
+    [
+     "shadow?",
+     1.04,
+     1.73
+    ],
+    [
+     "The",
+     2.15,
+     2.23
+    ],
+    [
+     "wooden",
+     2.23,
+     2.64
+    ],
+    [
+     "block,",
+     2.64,
+     3.16
+    ],
+    [
+     "or",
+     3.16,
+     3.3
+    ],
+    [
+     "the",
+     3.3,
+     3.41
+    ],
+    [
+     "clear",
+     3.41,
+     3.77
+    ],
+    [
+     "glass?",
+     3.77,
+     4.4
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The block! It stops all the light. The glass lets most of it through.",
+   "t0": 64.375,
+   "t1": 69.6875,
+   "v0": 64.66587500000003,
+   "dur": 4.734333333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "block!",
+     0.1,
+     0.72
+    ],
+    [
+     "It",
+     0.72,
+     0.95
+    ],
+    [
+     "stops",
+     0.95,
+     1.4
+    ],
+    [
+     "all",
+     1.4,
+     1.74
+    ],
+    [
+     "the",
+     1.74,
+     1.83
+    ],
+    [
+     "light.",
+     1.83,
+     2.32
+    ],
+    [
+     "The",
+     2.71,
+     2.81
+    ],
+    [
+     "glass",
+     2.81,
+     3.38
+    ],
+    [
+     "lets",
+     3.38,
+     3.65
+    ],
+    [
+     "most",
+     3.65,
+     4.0
+    ],
+    [
+     "of",
+     4.0,
+     4.1
+    ],
+    [
+     "it",
+     4.1,
+     4.2
+    ],
+    [
+     "through.",
+     4.2,
+     4.73
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the block",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gshow",
+   "say": "With a grown-up and a flashlight, make a bird with your hands! Flap, flap, flap!",
+   "t0": 69.6875,
+   "t1": 77.1875,
+   "v0": 69.94020833333337,
+   "dur": 5.332875,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.17
+    ],
+    [
+     "a",
+     0.17,
+     0.21
+    ],
+    [
+     "grown-up",
+     0.21,
+     0.76
+    ],
+    [
+     "and",
+     0.76,
+     0.88
+    ],
+    [
+     "a",
+     0.88,
+     0.91
+    ],
+    [
+     "flashlight,",
+     0.91,
+     1.71
+    ],
+    [
+     "make",
+     1.71,
+     1.91
+    ],
+    [
+     "a",
+     1.91,
+     1.96
+    ],
+    [
+     "bird",
+     1.96,
+     2.4
+    ],
+    [
+     "with",
+     2.4,
+     2.56
+    ],
+    [
+     "your",
+     2.56,
+     2.66
+    ],
+    [
+     "hands!",
+     2.66,
+     3.33
+    ],
+    [
+     "Flap,",
+     3.77,
+     4.28
+    ],
+    [
+     "flap,",
+     4.28,
+     4.79
+    ],
+    [
+     "flap!",
+     4.79,
+     5.33
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hand bird",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me, friends. Clear things let light through!",
+   "t0": 77.1875,
+   "t1": 81.25,
+   "v0": 77.41308333333338,
+   "dur": 3.4225,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.34
+    ],
+    [
+     "with",
+     0.34,
+     0.51
+    ],
+    [
+     "me,",
+     0.51,
+     0.73
+    ],
+    [
+     "friends.",
+     0.73,
+     1.35
+    ],
+    [
+     "Clear",
+     1.7,
+     2.02
+    ],
+    [
+     "things",
+     2.02,
+     2.4
+    ],
+    [
+     "let",
+     2.4,
+     2.59
+    ],
+    [
+     "light",
+     2.59,
+     2.87
+    ],
+    [
+     "through!",
+     2.87,
+     3.42
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Some things block light, and some let it through. Now, what does the Sun do?",
+   "t0": 81.25,
+   "t1": 86.71229166666672,
+   "v0": 81.37558333333338,
+   "dur": 4.916708333333333,
+   "words": [
+    [
+     "Some",
+     0.01,
+     0.28
+    ],
+    [
+     "things",
+     0.28,
+     0.6
+    ],
+    [
+     "block",
+     0.6,
+     1.04
+    ],
+    [
+     "light,",
+     1.04,
+     1.44
+    ],
+    [
+     "and",
+     1.44,
+     1.57
+    ],
+    [
+     "some",
+     1.57,
+     1.83
+    ],
+    [
+     "let",
+     1.83,
+     1.98
+    ],
+    [
+     "it",
+     1.98,
+     2.08
+    ],
+    [
+     "through.",
+     2.08,
+     2.63
+    ],
+    [
+     "Now,",
+     3.12,
+     3.48
+    ],
+    [
+     "what",
+     3.48,
+     3.82
+    ],
+    [
+     "does",
+     3.82,
+     4.05
+    ],
+    [
+     "the",
+     4.05,
+     4.14
+    ],
+    [
+     "Sun",
+     4.14,
+     4.58
+    ],
+    [
+     "do?",
+     4.58,
+     4.917
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

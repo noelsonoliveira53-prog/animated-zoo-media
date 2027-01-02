@@ -1,0 +1,7783 @@
+{
+ "id": "zc_ep43",
+ "total": 380.17716666666666,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625,
+  181.25,
+  181.875,
+  182.5,
+  183.125,
+  183.75,
+  184.375,
+  185.0,
+  185.625,
+  186.25,
+  186.875,
+  187.5,
+  188.125,
+  188.75,
+  189.375,
+  190.0,
+  190.625,
+  191.25,
+  191.875,
+  192.5,
+  193.125,
+  193.75,
+  194.375,
+  195.0,
+  195.625,
+  196.25,
+  196.875,
+  197.5,
+  198.125,
+  198.75,
+  199.375,
+  200.0,
+  200.625,
+  201.25,
+  201.875,
+  202.5,
+  203.125,
+  203.75,
+  204.375,
+  205.0,
+  205.625,
+  206.25,
+  206.875,
+  207.5,
+  208.125,
+  208.75,
+  209.375,
+  210.0,
+  210.625,
+  211.25,
+  211.875,
+  212.5,
+  213.125,
+  213.75,
+  214.375,
+  215.0,
+  215.625,
+  216.25,
+  216.875,
+  217.5,
+  218.125,
+  218.75,
+  219.375,
+  220.0,
+  220.625,
+  221.25,
+  221.875,
+  222.5,
+  223.125,
+  223.75,
+  224.375,
+  225.0,
+  225.625,
+  226.25,
+  226.875,
+  227.5,
+  228.125,
+  228.75,
+  229.375,
+  230.0,
+  230.625,
+  231.25,
+  231.875,
+  232.5,
+  233.125,
+  233.75,
+  234.375,
+  235.0,
+  235.625,
+  236.25,
+  236.875,
+  237.5,
+  238.125,
+  238.75,
+  239.375,
+  240.0,
+  240.625,
+  241.25,
+  241.875,
+  242.5,
+  243.125,
+  243.75,
+  244.375,
+  245.0,
+  245.625,
+  246.25,
+  246.875,
+  247.5,
+  248.125,
+  248.75,
+  249.375,
+  250.0,
+  250.625,
+  251.25,
+  251.875,
+  252.5,
+  253.125,
+  253.75,
+  254.375,
+  255.0,
+  255.625,
+  256.25,
+  256.875,
+  257.5,
+  258.125,
+  258.75,
+  259.375,
+  260.0,
+  260.625,
+  261.25,
+  261.875,
+  262.5,
+  263.125,
+  263.75,
+  264.375,
+  265.0,
+  265.625,
+  266.25,
+  266.875,
+  267.5,
+  268.125,
+  268.75,
+  269.375,
+  270.0,
+  270.625,
+  271.25,
+  271.875,
+  272.5,
+  273.125,
+  273.75,
+  274.375,
+  275.0,
+  275.625,
+  276.25,
+  276.875,
+  277.5,
+  278.125,
+  278.75,
+  279.375,
+  280.0,
+  280.625,
+  281.25,
+  281.875,
+  282.5,
+  283.125,
+  283.75,
+  284.375,
+  285.0,
+  285.625,
+  286.25,
+  286.875,
+  287.5,
+  288.125,
+  288.75,
+  289.375,
+  290.0,
+  290.625,
+  291.25,
+  291.875,
+  292.5,
+  293.125,
+  293.75,
+  294.375,
+  295.0,
+  295.625,
+  296.25,
+  296.875,
+  297.5,
+  298.125,
+  298.75,
+  299.375,
+  300.0,
+  300.625,
+  301.25,
+  301.875,
+  302.5,
+  303.125,
+  303.75,
+  304.375,
+  305.0,
+  305.625,
+  306.25,
+  306.875,
+  307.5,
+  308.125,
+  308.75,
+  309.375,
+  310.0,
+  310.625,
+  311.25,
+  311.875,
+  312.5,
+  313.125,
+  313.75,
+  314.375,
+  315.0,
+  315.625,
+  316.25,
+  316.875,
+  317.5,
+  318.125,
+  318.75,
+  319.375,
+  320.0,
+  320.625,
+  321.25,
+  321.875,
+  322.5,
+  323.125,
+  323.75,
+  324.375,
+  325.0,
+  325.625,
+  326.25,
+  326.875,
+  327.5,
+  328.125,
+  328.75,
+  329.375,
+  330.0,
+  330.625,
+  331.25,
+  331.875,
+  332.5,
+  333.125,
+  333.75,
+  334.375,
+  335.0,
+  335.625,
+  336.25,
+  336.875,
+  337.5,
+  338.125,
+  338.75,
+  339.375,
+  340.0,
+  340.625,
+  341.25,
+  341.875,
+  342.5,
+  343.125,
+  343.75,
+  344.375,
+  345.0,
+  345.625,
+  346.25,
+  346.875,
+  347.5,
+  348.125,
+  348.75,
+  349.375,
+  350.0,
+  350.625,
+  351.25,
+  351.875,
+  352.5,
+  353.125,
+  353.75,
+  354.375,
+  355.0,
+  355.625,
+  356.25,
+  356.875,
+  357.5,
+  358.125,
+  358.75,
+  359.375,
+  360.0,
+  360.625,
+  361.25,
+  361.875,
+  362.5,
+  363.125,
+  363.75,
+  364.375,
+  365.0,
+  365.625,
+  366.25,
+  366.875,
+  367.5,
+  368.125,
+  368.75,
+  369.375,
+  370.0,
+  370.625,
+  371.25,
+  371.875,
+  372.5,
+  373.125,
+  373.75,
+  374.375,
+  375.0,
+  375.625,
+  376.25,
+  376.875,
+  377.5,
+  378.125,
+  378.75,
+  379.375,
+  380.0
+ ],
+ "plan": {
+  "length": 380.2,
+  "shots": 67,
+  "visual_changes": 497,
+  "mean_gap": 0.76,
+  "longest_gap": 5.16,
+  "longest_gap_at": 354.5,
+  "over_6s": [],
+  "places": [
+   "sandflat",
+   "zoo_eve",
+   "intro_gate",
+   "intro_logo",
+   "zoo",
+   "shellbed",
+   "mossy"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 31,
+  "longest_without_question": 50.8,
+  "first_words_at": 0.42,
+  "shot_mean": 5.67,
+  "main_intro": {
+   "at": [
+    17.8,
+    364.7
+   ],
+   "seconds": 29.9
+  },
+  "fails": [],
+  "words_placed": "713/713",
+  "sync": {
+   "pauses_checked": 71,
+   "onset_err_mean_ms": 24.4,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 66,
+   "cuts_on_the_half_beat": 66,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the sandy spot hook: the shell"
+  ],
+  [
+   0.3,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   0.6,
+   "word",
+   "?"
+  ],
+  [
+   4.33,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   5.94,
+   "new shot",
+   "the sandy spot hook: somebody inside?"
+  ],
+  [
+   6.91,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   7.91,
+   "sign",
+   "YES"
+  ],
+  [
+   8.26,
+   "sign",
+   "NO"
+  ],
+  [
+   9.36,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   10.3,
+   "thinking dot",
+   "1"
+  ],
+  [
+   10.98,
+   "thinking dot",
+   "2"
+  ],
+  [
+   11.65,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.14,
+   "answer",
+   "YES"
+  ],
+  [
+   13.44,
+   "new place",
+   "the zoo at sunset hook: Milo"
+  ],
+  [
+   13.57,
+   "action",
+   "milo hops"
+  ],
+  [
+   16.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   16.39,
+   "word",
+   "GUESS!"
+  ],
+  [
+   17.81,
+   "action",
+   "a hot-air balloon rises far away"
+  ],
+  [
+   17.81,
+   "action",
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   17.81,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   17.81,
+   "new place",
+   "the zoo gate (main intro) INTRO 1: the sky"
+  ],
+  [
+   17.86,
+   "action",
+   "Milo flies across the sky, under the sun"
+  ],
+  [
+   18.61,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   20.94,
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
+  ],
+  [
+   21.13,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   21.41,
+   "action",
+   "a flower pops up"
+  ],
+  [
+   21.44,
+   "action",
+   "mango pops up"
+  ],
+  [
+   21.76,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   21.88,
+   "action",
+   "Milo swoops in and lands on the arch"
+  ],
+  [
+   22.07,
+   "action",
+   "tula pops up"
+  ],
+  [
+   22.38,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   22.5,
+   "action",
+   "sandy nods"
+  ],
+  [
+   22.5,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   22.69,
+   "action",
+   "clover pops up"
+  ],
+  [
+   22.81,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   22.81,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   23.01,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   23.28,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   23.75,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   24.06,
+   "action",
+   "out of the flash"
+  ],
+  [
+   24.06,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   24.06,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   24.25,
+   "action",
+   "the badge pops"
+  ],
+  [
+   24.82,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   24.98,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   25.13,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   25.29,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   25.45,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   25.6,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   25.76,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   25.91,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   25.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   25.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   25.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   26.25,
+   "action",
+   "a firework"
+  ],
+  [
+   26.25,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   26.41,
+   "action",
+   "a firework"
+  ],
+  [
+   26.56,
+   "action",
+   "confetti"
+  ],
+  [
+   26.56,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   26.66,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   26.87,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   26.99,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   27.19,
+   "action",
+   "a firework"
+  ],
+  [
+   27.38,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   27.69,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   27.81,
+   "action",
+   "a firework"
+  ],
+  [
+   28.0,
+   "action",
+   "mango pops up"
+  ],
+  [
+   28.0,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   28.32,
+   "action",
+   "clover pops up"
+  ],
+  [
+   28.32,
+   "action",
+   "tula pops up"
+  ],
+  [
+   28.44,
+   "action",
+   "a firework"
+  ],
+  [
+   28.63,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   28.75,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   28.91,
+   "action",
+   "a firework"
+  ],
+  [
+   29.38,
+   "action",
+   "a firework"
+  ],
+  [
+   29.38,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   29.5,
+   "action",
+   "T word lights up"
+  ],
+  [
+   29.52,
+   "action",
+   "a firework"
+  ],
+  [
+   29.68,
+   "action",
+   "A word lights up"
+  ],
+  [
+   30.39,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   30.88,
+   "action",
+   "Milo flips"
+  ],
+  [
+   30.88,
+   "action",
+   "a firework"
+  ],
+  [
+   30.88,
+   "action",
+   "confetti"
+  ],
+  [
+   30.88,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   30.88,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   30.88,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   31.0,
+   "action",
+   "a firework"
+  ],
+  [
+   31.18,
+   "action",
+   "a firework"
+  ],
+  [
+   31.18,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   31.3,
+   "action",
+   "a firework"
+  ],
+  [
+   32.19,
+   "new place",
+   "the picture board (blue) three shells"
+  ],
+  [
+   32.45,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   33.92,
+   "action",
+   "two eyes peek out"
+  ],
+  [
+   35.69,
+   "action",
+   "the tentacles come up"
+  ],
+  [
+   36.88,
+   "word",
+   "GUESS!"
+  ],
+  [
+   37.81,
+   "new place",
+   "the sandy spot shell 1"
+  ],
+  [
+   40.67,
+   "word",
+   "ROUND!"
+  ],
+  [
+   41.4,
+   "word",
+   "BUMPY!"
+  ],
+  [
+   41.83,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   43.47,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   45.0,
+   "new shot",
+   "the sandy spot question 1a"
+  ],
+  [
+   45.4,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   45.55,
+   "sign",
+   "TORTOISE"
+  ],
+  [
+   45.9,
+   "sign",
+   "FISH"
+  ],
+  [
+   47.06,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   48.15,
+   "thinking dot",
+   "1"
+  ],
+  [
+   48.82,
+   "thinking dot",
+   "2"
+  ],
+  [
+   49.5,
+   "thinking dot",
+   "3"
+  ],
+  [
+   49.98,
+   "answer",
+   "TORTOISE"
+  ],
+  [
+   51.25,
+   "new shot",
+   "the sandy spot it is the tortoise"
+  ],
+  [
+   51.96,
+   "word",
+   "TORTOISE!"
+  ],
+  [
+   53.04,
+   "action",
+   "four legs come out, then the head"
+  ],
+  [
+   55.22,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   57.81,
+   "new shot",
+   "the sandy spot the shell is its body"
+  ],
+  [
+   60.69,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   61.81,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   61.81,
+   "word",
+   "ITS BODY!"
+  ],
+  [
+   62.81,
+   "new place",
+   "the picture board (pink) board: backbone and ribs"
+  ],
+  [
+   65.11,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   65.11,
+   "word",
+   "BACKBONE"
+  ],
+  [
+   66.69,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   66.69,
+   "word",
+   "RIBS"
+  ],
+  [
+   67.5,
+   "new place",
+   "the sandy spot question 1b"
+  ],
+  [
+   68.93,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   70.51,
+   "sign",
+   "YES"
+  ],
+  [
+   70.86,
+   "sign",
+   "NO"
+  ],
+  [
+   72.05,
+   "thinking dot",
+   "1"
+  ],
+  [
+   72.72,
+   "thinking dot",
+   "2"
+  ],
+  [
+   73.39,
+   "thinking dot",
+   "3"
+  ],
+  [
+   73.88,
+   "answer",
+   "NO"
+  ],
+  [
+   75.0,
+   "new shot",
+   "the sandy spot pull in: pop"
+  ],
+  [
+   75.3,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   75.3,
+   "word",
+   "NO!"
+  ],
+  [
+   80.03,
+   "action",
+   "head and legs pop into the shell"
+  ],
+  [
+   80.03,
+   "word",
+   "POP!"
+  ],
+  [
+   80.94,
+   "new place",
+   "the zoo gate pull your head in"
+  ],
+  [
+   81.05,
+   "action",
+   "Milo pulls his head in"
+  ],
+  [
+   83.5,
+   "action",
+   "Milo pops out"
+  ],
+  [
+   84.39,
+   "action",
+   "milo hops"
+  ],
+  [
+   84.39,
+   "word",
+   "PEEKABOO!"
+  ],
+  [
+   86.68,
+   "action",
+   "milo hops"
+  ],
+  [
+   88.44,
+   "new place",
+   "the sandy spot question 1c"
+  ],
+  [
+   89.79,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   90.55,
+   "sign",
+   "NAILS"
+  ],
+  [
+   90.9,
+   "sign",
+   "HAIR"
+  ],
+  [
+   93.02,
+   "thinking dot",
+   "1"
+  ],
+  [
+   93.69,
+   "thinking dot",
+   "2"
+  ],
+  [
+   94.37,
+   "thinking dot",
+   "3"
+  ],
+  [
+   94.85,
+   "answer",
+   "NAILS"
+  ],
+  [
+   95.94,
+   "new place",
+   "the picture board (blue) board: like fingernails"
+  ],
+  [
+   96.28,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   96.71,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   97.88,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   97.88,
+   "word",
+   "TAP, TAP!"
+  ],
+  [
+   99.69,
+   "new place",
+   "the picture board (pink) board: the shell grows"
+  ],
+  [
+   100.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   102.29,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   103.37,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   103.37,
+   "word",
+   "IT GROWS!"
+  ],
+  [
+   104.06,
+   "new place",
+   "the sandy spot count the flowers"
+  ],
+  [
+   108.61,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   108.61,
+   "word",
+   "1"
+  ],
+  [
+   108.93,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   108.93,
+   "word",
+   "2"
+  ],
+  [
+   109.2,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   109.2,
+   "word",
+   "3"
+  ],
+  [
+   109.83,
+   "action",
+   "a flower is eaten"
+  ],
+  [
+   109.83,
+   "action",
+   "the tortoise nibbles"
+  ],
+  [
+   110.62,
+   "new shot",
+   "the sandy spot say it: part of its body"
+  ],
+  [
+   110.95,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   114.05,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   115.0,
+   "new shot",
+   "the sandy spot question 1d"
+  ],
+  [
+   116.51,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   117.97,
+   "sign",
+   "YES"
+  ],
+  [
+   118.32,
+   "sign",
+   "NO"
+  ],
+  [
+   119.57,
+   "thinking dot",
+   "1"
+  ],
+  [
+   120.25,
+   "thinking dot",
+   "2"
+  ],
+  [
+   120.92,
+   "thinking dot",
+   "3"
+  ],
+  [
+   121.41,
+   "answer",
+   "NO"
+  ],
+  [
+   122.5,
+   "new shot",
+   "the sandy spot great job 1"
+  ],
+  [
+   122.85,
+   "action",
+   "the tortoise walks"
+  ],
+  [
+   125.01,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   125.01,
+   "word",
+   "GREAT!"
+  ],
+  [
+   126.88,
+   "new place",
+   "the shell bed shell 2"
+  ],
+  [
+   126.89,
+   "action",
+   "the eyes go in"
+  ],
+  [
+   129.14,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   129.14,
+   "word",
+   "SWIRLY!"
+  ],
+  [
+   131.01,
+   "action",
+   "two eyes peek out"
+  ],
+  [
+   132.15,
+   "word",
+   "EYES!"
+  ],
+  [
+   133.75,
+   "new shot",
+   "the shell bed question 2a"
+  ],
+  [
+   134.15,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   134.43,
+   "sign",
+   "CRAB"
+  ],
+  [
+   134.78,
+   "sign",
+   "OWL"
+  ],
+  [
+   135.78,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   136.73,
+   "thinking dot",
+   "1"
+  ],
+  [
+   137.4,
+   "thinking dot",
+   "2"
+  ],
+  [
+   138.07,
+   "thinking dot",
+   "3"
+  ],
+  [
+   138.56,
+   "answer",
+   "CRAB"
+  ],
+  [
+   139.69,
+   "new shot",
+   "the shell bed it is the crab"
+  ],
+  [
+   140.36,
+   "word",
+   "HERMIT CRAB!"
+  ],
+  [
+   141.4,
+   "action",
+   "the crab comes out"
+  ],
+  [
+   141.4,
+   "action",
+   "the eyes come out: it is a hermit crab"
+  ],
+  [
+   142.59,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   142.59,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   145.31,
+   "new shot",
+   "the shell bed lives in a snail shell"
+  ],
+  [
+   145.36,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   148.82,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   149.3,
+   "word",
+   "SNAIL SHELL!"
+  ],
+  [
+   150.62,
+   "new place",
+   "the picture board (blue) board: soft tummy"
+  ],
+  [
+   151.59,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   151.59,
+   "word",
+   "SOFT!"
+  ],
+  [
+   152.63,
+   "action",
+   "the hard shell slides over the soft tummy"
+  ],
+  [
+   153.76,
+   "action",
+   "cs looks happy"
+  ],
+  [
+   153.76,
+   "word",
+   "SAFE!"
+  ],
+  [
+   154.69,
+   "new place",
+   "the shell bed question 2b"
+  ],
+  [
+   156.4,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   158.03,
+   "sign",
+   "HIDE"
+  ],
+  [
+   158.38,
+   "sign",
+   "FLY"
+  ],
+  [
+   160.64,
+   "thinking dot",
+   "1"
+  ],
+  [
+   161.31,
+   "thinking dot",
+   "2"
+  ],
+  [
+   161.98,
+   "thinking dot",
+   "3"
+  ],
+  [
+   162.47,
+   "answer",
+   "HIDE"
+  ],
+  [
+   163.75,
+   "new shot",
+   "the shell bed hides inside"
+  ],
+  [
+   163.99,
+   "word",
+   "HIDE!"
+  ],
+  [
+   165.4,
+   "action",
+   "only the shell is left"
+  ],
+  [
+   165.4,
+   "action",
+   "the crab goes inside its shell"
+  ],
+  [
+   165.4,
+   "action",
+   "the eyes go in"
+  ],
+  [
+   167.42,
+   "action",
+   "two eyes peek out"
+  ],
+  [
+   167.42,
+   "word",
+   "PEEK!"
+  ],
+  [
+   168.73,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   169.69,
+   "new place",
+   "the zoo at sunset curl up small"
+  ],
+  [
+   169.85,
+   "action",
+   "Milo curls up small"
+  ],
+  [
+   173.56,
+   "action",
+   "Milo peeks out"
+  ],
+  [
+   173.56,
+   "word",
+   "PEEK!"
+  ],
+  [
+   175.85,
+   "action",
+   "milo hops"
+  ],
+  [
+   177.5,
+   "new place",
+   "the shell bed question 2c"
+  ],
+  [
+   178.78,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   181.98,
+   "sign",
+   "BIGGER"
+  ],
+  [
+   182.33,
+   "sign",
+   "SQUISHED"
+  ],
+  [
+   184.43,
+   "thinking dot",
+   "1"
+  ],
+  [
+   185.11,
+   "thinking dot",
+   "2"
+  ],
+  [
+   185.78,
+   "thinking dot",
+   "3"
+  ],
+  [
+   186.27,
+   "answer",
+   "BIGGER"
+  ],
+  [
+   187.5,
+   "new place",
+   "the picture board (pink) board: a bigger shell"
+  ],
+  [
+   189.38,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   189.38,
+   "word",
+   "TOO SMALL!"
+  ],
+  [
+   190.37,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   192.14,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   192.14,
+   "word",
+   "JUST RIGHT!"
+  ],
+  [
+   192.81,
+   "new place",
+   "the shell bed count the shells"
+  ],
+  [
+   194.81,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   194.81,
+   "word",
+   "1"
+  ],
+  [
+   195.09,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   195.09,
+   "word",
+   "2"
+  ],
+  [
+   195.33,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   195.33,
+   "word",
+   "3"
+  ],
+  [
+   196.0,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   196.0,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   196.88,
+   "new shot",
+   "the shell bed carries its shell"
+  ],
+  [
+   197.11,
+   "action",
+   "crab walks"
+  ],
+  [
+   199.55,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   199.55,
+   "word",
+   "TIP, TAP!"
+  ],
+  [
+   201.56,
+   "new shot",
+   "the shell bed say it: a bigger shell"
+  ],
+  [
+   201.61,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   201.69,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   204.67,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   205.94,
+   "new shot",
+   "the shell bed question 2d"
+  ],
+  [
+   208.35,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   209.69,
+   "sign",
+   "YES"
+  ],
+  [
+   210.04,
+   "sign",
+   "NO"
+  ],
+  [
+   211.4,
+   "thinking dot",
+   "1"
+  ],
+  [
+   212.07,
+   "thinking dot",
+   "2"
+  ],
+  [
+   212.74,
+   "thinking dot",
+   "3"
+  ],
+  [
+   213.23,
+   "answer",
+   "YES"
+  ],
+  [
+   214.38,
+   "new shot",
+   "the shell bed super 2"
+  ],
+  [
+   214.4,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   215.28,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   215.28,
+   "word",
+   "SUPER!"
+  ],
+  [
+   215.69,
+   "action",
+   "crab nods"
+  ],
+  [
+   216.56,
+   "new place",
+   "the mossy log by the stream shell 3"
+  ],
+  [
+   216.66,
+   "action",
+   "the raindrops fall"
+  ],
+  [
+   218.87,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   218.87,
+   "word",
+   "CURLY!"
+  ],
+  [
+   219.62,
+   "word",
+   "WET!"
+  ],
+  [
+   220.77,
+   "action",
+   "the snail's head and horns peek out"
+  ],
+  [
+   220.77,
+   "action",
+   "the tentacles come up"
+  ],
+  [
+   222.19,
+   "new shot",
+   "the mossy log by the stream question 3a"
+  ],
+  [
+   222.49,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   222.91,
+   "sign",
+   "SNAIL"
+  ],
+  [
+   223.26,
+   "sign",
+   "FROG"
+  ],
+  [
+   225.6,
+   "thinking dot",
+   "1"
+  ],
+  [
+   226.27,
+   "thinking dot",
+   "2"
+  ],
+  [
+   226.95,
+   "thinking dot",
+   "3"
+  ],
+  [
+   227.43,
+   "answer",
+   "SNAIL"
+  ],
+  [
+   228.75,
+   "new shot",
+   "the mossy log by the stream it is the snail"
+  ],
+  [
+   229.3,
+   "word",
+   "SNAIL!"
+  ],
+  [
+   230.23,
+   "action",
+   "the snail's soft body comes out"
+  ],
+  [
+   232.15,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   234.69,
+   "new shot",
+   "the mossy log by the stream born with its shell"
+  ],
+  [
+   237.66,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   237.66,
+   "word",
+   "BORN WITH IT!"
+  ],
+  [
+   239.12,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   240.31,
+   "new place",
+   "the picture board (blue) board: the spiral grows"
+  ],
+  [
+   240.72,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   242.56,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   244.51,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   245.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   245.85,
+   "action",
+   "a ring shows the baby shell in the middle"
+  ],
+  [
+   245.85,
+   "word",
+   "THE MIDDLE!"
+  ],
+  [
+   246.56,
+   "new place",
+   "the mossy log by the stream question 3b"
+  ],
+  [
+   248.24,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   249.48,
+   "sign",
+   "TENTACLES"
+  ],
+  [
+   249.83,
+   "sign",
+   "TUMMY"
+  ],
+  [
+   252.12,
+   "thinking dot",
+   "1"
+  ],
+  [
+   252.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   253.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   253.96,
+   "answer",
+   "TENTACLES"
+  ],
+  [
+   255.31,
+   "new shot",
+   "the mossy log by the stream eyes on tentacles"
+  ],
+  [
+   256.05,
+   "word",
+   "EYES!"
+  ],
+  [
+   256.9,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   257.53,
+   "action",
+   "the snail blinks"
+  ],
+  [
+   258.44,
+   "new place",
+   "the zoo gate snail eyes"
+  ],
+  [
+   258.73,
+   "action",
+   "milo hops"
+  ],
+  [
+   261.72,
+   "action",
+   "Milo wiggles"
+  ],
+  [
+   261.72,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   264.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   265.94,
+   "new place",
+   "the mossy log by the stream question 3c"
+  ],
+  [
+   267.75,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   269.47,
+   "sign",
+   "PULL IN"
+  ],
+  [
+   269.82,
+   "sign",
+   "JUMP"
+  ],
+  [
+   272.15,
+   "thinking dot",
+   "1"
+  ],
+  [
+   272.82,
+   "thinking dot",
+   "2"
+  ],
+  [
+   273.5,
+   "thinking dot",
+   "3"
+  ],
+  [
+   273.98,
+   "answer",
+   "PULL IN"
+  ],
+  [
+   275.31,
+   "new shot",
+   "the mossy log by the stream pulls in"
+  ],
+  [
+   275.53,
+   "action",
+   "the snail pulls itself into its shell"
+  ],
+  [
+   275.53,
+   "word",
+   "IN!"
+  ],
+  [
+   277.54,
+   "action",
+   "the snail's soft body comes out"
+  ],
+  [
+   279.38,
+   "new shot",
+   "the mossy log by the stream glides slowly"
+  ],
+  [
+   280.06,
+   "action",
+   "the snail glides, slowly"
+  ],
+  [
+   282.42,
+   "word",
+   "SLOWLY!"
+  ],
+  [
+   284.06,
+   "new shot",
+   "the mossy log by the stream count the raindrops"
+  ],
+  [
+   285.75,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   288.26,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   288.26,
+   "word",
+   "1"
+  ],
+  [
+   288.61,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   288.61,
+   "word",
+   "2"
+  ],
+  [
+   288.88,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   288.88,
+   "word",
+   "3"
+  ],
+  [
+   289.69,
+   "new shot",
+   "the mossy log by the stream say it: it grows with it"
+  ],
+  [
+   289.97,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   292.14,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   293.44,
+   "new shot",
+   "the mossy log by the stream question 3d"
+  ],
+  [
+   295.16,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   296.33,
+   "sign",
+   "TENTACLES"
+  ],
+  [
+   296.68,
+   "sign",
+   "SHELL"
+  ],
+  [
+   298.51,
+   "thinking dot",
+   "1"
+  ],
+  [
+   299.19,
+   "thinking dot",
+   "2"
+  ],
+  [
+   299.86,
+   "thinking dot",
+   "3"
+  ],
+  [
+   300.35,
+   "answer",
+   "TENTACLES"
+  ],
+  [
+   301.56,
+   "new shot",
+   "the mossy log by the stream you remembered"
+  ],
+  [
+   303.08,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   303.08,
+   "word",
+   "YES!"
+  ],
+  [
+   305.0,
+   "new place",
+   "the zoo at sunset quiz time"
+  ],
+  [
+   305.08,
+   "action",
+   "milo hops"
+  ],
+  [
+   307.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   307.69,
+   "word",
+   "QUIZ TIME!"
+  ],
+  [
+   309.06,
+   "new place",
+   "the picture board quiz 1"
+  ],
+  [
+   309.36,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   311.41,
+   "sign",
+   "TORTOISE"
+  ],
+  [
+   311.76,
+   "sign",
+   "CRAB"
+  ],
+  [
+   312.42,
+   "action",
+   "the shell wiggles"
+  ],
+  [
+   313.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   314.19,
+   "thinking dot",
+   "2"
+  ],
+  [
+   314.87,
+   "thinking dot",
+   "3"
+  ],
+  [
+   315.35,
+   "answer",
+   "TORTOISE"
+  ],
+  [
+   316.56,
+   "new place",
+   "the sandy spot quiz 1: the tortoise"
+  ],
+  [
+   316.89,
+   "word",
+   "TORTOISE!"
+  ],
+  [
+   317.62,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   318.75,
+   "new place",
+   "the picture board quiz 2"
+  ],
+  [
+   318.77,
+   "action",
+   "the eyes go in"
+  ],
+  [
+   319.35,
+   "action",
+   "two eyes peek out"
+  ],
+  [
+   321.3,
+   "sign",
+   "CRAB"
+  ],
+  [
+   321.65,
+   "sign",
+   "SNAIL"
+  ],
+  [
+   322.53,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   323.68,
+   "thinking dot",
+   "1"
+  ],
+  [
+   324.35,
+   "thinking dot",
+   "2"
+  ],
+  [
+   325.03,
+   "thinking dot",
+   "3"
+  ],
+  [
+   325.51,
+   "answer",
+   "CRAB"
+  ],
+  [
+   326.88,
+   "new place",
+   "the shell bed quiz 2: the hermit crab"
+  ],
+  [
+   326.93,
+   "action",
+   "crab looks happy"
+  ],
+  [
+   327.09,
+   "word",
+   "HERMIT CRAB!"
+  ],
+  [
+   328.21,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   329.38,
+   "new place",
+   "the picture board quiz 3"
+  ],
+  [
+   329.77,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   330.91,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   332.2,
+   "sign",
+   "SNAIL"
+  ],
+  [
+   332.55,
+   "sign",
+   "TORTOISE"
+  ],
+  [
+   334.48,
+   "thinking dot",
+   "1"
+  ],
+  [
+   335.15,
+   "thinking dot",
+   "2"
+  ],
+  [
+   335.83,
+   "thinking dot",
+   "3"
+  ],
+  [
+   336.31,
+   "answer",
+   "SNAIL"
+  ],
+  [
+   337.5,
+   "new place",
+   "the mossy log by the stream quiz 3: the snail"
+  ],
+  [
+   337.86,
+   "word",
+   "SNAIL!"
+  ],
+  [
+   338.72,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   340.0,
+   "new place",
+   "the picture board recap"
+  ],
+  [
+   341.49,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   341.49,
+   "word",
+   "1"
+  ],
+  [
+   342.9,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   342.9,
+   "word",
+   "2"
+  ],
+  [
+   344.75,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   344.75,
+   "word",
+   "3"
+  ],
+  [
+   346.39,
+   "action",
+   "rc looks happy"
+  ],
+  [
+   346.39,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   348.44,
+   "new place",
+   "the zoo gate goodbye friends"
+  ],
+  [
+   348.46,
+   "action",
+   "gc looks happy"
+  ],
+  [
+   349.34,
+   "action",
+   "the tortoise nods"
+  ],
+  [
+   350.51,
+   "action",
+   "the crab waves its big claw"
+  ],
+  [
+   350.98,
+   "action",
+   "the tentacles wiggle"
+  ],
+  [
+   352.13,
+   "word",
+   "SEE YOU!"
+  ],
+  [
+   354.38,
+   "new place",
+   "the zoo at sunset goodbye: like and subscribe"
+  ],
+  [
+   354.49,
+   "action",
+   "milo hops"
+  ],
+  [
+   354.49,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   359.65,
+   "action",
+   "milo hops"
+  ],
+  [
+   364.69,
+   "action",
+   "a hot-air balloon rises far away"
+  ],
+  [
+   364.69,
+   "action",
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   364.69,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   364.69,
+   "new place",
+   "the zoo gate (main intro) INTRO 1: the sky"
+  ],
+  [
+   364.74,
+   "action",
+   "Milo flies across the sky, under the sun"
+  ],
+  [
+   365.49,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   367.81,
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
+  ],
+  [
+   368.0,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   368.28,
+   "action",
+   "a flower pops up"
+  ],
+  [
+   368.32,
+   "action",
+   "mango pops up"
+  ],
+  [
+   368.63,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   368.75,
+   "action",
+   "Milo swoops in and lands on the arch"
+  ],
+  [
+   368.94,
+   "action",
+   "tula pops up"
+  ],
+  [
+   369.25,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   369.37,
+   "action",
+   "sandy nods"
+  ],
+  [
+   369.37,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   369.57,
+   "action",
+   "clover pops up"
+  ],
+  [
+   369.69,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   369.69,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   369.88,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   370.16,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   370.62,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   370.94,
+   "action",
+   "out of the flash"
+  ],
+  [
+   370.94,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   370.94,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   371.13,
+   "action",
+   "the badge pops"
+  ],
+  [
+   371.7,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   371.85,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   372.01,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   372.16,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   372.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   372.48,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   372.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   372.79,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   372.83,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   372.83,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   372.83,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   373.13,
+   "action",
+   "a firework"
+  ],
+  [
+   373.13,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   373.29,
+   "action",
+   "a firework"
+  ],
+  [
+   373.44,
+   "action",
+   "confetti"
+  ],
+  [
+   373.44,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   373.54,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   373.75,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   373.87,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   374.06,
+   "action",
+   "a firework"
+  ],
+  [
+   374.26,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   374.57,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   374.69,
+   "action",
+   "a firework"
+  ],
+  [
+   374.88,
+   "action",
+   "mango pops up"
+  ],
+  [
+   374.88,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   375.19,
+   "action",
+   "clover pops up"
+  ],
+  [
+   375.19,
+   "action",
+   "tula pops up"
+  ],
+  [
+   375.31,
+   "action",
+   "a firework"
+  ],
+  [
+   375.51,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   375.63,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   375.78,
+   "action",
+   "a firework"
+  ],
+  [
+   376.25,
+   "action",
+   "a firework"
+  ],
+  [
+   376.25,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   376.37,
+   "action",
+   "T word lights up"
+  ],
+  [
+   376.39,
+   "action",
+   "a firework"
+  ],
+  [
+   376.55,
+   "action",
+   "A word lights up"
+  ],
+  [
+   377.27,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   377.76,
+   "action",
+   "Milo flips"
+  ],
+  [
+   377.76,
+   "action",
+   "a firework"
+  ],
+  [
+   377.76,
+   "action",
+   "confetti"
+  ],
+  [
+   377.76,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   377.76,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   377.76,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   377.88,
+   "action",
+   "a firework"
+  ],
+  [
+   378.06,
+   "action",
+   "a firework"
+  ],
+  [
+   378.06,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   378.18,
+   "action",
+   "a firework"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "sandflat",
+   "say": "Whose shell is this? Look! A round, bumpy shell is wiggling on the sand!",
+   "t0": 0.0,
+   "t1": 5.9375,
+   "v0": 0.42,
+   "dur": 5.216916666666667,
+   "words": [
+    [
+     "Whose",
+     0.01,
+     0.18
+    ],
+    [
+     "shell",
+     0.18,
+     0.53
+    ],
+    [
+     "is",
+     0.53,
+     0.73
+    ],
+    [
+     "this?",
+     0.73,
+     1.13
+    ],
+    [
+     "Look!",
+     1.42,
+     1.83
+    ],
+    [
+     "A",
+     2.23,
+     2.3
+    ],
+    [
+     "round,",
+     2.3,
+     2.91
+    ],
+    [
+     "bumpy",
+     2.91,
+     3.36
+    ],
+    [
+     "shell",
+     3.36,
+     3.73
+    ],
+    [
+     "is",
+     3.73,
+     3.91
+    ],
+    [
+     "wiggling",
+     3.91,
+     4.46
+    ],
+    [
+     "on",
+     4.46,
+     4.57
+    ],
+    [
+     "the",
+     4.57,
+     4.64
+    ],
+    [
+     "sand!",
+     4.64,
+     5.217
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: the shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Is somebody inside? Yes, or no? What do you think?",
+   "t0": 5.9375,
+   "t1": 13.4375,
+   "v0": 6.176916666666667,
+   "dur": 3.639125,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.16
+    ],
+    [
+     "somebody",
+     0.16,
+     0.73
+    ],
+    [
+     "inside?",
+     0.73,
+     1.42
+    ],
+    [
+     "Yes,",
+     1.73,
+     2.16
+    ],
+    [
+     "or",
+     2.16,
+     2.28
+    ],
+    [
+     "no?",
+     2.28,
+     2.68
+    ],
+    [
+     "What",
+     2.85,
+     2.97
+    ],
+    [
+     "do",
+     2.97,
+     3.07
+    ],
+    [
+     "you",
+     3.07,
+     3.18
+    ],
+    [
+     "think?",
+     3.18,
+     3.639
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: somebody inside?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Yes! I'm Milo the bluebird. Let's play Guess With Milo!",
+   "t0": 13.4375,
+   "t1": 17.8125,
+   "v0": 13.556041666666667,
+   "dur": 3.975,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.59
+    ],
+    [
+     "I'm",
+     0.59,
+     0.77
+    ],
+    [
+     "Milo",
+     0.77,
+     1.19
+    ],
+    [
+     "the",
+     1.19,
+     1.29
+    ],
+    [
+     "bluebird.",
+     1.29,
+     1.97
+    ],
+    [
+     "Let's",
+     2.32,
+     2.59
+    ],
+    [
+     "play",
+     2.59,
+     2.83
+    ],
+    [
+     "Guess",
+     2.83,
+     3.18
+    ],
+    [
+     "With",
+     3.18,
+     3.33
+    ],
+    [
+     "Milo!",
+     3.33,
+     3.97
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: Milo",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 17.8125,
+   "t1": 20.9375,
+   "v0": 18.125,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 20.9375,
+   "t1": 24.0625,
+   "v0": 21.25,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the gate",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "",
+   "t0": 24.0625,
+   "t1": 29.375,
+   "v0": 24.375,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "The Animated Zoo!",
+   "t0": 29.375,
+   "t1": 32.1875,
+   "v0": 29.495,
+   "dur": 1.3871666666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.18
+    ],
+    [
+     "Animated",
+     0.18,
+     0.9
+    ],
+    [
+     "Zoo!",
+     0.9,
+     1.387
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Milo says the name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Three shells, and three mystery animals! Look closely, and say your guess.",
+   "t0": 32.1875,
+   "t1": 37.8125,
+   "v0": 32.42216666666666,
+   "dur": 5.0235,
+   "words": [
+    [
+     "Three",
+     0.03,
+     0.37
+    ],
+    [
+     "shells,",
+     0.37,
+     0.97
+    ],
+    [
+     "and",
+     0.97,
+     1.16
+    ],
+    [
+     "three",
+     1.16,
+     1.5
+    ],
+    [
+     "mystery",
+     1.5,
+     1.93
+    ],
+    [
+     "animals!",
+     1.93,
+     2.61
+    ],
+    [
+     "Look",
+     3.07,
+     3.27
+    ],
+    [
+     "closely,",
+     3.27,
+     3.96
+    ],
+    [
+     "and",
+     3.96,
+     4.13
+    ],
+    [
+     "say",
+     4.13,
+     4.33
+    ],
+    [
+     "your",
+     4.33,
+     4.46
+    ],
+    [
+     "guess.",
+     4.46,
+     5.02
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "three shells",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Here is the first shell. It is big and round, with bumpy squares on top. Wiggle, wiggle!",
+   "t0": 37.8125,
+   "t1": 45.0,
+   "v0": 37.98566666666666,
+   "dur": 6.590916666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.53
+    ],
+    [
+     "the",
+     0.53,
+     0.61
+    ],
+    [
+     "first",
+     0.61,
+     1.05
+    ],
+    [
+     "shell.",
+     1.05,
+     1.47
+    ],
+    [
+     "It",
+     1.9,
+     2.0
+    ],
+    [
+     "is",
+     2.0,
+     2.18
+    ],
+    [
+     "big",
+     2.18,
+     2.54
+    ],
+    [
+     "and",
+     2.54,
+     2.68
+    ],
+    [
+     "round,",
+     2.68,
+     3.21
+    ],
+    [
+     "with",
+     3.21,
+     3.41
+    ],
+    [
+     "bumpy",
+     3.41,
+     3.84
+    ],
+    [
+     "squares",
+     3.84,
+     4.35
+    ],
+    [
+     "on",
+     4.35,
+     4.52
+    ],
+    [
+     "top.",
+     4.52,
+     5.05
+    ],
+    [
+     "Wiggle,",
+     5.48,
+     6.07
+    ],
+    [
+     "wiggle!",
+     6.07,
+     6.59
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "shell 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Is it the tortoise? Or is it the fish?",
+   "t0": 45.0,
+   "t1": 51.25,
+   "v0": 45.116583333333324,
+   "dur": 2.54725,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.22
+    ],
+    [
+     "it",
+     0.22,
+     0.33
+    ],
+    [
+     "the",
+     0.33,
+     0.43
+    ],
+    [
+     "tortoise?",
+     0.43,
+     1.17
+    ],
+    [
+     "Or",
+     1.37,
+     1.59
+    ],
+    [
+     "is",
+     1.59,
+     1.75
+    ],
+    [
+     "it",
+     1.75,
+     1.86
+    ],
+    [
+     "the",
+     1.86,
+     1.94
+    ],
+    [
+     "fish?",
+     1.94,
+     2.547
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "It is the tortoise! Out come four legs, and a head. Hello, tortoise!",
+   "t0": 51.25,
+   "t1": 57.8125,
+   "v0": 51.403833333333324,
+   "dur": 5.088791666666666,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.24
+    ],
+    [
+     "is",
+     0.24,
+     0.47
+    ],
+    [
+     "the",
+     0.47,
+     0.56
+    ],
+    [
+     "tortoise!",
+     0.56,
+     1.31
+    ],
+    [
+     "Out",
+     1.64,
+     1.86
+    ],
+    [
+     "come",
+     1.86,
+     2.06
+    ],
+    [
+     "four",
+     2.06,
+     2.41
+    ],
+    [
+     "legs,",
+     2.41,
+     2.87
+    ],
+    [
+     "and",
+     2.87,
+     2.99
+    ],
+    [
+     "a",
+     2.99,
+     3.02
+    ],
+    [
+     "head.",
+     3.02,
+     3.43
+    ],
+    [
+     "Hello,",
+     3.82,
+     4.3
+    ],
+    [
+     "tortoise!",
+     4.3,
+     5.089
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "it is the tortoise",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Here is the fun fact. A tortoise's shell is part of its body!",
+   "t0": 57.8125,
+   "t1": 62.8125,
+   "v0": 58.03262499999999,
+   "dur": 4.334583333333334,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.98
+    ],
+    [
+     "fact.",
+     0.98,
+     1.57
+    ],
+    [
+     "A",
+     1.95,
+     2.03
+    ],
+    [
+     "tortoise's",
+     2.03,
+     2.66
+    ],
+    [
+     "shell",
+     2.66,
+     3.09
+    ],
+    [
+     "is",
+     3.09,
+     3.27
+    ],
+    [
+     "part",
+     3.27,
+     3.54
+    ],
+    [
+     "of",
+     3.54,
+     3.62
+    ],
+    [
+     "its",
+     3.62,
+     3.78
+    ],
+    [
+     "body!",
+     3.78,
+     4.33
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the shell is its body",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Inside, the shell is joined to its backbone, and to its ribs!",
+   "t0": 62.8125,
+   "t1": 67.5,
+   "v0": 62.90720833333332,
+   "dur": 4.340916666666667,
+   "words": [
+    [
+     "Inside,",
+     0.0,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.89
+    ],
+    [
+     "shell",
+     0.89,
+     1.27
+    ],
+    [
+     "is",
+     1.27,
+     1.46
+    ],
+    [
+     "joined",
+     1.46,
+     1.9
+    ],
+    [
+     "to",
+     1.9,
+     2.03
+    ],
+    [
+     "its",
+     2.03,
+     2.2
+    ],
+    [
+     "backbone,",
+     2.2,
+     2.97
+    ],
+    [
+     "and",
+     3.27,
+     3.43
+    ],
+    [
+     "to",
+     3.43,
+     3.59
+    ],
+    [
+     "its",
+     3.59,
+     3.78
+    ],
+    [
+     "ribs!",
+     3.78,
+     4.34
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: backbone and ribs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Hmm. Can a tortoise climb out of its shell? Yes, or no?",
+   "t0": 67.5,
+   "t1": 75.0,
+   "v0": 67.788125,
+   "dur": 3.773458333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "Can",
+     0.37,
+     0.56
+    ],
+    [
+     "a",
+     0.56,
+     0.62
+    ],
+    [
+     "tortoise",
+     0.62,
+     1.14
+    ],
+    [
+     "climb",
+     1.14,
+     1.52
+    ],
+    [
+     "out",
+     1.52,
+     1.61
+    ],
+    [
+     "of",
+     1.61,
+     1.69
+    ],
+    [
+     "its",
+     1.69,
+     1.86
+    ],
+    [
+     "shell?",
+     1.86,
+     2.28
+    ],
+    [
+     "Yes,",
+     2.72,
+     3.19
+    ],
+    [
+     "or",
+     3.19,
+     3.35
+    ],
+    [
+     "no?",
+     3.35,
+     3.77
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "No! It can never climb out. But it can pull its head and legs inside. Pop!",
+   "t0": 75.0,
+   "t1": 80.9375,
+   "v0": 75.30158333333334,
+   "dur": 5.210458333333333,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.48
+    ],
+    [
+     "It",
+     0.48,
+     0.59
+    ],
+    [
+     "can",
+     0.59,
+     0.79
+    ],
+    [
+     "never",
+     0.79,
+     1.06
+    ],
+    [
+     "climb",
+     1.06,
+     1.46
+    ],
+    [
+     "out.",
+     1.46,
+     1.79
+    ],
+    [
+     "But",
+     1.98,
+     2.1
+    ],
+    [
+     "it",
+     2.1,
+     2.17
+    ],
+    [
+     "can",
+     2.17,
+     2.31
+    ],
+    [
+     "pull",
+     2.31,
+     2.54
+    ],
+    [
+     "its",
+     2.54,
+     2.7
+    ],
+    [
+     "head",
+     2.7,
+     2.99
+    ],
+    [
+     "and",
+     2.99,
+     3.09
+    ],
+    [
+     "legs",
+     3.09,
+     3.54
+    ],
+    [
+     "inside.",
+     3.54,
+     4.26
+    ],
+    [
+     "Pop!",
+     4.73,
+     5.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "pull in: pop",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Pull your head in, like a tortoise. Then pop out! Peekaboo!",
+   "t0": 80.9375,
+   "t1": 88.4375,
+   "v0": 81.05204166666668,
+   "dur": 4.108125,
+   "words": [
+    [
+     "Pull",
+     0.0,
+     0.19
+    ],
+    [
+     "your",
+     0.19,
+     0.33
+    ],
+    [
+     "head",
+     0.33,
+     0.55
+    ],
+    [
+     "in,",
+     0.55,
+     0.83
+    ],
+    [
+     "like",
+     0.83,
+     1.01
+    ],
+    [
+     "a",
+     1.01,
+     1.05
+    ],
+    [
+     "tortoise.",
+     1.05,
+     1.83
+    ],
+    [
+     "Then",
+     2.23,
+     2.45
+    ],
+    [
+     "pop",
+     2.45,
+     2.79
+    ],
+    [
+     "out!",
+     2.79,
+     3.34
+    ],
+    [
+     "Peekaboo!",
+     3.34,
+     4.108
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "pull your head in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Hmm. Are the bumpy squares like your fingernails, or your hair?",
+   "t0": 88.4375,
+   "t1": 95.9375,
+   "v0": 88.50016666666669,
+   "dur": 4.032375,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Are",
+     0.71,
+     0.75
+    ],
+    [
+     "the",
+     0.75,
+     0.86
+    ],
+    [
+     "bumpy",
+     0.86,
+     1.29
+    ],
+    [
+     "squares",
+     1.29,
+     1.8
+    ],
+    [
+     "like",
+     1.8,
+     1.96
+    ],
+    [
+     "your",
+     1.96,
+     2.05
+    ],
+    [
+     "fingernails,",
+     2.05,
+     2.96
+    ],
+    [
+     "or",
+     3.18,
+     3.35
+    ],
+    [
+     "your",
+     3.35,
+     3.54
+    ],
+    [
+     "hair?",
+     3.54,
+     4.03
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Like your fingernails! Tap, tap your nails!",
+   "t0": 95.9375,
+   "t1": 99.6875,
+   "v0": 96.2725416666667,
+   "dur": 3.0861666666666667,
+   "words": [
+    [
+     "Like",
+     0.01,
+     0.33
+    ],
+    [
+     "your",
+     0.33,
+     0.44
+    ],
+    [
+     "fingernails!",
+     0.44,
+     1.34
+    ],
+    [
+     "Tap,",
+     1.61,
+     1.93
+    ],
+    [
+     "tap",
+     1.93,
+     2.33
+    ],
+    [
+     "your",
+     2.33,
+     2.44
+    ],
+    [
+     "nails!",
+     2.44,
+     3.086
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: like fingernails",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And when a tortoise grows bigger, its shell grows bigger too!",
+   "t0": 99.6875,
+   "t1": 104.0625,
+   "v0": 99.89870833333337,
+   "dur": 3.972583333333333,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.18
+    ],
+    [
+     "when",
+     0.18,
+     0.29
+    ],
+    [
+     "a",
+     0.29,
+     0.35
+    ],
+    [
+     "tortoise",
+     0.35,
+     0.95
+    ],
+    [
+     "grows",
+     0.95,
+     1.37
+    ],
+    [
+     "bigger,",
+     1.37,
+     1.87
+    ],
+    [
+     "its",
+     2.22,
+     2.39
+    ],
+    [
+     "shell",
+     2.39,
+     2.73
+    ],
+    [
+     "grows",
+     2.73,
+     3.15
+    ],
+    [
+     "bigger",
+     3.15,
+     3.47
+    ],
+    [
+     "too!",
+     3.47,
+     3.97
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the shell grows",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "A tortoise eats flowers and grass. Count the flowers. One, two, three! Munch!",
+   "t0": 104.0625,
+   "t1": 110.625,
+   "v0": 104.41129166666671,
+   "dur": 5.983958333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "tortoise",
+     0.09,
+     0.72
+    ],
+    [
+     "eats",
+     0.72,
+     1.05
+    ],
+    [
+     "flowers",
+     1.05,
+     1.68
+    ],
+    [
+     "and",
+     1.68,
+     1.8
+    ],
+    [
+     "grass.",
+     1.8,
+     2.41
+    ],
+    [
+     "Count",
+     2.75,
+     3.02
+    ],
+    [
+     "the",
+     3.02,
+     3.09
+    ],
+    [
+     "flowers.",
+     3.09,
+     3.85
+    ],
+    [
+     "One,",
+     4.2,
+     4.52
+    ],
+    [
+     "two,",
+     4.52,
+     4.79
+    ],
+    [
+     "three!",
+     4.79,
+     5.42
+    ],
+    [
+     "Munch!",
+     5.42,
+     5.98
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "count the flowers",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Say it with me. A tortoise's shell is part of its body!",
+   "t0": 110.625,
+   "t1": 115.0,
+   "v0": 110.93525000000005,
+   "dur": 3.6889166666666666,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "A",
+     1.31,
+     1.38
+    ],
+    [
+     "tortoise's",
+     1.38,
+     1.98
+    ],
+    [
+     "shell",
+     1.98,
+     2.42
+    ],
+    [
+     "is",
+     2.42,
+     2.6
+    ],
+    [
+     "part",
+     2.6,
+     2.87
+    ],
+    [
+     "of",
+     2.87,
+     2.95
+    ],
+    [
+     "its",
+     2.95,
+     3.11
+    ],
+    [
+     "body!",
+     3.11,
+     3.689
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: part of its body",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "Quick check! Can a tortoise take off its shell? Yes, or no?",
+   "t0": 115.0,
+   "t1": 122.5,
+   "v0": 115.16416666666673,
+   "dur": 3.9217916666666666,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.62
+    ],
+    [
+     "Can",
+     0.62,
+     0.78
+    ],
+    [
+     "a",
+     0.78,
+     0.83
+    ],
+    [
+     "tortoise",
+     0.83,
+     1.35
+    ],
+    [
+     "take",
+     1.35,
+     1.56
+    ],
+    [
+     "off",
+     1.56,
+     1.79
+    ],
+    [
+     "its",
+     1.79,
+     1.98
+    ],
+    [
+     "shell?",
+     1.98,
+     2.38
+    ],
+    [
+     "Yes,",
+     2.81,
+     3.3
+    ],
+    [
+     "or",
+     3.3,
+     3.48
+    ],
+    [
+     "no?",
+     3.48,
+     3.92
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "No! It is part of its body. Great job, friends!",
+   "t0": 122.5,
+   "t1": 126.875,
+   "v0": 122.8259583333334,
+   "dur": 3.6611666666666665,
+   "words": [
+    [
+     "No!",
+     0.02,
+     0.48
+    ],
+    [
+     "It",
+     0.48,
+     0.63
+    ],
+    [
+     "is",
+     0.63,
+     0.77
+    ],
+    [
+     "part",
+     0.77,
+     1.03
+    ],
+    [
+     "of",
+     1.03,
+     1.11
+    ],
+    [
+     "its",
+     1.11,
+     1.26
+    ],
+    [
+     "body.",
+     1.26,
+     1.8
+    ],
+    [
+     "Great",
+     2.18,
+     2.53
+    ],
+    [
+     "job,",
+     2.53,
+     3.0
+    ],
+    [
+     "friends!",
+     3.0,
+     3.66
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Here is the second shell. It is swirly and gold. And look! Two little eyes are peeking out!",
+   "t0": 126.875,
+   "t1": 133.75,
+   "v0": 127.02712500000008,
+   "dur": 6.435958333333334,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.59
+    ],
+    [
+     "second",
+     0.59,
+     1.06
+    ],
+    [
+     "shell.",
+     1.06,
+     1.51
+    ],
+    [
+     "It",
+     1.89,
+     1.99
+    ],
+    [
+     "is",
+     1.99,
+     2.11
+    ],
+    [
+     "swirly",
+     2.11,
+     2.84
+    ],
+    [
+     "and",
+     2.84,
+     3.02
+    ],
+    [
+     "gold.",
+     3.02,
+     3.55
+    ],
+    [
+     "And",
+     3.83,
+     3.98
+    ],
+    [
+     "look!",
+     3.98,
+     4.38
+    ],
+    [
+     "Two",
+     4.69,
+     4.89
+    ],
+    [
+     "little",
+     4.89,
+     5.12
+    ],
+    [
+     "eyes",
+     5.12,
+     5.5
+    ],
+    [
+     "are",
+     5.5,
+     5.57
+    ],
+    [
+     "peeking",
+     5.57,
+     6.05
+    ],
+    [
+     "out!",
+     6.05,
+     6.436
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "shell 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Is it the crab? Or is it the owl?",
+   "t0": 133.75,
+   "t1": 139.6875,
+   "v0": 134.00308333333342,
+   "dur": 2.2385,
+   "words": [
+    [
+     "Is",
+     0.06,
+     0.25
+    ],
+    [
+     "it",
+     0.25,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.43
+    ],
+    [
+     "crab?",
+     0.43,
+     1.03
+    ],
+    [
+     "Or",
+     1.25,
+     1.44
+    ],
+    [
+     "is",
+     1.44,
+     1.58
+    ],
+    [
+     "it",
+     1.58,
+     1.65
+    ],
+    [
+     "the",
+     1.65,
+     1.78
+    ],
+    [
+     "owl?",
+     1.78,
+     2.239
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "It is a hermit crab! Out it comes. Hello, little crab!",
+   "t0": 139.6875,
+   "t1": 145.3125,
+   "v0": 139.9815833333334,
+   "dur": 3.86875,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.2
+    ],
+    [
+     "is",
+     0.2,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.38
+    ],
+    [
+     "hermit",
+     0.38,
+     0.81
+    ],
+    [
+     "crab!",
+     0.81,
+     1.42
+    ],
+    [
+     "Out",
+     1.42,
+     1.57
+    ],
+    [
+     "it",
+     1.57,
+     1.67
+    ],
+    [
+     "comes.",
+     1.67,
+     2.24
+    ],
+    [
+     "Hello,",
+     2.61,
+     3.01
+    ],
+    [
+     "little",
+     3.01,
+     3.28
+    ],
+    [
+     "crab!",
+     3.28,
+     3.869
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it is the crab",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Here is the fun fact. A hermit crab lives in an empty snail shell!",
+   "t0": 145.3125,
+   "t1": 150.625,
+   "v0": 145.3903333333334,
+   "dur": 4.8780833333333335,
+   "words": [
+    [
+     "Here",
+     0.02,
+     0.3
+    ],
+    [
+     "is",
+     0.3,
+     0.45
+    ],
+    [
+     "the",
+     0.45,
+     0.53
+    ],
+    [
+     "fun",
+     0.53,
+     0.93
+    ],
+    [
+     "fact.",
+     0.93,
+     1.53
+    ],
+    [
+     "A",
+     1.96,
+     2.01
+    ],
+    [
+     "hermit",
+     2.01,
+     2.42
+    ],
+    [
+     "crab",
+     2.42,
+     2.85
+    ],
+    [
+     "lives",
+     2.85,
+     3.24
+    ],
+    [
+     "in",
+     3.24,
+     3.34
+    ],
+    [
+     "an",
+     3.34,
+     3.43
+    ],
+    [
+     "empty",
+     3.43,
+     3.91
+    ],
+    [
+     "snail",
+     3.91,
+     4.37
+    ],
+    [
+     "shell!",
+     4.37,
+     4.878
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "lives in a snail shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Its tummy is soft. The hard shell keeps it safe!",
+   "t0": 150.625,
+   "t1": 154.6875,
+   "v0": 150.80841666666672,
+   "dur": 3.535875,
+   "words": [
+    [
+     "Its",
+     0.0,
+     0.25
+    ],
+    [
+     "tummy",
+     0.25,
+     0.67
+    ],
+    [
+     "is",
+     0.67,
+     0.78
+    ],
+    [
+     "soft.",
+     0.78,
+     1.44
+    ],
+    [
+     "The",
+     1.73,
+     1.82
+    ],
+    [
+     "hard",
+     1.82,
+     2.15
+    ],
+    [
+     "shell",
+     2.15,
+     2.45
+    ],
+    [
+     "keeps",
+     2.45,
+     2.81
+    ],
+    [
+     "it",
+     2.81,
+     2.95
+    ],
+    [
+     "safe!",
+     2.95,
+     3.536
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: soft tummy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Hmm. When the crab feels shy, what does it do? Hide inside, or fly away?",
+   "t0": 154.6875,
+   "t1": 163.75,
+   "v0": 154.8842916666667,
+   "dur": 5.266666666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "When",
+     0.61,
+     0.72
+    ],
+    [
+     "the",
+     0.72,
+     0.79
+    ],
+    [
+     "crab",
+     0.79,
+     1.15
+    ],
+    [
+     "feels",
+     1.15,
+     1.52
+    ],
+    [
+     "shy,",
+     1.52,
+     1.92
+    ],
+    [
+     "what",
+     1.92,
+     2.11
+    ],
+    [
+     "does",
+     2.11,
+     2.26
+    ],
+    [
+     "it",
+     2.26,
+     2.35
+    ],
+    [
+     "do?",
+     2.35,
+     2.66
+    ],
+    [
+     "Hide",
+     3.15,
+     3.47
+    ],
+    [
+     "inside,",
+     3.47,
+     4.21
+    ],
+    [
+     "or",
+     4.21,
+     4.34
+    ],
+    [
+     "fly",
+     4.34,
+     4.77
+    ],
+    [
+     "away?",
+     4.77,
+     5.267
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "It hides inside! Whoosh, all the way in. Then, peek! Out come the eyes.",
+   "t0": 163.75,
+   "t1": 169.6875,
+   "v0": 163.89095833333337,
+   "dur": 5.415875,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.1
+    ],
+    [
+     "hides",
+     0.1,
+     0.58
+    ],
+    [
+     "inside!",
+     0.58,
+     1.31
+    ],
+    [
+     "Whoosh,",
+     1.51,
+     1.93
+    ],
+    [
+     "all",
+     1.93,
+     2.16
+    ],
+    [
+     "the",
+     2.16,
+     2.24
+    ],
+    [
+     "way",
+     2.24,
+     2.49
+    ],
+    [
+     "in.",
+     2.49,
+     2.82
+    ],
+    [
+     "Then,",
+     3.2,
+     3.53
+    ],
+    [
+     "peek!",
+     3.53,
+     4.06
+    ],
+    [
+     "Out",
+     4.26,
+     4.51
+    ],
+    [
+     "come",
+     4.51,
+     4.69
+    ],
+    [
+     "the",
+     4.69,
+     4.84
+    ],
+    [
+     "eyes.",
+     4.84,
+     5.416
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "hides inside",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Curl up small, like a hermit crab in its shell. Now peek out!",
+   "t0": 169.6875,
+   "t1": 177.5,
+   "v0": 169.84683333333336,
+   "dur": 4.487708333333333,
+   "words": [
+    [
+     "Curl",
+     0.0,
+     0.33
+    ],
+    [
+     "up",
+     0.33,
+     0.48
+    ],
+    [
+     "small,",
+     0.48,
+     1.15
+    ],
+    [
+     "like",
+     1.15,
+     1.32
+    ],
+    [
+     "a",
+     1.32,
+     1.36
+    ],
+    [
+     "hermit",
+     1.36,
+     1.82
+    ],
+    [
+     "crab",
+     1.82,
+     2.24
+    ],
+    [
+     "in",
+     2.24,
+     2.32
+    ],
+    [
+     "its",
+     2.32,
+     2.51
+    ],
+    [
+     "shell.",
+     2.51,
+     2.92
+    ],
+    [
+     "Now",
+     3.46,
+     3.71
+    ],
+    [
+     "peek",
+     3.71,
+     4.04
+    ],
+    [
+     "out!",
+     4.04,
+     4.488
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "curl up small",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Hmm. The crab grows, and its shell is too small. Will it find a bigger shell, or stay squished?",
+   "t0": 177.5,
+   "t1": 187.5,
+   "v0": 177.6745416666667,
+   "dur": 6.2716666666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "The",
+     0.43,
+     0.69
+    ],
+    [
+     "crab",
+     0.69,
+     1.11
+    ],
+    [
+     "grows,",
+     1.11,
+     1.72
+    ],
+    [
+     "and",
+     1.72,
+     1.85
+    ],
+    [
+     "its",
+     1.85,
+     1.98
+    ],
+    [
+     "shell",
+     1.98,
+     2.27
+    ],
+    [
+     "is",
+     2.27,
+     2.44
+    ],
+    [
+     "too",
+     2.44,
+     2.67
+    ],
+    [
+     "small.",
+     2.67,
+     3.2
+    ],
+    [
+     "Will",
+     3.81,
+     3.95
+    ],
+    [
+     "it",
+     3.95,
+     4.04
+    ],
+    [
+     "find",
+     4.04,
+     4.28
+    ],
+    [
+     "a",
+     4.28,
+     4.31
+    ],
+    [
+     "bigger",
+     4.31,
+     4.63
+    ],
+    [
+     "shell,",
+     4.63,
+     5.15
+    ],
+    [
+     "or",
+     5.15,
+     5.26
+    ],
+    [
+     "stay",
+     5.26,
+     5.58
+    ],
+    [
+     "squished?",
+     5.58,
+     6.27
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "A bigger shell! As it grows, it finds a bigger shell, and moves in.",
+   "t0": 187.5,
+   "t1": 192.8125,
+   "v0": 187.68620833333335,
+   "dur": 4.807416666666667,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "bigger",
+     0.1,
+     0.49
+    ],
+    [
+     "shell!",
+     0.49,
+     0.99
+    ],
+    [
+     "As",
+     1.4,
+     1.6
+    ],
+    [
+     "it",
+     1.6,
+     1.69
+    ],
+    [
+     "grows,",
+     1.69,
+     2.35
+    ],
+    [
+     "it",
+     2.56,
+     2.68
+    ],
+    [
+     "finds",
+     2.68,
+     3.0
+    ],
+    [
+     "a",
+     3.0,
+     3.04
+    ],
+    [
+     "bigger",
+     3.04,
+     3.39
+    ],
+    [
+     "shell,",
+     3.39,
+     3.87
+    ],
+    [
+     "and",
+     3.87,
+     4.02
+    ],
+    [
+     "moves",
+     4.02,
+     4.45
+    ],
+    [
+     "in.",
+     4.45,
+     4.807
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: a bigger shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Count the empty shells. One, two, three! So many!",
+   "t0": 192.8125,
+   "t1": 196.875,
+   "v0": 193.033625,
+   "dur": 3.391,
+   "words": [
+    [
+     "Count",
+     0.0,
+     0.3
+    ],
+    [
+     "the",
+     0.3,
+     0.42
+    ],
+    [
+     "empty",
+     0.42,
+     0.78
+    ],
+    [
+     "shells.",
+     0.78,
+     1.46
+    ],
+    [
+     "One,",
+     1.78,
+     2.06
+    ],
+    [
+     "two,",
+     2.06,
+     2.3
+    ],
+    [
+     "three!",
+     2.3,
+     2.76
+    ],
+    [
+     "So",
+     2.76,
+     2.97
+    ],
+    [
+     "many!",
+     2.97,
+     3.39
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count the shells",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "It carries its shell wherever it goes. Tip, tap, tip, tap!",
+   "t0": 196.875,
+   "t1": 201.5625,
+   "v0": 196.96462499999998,
+   "dur": 4.1727083333333335,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.15
+    ],
+    [
+     "carries",
+     0.15,
+     0.55
+    ],
+    [
+     "its",
+     0.55,
+     0.72
+    ],
+    [
+     "shell",
+     0.72,
+     1.07
+    ],
+    [
+     "wherever",
+     1.07,
+     1.46
+    ],
+    [
+     "it",
+     1.46,
+     1.54
+    ],
+    [
+     "goes.",
+     1.54,
+     2.14
+    ],
+    [
+     "Tip,",
+     2.59,
+     3.01
+    ],
+    [
+     "tap,",
+     3.01,
+     3.32
+    ],
+    [
+     "tip,",
+     3.32,
+     3.69
+    ],
+    [
+     "tap!",
+     3.69,
+     4.17
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "carries its shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Say it with me. A hermit crab moves into a bigger shell!",
+   "t0": 201.5625,
+   "t1": 205.9375,
+   "v0": 201.6773333333333,
+   "dur": 3.86725,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.59
+    ],
+    [
+     "me.",
+     0.59,
+     0.92
+    ],
+    [
+     "A",
+     1.32,
+     1.37
+    ],
+    [
+     "hermit",
+     1.37,
+     1.81
+    ],
+    [
+     "crab",
+     1.81,
+     2.28
+    ],
+    [
+     "moves",
+     2.28,
+     2.71
+    ],
+    [
+     "into",
+     2.71,
+     2.93
+    ],
+    [
+     "a",
+     2.93,
+     2.99
+    ],
+    [
+     "bigger",
+     2.99,
+     3.36
+    ],
+    [
+     "shell!",
+     3.36,
+     3.867
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: a bigger shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Quick check! Does a hermit crab move into a bigger shell? Yes, or no?",
+   "t0": 205.9375,
+   "t1": 214.375,
+   "v0": 206.0845833333333,
+   "dur": 4.82575,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.76
+    ],
+    [
+     "Does",
+     0.76,
+     0.95
+    ],
+    [
+     "a",
+     0.95,
+     0.99
+    ],
+    [
+     "hermit",
+     0.99,
+     1.36
+    ],
+    [
+     "crab",
+     1.36,
+     1.7
+    ],
+    [
+     "move",
+     1.7,
+     1.98
+    ],
+    [
+     "into",
+     1.98,
+     2.21
+    ],
+    [
+     "a",
+     2.21,
+     2.27
+    ],
+    [
+     "bigger",
+     2.27,
+     2.64
+    ],
+    [
+     "shell?",
+     2.64,
+     3.14
+    ],
+    [
+     "Yes,",
+     3.61,
+     4.21
+    ],
+    [
+     "or",
+     4.21,
+     4.4
+    ],
+    [
+     "no?",
+     4.4,
+     4.826
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "Yes! Super, friends!",
+   "t0": 214.375,
+   "t1": 216.5625,
+   "v0": 214.6503333333333,
+   "dur": 1.6751666666666667,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.63
+    ],
+    [
+     "Super,",
+     0.63,
+     1.04
+    ],
+    [
+     "friends!",
+     1.04,
+     1.67
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Here is the third shell. It is curly and wet. Two little horns pop up!",
+   "t0": 216.5625,
+   "t1": 222.1875,
+   "v0": 216.86549999999994,
+   "dur": 5.047,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.34
+    ],
+    [
+     "is",
+     0.34,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "third",
+     0.58,
+     1.01
+    ],
+    [
+     "shell.",
+     1.01,
+     1.51
+    ],
+    [
+     "It",
+     1.73,
+     1.84
+    ],
+    [
+     "is",
+     1.84,
+     2.0
+    ],
+    [
+     "curly",
+     2.0,
+     2.61
+    ],
+    [
+     "and",
+     2.61,
+     2.75
+    ],
+    [
+     "wet.",
+     2.75,
+     3.17
+    ],
+    [
+     "Two",
+     3.52,
+     3.71
+    ],
+    [
+     "little",
+     3.71,
+     3.9
+    ],
+    [
+     "horns",
+     3.9,
+     4.34
+    ],
+    [
+     "pop",
+     4.34,
+     4.7
+    ],
+    [
+     "up!",
+     4.7,
+     5.047
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "shell 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Is it the snail? Or is it the frog?",
+   "t0": 222.1875,
+   "t1": 228.75,
+   "v0": 222.45249999999993,
+   "dur": 2.6602916666666667,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.38
+    ],
+    [
+     "the",
+     0.38,
+     0.46
+    ],
+    [
+     "snail?",
+     0.46,
+     1.16
+    ],
+    [
+     "Or",
+     1.4,
+     1.61
+    ],
+    [
+     "is",
+     1.61,
+     1.78
+    ],
+    [
+     "it",
+     1.78,
+     1.89
+    ],
+    [
+     "the",
+     1.89,
+     1.96
+    ],
+    [
+     "frog?",
+     1.96,
+     2.66
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "It is a snail! Out comes its soft body. Hello, snail!",
+   "t0": 228.75,
+   "t1": 234.6875,
+   "v0": 228.85279166666658,
+   "dur": 4.402666666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.23
+    ],
+    [
+     "is",
+     0.23,
+     0.41
+    ],
+    [
+     "a",
+     0.41,
+     0.45
+    ],
+    [
+     "snail!",
+     0.45,
+     1.14
+    ],
+    [
+     "Out",
+     1.38,
+     1.62
+    ],
+    [
+     "comes",
+     1.62,
+     1.94
+    ],
+    [
+     "its",
+     1.94,
+     2.1
+    ],
+    [
+     "soft",
+     2.1,
+     2.46
+    ],
+    [
+     "body.",
+     2.46,
+     2.96
+    ],
+    [
+     "Hello,",
+     3.3,
+     3.76
+    ],
+    [
+     "snail!",
+     3.76,
+     4.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "it is the snail",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Here is the fun fact. A snail is born with its shell, and it grows with it!",
+   "t0": 234.6875,
+   "t1": 240.3125,
+   "v0": 234.79545833333324,
+   "dur": 5.299541666666666,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.34
+    ],
+    [
+     "is",
+     0.34,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.97
+    ],
+    [
+     "fact.",
+     0.97,
+     1.58
+    ],
+    [
+     "A",
+     2.06,
+     2.11
+    ],
+    [
+     "snail",
+     2.11,
+     2.68
+    ],
+    [
+     "is",
+     2.68,
+     2.86
+    ],
+    [
+     "born",
+     2.86,
+     3.23
+    ],
+    [
+     "with",
+     3.23,
+     3.37
+    ],
+    [
+     "its",
+     3.37,
+     3.53
+    ],
+    [
+     "shell,",
+     3.53,
+     4.1
+    ],
+    [
+     "and",
+     4.1,
+     4.24
+    ],
+    [
+     "it",
+     4.24,
+     4.32
+    ],
+    [
+     "grows",
+     4.32,
+     4.83
+    ],
+    [
+     "with",
+     4.83,
+     5.03
+    ],
+    [
+     "it!",
+     5.03,
+     5.3
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "born with its shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A tiny baby shell grows round and round. The baby shell is in the middle!",
+   "t0": 240.3125,
+   "t1": 246.5625,
+   "v0": 240.6349999999999,
+   "dur": 5.633708333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "tiny",
+     0.09,
+     0.68
+    ],
+    [
+     "baby",
+     0.68,
+     1.1
+    ],
+    [
+     "shell",
+     1.1,
+     1.49
+    ],
+    [
+     "grows",
+     1.49,
+     1.93
+    ],
+    [
+     "round",
+     1.93,
+     2.5
+    ],
+    [
+     "and",
+     2.5,
+     2.7
+    ],
+    [
+     "round.",
+     2.7,
+     3.26
+    ],
+    [
+     "The",
+     3.8,
+     3.88
+    ],
+    [
+     "baby",
+     3.88,
+     4.35
+    ],
+    [
+     "shell",
+     4.35,
+     4.78
+    ],
+    [
+     "is",
+     4.78,
+     5.02
+    ],
+    [
+     "in",
+     5.02,
+     5.16
+    ],
+    [
+     "the",
+     5.16,
+     5.22
+    ],
+    [
+     "middle!",
+     5.22,
+     5.63
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the spiral grows",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Hmm. Where are the snail's eyes? On its long tentacles, or on its tummy?",
+   "t0": 246.5625,
+   "t1": 255.3125,
+   "v0": 246.80870833333324,
+   "dur": 4.829125,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Where",
+     0.45,
+     0.74
+    ],
+    [
+     "are",
+     0.74,
+     0.79
+    ],
+    [
+     "the",
+     0.79,
+     0.88
+    ],
+    [
+     "snail's",
+     0.88,
+     1.43
+    ],
+    [
+     "eyes?",
+     1.43,
+     1.97
+    ],
+    [
+     "On",
+     2.39,
+     2.5
+    ],
+    [
+     "its",
+     2.5,
+     2.67
+    ],
+    [
+     "long",
+     2.67,
+     3.03
+    ],
+    [
+     "tentacles,",
+     3.03,
+     3.79
+    ],
+    [
+     "or",
+     3.79,
+     3.98
+    ],
+    [
+     "on",
+     3.98,
+     4.12
+    ],
+    [
+     "its",
+     4.12,
+     4.31
+    ],
+    [
+     "tummy?",
+     4.31,
+     4.829
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "On its long tentacles! Look, look! Blink!",
+   "t0": 255.3125,
+   "t1": 258.4375,
+   "v0": 255.37783333333323,
+   "dur": 2.7836666666666665,
+   "words": [
+    [
+     "On",
+     0.01,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.33
+    ],
+    [
+     "long",
+     0.33,
+     0.67
+    ],
+    [
+     "tentacles!",
+     0.67,
+     1.52
+    ],
+    [
+     "Look,",
+     1.52,
+     1.73
+    ],
+    [
+     "look!",
+     1.73,
+     2.15
+    ],
+    [
+     "Blink!",
+     2.15,
+     2.78
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "eyes on tentacles",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Make snail eyes with two fingers on your head. Wiggle, wiggle!",
+   "t0": 258.4375,
+   "t1": 265.9375,
+   "v0": 258.7014999999999,
+   "dur": 4.156791666666667,
+   "words": [
+    [
+     "Make",
+     0.03,
+     0.25
+    ],
+    [
+     "snail",
+     0.25,
+     0.72
+    ],
+    [
+     "eyes",
+     0.72,
+     1.16
+    ],
+    [
+     "with",
+     1.16,
+     1.31
+    ],
+    [
+     "two",
+     1.31,
+     1.54
+    ],
+    [
+     "fingers",
+     1.54,
+     2.01
+    ],
+    [
+     "on",
+     2.01,
+     2.1
+    ],
+    [
+     "your",
+     2.1,
+     2.2
+    ],
+    [
+     "head.",
+     2.2,
+     2.57
+    ],
+    [
+     "Wiggle,",
+     3.02,
+     3.65
+    ],
+    [
+     "wiggle!",
+     3.65,
+     4.157
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "snail eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Hmm. When the snail feels shy, what does it do? Pull into its shell, or jump away?",
+   "t0": 265.9375,
+   "t1": 275.3125,
+   "v0": 266.1982916666666,
+   "dur": 5.465583333333333,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "When",
+     0.6,
+     0.72
+    ],
+    [
+     "the",
+     0.72,
+     0.78
+    ],
+    [
+     "snail",
+     0.78,
+     1.19
+    ],
+    [
+     "feels",
+     1.19,
+     1.55
+    ],
+    [
+     "shy,",
+     1.55,
+     2.0
+    ],
+    [
+     "what",
+     2.0,
+     2.2
+    ],
+    [
+     "does",
+     2.2,
+     2.35
+    ],
+    [
+     "it",
+     2.35,
+     2.45
+    ],
+    [
+     "do?",
+     2.45,
+     2.75
+    ],
+    [
+     "Pull",
+     3.27,
+     3.49
+    ],
+    [
+     "into",
+     3.49,
+     3.74
+    ],
+    [
+     "its",
+     3.74,
+     3.92
+    ],
+    [
+     "shell,",
+     3.92,
+     4.44
+    ],
+    [
+     "or",
+     4.44,
+     4.62
+    ],
+    [
+     "jump",
+     4.62,
+     4.96
+    ],
+    [
+     "away?",
+     4.96,
+     5.46
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "It pulls into its shell! Then, slowly, out again.",
+   "t0": 275.3125,
+   "t1": 279.375,
+   "v0": 275.4038749999999,
+   "dur": 3.4764583333333334,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.13
+    ],
+    [
+     "pulls",
+     0.13,
+     0.46
+    ],
+    [
+     "into",
+     0.46,
+     0.72
+    ],
+    [
+     "its",
+     0.72,
+     0.9
+    ],
+    [
+     "shell!",
+     0.9,
+     1.34
+    ],
+    [
+     "Then,",
+     1.73,
+     2.14
+    ],
+    [
+     "slowly,",
+     2.14,
+     2.84
+    ],
+    [
+     "out",
+     2.84,
+     3.01
+    ],
+    [
+     "again.",
+     3.01,
+     3.476
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "pulls in",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "A snail glides on its foot, with slime. Slowly, slowly!",
+   "t0": 279.375,
+   "t1": 284.0625,
+   "v0": 279.42033333333325,
+   "dur": 4.400833333333333,
+   "words": [
+    [
+     "A",
+     0.03,
+     0.06
+    ],
+    [
+     "snail",
+     0.06,
+     0.64
+    ],
+    [
+     "glides",
+     0.64,
+     1.15
+    ],
+    [
+     "on",
+     1.15,
+     1.24
+    ],
+    [
+     "its",
+     1.24,
+     1.41
+    ],
+    [
+     "foot,",
+     1.41,
+     1.74
+    ],
+    [
+     "with",
+     1.74,
+     1.93
+    ],
+    [
+     "slime.",
+     1.93,
+     2.48
+    ],
+    [
+     "Slowly,",
+     3.0,
+     3.69
+    ],
+    [
+     "slowly!",
+     3.69,
+     4.4
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "glides slowly",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "You can see snails when it rains! Count the raindrops. One, two, three!",
+   "t0": 284.0625,
+   "t1": 289.6875,
+   "v0": 284.3611666666666,
+   "dur": 5.071375,
+   "words": [
+    [
+     "You",
+     0.0,
+     0.14
+    ],
+    [
+     "can",
+     0.14,
+     0.3
+    ],
+    [
+     "see",
+     0.3,
+     0.57
+    ],
+    [
+     "snails",
+     0.57,
+     1.21
+    ],
+    [
+     "when",
+     1.21,
+     1.31
+    ],
+    [
+     "it",
+     1.31,
+     1.39
+    ],
+    [
+     "rains!",
+     1.39,
+     2.05
+    ],
+    [
+     "Count",
+     2.33,
+     2.61
+    ],
+    [
+     "the",
+     2.61,
+     2.7
+    ],
+    [
+     "raindrops.",
+     2.7,
+     3.59
+    ],
+    [
+     "One,",
+     3.9,
+     4.25
+    ],
+    [
+     "two,",
+     4.25,
+     4.52
+    ],
+    [
+     "three!",
+     4.52,
+     5.07
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the raindrops",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Say it with me. A snail's shell grows with it!",
+   "t0": 289.6875,
+   "t1": 293.4375,
+   "v0": 289.9725416666666,
+   "dur": 3.107,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.58
+    ],
+    [
+     "me.",
+     0.58,
+     0.92
+    ],
+    [
+     "A",
+     1.23,
+     1.28
+    ],
+    [
+     "snail's",
+     1.28,
+     1.81
+    ],
+    [
+     "shell",
+     1.81,
+     2.17
+    ],
+    [
+     "grows",
+     2.17,
+     2.63
+    ],
+    [
+     "with",
+     2.63,
+     2.82
+    ],
+    [
+     "it!",
+     2.82,
+     3.107
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: it grows with it",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "Quick check! Where are a snail's eyes? On its tentacles, or on its shell?",
+   "t0": 293.4375,
+   "t1": 301.5625,
+   "v0": 293.61954166666663,
+   "dur": 4.405916666666666,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.64
+    ],
+    [
+     "Where",
+     0.64,
+     0.91
+    ],
+    [
+     "are",
+     0.91,
+     0.94
+    ],
+    [
+     "a",
+     0.94,
+     0.99
+    ],
+    [
+     "snail's",
+     0.99,
+     1.54
+    ],
+    [
+     "eyes?",
+     1.54,
+     2.04
+    ],
+    [
+     "On",
+     2.42,
+     2.54
+    ],
+    [
+     "its",
+     2.54,
+     2.71
+    ],
+    [
+     "tentacles,",
+     2.71,
+     3.47
+    ],
+    [
+     "or",
+     3.47,
+     3.65
+    ],
+    [
+     "on",
+     3.65,
+     3.8
+    ],
+    [
+     "its",
+     3.8,
+     3.96
+    ],
+    [
+     "shell?",
+     3.96,
+     4.406
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "On its tentacles! You remembered! Hooray!",
+   "t0": 301.5625,
+   "t1": 305.0,
+   "v0": 301.7654583333333,
+   "dur": 2.76675,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.17
+    ],
+    [
+     "its",
+     0.17,
+     0.36
+    ],
+    [
+     "tentacles!",
+     0.36,
+     1.16
+    ],
+    [
+     "You",
+     1.16,
+     1.31
+    ],
+    [
+     "remembered!",
+     1.31,
+     2.0
+    ],
+    [
+     "Hooray!",
+     2.14,
+     2.767
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Three shells, three friends! Now it is quiz time!",
+   "t0": 305.0,
+   "t1": 309.0625,
+   "v0": 305.0722083333333,
+   "dur": 3.5448333333333335,
+   "words": [
+    [
+     "Three",
+     0.01,
+     0.35
+    ],
+    [
+     "shells,",
+     0.35,
+     0.92
+    ],
+    [
+     "three",
+     0.92,
+     1.17
+    ],
+    [
+     "friends!",
+     1.17,
+     1.8
+    ],
+    [
+     "Now",
+     2.13,
+     2.41
+    ],
+    [
+     "it",
+     2.41,
+     2.49
+    ],
+    [
+     "is",
+     2.49,
+     2.62
+    ],
+    [
+     "quiz",
+     2.62,
+     2.98
+    ],
+    [
+     "time!",
+     2.98,
+     3.54
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz time",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Whose shell is part of its body? The tortoise, or the crab?",
+   "t0": 309.0625,
+   "t1": 316.5625,
+   "v0": 309.15704166666666,
+   "dur": 3.8764166666666666,
+   "words": [
+    [
+     "Whose",
+     0.05,
+     0.28
+    ],
+    [
+     "shell",
+     0.28,
+     0.63
+    ],
+    [
+     "is",
+     0.63,
+     0.8
+    ],
+    [
+     "part",
+     0.8,
+     1.06
+    ],
+    [
+     "of",
+     1.06,
+     1.13
+    ],
+    [
+     "its",
+     1.13,
+     1.28
+    ],
+    [
+     "body?",
+     1.28,
+     1.83
+    ],
+    [
+     "The",
+     2.16,
+     2.25
+    ],
+    [
+     "tortoise,",
+     2.25,
+     3.0
+    ],
+    [
+     "or",
+     3.0,
+     3.17
+    ],
+    [
+     "the",
+     3.17,
+     3.26
+    ],
+    [
+     "crab?",
+     3.26,
+     3.876
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "sandflat",
+   "say": "The tortoise! Hello again!",
+   "t0": 316.5625,
+   "t1": 318.75,
+   "v0": 316.77345833333334,
+   "dur": 1.7737083333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "tortoise!",
+     0.12,
+     0.85
+    ],
+    [
+     "Hello",
+     0.85,
+     1.25
+    ],
+    [
+     "again!",
+     1.25,
+     1.77
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 1: the tortoise",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Who moves into a bigger shell? The hermit crab, or the snail?",
+   "t0": 318.75,
+   "t1": 326.875,
+   "v0": 319.0871666666667,
+   "dur": 4.107333333333333,
+   "words": [
+    [
+     "Who",
+     0.02,
+     0.19
+    ],
+    [
+     "moves",
+     0.19,
+     0.56
+    ],
+    [
+     "into",
+     0.56,
+     0.79
+    ],
+    [
+     "a",
+     0.79,
+     0.86
+    ],
+    [
+     "bigger",
+     0.86,
+     1.23
+    ],
+    [
+     "shell?",
+     1.23,
+     1.73
+    ],
+    [
+     "The",
+     2.14,
+     2.21
+    ],
+    [
+     "hermit",
+     2.21,
+     2.61
+    ],
+    [
+     "crab,",
+     2.61,
+     3.14
+    ],
+    [
+     "or",
+     3.14,
+     3.34
+    ],
+    [
+     "the",
+     3.34,
+     3.44
+    ],
+    [
+     "snail?",
+     3.44,
+     4.107
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "shellbed",
+   "say": "The hermit crab! Tip, tap!",
+   "t0": 326.875,
+   "t1": 329.375,
+   "v0": 326.9345,
+   "dur": 2.05725,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.16
+    ],
+    [
+     "hermit",
+     0.16,
+     0.54
+    ],
+    [
+     "crab!",
+     0.54,
+     1.07
+    ],
+    [
+     "Tip,",
+     1.28,
+     1.57
+    ],
+    [
+     "tap!",
+     1.57,
+     2.057
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 2: the hermit crab",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Whose eyes are on long tentacles? The snail, or the tortoise?",
+   "t0": 329.375,
+   "t1": 337.5,
+   "v0": 329.53175000000005,
+   "dur": 4.46275,
+   "words": [
+    [
+     "Whose",
+     0.01,
+     0.27
+    ],
+    [
+     "eyes",
+     0.27,
+     0.68
+    ],
+    [
+     "are",
+     0.68,
+     0.81
+    ],
+    [
+     "on",
+     0.81,
+     1.02
+    ],
+    [
+     "long",
+     1.02,
+     1.38
+    ],
+    [
+     "tentacles?",
+     1.38,
+     2.15
+    ],
+    [
+     "The",
+     2.58,
+     2.67
+    ],
+    [
+     "snail,",
+     2.67,
+     3.39
+    ],
+    [
+     "or",
+     3.5,
+     3.6
+    ],
+    [
+     "the",
+     3.6,
+     3.7
+    ],
+    [
+     "tortoise?",
+     3.7,
+     4.46
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mossy",
+   "say": "The snail! Wiggle, wiggle!",
+   "t0": 337.5,
+   "t1": 340.0,
+   "v0": 337.7345,
+   "dur": 1.891,
+   "words": [
+    [
+     "The",
+     0.01,
+     0.13
+    ],
+    [
+     "snail!",
+     0.13,
+     0.77
+    ],
+    [
+     "Wiggle,",
+     0.99,
+     1.41
+    ],
+    [
+     "wiggle!",
+     1.41,
+     1.89
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 3: the snail",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "A shell joined to its body, a shell it moves into, and a shell that grows with it. You guessed all three shells!",
+   "t0": 340.0,
+   "t1": 348.4375,
+   "v0": 340.16550000000007,
+   "dur": 8.02225,
+   "words": [
+    [
+     "A",
+     0.0,
+     0.06
+    ],
+    [
+     "shell",
+     0.06,
+     0.52
+    ],
+    [
+     "joined",
+     0.52,
+     1.0
+    ],
+    [
+     "to",
+     1.0,
+     1.14
+    ],
+    [
+     "its",
+     1.14,
+     1.32
+    ],
+    [
+     "body,",
+     1.32,
+     1.87
+    ],
+    [
+     "a",
+     2.15,
+     2.2
+    ],
+    [
+     "shell",
+     2.2,
+     2.57
+    ],
+    [
+     "it",
+     2.57,
+     2.73
+    ],
+    [
+     "moves",
+     2.73,
+     3.14
+    ],
+    [
+     "into,",
+     3.14,
+     3.71
+    ],
+    [
+     "and",
+     3.71,
+     3.89
+    ],
+    [
+     "a",
+     3.89,
+     3.92
+    ],
+    [
+     "shell",
+     3.92,
+     4.42
+    ],
+    [
+     "that",
+     4.42,
+     4.58
+    ],
+    [
+     "grows",
+     4.58,
+     5.06
+    ],
+    [
+     "with",
+     5.06,
+     5.25
+    ],
+    [
+     "it.",
+     5.25,
+     5.52
+    ],
+    [
+     "You",
+     6.1,
+     6.22
+    ],
+    [
+     "guessed",
+     6.22,
+     6.67
+    ],
+    [
+     "all",
+     6.67,
+     7.01
+    ],
+    [
+     "three",
+     7.01,
+     7.38
+    ],
+    [
+     "shells!",
+     7.38,
+     8.02
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "recap",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Thank you, tortoise, hermit crab and snail! Next time, guess with me again!",
+   "t0": 348.4375,
+   "t1": 354.375,
+   "v0": 348.72775000000007,
+   "dur": 5.209083333333333,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.39
+    ],
+    [
+     "you,",
+     0.39,
+     0.61
+    ],
+    [
+     "tortoise,",
+     0.61,
+     1.4
+    ],
+    [
+     "hermit",
+     1.4,
+     1.78
+    ],
+    [
+     "crab",
+     1.78,
+     2.14
+    ],
+    [
+     "and",
+     2.14,
+     2.25
+    ],
+    [
+     "snail!",
+     2.25,
+     2.83
+    ],
+    [
+     "Next",
+     3.4,
+     3.72
+    ],
+    [
+     "time,",
+     3.72,
+     4.14
+    ],
+    [
+     "guess",
+     4.14,
+     4.45
+    ],
+    [
+     "with",
+     4.45,
+     4.58
+    ],
+    [
+     "me",
+     4.58,
+     4.72
+    ],
+    [
+     "again!",
+     4.72,
+     5.209
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "goodbye friends",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Thank you, friends! If you like The Animated Zoo, don't forget to like and subscribe, to keep supporting our zoo friends. See you next time!",
+   "t0": 354.375,
+   "t1": 364.6875,
+   "v0": 354.47683333333345,
+   "dur": 9.880708333333333,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.42
+    ],
+    [
+     "you,",
+     0.42,
+     0.56
+    ],
+    [
+     "friends!",
+     0.56,
+     1.22
+    ],
+    [
+     "If",
+     1.73,
+     1.87
+    ],
+    [
+     "you",
+     1.87,
+     2.0
+    ],
+    [
+     "like",
+     2.0,
+     2.33
+    ],
+    [
+     "The",
+     2.33,
+     2.5
+    ],
+    [
+     "Animated",
+     2.5,
+     3.28
+    ],
+    [
+     "Zoo,",
+     3.28,
+     3.72
+    ],
+    [
+     "don't",
+     3.94,
+     4.17
+    ],
+    [
+     "forget",
+     4.17,
+     4.53
+    ],
+    [
+     "to",
+     4.53,
+     4.64
+    ],
+    [
+     "like",
+     4.64,
+     5.04
+    ],
+    [
+     "and",
+     5.04,
+     5.17
+    ],
+    [
+     "subscribe,",
+     5.17,
+     5.98
+    ],
+    [
+     "to",
+     5.98,
+     6.22
+    ],
+    [
+     "keep",
+     6.22,
+     6.46
+    ],
+    [
+     "supporting",
+     6.46,
+     7.13
+    ],
+    [
+     "our",
+     7.13,
+     7.25
+    ],
+    [
+     "zoo",
+     7.25,
+     7.52
+    ],
+    [
+     "friends.",
+     7.52,
+     8.14
+    ],
+    [
+     "See",
+     8.71,
+     8.96
+    ],
+    [
+     "you",
+     8.96,
+     9.09
+    ],
+    [
+     "next",
+     9.09,
+     9.38
+    ],
+    [
+     "time!",
+     9.38,
+     9.88
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "goodbye: like and subscribe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 364.6875,
+   "t1": 367.8125,
+   "v0": 365.0,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 367.8125,
+   "t1": 370.9375,
+   "v0": 368.125,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the gate",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "",
+   "t0": 370.9375,
+   "t1": 376.25,
+   "v0": 371.25,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "The Animated Zoo!",
+   "t0": 376.25,
+   "t1": 379.17716666666666,
+   "v0": 376.37,
+   "dur": 1.3871666666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.18
+    ],
+    [
+     "Animated",
+     0.18,
+     0.9
+    ],
+    [
+     "Zoo!",
+     0.9,
+     1.387
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Milo says the name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1709 @@
+{
+ "id": "gc_ep15_short2",
+ "total": 87.5600416666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5
+ ],
+ "plan": {
+  "length": 87.6,
+  "shots": 15,
+  "visual_changes": 69,
+  "mean_gap": 1.27,
+  "longest_gap": 5.21,
+  "longest_gap_at": 80.6,
+  "over_6s": [],
+  "places": [
+   "gyard",
+   "gfall",
+   "glab"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 6,
+  "longest_without_question": 21.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.84,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "187/187",
+  "sync": {
+   "pauses_checked": 15,
+   "onset_err_mean_ms": 22.7,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: yellow"
+  ],
+  [
+   0.4,
+   "action",
+   "the green fades away"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the picture board (blueprint) shorter days"
+  ],
+  [
+   5.08,
+   "action",
+   "the bar of daylight gets shorter"
+  ],
+  [
+   5.08,
+   "word",
+   "SHORTER!"
+  ],
+  [
+   7.81,
+   "new shot",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   8.21,
+   "action",
+   "the bar of daylight gets shorter"
+  ],
+  [
+   9.48,
+   "sign",
+   "LONGER"
+  ],
+  [
+   9.83,
+   "sign",
+   "SHORTER"
+  ],
+  [
+   11.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.19,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.86,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.35,
+   "answer",
+   "SHORTER"
+  ],
+  [
+   14.69,
+   "new place",
+   "the sunny yard stop"
+  ],
+  [
+   14.77,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   17.15,
+   "action",
+   "Gizmo leans"
+  ],
+  [
+   17.15,
+   "word",
+   "STOP!"
+  ],
+  [
+   19.06,
+   "new place",
+   "the park in autumn signal"
+  ],
+  [
+   20.41,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   20.41,
+   "word",
+   "GET READY!"
+  ],
+  [
+   23.45,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   24.38,
+   "new place",
+   "the picture board (blueprint) green fades"
+  ],
+  [
+   25.28,
+   "action",
+   "the green fades away"
+  ],
+  [
+   27.35,
+   "word",
+   "YELLOW!"
+  ],
+  [
+   29.38,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   29.98,
+   "action",
+   "the green starts to fade"
+  ],
+  [
+   32.35,
+   "sign",
+   "YELLOW"
+  ],
+  [
+   32.7,
+   "sign",
+   "BLUE"
+  ],
+  [
+   34.68,
+   "thinking dot",
+   "1"
+  ],
+  [
+   35.35,
+   "thinking dot",
+   "2"
+  ],
+  [
+   36.02,
+   "thinking dot",
+   "3"
+  ],
+  [
+   36.51,
+   "answer",
+   "YELLOW"
+  ],
+  [
+   37.81,
+   "new place",
+   "the park in autumn yellow answer"
+  ],
+  [
+   37.93,
+   "action",
+   "the green crown turns yellow and orange"
+  ],
+  [
+   37.93,
+   "word",
+   "ORANGE!"
+  ],
+  [
+   40.97,
+   "action",
+   "leaves fall from the tree"
+  ],
+  [
+   41.88,
+   "new place",
+   "the picture board (blueprint) secret"
+  ],
+  [
+   43.93,
+   "action",
+   "the green slides away and back: the yellow was under it all along"
+  ],
+  [
+   48.04,
+   "word",
+   "HIDING!"
+  ],
+  [
+   50.0,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   52.9,
+   "sign",
+   "YES"
+  ],
+  [
+   53.25,
+   "sign",
+   "NO"
+  ],
+  [
+   54.65,
+   "thinking dot",
+   "1"
+  ],
+  [
+   55.32,
+   "thinking dot",
+   "2"
+  ],
+  [
+   56.0,
+   "thinking dot",
+   "3"
+  ],
+  [
+   56.48,
+   "answer",
+   "YES"
+  ],
+  [
+   57.81,
+   "new place",
+   "the park in autumn yes"
+  ],
+  [
+   57.91,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   57.91,
+   "word",
+   "YES!"
+  ],
+  [
+   58.74,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   61.88,
+   "new place",
+   "the picture board (blueprint) carrot"
+  ],
+  [
+   63.04,
+   "action",
+   "a ring around the orange leaf"
+  ],
+  [
+   65.66,
+   "action",
+   "a ring around the carrot"
+  ],
+  [
+   65.66,
+   "word",
+   "CARROT!"
+  ],
+  [
+   68.12,
+   "new place",
+   "Gizmo's lab peekaboo copy"
+  ],
+  [
+   69.91,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   71.09,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   72.15,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   72.15,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   72.15,
+   "word",
+   "PEEKABOO!"
+  ],
+  [
+   75.62,
+   "new place",
+   "the park in autumn say it 2"
+  ],
+  [
+   76.81,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   77.34,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   77.34,
+   "word",
+   "HIDING!"
+  ],
+  [
+   78.4,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   79.67,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   80.62,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   85.83,
+   "word",
+   "RED?"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Why do leaves turn yellow? Let's find out!",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.8240833333333333,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.24
+    ],
+    [
+     "do",
+     0.24,
+     0.41
+    ],
+    [
+     "leaves",
+     0.41,
+     0.74
+    ],
+    [
+     "turn",
+     0.74,
+     1.09
+    ],
+    [
+     "yellow?",
+     1.09,
+     1.57
+    ],
+    [
+     "Let's",
+     1.84,
+     2.09
+    ],
+    [
+     "find",
+     2.09,
+     2.45
+    ],
+    [
+     "out!",
+     2.45,
+     2.82
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: yellow",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In the fall, the days get shorter. There is less sunlight.",
+   "t0": 3.4375,
+   "t1": 7.8125,
+   "v0": 3.7840833333333332,
+   "dur": 3.5697083333333333,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.18
+    ],
+    [
+     "fall,",
+     0.18,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.71
+    ],
+    [
+     "days",
+     0.71,
+     1.11
+    ],
+    [
+     "get",
+     1.11,
+     1.3
+    ],
+    [
+     "shorter.",
+     1.3,
+     1.89
+    ],
+    [
+     "There",
+     2.24,
+     2.44
+    ],
+    [
+     "is",
+     2.44,
+     2.56
+    ],
+    [
+     "less",
+     2.56,
+     2.92
+    ],
+    [
+     "sunlight.",
+     2.92,
+     3.57
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "shorter days",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In the fall, do the days get longer, or shorter?",
+   "t0": 7.8125,
+   "t1": 14.6875,
+   "v0": 7.893791666666666,
+   "dur": 3.1351666666666667,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.18
+    ],
+    [
+     "fall,",
+     0.18,
+     0.81
+    ],
+    [
+     "do",
+     0.81,
+     0.93
+    ],
+    [
+     "the",
+     0.93,
+     1.01
+    ],
+    [
+     "days",
+     1.01,
+     1.4
+    ],
+    [
+     "get",
+     1.4,
+     1.59
+    ],
+    [
+     "longer,",
+     1.59,
+     2.37
+    ],
+    [
+     "or",
+     2.37,
+     2.49
+    ],
+    [
+     "shorter?",
+     2.49,
+     3.13
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gyard",
+   "say": "Shorter! Shorter days tell the leaves to stop making chlorophyll.",
+   "t0": 14.6875,
+   "t1": 19.0625,
+   "v0": 14.768958333333332,
+   "dur": 3.9782083333333333,
+   "words": [
+    [
+     "Shorter!",
+     0.0,
+     0.69
+    ],
+    [
+     "Shorter",
+     0.69,
+     1.02
+    ],
+    [
+     "days",
+     1.02,
+     1.42
+    ],
+    [
+     "tell",
+     1.42,
+     1.69
+    ],
+    [
+     "the",
+     1.69,
+     1.77
+    ],
+    [
+     "leaves",
+     1.77,
+     2.28
+    ],
+    [
+     "to",
+     2.28,
+     2.38
+    ],
+    [
+     "stop",
+     2.38,
+     2.81
+    ],
+    [
+     "making",
+     2.81,
+     3.18
+    ],
+    [
+     "chlorophyll.",
+     3.18,
+     3.978
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "stop",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gfall",
+   "say": "Less sunlight is a signal. It tells the leaves to get ready for winter!",
+   "t0": 19.0625,
+   "t1": 24.375,
+   "v0": 19.287166666666668,
+   "dur": 4.823416666666667,
+   "words": [
+    [
+     "Less",
+     0.01,
+     0.33
+    ],
+    [
+     "sunlight",
+     0.33,
+     0.9
+    ],
+    [
+     "is",
+     0.9,
+     1.06
+    ],
+    [
+     "a",
+     1.06,
+     1.12
+    ],
+    [
+     "signal.",
+     1.12,
+     1.74
+    ],
+    [
+     "It",
+     2.22,
+     2.35
+    ],
+    [
+     "tells",
+     2.35,
+     2.74
+    ],
+    [
+     "the",
+     2.74,
+     2.82
+    ],
+    [
+     "leaves",
+     2.82,
+     3.39
+    ],
+    [
+     "to",
+     3.39,
+     3.51
+    ],
+    [
+     "get",
+     3.51,
+     3.7
+    ],
+    [
+     "ready",
+     3.7,
+     3.99
+    ],
+    [
+     "for",
+     3.99,
+     4.16
+    ],
+    [
+     "winter!",
+     4.16,
+     4.82
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "signal",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Then the green fades away. And look! Yellow and orange show up!",
+   "t0": 24.375,
+   "t1": 29.375,
+   "v0": 24.650583333333337,
+   "dur": 4.389625,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.23
+    ],
+    [
+     "green",
+     0.23,
+     0.63
+    ],
+    [
+     "fades",
+     0.63,
+     1.08
+    ],
+    [
+     "away.",
+     1.08,
+     1.55
+    ],
+    [
+     "And",
+     1.78,
+     1.94
+    ],
+    [
+     "look!",
+     1.94,
+     2.34
+    ],
+    [
+     "Yellow",
+     2.7,
+     3.12
+    ],
+    [
+     "and",
+     3.12,
+     3.22
+    ],
+    [
+     "orange",
+     3.22,
+     3.72
+    ],
+    [
+     "show",
+     3.72,
+     4.12
+    ],
+    [
+     "up!",
+     4.12,
+     4.39
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "green fades",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "When the green fades, what colors show? Yellow and orange, or blue?",
+   "t0": 29.375,
+   "t1": 37.8125,
+   "v0": 29.58020833333334,
+   "dur": 4.611125,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.11
+    ],
+    [
+     "the",
+     0.11,
+     0.19
+    ],
+    [
+     "green",
+     0.19,
+     0.52
+    ],
+    [
+     "fades,",
+     0.52,
+     1.15
+    ],
+    [
+     "what",
+     1.15,
+     1.38
+    ],
+    [
+     "colors",
+     1.38,
+     1.79
+    ],
+    [
+     "show?",
+     1.79,
+     2.3
+    ],
+    [
+     "Yellow",
+     2.77,
+     3.16
+    ],
+    [
+     "and",
+     3.16,
+     3.27
+    ],
+    [
+     "orange,",
+     3.27,
+     3.95
+    ],
+    [
+     "or",
+     3.95,
+     4.07
+    ],
+    [
+     "blue?",
+     4.07,
+     4.61
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gfall",
+   "say": "Yellow and orange! The leaves turn bright and warm.",
+   "t0": 37.8125,
+   "t1": 41.875,
+   "v0": 37.93133333333334,
+   "dur": 3.6567083333333334,
+   "words": [
+    [
+     "Yellow",
+     0.0,
+     0.41
+    ],
+    [
+     "and",
+     0.41,
+     0.51
+    ],
+    [
+     "orange!",
+     0.51,
+     1.29
+    ],
+    [
+     "The",
+     1.65,
+     1.74
+    ],
+    [
+     "leaves",
+     1.74,
+     2.19
+    ],
+    [
+     "turn",
+     2.19,
+     2.54
+    ],
+    [
+     "bright",
+     2.54,
+     2.92
+    ],
+    [
+     "and",
+     2.92,
+     3.04
+    ],
+    [
+     "warm.",
+     3.04,
+     3.657
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "yellow answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here is a secret. The yellow and orange were in the leaf all along! The green was hiding them, like a blanket!",
+   "t0": 41.875,
+   "t1": 50.0,
+   "v0": 42.128041666666675,
+   "dur": 7.611791666666667,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.27
+    ],
+    [
+     "is",
+     0.27,
+     0.4
+    ],
+    [
+     "a",
+     0.4,
+     0.45
+    ],
+    [
+     "secret.",
+     0.45,
+     1.22
+    ],
+    [
+     "The",
+     1.7,
+     1.8
+    ],
+    [
+     "yellow",
+     1.8,
+     2.34
+    ],
+    [
+     "and",
+     2.34,
+     2.44
+    ],
+    [
+     "orange",
+     2.44,
+     3.09
+    ],
+    [
+     "were",
+     3.09,
+     3.29
+    ],
+    [
+     "in",
+     3.29,
+     3.39
+    ],
+    [
+     "the",
+     3.39,
+     3.46
+    ],
+    [
+     "leaf",
+     3.46,
+     3.84
+    ],
+    [
+     "all",
+     3.84,
+     4.13
+    ],
+    [
+     "along!",
+     4.13,
+     4.72
+    ],
+    [
+     "The",
+     5.18,
+     5.27
+    ],
+    [
+     "green",
+     5.27,
+     5.75
+    ],
+    [
+     "was",
+     5.75,
+     5.91
+    ],
+    [
+     "hiding",
+     5.91,
+     6.43
+    ],
+    [
+     "them,",
+     6.43,
+     6.66
+    ],
+    [
+     "like",
+     6.66,
+     6.84
+    ],
+    [
+     "a",
+     6.84,
+     6.89
+    ],
+    [
+     "blanket!",
+     6.89,
+     7.61
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "secret",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Was the yellow in the leaf all summer long? Yes, or no?",
+   "t0": 50.0,
+   "t1": 57.8125,
+   "v0": 50.27983333333334,
+   "dur": 3.882458333333333,
+   "words": [
+    [
+     "Was",
+     0.0,
+     0.19
+    ],
+    [
+     "the",
+     0.19,
+     0.27
+    ],
+    [
+     "yellow",
+     0.27,
+     0.72
+    ],
+    [
+     "in",
+     0.72,
+     0.83
+    ],
+    [
+     "the",
+     0.83,
+     0.9
+    ],
+    [
+     "leaf",
+     0.9,
+     1.18
+    ],
+    [
+     "all",
+     1.18,
+     1.46
+    ],
+    [
+     "summer",
+     1.46,
+     1.79
+    ],
+    [
+     "long?",
+     1.79,
+     2.22
+    ],
+    [
+     "Yes,",
+     2.62,
+     3.1
+    ],
+    [
+     "or",
+     3.1,
+     3.38
+    ],
+    [
+     "no?",
+     3.38,
+     3.88
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gfall",
+   "say": "Yes! It was hiding under the green, all summer long.",
+   "t0": 57.8125,
+   "t1": 61.875,
+   "v0": 57.90229166666668,
+   "dur": 3.4934583333333333,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.6
+    ],
+    [
+     "It",
+     0.6,
+     0.69
+    ],
+    [
+     "was",
+     0.69,
+     0.84
+    ],
+    [
+     "hiding",
+     0.84,
+     1.35
+    ],
+    [
+     "under",
+     1.35,
+     1.53
+    ],
+    [
+     "the",
+     1.53,
+     1.65
+    ],
+    [
+     "green,",
+     1.65,
+     2.28
+    ],
+    [
+     "all",
+     2.5,
+     2.73
+    ],
+    [
+     "summer",
+     2.73,
+     3.1
+    ],
+    [
+     "long.",
+     3.1,
+     3.49
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "yes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The orange in some leaves is the same color stuff that makes a carrot orange! Crunch!",
+   "t0": 61.875,
+   "t1": 68.125,
+   "v0": 61.93575000000001,
+   "dur": 5.966083333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.14
+    ],
+    [
+     "orange",
+     0.14,
+     0.68
+    ],
+    [
+     "in",
+     0.68,
+     0.81
+    ],
+    [
+     "some",
+     0.81,
+     1.1
+    ],
+    [
+     "leaves",
+     1.1,
+     1.65
+    ],
+    [
+     "is",
+     1.65,
+     1.78
+    ],
+    [
+     "the",
+     1.78,
+     1.88
+    ],
+    [
+     "same",
+     1.88,
+     2.31
+    ],
+    [
+     "color",
+     2.31,
+     2.68
+    ],
+    [
+     "stuff",
+     2.68,
+     3.19
+    ],
+    [
+     "that",
+     3.19,
+     3.39
+    ],
+    [
+     "makes",
+     3.39,
+     3.67
+    ],
+    [
+     "a",
+     3.67,
+     3.72
+    ],
+    [
+     "carrot",
+     3.72,
+     4.14
+    ],
+    [
+     "orange!",
+     4.14,
+     4.9
+    ],
+    [
+     "Crunch!",
+     5.39,
+     5.966
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "carrot",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Hide like the yellow! Curl up small, then pop up. Peekaboo!",
+   "t0": 68.125,
+   "t1": 75.625,
+   "v0": 68.44183333333335,
+   "dur": 4.4885,
+   "words": [
+    [
+     "Hide",
+     0.0,
+     0.36
+    ],
+    [
+     "like",
+     0.36,
+     0.56
+    ],
+    [
+     "the",
+     0.56,
+     0.68
+    ],
+    [
+     "yellow!",
+     0.68,
+     1.23
+    ],
+    [
+     "Curl",
+     1.47,
+     1.81
+    ],
+    [
+     "up",
+     1.81,
+     1.92
+    ],
+    [
+     "small,",
+     1.92,
+     2.45
+    ],
+    [
+     "then",
+     2.45,
+     2.65
+    ],
+    [
+     "pop",
+     2.65,
+     3.03
+    ],
+    [
+     "up.",
+     3.03,
+     3.39
+    ],
+    [
+     "Peekaboo!",
+     3.71,
+     4.489
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "peekaboo copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gfall",
+   "say": "Say it with me. Yellow was hiding! One more time. Yellow was hiding!",
+   "t0": 75.625,
+   "t1": 80.625,
+   "v0": 75.67033333333336,
+   "dur": 4.52325,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.27
+    ],
+    [
+     "it",
+     0.27,
+     0.34
+    ],
+    [
+     "with",
+     0.34,
+     0.56
+    ],
+    [
+     "me.",
+     0.56,
+     0.82
+    ],
+    [
+     "Yellow",
+     1.14,
+     1.47
+    ],
+    [
+     "was",
+     1.47,
+     1.67
+    ],
+    [
+     "hiding!",
+     1.67,
+     2.33
+    ],
+    [
+     "One",
+     2.33,
+     2.47
+    ],
+    [
+     "more",
+     2.47,
+     2.73
+    ],
+    [
+     "time.",
+     2.73,
+     3.48
+    ],
+    [
+     "Yellow",
+     3.48,
+     3.8
+    ],
+    [
+     "was",
+     3.8,
+     4.0
+    ],
+    [
+     "hiding!",
+     4.0,
+     4.52
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Shorter days, the green fades, and the yellow and orange show. But where does red come from?",
+   "t0": 80.625,
+   "t1": 87.1600416666667,
+   "v0": 80.73358333333337,
+   "dur": 6.006458333333334,
+   "words": [
+    [
+     "Shorter",
+     0.0,
+     0.37
+    ],
+    [
+     "days,",
+     0.37,
+     0.97
+    ],
+    [
+     "the",
+     0.97,
+     1.08
+    ],
+    [
+     "green",
+     1.08,
+     1.49
+    ],
+    [
+     "fades,",
+     1.49,
+     2.18
+    ],
+    [
+     "and",
+     2.18,
+     2.29
+    ],
+    [
+     "the",
+     2.29,
+     2.35
+    ],
+    [
+     "yellow",
+     2.35,
+     2.87
+    ],
+    [
+     "and",
+     2.87,
+     2.98
+    ],
+    [
+     "orange",
+     2.98,
+     3.49
+    ],
+    [
+     "show.",
+     3.49,
+     4.06
+    ],
+    [
+     "But",
+     4.6,
+     4.73
+    ],
+    [
+     "where",
+     4.73,
+     4.87
+    ],
+    [
+     "does",
+     4.87,
+     5.1
+    ],
+    [
+     "red",
+     5.1,
+     5.4
+    ],
+    [
+     "come",
+     5.4,
+     5.7
+    ],
+    [
+     "from?",
+     5.7,
+     6.006
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

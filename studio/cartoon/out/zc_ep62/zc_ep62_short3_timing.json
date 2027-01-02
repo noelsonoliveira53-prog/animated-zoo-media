@@ -1,0 +1,1899 @@
+{
+ "id": "zc_ep62_short3",
+ "total": 93.10675000000002,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 93.1,
+  "shots": 12,
+  "visual_changes": 71,
+  "mean_gap": 1.31,
+  "longest_gap": 5.39,
+  "longest_gap_at": 39.2,
+  "over_6s": [],
+  "places": [
+   "canopy_eve",
+   "canopy"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.1,
+  "first_words_at": 0.42,
+  "shot_mean": 7.76,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "231/231",
+  "sync": {
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 23.5,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the treetops at sunset hook: where do they sleep?"
+  ],
+  [
+   0.02,
+   "action",
+   "lulu looks sleepy"
+  ],
+  [
+   3.69,
+   "action",
+   "lulu looks"
+  ],
+  [
+   3.69,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new place",
+   "the treetops the leaf is a sunshade now"
+  ],
+  [
+   4.71,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   8.12,
+   "action",
+   "she shakes the leaf"
+  ],
+  [
+   11.78,
+   "action",
+   "lulu nods"
+  ],
+  [
+   11.78,
+   "word",
+   "SUNSHADE!"
+  ],
+  [
+   12.81,
+   "new place",
+   "the treetops at sunset sunset: Lulu's mom arrives"
+  ],
+  [
+   17.03,
+   "action",
+   "mom walks"
+  ],
+  [
+   20.58,
+   "action",
+   "lulu hops"
+  ],
+  [
+   20.58,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   20.58,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   20.58,
+   "word",
+   "MOM!"
+  ],
+  [
+   21.56,
+   "new shot",
+   "the treetops at sunset Mango: where do they sleep?"
+  ],
+  [
+   21.58,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   21.67,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   23.44,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   25.15,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   26.11,
+   "word",
+   "SLEEP?"
+  ],
+  [
+   28.44,
+   "new shot",
+   "the treetops at sunset Mom bends branches into a nest"
+  ],
+  [
+   29.44,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   29.57,
+   "action",
+   "she bends a branch in"
+  ],
+  [
+   30.19,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   30.94,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   31.69,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   32.44,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   33.19,
+   "action",
+   "a branch bends into the nest"
+  ],
+  [
+   35.92,
+   "action",
+   "mom looks happy"
+  ],
+  [
+   35.92,
+   "word",
+   "A NEST!"
+  ],
+  [
+   36.88,
+   "new place",
+   "the picture board (blue) fact: nests of leafy branches, a new one almost every night"
+  ],
+  [
+   38.67,
+   "action",
+   "the rnest is ringed"
+  ],
+  [
+   39.17,
+   "word",
+   "LEAFY NEST"
+  ],
+  [
+   44.56,
+   "word",
+   "EVERY NIGHT"
+  ],
+  [
+   45.62,
+   "new place",
+   "the treetops at sunset Lulu copies her mom"
+  ],
+  [
+   46.33,
+   "action",
+   "lulu looks"
+  ],
+  [
+   49.66,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   49.66,
+   "action",
+   "she bends a branch in"
+  ],
+  [
+   52.42,
+   "word",
+   "JUST LIKE MOM"
+  ],
+  [
+   52.86,
+   "action",
+   "mom nods"
+  ],
+  [
+   53.44,
+   "new shot",
+   "the treetops at sunset Milo: her mom teaches her"
+  ],
+  [
+   53.46,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   53.46,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   54.89,
+   "action",
+   "milo hops"
+  ],
+  [
+   54.89,
+   "word",
+   "MOM TEACHES"
+  ],
+  [
+   57.6,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   59.42,
+   "action",
+   "milo hops"
+  ],
+  [
+   61.05,
+   "action",
+   "milo hops"
+  ],
+  [
+   61.05,
+   "word",
+   "FRUIT AND NESTS"
+  ],
+  [
+   61.88,
+   "new shot",
+   "the treetops at sunset Mango: many years with mom"
+  ],
+  [
+   61.9,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   64.21,
+   "action",
+   "mango nods"
+  ],
+  [
+   64.21,
+   "word",
+   "MANY YEARS"
+  ],
+  [
+   66.7,
+   "action",
+   "mango hops"
+  ],
+  [
+   67.81,
+   "new shot",
+   "the treetops at sunset the leaf roof (callback)"
+  ],
+  [
+   69.41,
+   "action",
+   "she reaches with a long arm"
+  ],
+  [
+   72.68,
+   "action",
+   "lulu looks happy"
+  ],
+  [
+   72.68,
+   "action",
+   "the leaf goes on as a roof"
+  ],
+  [
+   72.68,
+   "word",
+   "A LEAF ROOF!"
+  ],
+  [
+   75.94,
+   "new shot",
+   "the treetops at sunset Milo: the answer"
+  ],
+  [
+   75.96,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   78.17,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   80.22,
+   "action",
+   "milo hops"
+  ],
+  [
+   80.22,
+   "word",
+   "KEEP DRY!"
+  ],
+  [
+   83.5,
+   "action",
+   "milo hops"
+  ],
+  [
+   83.5,
+   "word",
+   "A ROOF TOO!"
+  ],
+  [
+   84.69,
+   "new shot",
+   "the treetops at sunset Lulu falls asleep in her nest"
+  ],
+  [
+   84.71,
+   "action",
+   "lulu looks sleepy"
+  ],
+  [
+   88.63,
+   "action",
+   "she closes her eyes"
+  ],
+  [
+   91.24,
+   "word",
+   "GOOD NIGHT!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "canopy_eve",
+   "say": "When the sun goes down, where does an orangutan go to sleep?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.8313333333333333,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.14
+    ],
+    [
+     "the",
+     0.14,
+     0.2
+    ],
+    [
+     "sun",
+     0.2,
+     0.59
+    ],
+    [
+     "goes",
+     0.59,
+     0.95
+    ],
+    [
+     "down,",
+     0.95,
+     1.5
+    ],
+    [
+     "where",
+     1.83,
+     1.93
+    ],
+    [
+     "does",
+     1.93,
+     2.14
+    ],
+    [
+     "an",
+     2.14,
+     2.23
+    ],
+    [
+     "orangutan",
+     2.23,
+     3.06
+    ],
+    [
+     "go",
+     3.06,
+     3.2
+    ],
+    [
+     "to",
+     3.2,
+     3.27
+    ],
+    [
+     "sleep?",
+     3.27,
+     3.83
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: where do they sleep?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "The sun shines warm and bright. Lulu keeps her leaf up high, and now it makes a cool, shady sunshade!",
+   "t0": 4.6875,
+   "t1": 12.8125,
+   "v0": 4.791333333333333,
+   "dur": 7.712416666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "sun",
+     0.1,
+     0.51
+    ],
+    [
+     "shines",
+     0.51,
+     1.19
+    ],
+    [
+     "warm",
+     1.19,
+     1.75
+    ],
+    [
+     "and",
+     1.75,
+     1.91
+    ],
+    [
+     "bright.",
+     1.91,
+     2.45
+    ],
+    [
+     "Lulu",
+     3.05,
+     3.33
+    ],
+    [
+     "keeps",
+     3.33,
+     3.61
+    ],
+    [
+     "her",
+     3.61,
+     3.69
+    ],
+    [
+     "leaf",
+     3.69,
+     4.0
+    ],
+    [
+     "up",
+     4.0,
+     4.17
+    ],
+    [
+     "high,",
+     4.17,
+     4.68
+    ],
+    [
+     "and",
+     4.99,
+     5.13
+    ],
+    [
+     "now",
+     5.13,
+     5.44
+    ],
+    [
+     "it",
+     5.44,
+     5.52
+    ],
+    [
+     "makes",
+     5.52,
+     5.77
+    ],
+    [
+     "a",
+     5.77,
+     5.8
+    ],
+    [
+     "cool,",
+     5.8,
+     6.44
+    ],
+    [
+     "shady",
+     6.54,
+     6.99
+    ],
+    [
+     "sunshade!",
+     6.99,
+     7.71
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the leaf is a sunshade now",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Soon the sky turns orange and pink. Then someone big climbs slowly along the branch. It's Lulu's mom!",
+   "t0": 12.8125,
+   "t1": 21.5625,
+   "v0": 13.04375,
+   "dur": 8.078333333333333,
+   "words": [
+    [
+     "Soon",
+     0.01,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.43
+    ],
+    [
+     "sky",
+     0.43,
+     0.96
+    ],
+    [
+     "turns",
+     0.96,
+     1.39
+    ],
+    [
+     "orange",
+     1.39,
+     2.0
+    ],
+    [
+     "and",
+     2.0,
+     2.15
+    ],
+    [
+     "pink.",
+     2.15,
+     2.61
+    ],
+    [
+     "Then",
+     3.05,
+     3.28
+    ],
+    [
+     "someone",
+     3.28,
+     3.7
+    ],
+    [
+     "big",
+     3.7,
+     3.99
+    ],
+    [
+     "climbs",
+     3.99,
+     4.54
+    ],
+    [
+     "slowly",
+     4.54,
+     5.3
+    ],
+    [
+     "along",
+     5.3,
+     5.72
+    ],
+    [
+     "the",
+     5.72,
+     5.8
+    ],
+    [
+     "branch.",
+     5.8,
+     6.37
+    ],
+    [
+     "It's",
+     6.85,
+     7.06
+    ],
+    [
+     "Lulu's",
+     7.06,
+     7.54
+    ],
+    [
+     "mom!",
+     7.54,
+     8.078
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sunset: Lulu's mom arrives",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Hello, Lulu's mom! The sun is going down. Where do orangutans sleep, so high up in the trees?",
+   "t0": 21.5625,
+   "t1": 28.4375,
+   "v0": 21.662083333333335,
+   "dur": 6.326791666666667,
+   "words": [
+    [
+     "Hello,",
+     0.01,
+     0.51
+    ],
+    [
+     "Lulu's",
+     0.51,
+     0.91
+    ],
+    [
+     "mom!",
+     0.91,
+     1.32
+    ],
+    [
+     "The",
+     1.71,
+     1.78
+    ],
+    [
+     "sun",
+     1.78,
+     2.08
+    ],
+    [
+     "is",
+     2.08,
+     2.23
+    ],
+    [
+     "going",
+     2.23,
+     2.57
+    ],
+    [
+     "down.",
+     2.57,
+     3.04
+    ],
+    [
+     "Where",
+     3.49,
+     3.58
+    ],
+    [
+     "do",
+     3.58,
+     3.75
+    ],
+    [
+     "orangutans",
+     3.75,
+     4.45
+    ],
+    [
+     "sleep,",
+     4.45,
+     4.91
+    ],
+    [
+     "so",
+     4.91,
+     5.12
+    ],
+    [
+     "high",
+     5.12,
+     5.47
+    ],
+    [
+     "up",
+     5.47,
+     5.58
+    ],
+    [
+     "in",
+     5.58,
+     5.65
+    ],
+    [
+     "the",
+     5.65,
+     5.72
+    ],
+    [
+     "trees?",
+     5.72,
+     6.327
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: where do they sleep?",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Lulu's mom bends leafy branches down, and weaves them into a big, round bowl. She is building a nest!",
+   "t0": 28.4375,
+   "t1": 36.875,
+   "v0": 28.528875000000003,
+   "dur": 8.009375,
+   "words": [
+    [
+     "Lulu's",
+     0.01,
+     0.58
+    ],
+    [
+     "mom",
+     0.58,
+     1.04
+    ],
+    [
+     "bends",
+     1.04,
+     1.47
+    ],
+    [
+     "leafy",
+     1.47,
+     1.86
+    ],
+    [
+     "branches",
+     1.86,
+     2.46
+    ],
+    [
+     "down,",
+     2.46,
+     2.99
+    ],
+    [
+     "and",
+     3.3,
+     3.42
+    ],
+    [
+     "weaves",
+     3.42,
+     3.93
+    ],
+    [
+     "them",
+     3.93,
+     4.09
+    ],
+    [
+     "into",
+     4.09,
+     4.37
+    ],
+    [
+     "a",
+     4.37,
+     4.43
+    ],
+    [
+     "big,",
+     4.43,
+     4.95
+    ],
+    [
+     "round",
+     4.95,
+     5.42
+    ],
+    [
+     "bowl.",
+     5.42,
+     5.91
+    ],
+    [
+     "She",
+     6.62,
+     6.78
+    ],
+    [
+     "is",
+     6.78,
+     6.94
+    ],
+    [
+     "building",
+     6.94,
+     7.36
+    ],
+    [
+     "a",
+     7.36,
+     7.39
+    ],
+    [
+     "nest!",
+     7.39,
+     8.009
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mom bends branches into a nest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Orangutans sleep in nests of leafy branches, high up in the trees. They build a new nest almost every night!",
+   "t0": 36.875,
+   "t1": 45.625,
+   "v0": 37.078250000000004,
+   "dur": 8.325708333333333,
+   "words": [
+    [
+     "Orangutans",
+     0.0,
+     0.9
+    ],
+    [
+     "sleep",
+     0.9,
+     1.43
+    ],
+    [
+     "in",
+     1.43,
+     1.59
+    ],
+    [
+     "nests",
+     1.59,
+     1.96
+    ],
+    [
+     "of",
+     1.96,
+     2.09
+    ],
+    [
+     "leafy",
+     2.09,
+     2.51
+    ],
+    [
+     "branches,",
+     2.51,
+     3.26
+    ],
+    [
+     "high",
+     3.55,
+     3.94
+    ],
+    [
+     "up",
+     3.94,
+     4.15
+    ],
+    [
+     "in",
+     4.15,
+     4.26
+    ],
+    [
+     "the",
+     4.26,
+     4.33
+    ],
+    [
+     "trees.",
+     4.33,
+     5.01
+    ],
+    [
+     "They",
+     5.58,
+     5.76
+    ],
+    [
+     "build",
+     5.76,
+     6.06
+    ],
+    [
+     "a",
+     6.06,
+     6.09
+    ],
+    [
+     "new",
+     6.09,
+     6.35
+    ],
+    [
+     "nest",
+     6.35,
+     6.9
+    ],
+    [
+     "almost",
+     6.9,
+     7.48
+    ],
+    [
+     "every",
+     7.48,
+     7.85
+    ],
+    [
+     "night!",
+     7.85,
+     8.326
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: nests of leafy branches, a new one almost every night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Lulu watches her mom very closely. Then she bends a little leafy branch too, just the same way.",
+   "t0": 45.625,
+   "t1": 53.4375,
+   "v0": 45.943958333333335,
+   "dur": 7.247,
+   "words": [
+    [
+     "Lulu",
+     0.01,
+     0.39
+    ],
+    [
+     "watches",
+     0.39,
+     0.92
+    ],
+    [
+     "her",
+     0.92,
+     1.02
+    ],
+    [
+     "mom",
+     1.02,
+     1.56
+    ],
+    [
+     "very",
+     1.56,
+     1.97
+    ],
+    [
+     "closely.",
+     1.97,
+     2.72
+    ],
+    [
+     "Then",
+     3.3,
+     3.52
+    ],
+    [
+     "she",
+     3.52,
+     3.72
+    ],
+    [
+     "bends",
+     3.72,
+     4.14
+    ],
+    [
+     "a",
+     4.14,
+     4.18
+    ],
+    [
+     "little",
+     4.18,
+     4.43
+    ],
+    [
+     "leafy",
+     4.43,
+     4.84
+    ],
+    [
+     "branch",
+     4.84,
+     5.34
+    ],
+    [
+     "too,",
+     5.34,
+     5.82
+    ],
+    [
+     "just",
+     6.09,
+     6.42
+    ],
+    [
+     "the",
+     6.42,
+     6.48
+    ],
+    [
+     "same",
+     6.48,
+     6.92
+    ],
+    [
+     "way.",
+     6.92,
+     7.247
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Lulu copies her mom",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Lulu's mom is teaching her! A young orangutan learns from her mom how to find fruit, and how to build a nest.",
+   "t0": 53.4375,
+   "t1": 61.875,
+   "v0": 53.730958333333334,
+   "dur": 7.921916666666666,
+   "words": [
+    [
+     "Lulu's",
+     0.01,
+     0.55
+    ],
+    [
+     "mom",
+     0.55,
+     0.99
+    ],
+    [
+     "is",
+     0.99,
+     1.16
+    ],
+    [
+     "teaching",
+     1.16,
+     1.66
+    ],
+    [
+     "her!",
+     1.66,
+     1.96
+    ],
+    [
+     "A",
+     2.57,
+     2.62
+    ],
+    [
+     "young",
+     2.62,
+     3.01
+    ],
+    [
+     "orangutan",
+     3.01,
+     3.87
+    ],
+    [
+     "learns",
+     3.87,
+     4.33
+    ],
+    [
+     "from",
+     4.33,
+     4.46
+    ],
+    [
+     "her",
+     4.46,
+     4.56
+    ],
+    [
+     "mom",
+     4.56,
+     5.03
+    ],
+    [
+     "how",
+     5.03,
+     5.27
+    ],
+    [
+     "to",
+     5.27,
+     5.34
+    ],
+    [
+     "find",
+     5.34,
+     5.69
+    ],
+    [
+     "fruit,",
+     5.69,
+     6.26
+    ],
+    [
+     "and",
+     6.55,
+     6.69
+    ],
+    [
+     "how",
+     6.69,
+     6.93
+    ],
+    [
+     "to",
+     6.93,
+     7.01
+    ],
+    [
+     "build",
+     7.01,
+     7.27
+    ],
+    [
+     "a",
+     7.27,
+     7.32
+    ],
+    [
+     "nest.",
+     7.32,
+     7.92
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: her mom teaches her",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "And Lulu will stay with her mom for many years, until she knows how to do it all by herself.",
+   "t0": 61.875,
+   "t1": 67.8125,
+   "v0": 62.192875,
+   "dur": 5.133416666666666,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.13
+    ],
+    [
+     "Lulu",
+     0.13,
+     0.55
+    ],
+    [
+     "will",
+     0.55,
+     0.69
+    ],
+    [
+     "stay",
+     0.69,
+     1.0
+    ],
+    [
+     "with",
+     1.0,
+     1.14
+    ],
+    [
+     "her",
+     1.14,
+     1.22
+    ],
+    [
+     "mom",
+     1.22,
+     1.61
+    ],
+    [
+     "for",
+     1.61,
+     1.75
+    ],
+    [
+     "many",
+     1.75,
+     2.02
+    ],
+    [
+     "years,",
+     2.02,
+     2.47
+    ],
+    [
+     "until",
+     2.87,
+     3.06
+    ],
+    [
+     "she",
+     3.06,
+     3.22
+    ],
+    [
+     "knows",
+     3.22,
+     3.55
+    ],
+    [
+     "how",
+     3.55,
+     3.72
+    ],
+    [
+     "to",
+     3.72,
+     3.81
+    ],
+    [
+     "do",
+     3.81,
+     4.02
+    ],
+    [
+     "it",
+     4.02,
+     4.1
+    ],
+    [
+     "all",
+     4.1,
+     4.3
+    ],
+    [
+     "by",
+     4.3,
+     4.51
+    ],
+    [
+     "herself.",
+     4.51,
+     5.13
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: many years with mom",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Last of all, Lulu lays her big leaf over the top of the nest, like a roof, in case the rain comes back.",
+   "t0": 67.8125,
+   "t1": 75.9375,
+   "v0": 67.86629166666667,
+   "dur": 7.697541666666667,
+   "words": [
+    [
+     "Last",
+     0.01,
+     0.45
+    ],
+    [
+     "of",
+     0.45,
+     0.54
+    ],
+    [
+     "all,",
+     0.54,
+     0.93
+    ],
+    [
+     "Lulu",
+     1.06,
+     1.54
+    ],
+    [
+     "lays",
+     1.54,
+     1.87
+    ],
+    [
+     "her",
+     1.87,
+     1.97
+    ],
+    [
+     "big",
+     1.97,
+     2.34
+    ],
+    [
+     "leaf",
+     2.34,
+     2.73
+    ],
+    [
+     "over",
+     2.73,
+     2.9
+    ],
+    [
+     "the",
+     2.9,
+     2.99
+    ],
+    [
+     "top",
+     2.99,
+     3.4
+    ],
+    [
+     "of",
+     3.4,
+     3.51
+    ],
+    [
+     "the",
+     3.51,
+     3.61
+    ],
+    [
+     "nest,",
+     3.61,
+     4.23
+    ],
+    [
+     "like",
+     4.57,
+     4.76
+    ],
+    [
+     "a",
+     4.76,
+     4.81
+    ],
+    [
+     "roof,",
+     4.81,
+     5.35
+    ],
+    [
+     "in",
+     5.79,
+     5.94
+    ],
+    [
+     "case",
+     5.94,
+     6.3
+    ],
+    [
+     "the",
+     6.3,
+     6.41
+    ],
+    [
+     "rain",
+     6.41,
+     6.84
+    ],
+    [
+     "comes",
+     6.84,
+     7.22
+    ],
+    [
+     "back.",
+     7.22,
+     7.698
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the leaf roof (callback)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "So that's why orangutans use leaf umbrellas: to keep dry in the rain! And a big leaf makes a fine roof, too.",
+   "t0": 75.9375,
+   "t1": 84.6875,
+   "v0": 76.10383333333334,
+   "dur": 8.260291666666667,
+   "words": [
+    [
+     "So",
+     0.0,
+     0.16
+    ],
+    [
+     "that's",
+     0.16,
+     0.52
+    ],
+    [
+     "why",
+     0.52,
+     0.89
+    ],
+    [
+     "orangutans",
+     0.89,
+     1.83
+    ],
+    [
+     "use",
+     1.83,
+     2.07
+    ],
+    [
+     "leaf",
+     2.07,
+     2.37
+    ],
+    [
+     "umbrellas:",
+     2.37,
+     3.25
+    ],
+    [
+     "to",
+     3.7,
+     3.82
+    ],
+    [
+     "keep",
+     3.82,
+     4.12
+    ],
+    [
+     "dry",
+     4.12,
+     4.47
+    ],
+    [
+     "in",
+     4.47,
+     4.61
+    ],
+    [
+     "the",
+     4.61,
+     4.7
+    ],
+    [
+     "rain!",
+     4.7,
+     5.25
+    ],
+    [
+     "And",
+     5.7,
+     5.83
+    ],
+    [
+     "a",
+     5.83,
+     5.87
+    ],
+    [
+     "big",
+     5.87,
+     6.24
+    ],
+    [
+     "leaf",
+     6.24,
+     6.63
+    ],
+    [
+     "makes",
+     6.63,
+     6.9
+    ],
+    [
+     "a",
+     6.9,
+     6.93
+    ],
+    [
+     "fine",
+     6.93,
+     7.4
+    ],
+    [
+     "roof,",
+     7.4,
+     7.74
+    ],
+    [
+     "too.",
+     7.74,
+     8.26
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: the answer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Lulu curls up in her soft nest, under her leaf roof, and closes her sleepy eyes. Good night, Lulu!",
+   "t0": 84.6875,
+   "t1": 92.70675000000001,
+   "v0": 84.90412500000001,
+   "dur": 7.382625,
+   "words": [
+    [
+     "Lulu",
+     0.0,
+     0.4
+    ],
+    [
+     "curls",
+     0.4,
+     0.84
+    ],
+    [
+     "up",
+     0.84,
+     0.99
+    ],
+    [
+     "in",
+     0.99,
+     1.06
+    ],
+    [
+     "her",
+     1.06,
+     1.18
+    ],
+    [
+     "soft",
+     1.18,
+     1.65
+    ],
+    [
+     "nest,",
+     1.65,
+     2.12
+    ],
+    [
+     "under",
+     2.27,
+     2.49
+    ],
+    [
+     "her",
+     2.49,
+     2.63
+    ],
+    [
+     "leaf",
+     2.63,
+     2.99
+    ],
+    [
+     "roof,",
+     2.99,
+     3.43
+    ],
+    [
+     "and",
+     3.53,
+     3.73
+    ],
+    [
+     "closes",
+     3.73,
+     4.29
+    ],
+    [
+     "her",
+     4.29,
+     4.4
+    ],
+    [
+     "sleepy",
+     4.4,
+     4.94
+    ],
+    [
+     "eyes.",
+     4.94,
+     5.5
+    ],
+    [
+     "Good",
+     6.14,
+     6.34
+    ],
+    [
+     "night,",
+     6.34,
+     6.85
+    ],
+    [
+     "Lulu!",
+     6.85,
+     7.38
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Lulu falls asleep in her nest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

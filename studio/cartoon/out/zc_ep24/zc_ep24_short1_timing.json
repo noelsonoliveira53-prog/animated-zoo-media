@@ -1,0 +1,1734 @@
+{
+ "id": "zc_ep24_short1",
+ "total": 88.76758333333339,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75
+ ],
+ "plan": {
+  "length": 88.8,
+  "shots": 16,
+  "visual_changes": 75,
+  "mean_gap": 1.18,
+  "longest_gap": 3.63,
+  "longest_gap_at": 76.2,
+  "over_6s": [],
+  "places": [
+   "meadow",
+   "zoo",
+   "barn",
+   "zoo_eve",
+   "farm"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 9,
+  "longest_without_question": 21.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.55,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "182/182",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 23.8,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board hook: where are its eyes?"
+  ],
+  [
+   1.24,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   1.76,
+   "word",
+   "?"
+  ],
+  [
+   2.19,
+   "new place",
+   "the green meadow secret 1"
+  ],
+  [
+   2.21,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   3.39,
+   "word",
+   "1"
+  ],
+  [
+   5.0,
+   "action",
+   "clover nods"
+  ],
+  [
+   6.46,
+   "word",
+   "?"
+  ],
+  [
+   6.88,
+   "new shot",
+   "the green meadow question 1a"
+  ],
+  [
+   8.6,
+   "sign",
+   "FRONT"
+  ],
+  [
+   8.95,
+   "sign",
+   "SIDES"
+  ],
+  [
+   12.01,
+   "thinking dot",
+   "1"
+  ],
+  [
+   12.68,
+   "thinking dot",
+   "2"
+  ],
+  [
+   13.36,
+   "thinking dot",
+   "3"
+  ],
+  [
+   13.84,
+   "answer",
+   "SIDES"
+  ],
+  [
+   15.0,
+   "new place",
+   "the picture board board: eyes on the sides"
+  ],
+  [
+   15.52,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   15.52,
+   "word",
+   "SIDES!"
+  ],
+  [
+   18.12,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.69,
+   "new shot",
+   "the picture board board: all the way around"
+  ],
+  [
+   20.3,
+   "action",
+   "the seeing fan grows all around her"
+  ],
+  [
+   21.69,
+   "word",
+   "ALL AROUND!"
+  ],
+  [
+   24.38,
+   "new shot",
+   "the picture board board: the bird behind"
+  ],
+  [
+   25.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.56,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   27.56,
+   "word",
+   "WOW!"
+  ],
+  [
+   28.44,
+   "new place",
+   "the zoo gate look to the side"
+  ],
+  [
+   29.32,
+   "action",
+   "milo hops"
+  ],
+  [
+   31.53,
+   "action",
+   "milo hops"
+  ],
+  [
+   31.53,
+   "word",
+   "TRY IT!"
+  ],
+  [
+   33.77,
+   "action",
+   "milo hops"
+  ],
+  [
+   35.62,
+   "new place",
+   "the green meadow the flock's eyes"
+  ],
+  [
+   35.79,
+   "action",
+   "woolly nods"
+  ],
+  [
+   36.25,
+   "action",
+   "daisy nods"
+  ],
+  [
+   39.21,
+   "word",
+   "TOO!"
+  ],
+  [
+   40.0,
+   "new place",
+   "the picture board question 1b"
+  ],
+  [
+   43.51,
+   "sign",
+   "YES"
+  ],
+  [
+   43.86,
+   "sign",
+   "NO"
+  ],
+  [
+   45.04,
+   "thinking dot",
+   "1"
+  ],
+  [
+   45.72,
+   "thinking dot",
+   "2"
+  ],
+  [
+   46.39,
+   "thinking dot",
+   "3"
+  ],
+  [
+   46.88,
+   "answer",
+   "YES"
+  ],
+  [
+   48.12,
+   "new shot",
+   "the picture board board: the tiny spot"
+  ],
+  [
+   49.25,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   50.62,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   50.62,
+   "word",
+   "TINY SPOT!"
+  ],
+  [
+   53.12,
+   "new place",
+   "inside the cosy barn question 1c"
+  ],
+  [
+   54.77,
+   "sign",
+   "AROUND"
+  ],
+  [
+   55.12,
+   "sign",
+   "FRONT"
+  ],
+  [
+   58.34,
+   "thinking dot",
+   "1"
+  ],
+  [
+   59.01,
+   "thinking dot",
+   "2"
+  ],
+  [
+   59.68,
+   "thinking dot",
+   "3"
+  ],
+  [
+   60.17,
+   "answer",
+   "AROUND"
+  ],
+  [
+   61.25,
+   "new shot",
+   "inside the cosy barn almost all around"
+  ],
+  [
+   61.27,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   62.63,
+   "word",
+   "AROUND!"
+  ],
+  [
+   64.47,
+   "action",
+   "clover nods"
+  ],
+  [
+   66.88,
+   "new place",
+   "the zoo at sunset turn around slowly"
+  ],
+  [
+   66.93,
+   "action",
+   "milo hops"
+  ],
+  [
+   67.53,
+   "word",
+   "SLOWLY!"
+  ],
+  [
+   69.44,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.81,
+   "new place",
+   "the green meadow say it: all around"
+  ],
+  [
+   73.04,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.31,
+   "action",
+   "clover nods"
+  ],
+  [
+   76.25,
+   "new place",
+   "the farm question 1d"
+  ],
+  [
+   79.88,
+   "sign",
+   "YES"
+  ],
+  [
+   80.23,
+   "sign",
+   "NO"
+  ],
+  [
+   81.66,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.33,
+   "thinking dot",
+   "2"
+  ],
+  [
+   83.01,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.49,
+   "answer",
+   "YES"
+  ],
+  [
+   84.69,
+   "new shot",
+   "the farm great job 1"
+  ],
+  [
+   84.71,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   86.65,
+   "action",
+   "clover hops"
+  ],
+  [
+   86.65,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "paper",
+   "say": "Where are a sheep's eyes?",
+   "t0": 0.0,
+   "t1": 2.1875,
+   "v0": 0.42,
+   "dur": 1.3395416666666666,
+   "words": [
+    [
+     "Where",
+     0.0,
+     0.25
+    ],
+    [
+     "are",
+     0.25,
+     0.36
+    ],
+    [
+     "a",
+     0.36,
+     0.39
+    ],
+    [
+     "sheep's",
+     0.39,
+     0.82
+    ],
+    [
+     "eyes?",
+     0.82,
+     1.34
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: where are its eyes?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Seeing secret number one! Look at Clover's eyes. Where are they?",
+   "t0": 2.1875,
+   "t1": 6.875,
+   "v0": 2.299541666666667,
+   "dur": 4.163541666666666,
+   "words": [
+    [
+     "Seeing",
+     0.01,
+     0.38
+    ],
+    [
+     "secret",
+     0.38,
+     0.82
+    ],
+    [
+     "number",
+     0.82,
+     1.09
+    ],
+    [
+     "one!",
+     1.09,
+     1.57
+    ],
+    [
+     "Look",
+     1.91,
+     2.07
+    ],
+    [
+     "at",
+     2.07,
+     2.15
+    ],
+    [
+     "Clover's",
+     2.15,
+     2.7
+    ],
+    [
+     "eyes.",
+     2.7,
+     3.25
+    ],
+    [
+     "Where",
+     3.43,
+     3.66
+    ],
+    [
+     "are",
+     3.66,
+     3.81
+    ],
+    [
+     "they?",
+     3.81,
+     4.16
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Hmm. Are her eyes on the front of her face, or on the sides of her head?",
+   "t0": 6.875,
+   "t1": 15.0,
+   "v0": 7.0030833333333335,
+   "dur": 4.519625,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Are",
+     0.67,
+     0.76
+    ],
+    [
+     "her",
+     0.76,
+     0.99
+    ],
+    [
+     "eyes",
+     0.99,
+     1.44
+    ],
+    [
+     "on",
+     1.44,
+     1.54
+    ],
+    [
+     "the",
+     1.54,
+     1.6
+    ],
+    [
+     "front",
+     1.6,
+     1.87
+    ],
+    [
+     "of",
+     1.87,
+     1.94
+    ],
+    [
+     "her",
+     1.94,
+     2.04
+    ],
+    [
+     "face,",
+     2.04,
+     2.61
+    ],
+    [
+     "or",
+     2.93,
+     3.18
+    ],
+    [
+     "on",
+     3.18,
+     3.32
+    ],
+    [
+     "the",
+     3.32,
+     3.39
+    ],
+    [
+     "sides",
+     3.39,
+     3.87
+    ],
+    [
+     "of",
+     3.87,
+     3.95
+    ],
+    [
+     "her",
+     3.95,
+     4.09
+    ],
+    [
+     "head?",
+     4.09,
+     4.52
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "On the sides! Clover has one eye on each side of her head.",
+   "t0": 15.0,
+   "t1": 19.6875,
+   "v0": 15.262708333333334,
+   "dur": 3.984541666666667,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.19
+    ],
+    [
+     "the",
+     0.19,
+     0.26
+    ],
+    [
+     "sides!",
+     0.26,
+     1.02
+    ],
+    [
+     "Clover",
+     1.36,
+     1.85
+    ],
+    [
+     "has",
+     1.85,
+     2.09
+    ],
+    [
+     "one",
+     2.09,
+     2.38
+    ],
+    [
+     "eye",
+     2.38,
+     2.73
+    ],
+    [
+     "on",
+     2.73,
+     2.86
+    ],
+    [
+     "each",
+     2.86,
+     3.14
+    ],
+    [
+     "side",
+     3.14,
+     3.44
+    ],
+    [
+     "of",
+     3.44,
+     3.51
+    ],
+    [
+     "her",
+     3.51,
+     3.6
+    ],
+    [
+     "head.",
+     3.6,
+     3.98
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: eyes on the sides",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "So she can see almost all the way around, without turning her head!",
+   "t0": 19.6875,
+   "t1": 24.375,
+   "v0": 19.787250000000004,
+   "dur": 4.236041666666667,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.16
+    ],
+    [
+     "she",
+     0.16,
+     0.34
+    ],
+    [
+     "can",
+     0.34,
+     0.51
+    ],
+    [
+     "see",
+     0.51,
+     0.79
+    ],
+    [
+     "almost",
+     0.79,
+     1.28
+    ],
+    [
+     "all",
+     1.28,
+     1.57
+    ],
+    [
+     "the",
+     1.57,
+     1.65
+    ],
+    [
+     "way",
+     1.65,
+     1.9
+    ],
+    [
+     "around,",
+     1.9,
+     2.52
+    ],
+    [
+     "without",
+     2.85,
+     3.23
+    ],
+    [
+     "turning",
+     3.23,
+     3.61
+    ],
+    [
+     "her",
+     3.61,
+     3.77
+    ],
+    [
+     "head!",
+     3.77,
+     4.236
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: all the way around",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "She can even see this little bird, behind her. Wow!",
+   "t0": 24.375,
+   "t1": 28.4375,
+   "v0": 24.563291666666675,
+   "dur": 3.506875,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.19
+    ],
+    [
+     "can",
+     0.19,
+     0.33
+    ],
+    [
+     "even",
+     0.33,
+     0.62
+    ],
+    [
+     "see",
+     0.62,
+     0.91
+    ],
+    [
+     "this",
+     0.91,
+     1.11
+    ],
+    [
+     "little",
+     1.11,
+     1.29
+    ],
+    [
+     "bird,",
+     1.29,
+     1.72
+    ],
+    [
+     "behind",
+     1.72,
+     2.19
+    ],
+    [
+     "her.",
+     2.19,
+     2.46
+    ],
+    [
+     "Wow!",
+     3.0,
+     3.507
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the bird behind",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Can you look to the side, without turning your head? Try it!",
+   "t0": 28.4375,
+   "t1": 35.625,
+   "v0": 28.61016666666668,
+   "dur": 3.636,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.36
+    ],
+    [
+     "look",
+     0.36,
+     0.52
+    ],
+    [
+     "to",
+     0.52,
+     0.63
+    ],
+    [
+     "the",
+     0.63,
+     0.71
+    ],
+    [
+     "side,",
+     0.71,
+     1.29
+    ],
+    [
+     "without",
+     1.29,
+     1.71
+    ],
+    [
+     "turning",
+     1.71,
+     2.05
+    ],
+    [
+     "your",
+     2.05,
+     2.16
+    ],
+    [
+     "head?",
+     2.16,
+     2.55
+    ],
+    [
+     "Try",
+     2.92,
+     3.27
+    ],
+    [
+     "it!",
+     3.27,
+     3.636
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "look to the side",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Woolly and Daisy have eyes on the sides of their heads, too.",
+   "t0": 35.625,
+   "t1": 40.0,
+   "v0": 35.78616666666668,
+   "dur": 3.8959166666666665,
+   "words": [
+    [
+     "Woolly",
+     0.0,
+     0.33
+    ],
+    [
+     "and",
+     0.33,
+     0.46
+    ],
+    [
+     "Daisy",
+     0.46,
+     0.99
+    ],
+    [
+     "have",
+     1.2,
+     1.35
+    ],
+    [
+     "eyes",
+     1.35,
+     1.87
+    ],
+    [
+     "on",
+     1.87,
+     1.98
+    ],
+    [
+     "the",
+     1.98,
+     2.05
+    ],
+    [
+     "sides",
+     2.05,
+     2.52
+    ],
+    [
+     "of",
+     2.52,
+     2.6
+    ],
+    [
+     "their",
+     2.6,
+     2.74
+    ],
+    [
+     "heads,",
+     2.74,
+     3.29
+    ],
+    [
+     "too.",
+     3.42,
+     3.896
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the flock's eyes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Is there a tiny spot, that she cannot see? Yes, or no?",
+   "t0": 40.0,
+   "t1": 48.125,
+   "v0": 40.222083333333345,
+   "dur": 4.3345,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "Is",
+     0.45,
+     0.64
+    ],
+    [
+     "there",
+     0.64,
+     0.77
+    ],
+    [
+     "a",
+     0.77,
+     0.81
+    ],
+    [
+     "tiny",
+     0.81,
+     1.27
+    ],
+    [
+     "spot,",
+     1.27,
+     1.73
+    ],
+    [
+     "that",
+     1.73,
+     1.87
+    ],
+    [
+     "she",
+     1.87,
+     1.99
+    ],
+    [
+     "cannot",
+     1.99,
+     2.42
+    ],
+    [
+     "see?",
+     2.42,
+     2.83
+    ],
+    [
+     "Yes,",
+     3.29,
+     3.75
+    ],
+    [
+     "or",
+     3.75,
+     3.92
+    ],
+    [
+     "no?",
+     3.92,
+     4.33
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Yes! Right behind her, there is a tiny spot she cannot see.",
+   "t0": 48.125,
+   "t1": 53.125,
+   "v0": 48.296583333333345,
+   "dur": 4.332125,
+   "words": [
+    [
+     "Yes!",
+     0.02,
+     0.59
+    ],
+    [
+     "Right",
+     0.72,
+     0.95
+    ],
+    [
+     "behind",
+     0.95,
+     1.38
+    ],
+    [
+     "her,",
+     1.38,
+     1.66
+    ],
+    [
+     "there",
+     1.99,
+     2.15
+    ],
+    [
+     "is",
+     2.15,
+     2.27
+    ],
+    [
+     "a",
+     2.27,
+     2.32
+    ],
+    [
+     "tiny",
+     2.32,
+     2.88
+    ],
+    [
+     "spot",
+     2.88,
+     3.29
+    ],
+    [
+     "she",
+     3.29,
+     3.43
+    ],
+    [
+     "cannot",
+     3.43,
+     3.9
+    ],
+    [
+     "see.",
+     3.9,
+     4.33
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "board: the tiny spot",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "Hmm. Does Clover see almost all the way around, or only in front?",
+   "t0": 53.125,
+   "t1": 61.25,
+   "v0": 53.16870833333334,
+   "dur": 4.6822083333333335,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Does",
+     0.66,
+     0.87
+    ],
+    [
+     "Clover",
+     0.87,
+     1.37
+    ],
+    [
+     "see",
+     1.37,
+     1.6
+    ],
+    [
+     "almost",
+     1.6,
+     1.97
+    ],
+    [
+     "all",
+     1.97,
+     2.17
+    ],
+    [
+     "the",
+     2.17,
+     2.25
+    ],
+    [
+     "way",
+     2.25,
+     2.5
+    ],
+    [
+     "around,",
+     2.5,
+     3.06
+    ],
+    [
+     "or",
+     3.33,
+     3.58
+    ],
+    [
+     "only",
+     3.58,
+     3.96
+    ],
+    [
+     "in",
+     3.96,
+     4.09
+    ],
+    [
+     "front?",
+     4.09,
+     4.68
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn",
+   "say": "Almost all the way around! Sheep see so much, without turning their heads.",
+   "t0": 61.25,
+   "t1": 66.875,
+   "v0": 61.59091666666668,
+   "dur": 4.789583333333334,
+   "words": [
+    [
+     "Almost",
+     0.0,
+     0.51
+    ],
+    [
+     "all",
+     0.51,
+     0.71
+    ],
+    [
+     "the",
+     0.71,
+     0.78
+    ],
+    [
+     "way",
+     0.78,
+     1.04
+    ],
+    [
+     "around!",
+     1.04,
+     1.59
+    ],
+    [
+     "Sheep",
+     2.07,
+     2.37
+    ],
+    [
+     "see",
+     2.37,
+     2.63
+    ],
+    [
+     "so",
+     2.63,
+     2.88
+    ],
+    [
+     "much,",
+     2.88,
+     3.34
+    ],
+    [
+     "without",
+     3.34,
+     3.7
+    ],
+    [
+     "turning",
+     3.7,
+     4.08
+    ],
+    [
+     "their",
+     4.08,
+     4.23
+    ],
+    [
+     "heads.",
+     4.23,
+     4.79
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "almost all around",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Turn around slowly, and look all around you!",
+   "t0": 66.875,
+   "t1": 72.8125,
+   "v0": 66.92050000000002,
+   "dur": 2.7663333333333333,
+   "words": [
+    [
+     "Turn",
+     0.01,
+     0.27
+    ],
+    [
+     "around",
+     0.27,
+     0.61
+    ],
+    [
+     "slowly,",
+     0.61,
+     1.27
+    ],
+    [
+     "and",
+     1.51,
+     1.67
+    ],
+    [
+     "look",
+     1.67,
+     1.85
+    ],
+    [
+     "all",
+     1.85,
+     2.17
+    ],
+    [
+     "around",
+     2.17,
+     2.52
+    ],
+    [
+     "you!",
+     2.52,
+     2.766
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "turn around slowly",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "meadow",
+   "say": "Say it with me. Sheep see almost all around!",
+   "t0": 72.8125,
+   "t1": 76.25,
+   "v0": 73.02683333333336,
+   "dur": 2.8826666666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.91
+    ],
+    [
+     "Sheep",
+     1.21,
+     1.51
+    ],
+    [
+     "see",
+     1.51,
+     1.72
+    ],
+    [
+     "almost",
+     1.72,
+     2.09
+    ],
+    [
+     "all",
+     2.09,
+     2.28
+    ],
+    [
+     "around!",
+     2.28,
+     2.88
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: all around",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Quick check! Are Clover's eyes on the sides of her head? Yes, or no?",
+   "t0": 76.25,
+   "t1": 84.6875,
+   "v0": 76.44950000000003,
+   "dur": 4.724708333333333,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.21
+    ],
+    [
+     "check!",
+     0.21,
+     0.72
+    ],
+    [
+     "Are",
+     0.72,
+     0.83
+    ],
+    [
+     "Clover's",
+     0.83,
+     1.42
+    ],
+    [
+     "eyes",
+     1.42,
+     1.86
+    ],
+    [
+     "on",
+     1.86,
+     1.96
+    ],
+    [
+     "the",
+     1.96,
+     2.03
+    ],
+    [
+     "sides",
+     2.03,
+     2.45
+    ],
+    [
+     "of",
+     2.45,
+     2.51
+    ],
+    [
+     "her",
+     2.51,
+     2.61
+    ],
+    [
+     "head?",
+     2.61,
+     2.99
+    ],
+    [
+     "Yes,",
+     3.43,
+     4.01
+    ],
+    [
+     "or",
+     4.01,
+     4.28
+    ],
+    [
+     "no?",
+     4.28,
+     4.72
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "farm",
+   "say": "Yes! On the sides. Great job, friends!",
+   "t0": 84.6875,
+   "t1": 88.36758333333339,
+   "v0": 84.91420833333338,
+   "dur": 3.033375,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.52
+    ],
+    [
+     "On",
+     0.52,
+     0.69
+    ],
+    [
+     "the",
+     0.69,
+     0.76
+    ],
+    [
+     "sides.",
+     0.76,
+     1.45
+    ],
+    [
+     "Great",
+     1.74,
+     2.01
+    ],
+    [
+     "job,",
+     2.01,
+     2.4
+    ],
+    [
+     "friends!",
+     2.4,
+     3.03
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

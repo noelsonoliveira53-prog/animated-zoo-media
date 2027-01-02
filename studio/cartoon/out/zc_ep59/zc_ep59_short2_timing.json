@@ -1,0 +1,2233 @@
+{
+ "id": "zc_ep59_short2",
+ "total": 92.8336666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5
+ ],
+ "plan": {
+  "length": 92.8,
+  "shots": 15,
+  "visual_changes": 103,
+  "mean_gap": 0.9,
+  "longest_gap": 4.12,
+  "longest_gap_at": 8.4,
+  "over_6s": [],
+  "places": [
+   "underice",
+   "arctic"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 92.8,
+  "first_words_at": 0.42,
+  "shot_mean": 6.19,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "256/256",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 25.9,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the frozen sea from the side: ice, breathing holes, blue water hook: how long?"
+  ],
+  [
+   0.05,
+   "action",
+   "Selma glides"
+  ],
+  [
+   0.1,
+   "action",
+   "selma paddles"
+  ],
+  [
+   3.71,
+   "word",
+   "?"
+  ],
+  [
+   5.94,
+   "new shot",
+   "the frozen sea from the side: ice, breathing holes, blue water Selma glides"
+  ],
+  [
+   5.99,
+   "action",
+   "Selma glides"
+  ],
+  [
+   6.34,
+   "action",
+   "selma paddles"
+  ],
+  [
+   8.4,
+   "word",
+   "SO QUIET..."
+  ],
+  [
+   12.52,
+   "action",
+   "a flick of her tail"
+  ],
+  [
+   13.75,
+   "new place",
+   "the picture board fact: air out, nose shut"
+  ],
+  [
+   15.67,
+   "action",
+   "the air goes out"
+  ],
+  [
+   17.85,
+   "action",
+   "her nose shuts"
+  ],
+  [
+   18.3,
+   "word",
+   "SHUT!"
+  ],
+  [
+   19.59,
+   "action",
+   "her heart and her blood"
+  ],
+  [
+   20.79,
+   "action",
+   "her heart beats"
+  ],
+  [
+   20.79,
+   "word",
+   "IN HER BLOOD"
+  ],
+  [
+   21.56,
+   "new place",
+   "the snowy Arctic Poppy guards the door"
+  ],
+  [
+   21.58,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   22.13,
+   "word",
+   "I'LL WAIT!"
+  ],
+  [
+   23.3,
+   "action",
+   "poppy looks"
+  ],
+  [
+   24.12,
+   "action",
+   "poppy nods"
+  ],
+  [
+   24.38,
+   "action",
+   "poppy looks"
+  ],
+  [
+   25.46,
+   "action",
+   "poppy looks sleepy"
+  ],
+  [
+   26.25,
+   "new place",
+   "the frozen sea from the side: ice, breathing holes, blue water Selma's lunch"
+  ],
+  [
+   26.3,
+   "action",
+   "Selma swims to lunch"
+  ],
+  [
+   26.35,
+   "action",
+   "little fish and shrimps drift by"
+  ],
+  [
+   26.45,
+   "action",
+   "selma paddles"
+  ],
+  [
+   30.53,
+   "action",
+   "selma nods"
+  ],
+  [
+   30.53,
+   "word",
+   "NIBBLE!"
+  ],
+  [
+   32.72,
+   "word",
+   "LUNCH!"
+  ],
+  [
+   33.75,
+   "new place",
+   "the snowy Arctic Milo: three minutes"
+  ],
+  [
+   35.5,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   35.5,
+   "word",
+   "3 MINUTES"
+  ],
+  [
+   37.89,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.25,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   38.59,
+   "action",
+   "milo hops"
+  ],
+  [
+   39.38,
+   "new place",
+   "the picture board (blue) fact: forty-five minutes"
+  ],
+  [
+   39.48,
+   "action",
+   "the seal swims"
+  ],
+  [
+   41.15,
+   "action",
+   "the clock hand goes round"
+  ],
+  [
+   43.0,
+   "action",
+   "forty-five minutes"
+  ],
+  [
+   43.0,
+   "word",
+   "45 MINUTES!"
+  ],
+  [
+   44.82,
+   "action",
+   "eight little videos"
+  ],
+  [
+   47.19,
+   "new place",
+   "the snowy Arctic Poppy yawns"
+  ],
+  [
+   47.21,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   48.43,
+   "action",
+   "poppy looks sleepy"
+  ],
+  [
+   49.19,
+   "action",
+   "poppy looks"
+  ],
+  [
+   49.67,
+   "action",
+   "poppy looks"
+  ],
+  [
+   49.67,
+   "word",
+   "YAWN!"
+  ],
+  [
+   50.62,
+   "new shot",
+   "the snowy Arctic Selma pops up behind Poppy"
+  ],
+  [
+   50.65,
+   "action",
+   "poppy looks sleepy"
+  ],
+  [
+   50.84,
+   "action",
+   "rings on the water"
+  ],
+  [
+   50.84,
+   "action",
+   "selma pops up through the hole"
+  ],
+  [
+   50.84,
+   "word",
+   "POP!"
+  ],
+  [
+   51.31,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   53.31,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   54.8,
+   "action",
+   "selma bobs in the water"
+  ],
+  [
+   56.82,
+   "action",
+   "poppy hops"
+  ],
+  [
+   57.81,
+   "new shot",
+   "the snowy Arctic Poppy: I was guarding the door"
+  ],
+  [
+   57.83,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   57.88,
+   "action",
+   "poppy hops"
+  ],
+  [
+   57.88,
+   "word",
+   "HEY!"
+  ],
+  [
+   59.64,
+   "action",
+   "poppy nods"
+  ],
+  [
+   60.94,
+   "new shot",
+   "the snowy Arctic gone again"
+  ],
+  [
+   60.99,
+   "action",
+   "poppy walks"
+  ],
+  [
+   63.19,
+   "action",
+   "rings on the water"
+  ],
+  [
+   63.19,
+   "action",
+   "selma slips under the water"
+  ],
+  [
+   63.19,
+   "word",
+   "BLIP!"
+  ],
+  [
+   64.33,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   65.51,
+   "action",
+   "milo flies"
+  ],
+  [
+   65.68,
+   "action",
+   "far pops up through the hole"
+  ],
+  [
+   65.68,
+   "action",
+   "rings on the water"
+  ],
+  [
+   65.68,
+   "word",
+   "POP!"
+  ],
+  [
+   67.85,
+   "action",
+   "far bobs in the water"
+  ],
+  [
+   68.75,
+   "new shot",
+   "the snowy Arctic Selma: lots of doors"
+  ],
+  [
+   68.77,
+   "action",
+   "selma looks happy"
+  ],
+  [
+   68.98,
+   "action",
+   "selma bobs in the water"
+  ],
+  [
+   70.29,
+   "action",
+   "selma nods"
+  ],
+  [
+   71.9,
+   "action",
+   "selma bobs in the water"
+  ],
+  [
+   71.9,
+   "word",
+   "LOTS!"
+  ],
+  [
+   72.8,
+   "action",
+   "rings on the water"
+  ],
+  [
+   73.75,
+   "new place",
+   "the frozen sea from the side: ice, breathing holes, blue water fact: many holes"
+  ],
+  [
+   73.77,
+   "action",
+   "poppy looks wow"
+  ],
+  [
+   73.8,
+   "action",
+   "Selma swims past her holes"
+  ],
+  [
+   73.95,
+   "action",
+   "selma paddles"
+  ],
+  [
+   75.4,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   77.48,
+   "word",
+   "1"
+  ],
+  [
+   77.48,
+   "word",
+   "3"
+  ],
+  [
+   78.32,
+   "word",
+   "2"
+  ],
+  [
+   80.0,
+   "new place",
+   "the snowy Arctic Selma rests on the ice"
+  ],
+  [
+   80.02,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   80.78,
+   "word",
+   "SUNNY!"
+  ],
+  [
+   82.87,
+   "action",
+   "Selma wriggles along"
+  ],
+  [
+   86.17,
+   "action",
+   "selma looks sleepy"
+  ],
+  [
+   87.19,
+   "new shot",
+   "the snowy Arctic Poppy: what are you peeking at?"
+  ],
+  [
+   87.21,
+   "action",
+   "poppy looks happy"
+  ],
+  [
+   88.08,
+   "action",
+   "selma looks"
+  ],
+  [
+   88.08,
+   "action",
+   "selma looks"
+  ],
+  [
+   88.08,
+   "word",
+   "PEEK!"
+  ],
+  [
+   88.55,
+   "action",
+   "selma looks"
+  ],
+  [
+   90.17,
+   "action",
+   "the heap of snow"
+  ],
+  [
+   90.17,
+   "word",
+   "JUST SNOW?"
+  ],
+  [
+   90.48,
+   "action",
+   "poppy nods"
+  ],
+  [
+   90.96,
+   "action",
+   "poppy looks wow"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "underice",
+   "say": "This seal is holding her breath under the ice. How long can she stay down there?",
+   "t0": 0.0,
+   "t1": 5.9375,
+   "v0": 0.42,
+   "dur": 5.073625,
+   "words": [
+    [
+     "This",
+     0.0,
+     0.33
+    ],
+    [
+     "seal",
+     0.33,
+     0.7
+    ],
+    [
+     "is",
+     0.7,
+     0.9
+    ],
+    [
+     "holding",
+     0.9,
+     1.36
+    ],
+    [
+     "her",
+     1.36,
+     1.51
+    ],
+    [
+     "breath",
+     1.51,
+     1.96
+    ],
+    [
+     "under",
+     1.96,
+     2.13
+    ],
+    [
+     "the",
+     2.13,
+     2.29
+    ],
+    [
+     "ice.",
+     2.29,
+     2.77
+    ],
+    [
+     "How",
+     3.29,
+     3.5
+    ],
+    [
+     "long",
+     3.5,
+     3.92
+    ],
+    [
+     "can",
+     3.92,
+     4.06
+    ],
+    [
+     "she",
+     4.06,
+     4.23
+    ],
+    [
+     "stay",
+     4.23,
+     4.49
+    ],
+    [
+     "down",
+     4.49,
+     4.79
+    ],
+    [
+     "there?",
+     4.79,
+     5.07
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how long?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "underice",
+   "say": "Under the ice, everything is blue and quiet. Selma glides along, like a little grey submarine.",
+   "t0": 5.9375,
+   "t1": 13.75,
+   "v0": 6.033625,
+   "dur": 7.300291666666666,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.23
+    ],
+    [
+     "the",
+     0.23,
+     0.38
+    ],
+    [
+     "ice,",
+     0.38,
+     0.88
+    ],
+    [
+     "everything",
+     0.99,
+     1.53
+    ],
+    [
+     "is",
+     1.53,
+     1.68
+    ],
+    [
+     "blue",
+     1.68,
+     2.21
+    ],
+    [
+     "and",
+     2.21,
+     2.37
+    ],
+    [
+     "quiet.",
+     2.37,
+     3.06
+    ],
+    [
+     "Selma",
+     3.7,
+     4.2
+    ],
+    [
+     "glides",
+     4.2,
+     4.77
+    ],
+    [
+     "along,",
+     4.77,
+     5.34
+    ],
+    [
+     "like",
+     5.57,
+     5.73
+    ],
+    [
+     "a",
+     5.73,
+     5.79
+    ],
+    [
+     "little",
+     5.79,
+     6.03
+    ],
+    [
+     "grey",
+     6.03,
+     6.49
+    ],
+    [
+     "submarine.",
+     6.49,
+     7.3
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Selma glides",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Before a dive she blows her air out, whoosh, and her nose shuts tight. She keeps what she needs in her blood!",
+   "t0": 13.75,
+   "t1": 21.5625,
+   "v0": 13.873916666666666,
+   "dur": 7.45625,
+   "words": [
+    [
+     "Before",
+     0.01,
+     0.36
+    ],
+    [
+     "a",
+     0.36,
+     0.4
+    ],
+    [
+     "dive",
+     0.4,
+     0.81
+    ],
+    [
+     "she",
+     0.81,
+     0.99
+    ],
+    [
+     "blows",
+     0.99,
+     1.38
+    ],
+    [
+     "her",
+     1.38,
+     1.53
+    ],
+    [
+     "air",
+     1.53,
+     1.8
+    ],
+    [
+     "out,",
+     1.8,
+     2.16
+    ],
+    [
+     "whoosh,",
+     2.34,
+     2.91
+    ],
+    [
+     "and",
+     2.91,
+     3.3
+    ],
+    [
+     "her",
+     3.3,
+     3.39
+    ],
+    [
+     "nose",
+     3.39,
+     3.98
+    ],
+    [
+     "shuts",
+     3.98,
+     4.43
+    ],
+    [
+     "tight.",
+     4.43,
+     4.97
+    ],
+    [
+     "She",
+     5.54,
+     5.72
+    ],
+    [
+     "keeps",
+     5.72,
+     6.05
+    ],
+    [
+     "what",
+     6.05,
+     6.21
+    ],
+    [
+     "she",
+     6.21,
+     6.39
+    ],
+    [
+     "needs",
+     6.39,
+     6.74
+    ],
+    [
+     "in",
+     6.74,
+     6.81
+    ],
+    [
+     "her",
+     6.81,
+     6.92
+    ],
+    [
+     "blood!",
+     6.92,
+     7.456
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: air out, nose shut",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "I'll wait right here, next to her door. She'll be back any second. Any second now...",
+   "t0": 21.5625,
+   "t1": 26.25,
+   "v0": 21.87016666666667,
+   "dur": 4.0475,
+   "words": [
+    [
+     "I'll",
+     0.03,
+     0.26
+    ],
+    [
+     "wait",
+     0.26,
+     0.49
+    ],
+    [
+     "right",
+     0.49,
+     0.72
+    ],
+    [
+     "here,",
+     0.72,
+     0.94
+    ],
+    [
+     "next",
+     0.94,
+     1.22
+    ],
+    [
+     "to",
+     1.22,
+     1.31
+    ],
+    [
+     "her",
+     1.31,
+     1.43
+    ],
+    [
+     "door.",
+     1.43,
+     1.96
+    ],
+    [
+     "She'll",
+     1.96,
+     2.13
+    ],
+    [
+     "be",
+     2.13,
+     2.25
+    ],
+    [
+     "back",
+     2.25,
+     2.51
+    ],
+    [
+     "any",
+     2.51,
+     2.66
+    ],
+    [
+     "second.",
+     2.66,
+     3.07
+    ],
+    [
+     "Any",
+     3.07,
+     3.26
+    ],
+    [
+     "second",
+     3.26,
+     3.59
+    ],
+    [
+     "now...",
+     3.59,
+     4.048
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy guards the door",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "underice",
+   "say": "But Selma is in no hurry at all. There are pink shrimps to nibble, and shiny little fish for lunch!",
+   "t0": 26.25,
+   "t1": 33.75,
+   "v0": 26.45766666666667,
+   "dur": 6.80175,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.19
+    ],
+    [
+     "Selma",
+     0.19,
+     0.71
+    ],
+    [
+     "is",
+     0.71,
+     0.95
+    ],
+    [
+     "in",
+     0.95,
+     1.12
+    ],
+    [
+     "no",
+     1.12,
+     1.34
+    ],
+    [
+     "hurry",
+     1.34,
+     1.78
+    ],
+    [
+     "at",
+     1.78,
+     1.91
+    ],
+    [
+     "all.",
+     1.91,
+     2.25
+    ],
+    [
+     "There",
+     2.83,
+     2.98
+    ],
+    [
+     "are",
+     2.98,
+     3.03
+    ],
+    [
+     "pink",
+     3.03,
+     3.4
+    ],
+    [
+     "shrimps",
+     3.4,
+     3.94
+    ],
+    [
+     "to",
+     3.94,
+     4.07
+    ],
+    [
+     "nibble,",
+     4.07,
+     4.58
+    ],
+    [
+     "and",
+     4.86,
+     5.03
+    ],
+    [
+     "shiny",
+     5.03,
+     5.52
+    ],
+    [
+     "little",
+     5.52,
+     5.73
+    ],
+    [
+     "fish",
+     5.73,
+     6.1
+    ],
+    [
+     "for",
+     6.1,
+     6.26
+    ],
+    [
+     "lunch!",
+     6.26,
+     6.8
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Selma's lunch",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Most of her dives take about three minutes. That's long enough to sing a whole song!",
+   "t0": 33.75,
+   "t1": 39.375,
+   "v0": 33.79941666666667,
+   "dur": 5.361125,
+   "words": [
+    [
+     "Most",
+     0.01,
+     0.37
+    ],
+    [
+     "of",
+     0.37,
+     0.44
+    ],
+    [
+     "her",
+     0.44,
+     0.55
+    ],
+    [
+     "dives",
+     0.55,
+     1.1
+    ],
+    [
+     "take",
+     1.1,
+     1.37
+    ],
+    [
+     "about",
+     1.37,
+     1.7
+    ],
+    [
+     "three",
+     1.7,
+     2.06
+    ],
+    [
+     "minutes.",
+     2.06,
+     2.62
+    ],
+    [
+     "That's",
+     3.09,
+     3.46
+    ],
+    [
+     "long",
+     3.46,
+     3.71
+    ],
+    [
+     "enough",
+     3.71,
+     3.96
+    ],
+    [
+     "to",
+     3.96,
+     4.09
+    ],
+    [
+     "sing",
+     4.09,
+     4.4
+    ],
+    [
+     "a",
+     4.4,
+     4.45
+    ],
+    [
+     "whole",
+     4.45,
+     4.79
+    ],
+    [
+     "song!",
+     4.79,
+     5.36
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: three minutes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "But a ringed seal can stay under for forty-five minutes. You could watch eight of our stories in that time!",
+   "t0": 39.375,
+   "t1": 47.1875,
+   "v0": 39.70054166666667,
+   "dur": 7.048208333333333,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.09
+    ],
+    [
+     "a",
+     0.09,
+     0.17
+    ],
+    [
+     "ringed",
+     0.17,
+     0.65
+    ],
+    [
+     "seal",
+     0.65,
+     1.23
+    ],
+    [
+     "can",
+     1.23,
+     1.45
+    ],
+    [
+     "stay",
+     1.45,
+     1.88
+    ],
+    [
+     "under",
+     1.88,
+     2.14
+    ],
+    [
+     "for",
+     2.14,
+     2.33
+    ],
+    [
+     "forty-five",
+     2.33,
+     3.3
+    ],
+    [
+     "minutes.",
+     3.3,
+     3.8
+    ],
+    [
+     "You",
+     4.39,
+     4.49
+    ],
+    [
+     "could",
+     4.49,
+     4.64
+    ],
+    [
+     "watch",
+     4.64,
+     5.12
+    ],
+    [
+     "eight",
+     5.12,
+     5.31
+    ],
+    [
+     "of",
+     5.31,
+     5.39
+    ],
+    [
+     "our",
+     5.39,
+     5.5
+    ],
+    [
+     "stories",
+     5.5,
+     6.14
+    ],
+    [
+     "in",
+     6.14,
+     6.29
+    ],
+    [
+     "that",
+     6.29,
+     6.49
+    ],
+    [
+     "time!",
+     6.49,
+     7.048
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: forty-five minutes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Eight whole stories? My eyes are getting so heavy. Yaaawn!",
+   "t0": 47.1875,
+   "t1": 50.625,
+   "v0": 47.28875000000001,
+   "dur": 3.0131666666666668,
+   "words": [
+    [
+     "Eight",
+     0.01,
+     0.15
+    ],
+    [
+     "whole",
+     0.15,
+     0.35
+    ],
+    [
+     "stories?",
+     0.35,
+     0.92
+    ],
+    [
+     "My",
+     0.92,
+     1.14
+    ],
+    [
+     "eyes",
+     1.14,
+     1.39
+    ],
+    [
+     "are",
+     1.39,
+     1.44
+    ],
+    [
+     "getting",
+     1.44,
+     1.7
+    ],
+    [
+     "so",
+     1.7,
+     1.9
+    ],
+    [
+     "heavy.",
+     1.9,
+     2.38
+    ],
+    [
+     "Yaaawn!",
+     2.38,
+     3.01
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy yawns",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Pop! There she is! But not at this door. She's way over there, behind Poppy's fluffy tail!",
+   "t0": 50.625,
+   "t1": 57.8125,
+   "v0": 50.84191666666667,
+   "dur": 6.489083333333333,
+   "words": [
+    [
+     "Pop!",
+     0.0,
+     0.47
+    ],
+    [
+     "There",
+     0.47,
+     0.7
+    ],
+    [
+     "she",
+     0.7,
+     0.99
+    ],
+    [
+     "is!",
+     0.99,
+     1.41
+    ],
+    [
+     "But",
+     1.71,
+     1.84
+    ],
+    [
+     "not",
+     1.84,
+     2.09
+    ],
+    [
+     "at",
+     2.09,
+     2.21
+    ],
+    [
+     "this",
+     2.21,
+     2.47
+    ],
+    [
+     "door.",
+     2.47,
+     2.95
+    ],
+    [
+     "She's",
+     3.47,
+     3.73
+    ],
+    [
+     "way",
+     3.73,
+     3.96
+    ],
+    [
+     "over",
+     3.96,
+     4.16
+    ],
+    [
+     "there,",
+     4.16,
+     4.48
+    ],
+    [
+     "behind",
+     4.48,
+     4.96
+    ],
+    [
+     "Poppy's",
+     4.96,
+     5.56
+    ],
+    [
+     "fluffy",
+     5.56,
+     5.98
+    ],
+    [
+     "tail!",
+     5.98,
+     6.489
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Selma pops up behind Poppy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Hey! How did you get over there? I was guarding the door!",
+   "t0": 57.8125,
+   "t1": 60.9375,
+   "v0": 57.871,
+   "dur": 2.794125,
+   "words": [
+    [
+     "Hey!",
+     0.01,
+     0.28
+    ],
+    [
+     "How",
+     0.28,
+     0.47
+    ],
+    [
+     "did",
+     0.47,
+     0.61
+    ],
+    [
+     "you",
+     0.61,
+     0.7
+    ],
+    [
+     "get",
+     0.7,
+     0.88
+    ],
+    [
+     "over",
+     0.88,
+     1.08
+    ],
+    [
+     "there?",
+     1.08,
+     1.32
+    ],
+    [
+     "I",
+     1.32,
+     1.59
+    ],
+    [
+     "was",
+     1.59,
+     1.77
+    ],
+    [
+     "guarding",
+     1.77,
+     2.13
+    ],
+    [
+     "the",
+     2.13,
+     2.19
+    ],
+    [
+     "door!",
+     2.19,
+     2.79
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy: I was guarding the door",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Poppy gallops over. But blip, Selma is gone again! And pop! Now she's far away, by the hills.",
+   "t0": 60.9375,
+   "t1": 68.75,
+   "v0": 61.205125,
+   "dur": 7.23225,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.41
+    ],
+    [
+     "gallops",
+     0.41,
+     0.95
+    ],
+    [
+     "over.",
+     0.95,
+     1.38
+    ],
+    [
+     "But",
+     1.82,
+     1.98
+    ],
+    [
+     "blip,",
+     1.98,
+     2.47
+    ],
+    [
+     "Selma",
+     2.47,
+     2.93
+    ],
+    [
+     "is",
+     2.93,
+     3.12
+    ],
+    [
+     "gone",
+     3.12,
+     3.42
+    ],
+    [
+     "again!",
+     3.42,
+     3.93
+    ],
+    [
+     "And",
+     4.3,
+     4.47
+    ],
+    [
+     "pop!",
+     4.47,
+     5.14
+    ],
+    [
+     "Now",
+     5.14,
+     5.41
+    ],
+    [
+     "she's",
+     5.41,
+     5.69
+    ],
+    [
+     "far",
+     5.69,
+     5.95
+    ],
+    [
+     "away,",
+     5.95,
+     6.36
+    ],
+    [
+     "by",
+     6.36,
+     6.56
+    ],
+    [
+     "the",
+     6.56,
+     6.64
+    ],
+    [
+     "hills.",
+     6.64,
+     7.23
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "gone again",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Hee hee! I don't have just one door, silly. I have lots, all over the ice!",
+   "t0": 68.75,
+   "t1": 73.75,
+   "v0": 68.97737500000001,
+   "dur": 4.32625,
+   "words": [
+    [
+     "Hee",
+     0.0,
+     0.2
+    ],
+    [
+     "hee!",
+     0.2,
+     0.55
+    ],
+    [
+     "I",
+     0.55,
+     0.66
+    ],
+    [
+     "don't",
+     0.66,
+     0.83
+    ],
+    [
+     "have",
+     0.83,
+     1.03
+    ],
+    [
+     "just",
+     1.03,
+     1.31
+    ],
+    [
+     "one",
+     1.31,
+     1.52
+    ],
+    [
+     "door,",
+     1.52,
+     1.75
+    ],
+    [
+     "silly.",
+     1.75,
+     2.24
+    ],
+    [
+     "I",
+     2.62,
+     2.71
+    ],
+    [
+     "have",
+     2.71,
+     2.92
+    ],
+    [
+     "lots,",
+     2.92,
+     3.33
+    ],
+    [
+     "all",
+     3.33,
+     3.49
+    ],
+    [
+     "over",
+     3.49,
+     3.66
+    ],
+    [
+     "the",
+     3.66,
+     3.82
+    ],
+    [
+     "ice!",
+     3.82,
+     4.326
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Selma: lots of doors",
+   "who": "selma",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "underice",
+   "say": "A ringed seal looks after many breathing holes. One here, one here, and one over here!",
+   "t0": 73.75,
+   "t1": 80.0,
+   "v0": 73.84362500000002,
+   "dur": 5.95725,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.12
+    ],
+    [
+     "ringed",
+     0.12,
+     0.48
+    ],
+    [
+     "seal",
+     0.48,
+     1.02
+    ],
+    [
+     "looks",
+     1.02,
+     1.26
+    ],
+    [
+     "after",
+     1.26,
+     1.56
+    ],
+    [
+     "many",
+     1.56,
+     1.82
+    ],
+    [
+     "breathing",
+     1.82,
+     2.26
+    ],
+    [
+     "holes.",
+     2.26,
+     2.81
+    ],
+    [
+     "One",
+     3.36,
+     3.64
+    ],
+    [
+     "here,",
+     3.64,
+     4.05
+    ],
+    [
+     "one",
+     4.29,
+     4.48
+    ],
+    [
+     "here,",
+     4.48,
+     4.89
+    ],
+    [
+     "and",
+     4.89,
+     5.12
+    ],
+    [
+     "one",
+     5.12,
+     5.34
+    ],
+    [
+     "over",
+     5.34,
+     5.54
+    ],
+    [
+     "here!",
+     5.54,
+     5.957
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: many holes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "Now the sun is high, so Selma wriggles right up onto the ice, and stretches out for a rest.",
+   "t0": 80.0,
+   "t1": 87.1875,
+   "v0": 80.34087500000003,
+   "dur": 6.434291666666667,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.44
+    ],
+    [
+     "sun",
+     0.44,
+     0.77
+    ],
+    [
+     "is",
+     0.77,
+     0.92
+    ],
+    [
+     "high,",
+     0.92,
+     1.44
+    ],
+    [
+     "so",
+     1.81,
+     1.97
+    ],
+    [
+     "Selma",
+     1.97,
+     2.53
+    ],
+    [
+     "wriggles",
+     2.53,
+     2.99
+    ],
+    [
+     "right",
+     2.99,
+     3.37
+    ],
+    [
+     "up",
+     3.37,
+     3.53
+    ],
+    [
+     "onto",
+     3.53,
+     3.73
+    ],
+    [
+     "the",
+     3.73,
+     3.87
+    ],
+    [
+     "ice,",
+     3.87,
+     4.36
+    ],
+    [
+     "and",
+     4.63,
+     4.77
+    ],
+    [
+     "stretches",
+     4.77,
+     5.34
+    ],
+    [
+     "out",
+     5.34,
+     5.59
+    ],
+    [
+     "for",
+     5.59,
+     5.8
+    ],
+    [
+     "a",
+     5.8,
+     5.83
+    ],
+    [
+     "rest.",
+     5.83,
+     6.43
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Selma rests on the ice",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "arctic",
+   "say": "You rest, and you peek. You rest, and you peek! But that's only a heap of snow. What are you looking at?",
+   "t0": 87.1875,
+   "t1": 92.4336666666667,
+   "v0": 87.3151666666667,
+   "dur": 4.6985,
+   "words": [
+    [
+     "You",
+     0.01,
+     0.16
+    ],
+    [
+     "rest,",
+     0.16,
+     0.54
+    ],
+    [
+     "and",
+     0.54,
+     0.65
+    ],
+    [
+     "you",
+     0.65,
+     0.76
+    ],
+    [
+     "peek.",
+     0.76,
+     1.09
+    ],
+    [
+     "You",
+     1.09,
+     1.23
+    ],
+    [
+     "rest,",
+     1.23,
+     1.59
+    ],
+    [
+     "and",
+     1.59,
+     1.69
+    ],
+    [
+     "you",
+     1.69,
+     1.78
+    ],
+    [
+     "peek!",
+     1.78,
+     2.18
+    ],
+    [
+     "But",
+     2.18,
+     2.32
+    ],
+    [
+     "that's",
+     2.32,
+     2.55
+    ],
+    [
+     "only",
+     2.55,
+     2.79
+    ],
+    [
+     "a",
+     2.79,
+     2.85
+    ],
+    [
+     "heap",
+     2.85,
+     3.08
+    ],
+    [
+     "of",
+     3.08,
+     3.16
+    ],
+    [
+     "snow.",
+     3.16,
+     3.64
+    ],
+    [
+     "What",
+     3.64,
+     3.83
+    ],
+    [
+     "are",
+     3.83,
+     3.87
+    ],
+    [
+     "you",
+     3.87,
+     4.02
+    ],
+    [
+     "looking",
+     4.02,
+     4.34
+    ],
+    [
+     "at?",
+     4.34,
+     4.699
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Poppy: what are you peeking at?",
+   "who": "poppy",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,2009 @@
+{
+ "id": "zc_ep41_short3",
+ "total": 93.22287500000006,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125
+ ],
+ "plan": {
+  "length": 93.2,
+  "shots": 16,
+  "visual_changes": 94,
+  "mean_gap": 0.99,
+  "longest_gap": 3.68,
+  "longest_gap_at": 45.1,
+  "over_6s": [],
+  "places": [
+   "owlwood",
+   "zoo_eve",
+   "moonpond"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 8,
+  "longest_without_question": 26.6,
+  "first_words_at": 0.42,
+  "shot_mean": 5.83,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "217/217",
+  "sync": {
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 22.9,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the big old tree hook: how far?"
+  ],
+  [
+   0.3,
+   "action",
+   "owl blinks"
+  ],
+  [
+   1.96,
+   "word",
+   "?"
+  ],
+  [
+   2.72,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the big old tree secret 3: very far round"
+  ],
+  [
+   4.46,
+   "action",
+   "owl blinks"
+  ],
+  [
+   7.15,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   8.73,
+   "word",
+   "SO FAR!"
+  ],
+  [
+   10.0,
+   "new place",
+   "the picture board (pink) board: the dial"
+  ],
+  [
+   12.41,
+   "action",
+   "the little owl head goes round the circle"
+  ],
+  [
+   13.74,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   13.74,
+   "word",
+   "THIS FAR!"
+  ],
+  [
+   15.94,
+   "new shot",
+   "the picture board (pink) question 3a: all the way?"
+  ],
+  [
+   16.54,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.35,
+   "sign",
+   "YES"
+  ],
+  [
+   19.7,
+   "sign",
+   "NO"
+  ],
+  [
+   21.05,
+   "thinking dot",
+   "1"
+  ],
+  [
+   21.72,
+   "thinking dot",
+   "2"
+  ],
+  [
+   22.39,
+   "thinking dot",
+   "3"
+  ],
+  [
+   22.88,
+   "answer",
+   "NO"
+  ],
+  [
+   24.06,
+   "new shot",
+   "the picture board (pink) not all the way round"
+  ],
+  [
+   24.36,
+   "word",
+   "NOT ALL THE WAY"
+  ],
+  [
+   24.77,
+   "action",
+   "the part she does not reach"
+  ],
+  [
+   27.26,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   28.75,
+   "new place",
+   "the big old tree this way and that way"
+  ],
+  [
+   29.88,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   32.01,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   32.01,
+   "word",
+   "THAT WAY!"
+  ],
+  [
+   33.75,
+   "new place",
+   "the zoo at sunset turn your head slowly"
+  ],
+  [
+   34.01,
+   "action",
+   "milo hops"
+  ],
+  [
+   34.53,
+   "word",
+   "SLOWLY!"
+  ],
+  [
+   35.2,
+   "action",
+   "Milo turns this way"
+  ],
+  [
+   35.91,
+   "action",
+   "Milo turns that way"
+  ],
+  [
+   39.52,
+   "action",
+   "milo hops"
+  ],
+  [
+   40.94,
+   "new place",
+   "the big old tree up and down"
+  ],
+  [
+   40.96,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   41.04,
+   "action",
+   "hazel looks"
+  ],
+  [
+   41.72,
+   "action",
+   "owl looks up or down"
+  ],
+  [
+   41.72,
+   "word",
+   "UP!"
+  ],
+  [
+   43.01,
+   "action",
+   "owl looks up or down"
+  ],
+  [
+   43.01,
+   "word",
+   "DOWN!"
+  ],
+  [
+   43.74,
+   "action",
+   "hazel hops"
+  ],
+  [
+   44.69,
+   "new shot",
+   "the big old tree she turns to see the moon"
+  ],
+  [
+   44.71,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   44.79,
+   "action",
+   "hazel looks"
+  ],
+  [
+   44.95,
+   "word",
+   "THE MOON!"
+  ],
+  [
+   45.09,
+   "action",
+   "owl blinks"
+  ],
+  [
+   48.77,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   51.88,
+   "new place",
+   "the moonlit pond the pond: two eyes in the tree"
+  ],
+  [
+   51.9,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   53.18,
+   "action",
+   "hazel hops"
+  ],
+  [
+   53.95,
+   "action",
+   "hazel looks"
+  ],
+  [
+   54.77,
+   "action",
+   "two big eyes in the far tree"
+  ],
+  [
+   54.77,
+   "word",
+   "BIG EYES!"
+  ],
+  [
+   58.04,
+   "action",
+   "the eyes turn to Hazel"
+  ],
+  [
+   60.31,
+   "new place",
+   "the big old tree question 3b: turn or sleep"
+  ],
+  [
+   60.71,
+   "action",
+   "owl turns her head"
+  ],
+  [
+   63.31,
+   "sign",
+   "TURN"
+  ],
+  [
+   63.66,
+   "sign",
+   "SLEEP"
+  ],
+  [
+   65.81,
+   "thinking dot",
+   "1"
+  ],
+  [
+   66.48,
+   "thinking dot",
+   "2"
+  ],
+  [
+   67.15,
+   "thinking dot",
+   "3"
+  ],
+  [
+   67.64,
+   "answer",
+   "TURN"
+  ],
+  [
+   68.75,
+   "new shot",
+   "the big old tree turning her head"
+  ],
+  [
+   69.06,
+   "word",
+   "TURN!"
+  ],
+  [
+   70.54,
+   "action",
+   "owl blinks"
+  ],
+  [
+   72.3,
+   "action",
+   "owl turns her head"
+  ],
+  [
+   73.44,
+   "new shot",
+   "the big old tree count the turns"
+  ],
+  [
+   75.79,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   75.79,
+   "word",
+   "1"
+  ],
+  [
+   76.11,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   76.11,
+   "word",
+   "2"
+  ],
+  [
+   76.33,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   76.33,
+   "word",
+   "3"
+  ],
+  [
+   77.19,
+   "new shot",
+   "the big old tree say it: owls turn their heads far"
+  ],
+  [
+   77.41,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   79.03,
+   "action",
+   "owl turns her head"
+  ],
+  [
+   79.75,
+   "action",
+   "owl blinks"
+  ],
+  [
+   80.62,
+   "new shot",
+   "the big old tree question 3c"
+  ],
+  [
+   81.03,
+   "action",
+   "owl blinks"
+  ],
+  [
+   83.03,
+   "sign",
+   "A LITTLE"
+  ],
+  [
+   83.38,
+   "sign",
+   "VERY FAR"
+  ],
+  [
+   85.16,
+   "thinking dot",
+   "1"
+  ],
+  [
+   85.83,
+   "thinking dot",
+   "2"
+  ],
+  [
+   86.51,
+   "thinking dot",
+   "3"
+  ],
+  [
+   86.99,
+   "answer",
+   "VERY FAR"
+  ],
+  [
+   88.12,
+   "new shot",
+   "the big old tree hooray for the owl"
+  ],
+  [
+   88.14,
+   "action",
+   "hazel looks happy"
+  ],
+  [
+   88.22,
+   "action",
+   "hazel looks"
+  ],
+  [
+   88.42,
+   "action",
+   "the owl turns her head far round"
+  ],
+  [
+   89.66,
+   "action",
+   "hazel hops"
+  ],
+  [
+   89.66,
+   "action",
+   "owl ruffles her wings"
+  ],
+  [
+   89.66,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   91.38,
+   "action",
+   "a picture pulses"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "owlwood",
+   "say": "How far can an owl turn its head? Watch this!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.2281666666666666,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.21
+    ],
+    [
+     "far",
+     0.21,
+     0.51
+    ],
+    [
+     "can",
+     0.51,
+     0.64
+    ],
+    [
+     "an",
+     0.64,
+     0.78
+    ],
+    [
+     "owl",
+     0.78,
+     1.09
+    ],
+    [
+     "turn",
+     1.09,
+     1.39
+    ],
+    [
+     "its",
+     1.39,
+     1.54
+    ],
+    [
+     "head?",
+     1.54,
+     1.91
+    ],
+    [
+     "Watch",
+     2.3,
+     2.8
+    ],
+    [
+     "this!",
+     2.8,
+     3.228
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: how far?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Here is the third secret. An owl can turn her head very, very far round!",
+   "t0": 4.0625,
+   "t1": 10.0,
+   "v0": 4.188166666666667,
+   "dur": 5.414458333333333,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.37
+    ],
+    [
+     "is",
+     0.37,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.64
+    ],
+    [
+     "third",
+     0.64,
+     1.09
+    ],
+    [
+     "secret.",
+     1.09,
+     1.74
+    ],
+    [
+     "An",
+     2.21,
+     2.39
+    ],
+    [
+     "owl",
+     2.39,
+     2.77
+    ],
+    [
+     "can",
+     2.77,
+     2.96
+    ],
+    [
+     "turn",
+     2.96,
+     3.19
+    ],
+    [
+     "her",
+     3.19,
+     3.28
+    ],
+    [
+     "head",
+     3.28,
+     3.53
+    ],
+    [
+     "very,",
+     3.53,
+     4.19
+    ],
+    [
+     "very",
+     4.19,
+     4.54
+    ],
+    [
+     "far",
+     4.54,
+     4.89
+    ],
+    [
+     "round!",
+     4.89,
+     5.41
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3: very far round",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Look at the circle. Her head goes round, and round, this far! Most of the way round.",
+   "t0": 10.0,
+   "t1": 15.9375,
+   "v0": 10.142624999999999,
+   "dur": 5.545333333333334,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.27
+    ],
+    [
+     "at",
+     0.27,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.43
+    ],
+    [
+     "circle.",
+     0.43,
+     1.05
+    ],
+    [
+     "Her",
+     1.52,
+     1.62
+    ],
+    [
+     "head",
+     1.62,
+     1.92
+    ],
+    [
+     "goes",
+     1.92,
+     2.27
+    ],
+    [
+     "round,",
+     2.27,
+     2.78
+    ],
+    [
+     "and",
+     2.78,
+     2.96
+    ],
+    [
+     "round,",
+     2.96,
+     3.38
+    ],
+    [
+     "this",
+     3.38,
+     3.6
+    ],
+    [
+     "far!",
+     3.6,
+     4.02
+    ],
+    [
+     "Most",
+     4.35,
+     4.68
+    ],
+    [
+     "of",
+     4.68,
+     4.74
+    ],
+    [
+     "the",
+     4.74,
+     4.81
+    ],
+    [
+     "way",
+     4.81,
+     5.03
+    ],
+    [
+     "round.",
+     5.03,
+     5.54
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the dial",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Hmm. Can an owl turn her head all the way round? Yes, or no?",
+   "t0": 15.9375,
+   "t1": 24.0625,
+   "v0": 16.227958333333333,
+   "dur": 4.3305,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "Can",
+     0.46,
+     0.72
+    ],
+    [
+     "an",
+     0.72,
+     0.88
+    ],
+    [
+     "owl",
+     0.88,
+     1.12
+    ],
+    [
+     "turn",
+     1.12,
+     1.38
+    ],
+    [
+     "her",
+     1.38,
+     1.47
+    ],
+    [
+     "head",
+     1.47,
+     1.73
+    ],
+    [
+     "all",
+     1.73,
+     1.91
+    ],
+    [
+     "the",
+     1.91,
+     1.99
+    ],
+    [
+     "way",
+     1.99,
+     2.18
+    ],
+    [
+     "round?",
+     2.18,
+     2.68
+    ],
+    [
+     "Yes,",
+     3.12,
+     3.68
+    ],
+    [
+     "or",
+     3.68,
+     3.91
+    ],
+    [
+     "no?",
+     3.91,
+     4.33
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a: all the way?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "No! Not all the way round. Very far, but not all the way.",
+   "t0": 24.0625,
+   "t1": 28.75,
+   "v0": 24.298458333333336,
+   "dur": 4.079,
+   "words": [
+    [
+     "No!",
+     0.06,
+     0.47
+    ],
+    [
+     "Not",
+     0.47,
+     0.74
+    ],
+    [
+     "all",
+     0.74,
+     0.85
+    ],
+    [
+     "the",
+     0.85,
+     0.92
+    ],
+    [
+     "way",
+     0.92,
+     1.17
+    ],
+    [
+     "round.",
+     1.17,
+     1.69
+    ],
+    [
+     "Very",
+     2.15,
+     2.47
+    ],
+    [
+     "far,",
+     2.47,
+     2.96
+    ],
+    [
+     "but",
+     2.96,
+     3.12
+    ],
+    [
+     "not",
+     3.12,
+     3.38
+    ],
+    [
+     "all",
+     3.38,
+     3.56
+    ],
+    [
+     "the",
+     3.56,
+     3.64
+    ],
+    [
+     "way.",
+     3.64,
+     4.079
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "not all the way round",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "She can turn her head this way, very far. And that way, very far!",
+   "t0": 28.75,
+   "t1": 33.75,
+   "v0": 28.91745833333334,
+   "dur": 4.553791666666666,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.21
+    ],
+    [
+     "can",
+     0.21,
+     0.39
+    ],
+    [
+     "turn",
+     0.39,
+     0.65
+    ],
+    [
+     "her",
+     0.65,
+     0.73
+    ],
+    [
+     "head",
+     0.73,
+     0.96
+    ],
+    [
+     "this",
+     0.96,
+     1.19
+    ],
+    [
+     "way,",
+     1.19,
+     1.59
+    ],
+    [
+     "very",
+     1.59,
+     1.96
+    ],
+    [
+     "far.",
+     1.96,
+     2.46
+    ],
+    [
+     "And",
+     2.95,
+     3.09
+    ],
+    [
+     "that",
+     3.09,
+     3.31
+    ],
+    [
+     "way,",
+     3.31,
+     3.63
+    ],
+    [
+     "very",
+     3.63,
+     4.03
+    ],
+    [
+     "far!",
+     4.03,
+     4.55
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "this way and that way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Turn your head slowly, this way, and that way. Not too far!",
+   "t0": 33.75,
+   "t1": 40.9375,
+   "v0": 34.011250000000004,
+   "dur": 3.98375,
+   "words": [
+    [
+     "Turn",
+     0.0,
+     0.2
+    ],
+    [
+     "your",
+     0.2,
+     0.3
+    ],
+    [
+     "head",
+     0.3,
+     0.52
+    ],
+    [
+     "slowly,",
+     0.52,
+     1.19
+    ],
+    [
+     "this",
+     1.19,
+     1.48
+    ],
+    [
+     "way,",
+     1.48,
+     1.74
+    ],
+    [
+     "and",
+     1.74,
+     1.9
+    ],
+    [
+     "that",
+     1.9,
+     2.1
+    ],
+    [
+     "way.",
+     2.1,
+     2.43
+    ],
+    [
+     "Not",
+     2.91,
+     3.21
+    ],
+    [
+     "too",
+     3.21,
+     3.43
+    ],
+    [
+     "far!",
+     3.43,
+     3.98
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "turn your head slowly",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "She can look up, at the moon, and down, at Hazel!",
+   "t0": 40.9375,
+   "t1": 44.6875,
+   "v0": 41.135000000000005,
+   "dur": 3.161375,
+   "words": [
+    [
+     "She",
+     0.01,
+     0.21
+    ],
+    [
+     "can",
+     0.21,
+     0.4
+    ],
+    [
+     "look",
+     0.4,
+     0.58
+    ],
+    [
+     "up,",
+     0.58,
+     0.8
+    ],
+    [
+     "at",
+     0.8,
+     0.89
+    ],
+    [
+     "the",
+     0.89,
+     0.96
+    ],
+    [
+     "moon,",
+     0.96,
+     1.44
+    ],
+    [
+     "and",
+     1.44,
+     1.87
+    ],
+    [
+     "down,",
+     1.87,
+     2.39
+    ],
+    [
+     "at",
+     2.39,
+     2.6
+    ],
+    [
+     "Hazel!",
+     2.6,
+     3.16
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "up and down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "The moon is behind her. She keeps her body still, and turns her head right round, to see the moon!",
+   "t0": 44.6875,
+   "t1": 51.875,
+   "v0": 44.836375000000004,
+   "dur": 6.616375,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "moon",
+     0.11,
+     0.52
+    ],
+    [
+     "is",
+     0.52,
+     0.72
+    ],
+    [
+     "behind",
+     0.72,
+     1.24
+    ],
+    [
+     "her.",
+     1.24,
+     1.49
+    ],
+    [
+     "She",
+     2.03,
+     2.18
+    ],
+    [
+     "keeps",
+     2.18,
+     2.49
+    ],
+    [
+     "her",
+     2.49,
+     2.59
+    ],
+    [
+     "body",
+     2.59,
+     2.98
+    ],
+    [
+     "still,",
+     2.98,
+     3.56
+    ],
+    [
+     "and",
+     3.77,
+     3.93
+    ],
+    [
+     "turns",
+     3.93,
+     4.31
+    ],
+    [
+     "her",
+     4.31,
+     4.39
+    ],
+    [
+     "head",
+     4.39,
+     4.7
+    ],
+    [
+     "right",
+     4.7,
+     5.06
+    ],
+    [
+     "round,",
+     5.06,
+     5.62
+    ],
+    [
+     "to",
+     5.62,
+     5.78
+    ],
+    [
+     "see",
+     5.78,
+     6.02
+    ],
+    [
+     "the",
+     6.02,
+     6.1
+    ],
+    [
+     "moon!",
+     6.1,
+     6.616
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "she turns to see the moon",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "moonpond",
+   "say": "Down by the pond, Hazel looks up. Two big eyes, high in the tree! The owl turns her head, to see Hazel.",
+   "t0": 51.875,
+   "t1": 60.3125,
+   "v0": 51.99275,
+   "dur": 7.858791666666667,
+   "words": [
+    [
+     "Down",
+     0.01,
+     0.35
+    ],
+    [
+     "by",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.59
+    ],
+    [
+     "pond,",
+     0.59,
+     1.19
+    ],
+    [
+     "Hazel",
+     1.19,
+     1.66
+    ],
+    [
+     "looks",
+     1.66,
+     1.96
+    ],
+    [
+     "up.",
+     1.96,
+     2.27
+    ],
+    [
+     "Two",
+     2.78,
+     3.01
+    ],
+    [
+     "big",
+     3.01,
+     3.25
+    ],
+    [
+     "eyes,",
+     3.25,
+     3.84
+    ],
+    [
+     "high",
+     3.84,
+     4.26
+    ],
+    [
+     "in",
+     4.26,
+     4.45
+    ],
+    [
+     "the",
+     4.45,
+     4.53
+    ],
+    [
+     "tree!",
+     4.53,
+     5.09
+    ],
+    [
+     "The",
+     5.56,
+     5.7
+    ],
+    [
+     "owl",
+     5.7,
+     6.05
+    ],
+    [
+     "turns",
+     6.05,
+     6.43
+    ],
+    [
+     "her",
+     6.43,
+     6.52
+    ],
+    [
+     "head,",
+     6.52,
+     6.91
+    ],
+    [
+     "to",
+     6.91,
+     7.01
+    ],
+    [
+     "see",
+     7.01,
+     7.25
+    ],
+    [
+     "Hazel.",
+     7.25,
+     7.859
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the pond: two eyes in the tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Hmm. What helps the owl look all around? Turning her head, or going to sleep?",
+   "t0": 60.3125,
+   "t1": 68.75,
+   "v0": 60.39154166666667,
+   "dur": 4.929291666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.45
+    ],
+    [
+     "What",
+     0.45,
+     0.65
+    ],
+    [
+     "helps",
+     0.65,
+     0.94
+    ],
+    [
+     "the",
+     0.94,
+     1.11
+    ],
+    [
+     "owl",
+     1.11,
+     1.45
+    ],
+    [
+     "look",
+     1.45,
+     1.64
+    ],
+    [
+     "all",
+     1.64,
+     1.88
+    ],
+    [
+     "around?",
+     1.88,
+     2.42
+    ],
+    [
+     "Turning",
+     2.92,
+     3.24
+    ],
+    [
+     "her",
+     3.24,
+     3.39
+    ],
+    [
+     "head,",
+     3.39,
+     3.94
+    ],
+    [
+     "or",
+     3.94,
+     4.04
+    ],
+    [
+     "going",
+     4.04,
+     4.29
+    ],
+    [
+     "to",
+     4.29,
+     4.37
+    ],
+    [
+     "sleep?",
+     4.37,
+     4.929
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b: turn or sleep",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Turning her head! Her eyes stay still, and her head turns far.",
+   "t0": 68.75,
+   "t1": 73.4375,
+   "v0": 69.06083333333335,
+   "dur": 4.117916666666667,
+   "words": [
+    [
+     "Turning",
+     0.0,
+     0.33
+    ],
+    [
+     "her",
+     0.33,
+     0.49
+    ],
+    [
+     "head!",
+     0.49,
+     0.9
+    ],
+    [
+     "Her",
+     1.31,
+     1.48
+    ],
+    [
+     "eyes",
+     1.48,
+     1.8
+    ],
+    [
+     "stay",
+     1.8,
+     2.11
+    ],
+    [
+     "still,",
+     2.11,
+     2.74
+    ],
+    [
+     "and",
+     2.74,
+     2.86
+    ],
+    [
+     "her",
+     2.86,
+     2.94
+    ],
+    [
+     "head",
+     2.94,
+     3.24
+    ],
+    [
+     "turns",
+     3.24,
+     3.65
+    ],
+    [
+     "far.",
+     3.65,
+     4.118
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "turning her head",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Let's count the owl's turns. One, two, three!",
+   "t0": 73.4375,
+   "t1": 77.1875,
+   "v0": 73.71875000000003,
+   "dur": 3.1495416666666665,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.73
+    ],
+    [
+     "owl's",
+     0.73,
+     1.15
+    ],
+    [
+     "turns.",
+     1.15,
+     1.77
+    ],
+    [
+     "One,",
+     2.07,
+     2.39
+    ],
+    [
+     "two,",
+     2.39,
+     2.61
+    ],
+    [
+     "three!",
+     2.61,
+     3.15
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count the turns",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Say it with me. Owls turn their heads far!",
+   "t0": 77.1875,
+   "t1": 80.625,
+   "v0": 77.4082916666667,
+   "dur": 2.85625,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.53
+    ],
+    [
+     "me.",
+     0.53,
+     0.85
+    ],
+    [
+     "Owls",
+     1.17,
+     1.62
+    ],
+    [
+     "turn",
+     1.62,
+     1.83
+    ],
+    [
+     "their",
+     1.83,
+     1.93
+    ],
+    [
+     "heads",
+     1.93,
+     2.34
+    ],
+    [
+     "far!",
+     2.34,
+     2.856
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: owls turn their heads far",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Quick check! Does an owl turn her head a little bit, or very far?",
+   "t0": 80.625,
+   "t1": 88.125,
+   "v0": 80.80454166666671,
+   "dur": 3.8680416666666666,
+   "words": [
+    [
+     "Quick",
+     0.01,
+     0.28
+    ],
+    [
+     "check!",
+     0.28,
+     0.92
+    ],
+    [
+     "Does",
+     0.92,
+     1.09
+    ],
+    [
+     "an",
+     1.09,
+     1.23
+    ],
+    [
+     "owl",
+     1.23,
+     1.58
+    ],
+    [
+     "turn",
+     1.58,
+     1.87
+    ],
+    [
+     "her",
+     1.87,
+     1.99
+    ],
+    [
+     "head",
+     1.99,
+     2.19
+    ],
+    [
+     "a",
+     2.19,
+     2.23
+    ],
+    [
+     "little",
+     2.23,
+     2.44
+    ],
+    [
+     "bit,",
+     2.44,
+     2.91
+    ],
+    [
+     "or",
+     2.91,
+     3.0
+    ],
+    [
+     "very",
+     3.0,
+     3.36
+    ],
+    [
+     "far?",
+     3.36,
+     3.868
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "owlwood",
+   "say": "Very far! Hooray for the owl, with the big, round eyes!",
+   "t0": 88.125,
+   "t1": 92.82287500000005,
+   "v0": 88.41258333333339,
+   "dur": 3.990291666666667,
+   "words": [
+    [
+     "Very",
+     0.01,
+     0.44
+    ],
+    [
+     "far!",
+     0.44,
+     0.93
+    ],
+    [
+     "Hooray",
+     1.25,
+     1.54
+    ],
+    [
+     "for",
+     1.54,
+     1.73
+    ],
+    [
+     "the",
+     1.73,
+     1.91
+    ],
+    [
+     "owl,",
+     1.91,
+     2.31
+    ],
+    [
+     "with",
+     2.31,
+     2.46
+    ],
+    [
+     "the",
+     2.46,
+     2.54
+    ],
+    [
+     "big,",
+     2.54,
+     2.97
+    ],
+    [
+     "round",
+     2.97,
+     3.41
+    ],
+    [
+     "eyes!",
+     3.41,
+     3.99
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hooray for the owl",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

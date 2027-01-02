@@ -1,0 +1,1802 @@
+{
+ "id": "zc_ep30_short2",
+ "total": 91.5620416666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25
+ ],
+ "plan": {
+  "length": 91.6,
+  "shots": 17,
+  "visual_changes": 87,
+  "mean_gap": 1.05,
+  "longest_gap": 3.24,
+  "longest_gap_at": 8.6,
+  "over_6s": [],
+  "places": [
+   "canopy",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper_pink"
+  ],
+  "questions": 9,
+  "longest_without_question": 19.4,
+  "first_words_at": 0.42,
+  "shot_mean": 5.39,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "180/180",
+  "sync": {
+   "pauses_checked": 19,
+   "onset_err_mean_ms": 30.0,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 16,
+   "cuts_on_the_half_beat": 16,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the treetops hook: whose curly tail?"
+  ],
+  [
+   0.2,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   1.57,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   3.83,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new shot",
+   "the treetops tail 2"
+  ],
+  [
+   5.5,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   7.11,
+   "word",
+   "LONG!"
+  ],
+  [
+   8.64,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   8.64,
+   "word",
+   "CURLY!"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the treetops question 2a"
+  ],
+  [
+   12.28,
+   "action",
+   "the leaves rustle"
+  ],
+  [
+   12.69,
+   "sign",
+   "MONKEY"
+  ],
+  [
+   13.04,
+   "sign",
+   "GIRAFFE"
+  ],
+  [
+   15.52,
+   "thinking dot",
+   "1"
+  ],
+  [
+   16.2,
+   "thinking dot",
+   "2"
+  ],
+  [
+   16.87,
+   "thinking dot",
+   "3"
+  ],
+  [
+   17.36,
+   "answer",
+   "MONKEY"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the treetops it is Mango"
+  ],
+  [
+   18.78,
+   "action",
+   "Mango swings down on her tail"
+  ],
+  [
+   19.77,
+   "word",
+   "MONKEY!"
+  ],
+  [
+   20.67,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   20.67,
+   "word",
+   "HELLO!"
+  ],
+  [
+   21.88,
+   "new shot",
+   "the treetops grab and hold"
+  ],
+  [
+   25.11,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   26.76,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   26.76,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   27.81,
+   "new place",
+   "the picture board (blue) board: extra hand"
+  ],
+  [
+   29.72,
+   "action",
+   "a big hand shows"
+  ],
+  [
+   29.72,
+   "word",
+   "EXTRA HAND!"
+  ],
+  [
+   30.18,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   31.25,
+   "new place",
+   "the zoo gate squeeze your hands"
+  ],
+  [
+   31.31,
+   "action",
+   "milo hops"
+  ],
+  [
+   34.17,
+   "action",
+   "milo hops"
+  ],
+  [
+   34.17,
+   "word",
+   "SQUEEZE!"
+  ],
+  [
+   36.77,
+   "action",
+   "milo hops"
+  ],
+  [
+   38.44,
+   "new place",
+   "the treetops question 2b"
+  ],
+  [
+   39.26,
+   "action",
+   "ms nods"
+  ],
+  [
+   42.4,
+   "sign",
+   "YES"
+  ],
+  [
+   42.75,
+   "sign",
+   "NO"
+  ],
+  [
+   44.07,
+   "thinking dot",
+   "1"
+  ],
+  [
+   44.75,
+   "thinking dot",
+   "2"
+  ],
+  [
+   45.42,
+   "thinking dot",
+   "3"
+  ],
+  [
+   45.91,
+   "answer",
+   "YES"
+  ],
+  [
+   47.19,
+   "new shot",
+   "the treetops upside down"
+  ],
+  [
+   47.8,
+   "action",
+   "Mango swings down on her tail"
+  ],
+  [
+   49.84,
+   "action",
+   "her arms dangle"
+  ],
+  [
+   49.84,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   49.84,
+   "word",
+   "WHEE!"
+  ],
+  [
+   50.94,
+   "new shot",
+   "the treetops hands free for fruit"
+  ],
+  [
+   50.99,
+   "action",
+   "mf looks happy"
+  ],
+  [
+   53.58,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   53.58,
+   "word",
+   "1"
+  ],
+  [
+   54.27,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   54.27,
+   "word",
+   "2"
+  ],
+  [
+   56.25,
+   "new place",
+   "the picture board (pink) board: longer than her body"
+  ],
+  [
+   56.67,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   57.29,
+   "word",
+   "LONGER!"
+  ],
+  [
+   58.02,
+   "action",
+   "m nods"
+  ],
+  [
+   60.62,
+   "new place",
+   "the treetops swing tree to tree"
+  ],
+  [
+   62.39,
+   "action",
+   "Mango swings along"
+  ],
+  [
+   64.47,
+   "word",
+   "SWING!"
+  ],
+  [
+   65.62,
+   "new shot",
+   "the treetops question 2c"
+  ],
+  [
+   67.18,
+   "action",
+   "ms nods"
+  ],
+  [
+   67.18,
+   "sign",
+   "SHORT"
+  ],
+  [
+   67.53,
+   "sign",
+   "LONG"
+  ],
+  [
+   68.8,
+   "thinking dot",
+   "1"
+  ],
+  [
+   69.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   70.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   70.63,
+   "answer",
+   "LONG"
+  ],
+  [
+   71.88,
+   "new shot",
+   "the treetops long and strong"
+  ],
+  [
+   71.92,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   72.11,
+   "word",
+   "LONG!"
+  ],
+  [
+   73.18,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   75.94,
+   "new shot",
+   "the treetops say it: grab and hold on"
+  ],
+  [
+   76.11,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   78.64,
+   "action",
+   "the tail squeezes the branch"
+  ],
+  [
+   80.31,
+   "new place",
+   "the picture board (blue) question 2d"
+  ],
+  [
+   83.16,
+   "sign",
+   "GRAB"
+  ],
+  [
+   83.51,
+   "sign",
+   "FLIES"
+  ],
+  [
+   85.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   86.53,
+   "thinking dot",
+   "2"
+  ],
+  [
+   87.2,
+   "thinking dot",
+   "3"
+  ],
+  [
+   87.69,
+   "answer",
+   "GRAB"
+  ],
+  [
+   89.06,
+   "new place",
+   "the treetops super"
+  ],
+  [
+   89.08,
+   "action",
+   "ms looks happy"
+  ],
+  [
+   89.66,
+   "action",
+   "ms nods"
+  ],
+  [
+   89.66,
+   "word",
+   "SUPER!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "canopy",
+   "say": "A long tail is curled around the branch! Can you guess whose?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.9103333333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.05
+    ],
+    [
+     "long",
+     0.05,
+     0.57
+    ],
+    [
+     "tail",
+     0.57,
+     0.97
+    ],
+    [
+     "is",
+     0.97,
+     1.15
+    ],
+    [
+     "curled",
+     1.15,
+     1.54
+    ],
+    [
+     "around",
+     1.54,
+     1.8
+    ],
+    [
+     "the",
+     1.8,
+     1.87
+    ],
+    [
+     "branch!",
+     1.87,
+     2.43
+    ],
+    [
+     "Can",
+     2.77,
+     2.93
+    ],
+    [
+     "you",
+     2.93,
+     3.04
+    ],
+    [
+     "guess",
+     3.04,
+     3.41
+    ],
+    [
+     "whose?",
+     3.41,
+     3.91
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: whose curly tail?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Here is the second tail. It is long and brown, and it curls around the branch! Whose tail is it?",
+   "t0": 4.6875,
+   "t1": 11.875,
+   "v0": 4.870333333333334,
+   "dur": 6.80175,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.63
+    ],
+    [
+     "second",
+     0.63,
+     1.12
+    ],
+    [
+     "tail.",
+     1.12,
+     1.56
+    ],
+    [
+     "It",
+     1.98,
+     2.07
+    ],
+    [
+     "is",
+     2.07,
+     2.24
+    ],
+    [
+     "long",
+     2.24,
+     2.82
+    ],
+    [
+     "and",
+     2.82,
+     2.97
+    ],
+    [
+     "brown,",
+     2.97,
+     3.54
+    ],
+    [
+     "and",
+     3.54,
+     3.68
+    ],
+    [
+     "it",
+     3.68,
+     3.77
+    ],
+    [
+     "curls",
+     3.77,
+     4.26
+    ],
+    [
+     "around",
+     4.26,
+     4.52
+    ],
+    [
+     "the",
+     4.52,
+     4.58
+    ],
+    [
+     "branch!",
+     4.58,
+     5.16
+    ],
+    [
+     "Whose",
+     5.59,
+     5.89
+    ],
+    [
+     "tail",
+     5.89,
+     6.3
+    ],
+    [
+     "is",
+     6.3,
+     6.49
+    ],
+    [
+     "it?",
+     6.49,
+     6.8
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "tail 2",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Is it the monkey? Or is it the giraffe?",
+   "t0": 11.875,
+   "t1": 18.4375,
+   "v0": 12.212083333333332,
+   "dur": 2.8232916666666665,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.28
+    ],
+    [
+     "it",
+     0.28,
+     0.38
+    ],
+    [
+     "the",
+     0.38,
+     0.48
+    ],
+    [
+     "monkey?",
+     0.48,
+     1.1
+    ],
+    [
+     "Or",
+     1.37,
+     1.61
+    ],
+    [
+     "is",
+     1.61,
+     1.81
+    ],
+    [
+     "it",
+     1.81,
+     1.92
+    ],
+    [
+     "the",
+     1.92,
+     2.01
+    ],
+    [
+     "giraffe?",
+     2.01,
+     2.82
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "It is the spider monkey! Hello, Mango!",
+   "t0": 18.4375,
+   "t1": 21.875,
+   "v0": 18.775375,
+   "dur": 2.8851666666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.49
+    ],
+    [
+     "spider",
+     0.49,
+     0.99
+    ],
+    [
+     "monkey!",
+     0.99,
+     1.6
+    ],
+    [
+     "Hello,",
+     1.89,
+     2.26
+    ],
+    [
+     "Mango!",
+     2.26,
+     2.88
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "it is Mango",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Here is the fun fact. Mango's tail can grab, and hold on. Squeeze!",
+   "t0": 21.875,
+   "t1": 27.8125,
+   "v0": 22.20054166666667,
+   "dur": 5.244125,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.35
+    ],
+    [
+     "is",
+     0.35,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.58
+    ],
+    [
+     "fun",
+     0.58,
+     0.95
+    ],
+    [
+     "fact.",
+     0.95,
+     1.55
+    ],
+    [
+     "Mango's",
+     1.88,
+     2.37
+    ],
+    [
+     "tail",
+     2.37,
+     2.68
+    ],
+    [
+     "can",
+     2.68,
+     2.91
+    ],
+    [
+     "grab,",
+     2.91,
+     3.39
+    ],
+    [
+     "and",
+     3.39,
+     3.51
+    ],
+    [
+     "hold",
+     3.51,
+     3.83
+    ],
+    [
+     "on.",
+     3.83,
+     4.25
+    ],
+    [
+     "Squeeze!",
+     4.56,
+     5.24
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "grab and hold",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "It holds on, just like an extra hand!",
+   "t0": 27.8125,
+   "t1": 31.25,
+   "v0": 27.984666666666673,
+   "dur": 2.7740416666666667,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.15
+    ],
+    [
+     "holds",
+     0.15,
+     0.59
+    ],
+    [
+     "on,",
+     0.59,
+     1.01
+    ],
+    [
+     "just",
+     1.24,
+     1.51
+    ],
+    [
+     "like",
+     1.51,
+     1.67
+    ],
+    [
+     "an",
+     1.67,
+     1.74
+    ],
+    [
+     "extra",
+     1.74,
+     2.2
+    ],
+    [
+     "hand!",
+     2.2,
+     2.77
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: extra hand",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Squeeze your hands tight, like Mango's tail. Squeeze, squeeze!",
+   "t0": 31.25,
+   "t1": 38.4375,
+   "v0": 31.29870833333334,
+   "dur": 3.9494166666666666,
+   "words": [
+    [
+     "Squeeze",
+     0.01,
+     0.42
+    ],
+    [
+     "your",
+     0.42,
+     0.51
+    ],
+    [
+     "hands",
+     0.51,
+     0.87
+    ],
+    [
+     "tight,",
+     0.87,
+     1.27
+    ],
+    [
+     "like",
+     1.27,
+     1.47
+    ],
+    [
+     "Mango's",
+     1.47,
+     2.02
+    ],
+    [
+     "tail.",
+     2.02,
+     2.48
+    ],
+    [
+     "Squeeze,",
+     2.87,
+     3.36
+    ],
+    [
+     "squeeze!",
+     3.36,
+     3.949
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "squeeze your hands",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Hmm. Can Mango hang upside down, just by her tail? Yes, or no?",
+   "t0": 38.4375,
+   "t1": 47.1875,
+   "v0": 38.588125000000005,
+   "dur": 4.997,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Can",
+     0.42,
+     0.67
+    ],
+    [
+     "Mango",
+     0.67,
+     1.09
+    ],
+    [
+     "hang",
+     1.09,
+     1.36
+    ],
+    [
+     "upside",
+     1.36,
+     1.83
+    ],
+    [
+     "down,",
+     1.83,
+     2.22
+    ],
+    [
+     "just",
+     2.22,
+     2.51
+    ],
+    [
+     "by",
+     2.51,
+     2.69
+    ],
+    [
+     "her",
+     2.69,
+     2.83
+    ],
+    [
+     "tail?",
+     2.83,
+     3.32
+    ],
+    [
+     "Yes,",
+     3.81,
+     4.36
+    ],
+    [
+     "or",
+     4.36,
+     4.58
+    ],
+    [
+     "no?",
+     4.58,
+     4.997
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Yes! Upside down she goes. Look at her swing!",
+   "t0": 47.1875,
+   "t1": 50.9375,
+   "v0": 47.32512500000001,
+   "dur": 3.1231666666666666,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.47
+    ],
+    [
+     "Upside",
+     0.47,
+     1.01
+    ],
+    [
+     "down",
+     1.01,
+     1.22
+    ],
+    [
+     "she",
+     1.22,
+     1.36
+    ],
+    [
+     "goes.",
+     1.36,
+     1.88
+    ],
+    [
+     "Look",
+     2.17,
+     2.35
+    ],
+    [
+     "at",
+     2.35,
+     2.41
+    ],
+    [
+     "her",
+     2.41,
+     2.51
+    ],
+    [
+     "swing!",
+     2.51,
+     3.12
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "upside down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Now her hands are free, to pick fruit. One fruit, two fruits! Yum!",
+   "t0": 50.9375,
+   "t1": 56.25,
+   "v0": 50.988291666666676,
+   "dur": 4.849208333333333,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.35
+    ],
+    [
+     "her",
+     0.35,
+     0.47
+    ],
+    [
+     "hands",
+     0.47,
+     0.83
+    ],
+    [
+     "are",
+     0.83,
+     0.91
+    ],
+    [
+     "free,",
+     0.91,
+     1.34
+    ],
+    [
+     "to",
+     1.34,
+     1.46
+    ],
+    [
+     "pick",
+     1.46,
+     1.7
+    ],
+    [
+     "fruit.",
+     1.7,
+     2.15
+    ],
+    [
+     "One",
+     2.59,
+     2.87
+    ],
+    [
+     "fruit,",
+     2.87,
+     3.28
+    ],
+    [
+     "two",
+     3.28,
+     3.52
+    ],
+    [
+     "fruits!",
+     3.52,
+     4.11
+    ],
+    [
+     "Yum!",
+     4.32,
+     4.849
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hands free for fruit",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And her tail is longer than her body! Look, so long!",
+   "t0": 56.25,
+   "t1": 60.625,
+   "v0": 56.377500000000005,
+   "dur": 3.7545,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.19
+    ],
+    [
+     "her",
+     0.19,
+     0.29
+    ],
+    [
+     "tail",
+     0.29,
+     0.73
+    ],
+    [
+     "is",
+     0.73,
+     0.91
+    ],
+    [
+     "longer",
+     0.91,
+     1.4
+    ],
+    [
+     "than",
+     1.4,
+     1.53
+    ],
+    [
+     "her",
+     1.53,
+     1.64
+    ],
+    [
+     "body!",
+     1.64,
+     2.22
+    ],
+    [
+     "Look,",
+     2.62,
+     2.9
+    ],
+    [
+     "so",
+     2.9,
+     3.19
+    ],
+    [
+     "long!",
+     3.19,
+     3.75
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: longer than her body",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "With her hands and her tail, she swings from tree to tree. Swing!",
+   "t0": 60.625,
+   "t1": 65.625,
+   "v0": 60.672000000000004,
+   "dur": 4.4623333333333335,
+   "words": [
+    [
+     "With",
+     0.0,
+     0.17
+    ],
+    [
+     "her",
+     0.17,
+     0.27
+    ],
+    [
+     "hands",
+     0.27,
+     0.7
+    ],
+    [
+     "and",
+     0.7,
+     0.79
+    ],
+    [
+     "her",
+     0.79,
+     0.89
+    ],
+    [
+     "tail,",
+     0.89,
+     1.44
+    ],
+    [
+     "she",
+     1.55,
+     1.72
+    ],
+    [
+     "swings",
+     1.72,
+     2.21
+    ],
+    [
+     "from",
+     2.21,
+     2.4
+    ],
+    [
+     "tree",
+     2.4,
+     2.68
+    ],
+    [
+     "to",
+     2.68,
+     2.77
+    ],
+    [
+     "tree.",
+     2.77,
+     3.27
+    ],
+    [
+     "Swing!",
+     3.8,
+     4.46
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "swing tree to tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Hmm. Is Mango's tail short, or long?",
+   "t0": 65.625,
+   "t1": 71.875,
+   "v0": 65.67433333333334,
+   "dur": 2.6359583333333334,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.4
+    ],
+    [
+     "Is",
+     0.59,
+     0.75
+    ],
+    [
+     "Mango's",
+     0.75,
+     1.23
+    ],
+    [
+     "tail",
+     1.23,
+     1.51
+    ],
+    [
+     "short,",
+     1.51,
+     2.03
+    ],
+    [
+     "or",
+     2.03,
+     2.17
+    ],
+    [
+     "long?",
+     2.17,
+     2.636
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Long! A long, strong tail. Hold on, Mango!",
+   "t0": 71.875,
+   "t1": 75.9375,
+   "v0": 72.05029166666668,
+   "dur": 3.5052083333333335,
+   "words": [
+    [
+     "Long!",
+     0.06,
+     0.65
+    ],
+    [
+     "A",
+     0.65,
+     0.7
+    ],
+    [
+     "long,",
+     0.7,
+     1.13
+    ],
+    [
+     "strong",
+     1.13,
+     1.59
+    ],
+    [
+     "tail.",
+     1.59,
+     2.05
+    ],
+    [
+     "Hold",
+     2.44,
+     2.71
+    ],
+    [
+     "on,",
+     2.71,
+     2.92
+    ],
+    [
+     "Mango!",
+     2.92,
+     3.5
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "long and strong",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Say it with me. A monkey's tail can grab and hold on!",
+   "t0": 75.9375,
+   "t1": 80.3125,
+   "v0": 76.09550000000002,
+   "dur": 3.8430416666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.42
+    ],
+    [
+     "with",
+     0.42,
+     0.59
+    ],
+    [
+     "me.",
+     0.59,
+     0.92
+    ],
+    [
+     "A",
+     1.32,
+     1.38
+    ],
+    [
+     "monkey's",
+     1.38,
+     1.94
+    ],
+    [
+     "tail",
+     1.94,
+     2.31
+    ],
+    [
+     "can",
+     2.31,
+     2.54
+    ],
+    [
+     "grab",
+     2.54,
+     3.02
+    ],
+    [
+     "and",
+     3.02,
+     3.11
+    ],
+    [
+     "hold",
+     3.11,
+     3.44
+    ],
+    [
+     "on!",
+     3.44,
+     3.84
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it: grab and hold on",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Quick check! What can Mango's tail do? Grab a branch, or brush flies?",
+   "t0": 80.3125,
+   "t1": 89.0625,
+   "v0": 80.47854166666669,
+   "dur": 4.892416666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.24
+    ],
+    [
+     "check!",
+     0.24,
+     0.65
+    ],
+    [
+     "What",
+     0.65,
+     0.86
+    ],
+    [
+     "can",
+     0.86,
+     1.02
+    ],
+    [
+     "Mango's",
+     1.02,
+     1.54
+    ],
+    [
+     "tail",
+     1.54,
+     1.88
+    ],
+    [
+     "do?",
+     1.88,
+     2.22
+    ],
+    [
+     "Grab",
+     2.68,
+     3.05
+    ],
+    [
+     "a",
+     3.05,
+     3.1
+    ],
+    [
+     "branch,",
+     3.1,
+     3.71
+    ],
+    [
+     "or",
+     3.71,
+     3.87
+    ],
+    [
+     "brush",
+     3.87,
+     4.26
+    ],
+    [
+     "flies?",
+     4.26,
+     4.89
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 2d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Grab! Super, friends!",
+   "t0": 89.0625,
+   "t1": 91.1620416666667,
+   "v0": 89.11095833333336,
+   "dur": 1.6310833333333334,
+   "words": [
+    [
+     "Grab!",
+     0.02,
+     0.55
+    ],
+    [
+     "Super,",
+     0.55,
+     0.98
+    ],
+    [
+     "friends!",
+     0.98,
+     1.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "super",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -1,0 +1,1911 @@
+{
+ "id": "zc_ep61_short2",
+ "total": 87.48362500000002,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.5,
+  "shots": 13,
+  "visual_changes": 82,
+  "mean_gap": 1.07,
+  "longest_gap": 4.93,
+  "longest_gap_at": 75.4,
+  "over_6s": [],
+  "places": [
+   "rh_sav"
+  ],
+  "picture_boards": [
+   "paper_blue",
+   "paper"
+  ],
+  "questions": 1,
+  "longest_without_question": 87.5,
+  "first_words_at": 0.42,
+  "shot_mean": 6.73,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "221/221",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 41.9,
+   "onset_err_max_ms": 130.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the golden savanna hook: how fast?"
+  ],
+  [
+   0.2,
+   "action",
+   "ost walks"
+  ],
+  [
+   0.2,
+   "action",
+   "she holds her wing out"
+  ],
+  [
+   0.2,
+   "action",
+   "she runs, long legs pumping"
+  ],
+  [
+   2.83,
+   "word",
+   "?"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the golden savanna go! she runs"
+  ],
+  [
+   4.9,
+   "word",
+   "GO!"
+  ],
+  [
+   5.6,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   5.6,
+   "action",
+   "milo flies"
+  ],
+  [
+   8.03,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   8.03,
+   "action",
+   "tumble walks"
+  ],
+  [
+   10.69,
+   "action",
+   "ost walks"
+  ],
+  [
+   10.69,
+   "action",
+   "she holds her wing out"
+  ],
+  [
+   10.69,
+   "action",
+   "she runs, long legs pumping"
+  ],
+  [
+   11.32,
+   "word",
+   "ZOOM!"
+  ],
+  [
+   12.19,
+   "new shot",
+   "the golden savanna Milo: she zoomed past me"
+  ],
+  [
+   12.21,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   12.21,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   12.44,
+   "word",
+   "WHOA!"
+  ],
+  [
+   13.98,
+   "action",
+   "milo hops"
+  ],
+  [
+   16.28,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the golden savanna Tumble: wait for me"
+  ],
+  [
+   18.46,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   18.46,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   18.72,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   18.72,
+   "word",
+   "WAIT FOR ME!"
+  ],
+  [
+   19.64,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   22.19,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   24.06,
+   "new place",
+   "the picture board (blue) fact: no bird runs faster on land"
+  ],
+  [
+   24.26,
+   "action",
+   "the board ostrich runs"
+  ],
+  [
+   27.64,
+   "word",
+   "FASTEST RUNNER"
+  ],
+  [
+   30.62,
+   "new place",
+   "the golden savanna giant steps, footprints"
+  ],
+  [
+   30.82,
+   "action",
+   "ost walks"
+  ],
+  [
+   30.82,
+   "action",
+   "she holds her wing out"
+  ],
+  [
+   30.82,
+   "action",
+   "she runs, long legs pumping"
+  ],
+  [
+   31.73,
+   "action",
+   "a footprint"
+  ],
+  [
+   32.52,
+   "action",
+   "a footprint"
+  ],
+  [
+   32.81,
+   "word",
+   "GIANT STEPS"
+  ],
+  [
+   33.33,
+   "action",
+   "a footprint"
+  ],
+  [
+   34.12,
+   "action",
+   "a footprint"
+  ],
+  [
+   38.12,
+   "new shot",
+   "the golden savanna Milo can't catch up"
+  ],
+  [
+   38.33,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   38.33,
+   "action",
+   "milo flies"
+  ],
+  [
+   38.33,
+   "action",
+   "ost walks"
+  ],
+  [
+   38.33,
+   "action",
+   "she holds her wing out"
+  ],
+  [
+   38.33,
+   "action",
+   "she runs, long legs pumping"
+  ],
+  [
+   42.68,
+   "word",
+   "FAR AHEAD!"
+  ],
+  [
+   46.56,
+   "new shot",
+   "the golden savanna Tumble: two toes in the prints"
+  ],
+  [
+   46.58,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   46.66,
+   "action",
+   "tumble walks"
+  ],
+  [
+   47.13,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   48.25,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   51.62,
+   "action",
+   "tumble nods"
+  ],
+  [
+   51.62,
+   "word",
+   "TWO TOES!"
+  ],
+  [
+   52.81,
+   "new place",
+   "the picture board fact: the only bird with two toes"
+  ],
+  [
+   56.52,
+   "action",
+   "the rtoe is ringed"
+  ],
+  [
+   56.52,
+   "word",
+   "JUST TWO"
+  ],
+  [
+   61.25,
+   "new place",
+   "the golden savanna Tumble: big toe, little toe"
+  ],
+  [
+   61.27,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   61.46,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   62.92,
+   "word",
+   "BIG TOE"
+  ],
+  [
+   63.71,
+   "word",
+   "LITTLE TOE"
+  ],
+  [
+   65.8,
+   "action",
+   "tumble hops"
+  ],
+  [
+   65.8,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   66.88,
+   "new shot",
+   "the golden savanna Milo: no wonder she's so fast"
+  ],
+  [
+   66.89,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   66.89,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   67.4,
+   "action",
+   "milo hops"
+  ],
+  [
+   71.27,
+   "action",
+   "milo hops"
+  ],
+  [
+   71.27,
+   "word",
+   "SO FAST!"
+  ],
+  [
+   73.12,
+   "new shot",
+   "the golden savanna following the footprints"
+  ],
+  [
+   73.33,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   73.33,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   73.33,
+   "action",
+   "milo flies"
+  ],
+  [
+   73.33,
+   "action",
+   "tumble walks"
+  ],
+  [
+   75.38,
+   "word",
+   "FOLLOW THE PRINTS"
+  ],
+  [
+   80.31,
+   "new shot",
+   "the golden savanna Tumble: a bush ahead (part 2 ends)"
+  ],
+  [
+   80.33,
+   "action",
+   "tumble looks wow"
+  ],
+  [
+   80.77,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   82.47,
+   "word",
+   "A BUSH!"
+  ],
+  [
+   84.31,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   86.0,
+   "action",
+   "tumble nods"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "rh_sav",
+   "say": "How fast can a bird run, if she can't fly?",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.9080416666666666,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.2
+    ],
+    [
+     "fast",
+     0.2,
+     0.69
+    ],
+    [
+     "can",
+     0.69,
+     0.79
+    ],
+    [
+     "a",
+     0.79,
+     0.83
+    ],
+    [
+     "bird",
+     0.83,
+     1.23
+    ],
+    [
+     "run,",
+     1.23,
+     1.63
+    ],
+    [
+     "if",
+     1.84,
+     1.96
+    ],
+    [
+     "she",
+     1.96,
+     2.11
+    ],
+    [
+     "can't",
+     2.11,
+     2.41
+    ],
+    [
+     "fly?",
+     2.41,
+     2.908
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how fast?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Ready, steady, go! Milo flies off fast. Tumble trots along behind him. And the ostrich runs!",
+   "t0": 3.75,
+   "t1": 12.1875,
+   "v0": 3.8680416666666666,
+   "dur": 8.023625,
+   "words": [
+    [
+     "Ready,",
+     0.01,
+     0.48
+    ],
+    [
+     "steady,",
+     0.48,
+     1.03
+    ],
+    [
+     "go!",
+     1.03,
+     1.51
+    ],
+    [
+     "Milo",
+     1.73,
+     2.19
+    ],
+    [
+     "flies",
+     2.19,
+     2.77
+    ],
+    [
+     "off",
+     2.77,
+     2.97
+    ],
+    [
+     "fast.",
+     2.97,
+     3.69
+    ],
+    [
+     "Tumble",
+     4.16,
+     4.59
+    ],
+    [
+     "trots",
+     4.59,
+     5.01
+    ],
+    [
+     "along",
+     5.01,
+     5.43
+    ],
+    [
+     "behind",
+     5.43,
+     5.88
+    ],
+    [
+     "him.",
+     5.88,
+     6.15
+    ],
+    [
+     "And",
+     6.56,
+     6.68
+    ],
+    [
+     "the",
+     6.68,
+     6.82
+    ],
+    [
+     "ostrich",
+     6.82,
+     7.45
+    ],
+    [
+     "runs!",
+     7.45,
+     8.02
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "go! she runs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Whoa! She zoomed right past me, and I'm flying as fast as I can! Look at her go!",
+   "t0": 12.1875,
+   "t1": 18.4375,
+   "v0": 12.431666666666665,
+   "dur": 5.747458333333333,
+   "words": [
+    [
+     "Whoa!",
+     0.01,
+     0.5
+    ],
+    [
+     "She",
+     0.59,
+     0.79
+    ],
+    [
+     "zoomed",
+     0.79,
+     1.24
+    ],
+    [
+     "right",
+     1.24,
+     1.55
+    ],
+    [
+     "past",
+     1.55,
+     1.97
+    ],
+    [
+     "me,",
+     1.97,
+     2.18
+    ],
+    [
+     "and",
+     2.18,
+     2.31
+    ],
+    [
+     "I'm",
+     2.31,
+     2.44
+    ],
+    [
+     "flying",
+     2.44,
+     3.07
+    ],
+    [
+     "as",
+     3.07,
+     3.27
+    ],
+    [
+     "fast",
+     3.27,
+     3.65
+    ],
+    [
+     "as",
+     3.65,
+     3.76
+    ],
+    [
+     "I",
+     3.76,
+     3.85
+    ],
+    [
+     "can!",
+     3.85,
+     4.4
+    ],
+    [
+     "Look",
+     4.88,
+     5.1
+    ],
+    [
+     "at",
+     5.1,
+     5.16
+    ],
+    [
+     "her",
+     5.16,
+     5.26
+    ],
+    [
+     "go!",
+     5.26,
+     5.747
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: she zoomed past me",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Wait for me! My legs are short, and her legs are so long. She's already far away!",
+   "t0": 18.4375,
+   "t1": 24.0625,
+   "v0": 18.719125000000002,
+   "dur": 4.916291666666667,
+   "words": [
+    [
+     "Wait",
+     0.0,
+     0.3
+    ],
+    [
+     "for",
+     0.3,
+     0.46
+    ],
+    [
+     "me!",
+     0.46,
+     0.7
+    ],
+    [
+     "My",
+     0.7,
+     0.92
+    ],
+    [
+     "legs",
+     0.92,
+     1.27
+    ],
+    [
+     "are",
+     1.27,
+     1.33
+    ],
+    [
+     "short,",
+     1.33,
+     1.86
+    ],
+    [
+     "and",
+     1.86,
+     1.98
+    ],
+    [
+     "her",
+     1.98,
+     2.06
+    ],
+    [
+     "legs",
+     2.06,
+     2.46
+    ],
+    [
+     "are",
+     2.46,
+     2.54
+    ],
+    [
+     "so",
+     2.54,
+     2.8
+    ],
+    [
+     "long.",
+     2.8,
+     3.33
+    ],
+    [
+     "She's",
+     3.47,
+     3.74
+    ],
+    [
+     "already",
+     3.74,
+     4.03
+    ],
+    [
+     "far",
+     4.03,
+     4.43
+    ],
+    [
+     "away!",
+     4.43,
+     4.916
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble: wait for me",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "An ostrich can't fly. But no other bird can run as fast as an ostrich, on land!",
+   "t0": 24.0625,
+   "t1": 30.625,
+   "v0": 24.17541666666667,
+   "dur": 6.141333333333334,
+   "words": [
+    [
+     "An",
+     0.01,
+     0.13
+    ],
+    [
+     "ostrich",
+     0.13,
+     0.77
+    ],
+    [
+     "can't",
+     0.77,
+     1.13
+    ],
+    [
+     "fly.",
+     1.13,
+     1.73
+    ],
+    [
+     "But",
+     2.19,
+     2.32
+    ],
+    [
+     "no",
+     2.32,
+     2.6
+    ],
+    [
+     "other",
+     2.6,
+     2.85
+    ],
+    [
+     "bird",
+     2.85,
+     3.26
+    ],
+    [
+     "can",
+     3.26,
+     3.46
+    ],
+    [
+     "run",
+     3.46,
+     3.78
+    ],
+    [
+     "as",
+     3.78,
+     3.97
+    ],
+    [
+     "fast",
+     3.97,
+     4.43
+    ],
+    [
+     "as",
+     4.43,
+     4.56
+    ],
+    [
+     "an",
+     4.56,
+     4.66
+    ],
+    [
+     "ostrich,",
+     4.66,
+     5.42
+    ],
+    [
+     "on",
+     5.42,
+     5.64
+    ],
+    [
+     "land!",
+     5.64,
+     6.14
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: no bird runs faster on land",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Her long, strong legs take giant steps, far across the grass, leaving footprints in the sand.",
+   "t0": 30.625,
+   "t1": 38.125,
+   "v0": 30.85675000000001,
+   "dur": 7.022,
+   "words": [
+    [
+     "Her",
+     0.0,
+     0.19
+    ],
+    [
+     "long,",
+     0.19,
+     0.7
+    ],
+    [
+     "strong",
+     0.7,
+     1.22
+    ],
+    [
+     "legs",
+     1.22,
+     1.67
+    ],
+    [
+     "take",
+     1.67,
+     1.95
+    ],
+    [
+     "giant",
+     1.95,
+     2.44
+    ],
+    [
+     "steps,",
+     2.44,
+     3.02
+    ],
+    [
+     "far",
+     3.41,
+     3.84
+    ],
+    [
+     "across",
+     3.84,
+     4.27
+    ],
+    [
+     "the",
+     4.27,
+     4.36
+    ],
+    [
+     "grass,",
+     4.36,
+     4.99
+    ],
+    [
+     "leaving",
+     5.26,
+     5.65
+    ],
+    [
+     "footprints",
+     5.65,
+     6.25
+    ],
+    [
+     "in",
+     6.25,
+     6.39
+    ],
+    [
+     "the",
+     6.39,
+     6.45
+    ],
+    [
+     "sand.",
+     6.45,
+     7.02
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "giant steps, footprints",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Milo flaps faster and faster, but the ostrich is far ahead, with a little cloud of dust behind her.",
+   "t0": 38.125,
+   "t1": 46.5625,
+   "v0": 38.41875000000001,
+   "dur": 7.650833333333333,
+   "words": [
+    [
+     "Milo",
+     0.01,
+     0.53
+    ],
+    [
+     "flaps",
+     0.53,
+     1.09
+    ],
+    [
+     "faster",
+     1.09,
+     1.76
+    ],
+    [
+     "and",
+     1.76,
+     1.9
+    ],
+    [
+     "faster,",
+     1.9,
+     2.64
+    ],
+    [
+     "but",
+     3.06,
+     3.2
+    ],
+    [
+     "the",
+     3.2,
+     3.34
+    ],
+    [
+     "ostrich",
+     3.34,
+     4.06
+    ],
+    [
+     "is",
+     4.06,
+     4.26
+    ],
+    [
+     "far",
+     4.26,
+     4.64
+    ],
+    [
+     "ahead,",
+     4.64,
+     5.13
+    ],
+    [
+     "with",
+     5.52,
+     5.67
+    ],
+    [
+     "a",
+     5.67,
+     5.7
+    ],
+    [
+     "little",
+     5.7,
+     5.93
+    ],
+    [
+     "cloud",
+     5.93,
+     6.39
+    ],
+    [
+     "of",
+     6.39,
+     6.48
+    ],
+    [
+     "dust",
+     6.48,
+     6.96
+    ],
+    [
+     "behind",
+     6.96,
+     7.43
+    ],
+    [
+     "her.",
+     7.43,
+     7.65
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo can't catch up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Milo, look down here! Her footprints, pressed in the soft sand. And each one has only two toes!",
+   "t0": 46.5625,
+   "t1": 52.8125,
+   "v0": 46.60958333333334,
+   "dur": 5.983041666666667,
+   "words": [
+    [
+     "Milo,",
+     0.0,
+     0.52
+    ],
+    [
+     "look",
+     0.52,
+     0.85
+    ],
+    [
+     "down",
+     0.85,
+     1.17
+    ],
+    [
+     "here!",
+     1.17,
+     1.49
+    ],
+    [
+     "Her",
+     1.49,
+     1.64
+    ],
+    [
+     "footprints,",
+     1.64,
+     2.27
+    ],
+    [
+     "pressed",
+     2.27,
+     2.69
+    ],
+    [
+     "in",
+     2.69,
+     2.8
+    ],
+    [
+     "the",
+     2.8,
+     2.87
+    ],
+    [
+     "soft",
+     2.87,
+     3.32
+    ],
+    [
+     "sand.",
+     3.32,
+     4.07
+    ],
+    [
+     "And",
+     4.07,
+     4.2
+    ],
+    [
+     "each",
+     4.2,
+     4.42
+    ],
+    [
+     "one",
+     4.42,
+     4.55
+    ],
+    [
+     "has",
+     4.55,
+     4.75
+    ],
+    [
+     "only",
+     4.75,
+     5.01
+    ],
+    [
+     "two",
+     5.01,
+     5.29
+    ],
+    [
+     "toes!",
+     5.29,
+     5.98
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble: two toes in the prints",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "The ostrich is the only bird in the world with just two toes on each foot. Her feet are made for running fast.",
+   "t0": 52.8125,
+   "t1": 61.25,
+   "v0": 53.132625000000004,
+   "dur": 7.769625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.16
+    ],
+    [
+     "ostrich",
+     0.16,
+     0.88
+    ],
+    [
+     "is",
+     0.88,
+     1.07
+    ],
+    [
+     "the",
+     1.07,
+     1.24
+    ],
+    [
+     "only",
+     1.24,
+     1.67
+    ],
+    [
+     "bird",
+     1.67,
+     2.1
+    ],
+    [
+     "in",
+     2.1,
+     2.19
+    ],
+    [
+     "the",
+     2.19,
+     2.27
+    ],
+    [
+     "world",
+     2.27,
+     2.77
+    ],
+    [
+     "with",
+     2.96,
+     3.12
+    ],
+    [
+     "just",
+     3.12,
+     3.39
+    ],
+    [
+     "two",
+     3.39,
+     3.68
+    ],
+    [
+     "toes",
+     3.68,
+     4.17
+    ],
+    [
+     "on",
+     4.17,
+     4.29
+    ],
+    [
+     "each",
+     4.29,
+     4.57
+    ],
+    [
+     "foot.",
+     4.57,
+     5.02
+    ],
+    [
+     "Her",
+     5.58,
+     5.75
+    ],
+    [
+     "feet",
+     5.75,
+     6.13
+    ],
+    [
+     "are",
+     6.13,
+     6.22
+    ],
+    [
+     "made",
+     6.22,
+     6.54
+    ],
+    [
+     "for",
+     6.54,
+     6.72
+    ],
+    [
+     "running",
+     6.72,
+     7.11
+    ],
+    [
+     "fast.",
+     7.11,
+     7.77
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the only bird with two toes",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "One toe, two toes. A big toe, and a little toe. Like two strong running shoes!",
+   "t0": 61.25,
+   "t1": 66.875,
+   "v0": 61.44225,
+   "dur": 4.981083333333333,
+   "words": [
+    [
+     "One",
+     0.02,
+     0.28
+    ],
+    [
+     "toe,",
+     0.28,
+     0.63
+    ],
+    [
+     "two",
+     0.63,
+     0.91
+    ],
+    [
+     "toes.",
+     0.91,
+     1.44
+    ],
+    [
+     "A",
+     1.44,
+     1.48
+    ],
+    [
+     "big",
+     1.48,
+     1.71
+    ],
+    [
+     "toe,",
+     1.71,
+     2.13
+    ],
+    [
+     "and",
+     2.13,
+     2.24
+    ],
+    [
+     "a",
+     2.24,
+     2.27
+    ],
+    [
+     "little",
+     2.27,
+     2.48
+    ],
+    [
+     "toe.",
+     2.48,
+     3.01
+    ],
+    [
+     "Like",
+     3.18,
+     3.39
+    ],
+    [
+     "two",
+     3.39,
+     3.63
+    ],
+    [
+     "strong",
+     3.63,
+     4.05
+    ],
+    [
+     "running",
+     4.05,
+     4.36
+    ],
+    [
+     "shoes!",
+     4.36,
+     4.98
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble: big toe, little toe",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Two big toes, and long, strong legs. No wonder she's the fastest bird on land!",
+   "t0": 66.875,
+   "t1": 73.125,
+   "v0": 66.96333333333334,
+   "dur": 5.957208333333333,
+   "words": [
+    [
+     "Two",
+     0.0,
+     0.21
+    ],
+    [
+     "big",
+     0.21,
+     0.44
+    ],
+    [
+     "toes,",
+     0.44,
+     1.08
+    ],
+    [
+     "and",
+     1.08,
+     1.29
+    ],
+    [
+     "long,",
+     1.29,
+     1.78
+    ],
+    [
+     "strong",
+     1.78,
+     2.29
+    ],
+    [
+     "legs.",
+     2.29,
+     2.86
+    ],
+    [
+     "No",
+     3.38,
+     3.61
+    ],
+    [
+     "wonder",
+     3.61,
+     3.94
+    ],
+    [
+     "she's",
+     3.94,
+     4.23
+    ],
+    [
+     "the",
+     4.23,
+     4.31
+    ],
+    [
+     "fastest",
+     4.31,
+     5.03
+    ],
+    [
+     "bird",
+     5.03,
+     5.31
+    ],
+    [
+     "on",
+     5.31,
+     5.45
+    ],
+    [
+     "land!",
+     5.45,
+     5.957
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: no wonder she's so fast",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "Tumble and Milo follow the footprints across the golden grass, toward the big acacia tree.",
+   "t0": 73.125,
+   "t1": 80.3125,
+   "v0": 73.46054166666667,
+   "dur": 6.6265,
+   "words": [
+    [
+     "Tumble",
+     0.0,
+     0.46
+    ],
+    [
+     "and",
+     0.46,
+     0.57
+    ],
+    [
+     "Milo",
+     0.57,
+     1.2
+    ],
+    [
+     "follow",
+     1.38,
+     1.82
+    ],
+    [
+     "the",
+     1.82,
+     1.92
+    ],
+    [
+     "footprints",
+     1.92,
+     2.65
+    ],
+    [
+     "across",
+     2.65,
+     3.11
+    ],
+    [
+     "the",
+     3.11,
+     3.2
+    ],
+    [
+     "golden",
+     3.2,
+     3.72
+    ],
+    [
+     "grass,",
+     3.72,
+     4.38
+    ],
+    [
+     "toward",
+     4.77,
+     5.18
+    ],
+    [
+     "the",
+     5.18,
+     5.26
+    ],
+    [
+     "big",
+     5.26,
+     5.62
+    ],
+    [
+     "acacia",
+     5.62,
+     6.12
+    ],
+    [
+     "tree.",
+     6.12,
+     6.627
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "following the footprints",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_sav",
+   "say": "But look ahead! A big, prickly bush is right in her way. How will she get around it, going so fast?",
+   "t0": 80.3125,
+   "t1": 87.08362500000001,
+   "v0": 80.62704166666667,
+   "dur": 6.036583333333334,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.14
+    ],
+    [
+     "look",
+     0.14,
+     0.35
+    ],
+    [
+     "ahead!",
+     0.35,
+     0.87
+    ],
+    [
+     "A",
+     0.87,
+     0.95
+    ],
+    [
+     "big,",
+     0.95,
+     1.4
+    ],
+    [
+     "prickly",
+     1.4,
+     1.84
+    ],
+    [
+     "bush",
+     1.84,
+     2.25
+    ],
+    [
+     "is",
+     2.25,
+     2.4
+    ],
+    [
+     "right",
+     2.4,
+     2.71
+    ],
+    [
+     "in",
+     2.71,
+     2.85
+    ],
+    [
+     "her",
+     2.85,
+     3.04
+    ],
+    [
+     "way.",
+     3.04,
+     3.55
+    ],
+    [
+     "How",
+     3.68,
+     3.87
+    ],
+    [
+     "will",
+     3.87,
+     3.99
+    ],
+    [
+     "she",
+     3.99,
+     4.15
+    ],
+    [
+     "get",
+     4.15,
+     4.32
+    ],
+    [
+     "around",
+     4.32,
+     4.71
+    ],
+    [
+     "it,",
+     4.71,
+     4.85
+    ],
+    [
+     "going",
+     4.85,
+     5.12
+    ],
+    [
+     "so",
+     5.12,
+     5.37
+    ],
+    [
+     "fast?",
+     5.37,
+     6.037
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Tumble: a bush ahead (part 2 ends)",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

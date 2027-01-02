@@ -1,0 +1,66 @@
+{
+ "length": 359.7,
+ "shots": 53,
+ "visual_changes": 508,
+ "mean_gap": 0.71,
+ "longest_gap": 4.87,
+ "longest_gap_at": 101.9,
+ "over_6s": [],
+ "places": [
+  "bubblehole",
+  "intro_gate",
+  "intro_logo",
+  "savanna",
+  "acacia",
+  "hole_gold",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue"
+ ],
+ "questions": 4,
+ "longest_without_question": 290.6,
+ "first_words_at": 0.92,
+ "shot_mean": 6.79,
+ "main_intro": {
+  "at": [
+   23.1,
+   343.8
+  ],
+  "seconds": 30.7
+ },
+ "beats": {
+  "hook": 3,
+  "song": 7,
+  "goal": 1,
+  "obstacle1": 3,
+  "obstacle2": 3,
+  "obstacle3": 4,
+  "low": 2,
+  "solution": 6,
+  "fact": 7,
+  "ending": 8,
+  "quiz": 7
+ },
+ "quiz": {
+  "questions": 3,
+  "at": [
+   290.6,
+   303.1,
+   316.6
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "821/821",
+ "sync": {
+  "pauses_checked": 63,
+  "onset_err_mean_ms": 44.8,
+  "onset_err_max_ms": 830.0,
+  "suspect_words": [],
+  "cuts": 52,
+  "cuts_on_the_half_beat": 52,
+  "songs_entering_on_a_beat": "7/7",
+  "process": "3D (beat)"
+ }
+}

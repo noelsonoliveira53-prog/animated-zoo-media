@@ -1,0 +1,96 @@
+{
+ "length": 379.6,
+ "shots": 73,
+ "visual_changes": 481,
+ "mean_gap": 0.79,
+ "longest_gap": 5.17,
+ "longest_gap_at": 285.0,
+ "over_6s": [],
+ "places": [
+  "farm",
+  "intro_gate",
+  "intro_logo",
+  "meadow",
+  "zoo",
+  "barn",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper",
+  "paper_blue"
+ ],
+ "questions": 33,
+ "longest_without_question": 37.4,
+ "first_words_at": 0.42,
+ "shot_mean": 5.2,
+ "main_intro": {
+  "at": [
+   18.4,
+   363.8
+  ],
+  "seconds": 30.2
+ },
+ "fails": [],
+ "words_placed": "686/686",
+ "sync": {
+  "pauses_checked": 65,
+  "onset_err_mean_ms": 25.5,
+  "onset_err_max_ms": 70.0,
+  "suspect_words": [],
+  "cuts": 72,
+  "cuts_on_the_half_beat": 72,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.88, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (312ms)
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s6c1,#s6c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s10c1,#s10c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s11c1,#s11c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s12c1,#s12c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s15c1,#s15c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s16c1,#s16c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s17c1,#s17c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s18c1,#s18c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s24c1,#s24c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s25c1,#s25c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s26c1,#s26c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s27c1,#s27c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s28c1,#s28c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s30c1,#s30c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s33c1,#s33c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s34c1,#s34c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s38c1,#s38c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s42c1,#s42c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s43c1,#s43c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s44c1,#s44c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s45c1,#s45c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s56c1,#s56c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s57c1,#s57c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s60c1,#s60c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s61c1,#s61c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s62c1,#s62c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s63c1,#s63c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s64c1,#s64c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s65c1,#s65c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s71c1,#s71c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s72c1,#s72c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] GSAP proxy flush complete (1695ms)
+[initSession:screenshot] pollHfReady complete (1740ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1758ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1758ms)
+[initSession:screenshot] media + fonts + tailwind ready (1780ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1820ms)
+
+  This project pins hyperframes@0.8.231 (latest 0.10.6).
+  Bump it: npx hyperframes@latest upgrade --project
+
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep24/zc_ep24.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep24/zc_ep24.mp4 379.6 s
+EXIT 0

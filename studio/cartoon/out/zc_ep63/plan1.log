@@ -1,0 +1,62 @@
+{
+ "length": 313.3,
+ "shots": 47,
+ "visual_changes": 409,
+ "mean_gap": 0.77,
+ "longest_gap": 6.27,
+ "longest_gap_at": 129.9,
+ "over_6s": [
+  [
+   129.9,
+   136.2
+  ]
+ ],
+ "places": [
+  "iceedge",
+  "intro_gate",
+  "intro_logo",
+  "iceedge_eve",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue",
+  "paper",
+  "paper_pink"
+ ],
+ "questions": 3,
+ "longest_without_question": 254.1,
+ "first_words_at": 0.42,
+ "shot_mean": 6.67,
+ "main_intro": {
+  "at": [
+   16.9,
+   297.5
+  ],
+  "seconds": 30.5
+ },
+ "quiz": {
+  "questions": 2,
+  "at": [
+   254.1,
+   265.9
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [
+  "1 stretches over 6 s without a visual change: [(129.9, 136.2)]",
+  "only 5 places (need 6)",
+  "only 283 s of its own content (313 s with the main intro; need 300 without it)",
+  "word sync: 1 of 696 words could not be placed from the audio"
+ ],
+ "words_placed": "695/696",
+ "sync": {
+  "pauses_checked": 57,
+  "onset_err_mean_ms": 32.6,
+  "onset_err_max_ms": 160.0,
+  "suspect_words": [],
+  "cuts": 46,
+  "cuts_on_the_half_beat": 46,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

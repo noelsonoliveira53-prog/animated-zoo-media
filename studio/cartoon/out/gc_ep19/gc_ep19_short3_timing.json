@@ -1,0 +1,1736 @@
+{
+ "id": "gc_ep19_short3",
+ "total": 94.58695833333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.6,
+  "shots": 14,
+  "visual_changes": 68,
+  "mean_gap": 1.39,
+  "longest_gap": 5.25,
+  "longest_gap_at": 89.3,
+  "over_6s": [],
+  "places": [
+   "gtrack",
+   "gsnow",
+   "gwindow",
+   "glab"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 5,
+  "longest_without_question": 27.8,
+  "first_words_at": 0.42,
+  "shot_mean": 6.76,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "194/194",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 25.6,
+   "onset_err_max_ms": 60.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: same"
+  ],
+  [
+   0.4,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the picture board (blueprint) shapes"
+  ],
+  [
+   6.04,
+   "word",
+   "SHAPES!"
+  ],
+  [
+   7.56,
+   "action",
+   "the flat plate card"
+  ],
+  [
+   8.37,
+   "action",
+   "the star card"
+  ],
+  [
+   10.97,
+   "action",
+   "the needle card"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the picture board (blueprint) cold and wet"
+  ],
+  [
+   13.55,
+   "action",
+   "a part lights up"
+  ],
+  [
+   13.55,
+   "word",
+   "HOW COLD?"
+  ],
+  [
+   15.66,
+   "action",
+   "a part lights up"
+  ],
+  [
+   16.67,
+   "action",
+   "a part lights up"
+  ],
+  [
+   17.5,
+   "new shot",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   18.0,
+   "action",
+   "a part lights up"
+  ],
+  [
+   20.32,
+   "sign",
+   "COLD"
+  ],
+  [
+   20.67,
+   "sign",
+   "LOUD"
+  ],
+  [
+   23.43,
+   "thinking dot",
+   "1"
+  ],
+  [
+   24.1,
+   "thinking dot",
+   "2"
+  ],
+  [
+   24.78,
+   "thinking dot",
+   "3"
+  ],
+  [
+   25.26,
+   "answer",
+   "COLD"
+  ],
+  [
+   26.56,
+   "new place",
+   "the bike path in the park cold answer"
+  ],
+  [
+   26.92,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   26.92,
+   "word",
+   "COLD!"
+  ],
+  [
+   28.45,
+   "action",
+   "Gizmo shivers"
+  ],
+  [
+   30.0,
+   "new place",
+   "the picture board (blueprint) no two the same"
+  ],
+  [
+   31.78,
+   "action",
+   "a ring around one snowflake"
+  ],
+  [
+   34.42,
+   "action",
+   "a ring around the other one"
+  ],
+  [
+   35.71,
+   "action",
+   "the snowflake turns slowly"
+  ],
+  [
+   35.71,
+   "word",
+   "DIFFERENT!"
+  ],
+  [
+   36.56,
+   "new shot",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   37.06,
+   "action",
+   "a part lights up"
+  ],
+  [
+   37.76,
+   "action",
+   "a part lights up"
+  ],
+  [
+   39.94,
+   "sign",
+   "YES"
+  ],
+  [
+   40.29,
+   "sign",
+   "NO"
+  ],
+  [
+   41.74,
+   "thinking dot",
+   "1"
+  ],
+  [
+   42.42,
+   "thinking dot",
+   "2"
+  ],
+  [
+   43.09,
+   "thinking dot",
+   "3"
+  ],
+  [
+   43.58,
+   "answer",
+   "NO"
+  ],
+  [
+   44.69,
+   "new place",
+   "the snowy yard unique answer"
+  ],
+  [
+   45.01,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   47.16,
+   "word",
+   "ONE OF A KIND!"
+  ],
+  [
+   48.39,
+   "action",
+   "Gizmo opens his arms wide"
+  ],
+  [
+   49.06,
+   "new place",
+   "the picture board (blueprint) stick together"
+  ],
+  [
+   50.99,
+   "action",
+   "three snow crystals drift together and stick"
+  ],
+  [
+   51.31,
+   "word",
+   "STUCK!"
+  ],
+  [
+   53.02,
+   "action",
+   "a ring around the clump"
+  ],
+  [
+   54.69,
+   "new shot",
+   "the picture board (blueprint) clear and white"
+  ],
+  [
+   57.99,
+   "action",
+   "a ring around the clear crystal"
+  ],
+  [
+   57.99,
+   "word",
+   "CLEAR!"
+  ],
+  [
+   61.19,
+   "action",
+   "light bounces off the snow"
+  ],
+  [
+   63.37,
+   "action",
+   "a ring around the white snow"
+  ],
+  [
+   64.38,
+   "new shot",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   66.55,
+   "sign",
+   "CLEAR"
+  ],
+  [
+   66.9,
+   "sign",
+   "RED"
+  ],
+  [
+   69.73,
+   "thinking dot",
+   "1"
+  ],
+  [
+   70.4,
+   "thinking dot",
+   "2"
+  ],
+  [
+   71.08,
+   "thinking dot",
+   "3"
+  ],
+  [
+   71.56,
+   "answer",
+   "CLEAR"
+  ],
+  [
+   72.81,
+   "new place",
+   "the sunny lab window winter window"
+  ],
+  [
+   75.36,
+   "word",
+   "LOOK!"
+  ],
+  [
+   77.81,
+   "new place",
+   "Gizmo's lab draw copy"
+  ],
+  [
+   79.45,
+   "action",
+   "Gizmo draws in the air"
+  ],
+  [
+   79.45,
+   "word",
+   "DRAW!"
+  ],
+  [
+   82.2,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   85.62,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   87.72,
+   "action",
+   "the snowflake turns slowly"
+  ],
+  [
+   87.72,
+   "word",
+   "THAT'S HOW!"
+  ],
+  [
+   89.34,
+   "action",
+   "a part lights up"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "Are two snowflakes ever the same? Let's find out!",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.41275,
+   "words": [
+    [
+     "Are",
+     0.0,
+     0.16
+    ],
+    [
+     "two",
+     0.16,
+     0.46
+    ],
+    [
+     "snowflakes",
+     0.46,
+     1.26
+    ],
+    [
+     "ever",
+     1.26,
+     1.49
+    ],
+    [
+     "the",
+     1.49,
+     1.61
+    ],
+    [
+     "same?",
+     1.61,
+     2.19
+    ],
+    [
+     "Let's",
+     2.51,
+     2.76
+    ],
+    [
+     "find",
+     2.76,
+     3.12
+    ],
+    [
+     "out!",
+     3.12,
+     3.41
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: same",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Snow crystals come in different shapes. Flat plates, stars with branches, and long, thin needles!",
+   "t0": 4.0625,
+   "t1": 11.875,
+   "v0": 4.37275,
+   "dur": 7.253583333333333,
+   "words": [
+    [
+     "Snow",
+     0.01,
+     0.46
+    ],
+    [
+     "crystals",
+     0.46,
+     1.01
+    ],
+    [
+     "come",
+     1.01,
+     1.24
+    ],
+    [
+     "in",
+     1.24,
+     1.34
+    ],
+    [
+     "different",
+     1.34,
+     1.67
+    ],
+    [
+     "shapes.",
+     1.67,
+     2.26
+    ],
+    [
+     "Flat",
+     2.81,
+     3.19
+    ],
+    [
+     "plates,",
+     3.19,
+     3.74
+    ],
+    [
+     "stars",
+     4.0,
+     4.56
+    ],
+    [
+     "with",
+     4.56,
+     4.73
+    ],
+    [
+     "branches,",
+     4.73,
+     5.49
+    ],
+    [
+     "and",
+     5.49,
+     5.66
+    ],
+    [
+     "long,",
+     5.66,
+     6.22
+    ],
+    [
+     "thin",
+     6.22,
+     6.6
+    ],
+    [
+     "needles!",
+     6.6,
+     7.25
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "shapes",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The shape depends on how cold it is, and how much water is in the air.",
+   "t0": 11.875,
+   "t1": 17.5,
+   "v0": 12.166333333333332,
+   "dur": 4.974083333333334,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.08
+    ],
+    [
+     "shape",
+     0.08,
+     0.49
+    ],
+    [
+     "depends",
+     0.49,
+     1.02
+    ],
+    [
+     "on",
+     1.02,
+     1.13
+    ],
+    [
+     "how",
+     1.13,
+     1.38
+    ],
+    [
+     "cold",
+     1.38,
+     1.86
+    ],
+    [
+     "it",
+     1.86,
+     1.95
+    ],
+    [
+     "is,",
+     1.95,
+     2.49
+    ],
+    [
+     "and",
+     2.88,
+     3.01
+    ],
+    [
+     "how",
+     3.01,
+     3.19
+    ],
+    [
+     "much",
+     3.19,
+     3.49
+    ],
+    [
+     "water",
+     3.49,
+     4.07
+    ],
+    [
+     "is",
+     4.07,
+     4.23
+    ],
+    [
+     "in",
+     4.23,
+     4.34
+    ],
+    [
+     "the",
+     4.34,
+     4.5
+    ],
+    [
+     "air.",
+     4.5,
+     4.97
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "cold and wet",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What can change a snowflake's shape? How cold it is, or how loud it is?",
+   "t0": 17.5,
+   "t1": 26.5625,
+   "v0": 17.68041666666667,
+   "dur": 5.2625,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.2
+    ],
+    [
+     "can",
+     0.2,
+     0.38
+    ],
+    [
+     "change",
+     0.38,
+     0.74
+    ],
+    [
+     "a",
+     0.74,
+     0.78
+    ],
+    [
+     "snowflake's",
+     0.78,
+     1.53
+    ],
+    [
+     "shape?",
+     1.53,
+     1.99
+    ],
+    [
+     "How",
+     2.45,
+     2.64
+    ],
+    [
+     "cold",
+     2.64,
+     3.11
+    ],
+    [
+     "it",
+     3.11,
+     3.28
+    ],
+    [
+     "is,",
+     3.28,
+     3.75
+    ],
+    [
+     "or",
+     3.75,
+     3.97
+    ],
+    [
+     "how",
+     3.97,
+     4.21
+    ],
+    [
+     "loud",
+     4.21,
+     4.62
+    ],
+    [
+     "it",
+     4.62,
+     4.72
+    ],
+    [
+     "is?",
+     4.72,
+     5.26
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gtrack",
+   "say": "How cold it is! And how wet the air is.",
+   "t0": 26.5625,
+   "t1": 30.0,
+   "v0": 26.68291666666667,
+   "dur": 3.0395,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.24
+    ],
+    [
+     "cold",
+     0.24,
+     0.64
+    ],
+    [
+     "it",
+     0.64,
+     0.74
+    ],
+    [
+     "is!",
+     0.74,
+     1.18
+    ],
+    [
+     "And",
+     1.46,
+     1.59
+    ],
+    [
+     "how",
+     1.59,
+     1.77
+    ],
+    [
+     "wet",
+     1.77,
+     2.07
+    ],
+    [
+     "the",
+     2.07,
+     2.34
+    ],
+    [
+     "air",
+     2.34,
+     2.65
+    ],
+    [
+     "is.",
+     2.65,
+     3.039
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "cold answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Each snowflake takes its own path through the cloud. So no two are exactly the same!",
+   "t0": 30.0,
+   "t1": 36.5625,
+   "v0": 30.262416666666674,
+   "dur": 6.0685,
+   "words": [
+    [
+     "Each",
+     0.01,
+     0.25
+    ],
+    [
+     "snowflake",
+     0.25,
+     1.0
+    ],
+    [
+     "takes",
+     1.0,
+     1.36
+    ],
+    [
+     "its",
+     1.36,
+     1.52
+    ],
+    [
+     "own",
+     1.52,
+     1.84
+    ],
+    [
+     "path",
+     1.84,
+     2.29
+    ],
+    [
+     "through",
+     2.29,
+     2.48
+    ],
+    [
+     "the",
+     2.48,
+     2.55
+    ],
+    [
+     "cloud.",
+     2.55,
+     3.25
+    ],
+    [
+     "So",
+     3.77,
+     3.93
+    ],
+    [
+     "no",
+     3.93,
+     4.16
+    ],
+    [
+     "two",
+     4.16,
+     4.56
+    ],
+    [
+     "are",
+     4.56,
+     4.72
+    ],
+    [
+     "exactly",
+     4.72,
+     5.35
+    ],
+    [
+     "the",
+     5.35,
+     5.45
+    ],
+    [
+     "same!",
+     5.45,
+     6.069
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "no two the same",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Are two snowflakes ever exactly the same? Yes, or no?",
+   "t0": 36.5625,
+   "t1": 44.6875,
+   "v0": 36.87091666666667,
+   "dur": 4.385458333333333,
+   "words": [
+    [
+     "Are",
+     0.0,
+     0.11
+    ],
+    [
+     "two",
+     0.11,
+     0.38
+    ],
+    [
+     "snowflakes",
+     0.38,
+     1.11
+    ],
+    [
+     "ever",
+     1.11,
+     1.38
+    ],
+    [
+     "exactly",
+     1.38,
+     1.99
+    ],
+    [
+     "the",
+     1.99,
+     2.09
+    ],
+    [
+     "same?",
+     2.09,
+     2.64
+    ],
+    [
+     "Yes,",
+     3.07,
+     3.57
+    ],
+    [
+     "or",
+     3.57,
+     3.89
+    ],
+    [
+     "no?",
+     3.89,
+     4.38
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gsnow",
+   "say": "No! Every snowflake is one of a kind, just like you.",
+   "t0": 44.6875,
+   "t1": 49.0625,
+   "v0": 44.99637500000001,
+   "dur": 3.724083333333333,
+   "words": [
+    [
+     "No!",
+     0.01,
+     0.47
+    ],
+    [
+     "Every",
+     0.71,
+     0.97
+    ],
+    [
+     "snowflake",
+     0.97,
+     1.74
+    ],
+    [
+     "is",
+     1.74,
+     1.88
+    ],
+    [
+     "one",
+     1.88,
+     2.03
+    ],
+    [
+     "of",
+     2.03,
+     2.11
+    ],
+    [
+     "a",
+     2.11,
+     2.16
+    ],
+    [
+     "kind,",
+     2.16,
+     2.8
+    ],
+    [
+     "just",
+     2.8,
+     3.12
+    ],
+    [
+     "like",
+     3.12,
+     3.39
+    ],
+    [
+     "you.",
+     3.39,
+     3.72
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "unique answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Sometimes, a few crystals stick together, and make one bigger snowflake!",
+   "t0": 49.0625,
+   "t1": 54.6875,
+   "v0": 49.26045833333334,
+   "dur": 5.06975,
+   "words": [
+    [
+     "Sometimes,",
+     0.0,
+     0.94
+    ],
+    [
+     "a",
+     0.94,
+     1.01
+    ],
+    [
+     "few",
+     1.01,
+     1.29
+    ],
+    [
+     "crystals",
+     1.29,
+     1.73
+    ],
+    [
+     "stick",
+     1.73,
+     2.05
+    ],
+    [
+     "together,",
+     2.05,
+     2.58
+    ],
+    [
+     "and",
+     2.96,
+     3.1
+    ],
+    [
+     "make",
+     3.1,
+     3.34
+    ],
+    [
+     "one",
+     3.34,
+     3.76
+    ],
+    [
+     "bigger",
+     3.76,
+     4.18
+    ],
+    [
+     "snowflake!",
+     4.18,
+     5.07
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "stick together",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Here is a surprise. Each snow crystal is clear, like glass! But lots of snow bounces light all around, so it looks white.",
+   "t0": 54.6875,
+   "t1": 64.375,
+   "v0": 54.87020833333334,
+   "dur": 9.018,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.22
+    ],
+    [
+     "is",
+     0.22,
+     0.33
+    ],
+    [
+     "a",
+     0.33,
+     0.38
+    ],
+    [
+     "surprise.",
+     0.38,
+     1.31
+    ],
+    [
+     "Each",
+     1.79,
+     2.04
+    ],
+    [
+     "snow",
+     2.04,
+     2.51
+    ],
+    [
+     "crystal",
+     2.51,
+     2.99
+    ],
+    [
+     "is",
+     2.99,
+     3.12
+    ],
+    [
+     "clear,",
+     3.12,
+     3.63
+    ],
+    [
+     "like",
+     3.63,
+     3.86
+    ],
+    [
+     "glass!",
+     3.86,
+     4.59
+    ],
+    [
+     "But",
+     5.12,
+     5.27
+    ],
+    [
+     "lots",
+     5.27,
+     5.7
+    ],
+    [
+     "of",
+     5.7,
+     5.82
+    ],
+    [
+     "snow",
+     5.82,
+     6.32
+    ],
+    [
+     "bounces",
+     6.32,
+     6.94
+    ],
+    [
+     "light",
+     6.94,
+     7.22
+    ],
+    [
+     "all",
+     7.22,
+     7.44
+    ],
+    [
+     "around,",
+     7.44,
+     8.03
+    ],
+    [
+     "so",
+     8.03,
+     8.21
+    ],
+    [
+     "it",
+     8.21,
+     8.27
+    ],
+    [
+     "looks",
+     8.27,
+     8.5
+    ],
+    [
+     "white.",
+     8.5,
+     9.018
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "clear and white",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What is one snow crystal like? Clear like glass, or red like a berry?",
+   "t0": 64.375,
+   "t1": 72.8125,
+   "v0": 64.42820833333334,
+   "dur": 4.816666666666666,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.17
+    ],
+    [
+     "is",
+     0.17,
+     0.28
+    ],
+    [
+     "one",
+     0.28,
+     0.51
+    ],
+    [
+     "snow",
+     0.51,
+     0.92
+    ],
+    [
+     "crystal",
+     0.92,
+     1.36
+    ],
+    [
+     "like?",
+     1.36,
+     1.71
+    ],
+    [
+     "Clear",
+     2.12,
+     2.44
+    ],
+    [
+     "like",
+     2.44,
+     2.7
+    ],
+    [
+     "glass,",
+     2.7,
+     3.35
+    ],
+    [
+     "or",
+     3.35,
+     3.58
+    ],
+    [
+     "red",
+     3.58,
+     3.99
+    ],
+    [
+     "like",
+     3.99,
+     4.19
+    ],
+    [
+     "a",
+     4.19,
+     4.24
+    ],
+    [
+     "berry?",
+     4.24,
+     4.817
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gwindow",
+   "say": "Clear! Next time it snows, look out the window at the snowflakes.",
+   "t0": 72.8125,
+   "t1": 77.8125,
+   "v0": 72.98487500000002,
+   "dur": 4.53725,
+   "words": [
+    [
+     "Clear!",
+     0.0,
+     0.61
+    ],
+    [
+     "Next",
+     0.61,
+     0.9
+    ],
+    [
+     "time",
+     0.9,
+     1.14
+    ],
+    [
+     "it",
+     1.14,
+     1.24
+    ],
+    [
+     "snows,",
+     1.24,
+     1.96
+    ],
+    [
+     "look",
+     2.38,
+     2.57
+    ],
+    [
+     "out",
+     2.57,
+     2.75
+    ],
+    [
+     "the",
+     2.75,
+     2.81
+    ],
+    [
+     "window",
+     2.81,
+     3.35
+    ],
+    [
+     "at",
+     3.35,
+     3.43
+    ],
+    [
+     "the",
+     3.43,
+     3.51
+    ],
+    [
+     "snowflakes.",
+     3.51,
+     4.537
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "winter window",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Let's practice. Draw a snowflake in the air with your finger. Beautiful!",
+   "t0": 77.8125,
+   "t1": 85.625,
+   "v0": 78.06212500000002,
+   "dur": 4.965583333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.27
+    ],
+    [
+     "practice.",
+     0.27,
+     1.03
+    ],
+    [
+     "Draw",
+     1.39,
+     1.65
+    ],
+    [
+     "a",
+     1.65,
+     1.69
+    ],
+    [
+     "snowflake",
+     1.69,
+     2.46
+    ],
+    [
+     "in",
+     2.46,
+     2.56
+    ],
+    [
+     "the",
+     2.56,
+     2.72
+    ],
+    [
+     "air",
+     2.72,
+     2.98
+    ],
+    [
+     "with",
+     2.98,
+     3.18
+    ],
+    [
+     "your",
+     3.18,
+     3.29
+    ],
+    [
+     "finger.",
+     3.29,
+     3.88
+    ],
+    [
+     "Beautiful!",
+     4.14,
+     4.96
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "draw copy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A speck of dust, water vapor that freezes, six arms, and its own path. That is how a snowflake forms!",
+   "t0": 85.625,
+   "t1": 94.18695833333337,
+   "v0": 85.76770833333336,
+   "dur": 7.99925,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "speck",
+     0.06,
+     0.43
+    ],
+    [
+     "of",
+     0.43,
+     0.57
+    ],
+    [
+     "dust,",
+     0.57,
+     1.1
+    ],
+    [
+     "water",
+     1.1,
+     1.56
+    ],
+    [
+     "vapor",
+     1.56,
+     1.95
+    ],
+    [
+     "that",
+     1.95,
+     2.13
+    ],
+    [
+     "freezes,",
+     2.13,
+     2.92
+    ],
+    [
+     "six",
+     3.22,
+     3.57
+    ],
+    [
+     "arms,",
+     3.57,
+     4.2
+    ],
+    [
+     "and",
+     4.2,
+     4.3
+    ],
+    [
+     "its",
+     4.3,
+     4.42
+    ],
+    [
+     "own",
+     4.42,
+     4.77
+    ],
+    [
+     "path.",
+     4.77,
+     5.31
+    ],
+    [
+     "That",
+     5.8,
+     6.01
+    ],
+    [
+     "is",
+     6.01,
+     6.14
+    ],
+    [
+     "how",
+     6.14,
+     6.42
+    ],
+    [
+     "a",
+     6.42,
+     6.45
+    ],
+    [
+     "snowflake",
+     6.45,
+     7.24
+    ],
+    [
+     "forms!",
+     7.24,
+     7.999
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

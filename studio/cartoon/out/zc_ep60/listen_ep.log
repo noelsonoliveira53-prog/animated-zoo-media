@@ -1,0 +1,14 @@
+  sung or hummed: INTRO 1: the sky  17.5-20.0 s: G5 G2 C6 G3 G4
+  sung or hummed: INTRO 2: the gate  20.62-23.12 s: D3 G4 G2 B3 D3(+17c) B3 G2 D4 B4 D5 D3 D2 B3 G2 D5(+22c) D5 D2 D2 A3
+  sung or hummed: INTRO 3: the logo  23.75-28.75 s: C3 F2(+17c) C5 F4 G3(+17c) C3 C6 F5 F2(+17c) C5 C3(+16c) A3 E5 C3 C6 D5 G4 G3 C5 E4 C3 C5 G2(-17c) E4 C4 G3(+13c)
+  sung or hummed: INTRO 1: the sky  349.38-351.88 s: 
+  sung or hummed: INTRO 2: the gate  352.5-355.0 s: 
+  sung or hummed: INTRO 3: the logo  355.62-360.62 s: 
+  judged: everything (no speaking voice in the file)
+365.05 s   key heard: {'key': 'C major', 'fit': 0.96}   expected: C   held tones judged: 849   voice-like tones left out: 0
+  beat: {'heard_bpm': np.float64(95.1), 'expected_bpm': 96.0, 'attacks_on_the_half_beat_grid': 0.8, 'by_chance': 0.29, 'heard_against_expected': np.float64(0.991)}
+  clicks at: []  silences: []
+  level: {'lufs': -22.6, 'range_lu': 22.5, 'true_peak_db': -2.6, 'clipped_samples': 0, 'quietest_second_db': np.float64(-41.8), 'loudest_second_db': np.float64(-13.2)}
+  balance: {'share_a_phone_speaker_plays_above_300hz': 0.78, 'share_below_120hz': 0.11, 'share_above_4khz': 0.01}
+  picture: /home/claude/animated-zoo-media/studio/listen/out/zc_ep60_music_stem_listen.png
+EXIT 0

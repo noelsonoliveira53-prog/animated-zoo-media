@@ -1,0 +1,37 @@
+{
+ "length": 102.3,
+ "shots": 16,
+ "visual_changes": 117,
+ "mean_gap": 0.87,
+ "longest_gap": 5.71,
+ "longest_gap_at": 24.0,
+ "over_6s": [],
+ "places": [
+  "arctic",
+  "icehome",
+  "underice"
+ ],
+ "picture_boards": [
+  "paper_pink"
+ ],
+ "questions": 1,
+ "longest_without_question": 102.3,
+ "first_words_at": 0.42,
+ "shot_mean": 6.4,
+ "main_intro": {
+  "at": [],
+  "seconds": 0
+ },
+ "fails": [],
+ "words_placed": "276/276",
+ "sync": {
+  "pauses_checked": 22,
+  "onset_err_mean_ms": 30.9,
+  "onset_err_max_ms": 80.0,
+  "suspect_words": [],
+  "cuts": 15,
+  "cuts_on_the_half_beat": 15,
+  "songs_entering_on_a_beat": "0/0",
+  "process": "3D (beat)"
+ }
+}

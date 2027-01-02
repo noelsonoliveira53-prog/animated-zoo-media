@@ -1,0 +1,50 @@
+song 2.5s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_04c9c04426ee
+song 2.5s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_49397f960022
+song 5.0s  0 sung words  1 lines -> /home/claude/animated-zoo-media/studio/sing/cache/refrain_6c8534c95688
+{
+ "length": 354.0,
+ "shots": 61,
+ "visual_changes": 343,
+ "mean_gap": 1.03,
+ "longest_gap": 5.14,
+ "longest_gap_at": 37.4,
+ "over_6s": [],
+ "places": [
+  "glab",
+  "gz_intro",
+  "gz_logo",
+  "gpark",
+  "gbench",
+  "gmeadow",
+  "gtrack",
+  "ggarden"
+ ],
+ "picture_boards": [
+  "paper_gz"
+ ],
+ "questions": 20,
+ "longest_without_question": 47.2,
+ "first_words_at": 0.42,
+ "shot_mean": 5.8,
+ "main_intro": {
+  "at": [
+   18.4,
+   338.4
+  ],
+  "seconds": 29.9
+ },
+ "fails": [
+  "word sync: 2 of 690 words could not be placed from the audio"
+ ],
+ "words_placed": "688/690",
+ "sync": {
+  "pauses_checked": 55,
+  "onset_err_mean_ms": 29.6,
+  "onset_err_max_ms": 90.0,
+  "suspect_words": [],
+  "cuts": 60,
+  "cuts_on_the_half_beat": 60,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}

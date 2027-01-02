@@ -1,0 +1,1699 @@
+{
+ "id": "zc_ep34_short3",
+ "total": 87.16437500000002,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.2,
+  "shots": 14,
+  "visual_changes": 90,
+  "mean_gap": 0.97,
+  "longest_gap": 5.41,
+  "longest_gap_at": 5.2,
+  "over_6s": [],
+  "places": [
+   "mudhole",
+   "zoo",
+   "zoo_eve"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue",
+   "paper_pink"
+  ],
+  "questions": 9,
+  "longest_without_question": 15.3,
+  "first_words_at": 0.42,
+  "shot_mean": 6.23,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "167/167",
+  "sync": {
+   "pauses_checked": 16,
+   "onset_err_mean_ms": 19.4,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "action",
+   "the bugs buzz about"
+  ],
+  [
+   0.0,
+   "new place",
+   "the mud hole hook: what keeps bugs off?"
+  ],
+  [
+   0.5,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   0.94,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "new shot",
+   "the mud hole secret 3"
+  ],
+  [
+   2.86,
+   "action",
+   "the bugs fly in"
+  ],
+  [
+   4.08,
+   "word",
+   "3"
+  ],
+  [
+   5.02,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   5.02,
+   "word",
+   "BUZZ!"
+  ],
+  [
+   5.21,
+   "action",
+   "the bugs buzz about"
+  ],
+  [
+   10.62,
+   "new place",
+   "the picture board question 3a"
+  ],
+  [
+   10.72,
+   "action",
+   "the fly lands on the skin"
+  ],
+  [
+   12.12,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   15.04,
+   "sign",
+   "YES"
+  ],
+  [
+   15.39,
+   "sign",
+   "NO"
+  ],
+  [
+   16.79,
+   "thinking dot",
+   "1"
+  ],
+  [
+   17.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   18.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   18.63,
+   "answer",
+   "YES"
+  ],
+  [
+   20.0,
+   "new place",
+   "the picture board (blue) board: feels a fly"
+  ],
+  [
+   22.07,
+   "word",
+   "FEEL IT!"
+  ],
+  [
+   23.54,
+   "action",
+   "the fly lands"
+  ],
+  [
+   24.29,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   25.31,
+   "new place",
+   "the picture board question 3b"
+  ],
+  [
+   25.41,
+   "action",
+   "the card drifts"
+  ],
+  [
+   28.36,
+   "sign",
+   "MUD COAT"
+  ],
+  [
+   28.71,
+   "sign",
+   "SANDWICH"
+  ],
+  [
+   28.78,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   30.42,
+   "action",
+   "the wrong picture slides away"
+  ],
+  [
+   30.9,
+   "thinking dot",
+   "1"
+  ],
+  [
+   31.58,
+   "thinking dot",
+   "2"
+  ],
+  [
+   32.25,
+   "thinking dot",
+   "3"
+  ],
+  [
+   32.74,
+   "answer",
+   "MUD COAT"
+  ],
+  [
+   34.06,
+   "action",
+   "the bugs buzz about"
+  ],
+  [
+   34.06,
+   "new place",
+   "the mud hole bugs fly away"
+  ],
+  [
+   34.24,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   37.26,
+   "word",
+   "BUZZ OFF!"
+  ],
+  [
+   39.16,
+   "action",
+   "a bug flies away"
+  ],
+  [
+   39.16,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   40.31,
+   "new place",
+   "the zoo gate shoo the bugs"
+  ],
+  [
+   40.68,
+   "action",
+   "milo hops"
+  ],
+  [
+   41.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   41.69,
+   "word",
+   "SHOO!"
+  ],
+  [
+   45.51,
+   "action",
+   "milo hops"
+  ],
+  [
+   47.19,
+   "new place",
+   "the picture board count bugs"
+  ],
+  [
+   49.85,
+   "action",
+   "a bug flies away"
+  ],
+  [
+   49.85,
+   "word",
+   "1"
+  ],
+  [
+   50.16,
+   "action",
+   "a bug flies away"
+  ],
+  [
+   50.16,
+   "word",
+   "2"
+  ],
+  [
+   50.42,
+   "action",
+   "a bug flies away"
+  ],
+  [
+   50.42,
+   "word",
+   "3"
+  ],
+  [
+   52.19,
+   "new place",
+   "the mud hole fun together"
+  ],
+  [
+   52.21,
+   "action",
+   "mama looks happy"
+  ],
+  [
+   52.21,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   53.35,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   53.35,
+   "picture",
+   "sd2"
+  ],
+  [
+   53.35,
+   "word",
+   "FUN!"
+  ],
+  [
+   56.74,
+   "action",
+   "mama rolls in the mud"
+  ],
+  [
+   56.74,
+   "picture",
+   "sm2"
+  ],
+  [
+   57.35,
+   "action",
+   "tumble lifts his trunk"
+  ],
+  [
+   58.12,
+   "new shot",
+   "the mud hole calves splash"
+  ],
+  [
+   58.15,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   59.5,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   59.5,
+   "picture",
+   "sg"
+  ],
+  [
+   60.31,
+   "action",
+   "tumble steps along"
+  ],
+  [
+   61.16,
+   "action",
+   "tumble steps along"
+  ],
+  [
+   61.16,
+   "word",
+   "SLIDE!"
+  ],
+  [
+   62.5,
+   "new place",
+   "the zoo at sunset stamp in pretend mud"
+  ],
+  [
+   62.82,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.04,
+   "action",
+   "milo hops"
+  ],
+  [
+   65.04,
+   "word",
+   "STAMP!"
+  ],
+  [
+   67.99,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.69,
+   "new place",
+   "the mud hole say it: bugs"
+  ],
+  [
+   69.82,
+   "action",
+   "tumble rolls in the mud"
+  ],
+  [
+   69.82,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   72.35,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   72.72,
+   "action",
+   "tumble's head bobs"
+  ],
+  [
+   73.44,
+   "action",
+   "the bugs buzz about"
+  ],
+  [
+   73.44,
+   "new shot",
+   "the mud hole question 3d"
+  ],
+  [
+   77.1,
+   "sign",
+   "YES"
+  ],
+  [
+   77.45,
+   "sign",
+   "NO"
+  ],
+  [
+   78.21,
+   "action",
+   "a bug flies away"
+  ],
+  [
+   78.7,
+   "thinking dot",
+   "1"
+  ],
+  [
+   79.37,
+   "thinking dot",
+   "2"
+  ],
+  [
+   80.05,
+   "thinking dot",
+   "3"
+  ],
+  [
+   80.53,
+   "answer",
+   "YES"
+  ],
+  [
+   81.88,
+   "new place",
+   "the picture board (pink) you remembered"
+  ],
+  [
+   81.96,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   85.15,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   85.15,
+   "word",
+   "YES!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "mudhole",
+   "say": "What keeps bugs off an elephant?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 1.99475,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.19
+    ],
+    [
+     "keeps",
+     0.19,
+     0.52
+    ],
+    [
+     "bugs",
+     0.52,
+     0.99
+    ],
+    [
+     "off",
+     0.99,
+     1.22
+    ],
+    [
+     "an",
+     1.22,
+     1.3
+    ],
+    [
+     "elephant?",
+     1.3,
+     1.99
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: what keeps bugs off?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Mud secret number three! Buzz, buzz. Here come some little flying bugs. Tumble flaps his ears.",
+   "t0": 2.8125,
+   "t1": 10.625,
+   "v0": 2.95475,
+   "dur": 7.3257916666666665,
+   "words": [
+    [
+     "Mud",
+     0.01,
+     0.37
+    ],
+    [
+     "secret",
+     0.37,
+     0.87
+    ],
+    [
+     "number",
+     0.87,
+     1.13
+    ],
+    [
+     "three!",
+     1.13,
+     1.71
+    ],
+    [
+     "Buzz,",
+     2.07,
+     2.6
+    ],
+    [
+     "buzz.",
+     2.6,
+     3.2
+    ],
+    [
+     "Here",
+     3.38,
+     3.63
+    ],
+    [
+     "come",
+     3.63,
+     3.84
+    ],
+    [
+     "some",
+     3.84,
+     4.03
+    ],
+    [
+     "little",
+     4.03,
+     4.19
+    ],
+    [
+     "flying",
+     4.19,
+     4.85
+    ],
+    [
+     "bugs.",
+     4.85,
+     5.38
+    ],
+    [
+     "Tumble",
+     5.71,
+     6.1
+    ],
+    [
+     "flaps",
+     6.1,
+     6.59
+    ],
+    [
+     "his",
+     6.59,
+     6.73
+    ],
+    [
+     "ears.",
+     6.73,
+     7.326
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Can an elephant feel a tiny fly land on its skin? Yes, or no?",
+   "t0": 10.625,
+   "t1": 20.0,
+   "v0": 10.820541666666665,
+   "dur": 5.486041666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.42
+    ],
+    [
+     "Can",
+     0.42,
+     0.64
+    ],
+    [
+     "an",
+     0.64,
+     0.72
+    ],
+    [
+     "elephant",
+     0.72,
+     1.3
+    ],
+    [
+     "feel",
+     1.3,
+     1.64
+    ],
+    [
+     "a",
+     1.64,
+     1.72
+    ],
+    [
+     "tiny",
+     1.72,
+     2.19
+    ],
+    [
+     "fly",
+     2.19,
+     2.6
+    ],
+    [
+     "land",
+     2.6,
+     2.92
+    ],
+    [
+     "on",
+     2.92,
+     3.02
+    ],
+    [
+     "its",
+     3.02,
+     3.19
+    ],
+    [
+     "skin?",
+     3.19,
+     3.67
+    ],
+    [
+     "Yes,",
+     4.22,
+     4.86
+    ],
+    [
+     "or",
+     4.86,
+     5.07
+    ],
+    [
+     "no?",
+     5.07,
+     5.486
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "Yes! Elephant skin is so sensitive, it can feel a fly land on it.",
+   "t0": 20.0,
+   "t1": 25.3125,
+   "v0": 20.046583333333334,
+   "dur": 5.026833333333333,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.59
+    ],
+    [
+     "Elephant",
+     0.78,
+     1.26
+    ],
+    [
+     "skin",
+     1.26,
+     1.65
+    ],
+    [
+     "is",
+     1.65,
+     1.77
+    ],
+    [
+     "so",
+     1.77,
+     2.02
+    ],
+    [
+     "sensitive,",
+     2.02,
+     2.82
+    ],
+    [
+     "it",
+     3.21,
+     3.34
+    ],
+    [
+     "can",
+     3.34,
+     3.49
+    ],
+    [
+     "feel",
+     3.49,
+     3.74
+    ],
+    [
+     "a",
+     3.74,
+     3.77
+    ],
+    [
+     "fly",
+     3.77,
+     4.24
+    ],
+    [
+     "land",
+     4.24,
+     4.58
+    ],
+    [
+     "on",
+     4.58,
+     4.78
+    ],
+    [
+     "it.",
+     4.78,
+     5.027
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: feels a fly",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. What keeps the biting bugs away? A coat of mud, or a sandwich?",
+   "t0": 25.3125,
+   "t1": 34.0625,
+   "v0": 25.61341666666667,
+   "dur": 4.8025416666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.35
+    ],
+    [
+     "What",
+     0.35,
+     0.57
+    ],
+    [
+     "keeps",
+     0.57,
+     0.85
+    ],
+    [
+     "the",
+     0.85,
+     0.94
+    ],
+    [
+     "biting",
+     0.94,
+     1.45
+    ],
+    [
+     "bugs",
+     1.45,
+     1.78
+    ],
+    [
+     "away?",
+     1.78,
+     2.22
+    ],
+    [
+     "A",
+     2.68,
+     2.75
+    ],
+    [
+     "coat",
+     2.75,
+     3.07
+    ],
+    [
+     "of",
+     3.07,
+     3.17
+    ],
+    [
+     "mud,",
+     3.17,
+     3.73
+    ],
+    [
+     "or",
+     3.73,
+     3.94
+    ],
+    [
+     "a",
+     3.94,
+     3.97
+    ],
+    [
+     "sandwich?",
+     3.97,
+     4.8
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "A coat of mud! Mud keeps the biting bugs away from his skin. Buzz off, bugs!",
+   "t0": 34.0625,
+   "t1": 40.3125,
+   "v0": 34.15595833333334,
+   "dur": 5.963125,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.08
+    ],
+    [
+     "coat",
+     0.08,
+     0.47
+    ],
+    [
+     "of",
+     0.47,
+     0.58
+    ],
+    [
+     "mud!",
+     0.58,
+     1.06
+    ],
+    [
+     "Mud",
+     1.43,
+     1.79
+    ],
+    [
+     "keeps",
+     1.79,
+     2.13
+    ],
+    [
+     "the",
+     2.13,
+     2.22
+    ],
+    [
+     "biting",
+     2.22,
+     2.73
+    ],
+    [
+     "bugs",
+     2.73,
+     3.1
+    ],
+    [
+     "away",
+     3.1,
+     3.42
+    ],
+    [
+     "from",
+     3.42,
+     3.59
+    ],
+    [
+     "his",
+     3.59,
+     3.7
+    ],
+    [
+     "skin.",
+     3.7,
+     4.23
+    ],
+    [
+     "Buzz",
+     4.67,
+     5.0
+    ],
+    [
+     "off,",
+     5.0,
+     5.39
+    ],
+    [
+     "bugs!",
+     5.39,
+     5.96
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "bugs fly away",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Wave your hands, and shoo the bugs away! Shoo, shoo!",
+   "t0": 40.3125,
+   "t1": 47.1875,
+   "v0": 40.659083333333335,
+   "dur": 3.331,
+   "words": [
+    [
+     "Wave",
+     0.02,
+     0.31
+    ],
+    [
+     "your",
+     0.31,
+     0.41
+    ],
+    [
+     "hands,",
+     0.41,
+     0.9
+    ],
+    [
+     "and",
+     0.9,
+     1.03
+    ],
+    [
+     "shoo",
+     1.03,
+     1.22
+    ],
+    [
+     "the",
+     1.22,
+     1.32
+    ],
+    [
+     "bugs",
+     1.32,
+     1.68
+    ],
+    [
+     "away!",
+     1.68,
+     2.16
+    ],
+    [
+     "Shoo,",
+     2.55,
+     2.83
+    ],
+    [
+     "shoo!",
+     2.83,
+     3.33
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "shoo the bugs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Let's count the bugs flying away! One, two, three! All gone!",
+   "t0": 47.1875,
+   "t1": 52.1875,
+   "v0": 47.330083333333334,
+   "dur": 4.398833333333333,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.33
+    ],
+    [
+     "count",
+     0.33,
+     0.61
+    ],
+    [
+     "the",
+     0.61,
+     0.69
+    ],
+    [
+     "bugs",
+     0.69,
+     1.11
+    ],
+    [
+     "flying",
+     1.11,
+     1.55
+    ],
+    [
+     "away!",
+     1.55,
+     2.03
+    ],
+    [
+     "One,",
+     2.52,
+     2.83
+    ],
+    [
+     "two,",
+     2.83,
+     3.09
+    ],
+    [
+     "three!",
+     3.09,
+     3.67
+    ],
+    [
+     "All",
+     3.67,
+     3.89
+    ],
+    [
+     "gone!",
+     3.89,
+     4.399
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "count bugs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "And mud baths are fun to share with your family! Tumble and Mama splash together.",
+   "t0": 52.1875,
+   "t1": 58.125,
+   "v0": 52.26891666666667,
+   "dur": 5.6498333333333335,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.13
+    ],
+    [
+     "mud",
+     0.13,
+     0.42
+    ],
+    [
+     "baths",
+     0.42,
+     0.97
+    ],
+    [
+     "are",
+     0.97,
+     1.08
+    ],
+    [
+     "fun",
+     1.08,
+     1.44
+    ],
+    [
+     "to",
+     1.44,
+     1.53
+    ],
+    [
+     "share",
+     1.53,
+     1.88
+    ],
+    [
+     "with",
+     1.88,
+     2.01
+    ],
+    [
+     "your",
+     2.01,
+     2.11
+    ],
+    [
+     "family!",
+     2.11,
+     2.81
+    ],
+    [
+     "Tumble",
+     3.23,
+     3.82
+    ],
+    [
+     "and",
+     3.82,
+     3.98
+    ],
+    [
+     "Mama",
+     3.98,
+     4.47
+    ],
+    [
+     "splash",
+     4.47,
+     5.08
+    ],
+    [
+     "together.",
+     5.08,
+     5.65
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fun together",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Baby elephants splash, and kick, and slide in the mud!",
+   "t0": 58.125,
+   "t1": 62.5,
+   "v0": 58.45875,
+   "dur": 3.7815833333333333,
+   "words": [
+    [
+     "Baby",
+     0.0,
+     0.43
+    ],
+    [
+     "elephants",
+     0.43,
+     1.04
+    ],
+    [
+     "splash,",
+     1.04,
+     1.65
+    ],
+    [
+     "and",
+     1.65,
+     1.85
+    ],
+    [
+     "kick,",
+     1.85,
+     2.3
+    ],
+    [
+     "and",
+     2.3,
+     2.7
+    ],
+    [
+     "slide",
+     2.7,
+     3.17
+    ],
+    [
+     "in",
+     3.17,
+     3.26
+    ],
+    [
+     "the",
+     3.26,
+     3.33
+    ],
+    [
+     "mud!",
+     3.33,
+     3.78
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "calves splash",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Stamp your feet in pretend mud. Splish, splash!",
+   "t0": 62.5,
+   "t1": 69.6875,
+   "v0": 62.78033333333333,
+   "dur": 3.687625,
+   "words": [
+    [
+     "Stamp",
+     0.04,
+     0.42
+    ],
+    [
+     "your",
+     0.42,
+     0.52
+    ],
+    [
+     "feet",
+     0.52,
+     0.84
+    ],
+    [
+     "in",
+     0.84,
+     0.97
+    ],
+    [
+     "pretend",
+     0.97,
+     1.43
+    ],
+    [
+     "mud.",
+     1.43,
+     1.84
+    ],
+    [
+     "Splish,",
+     2.26,
+     2.89
+    ],
+    [
+     "splash!",
+     2.89,
+     3.688
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "stamp in pretend mud",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Say it with me. Mud keeps the biting bugs away!",
+   "t0": 69.6875,
+   "t1": 73.4375,
+   "v0": 69.80795833333333,
+   "dur": 3.408541666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.32
+    ],
+    [
+     "it",
+     0.32,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.89
+    ],
+    [
+     "Mud",
+     1.26,
+     1.59
+    ],
+    [
+     "keeps",
+     1.59,
+     1.93
+    ],
+    [
+     "the",
+     1.93,
+     2.02
+    ],
+    [
+     "biting",
+     2.02,
+     2.54
+    ],
+    [
+     "bugs",
+     2.54,
+     2.91
+    ],
+    [
+     "away!",
+     2.91,
+     3.409
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: bugs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "mudhole",
+   "say": "Quick check! Does mud help keep biting bugs away? Yes, or no?",
+   "t0": 73.4375,
+   "t1": 81.875,
+   "v0": 73.7565,
+   "dur": 4.457916666666667,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.23
+    ],
+    [
+     "check!",
+     0.23,
+     0.72
+    ],
+    [
+     "Does",
+     0.72,
+     0.91
+    ],
+    [
+     "mud",
+     0.91,
+     1.1
+    ],
+    [
+     "help",
+     1.1,
+     1.36
+    ],
+    [
+     "keep",
+     1.36,
+     1.61
+    ],
+    [
+     "biting",
+     1.61,
+     2.12
+    ],
+    [
+     "bugs",
+     2.12,
+     2.47
+    ],
+    [
+     "away?",
+     2.47,
+     2.92
+    ],
+    [
+     "Yes,",
+     3.34,
+     3.87
+    ],
+    [
+     "or",
+     3.87,
+     4.05
+    ],
+    [
+     "no?",
+     4.05,
+     4.458
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3d",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "Yes! Mud keeps the biting bugs away. You remembered, friends!",
+   "t0": 81.875,
+   "t1": 86.76437500000002,
+   "v0": 81.95441666666667,
+   "dur": 4.389958333333333,
+   "words": [
+    [
+     "Yes!",
+     0.01,
+     0.55
+    ],
+    [
+     "Mud",
+     0.55,
+     0.92
+    ],
+    [
+     "keeps",
+     0.92,
+     1.27
+    ],
+    [
+     "the",
+     1.27,
+     1.36
+    ],
+    [
+     "biting",
+     1.36,
+     1.88
+    ],
+    [
+     "bugs",
+     1.88,
+     2.23
+    ],
+    [
+     "away.",
+     2.23,
+     2.69
+    ],
+    [
+     "You",
+     3.08,
+     3.2
+    ],
+    [
+     "remembered,",
+     3.2,
+     3.75
+    ],
+    [
+     "friends!",
+     3.75,
+     4.39
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "you remembered",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

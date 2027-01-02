@@ -1,0 +1,58 @@
+{
+ "length": 92.9,
+ "shots": 18,
+ "visual_changes": 108,
+ "mean_gap": 0.86,
+ "longest_gap": 2.64,
+ "longest_gap_at": 43.6,
+ "over_6s": [],
+ "places": [
+  "denhill",
+  "zoo",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_blue"
+ ],
+ "questions": 11,
+ "longest_without_question": 14.1,
+ "first_words_at": 0.42,
+ "shot_mean": 5.16,
+ "main_intro": {
+  "at": [],
+  "seconds": 0
+ },
+ "fails": [],
+ "words_placed": "179/179",
+ "sync": {
+  "pauses_checked": 15,
+  "onset_err_mean_ms": 72.0,
+  "onset_err_max_ms": 720.0,
+  "suspect_words": [],
+  "cuts": 17,
+  "cuts_on_the_half_beat": 17,
+  "songs_entering_on_a_beat": "0/0",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.88, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (163ms)
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s6c1,#s6c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s7c1,#s7c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s12c1,#s12c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s14c1,#s14c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s17c1,#s17c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] GSAP proxy flush complete (326ms)
+[initSession:screenshot] pollHfReady complete (334ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (340ms)
+[initSession:screenshot] applyVideoMetadataHints complete (340ms)
+[initSession:screenshot] media + fonts + tailwind ready (343ms)
+[initSession:screenshot] static-frame dedup: disabled (verification cost cannot save captures) (806ms)
+4K 2160x3840 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep31/zc_ep31_short1.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep31/zc_ep31_short1.mp4 92.9 s
+EXIT 0

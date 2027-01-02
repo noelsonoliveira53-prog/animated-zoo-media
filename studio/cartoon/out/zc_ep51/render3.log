@@ -1,0 +1,101 @@
+{
+ "length": 368.3,
+ "shots": 57,
+ "visual_changes": 412,
+ "mean_gap": 0.89,
+ "longest_gap": 5.55,
+ "longest_gap_at": 43.5,
+ "over_6s": [],
+ "places": [
+  "ledgenight",
+  "shore_night",
+  "intro_gate",
+  "intro_logo",
+  "rainbowreef_eve",
+  "opensea_eve",
+  "kelp",
+  "deep",
+  "shore_eve",
+  "ledgemorn",
+  "rainbowreef",
+  "zoo_eve"
+ ],
+ "picture_boards": [
+  "paper_sea",
+  "paper_blue"
+ ],
+ "questions": 4,
+ "longest_without_question": 294.7,
+ "first_words_at": 0.42,
+ "shot_mean": 6.46,
+ "main_intro": {
+  "at": [
+   17.8,
+   352.5
+  ],
+  "seconds": 30.2
+ },
+ "quiz": {
+  "questions": 3,
+  "at": [
+   294.7,
+   309.1,
+   321.6
+  ]
+ },
+ "lines_from_earlier_episodes": [],
+ "fails": [],
+ "words_placed": "853/853",
+ "sync": {
+  "pauses_checked": 72,
+  "onset_err_mean_ms": 38.9,
+  "onset_err_max_ms": 790.0,
+  "suspect_words": [],
+  "cuts": 56,
+  "cuts_on_the_half_beat": 56,
+  "songs_entering_on_a_beat": "6/6",
+  "process": "3D (beat)"
+ }
+}
+[INFO] [Compiler] Embedded local font file: assets/baloo.woff2 (18 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL renderer vendor="Google Inc. (Mesa)" renderer="ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)")
+[BrowserManager] Browser launched (HeadlessChrome/158.0.8127.107, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto complete (270ms)
+[initSession:screenshot] GSAP proxy flush complete (274ms)
+[Browser:WARN] GSAP target #s0c1,#s0c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s4c1,#s4c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s5c1,#s5c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s13c1,#s13c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s16c1,#s16c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s22c1,#s22c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s23c1,#s23c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s24c1,#s24c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s25c1,#s25c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s26c1,#s26c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s29c1,#s29c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s30c1,#s30c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s31c1,#s31c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s32c1,#s32c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s33c1,#s33c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s35c1,#s35c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s36c1,#s36c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s37c1,#s37c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s38_milo-eye-lid not found. https://gsap.com
+[Browser:WARN] GSAP target #s39c1,#s39c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s40c1,#s40c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s47c1,#s47c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s48c1,#s48c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s49c1,#s49c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s50c1,#s50c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s55c1,#s55c2 not found. https://gsap.com
+[Browser:WARN] GSAP target #s56c1,#s56c2 not found. https://gsap.com
+[HyperFrames] render runtime fps {"canonicalFps":24,"source":"render-options","rawFpsSource":"render-options","rawFps":24}
+[initSession:screenshot] pollHfReady complete (1854ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1866ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1867ms)
+[initSession:screenshot] media + fonts + tailwind ready (1874ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (1940ms)
+4K 3840x2160 /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep51/zc_ep51.mp4
+FILM /home/claude/animated-zoo-media/studio/cartoon/out/zc_ep51/zc_ep51.mp4 368.3 s
+EXIT 0

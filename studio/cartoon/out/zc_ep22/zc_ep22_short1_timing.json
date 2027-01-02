@@ -1,0 +1,1601 @@
+{
+ "id": "zc_ep22_short1",
+ "total": 87.37437500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875
+ ],
+ "plan": {
+  "length": 87.4,
+  "shots": 16,
+  "visual_changes": 75,
+  "mean_gap": 1.16,
+  "longest_gap": 5.36,
+  "longest_gap_at": 14.1,
+  "over_6s": [],
+  "places": [
+   "snowwood",
+   "leafwood",
+   "zoo_eve",
+   "logglade",
+   "zoo"
+  ],
+  "picture_boards": [
+   "paper"
+  ],
+  "questions": 10,
+  "longest_without_question": 22.2,
+  "first_words_at": 0.42,
+  "shot_mean": 5.46,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "156/156",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 31.1,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the edge of the wood on a snowy winter night hook: why hibernate?"
+  ],
+  [
+   0.2,
+   "action",
+   "the z's float"
+  ],
+  [
+   2.35,
+   "word",
+   "?"
+  ],
+  [
+   2.81,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   2.81,
+   "new place",
+   "the leafy path secret 1"
+  ],
+  [
+   4.26,
+   "word",
+   "1"
+  ],
+  [
+   6.55,
+   "action",
+   "hazel looks"
+  ],
+  [
+   7.12,
+   "word",
+   "?"
+  ],
+  [
+   7.5,
+   "new shot",
+   "the leafy path question 1a"
+  ],
+  [
+   7.94,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   7.94,
+   "sign",
+   "FOOD"
+  ],
+  [
+   8.29,
+   "sign",
+   "BORED"
+  ],
+  [
+   10.99,
+   "thinking dot",
+   "1"
+  ],
+  [
+   11.67,
+   "thinking dot",
+   "2"
+  ],
+  [
+   12.34,
+   "thinking dot",
+   "3"
+  ],
+  [
+   12.83,
+   "answer",
+   "FOOD"
+  ],
+  [
+   14.06,
+   "new place",
+   "the picture board board: count the bugs"
+  ],
+  [
+   19.42,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.42,
+   "word",
+   "1"
+  ],
+  [
+   19.72,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.72,
+   "word",
+   "2"
+  ],
+  [
+   19.99,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   19.99,
+   "word",
+   "3"
+  ],
+  [
+   20.94,
+   "new place",
+   "the edge of the wood on a snowy winter night winter: no bugs"
+  ],
+  [
+   22.47,
+   "word",
+   "BRR!"
+  ],
+  [
+   25.31,
+   "new place",
+   "the zoo at sunset hug and shiver"
+  ],
+  [
+   25.61,
+   "action",
+   "milo hops"
+  ],
+  [
+   26.58,
+   "word",
+   "SHIVER!"
+  ],
+  [
+   27.5,
+   "action",
+   "milo hops"
+  ],
+  [
+   29.65,
+   "action",
+   "milo hops"
+  ],
+  [
+   31.56,
+   "new place",
+   "the leafy path hibernating"
+  ],
+  [
+   34.19,
+   "action",
+   "hazel nods"
+  ],
+  [
+   35.83,
+   "word",
+   "HIBERNATE!"
+  ],
+  [
+   36.88,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   36.88,
+   "new place",
+   "the clearing with the big log awake at night"
+  ],
+  [
+   38.68,
+   "word",
+   "NIGHT TIME!"
+  ],
+  [
+   41.03,
+   "action",
+   "hazel walks"
+  ],
+  [
+   43.12,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   43.12,
+   "new place",
+   "the leafy path eats and eats"
+  ],
+  [
+   44.93,
+   "word",
+   "YUM!"
+  ],
+  [
+   45.44,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   47.5,
+   "new place",
+   "the zoo gate rub your tummy"
+  ],
+  [
+   47.73,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.53,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.53,
+   "word",
+   "YUM, YUM!"
+  ],
+  [
+   53.44,
+   "new place",
+   "the picture board question 1c"
+  ],
+  [
+   56.04,
+   "sign",
+   "A LOT"
+  ],
+  [
+   56.39,
+   "sign",
+   "A LITTLE"
+  ],
+  [
+   57.61,
+   "thinking dot",
+   "1"
+  ],
+  [
+   58.28,
+   "thinking dot",
+   "2"
+  ],
+  [
+   58.95,
+   "thinking dot",
+   "3"
+  ],
+  [
+   59.44,
+   "answer",
+   "A LOT"
+  ],
+  [
+   60.62,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   60.62,
+   "new place",
+   "the leafy path she gets round"
+  ],
+  [
+   62.65,
+   "action",
+   "she gets round"
+  ],
+  [
+   62.65,
+   "word",
+   "ROUND!"
+  ],
+  [
+   66.25,
+   "new place",
+   "the zoo at sunset puff your cheeks"
+  ],
+  [
+   66.51,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.17,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.17,
+   "word",
+   "PUFF!"
+  ],
+  [
+   70.85,
+   "action",
+   "milo hops"
+  ],
+  [
+   72.5,
+   "new place",
+   "the leafy path say it: hibernate"
+  ],
+  [
+   72.68,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   75.41,
+   "action",
+   "hazel nods"
+  ],
+  [
+   76.25,
+   "new place",
+   "the clearing with the big log question 1b"
+  ],
+  [
+   77.57,
+   "action",
+   "the hedgehog sniffs"
+  ],
+  [
+   79.76,
+   "sign",
+   "YES"
+  ],
+  [
+   80.11,
+   "sign",
+   "NO"
+  ],
+  [
+   81.41,
+   "thinking dot",
+   "1"
+  ],
+  [
+   82.08,
+   "thinking dot",
+   "2"
+  ],
+  [
+   82.76,
+   "thinking dot",
+   "3"
+  ],
+  [
+   83.24,
+   "answer",
+   "NO"
+  ],
+  [
+   84.38,
+   "new shot",
+   "the clearing with the big log great job 1"
+  ],
+  [
+   85.28,
+   "action",
+   "hazel nods"
+  ],
+  [
+   85.28,
+   "word",
+   "GREAT!"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "snowwood",
+   "say": "Why do hedgehogs hibernate?",
+   "t0": 0.0,
+   "t1": 2.8125,
+   "v0": 0.42,
+   "dur": 1.932,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.26
+    ],
+    [
+     "do",
+     0.26,
+     0.4
+    ],
+    [
+     "hedgehogs",
+     0.4,
+     1.12
+    ],
+    [
+     "hibernate?",
+     1.12,
+     1.93
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: why hibernate?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Sleepy secret number one! Why does Hazel sleep all winter?",
+   "t0": 2.8125,
+   "t1": 7.5,
+   "v0": 2.892,
+   "dur": 4.226166666666667,
+   "words": [
+    [
+     "Sleepy",
+     0.01,
+     0.51
+    ],
+    [
+     "secret",
+     0.51,
+     1.06
+    ],
+    [
+     "number",
+     1.06,
+     1.37
+    ],
+    [
+     "one!",
+     1.37,
+     1.82
+    ],
+    [
+     "Why",
+     2.24,
+     2.44
+    ],
+    [
+     "does",
+     2.44,
+     2.61
+    ],
+    [
+     "Hazel",
+     2.61,
+     3.02
+    ],
+    [
+     "sleep",
+     3.02,
+     3.39
+    ],
+    [
+     "all",
+     3.39,
+     3.66
+    ],
+    [
+     "winter?",
+     3.66,
+     4.226
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "secret 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Is food hard to find? Or is she bored?",
+   "t0": 7.5,
+   "t1": 14.0625,
+   "v0": 7.658166666666667,
+   "dur": 2.84875,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.28
+    ],
+    [
+     "food",
+     0.28,
+     0.55
+    ],
+    [
+     "hard",
+     0.55,
+     0.79
+    ],
+    [
+     "to",
+     0.79,
+     0.86
+    ],
+    [
+     "find?",
+     0.86,
+     1.49
+    ],
+    [
+     "Or",
+     1.8,
+     2.0
+    ],
+    [
+     "is",
+     2.0,
+     2.08
+    ],
+    [
+     "she",
+     2.08,
+     2.29
+    ],
+    [
+     "bored?",
+     2.29,
+     2.849
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1a",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Food! Hazel eats beetles, caterpillars and worms. Let's count them. One, two, three!",
+   "t0": 14.0625,
+   "t1": 20.9375,
+   "v0": 14.246916666666666,
+   "dur": 6.277916666666667,
+   "words": [
+    [
+     "Food!",
+     0.01,
+     0.61
+    ],
+    [
+     "Hazel",
+     0.61,
+     1.04
+    ],
+    [
+     "eats",
+     1.04,
+     1.36
+    ],
+    [
+     "beetles,",
+     1.36,
+     2.0
+    ],
+    [
+     "caterpillars",
+     2.0,
+     2.87
+    ],
+    [
+     "and",
+     2.87,
+     2.98
+    ],
+    [
+     "worms.",
+     2.98,
+     3.6
+    ],
+    [
+     "Let's",
+     3.83,
+     4.04
+    ],
+    [
+     "count",
+     4.04,
+     4.38
+    ],
+    [
+     "them.",
+     4.38,
+     4.66
+    ],
+    [
+     "One,",
+     5.17,
+     5.47
+    ],
+    [
+     "two,",
+     5.47,
+     5.74
+    ],
+    [
+     "three!",
+     5.74,
+     6.278
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "board: count the bugs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "snowwood",
+   "say": "But in winter, it is cold, and bugs are hard to find.",
+   "t0": 20.9375,
+   "t1": 25.3125,
+   "v0": 21.064833333333336,
+   "dur": 3.9959583333333333,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.15
+    ],
+    [
+     "in",
+     0.15,
+     0.33
+    ],
+    [
+     "winter,",
+     0.33,
+     0.89
+    ],
+    [
+     "it",
+     1.1,
+     1.23
+    ],
+    [
+     "is",
+     1.23,
+     1.41
+    ],
+    [
+     "cold,",
+     1.41,
+     2.06
+    ],
+    [
+     "and",
+     2.26,
+     2.46
+    ],
+    [
+     "bugs",
+     2.46,
+     2.87
+    ],
+    [
+     "are",
+     2.87,
+     2.95
+    ],
+    [
+     "hard",
+     2.95,
+     3.28
+    ],
+    [
+     "to",
+     3.28,
+     3.37
+    ],
+    [
+     "find.",
+     3.37,
+     3.996
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "winter: no bugs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Hug yourself, and shiver. So chilly!",
+   "t0": 25.3125,
+   "t1": 31.5625,
+   "v0": 25.600791666666673,
+   "dur": 2.5339583333333335,
+   "words": [
+    [
+     "Hug",
+     0.01,
+     0.26
+    ],
+    [
+     "yourself,",
+     0.26,
+     0.81
+    ],
+    [
+     "and",
+     0.81,
+     0.98
+    ],
+    [
+     "shiver.",
+     0.98,
+     1.49
+    ],
+    [
+     "So",
+     1.71,
+     1.9
+    ],
+    [
+     "chilly!",
+     1.9,
+     2.53
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hug and shiver",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "So Hazel takes a long, deep winter sleep. It is called hibernating!",
+   "t0": 31.5625,
+   "t1": 36.875,
+   "v0": 31.67475000000001,
+   "dur": 4.990375,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "Hazel",
+     0.17,
+     0.62
+    ],
+    [
+     "takes",
+     0.62,
+     0.98
+    ],
+    [
+     "a",
+     0.98,
+     1.02
+    ],
+    [
+     "long,",
+     1.02,
+     1.71
+    ],
+    [
+     "deep",
+     1.71,
+     2.15
+    ],
+    [
+     "winter",
+     2.15,
+     2.52
+    ],
+    [
+     "sleep.",
+     2.52,
+     2.94
+    ],
+    [
+     "It",
+     2.94,
+     3.04
+    ],
+    [
+     "is",
+     3.47,
+     3.72
+    ],
+    [
+     "called",
+     3.72,
+     4.16
+    ],
+    [
+     "hibernating!",
+     4.16,
+     4.99
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "hibernating",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Hedgehogs are awake at night. In autumn, Hazel hunts for bugs in the dark.",
+   "t0": 36.875,
+   "t1": 43.125,
+   "v0": 37.20512500000001,
+   "dur": 5.538958333333333,
+   "words": [
+    [
+     "Hedgehogs",
+     0.01,
+     0.82
+    ],
+    [
+     "are",
+     0.82,
+     0.97
+    ],
+    [
+     "awake",
+     0.97,
+     1.37
+    ],
+    [
+     "at",
+     1.37,
+     1.47
+    ],
+    [
+     "night.",
+     1.47,
+     1.98
+    ],
+    [
+     "In",
+     2.48,
+     2.64
+    ],
+    [
+     "autumn,",
+     2.64,
+     3.15
+    ],
+    [
+     "Hazel",
+     3.33,
+     3.82
+    ],
+    [
+     "hunts",
+     3.82,
+     4.2
+    ],
+    [
+     "for",
+     4.2,
+     4.34
+    ],
+    [
+     "bugs",
+     4.34,
+     4.82
+    ],
+    [
+     "in",
+     4.82,
+     4.93
+    ],
+    [
+     "the",
+     4.93,
+     5.01
+    ],
+    [
+     "dark.",
+     5.01,
+     5.539
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "awake at night",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Before winter, Hazel eats and eats, as much as she can!",
+   "t0": 43.125,
+   "t1": 47.5,
+   "v0": 43.28408333333334,
+   "dur": 3.8894166666666665,
+   "words": [
+    [
+     "Before",
+     0.0,
+     0.41
+    ],
+    [
+     "winter,",
+     0.41,
+     0.98
+    ],
+    [
+     "Hazel",
+     1.2,
+     1.65
+    ],
+    [
+     "eats",
+     1.65,
+     2.04
+    ],
+    [
+     "and",
+     2.04,
+     2.16
+    ],
+    [
+     "eats,",
+     2.16,
+     2.67
+    ],
+    [
+     "as",
+     2.67,
+     2.94
+    ],
+    [
+     "much",
+     2.94,
+     3.18
+    ],
+    [
+     "as",
+     3.18,
+     3.24
+    ],
+    [
+     "she",
+     3.24,
+     3.38
+    ],
+    [
+     "can!",
+     3.38,
+     3.889
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "eats and eats",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo",
+   "say": "Rub your tummy, and say: yum, yum!",
+   "t0": 47.5,
+   "t1": 53.4375,
+   "v0": 47.71350000000001,
+   "dur": 2.6586666666666665,
+   "words": [
+    [
+     "Rub",
+     0.02,
+     0.3
+    ],
+    [
+     "your",
+     0.3,
+     0.42
+    ],
+    [
+     "tummy,",
+     0.42,
+     0.9
+    ],
+    [
+     "and",
+     0.9,
+     1.05
+    ],
+    [
+     "say:",
+     1.05,
+     1.45
+    ],
+    [
+     "yum,",
+     1.82,
+     2.21
+    ],
+    [
+     "yum!",
+     2.21,
+     2.659
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "rub your tummy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Before winter, does Hazel eat a lot, or a little?",
+   "t0": 53.4375,
+   "t1": 60.625,
+   "v0": 53.51216666666668,
+   "dur": 3.6077916666666665,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.46
+    ],
+    [
+     "Before",
+     0.71,
+     1.01
+    ],
+    [
+     "winter,",
+     1.01,
+     1.51
+    ],
+    [
+     "does",
+     1.67,
+     1.85
+    ],
+    [
+     "Hazel",
+     1.85,
+     2.28
+    ],
+    [
+     "eat",
+     2.28,
+     2.48
+    ],
+    [
+     "a",
+     2.48,
+     2.53
+    ],
+    [
+     "lot,",
+     2.53,
+     3.04
+    ],
+    [
+     "or",
+     3.04,
+     3.19
+    ],
+    [
+     "a",
+     3.19,
+     3.23
+    ],
+    [
+     "little?",
+     3.23,
+     3.608
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "A lot! She gets nice and round. Her body saves food for the winter.",
+   "t0": 60.625,
+   "t1": 66.25,
+   "v0": 60.859958333333346,
+   "dur": 5.106125,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.04
+    ],
+    [
+     "lot!",
+     0.04,
+     0.69
+    ],
+    [
+     "She",
+     0.69,
+     0.86
+    ],
+    [
+     "gets",
+     0.86,
+     1.14
+    ],
+    [
+     "nice",
+     1.14,
+     1.63
+    ],
+    [
+     "and",
+     1.63,
+     1.79
+    ],
+    [
+     "round.",
+     1.79,
+     2.38
+    ],
+    [
+     "Her",
+     2.85,
+     2.95
+    ],
+    [
+     "body",
+     2.95,
+     3.38
+    ],
+    [
+     "saves",
+     3.38,
+     3.86
+    ],
+    [
+     "food",
+     3.86,
+     4.22
+    ],
+    [
+     "for",
+     4.22,
+     4.39
+    ],
+    [
+     "the",
+     4.39,
+     4.49
+    ],
+    [
+     "winter.",
+     4.49,
+     5.106
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "she gets round",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Puff out your cheeks, nice and round! Puff!",
+   "t0": 66.25,
+   "t1": 72.5,
+   "v0": 66.50608333333335,
+   "dur": 3.025625,
+   "words": [
+    [
+     "Puff",
+     0.0,
+     0.31
+    ],
+    [
+     "out",
+     0.31,
+     0.48
+    ],
+    [
+     "your",
+     0.48,
+     0.58
+    ],
+    [
+     "cheeks,",
+     0.58,
+     1.15
+    ],
+    [
+     "nice",
+     1.15,
+     1.54
+    ],
+    [
+     "and",
+     1.54,
+     1.66
+    ],
+    [
+     "round!",
+     1.66,
+     2.18
+    ],
+    [
+     "Puff!",
+     2.5,
+     3.026
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "puff your cheeks",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "leafwood",
+   "say": "Say it with me. Hedgehogs hibernate in winter!",
+   "t0": 72.5,
+   "t1": 76.25,
+   "v0": 72.67170833333336,
+   "dur": 3.388541666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.33
+    ],
+    [
+     "it",
+     0.33,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.57
+    ],
+    [
+     "me.",
+     0.57,
+     0.89
+    ],
+    [
+     "Hedgehogs",
+     1.28,
+     1.92
+    ],
+    [
+     "hibernate",
+     1.92,
+     2.6
+    ],
+    [
+     "in",
+     2.6,
+     2.74
+    ],
+    [
+     "winter!",
+     2.74,
+     3.389
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it: hibernate",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "Quick check! Is it easy to find bugs in winter? Yes, or no?",
+   "t0": 76.25,
+   "t1": 84.375,
+   "v0": 76.60025000000003,
+   "dur": 4.324708333333334,
+   "words": [
+    [
+     "Quick",
+     0.0,
+     0.23
+    ],
+    [
+     "check!",
+     0.23,
+     0.67
+    ],
+    [
+     "Is",
+     0.67,
+     0.89
+    ],
+    [
+     "it",
+     0.89,
+     0.97
+    ],
+    [
+     "easy",
+     0.97,
+     1.28
+    ],
+    [
+     "to",
+     1.28,
+     1.36
+    ],
+    [
+     "find",
+     1.36,
+     1.7
+    ],
+    [
+     "bugs",
+     1.7,
+     2.05
+    ],
+    [
+     "in",
+     2.05,
+     2.17
+    ],
+    [
+     "winter?",
+     2.17,
+     2.72
+    ],
+    [
+     "Yes,",
+     3.16,
+     3.73
+    ],
+    [
+     "or",
+     3.73,
+     3.91
+    ],
+    [
+     "no?",
+     3.91,
+     4.32
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1b",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "logglade",
+   "say": "No! Great job, friends!",
+   "t0": 84.375,
+   "t1": 86.97437500000004,
+   "v0": 84.66495833333337,
+   "dur": 1.8894166666666667,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.51
+    ],
+    [
+     "Great",
+     0.62,
+     0.87
+    ],
+    [
+     "job,",
+     0.87,
+     1.22
+    ],
+    [
+     "friends!",
+     1.22,
+     1.889
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "great job 1",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

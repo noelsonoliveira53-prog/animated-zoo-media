@@ -1,0 +1,2042 @@
+{
+ "id": "zc_ep56_short3",
+ "total": 89.75987500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375
+ ],
+ "plan": {
+  "length": 89.8,
+  "shots": 15,
+  "visual_changes": 90,
+  "mean_gap": 1.0,
+  "longest_gap": 5.92,
+  "longest_gap_at": 72.8,
+  "over_6s": [],
+  "places": [
+   "grassbank",
+   "river_eve"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 89.8,
+  "first_words_at": 0.42,
+  "shot_mean": 5.98,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "232/232",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 26.1,
+   "onset_err_max_ms": 50.0,
+   "suspect_words": [],
+   "cuts": 14,
+   "cuts_on_the_half_beat": 14,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the grassy bank by the river hook: plant a jungle?"
+  ],
+  [
+   0.02,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   0.02,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   1.0,
+   "action",
+   "dot munches"
+  ],
+  [
+   2.99,
+   "word",
+   "?"
+  ],
+  [
+   4.06,
+   "new shot",
+   "the grassy bank by the river the fruit tree: too high"
+  ],
+  [
+   4.08,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   7.46,
+   "action",
+   "dot looks"
+  ],
+  [
+   9.29,
+   "action",
+   "Dot's snout reaches up"
+  ],
+  [
+   9.29,
+   "word",
+   "SO HIGH!"
+  ],
+  [
+   11.4,
+   "action",
+   "the snout comes back down"
+  ],
+  [
+   12.5,
+   "new shot",
+   "the grassy bank by the river Dot asks Mango for help"
+  ],
+  [
+   12.52,
+   "action",
+   "dot looks sad"
+  ],
+  [
+   13.94,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   14.7,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   15.41,
+   "word",
+   "HELP?"
+  ],
+  [
+   16.88,
+   "new shot",
+   "the grassy bank by the river Mango drops the fruit"
+  ],
+  [
+   16.89,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   17.07,
+   "action",
+   "Mango swings from her tail"
+  ],
+  [
+   19.48,
+   "action",
+   "a fruit drops"
+  ],
+  [
+   19.48,
+   "word",
+   "ONE!"
+  ],
+  [
+   22.19,
+   "new shot",
+   "the grassy bank by the river Dot: thank you, Mango"
+  ],
+  [
+   22.21,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   22.96,
+   "action",
+   "dot hops"
+  ],
+  [
+   24.52,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   24.52,
+   "word",
+   "THE BEST!"
+  ],
+  [
+   26.25,
+   "new shot",
+   "the grassy bank by the river fact: what tapirs eat"
+  ],
+  [
+   26.27,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   27.35,
+   "action",
+   "Dot's snout reaches up"
+  ],
+  [
+   27.35,
+   "word",
+   "LEAVES"
+  ],
+  [
+   28.0,
+   "word",
+   "FRUIT"
+  ],
+  [
+   28.51,
+   "word",
+   "GRASS"
+  ],
+  [
+   29.18,
+   "action",
+   "tmama's snout wiggles"
+  ],
+  [
+   32.83,
+   "action",
+   "a fruit is eaten"
+  ],
+  [
+   32.83,
+   "action",
+   "dot munches"
+  ],
+  [
+   34.69,
+   "new shot",
+   "the grassy bank by the river Milo: seeds inside"
+  ],
+  [
+   34.71,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   34.88,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   36.24,
+   "action",
+   "milo hops"
+  ],
+  [
+   36.24,
+   "word",
+   "SEEDS!"
+  ],
+  [
+   38.38,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   39.69,
+   "new shot",
+   "the grassy bank by the river Mama: we carry the seeds"
+  ],
+  [
+   39.71,
+   "action",
+   "tmama looks happy"
+  ],
+  [
+   41.74,
+   "action",
+   "tmama nods"
+  ],
+  [
+   44.29,
+   "action",
+   "tmama's snout wiggles"
+  ],
+  [
+   45.55,
+   "word",
+   "NEW PLACES!"
+  ],
+  [
+   46.56,
+   "new place",
+   "the picture board (pink) fact: gardeners of the forest"
+  ],
+  [
+   46.86,
+   "action",
+   "seeds drop behind the tapir"
+  ],
+  [
+   47.97,
+   "action",
+   "a new tree sprouts"
+  ],
+  [
+   47.97,
+   "word",
+   "GROW!"
+  ],
+  [
+   52.02,
+   "word",
+   "GARDENERS!"
+  ],
+  [
+   54.06,
+   "new place",
+   "the grassy bank by the river Dot: I'm a gardener"
+  ],
+  [
+   54.08,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   54.54,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   57.04,
+   "action",
+   "dot hops"
+  ],
+  [
+   58.42,
+   "action",
+   "dot hops"
+  ],
+  [
+   58.42,
+   "word",
+   "GARDENER!"
+  ],
+  [
+   59.38,
+   "new place",
+   "the jungle river at sunset sunset: home across the river"
+  ],
+  [
+   59.4,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   59.58,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   59.58,
+   "action",
+   "mango walks"
+  ],
+  [
+   59.58,
+   "action",
+   "milo flies"
+  ],
+  [
+   62.54,
+   "word",
+   "HOME TIME!"
+  ],
+  [
+   64.19,
+   "action",
+   "mango hops"
+  ],
+  [
+   64.19,
+   "word",
+   "SWING!"
+  ],
+  [
+   66.89,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   68.44,
+   "new shot",
+   "the jungle river at sunset Mango: Dot, where are you? (callback)"
+  ],
+  [
+   68.46,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   69.63,
+   "action",
+   "mango looks"
+  ],
+  [
+   69.97,
+   "word",
+   "DOT?"
+  ],
+  [
+   71.3,
+   "action",
+   "mango looks"
+  ],
+  [
+   72.19,
+   "new shot",
+   "the jungle river at sunset a little nose in the river"
+  ],
+  [
+   72.21,
+   "action",
+   "Dot tips her head up"
+  ],
+  [
+   72.39,
+   "action",
+   "Dot swims along"
+  ],
+  [
+   72.83,
+   "action",
+   "ripples ring out"
+  ],
+  [
+   72.83,
+   "word",
+   "A NOSE!"
+  ],
+  [
+   78.75,
+   "new shot",
+   "the jungle river at sunset Dot: peekaboo again"
+  ],
+  [
+   78.77,
+   "action",
+   "dot looks happy"
+  ],
+  [
+   78.81,
+   "action",
+   "dot hops"
+  ],
+  [
+   78.81,
+   "word",
+   "PEEKABOO!"
+  ],
+  [
+   78.85,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   80.62,
+   "action",
+   "dot's snout wiggles"
+  ],
+  [
+   81.82,
+   "action",
+   "dot looks sleepy"
+  ],
+  [
+   83.12,
+   "new shot",
+   "the jungle river at sunset Mama: home to bed"
+  ],
+  [
+   83.14,
+   "action",
+   "dot looks sleepy"
+  ],
+  [
+   83.14,
+   "action",
+   "tmama looks happy"
+  ],
+  [
+   83.22,
+   "action",
+   "Mama swims up"
+  ],
+  [
+   86.48,
+   "action",
+   "tmama's snout wiggles"
+  ],
+  [
+   87.48,
+   "action",
+   "Dot swims along"
+  ],
+  [
+   88.53,
+   "word",
+   "BEDTIME!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "grassbank",
+   "say": "How can a little tapir help to plant a whole jungle?",
+   "t0": 0.0,
+   "t1": 4.0625,
+   "v0": 0.42,
+   "dur": 3.2015416666666665,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.28
+    ],
+    [
+     "can",
+     0.28,
+     0.44
+    ],
+    [
+     "a",
+     0.44,
+     0.49
+    ],
+    [
+     "little",
+     0.49,
+     0.68
+    ],
+    [
+     "tapir",
+     0.68,
+     1.24
+    ],
+    [
+     "help",
+     1.24,
+     1.57
+    ],
+    [
+     "to",
+     1.57,
+     1.75
+    ],
+    [
+     "plant",
+     1.75,
+     2.16
+    ],
+    [
+     "a",
+     2.16,
+     2.22
+    ],
+    [
+     "whole",
+     2.22,
+     2.57
+    ],
+    [
+     "jungle?",
+     2.57,
+     3.2
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: plant a jungle?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "And there is the big fruit tree! But the ripe, golden fruit hangs way up high, too high even for a snout.",
+   "t0": 4.0625,
+   "t1": 12.5,
+   "v0": 4.1615416666666665,
+   "dur": 7.885916666666667,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.22
+    ],
+    [
+     "there",
+     0.22,
+     0.48
+    ],
+    [
+     "is",
+     0.48,
+     0.62
+    ],
+    [
+     "the",
+     0.62,
+     0.77
+    ],
+    [
+     "big",
+     0.77,
+     1.08
+    ],
+    [
+     "fruit",
+     1.08,
+     1.41
+    ],
+    [
+     "tree!",
+     1.41,
+     1.93
+    ],
+    [
+     "But",
+     2.44,
+     2.58
+    ],
+    [
+     "the",
+     2.58,
+     2.68
+    ],
+    [
+     "ripe,",
+     2.68,
+     3.3
+    ],
+    [
+     "golden",
+     3.3,
+     3.84
+    ],
+    [
+     "fruit",
+     3.84,
+     4.19
+    ],
+    [
+     "hangs",
+     4.19,
+     4.69
+    ],
+    [
+     "way",
+     4.69,
+     4.98
+    ],
+    [
+     "up",
+     4.98,
+     5.13
+    ],
+    [
+     "high,",
+     5.13,
+     5.65
+    ],
+    [
+     "too",
+     5.94,
+     6.19
+    ],
+    [
+     "high",
+     6.19,
+     6.56
+    ],
+    [
+     "even",
+     6.56,
+     6.98
+    ],
+    [
+     "for",
+     6.98,
+     7.21
+    ],
+    [
+     "a",
+     7.21,
+     7.24
+    ],
+    [
+     "snout.",
+     7.24,
+     7.886
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the fruit tree: too high",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "My snout can't reach that high. Mango, will you help me, please?",
+   "t0": 12.5,
+   "t1": 16.875,
+   "v0": 12.587458333333332,
+   "dur": 3.8157083333333333,
+   "words": [
+    [
+     "My",
+     0.0,
+     0.15
+    ],
+    [
+     "snout",
+     0.15,
+     0.57
+    ],
+    [
+     "can't",
+     0.57,
+     0.87
+    ],
+    [
+     "reach",
+     0.87,
+     1.17
+    ],
+    [
+     "that",
+     1.17,
+     1.35
+    ],
+    [
+     "high.",
+     1.35,
+     1.79
+    ],
+    [
+     "Mango,",
+     2.11,
+     2.6
+    ],
+    [
+     "will",
+     2.6,
+     2.74
+    ],
+    [
+     "you",
+     2.74,
+     2.82
+    ],
+    [
+     "help",
+     2.82,
+     3.07
+    ],
+    [
+     "me,",
+     3.07,
+     3.21
+    ],
+    [
+     "please?",
+     3.21,
+     3.816
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Dot asks Mango for help",
+   "who": "dot",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "Of course! Up I go. Here, Dot! One for you, one for Mama, and one for Milo!",
+   "t0": 16.875,
+   "t1": 22.1875,
+   "v0": 16.943166666666666,
+   "dur": 5.0380416666666665,
+   "words": [
+    [
+     "Of",
+     0.0,
+     0.11
+    ],
+    [
+     "course!",
+     0.11,
+     0.59
+    ],
+    [
+     "Up",
+     0.59,
+     0.78
+    ],
+    [
+     "I",
+     0.78,
+     0.88
+    ],
+    [
+     "go.",
+     0.88,
+     1.26
+    ],
+    [
+     "Here,",
+     1.81,
+     1.98
+    ],
+    [
+     "Dot!",
+     1.98,
+     2.54
+    ],
+    [
+     "One",
+     2.54,
+     2.7
+    ],
+    [
+     "for",
+     2.7,
+     2.82
+    ],
+    [
+     "you,",
+     2.82,
+     3.12
+    ],
+    [
+     "one",
+     3.12,
+     3.38
+    ],
+    [
+     "for",
+     3.38,
+     3.52
+    ],
+    [
+     "Mama,",
+     3.52,
+     3.92
+    ],
+    [
+     "and",
+     3.92,
+     4.14
+    ],
+    [
+     "one",
+     4.14,
+     4.35
+    ],
+    [
+     "for",
+     4.35,
+     4.49
+    ],
+    [
+     "Milo!",
+     4.49,
+     5.038
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango drops the fruit",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "Thank you, Mango! You're the best tree climber in the whole jungle.",
+   "t0": 22.1875,
+   "t1": 26.25,
+   "v0": 22.521208333333337,
+   "dur": 3.452875,
+   "words": [
+    [
+     "Thank",
+     0.0,
+     0.26
+    ],
+    [
+     "you,",
+     0.26,
+     0.44
+    ],
+    [
+     "Mango!",
+     0.44,
+     1.02
+    ],
+    [
+     "You're",
+     1.28,
+     1.4
+    ],
+    [
+     "the",
+     1.4,
+     1.48
+    ],
+    [
+     "best",
+     1.48,
+     1.77
+    ],
+    [
+     "tree",
+     1.77,
+     2.0
+    ],
+    [
+     "climber",
+     2.0,
+     2.44
+    ],
+    [
+     "in",
+     2.44,
+     2.53
+    ],
+    [
+     "the",
+     2.53,
+     2.59
+    ],
+    [
+     "whole",
+     2.59,
+     2.9
+    ],
+    [
+     "jungle.",
+     2.9,
+     3.45
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Dot: thank you, Mango",
+   "who": "dot",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "Tapirs eat leaves, fruit, grass, and twigs. But Dot loves fruit best of all. Munch, munch, munch!",
+   "t0": 26.25,
+   "t1": 34.6875,
+   "v0": 26.51408333333334,
+   "dur": 7.828166666666666,
+   "words": [
+    [
+     "Tapirs",
+     0.0,
+     0.57
+    ],
+    [
+     "eat",
+     0.57,
+     0.84
+    ],
+    [
+     "leaves,",
+     0.84,
+     1.49
+    ],
+    [
+     "fruit,",
+     1.49,
+     2.0
+    ],
+    [
+     "grass,",
+     2.0,
+     2.53
+    ],
+    [
+     "and",
+     2.53,
+     2.67
+    ],
+    [
+     "twigs.",
+     2.67,
+     3.28
+    ],
+    [
+     "But",
+     3.78,
+     3.93
+    ],
+    [
+     "Dot",
+     3.93,
+     4.27
+    ],
+    [
+     "loves",
+     4.27,
+     4.68
+    ],
+    [
+     "fruit",
+     4.68,
+     5.02
+    ],
+    [
+     "best",
+     5.02,
+     5.32
+    ],
+    [
+     "of",
+     5.32,
+     5.42
+    ],
+    [
+     "all.",
+     5.42,
+     5.76
+    ],
+    [
+     "Munch,",
+     6.32,
+     6.84
+    ],
+    [
+     "munch,",
+     6.84,
+     7.33
+    ],
+    [
+     "munch!",
+     7.33,
+     7.828
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: what tapirs eat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "Look, Dot! There are little seeds inside your fruit. What happens to them?",
+   "t0": 34.6875,
+   "t1": 39.6875,
+   "v0": 34.882250000000006,
+   "dur": 4.529208333333333,
+   "words": [
+    [
+     "Look,",
+     0.0,
+     0.29
+    ],
+    [
+     "Dot!",
+     0.29,
+     0.91
+    ],
+    [
+     "There",
+     0.91,
+     1.07
+    ],
+    [
+     "are",
+     1.07,
+     1.1
+    ],
+    [
+     "little",
+     1.1,
+     1.36
+    ],
+    [
+     "seeds",
+     1.36,
+     1.88
+    ],
+    [
+     "inside",
+     1.88,
+     2.35
+    ],
+    [
+     "your",
+     2.35,
+     2.45
+    ],
+    [
+     "fruit.",
+     2.45,
+     2.97
+    ],
+    [
+     "What",
+     3.32,
+     3.5
+    ],
+    [
+     "happens",
+     3.5,
+     4.05
+    ],
+    [
+     "to",
+     4.05,
+     4.19
+    ],
+    [
+     "them?",
+     4.19,
+     4.529
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: seeds inside",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "When tapirs eat fruit, they carry the seeds along with them, and drop them far away, in new places.",
+   "t0": 39.6875,
+   "t1": 46.5625,
+   "v0": 39.95145833333334,
+   "dur": 6.314375,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.15
+    ],
+    [
+     "tapirs",
+     0.15,
+     0.59
+    ],
+    [
+     "eat",
+     0.59,
+     0.8
+    ],
+    [
+     "fruit,",
+     0.8,
+     1.33
+    ],
+    [
+     "they",
+     1.69,
+     1.79
+    ],
+    [
+     "carry",
+     1.79,
+     2.11
+    ],
+    [
+     "the",
+     2.11,
+     2.2
+    ],
+    [
+     "seeds",
+     2.2,
+     2.64
+    ],
+    [
+     "along",
+     2.64,
+     2.97
+    ],
+    [
+     "with",
+     2.97,
+     3.12
+    ],
+    [
+     "them,",
+     3.12,
+     3.4
+    ],
+    [
+     "and",
+     3.4,
+     3.89
+    ],
+    [
+     "drop",
+     3.89,
+     4.18
+    ],
+    [
+     "them",
+     4.18,
+     4.34
+    ],
+    [
+     "far",
+     4.34,
+     4.76
+    ],
+    [
+     "away,",
+     4.76,
+     5.33
+    ],
+    [
+     "in",
+     5.33,
+     5.45
+    ],
+    [
+     "new",
+     5.45,
+     5.6
+    ],
+    [
+     "places.",
+     5.6,
+     6.31
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama: we carry the seeds",
+   "who": "tmama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "New trees can grow where the seeds land. That's why tapirs are called gardeners of the forest!",
+   "t0": 46.5625,
+   "t1": 54.0625,
+   "v0": 46.80583333333334,
+   "dur": 6.846375,
+   "words": [
+    [
+     "New",
+     0.0,
+     0.28
+    ],
+    [
+     "trees",
+     0.28,
+     0.91
+    ],
+    [
+     "can",
+     0.91,
+     1.16
+    ],
+    [
+     "grow",
+     1.16,
+     1.56
+    ],
+    [
+     "where",
+     1.56,
+     1.7
+    ],
+    [
+     "the",
+     1.7,
+     1.79
+    ],
+    [
+     "seeds",
+     1.79,
+     2.3
+    ],
+    [
+     "land.",
+     2.3,
+     2.81
+    ],
+    [
+     "That's",
+     3.41,
+     3.74
+    ],
+    [
+     "why",
+     3.74,
+     4.1
+    ],
+    [
+     "tapirs",
+     4.1,
+     4.72
+    ],
+    [
+     "are",
+     4.72,
+     4.85
+    ],
+    [
+     "called",
+     4.85,
+     5.21
+    ],
+    [
+     "gardeners",
+     5.21,
+     5.91
+    ],
+    [
+     "of",
+     5.91,
+     6.01
+    ],
+    [
+     "the",
+     6.01,
+     6.09
+    ],
+    [
+     "forest!",
+     6.09,
+     6.846
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: gardeners of the forest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "grassbank",
+   "say": "So my nose finds the fruit, and the fruit helps plant the jungle. I'm a little gardener!",
+   "t0": 54.0625,
+   "t1": 59.375,
+   "v0": 54.19220833333334,
+   "dur": 4.897291666666667,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "my",
+     0.17,
+     0.35
+    ],
+    [
+     "nose",
+     0.35,
+     0.74
+    ],
+    [
+     "finds",
+     0.74,
+     1.1
+    ],
+    [
+     "the",
+     1.1,
+     1.17
+    ],
+    [
+     "fruit,",
+     1.17,
+     1.63
+    ],
+    [
+     "and",
+     1.63,
+     1.78
+    ],
+    [
+     "the",
+     1.78,
+     1.84
+    ],
+    [
+     "fruit",
+     1.84,
+     2.17
+    ],
+    [
+     "helps",
+     2.17,
+     2.47
+    ],
+    [
+     "plant",
+     2.47,
+     2.77
+    ],
+    [
+     "the",
+     2.77,
+     2.85
+    ],
+    [
+     "jungle.",
+     2.85,
+     3.38
+    ],
+    [
+     "I'm",
+     3.83,
+     3.98
+    ],
+    [
+     "a",
+     3.98,
+     4.01
+    ],
+    [
+     "little",
+     4.01,
+     4.23
+    ],
+    [
+     "gardener!",
+     4.23,
+     4.897
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Dot: I'm a gardener",
+   "who": "dot",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river_eve",
+   "say": "Then the sun goes down, and it's time to go home. Mango swings along the branches, and Milo flies beside her.",
+   "t0": 59.375,
+   "t1": 68.4375,
+   "v0": 59.62950000000001,
+   "dur": 8.542,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.26
+    ],
+    [
+     "the",
+     0.26,
+     0.33
+    ],
+    [
+     "sun",
+     0.33,
+     0.73
+    ],
+    [
+     "goes",
+     0.73,
+     1.1
+    ],
+    [
+     "down,",
+     1.1,
+     1.65
+    ],
+    [
+     "and",
+     1.88,
+     1.99
+    ],
+    [
+     "it's",
+     1.99,
+     2.18
+    ],
+    [
+     "time",
+     2.18,
+     2.58
+    ],
+    [
+     "to",
+     2.58,
+     2.69
+    ],
+    [
+     "go",
+     2.69,
+     2.91
+    ],
+    [
+     "home.",
+     2.91,
+     3.4
+    ],
+    [
+     "Mango",
+     4.14,
+     4.56
+    ],
+    [
+     "swings",
+     4.56,
+     5.17
+    ],
+    [
+     "along",
+     5.17,
+     5.57
+    ],
+    [
+     "the",
+     5.57,
+     5.64
+    ],
+    [
+     "branches,",
+     5.64,
+     6.4
+    ],
+    [
+     "and",
+     6.62,
+     6.76
+    ],
+    [
+     "Milo",
+     6.76,
+     7.26
+    ],
+    [
+     "flies",
+     7.26,
+     7.83
+    ],
+    [
+     "beside",
+     7.83,
+     8.32
+    ],
+    [
+     "her.",
+     8.32,
+     8.54
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sunset: home across the river",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river_eve",
+   "say": "Dot? Dot, where are you now? I can't see you anywhere!",
+   "t0": 68.4375,
+   "t1": 72.1875,
+   "v0": 68.71150000000002,
+   "dur": 3.073875,
+   "words": [
+    [
+     "Dot?",
+     0.02,
+     0.56
+    ],
+    [
+     "Dot,",
+     0.56,
+     0.92
+    ],
+    [
+     "where",
+     0.92,
+     1.07
+    ],
+    [
+     "are",
+     1.07,
+     1.1
+    ],
+    [
+     "you",
+     1.1,
+     1.26
+    ],
+    [
+     "now?",
+     1.26,
+     1.61
+    ],
+    [
+     "I",
+     1.97,
+     2.05
+    ],
+    [
+     "can't",
+     2.05,
+     2.3
+    ],
+    [
+     "see",
+     2.3,
+     2.44
+    ],
+    [
+     "you",
+     2.44,
+     2.59
+    ],
+    [
+     "anywhere!",
+     2.59,
+     3.07
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: Dot, where are you? (callback)",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river_eve",
+   "say": "There's a little nose, poking up out of the river! It's Dot, swimming home with her snorkel.",
+   "t0": 72.1875,
+   "t1": 78.75,
+   "v0": 72.32537500000002,
+   "dur": 5.9467083333333335,
+   "words": [
+    [
+     "There's",
+     0.0,
+     0.25
+    ],
+    [
+     "a",
+     0.25,
+     0.29
+    ],
+    [
+     "little",
+     0.29,
+     0.5
+    ],
+    [
+     "nose,",
+     0.5,
+     1.18
+    ],
+    [
+     "poking",
+     1.18,
+     1.67
+    ],
+    [
+     "up",
+     1.67,
+     1.79
+    ],
+    [
+     "out",
+     1.79,
+     1.9
+    ],
+    [
+     "of",
+     1.9,
+     1.99
+    ],
+    [
+     "the",
+     1.99,
+     2.08
+    ],
+    [
+     "river!",
+     2.08,
+     2.57
+    ],
+    [
+     "It's",
+     3.17,
+     3.45
+    ],
+    [
+     "Dot,",
+     3.45,
+     4.08
+    ],
+    [
+     "swimming",
+     4.08,
+     4.61
+    ],
+    [
+     "home",
+     4.61,
+     5.0
+    ],
+    [
+     "with",
+     5.0,
+     5.14
+    ],
+    [
+     "her",
+     5.14,
+     5.26
+    ],
+    [
+     "snorkel.",
+     5.26,
+     5.947
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "a little nose in the river",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river_eve",
+   "say": "Peekaboo again, Mango! What a day for my nose. Goodnight, jungle!",
+   "t0": 78.75,
+   "t1": 83.125,
+   "v0": 78.81208333333336,
+   "dur": 4.069041666666666,
+   "words": [
+    [
+     "Peekaboo",
+     0.0,
+     0.4
+    ],
+    [
+     "again,",
+     0.4,
+     0.87
+    ],
+    [
+     "Mango!",
+     0.87,
+     1.41
+    ],
+    [
+     "What",
+     1.65,
+     1.77
+    ],
+    [
+     "a",
+     1.77,
+     1.81
+    ],
+    [
+     "day",
+     1.81,
+     2.02
+    ],
+    [
+     "for",
+     2.02,
+     2.17
+    ],
+    [
+     "my",
+     2.17,
+     2.34
+    ],
+    [
+     "nose.",
+     2.34,
+     2.89
+    ],
+    [
+     "Goodnight,",
+     3.01,
+     3.5
+    ],
+    [
+     "jungle!",
+     3.5,
+     4.069
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Dot: peekaboo again",
+   "who": "dot",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "river_eve",
+   "say": "Mama swims up beside her. Come along, my little gardener. Home, and off to bed.",
+   "t0": 83.125,
+   "t1": 89.35987500000003,
+   "v0": 83.42112500000003,
+   "dur": 5.51875,
+   "words": [
+    [
+     "Mama",
+     0.01,
+     0.41
+    ],
+    [
+     "swims",
+     0.41,
+     0.87
+    ],
+    [
+     "up",
+     0.87,
+     0.98
+    ],
+    [
+     "beside",
+     0.98,
+     1.42
+    ],
+    [
+     "her.",
+     1.42,
+     1.68
+    ],
+    [
+     "Come",
+     2.11,
+     2.28
+    ],
+    [
+     "along,",
+     2.28,
+     2.67
+    ],
+    [
+     "my",
+     2.67,
+     2.85
+    ],
+    [
+     "little",
+     2.85,
+     3.06
+    ],
+    [
+     "gardener.",
+     3.06,
+     3.64
+    ],
+    [
+     "Home,",
+     4.06,
+     4.49
+    ],
+    [
+     "and",
+     4.49,
+     4.74
+    ],
+    [
+     "off",
+     4.74,
+     4.96
+    ],
+    [
+     "to",
+     4.96,
+     5.11
+    ],
+    [
+     "bed.",
+     5.11,
+     5.519
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama: home to bed",
+   "who": "tmama",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

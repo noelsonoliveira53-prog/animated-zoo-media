@@ -1,0 +1,1982 @@
+{
+ "id": "zc_ep61_short3",
+ "total": 90.51658333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.5,
+  "shots": 13,
+  "visual_changes": 82,
+  "mean_gap": 1.1,
+  "longest_gap": 4.71,
+  "longest_gap_at": 81.2,
+  "over_6s": [],
+  "places": [
+   "rh_bush",
+   "rh_acacia",
+   "rh_hole"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 90.5,
+  "first_words_at": 0.42,
+  "shot_mean": 6.96,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "234/234",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 24.4,
+   "onset_err_max_ms": 90.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the bushy savanna hook: what are the wings for?"
+  ],
+  [
+   0.3,
+   "action",
+   "she holds her wing out"
+  ],
+  [
+   3.77,
+   "action",
+   "ost looks"
+  ],
+  [
+   4.21,
+   "action",
+   "the ostrich flaps her wings"
+  ],
+  [
+   4.21,
+   "word",
+   "?"
+  ],
+  [
+   5.0,
+   "new shot",
+   "the bushy savanna she swoops round the bush"
+  ],
+  [
+   5.2,
+   "action",
+   "ost walks"
+  ],
+  [
+   5.2,
+   "action",
+   "she runs, long legs pumping"
+  ],
+  [
+   6.87,
+   "action",
+   "she holds her wing out"
+  ],
+  [
+   8.4,
+   "action",
+   "she leans into the turn"
+  ],
+  [
+   8.4,
+   "action",
+   "she swerves round"
+  ],
+  [
+   10.41,
+   "action",
+   "she holds her wing out"
+  ],
+  [
+   11.13,
+   "word",
+   "SWOOP!"
+  ],
+  [
+   13.12,
+   "new shot",
+   "the bushy savanna Milo: they help her turn"
+  ],
+  [
+   13.14,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   13.14,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   15.93,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   17.21,
+   "action",
+   "milo hops"
+  ],
+  [
+   17.21,
+   "word",
+   "TURN!"
+  ],
+  [
+   18.12,
+   "new place",
+   "the picture board (pink) fact: wings for balance and turning"
+  ],
+  [
+   18.32,
+   "action",
+   "the path runs round the bush"
+  ],
+  [
+   21.98,
+   "action",
+   "the board wing tips"
+  ],
+  [
+   21.98,
+   "word",
+   "BALANCE"
+  ],
+  [
+   23.33,
+   "word",
+   "TURN!"
+  ],
+  [
+   26.25,
+   "new place",
+   "the bushy savanna Tumble: can I try with my ears?"
+  ],
+  [
+   26.27,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   27.97,
+   "action",
+   "tumble hops"
+  ],
+  [
+   30.62,
+   "action",
+   "Tumble spreads his ear wide"
+  ],
+  [
+   30.62,
+   "word",
+   "MY EARS!"
+  ],
+  [
+   31.56,
+   "new shot",
+   "the bushy savanna Tumble swerves round the bush"
+  ],
+  [
+   31.76,
+   "action",
+   "Tumble spreads his ear wide"
+  ],
+  [
+   34.03,
+   "action",
+   "Tumble swerves"
+  ],
+  [
+   34.03,
+   "action",
+   "tumble walks"
+  ],
+  [
+   37.23,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   37.23,
+   "word",
+   "ROUND HE GOES!"
+  ],
+  [
+   38.44,
+   "new place",
+   "the tall acacia tree at the acacia: she won"
+  ],
+  [
+   38.46,
+   "action",
+   "ost looks happy"
+  ],
+  [
+   38.84,
+   "action",
+   "ost nods"
+  ],
+  [
+   42.34,
+   "word",
+   "FIRST!"
+  ],
+  [
+   43.69,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   43.69,
+   "action",
+   "milo flies"
+  ],
+  [
+   46.17,
+   "action",
+   "tumble walks"
+  ],
+  [
+   47.86,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   48.75,
+   "new shot",
+   "the tall acacia tree Tumble: puff, puff"
+  ],
+  [
+   48.77,
+   "action",
+   "Tumble flaps an ear"
+  ],
+  [
+   48.77,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   49.02,
+   "word",
+   "PUFF, PUFF!"
+  ],
+  [
+   50.0,
+   "action",
+   "tumble nods"
+  ],
+  [
+   52.38,
+   "action",
+   "tumble hops"
+  ],
+  [
+   53.12,
+   "new shot",
+   "the tall acacia tree Milo: you're a running bird"
+  ],
+  [
+   53.15,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   53.64,
+   "action",
+   "milo hops"
+  ],
+  [
+   57.04,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   57.04,
+   "word",
+   "A RUNNING BIRD!"
+  ],
+  [
+   58.44,
+   "new shot",
+   "the tall acacia tree she fluffs up and bobs"
+  ],
+  [
+   59.33,
+   "action",
+   "she fluffs up"
+  ],
+  [
+   59.33,
+   "action",
+   "the ostrich flaps her wings"
+  ],
+  [
+   61.5,
+   "action",
+   "ost nods"
+  ],
+  [
+   61.5,
+   "word",
+   "BOB, BOB!"
+  ],
+  [
+   64.38,
+   "new shot",
+   "the tall acacia tree Milo: the answer"
+  ],
+  [
+   64.39,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   68.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.34,
+   "word",
+   "BIG AND HEAVY"
+  ],
+  [
+   69.46,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   69.46,
+   "word",
+   "LITTLE WINGS"
+  ],
+  [
+   71.96,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   72.23,
+   "word",
+   "RUNS FAST!"
+  ],
+  [
+   74.14,
+   "action",
+   "milo hops"
+  ],
+  [
+   75.0,
+   "new shot",
+   "the tall acacia tree Tumble: back to the water hole"
+  ],
+  [
+   75.02,
+   "action",
+   "tumble looks happy"
+  ],
+  [
+   75.81,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   76.3,
+   "word",
+   "WATER HOLE!"
+  ],
+  [
+   78.22,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   79.77,
+   "action",
+   "tumble hops"
+  ],
+  [
+   80.62,
+   "new place",
+   "the water hole back at the water hole: Milo rides (callback)"
+  ],
+  [
+   80.64,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   80.92,
+   "action",
+   "Milo rides on her back"
+  ],
+  [
+   80.92,
+   "action",
+   "ost walks"
+  ],
+  [
+   80.92,
+   "action",
+   "she runs, long legs pumping"
+  ],
+  [
+   81.22,
+   "action",
+   "tumble walks"
+  ],
+  [
+   85.93,
+   "word",
+   "A SPEEDY RIDE!"
+  ],
+  [
+   89.17,
+   "action",
+   "milo hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "rh_bush",
+   "say": "If an ostrich can't fly, what are her big feathery wings for?",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.148375,
+   "words": [
+    [
+     "If",
+     0.01,
+     0.18
+    ],
+    [
+     "an",
+     0.18,
+     0.29
+    ],
+    [
+     "ostrich",
+     0.29,
+     0.96
+    ],
+    [
+     "can't",
+     0.96,
+     1.3
+    ],
+    [
+     "fly,",
+     1.3,
+     1.86
+    ],
+    [
+     "what",
+     2.25,
+     2.37
+    ],
+    [
+     "are",
+     2.37,
+     2.45
+    ],
+    [
+     "her",
+     2.45,
+     2.6
+    ],
+    [
+     "big",
+     2.6,
+     2.89
+    ],
+    [
+     "feathery",
+     2.89,
+     3.35
+    ],
+    [
+     "wings",
+     3.35,
+     3.79
+    ],
+    [
+     "for?",
+     3.79,
+     4.148
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: what are the wings for?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_bush",
+   "say": "The ostrich holds her wings out wide. She tips one wing up, one wing down, and swoops right around the bush!",
+   "t0": 5.0,
+   "t1": 13.125,
+   "v0": 5.108375,
+   "dur": 7.7865,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.21
+    ],
+    [
+     "ostrich",
+     0.21,
+     0.85
+    ],
+    [
+     "holds",
+     0.85,
+     1.24
+    ],
+    [
+     "her",
+     1.24,
+     1.36
+    ],
+    [
+     "wings",
+     1.36,
+     1.76
+    ],
+    [
+     "out",
+     1.76,
+     1.99
+    ],
+    [
+     "wide.",
+     1.99,
+     2.6
+    ],
+    [
+     "She",
+     3.14,
+     3.29
+    ],
+    [
+     "tips",
+     3.29,
+     3.63
+    ],
+    [
+     "one",
+     3.63,
+     3.94
+    ],
+    [
+     "wing",
+     3.94,
+     4.15
+    ],
+    [
+     "up,",
+     4.15,
+     4.46
+    ],
+    [
+     "one",
+     4.81,
+     5.04
+    ],
+    [
+     "wing",
+     5.04,
+     5.3
+    ],
+    [
+     "down,",
+     5.3,
+     5.81
+    ],
+    [
+     "and",
+     5.81,
+     6.02
+    ],
+    [
+     "swoops",
+     6.02,
+     6.55
+    ],
+    [
+     "right",
+     6.55,
+     6.93
+    ],
+    [
+     "around",
+     6.93,
+     7.22
+    ],
+    [
+     "the",
+     7.22,
+     7.28
+    ],
+    [
+     "bush!",
+     7.28,
+     7.787
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "she swoops round the bush",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_bush",
+   "say": "Her wings aren't for flying at all. They help her balance, and turn!",
+   "t0": 13.125,
+   "t1": 18.125,
+   "v0": 13.434874999999998,
+   "dur": 4.341625,
+   "words": [
+    [
+     "Her",
+     0.01,
+     0.18
+    ],
+    [
+     "wings",
+     0.18,
+     0.73
+    ],
+    [
+     "aren't",
+     0.73,
+     0.95
+    ],
+    [
+     "for",
+     0.95,
+     1.07
+    ],
+    [
+     "flying",
+     1.07,
+     1.64
+    ],
+    [
+     "at",
+     1.64,
+     1.74
+    ],
+    [
+     "all.",
+     1.74,
+     2.07
+    ],
+    [
+     "They",
+     2.5,
+     2.58
+    ],
+    [
+     "help",
+     2.58,
+     2.82
+    ],
+    [
+     "her",
+     2.82,
+     2.92
+    ],
+    [
+     "balance,",
+     2.92,
+     3.6
+    ],
+    [
+     "and",
+     3.6,
+     3.78
+    ],
+    [
+     "turn!",
+     3.78,
+     4.34
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: they help her turn",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "When an ostrich runs, she holds her wings out to help her balance, and to turn quickly, this way and that way.",
+   "t0": 18.125,
+   "t1": 26.25,
+   "v0": 18.3165,
+   "dur": 7.617208333333333,
+   "words": [
+    [
+     "When",
+     0.01,
+     0.13
+    ],
+    [
+     "an",
+     0.13,
+     0.24
+    ],
+    [
+     "ostrich",
+     0.24,
+     0.94
+    ],
+    [
+     "runs,",
+     0.94,
+     1.54
+    ],
+    [
+     "she",
+     1.81,
+     2.0
+    ],
+    [
+     "holds",
+     2.0,
+     2.39
+    ],
+    [
+     "her",
+     2.39,
+     2.5
+    ],
+    [
+     "wings",
+     2.5,
+     2.91
+    ],
+    [
+     "out",
+     2.91,
+     3.16
+    ],
+    [
+     "to",
+     3.16,
+     3.25
+    ],
+    [
+     "help",
+     3.25,
+     3.54
+    ],
+    [
+     "her",
+     3.54,
+     3.66
+    ],
+    [
+     "balance,",
+     3.66,
+     4.36
+    ],
+    [
+     "and",
+     4.76,
+     4.92
+    ],
+    [
+     "to",
+     4.92,
+     5.01
+    ],
+    [
+     "turn",
+     5.01,
+     5.43
+    ],
+    [
+     "quickly,",
+     5.43,
+     6.13
+    ],
+    [
+     "this",
+     6.26,
+     6.54
+    ],
+    [
+     "way",
+     6.54,
+     6.88
+    ],
+    [
+     "and",
+     6.88,
+     7.06
+    ],
+    [
+     "that",
+     7.06,
+     7.28
+    ],
+    [
+     "way.",
+     7.28,
+     7.617
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: wings for balance and turning",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_bush",
+   "say": "Wings out, to turn! Can I try it too? I don't have wings, but I have big ears!",
+   "t0": 26.25,
+   "t1": 31.5625,
+   "v0": 26.473708333333338,
+   "dur": 4.714375,
+   "words": [
+    [
+     "Wings",
+     0.0,
+     0.35
+    ],
+    [
+     "out,",
+     0.35,
+     0.58
+    ],
+    [
+     "to",
+     0.58,
+     0.7
+    ],
+    [
+     "turn!",
+     0.7,
+     1.16
+    ],
+    [
+     "Can",
+     1.16,
+     1.38
+    ],
+    [
+     "I",
+     1.38,
+     1.5
+    ],
+    [
+     "try",
+     1.5,
+     1.76
+    ],
+    [
+     "it",
+     1.76,
+     1.93
+    ],
+    [
+     "too?",
+     1.93,
+     2.5
+    ],
+    [
+     "I",
+     2.5,
+     2.6
+    ],
+    [
+     "don't",
+     2.6,
+     2.74
+    ],
+    [
+     "have",
+     2.74,
+     2.96
+    ],
+    [
+     "wings,",
+     2.96,
+     3.46
+    ],
+    [
+     "but",
+     3.46,
+     3.59
+    ],
+    [
+     "I",
+     3.59,
+     3.69
+    ],
+    [
+     "have",
+     3.69,
+     3.89
+    ],
+    [
+     "big",
+     3.89,
+     4.15
+    ],
+    [
+     "ears!",
+     4.15,
+     4.71
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tumble: can I try with my ears?",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_bush",
+   "say": "Tumble spreads his ears wide, and trots around the bush, this way, and that way. Round he goes!",
+   "t0": 31.5625,
+   "t1": 38.4375,
+   "v0": 31.72808333333334,
+   "dur": 6.513333333333334,
+   "words": [
+    [
+     "Tumble",
+     0.0,
+     0.36
+    ],
+    [
+     "spreads",
+     0.36,
+     0.75
+    ],
+    [
+     "his",
+     0.75,
+     0.89
+    ],
+    [
+     "ears",
+     0.89,
+     1.35
+    ],
+    [
+     "wide,",
+     1.35,
+     2.14
+    ],
+    [
+     "and",
+     2.14,
+     2.3
+    ],
+    [
+     "trots",
+     2.3,
+     2.7
+    ],
+    [
+     "around",
+     2.7,
+     2.98
+    ],
+    [
+     "the",
+     2.98,
+     3.05
+    ],
+    [
+     "bush,",
+     3.05,
+     3.51
+    ],
+    [
+     "this",
+     3.51,
+     3.78
+    ],
+    [
+     "way,",
+     3.78,
+     4.1
+    ],
+    [
+     "and",
+     4.1,
+     4.29
+    ],
+    [
+     "that",
+     4.29,
+     4.5
+    ],
+    [
+     "way.",
+     4.5,
+     4.86
+    ],
+    [
+     "Round",
+     5.5,
+     5.79
+    ],
+    [
+     "he",
+     5.79,
+     5.88
+    ],
+    [
+     "goes!",
+     5.88,
+     6.51
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tumble swerves round the bush",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "At the big acacia tree, the ostrich is already waiting. Milo flutters down beside her, and Tumble trots up last, puffing.",
+   "t0": 38.4375,
+   "t1": 48.75,
+   "v0": 38.78141666666667,
+   "dur": 9.7035,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.19
+    ],
+    [
+     "the",
+     0.19,
+     0.28
+    ],
+    [
+     "big",
+     0.28,
+     0.65
+    ],
+    [
+     "acacia",
+     0.65,
+     1.2
+    ],
+    [
+     "tree,",
+     1.2,
+     1.76
+    ],
+    [
+     "the",
+     2.01,
+     2.19
+    ],
+    [
+     "ostrich",
+     2.19,
+     2.88
+    ],
+    [
+     "is",
+     2.88,
+     3.09
+    ],
+    [
+     "already",
+     3.09,
+     3.56
+    ],
+    [
+     "waiting.",
+     3.56,
+     4.18
+    ],
+    [
+     "Milo",
+     4.91,
+     5.42
+    ],
+    [
+     "flutters",
+     5.42,
+     5.96
+    ],
+    [
+     "down",
+     5.96,
+     6.28
+    ],
+    [
+     "beside",
+     6.28,
+     6.75
+    ],
+    [
+     "her,",
+     6.75,
+     7.0
+    ],
+    [
+     "and",
+     7.17,
+     7.39
+    ],
+    [
+     "Tumble",
+     7.39,
+     7.78
+    ],
+    [
+     "trots",
+     7.78,
+     8.22
+    ],
+    [
+     "up",
+     8.22,
+     8.38
+    ],
+    [
+     "last,",
+     8.38,
+     8.98
+    ],
+    [
+     "puffing.",
+     9.08,
+     9.7
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "at the acacia: she won",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "Puff, puff! You're so quick! I trotted as fast as my legs could go.",
+   "t0": 48.75,
+   "t1": 53.125,
+   "v0": 49.02491666666667,
+   "dur": 3.8615,
+   "words": [
+    [
+     "Puff,",
+     0.0,
+     0.26
+    ],
+    [
+     "puff!",
+     0.26,
+     0.6
+    ],
+    [
+     "You're",
+     0.6,
+     0.75
+    ],
+    [
+     "so",
+     0.75,
+     0.98
+    ],
+    [
+     "quick!",
+     0.98,
+     1.5
+    ],
+    [
+     "I",
+     1.5,
+     1.63
+    ],
+    [
+     "trotted",
+     1.63,
+     2.03
+    ],
+    [
+     "as",
+     2.03,
+     2.21
+    ],
+    [
+     "fast",
+     2.21,
+     2.54
+    ],
+    [
+     "as",
+     2.54,
+     2.65
+    ],
+    [
+     "my",
+     2.65,
+     2.82
+    ],
+    [
+     "legs",
+     2.82,
+     3.18
+    ],
+    [
+     "could",
+     3.18,
+     3.36
+    ],
+    [
+     "go.",
+     3.36,
+     3.86
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tumble: puff, puff",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "You win, tall friend! You don't need to fly at all. You're a running bird!",
+   "t0": 53.125,
+   "t1": 58.4375,
+   "v0": 53.42641666666667,
+   "dur": 4.563041666666667,
+   "words": [
+    [
+     "You",
+     0.02,
+     0.21
+    ],
+    [
+     "win,",
+     0.21,
+     0.68
+    ],
+    [
+     "tall",
+     0.68,
+     1.01
+    ],
+    [
+     "friend!",
+     1.01,
+     1.55
+    ],
+    [
+     "You",
+     1.78,
+     1.86
+    ],
+    [
+     "don't",
+     1.86,
+     2.03
+    ],
+    [
+     "need",
+     2.03,
+     2.18
+    ],
+    [
+     "to",
+     2.18,
+     2.25
+    ],
+    [
+     "fly",
+     2.25,
+     2.7
+    ],
+    [
+     "at",
+     2.7,
+     2.81
+    ],
+    [
+     "all.",
+     2.81,
+     3.13
+    ],
+    [
+     "You're",
+     3.39,
+     3.58
+    ],
+    [
+     "a",
+     3.58,
+     3.61
+    ],
+    [
+     "running",
+     3.61,
+     4.07
+    ],
+    [
+     "bird!",
+     4.07,
+     4.56
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: you're a running bird",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "The ostrich fluffs up her soft feathers, and bobs her long neck, up and down.",
+   "t0": 58.4375,
+   "t1": 64.375,
+   "v0": 58.52945833333333,
+   "dur": 5.534041666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.22
+    ],
+    [
+     "ostrich",
+     0.22,
+     0.8
+    ],
+    [
+     "fluffs",
+     0.8,
+     1.15
+    ],
+    [
+     "up",
+     1.15,
+     1.27
+    ],
+    [
+     "her",
+     1.27,
+     1.39
+    ],
+    [
+     "soft",
+     1.39,
+     1.86
+    ],
+    [
+     "feathers,",
+     1.86,
+     2.46
+    ],
+    [
+     "and",
+     2.81,
+     2.97
+    ],
+    [
+     "bobs",
+     2.97,
+     3.37
+    ],
+    [
+     "her",
+     3.37,
+     3.47
+    ],
+    [
+     "long",
+     3.47,
+     3.9
+    ],
+    [
+     "neck,",
+     3.9,
+     4.34
+    ],
+    [
+     "up",
+     4.54,
+     4.77
+    ],
+    [
+     "and",
+     4.77,
+     5.0
+    ],
+    [
+     "down.",
+     5.0,
+     5.53
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "she fluffs up and bobs",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "So that's why an ostrich can't fly. She's big and heavy, with little wings and soft feathers. But she runs fast, on two-toed feet!",
+   "t0": 64.375,
+   "t1": 75.0,
+   "v0": 64.60350000000001,
+   "dur": 10.028708333333332,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "that's",
+     0.17,
+     0.45
+    ],
+    [
+     "why",
+     0.45,
+     0.76
+    ],
+    [
+     "an",
+     0.76,
+     0.9
+    ],
+    [
+     "ostrich",
+     0.9,
+     1.51
+    ],
+    [
+     "can't",
+     1.51,
+     1.87
+    ],
+    [
+     "fly.",
+     1.87,
+     2.46
+    ],
+    [
+     "She's",
+     2.94,
+     3.22
+    ],
+    [
+     "big",
+     3.22,
+     3.64
+    ],
+    [
+     "and",
+     3.64,
+     3.74
+    ],
+    [
+     "heavy,",
+     3.74,
+     4.29
+    ],
+    [
+     "with",
+     4.42,
+     4.59
+    ],
+    [
+     "little",
+     4.59,
+     4.86
+    ],
+    [
+     "wings",
+     4.86,
+     5.42
+    ],
+    [
+     "and",
+     5.42,
+     5.61
+    ],
+    [
+     "soft",
+     5.61,
+     6.13
+    ],
+    [
+     "feathers.",
+     6.13,
+     6.75
+    ],
+    [
+     "But",
+     7.36,
+     7.49
+    ],
+    [
+     "she",
+     7.49,
+     7.63
+    ],
+    [
+     "runs",
+     7.63,
+     8.04
+    ],
+    [
+     "fast,",
+     8.04,
+     8.73
+    ],
+    [
+     "on",
+     8.73,
+     8.93
+    ],
+    [
+     "two-toed",
+     8.93,
+     9.54
+    ],
+    [
+     "feet!",
+     9.54,
+     10.029
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: the answer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_acacia",
+   "say": "Let's all go back to the water hole, for a cool drink! Milo, will you fly there again?",
+   "t0": 75.0,
+   "t1": 80.625,
+   "v0": 75.17220833333334,
+   "dur": 5.066541666666667,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.29
+    ],
+    [
+     "all",
+     0.29,
+     0.45
+    ],
+    [
+     "go",
+     0.45,
+     0.64
+    ],
+    [
+     "back",
+     0.64,
+     0.94
+    ],
+    [
+     "to",
+     0.94,
+     1.05
+    ],
+    [
+     "the",
+     1.05,
+     1.13
+    ],
+    [
+     "water",
+     1.13,
+     1.45
+    ],
+    [
+     "hole,",
+     1.45,
+     1.75
+    ],
+    [
+     "for",
+     1.75,
+     1.98
+    ],
+    [
+     "a",
+     1.98,
+     2.01
+    ],
+    [
+     "cool",
+     2.01,
+     2.38
+    ],
+    [
+     "drink!",
+     2.38,
+     2.92
+    ],
+    [
+     "Milo,",
+     3.05,
+     3.64
+    ],
+    [
+     "will",
+     3.64,
+     3.88
+    ],
+    [
+     "you",
+     3.88,
+     3.99
+    ],
+    [
+     "fly",
+     3.99,
+     4.41
+    ],
+    [
+     "there",
+     4.41,
+     4.6
+    ],
+    [
+     "again?",
+     4.6,
+     5.067
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Tumble: back to the water hole",
+   "who": "tumble",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "rh_hole",
+   "say": "Not this time! Milo hops onto the ostrich's back, and gets a speedy ride all the way to the water hole. What fun!",
+   "t0": 80.625,
+   "t1": 90.11658333333335,
+   "v0": 80.77875000000002,
+   "dur": 8.917833333333334,
+   "words": [
+    [
+     "Not",
+     0.0,
+     0.36
+    ],
+    [
+     "this",
+     0.36,
+     0.63
+    ],
+    [
+     "time!",
+     0.63,
+     1.14
+    ],
+    [
+     "Milo",
+     1.58,
+     2.06
+    ],
+    [
+     "hops",
+     2.06,
+     2.45
+    ],
+    [
+     "onto",
+     2.45,
+     2.61
+    ],
+    [
+     "the",
+     2.61,
+     2.75
+    ],
+    [
+     "ostrich's",
+     2.75,
+     3.55
+    ],
+    [
+     "back,",
+     3.55,
+     4.01
+    ],
+    [
+     "and",
+     4.01,
+     4.3
+    ],
+    [
+     "gets",
+     4.3,
+     4.54
+    ],
+    [
+     "a",
+     4.54,
+     4.57
+    ],
+    [
+     "speedy",
+     4.57,
+     5.15
+    ],
+    [
+     "ride",
+     5.15,
+     5.66
+    ],
+    [
+     "all",
+     5.66,
+     5.95
+    ],
+    [
+     "the",
+     5.95,
+     6.05
+    ],
+    [
+     "way",
+     6.05,
+     6.39
+    ],
+    [
+     "to",
+     6.39,
+     6.53
+    ],
+    [
+     "the",
+     6.53,
+     6.63
+    ],
+    [
+     "water",
+     6.63,
+     7.01
+    ],
+    [
+     "hole.",
+     7.01,
+     7.5
+    ],
+    [
+     "What",
+     8.21,
+     8.39
+    ],
+    [
+     "fun!",
+     8.39,
+     8.918
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "back at the water hole: Milo rides (callback)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

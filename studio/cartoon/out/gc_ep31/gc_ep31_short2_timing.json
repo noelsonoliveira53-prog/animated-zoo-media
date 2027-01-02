@@ -1,0 +1,1991 @@
+{
+ "id": "gc_ep31_short2",
+ "total": 94.37983333333337,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.4,
+  "shots": 12,
+  "visual_changes": 76,
+  "mean_gap": 1.24,
+  "longest_gap": 5.14,
+  "longest_gap_at": 68.3,
+  "over_6s": [],
+  "places": [
+   "gbench"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 1,
+  "longest_without_question": 94.4,
+  "first_words_at": 0.42,
+  "shot_mean": 7.86,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "244/244",
+  "sync": {
+   "pauses_checked": 23,
+   "onset_err_mean_ms": 26.5,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 11,
+   "cuts_on_the_half_beat": 11,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the picture board (blueprint) hook: how does air bend light?"
+  ],
+  [
+   1.37,
+   "action",
+   "it pulses"
+  ],
+  [
+   1.37,
+   "word",
+   "?"
+  ],
+  [
+   3.21,
+   "action",
+   "the finger seems to jump"
+  ],
+  [
+   5.31,
+   "new place",
+   "Gizmo's work bench the glass of water"
+  ],
+  [
+   6.98,
+   "action",
+   "the glass lands on the bench"
+  ],
+  [
+   8.66,
+   "word",
+   "WATER"
+  ],
+  [
+   10.21,
+   "action",
+   "pal leans"
+  ],
+  [
+   11.8,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   14.38,
+   "new place",
+   "the picture board (blueprint) board: the finger in water"
+  ],
+  [
+   14.61,
+   "action",
+   "it pulses"
+  ],
+  [
+   17.03,
+   "action",
+   "the finger seems to jump to the side"
+  ],
+  [
+   17.03,
+   "word",
+   "JUMP!"
+  ],
+  [
+   19.99,
+   "action",
+   "it pulses"
+  ],
+  [
+   22.38,
+   "action",
+   "it pulses"
+  ],
+  [
+   24.69,
+   "new place",
+   "Gizmo's work bench Pal: in and out"
+  ],
+  [
+   24.71,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   26.45,
+   "action",
+   "pal leans"
+  ],
+  [
+   29.04,
+   "action",
+   "gizmo looks happy"
+  ],
+  [
+   29.04,
+   "action",
+   "it pulses"
+  ],
+  [
+   30.8,
+   "action",
+   "pal hops"
+  ],
+  [
+   30.8,
+   "word",
+   "EVERY TIME!"
+  ],
+  [
+   31.56,
+   "new shot",
+   "Gizmo's work bench Pal: does air bend light?"
+  ],
+  [
+   31.58,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   32.58,
+   "action",
+   "pal hops"
+  ],
+  [
+   32.58,
+   "word",
+   "WHOA!"
+  ],
+  [
+   35.66,
+   "action",
+   "pal leans"
+  ],
+  [
+   38.12,
+   "new shot",
+   "Gizmo's work bench Gizmo: warm and cool air"
+  ],
+  [
+   38.33,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   39.61,
+   "action",
+   "one arm"
+  ],
+  [
+   39.61,
+   "word",
+   "WARM"
+  ],
+  [
+   40.64,
+   "action",
+   "the other arm"
+  ],
+  [
+   40.64,
+   "word",
+   "COOL"
+  ],
+  [
+   41.85,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   44.69,
+   "action",
+   "gizmo points"
+  ],
+  [
+   45.65,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   47.01,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   47.81,
+   "new place",
+   "the picture board (blueprint) board: the zig-zag path"
+  ],
+  [
+   50.7,
+   "action",
+   "the light zig-zags down"
+  ],
+  [
+   50.7,
+   "word",
+   "ZIG-ZAG!"
+  ],
+  [
+   55.19,
+   "action",
+   "the air wobbles to and fro"
+  ],
+  [
+   55.19,
+   "action",
+   "the air wobbles to and fro"
+  ],
+  [
+   56.19,
+   "action",
+   "the air wobbles to and fro"
+  ],
+  [
+   56.19,
+   "action",
+   "the air wobbles to and fro"
+  ],
+  [
+   58.12,
+   "new place",
+   "Gizmo's work bench Pal: a bumpy slide"
+  ],
+  [
+   58.15,
+   "action",
+   "pal looks wow"
+  ],
+  [
+   60.09,
+   "action",
+   "pal leans"
+  ],
+  [
+   61.59,
+   "word",
+   "BUMPY!"
+  ],
+  [
+   62.45,
+   "action",
+   "pal hops"
+  ],
+  [
+   63.41,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   64.38,
+   "new place",
+   "the picture board (blueprint) board: the twinkle"
+  ],
+  [
+   65.25,
+   "action",
+   "it pulses"
+  ],
+  [
+   66.5,
+   "action",
+   "the air wobbles to and fro"
+  ],
+  [
+   66.5,
+   "action",
+   "the air wobbles to and fro"
+  ],
+  [
+   67.04,
+   "action",
+   "light bent away to the side"
+  ],
+  [
+   67.36,
+   "action",
+   "it pulses"
+  ],
+  [
+   68.31,
+   "action",
+   "it pulses"
+  ],
+  [
+   73.45,
+   "action",
+   "it pulses"
+  ],
+  [
+   73.45,
+   "word",
+   "TWINKLE!"
+  ],
+  [
+   74.38,
+   "new place",
+   "Gizmo's work bench Pal: the air jiggles the light"
+  ],
+  [
+   74.39,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   76.23,
+   "action",
+   "pal opens the arms wide"
+  ],
+  [
+   78.33,
+   "action",
+   "pal leans"
+  ],
+  [
+   78.33,
+   "word",
+   "JIGGLE!"
+  ],
+  [
+   79.25,
+   "action",
+   "pal hops"
+  ],
+  [
+   80.0,
+   "new shot",
+   "Gizmo's work bench Gizmo: scintillation"
+  ],
+  [
+   80.32,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   83.66,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   86.02,
+   "action",
+   "gizmo points"
+  ],
+  [
+   86.02,
+   "word",
+   "SCINTILLATION"
+  ],
+  [
+   87.19,
+   "new shot",
+   "Gizmo's work bench Pal: no air in the way"
+  ],
+  [
+   87.21,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   89.61,
+   "action",
+   "pal hops"
+  ],
+  [
+   89.61,
+   "word",
+   "SPARKLY!"
+  ],
+  [
+   91.26,
+   "action",
+   "gizmo's antenna lights up"
+  ],
+  [
+   93.19,
+   "action",
+   "pal looks wow"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "paper_gz",
+   "say": "How does air bend starlight? It starts with a finger, in a glass of water!",
+   "t0": 0.0,
+   "t1": 5.3125,
+   "v0": 0.42,
+   "dur": 4.563916666666667,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.25
+    ],
+    [
+     "does",
+     0.25,
+     0.5
+    ],
+    [
+     "air",
+     0.5,
+     0.68
+    ],
+    [
+     "bend",
+     0.68,
+     0.95
+    ],
+    [
+     "starlight?",
+     0.95,
+     1.69
+    ],
+    [
+     "It",
+     2.12,
+     2.24
+    ],
+    [
+     "starts",
+     2.24,
+     2.62
+    ],
+    [
+     "with",
+     2.62,
+     2.75
+    ],
+    [
+     "a",
+     2.75,
+     2.79
+    ],
+    [
+     "finger,",
+     2.79,
+     3.33
+    ],
+    [
+     "in",
+     3.33,
+     3.57
+    ],
+    [
+     "a",
+     3.57,
+     3.61
+    ],
+    [
+     "glass",
+     3.61,
+     3.99
+    ],
+    [
+     "of",
+     3.99,
+     4.1
+    ],
+    [
+     "water!",
+     4.1,
+     4.56
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how does air bend light?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "On the bench, Gizmo fills a clear glass with water. Pal dips one finger in, and peeks at it through the side of the glass.",
+   "t0": 5.3125,
+   "t1": 14.375,
+   "v0": 5.523916666666667,
+   "dur": 8.533208333333333,
+   "words": [
+    [
+     "On",
+     0.0,
+     0.17
+    ],
+    [
+     "the",
+     0.17,
+     0.24
+    ],
+    [
+     "bench,",
+     0.24,
+     0.73
+    ],
+    [
+     "Gizmo",
+     0.9,
+     1.46
+    ],
+    [
+     "fills",
+     1.46,
+     1.89
+    ],
+    [
+     "a",
+     1.89,
+     1.95
+    ],
+    [
+     "clear",
+     1.95,
+     2.38
+    ],
+    [
+     "glass",
+     2.38,
+     2.94
+    ],
+    [
+     "with",
+     2.94,
+     3.14
+    ],
+    [
+     "water.",
+     3.14,
+     3.69
+    ],
+    [
+     "Pal",
+     4.34,
+     4.69
+    ],
+    [
+     "dips",
+     4.69,
+     4.98
+    ],
+    [
+     "one",
+     4.98,
+     5.31
+    ],
+    [
+     "finger",
+     5.31,
+     5.82
+    ],
+    [
+     "in,",
+     5.82,
+     6.08
+    ],
+    [
+     "and",
+     6.08,
+     6.28
+    ],
+    [
+     "peeks",
+     6.28,
+     6.64
+    ],
+    [
+     "at",
+     6.64,
+     6.82
+    ],
+    [
+     "it",
+     6.82,
+     6.95
+    ],
+    [
+     "through",
+     6.95,
+     7.17
+    ],
+    [
+     "the",
+     7.17,
+     7.26
+    ],
+    [
+     "side",
+     7.26,
+     7.7
+    ],
+    [
+     "of",
+     7.7,
+     7.8
+    ],
+    [
+     "the",
+     7.8,
+     7.87
+    ],
+    [
+     "glass.",
+     7.87,
+     8.53
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the glass of water",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Under the water, her finger seems to jump to one side, as if it's not even joined on. The water is bending the light from her finger.",
+   "t0": 14.375,
+   "t1": 24.6875,
+   "v0": 14.597124999999998,
+   "dur": 9.631416666666667,
+   "words": [
+    [
+     "Under",
+     0.01,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.33
+    ],
+    [
+     "water,",
+     0.33,
+     0.97
+    ],
+    [
+     "her",
+     1.31,
+     1.4
+    ],
+    [
+     "finger",
+     1.4,
+     1.91
+    ],
+    [
+     "seems",
+     1.91,
+     2.33
+    ],
+    [
+     "to",
+     2.33,
+     2.43
+    ],
+    [
+     "jump",
+     2.43,
+     2.83
+    ],
+    [
+     "to",
+     2.83,
+     2.94
+    ],
+    [
+     "one",
+     2.94,
+     3.25
+    ],
+    [
+     "side,",
+     3.25,
+     3.88
+    ],
+    [
+     "as",
+     4.28,
+     4.45
+    ],
+    [
+     "if",
+     4.45,
+     4.6
+    ],
+    [
+     "it's",
+     4.6,
+     4.78
+    ],
+    [
+     "not",
+     4.78,
+     5.05
+    ],
+    [
+     "even",
+     5.05,
+     5.39
+    ],
+    [
+     "joined",
+     5.39,
+     5.85
+    ],
+    [
+     "on.",
+     5.85,
+     6.35
+    ],
+    [
+     "The",
+     6.93,
+     7.0
+    ],
+    [
+     "water",
+     7.0,
+     7.58
+    ],
+    [
+     "is",
+     7.58,
+     7.78
+    ],
+    [
+     "bending",
+     7.78,
+     8.36
+    ],
+    [
+     "the",
+     8.36,
+     8.44
+    ],
+    [
+     "light",
+     8.44,
+     8.81
+    ],
+    [
+     "from",
+     8.81,
+     8.98
+    ],
+    [
+     "her",
+     8.98,
+     9.08
+    ],
+    [
+     "finger.",
+     9.08,
+     9.63
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the finger in water",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Let me try that again. In, and out, and in! My finger jumps to the side every single time!",
+   "t0": 24.6875,
+   "t1": 31.5625,
+   "v0": 24.768541666666668,
+   "dur": 6.568208333333334,
+   "words": [
+    [
+     "Let",
+     0.01,
+     0.15
+    ],
+    [
+     "me",
+     0.15,
+     0.26
+    ],
+    [
+     "try",
+     0.26,
+     0.57
+    ],
+    [
+     "that",
+     0.57,
+     0.77
+    ],
+    [
+     "again.",
+     0.77,
+     1.18
+    ],
+    [
+     "In,",
+     1.68,
+     1.98
+    ],
+    [
+     "and",
+     1.98,
+     2.19
+    ],
+    [
+     "out,",
+     2.19,
+     2.64
+    ],
+    [
+     "and",
+     2.64,
+     2.79
+    ],
+    [
+     "in!",
+     2.79,
+     3.16
+    ],
+    [
+     "My",
+     3.7,
+     3.85
+    ],
+    [
+     "finger",
+     3.85,
+     4.27
+    ],
+    [
+     "jumps",
+     4.27,
+     4.68
+    ],
+    [
+     "to",
+     4.68,
+     4.77
+    ],
+    [
+     "the",
+     4.77,
+     4.85
+    ],
+    [
+     "side",
+     4.85,
+     5.28
+    ],
+    [
+     "every",
+     5.28,
+     5.61
+    ],
+    [
+     "single",
+     5.61,
+     6.03
+    ],
+    [
+     "time!",
+     6.03,
+     6.568
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: in and out",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "It only looks moved! So water can bend light. Does the air all around us bend light, too?",
+   "t0": 31.5625,
+   "t1": 38.125,
+   "v0": 31.876750000000005,
+   "dur": 5.799375,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.16
+    ],
+    [
+     "only",
+     0.16,
+     0.44
+    ],
+    [
+     "looks",
+     0.44,
+     0.7
+    ],
+    [
+     "moved!",
+     0.7,
+     1.23
+    ],
+    [
+     "So",
+     1.54,
+     1.74
+    ],
+    [
+     "water",
+     1.74,
+     2.05
+    ],
+    [
+     "can",
+     2.05,
+     2.27
+    ],
+    [
+     "bend",
+     2.27,
+     2.52
+    ],
+    [
+     "light.",
+     2.52,
+     2.96
+    ],
+    [
+     "Does",
+     3.46,
+     3.63
+    ],
+    [
+     "the",
+     3.63,
+     3.78
+    ],
+    [
+     "air",
+     3.78,
+     4.06
+    ],
+    [
+     "all",
+     4.06,
+     4.35
+    ],
+    [
+     "around",
+     4.35,
+     4.63
+    ],
+    [
+     "us",
+     4.63,
+     4.77
+    ],
+    [
+     "bend",
+     4.77,
+     5.04
+    ],
+    [
+     "light,",
+     5.04,
+     5.33
+    ],
+    [
+     "too?",
+     5.33,
+     5.799
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: does air bend light?",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "It does! Our air has warmer parts and cooler parts, all mixed up. Warm air bends light less, and cool air bends it more.",
+   "t0": 38.125,
+   "t1": 47.8125,
+   "v0": 38.216125000000005,
+   "dur": 9.25275,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.11
+    ],
+    [
+     "does!",
+     0.11,
+     0.67
+    ],
+    [
+     "Our",
+     0.67,
+     0.87
+    ],
+    [
+     "air",
+     0.87,
+     1.18
+    ],
+    [
+     "has",
+     1.18,
+     1.39
+    ],
+    [
+     "warmer",
+     1.39,
+     1.82
+    ],
+    [
+     "parts",
+     1.82,
+     2.29
+    ],
+    [
+     "and",
+     2.29,
+     2.42
+    ],
+    [
+     "cooler",
+     2.42,
+     2.91
+    ],
+    [
+     "parts,",
+     2.91,
+     3.41
+    ],
+    [
+     "all",
+     3.41,
+     3.63
+    ],
+    [
+     "mixed",
+     3.63,
+     3.99
+    ],
+    [
+     "up.",
+     3.99,
+     4.32
+    ],
+    [
+     "Warm",
+     4.95,
+     5.35
+    ],
+    [
+     "air",
+     5.35,
+     5.73
+    ],
+    [
+     "bends",
+     5.73,
+     6.16
+    ],
+    [
+     "light",
+     6.16,
+     6.47
+    ],
+    [
+     "less,",
+     6.47,
+     6.99
+    ],
+    [
+     "and",
+     7.25,
+     7.43
+    ],
+    [
+     "cool",
+     7.43,
+     7.95
+    ],
+    [
+     "air",
+     7.95,
+     8.3
+    ],
+    [
+     "bends",
+     8.3,
+     8.7
+    ],
+    [
+     "it",
+     8.7,
+     8.79
+    ],
+    [
+     "more.",
+     8.79,
+     9.25
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: warm and cool air",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "So starlight coming down through them takes a zig-zag path to your eyes. And the air is always on the move, wobbling this way and that.",
+   "t0": 47.8125,
+   "t1": 58.125,
+   "v0": 48.008875,
+   "dur": 9.744958333333333,
+   "words": [
+    [
+     "So",
+     0.0,
+     0.21
+    ],
+    [
+     "starlight",
+     0.21,
+     0.92
+    ],
+    [
+     "coming",
+     0.92,
+     1.3
+    ],
+    [
+     "down",
+     1.3,
+     1.66
+    ],
+    [
+     "through",
+     1.66,
+     1.95
+    ],
+    [
+     "them",
+     1.95,
+     2.32
+    ],
+    [
+     "takes",
+     2.32,
+     2.64
+    ],
+    [
+     "a",
+     2.64,
+     2.69
+    ],
+    [
+     "zig-zag",
+     2.69,
+     3.52
+    ],
+    [
+     "path",
+     3.52,
+     3.95
+    ],
+    [
+     "to",
+     3.95,
+     4.07
+    ],
+    [
+     "your",
+     4.07,
+     4.31
+    ],
+    [
+     "eyes.",
+     4.31,
+     4.96
+    ],
+    [
+     "And",
+     5.57,
+     5.69
+    ],
+    [
+     "the",
+     5.69,
+     5.87
+    ],
+    [
+     "air",
+     5.87,
+     6.28
+    ],
+    [
+     "is",
+     6.28,
+     6.4
+    ],
+    [
+     "always",
+     6.4,
+     6.93
+    ],
+    [
+     "on",
+     6.93,
+     7.12
+    ],
+    [
+     "the",
+     7.12,
+     7.18
+    ],
+    [
+     "move,",
+     7.18,
+     7.75
+    ],
+    [
+     "wobbling",
+     8.18,
+     8.8
+    ],
+    [
+     "this",
+     8.8,
+     9.01
+    ],
+    [
+     "way",
+     9.01,
+     9.36
+    ],
+    [
+     "and",
+     9.36,
+     9.48
+    ],
+    [
+     "that.",
+     9.48,
+     9.74
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the zig-zag path",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "A zig-zag path? Like a marble rolling down a bumpy slide, bumping this way and that way!",
+   "t0": 58.125,
+   "t1": 64.375,
+   "v0": 58.29383333333333,
+   "dur": 5.682458333333333,
+   "words": [
+    [
+     "A",
+     0.02,
+     0.08
+    ],
+    [
+     "zig-zag",
+     0.08,
+     0.65
+    ],
+    [
+     "path?",
+     0.65,
+     1.19
+    ],
+    [
+     "Like",
+     1.58,
+     1.77
+    ],
+    [
+     "a",
+     1.77,
+     1.8
+    ],
+    [
+     "marble",
+     1.8,
+     2.33
+    ],
+    [
+     "rolling",
+     2.33,
+     2.71
+    ],
+    [
+     "down",
+     2.71,
+     2.92
+    ],
+    [
+     "a",
+     2.92,
+     2.95
+    ],
+    [
+     "bumpy",
+     2.95,
+     3.3
+    ],
+    [
+     "slide,",
+     3.3,
+     3.89
+    ],
+    [
+     "bumping",
+     4.16,
+     4.58
+    ],
+    [
+     "this",
+     4.58,
+     4.78
+    ],
+    [
+     "way",
+     4.78,
+     5.0
+    ],
+    [
+     "and",
+     5.0,
+     5.12
+    ],
+    [
+     "that",
+     5.12,
+     5.31
+    ],
+    [
+     "way!",
+     5.31,
+     5.68
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: a bumpy slide",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Some of the light reaches you. Some gets bent away, and for a moment the star seems to disappear. Bright, dim, bright. That's the twinkle!",
+   "t0": 64.375,
+   "t1": 74.375,
+   "v0": 64.51629166666667,
+   "dur": 9.587125,
+   "words": [
+    [
+     "Some",
+     0.01,
+     0.27
+    ],
+    [
+     "of",
+     0.27,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.42
+    ],
+    [
+     "light",
+     0.42,
+     0.73
+    ],
+    [
+     "reaches",
+     0.73,
+     1.27
+    ],
+    [
+     "you.",
+     1.27,
+     1.52
+    ],
+    [
+     "Some",
+     1.98,
+     2.28
+    ],
+    [
+     "gets",
+     2.28,
+     2.52
+    ],
+    [
+     "bent",
+     2.52,
+     2.84
+    ],
+    [
+     "away,",
+     2.84,
+     3.43
+    ],
+    [
+     "and",
+     3.43,
+     3.59
+    ],
+    [
+     "for",
+     3.59,
+     3.76
+    ],
+    [
+     "a",
+     3.76,
+     3.79
+    ],
+    [
+     "moment",
+     3.79,
+     4.2
+    ],
+    [
+     "the",
+     4.2,
+     4.29
+    ],
+    [
+     "star",
+     4.29,
+     4.84
+    ],
+    [
+     "seems",
+     4.84,
+     5.21
+    ],
+    [
+     "to",
+     5.21,
+     5.31
+    ],
+    [
+     "disappear.",
+     5.31,
+     6.18
+    ],
+    [
+     "Bright,",
+     6.79,
+     7.28
+    ],
+    [
+     "dim,",
+     7.28,
+     7.8
+    ],
+    [
+     "bright.",
+     7.8,
+     8.55
+    ],
+    [
+     "That's",
+     8.55,
+     8.82
+    ],
+    [
+     "the",
+     8.82,
+     8.93
+    ],
+    [
+     "twinkle!",
+     8.93,
+     9.587
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "board: the twinkle",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "So my star isn't blinking at all. The wobbly air is jiggling its light around!",
+   "t0": 74.375,
+   "t1": 80.0,
+   "v0": 74.64341666666668,
+   "dur": 5.128625,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "my",
+     0.17,
+     0.33
+    ],
+    [
+     "star",
+     0.33,
+     0.75
+    ],
+    [
+     "isn't",
+     0.75,
+     1.06
+    ],
+    [
+     "blinking",
+     1.06,
+     1.46
+    ],
+    [
+     "at",
+     1.46,
+     1.59
+    ],
+    [
+     "all.",
+     1.59,
+     2.0
+    ],
+    [
+     "The",
+     2.56,
+     2.64
+    ],
+    [
+     "wobbly",
+     2.64,
+     3.15
+    ],
+    [
+     "air",
+     3.15,
+     3.42
+    ],
+    [
+     "is",
+     3.42,
+     3.69
+    ],
+    [
+     "jiggling",
+     3.69,
+     4.13
+    ],
+    [
+     "its",
+     4.13,
+     4.31
+    ],
+    [
+     "light",
+     4.31,
+     4.61
+    ],
+    [
+     "around!",
+     4.61,
+     5.129
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: the air jiggles the light",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Exactly. Astronomers even have a special name for twinkling. They call it scintillation.",
+   "t0": 80.0,
+   "t1": 87.1875,
+   "v0": 80.31204166666669,
+   "dur": 6.612625,
+   "words": [
+    [
+     "Exactly.",
+     0.01,
+     0.88
+    ],
+    [
+     "Astronomers",
+     1.38,
+     2.22
+    ],
+    [
+     "even",
+     2.22,
+     2.54
+    ],
+    [
+     "have",
+     2.54,
+     2.77
+    ],
+    [
+     "a",
+     2.77,
+     2.82
+    ],
+    [
+     "special",
+     2.82,
+     3.35
+    ],
+    [
+     "name",
+     3.35,
+     3.7
+    ],
+    [
+     "for",
+     3.7,
+     3.86
+    ],
+    [
+     "twinkling.",
+     3.86,
+     4.63
+    ],
+    [
+     "They",
+     5.05,
+     5.19
+    ],
+    [
+     "call",
+     5.19,
+     5.59
+    ],
+    [
+     "it",
+     5.59,
+     5.71
+    ],
+    [
+     "scintillation.",
+     5.71,
+     6.61
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Gizmo: scintillation",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Scin-til-la-tion! What a sparkly word. Now I want to see a star with no air in the way at all!",
+   "t0": 87.1875,
+   "t1": 93.97983333333336,
+   "v0": 87.46466666666669,
+   "dur": 6.095166666666667,
+   "words": [
+    [
+     "Scin-til-la-tion!",
+     0.01,
+     1.13
+    ],
+    [
+     "What",
+     1.54,
+     1.64
+    ],
+    [
+     "a",
+     1.64,
+     1.67
+    ],
+    [
+     "sparkly",
+     1.67,
+     2.15
+    ],
+    [
+     "word.",
+     2.15,
+     2.68
+    ],
+    [
+     "Now",
+     3.14,
+     3.42
+    ],
+    [
+     "I",
+     3.42,
+     3.52
+    ],
+    [
+     "want",
+     3.52,
+     3.74
+    ],
+    [
+     "to",
+     3.74,
+     3.8
+    ],
+    [
+     "see",
+     3.8,
+     3.99
+    ],
+    [
+     "a",
+     3.99,
+     4.02
+    ],
+    [
+     "star",
+     4.02,
+     4.47
+    ],
+    [
+     "with",
+     4.47,
+     4.66
+    ],
+    [
+     "no",
+     4.66,
+     4.94
+    ],
+    [
+     "air",
+     4.94,
+     5.15
+    ],
+    [
+     "in",
+     5.15,
+     5.28
+    ],
+    [
+     "the",
+     5.28,
+     5.35
+    ],
+    [
+     "way",
+     5.35,
+     5.57
+    ],
+    [
+     "at",
+     5.57,
+     5.73
+    ],
+    [
+     "all!",
+     5.73,
+     6.09
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pal: no air in the way",
+   "who": "pal",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

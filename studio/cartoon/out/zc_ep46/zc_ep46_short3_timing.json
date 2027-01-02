@@ -1,0 +1,1784 @@
+{
+ "id": "zc_ep46_short3",
+ "total": 90.14512500000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0
+ ],
+ "plan": {
+  "length": 90.1,
+  "shots": 14,
+  "visual_changes": 115,
+  "mean_gap": 0.78,
+  "longest_gap": 3.41,
+  "longest_gap_at": 58.5,
+  "over_6s": [],
+  "places": [
+   "humflowers",
+   "zoo_eve",
+   "jungle"
+  ],
+  "picture_boards": [
+   "paper_pink",
+   "paper"
+  ],
+  "questions": 9,
+  "longest_without_question": 17.2,
+  "first_words_at": 0.42,
+  "shot_mean": 6.44,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "158/158",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 20.0,
+   "onset_err_max_ms": 100.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the red flowers by Mango's tree hook: fly backward?"
+  ],
+  [
+   0.02,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   0.2,
+   "action",
+   "her long tongue sips"
+  ],
+  [
+   1.73,
+   "word",
+   "?"
+  ],
+  [
+   2.77,
+   "action",
+   "she blinks"
+  ],
+  [
+   3.75,
+   "new shot",
+   "the red flowers by Mango's tree secret 3: it flies backward"
+  ],
+  [
+   3.77,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   3.85,
+   "action",
+   "her long tongue sips"
+  ],
+  [
+   7.14,
+   "action",
+   "she flies backward"
+  ],
+  [
+   7.14,
+   "word",
+   "BACKWARD!"
+  ],
+  [
+   9.06,
+   "new shot",
+   "the red flowers by Mango's tree question 3-: other birds?"
+  ],
+  [
+   9.08,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   9.11,
+   "action",
+   "she hovers in one place"
+  ],
+  [
+   12.15,
+   "sign",
+   "YES"
+  ],
+  [
+   12.5,
+   "sign",
+   "NO"
+  ],
+  [
+   13.61,
+   "thinking dot",
+   "1"
+  ],
+  [
+   14.28,
+   "thinking dot",
+   "2"
+  ],
+  [
+   14.95,
+   "thinking dot",
+   "3"
+  ],
+  [
+   15.44,
+   "answer",
+   "NO"
+  ],
+  [
+   16.56,
+   "new place",
+   "the picture board (pink) board: the only birds that fly backward"
+  ],
+  [
+   16.61,
+   "action",
+   "the board bird's wings beat fast"
+  ],
+  [
+   18.63,
+   "action",
+   "the arrow pulses"
+  ],
+  [
+   18.63,
+   "word",
+   "ONLY ONE!"
+  ],
+  [
+   19.77,
+   "action",
+   "the bird flies backward"
+  ],
+  [
+   21.25,
+   "new place",
+   "the picture board board: every way"
+  ],
+  [
+   21.3,
+   "action",
+   "the board bird's wings beat fast"
+  ],
+  [
+   22.16,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   22.58,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.11,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   23.75,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   24.96,
+   "action",
+   "the bird flips upside down"
+  ],
+  [
+   24.96,
+   "word",
+   "UPSIDE DOWN!"
+  ],
+  [
+   26.25,
+   "new shot",
+   "the picture board question 3a: straight up?"
+  ],
+  [
+   26.3,
+   "action",
+   "the board bird's wings beat fast"
+  ],
+  [
+   26.85,
+   "action",
+   "a picture pulses"
+  ],
+  [
+   29.17,
+   "sign",
+   "YES"
+  ],
+  [
+   29.52,
+   "sign",
+   "NO"
+  ],
+  [
+   30.69,
+   "thinking dot",
+   "1"
+  ],
+  [
+   31.36,
+   "thinking dot",
+   "2"
+  ],
+  [
+   32.04,
+   "thinking dot",
+   "3"
+  ],
+  [
+   32.52,
+   "answer",
+   "YES"
+  ],
+  [
+   33.75,
+   "new place",
+   "the zoo at sunset copy me: up, down, back"
+  ],
+  [
+   33.97,
+   "action",
+   "milo hops"
+  ],
+  [
+   36.62,
+   "action",
+   "Milo reaches up"
+  ],
+  [
+   36.62,
+   "word",
+   "UP!"
+  ],
+  [
+   37.84,
+   "action",
+   "Milo bends down"
+  ],
+  [
+   37.84,
+   "word",
+   "DOWN!"
+  ],
+  [
+   39.99,
+   "action",
+   "Milo steps back"
+  ],
+  [
+   40.31,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   42.33,
+   "action",
+   "milo hops"
+  ],
+  [
+   44.06,
+   "new place",
+   "the green jungle Mango claps for her flying friend"
+  ],
+  [
+   44.08,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   44.08,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   44.22,
+   "action",
+   "she flies up"
+  ],
+  [
+   44.79,
+   "action",
+   "she flies down"
+  ],
+  [
+   45.47,
+   "action",
+   "she flies backward"
+  ],
+  [
+   46.97,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   46.97,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   46.97,
+   "word",
+   "CLAP, CLAP!"
+  ],
+  [
+   47.62,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   47.62,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   47.72,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   47.72,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   48.28,
+   "action",
+   "mango hops"
+  ],
+  [
+   48.28,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   48.28,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   49.06,
+   "new shot",
+   "the green jungle question 3-b: up or down"
+  ],
+  [
+   49.08,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   49.36,
+   "action",
+   "she flies up"
+  ],
+  [
+   51.66,
+   "sign",
+   "UP"
+  ],
+  [
+   52.01,
+   "sign",
+   "DOWN"
+  ],
+  [
+   53.08,
+   "thinking dot",
+   "1"
+  ],
+  [
+   53.75,
+   "thinking dot",
+   "2"
+  ],
+  [
+   54.42,
+   "thinking dot",
+   "3"
+  ],
+  [
+   54.91,
+   "answer",
+   "UP"
+  ],
+  [
+   56.25,
+   "new place",
+   "the red flowers by Mango's tree the smallest bird in the world"
+  ],
+  [
+   56.27,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   56.3,
+   "action",
+   "she hovers in one place"
+  ],
+  [
+   57.26,
+   "word",
+   "SO TINY!"
+  ],
+  [
+   58.47,
+   "action",
+   "she blinks"
+  ],
+  [
+   61.88,
+   "new shot",
+   "the red flowers by Mango's tree question 3b: hummingbird or ostrich"
+  ],
+  [
+   61.9,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   61.92,
+   "action",
+   "she hovers in one place"
+  ],
+  [
+   65.17,
+   "sign",
+   "HUMMINGBIRD"
+  ],
+  [
+   65.52,
+   "sign",
+   "OSTRICH"
+  ],
+  [
+   67.8,
+   "thinking dot",
+   "1"
+  ],
+  [
+   68.47,
+   "thinking dot",
+   "2"
+  ],
+  [
+   69.14,
+   "thinking dot",
+   "3"
+  ],
+  [
+   69.63,
+   "answer",
+   "HUMMINGBIRD"
+  ],
+  [
+   70.94,
+   "new shot",
+   "the red flowers by Mango's tree say it: it can fly backward"
+  ],
+  [
+   70.96,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   70.99,
+   "action",
+   "she hovers in one place"
+  ],
+  [
+   72.87,
+   "action",
+   "mango hops"
+  ],
+  [
+   74.16,
+   "action",
+   "mango hops"
+  ],
+  [
+   74.16,
+   "word",
+   "SAY IT!"
+  ],
+  [
+   76.4,
+   "action",
+   "Mango swishes her tail"
+  ],
+  [
+   76.75,
+   "action",
+   "she flies backward"
+  ],
+  [
+   77.81,
+   "new shot",
+   "the red flowers by Mango's tree question 3c"
+  ],
+  [
+   77.83,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   77.86,
+   "action",
+   "she hovers in one place"
+  ],
+  [
+   80.98,
+   "sign",
+   "HUMMINGBIRD"
+  ],
+  [
+   81.33,
+   "sign",
+   "PENGUIN"
+  ],
+  [
+   83.22,
+   "thinking dot",
+   "1"
+  ],
+  [
+   83.89,
+   "thinking dot",
+   "2"
+  ],
+  [
+   84.56,
+   "thinking dot",
+   "3"
+  ],
+  [
+   85.05,
+   "answer",
+   "HUMMINGBIRD"
+  ],
+  [
+   86.25,
+   "new shot",
+   "the red flowers by Mango's tree hooray for hummingbirds"
+  ],
+  [
+   86.27,
+   "action",
+   "her wings beat very fast"
+  ],
+  [
+   86.3,
+   "action",
+   "she hovers in one place"
+  ],
+  [
+   87.81,
+   "action",
+   "mango hops"
+  ],
+  [
+   87.81,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   87.81,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   88.39,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   88.39,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   88.39,
+   "action",
+   "she blinks"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "humflowers",
+   "say": "Can a hummingbird fly backward? Watch!",
+   "t0": 0.0,
+   "t1": 3.75,
+   "v0": 0.42,
+   "dur": 2.9965,
+   "words": [
+    [
+     "Can",
+     0.01,
+     0.21
+    ],
+    [
+     "a",
+     0.21,
+     0.26
+    ],
+    [
+     "hummingbird",
+     0.26,
+     0.97
+    ],
+    [
+     "fly",
+     0.97,
+     1.31
+    ],
+    [
+     "backward?",
+     1.31,
+     2.01
+    ],
+    [
+     "Watch!",
+     2.35,
+     2.997
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: fly backward?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "humflowers",
+   "say": "Here is the third secret. A hummingbird can fly backward! Watch!",
+   "t0": 3.75,
+   "t1": 9.0625,
+   "v0": 3.9565,
+   "dur": 4.839958333333334,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.34
+    ],
+    [
+     "is",
+     0.34,
+     0.5
+    ],
+    [
+     "the",
+     0.5,
+     0.59
+    ],
+    [
+     "third",
+     0.59,
+     1.03
+    ],
+    [
+     "secret.",
+     1.03,
+     1.66
+    ],
+    [
+     "A",
+     1.91,
+     1.96
+    ],
+    [
+     "hummingbird",
+     1.96,
+     2.65
+    ],
+    [
+     "can",
+     2.65,
+     2.83
+    ],
+    [
+     "fly",
+     2.83,
+     3.18
+    ],
+    [
+     "backward!",
+     3.18,
+     3.88
+    ],
+    [
+     "Watch!",
+     4.22,
+     4.84
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "secret 3: it flies backward",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "humflowers",
+   "say": "Hmm. Can other birds fly backward, too? Yes, or no?",
+   "t0": 9.0625,
+   "t1": 16.5625,
+   "v0": 9.336458333333333,
+   "dur": 3.7830416666666666,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.43
+    ],
+    [
+     "Can",
+     0.43,
+     0.62
+    ],
+    [
+     "other",
+     0.62,
+     0.82
+    ],
+    [
+     "birds",
+     0.82,
+     1.24
+    ],
+    [
+     "fly",
+     1.24,
+     1.5
+    ],
+    [
+     "backward,",
+     1.5,
+     2.06
+    ],
+    [
+     "too?",
+     2.06,
+     2.41
+    ],
+    [
+     "Yes,",
+     2.81,
+     3.25
+    ],
+    [
+     "or",
+     3.25,
+     3.37
+    ],
+    [
+     "no?",
+     3.37,
+     3.78
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3-: other birds?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "No! Hummingbirds are the only birds that can fly backward.",
+   "t0": 16.5625,
+   "t1": 21.25,
+   "v0": 16.8595,
+   "dur": 4.044291666666667,
+   "words": [
+    [
+     "No!",
+     0.0,
+     0.56
+    ],
+    [
+     "Hummingbirds",
+     0.88,
+     1.55
+    ],
+    [
+     "are",
+     1.55,
+     1.61
+    ],
+    [
+     "the",
+     1.61,
+     1.77
+    ],
+    [
+     "only",
+     1.77,
+     2.11
+    ],
+    [
+     "birds",
+     2.11,
+     2.65
+    ],
+    [
+     "that",
+     2.65,
+     2.76
+    ],
+    [
+     "can",
+     2.76,
+     2.91
+    ],
+    [
+     "fly",
+     2.91,
+     3.33
+    ],
+    [
+     "backward.",
+     3.33,
+     4.04
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: the only birds that fly backward",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "It can fly up, down, forward, backward, and even upside down!",
+   "t0": 21.25,
+   "t1": 26.25,
+   "v0": 21.44379166666667,
+   "dur": 4.58375,
+   "words": [
+    [
+     "It",
+     0.01,
+     0.11
+    ],
+    [
+     "can",
+     0.11,
+     0.27
+    ],
+    [
+     "fly",
+     0.27,
+     0.72
+    ],
+    [
+     "up,",
+     0.72,
+     0.93
+    ],
+    [
+     "down,",
+     1.14,
+     1.67
+    ],
+    [
+     "forward,",
+     1.67,
+     2.31
+    ],
+    [
+     "backward,",
+     2.31,
+     2.98
+    ],
+    [
+     "and",
+     2.98,
+     3.24
+    ],
+    [
+     "even",
+     3.24,
+     3.52
+    ],
+    [
+     "upside",
+     3.52,
+     4.08
+    ],
+    [
+     "down!",
+     4.08,
+     4.58
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "board: every way",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "Hmm. Can a hummingbird fly straight up? Yes, or no?",
+   "t0": 26.25,
+   "t1": 33.75,
+   "v0": 26.567541666666674,
+   "dur": 3.6354583333333332,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.44
+    ],
+    [
+     "Can",
+     0.44,
+     0.61
+    ],
+    [
+     "a",
+     0.61,
+     0.64
+    ],
+    [
+     "hummingbird",
+     0.64,
+     1.27
+    ],
+    [
+     "fly",
+     1.27,
+     1.56
+    ],
+    [
+     "straight",
+     1.56,
+     1.91
+    ],
+    [
+     "up?",
+     1.91,
+     2.21
+    ],
+    [
+     "Yes,",
+     2.6,
+     3.06
+    ],
+    [
+     "or",
+     3.06,
+     3.23
+    ],
+    [
+     "no?",
+     3.23,
+     3.63
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3a: straight up?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "zoo_eve",
+   "say": "Yes! Let's move like a hummingbird. Reach up high! Bend down low! Now take a little step back!",
+   "t0": 33.75,
+   "t1": 44.0625,
+   "v0": 33.943000000000005,
+   "dur": 6.8665416666666665,
+   "words": [
+    [
+     "Yes!",
+     0.03,
+     0.58
+    ],
+    [
+     "Let's",
+     0.58,
+     0.86
+    ],
+    [
+     "move",
+     0.86,
+     1.15
+    ],
+    [
+     "like",
+     1.15,
+     1.31
+    ],
+    [
+     "a",
+     1.31,
+     1.35
+    ],
+    [
+     "hummingbird.",
+     1.35,
+     2.2
+    ],
+    [
+     "Reach",
+     2.68,
+     2.95
+    ],
+    [
+     "up",
+     2.95,
+     3.11
+    ],
+    [
+     "high!",
+     3.11,
+     3.7
+    ],
+    [
+     "Bend",
+     3.9,
+     4.3
+    ],
+    [
+     "down",
+     4.3,
+     4.61
+    ],
+    [
+     "low!",
+     4.61,
+     5.07
+    ],
+    [
+     "Now",
+     5.39,
+     5.62
+    ],
+    [
+     "take",
+     5.62,
+     5.84
+    ],
+    [
+     "a",
+     5.84,
+     5.88
+    ],
+    [
+     "little",
+     5.88,
+     6.05
+    ],
+    [
+     "step",
+     6.05,
+     6.37
+    ],
+    [
+     "back!",
+     6.37,
+     6.867
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "copy me: up, down, back",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "jungle",
+   "say": "Up, and down, and backward! Mango claps for her flying friend.",
+   "t0": 44.0625,
+   "t1": 49.0625,
+   "v0": 44.14954166666667,
+   "dur": 4.6730833333333335,
+   "words": [
+    [
+     "Up,",
+     0.07,
+     0.36
+    ],
+    [
+     "and",
+     0.36,
+     0.64
+    ],
+    [
+     "down,",
+     0.64,
+     1.14
+    ],
+    [
+     "and",
+     1.14,
+     1.32
+    ],
+    [
+     "backward!",
+     1.32,
+     1.97
+    ],
+    [
+     "Mango",
+     2.4,
+     2.82
+    ],
+    [
+     "claps",
+     2.82,
+     3.36
+    ],
+    [
+     "for",
+     3.36,
+     3.47
+    ],
+    [
+     "her",
+     3.47,
+     3.57
+    ],
+    [
+     "flying",
+     3.57,
+     4.13
+    ],
+    [
+     "friend.",
+     4.13,
+     4.67
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango claps for her flying friend",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "jungle",
+   "say": "Hmm. Look at her now! Is she flying up, or down?",
+   "t0": 49.0625,
+   "t1": 56.25,
+   "v0": 49.362625,
+   "dur": 3.228666666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.37
+    ],
+    [
+     "Look",
+     0.37,
+     0.63
+    ],
+    [
+     "at",
+     0.63,
+     0.69
+    ],
+    [
+     "her",
+     0.69,
+     0.78
+    ],
+    [
+     "now!",
+     0.78,
+     1.16
+    ],
+    [
+     "Is",
+     1.51,
+     1.64
+    ],
+    [
+     "she",
+     1.64,
+     1.74
+    ],
+    [
+     "flying",
+     1.74,
+     2.3
+    ],
+    [
+     "up,",
+     2.3,
+     2.49
+    ],
+    [
+     "or",
+     2.49,
+     2.62
+    ],
+    [
+     "down?",
+     2.62,
+     3.229
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3-b: up or down",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "humflowers",
+   "say": "Hummingbirds are tiny. The smallest bird in the whole world is a hummingbird!",
+   "t0": 56.25,
+   "t1": 61.875,
+   "v0": 56.33129166666667,
+   "dur": 5.280541666666666,
+   "words": [
+    [
+     "Hummingbirds",
+     0.01,
+     0.8
+    ],
+    [
+     "are",
+     0.8,
+     0.93
+    ],
+    [
+     "tiny.",
+     0.93,
+     1.6
+    ],
+    [
+     "The",
+     2.07,
+     2.14
+    ],
+    [
+     "smallest",
+     2.14,
+     2.88
+    ],
+    [
+     "bird",
+     2.88,
+     3.27
+    ],
+    [
+     "in",
+     3.27,
+     3.34
+    ],
+    [
+     "the",
+     3.34,
+     3.41
+    ],
+    [
+     "whole",
+     3.41,
+     3.72
+    ],
+    [
+     "world",
+     3.72,
+     4.24
+    ],
+    [
+     "is",
+     4.24,
+     4.38
+    ],
+    [
+     "a",
+     4.38,
+     4.42
+    ],
+    [
+     "hummingbird!",
+     4.42,
+     5.28
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the smallest bird in the world",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "humflowers",
+   "say": "Hmm. What is the smallest bird in the world? A hummingbird, or an ostrich?",
+   "t0": 61.875,
+   "t1": 70.9375,
+   "v0": 62.151833333333336,
+   "dur": 5.159541666666667,
+   "words": [
+    [
+     "Hmm.",
+     0.01,
+     0.41
+    ],
+    [
+     "What",
+     0.41,
+     0.6
+    ],
+    [
+     "is",
+     0.6,
+     0.72
+    ],
+    [
+     "the",
+     0.72,
+     0.79
+    ],
+    [
+     "smallest",
+     0.79,
+     1.52
+    ],
+    [
+     "bird",
+     1.52,
+     1.81
+    ],
+    [
+     "in",
+     1.81,
+     1.89
+    ],
+    [
+     "the",
+     1.89,
+     1.97
+    ],
+    [
+     "world?",
+     1.97,
+     2.49
+    ],
+    [
+     "A",
+     2.97,
+     3.02
+    ],
+    [
+     "hummingbird,",
+     3.02,
+     4.03
+    ],
+    [
+     "or",
+     4.03,
+     4.2
+    ],
+    [
+     "an",
+     4.2,
+     4.29
+    ],
+    [
+     "ostrich?",
+     4.29,
+     5.16
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3b: hummingbird or ostrich",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "humflowers",
+   "say": "A hummingbird! Tiny, but a super flyer! Say it with me. A hummingbird can fly backward!",
+   "t0": 70.9375,
+   "t1": 77.8125,
+   "v0": 71.05137500000001,
+   "dur": 6.446958333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "hummingbird!",
+     0.07,
+     0.94
+    ],
+    [
+     "Tiny,",
+     1.08,
+     1.64
+    ],
+    [
+     "but",
+     1.64,
+     1.78
+    ],
+    [
+     "a",
+     1.78,
+     1.82
+    ],
+    [
+     "super",
+     1.82,
+     2.28
+    ],
+    [
+     "flyer!",
+     2.28,
+     2.88
+    ],
+    [
+     "Say",
+     3.11,
+     3.4
+    ],
+    [
+     "it",
+     3.4,
+     3.48
+    ],
+    [
+     "with",
+     3.48,
+     3.65
+    ],
+    [
+     "me.",
+     3.65,
+     3.96
+    ],
+    [
+     "A",
+     4.42,
+     4.47
+    ],
+    [
+     "hummingbird",
+     4.47,
+     5.18
+    ],
+    [
+     "can",
+     5.18,
+     5.35
+    ],
+    [
+     "fly",
+     5.35,
+     5.7
+    ],
+    [
+     "backward!",
+     5.7,
+     6.447
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it: it can fly backward",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "humflowers",
+   "say": "Quick check! Which bird can fly backward? A hummingbird, or a penguin?",
+   "t0": 77.8125,
+   "t1": 86.25,
+   "v0": 78.03833333333334,
+   "dur": 4.692833333333334,
+   "words": [
+    [
+     "Quick",
+     0.01,
+     0.22
+    ],
+    [
+     "check!",
+     0.22,
+     0.66
+    ],
+    [
+     "Which",
+     0.66,
+     0.98
+    ],
+    [
+     "bird",
+     0.98,
+     1.25
+    ],
+    [
+     "can",
+     1.25,
+     1.42
+    ],
+    [
+     "fly",
+     1.42,
+     1.75
+    ],
+    [
+     "backward?",
+     1.75,
+     2.44
+    ],
+    [
+     "A",
+     2.89,
+     2.94
+    ],
+    [
+     "hummingbird,",
+     2.94,
+     3.79
+    ],
+    [
+     "or",
+     3.79,
+     3.94
+    ],
+    [
+     "a",
+     3.94,
+     3.97
+    ],
+    [
+     "penguin?",
+     3.97,
+     4.69
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 3c",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "humflowers",
+   "say": "A hummingbird! Hooray for hummingbirds!",
+   "t0": 86.25,
+   "t1": 89.74512500000003,
+   "v0": 86.47116666666669,
+   "dur": 2.8539583333333334,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.11
+    ],
+    [
+     "hummingbird!",
+     0.11,
+     1.04
+    ],
+    [
+     "Hooray",
+     1.34,
+     1.77
+    ],
+    [
+     "for",
+     1.77,
+     1.92
+    ],
+    [
+     "hummingbirds!",
+     1.92,
+     2.85
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hooray for hummingbirds",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

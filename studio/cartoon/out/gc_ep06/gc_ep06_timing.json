@@ -1,0 +1,6886 @@
+{
+ "id": "gc_ep06",
+ "total": 350.2116666666667,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625,
+  181.25,
+  181.875,
+  182.5,
+  183.125,
+  183.75,
+  184.375,
+  185.0,
+  185.625,
+  186.25,
+  186.875,
+  187.5,
+  188.125,
+  188.75,
+  189.375,
+  190.0,
+  190.625,
+  191.25,
+  191.875,
+  192.5,
+  193.125,
+  193.75,
+  194.375,
+  195.0,
+  195.625,
+  196.25,
+  196.875,
+  197.5,
+  198.125,
+  198.75,
+  199.375,
+  200.0,
+  200.625,
+  201.25,
+  201.875,
+  202.5,
+  203.125,
+  203.75,
+  204.375,
+  205.0,
+  205.625,
+  206.25,
+  206.875,
+  207.5,
+  208.125,
+  208.75,
+  209.375,
+  210.0,
+  210.625,
+  211.25,
+  211.875,
+  212.5,
+  213.125,
+  213.75,
+  214.375,
+  215.0,
+  215.625,
+  216.25,
+  216.875,
+  217.5,
+  218.125,
+  218.75,
+  219.375,
+  220.0,
+  220.625,
+  221.25,
+  221.875,
+  222.5,
+  223.125,
+  223.75,
+  224.375,
+  225.0,
+  225.625,
+  226.25,
+  226.875,
+  227.5,
+  228.125,
+  228.75,
+  229.375,
+  230.0,
+  230.625,
+  231.25,
+  231.875,
+  232.5,
+  233.125,
+  233.75,
+  234.375,
+  235.0,
+  235.625,
+  236.25,
+  236.875,
+  237.5,
+  238.125,
+  238.75,
+  239.375,
+  240.0,
+  240.625,
+  241.25,
+  241.875,
+  242.5,
+  243.125,
+  243.75,
+  244.375,
+  245.0,
+  245.625,
+  246.25,
+  246.875,
+  247.5,
+  248.125,
+  248.75,
+  249.375,
+  250.0,
+  250.625,
+  251.25,
+  251.875,
+  252.5,
+  253.125,
+  253.75,
+  254.375,
+  255.0,
+  255.625,
+  256.25,
+  256.875,
+  257.5,
+  258.125,
+  258.75,
+  259.375,
+  260.0,
+  260.625,
+  261.25,
+  261.875,
+  262.5,
+  263.125,
+  263.75,
+  264.375,
+  265.0,
+  265.625,
+  266.25,
+  266.875,
+  267.5,
+  268.125,
+  268.75,
+  269.375,
+  270.0,
+  270.625,
+  271.25,
+  271.875,
+  272.5,
+  273.125,
+  273.75,
+  274.375,
+  275.0,
+  275.625,
+  276.25,
+  276.875,
+  277.5,
+  278.125,
+  278.75,
+  279.375,
+  280.0,
+  280.625,
+  281.25,
+  281.875,
+  282.5,
+  283.125,
+  283.75,
+  284.375,
+  285.0,
+  285.625,
+  286.25,
+  286.875,
+  287.5,
+  288.125,
+  288.75,
+  289.375,
+  290.0,
+  290.625,
+  291.25,
+  291.875,
+  292.5,
+  293.125,
+  293.75,
+  294.375,
+  295.0,
+  295.625,
+  296.25,
+  296.875,
+  297.5,
+  298.125,
+  298.75,
+  299.375,
+  300.0,
+  300.625,
+  301.25,
+  301.875,
+  302.5,
+  303.125,
+  303.75,
+  304.375,
+  305.0,
+  305.625,
+  306.25,
+  306.875,
+  307.5,
+  308.125,
+  308.75,
+  309.375,
+  310.0,
+  310.625,
+  311.25,
+  311.875,
+  312.5,
+  313.125,
+  313.75,
+  314.375,
+  315.0,
+  315.625,
+  316.25,
+  316.875,
+  317.5,
+  318.125,
+  318.75,
+  319.375,
+  320.0,
+  320.625,
+  321.25,
+  321.875,
+  322.5,
+  323.125,
+  323.75,
+  324.375,
+  325.0,
+  325.625,
+  326.25,
+  326.875,
+  327.5,
+  328.125,
+  328.75,
+  329.375,
+  330.0,
+  330.625,
+  331.25,
+  331.875,
+  332.5,
+  333.125,
+  333.75,
+  334.375,
+  335.0,
+  335.625,
+  336.25,
+  336.875,
+  337.5,
+  338.125,
+  338.75,
+  339.375,
+  340.0,
+  340.625,
+  341.25,
+  341.875,
+  342.5,
+  343.125,
+  343.75,
+  344.375,
+  345.0,
+  345.625,
+  346.25,
+  346.875,
+  347.5,
+  348.125,
+  348.75,
+  349.375,
+  350.0
+ ],
+ "plan": {
+  "length": 350.2,
+  "shots": 70,
+  "visual_changes": 332,
+  "mean_gap": 1.05,
+  "longest_gap": 4.77,
+  "longest_gap_at": 232.4,
+  "over_6s": [],
+  "places": [
+   "gmeadow",
+   "ghive",
+   "glab",
+   "gz_intro",
+   "gz_logo",
+   "gbench",
+   "gpark",
+   "ggarden"
+  ],
+  "picture_boards": [
+   "paper_gz"
+  ],
+  "questions": 23,
+  "longest_without_question": 45.3,
+  "first_words_at": 0.42,
+  "shot_mean": 5.0,
+  "main_intro": {
+   "at": [
+    13.4,
+    334.7
+   ],
+   "seconds": 29.9
+  },
+  "fails": [],
+  "words_placed": "699/699",
+  "sync": {
+   "pauses_checked": 49,
+   "onset_err_mean_ms": 24.5,
+   "onset_err_max_ms": 70.0,
+   "suspect_words": [],
+   "cuts": 69,
+   "cuts_on_the_half_beat": 69,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the flower meadow hook: the bee and the flower"
+  ],
+  [
+   0.1,
+   "action",
+   "the bee flies in"
+  ],
+  [
+   1.62,
+   "word",
+   "?"
+  ],
+  [
+   3.29,
+   "action",
+   "a drop of nectar shines"
+  ],
+  [
+   4.38,
+   "new place",
+   "inside the beehive hook: the honeycomb"
+  ],
+  [
+   6.6,
+   "action",
+   "the cells fill with honey"
+  ],
+  [
+   7.15,
+   "word",
+   "YUM!"
+  ],
+  [
+   7.63,
+   "action",
+   "a part lights up"
+  ],
+  [
+   9.06,
+   "new place",
+   "Gizmo's lab hook: Gizmo"
+  ],
+  [
+   9.16,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   9.92,
+   "word",
+   "GIZMO"
+  ],
+  [
+   11.23,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   13.44,
+   "action",
+   "the gears turn"
+  ],
+  [
+   13.44,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   13.49,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   14.26,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   14.57,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   14.88,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   15.63,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   15.63,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   15.63,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   16.56,
+   "action",
+   "the gears turn"
+  ],
+  [
+   16.56,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   16.75,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   18.44,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   19.06,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   19.37,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   19.69,
+   "action",
+   "out of the flash"
+  ],
+  [
+   19.69,
+   "action",
+   "the rays turn"
+  ],
+  [
+   19.69,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   20.13,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   20.45,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   20.76,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.07,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.38,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   21.58,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   22.19,
+   "action",
+   "confetti"
+  ],
+  [
+   22.19,
+   "action",
+   "the line draws on"
+  ],
+  [
+   22.5,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   22.69,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   22.81,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   23.5,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   23.63,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   24.38,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   25.0,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   25.13,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   25.63,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   26.54,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   26.54,
+   "action",
+   "confetti"
+  ],
+  [
+   26.54,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   26.84,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   27.81,
+   "new place",
+   "Gizmo's lab lab wide"
+  ],
+  [
+   28.09,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   28.84,
+   "word",
+   "HELLO!"
+  ],
+  [
+   30.94,
+   "new place",
+   "Gizmo's work bench bench wide"
+  ],
+  [
+   32.3,
+   "word",
+   "BUSY BEE!"
+  ],
+  [
+   32.99,
+   "action",
+   "a part lights up"
+  ],
+  [
+   35.94,
+   "new place",
+   "the flower meadow the bee flies"
+  ],
+  [
+   36.04,
+   "action",
+   "the bee flies in"
+  ],
+  [
+   36.96,
+   "word",
+   "A HONEY BEE!"
+  ],
+  [
+   40.94,
+   "new shot",
+   "the flower meadow she lands"
+  ],
+  [
+   41.04,
+   "action",
+   "the bee flies in"
+  ],
+  [
+   44.11,
+   "word",
+   "WHAT?"
+  ],
+  [
+   45.31,
+   "new place",
+   "the picture board (blueprint) question 1"
+  ],
+  [
+   45.61,
+   "action",
+   "a part lights up"
+  ],
+  [
+   47.77,
+   "sign",
+   "NECTAR"
+  ],
+  [
+   48.12,
+   "sign",
+   "LEAVES"
+  ],
+  [
+   49.86,
+   "thinking dot",
+   "1"
+  ],
+  [
+   50.54,
+   "thinking dot",
+   "2"
+  ],
+  [
+   51.21,
+   "thinking dot",
+   "3"
+  ],
+  [
+   51.7,
+   "answer",
+   "NECTAR"
+  ],
+  [
+   52.81,
+   "new shot",
+   "the picture board (blueprint) nectar"
+  ],
+  [
+   53.13,
+   "action",
+   "a drop of nectar shines"
+  ],
+  [
+   53.13,
+   "word",
+   "NECTAR!"
+  ],
+  [
+   54.57,
+   "action",
+   "a part lights up"
+  ],
+  [
+   57.19,
+   "new place",
+   "the flower meadow sip"
+  ],
+  [
+   57.91,
+   "action",
+   "the nectar drop gets smaller"
+  ],
+  [
+   59.29,
+   "word",
+   "SIP SIP!"
+  ],
+  [
+   60.62,
+   "new place",
+   "the sunny park after the rain think"
+  ],
+  [
+   61.05,
+   "action",
+   "gizmo looks wow"
+  ],
+  [
+   61.92,
+   "word",
+   "WHERE?"
+  ],
+  [
+   62.86,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   64.38,
+   "new place",
+   "the picture board (blueprint) honey stomach"
+  ],
+  [
+   64.53,
+   "action",
+   "the honey stomach shows inside the bee"
+  ],
+  [
+   65.54,
+   "word",
+   "TWO STOMACHS!"
+  ],
+  [
+   68.91,
+   "action",
+   "a part lights up"
+  ],
+  [
+   70.31,
+   "new shot",
+   "the picture board (blueprint) question 2"
+  ],
+  [
+   73.15,
+   "sign",
+   "STOMACH"
+  ],
+  [
+   73.5,
+   "sign",
+   "A HAT"
+  ],
+  [
+   75.62,
+   "thinking dot",
+   "1"
+  ],
+  [
+   76.3,
+   "thinking dot",
+   "2"
+  ],
+  [
+   76.97,
+   "thinking dot",
+   "3"
+  ],
+  [
+   77.46,
+   "answer",
+   "STOMACH"
+  ],
+  [
+   78.75,
+   "new shot",
+   "the picture board (blueprint) fill up"
+  ],
+  [
+   80.85,
+   "action",
+   "a part lights up"
+  ],
+  [
+   80.85,
+   "word",
+   "FILL UP!"
+  ],
+  [
+   81.8,
+   "action",
+   "the bee flies on"
+  ],
+  [
+   84.06,
+   "new place",
+   "the flower meadow pollen"
+  ],
+  [
+   86.89,
+   "action",
+   "a part lights up"
+  ],
+  [
+   86.89,
+   "word",
+   "POLLEN!"
+  ],
+  [
+   88.12,
+   "new shot",
+   "the flower meadow flower to flower"
+  ],
+  [
+   88.22,
+   "action",
+   "the bee flies to the next flower"
+  ],
+  [
+   89.52,
+   "word",
+   "FLOWER TO FLOWER!"
+  ],
+  [
+   92.06,
+   "action",
+   "a part lights up"
+  ],
+  [
+   94.06,
+   "new place",
+   "the picture board (blueprint) question 3"
+  ],
+  [
+   97.4,
+   "sign",
+   "TEN"
+  ],
+  [
+   97.75,
+   "sign",
+   "2,000"
+  ],
+  [
+   99.77,
+   "thinking dot",
+   "1"
+  ],
+  [
+   100.44,
+   "thinking dot",
+   "2"
+  ],
+  [
+   101.12,
+   "thinking dot",
+   "3"
+  ],
+  [
+   101.6,
+   "answer",
+   "2,000"
+  ],
+  [
+   102.81,
+   "new shot",
+   "the picture board (blueprint) two thousand"
+  ],
+  [
+   103.29,
+   "action",
+   "the flowers bounce"
+  ],
+  [
+   103.29,
+   "word",
+   "2,000!"
+  ],
+  [
+   107.5,
+   "new place",
+   "Gizmo's lab flap"
+  ],
+  [
+   107.68,
+   "action",
+   "Gizmo flaps his arms like wings"
+  ],
+  [
+   107.68,
+   "word",
+   "FLAP FLAP!"
+  ],
+  [
+   112.19,
+   "new place",
+   "Gizmo's work bench say it"
+  ],
+  [
+   114.43,
+   "word",
+   "NECTAR!"
+  ],
+  [
+   114.99,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   116.25,
+   "new place",
+   "the picture board (blueprint) part 1 recap"
+  ],
+  [
+   119.76,
+   "action",
+   "the bee flies toward the hive"
+  ],
+  [
+   120.31,
+   "word",
+   "TO THE HIVE!"
+  ],
+  [
+   121.25,
+   "new place",
+   "Gizmo's garden the beehive"
+  ],
+  [
+   122.05,
+   "action",
+   "a part lights up"
+  ],
+  [
+   122.05,
+   "word",
+   "THE BEEHIVE!"
+  ],
+  [
+   124.06,
+   "new shot",
+   "Gizmo's garden the door"
+  ],
+  [
+   124.16,
+   "action",
+   "the bee flies in"
+  ],
+  [
+   125.24,
+   "word",
+   "HOME!"
+  ],
+  [
+   126.89,
+   "action",
+   "the bee goes in"
+  ],
+  [
+   127.81,
+   "new place",
+   "inside the beehive inside"
+  ],
+  [
+   127.91,
+   "action",
+   "the bee walks in"
+  ],
+  [
+   129.79,
+   "word",
+   "A FRIEND!"
+  ],
+  [
+   130.94,
+   "new place",
+   "the picture board (blueprint) question 4"
+  ],
+  [
+   133.01,
+   "sign",
+   "KEEP IT"
+  ],
+  [
+   133.36,
+   "sign",
+   "SHARE IT"
+  ],
+  [
+   135.14,
+   "thinking dot",
+   "1"
+  ],
+  [
+   135.81,
+   "thinking dot",
+   "2"
+  ],
+  [
+   136.48,
+   "thinking dot",
+   "3"
+  ],
+  [
+   136.97,
+   "answer",
+   "SHARE IT"
+  ],
+  [
+   138.12,
+   "new place",
+   "inside the beehive pass it"
+  ],
+  [
+   139.81,
+   "action",
+   "a drop of nectar"
+  ],
+  [
+   139.81,
+   "action",
+   "the nectar goes from one bee to the other"
+  ],
+  [
+   139.81,
+   "word",
+   "PASS IT!"
+  ],
+  [
+   142.5,
+   "new place",
+   "Gizmo's lab pass a drop"
+  ],
+  [
+   142.67,
+   "action",
+   "Gizmo holds out a hand"
+  ],
+  [
+   142.67,
+   "word",
+   "PASS IT ON!"
+  ],
+  [
+   147.19,
+   "new shot",
+   "Gizmo's lab team"
+  ],
+  [
+   147.43,
+   "action",
+   "gizmo looks wow"
+  ],
+  [
+   148.81,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   148.81,
+   "word",
+   "TEAMWORK!"
+  ],
+  [
+   150.62,
+   "new place",
+   "inside the beehive into the comb"
+  ],
+  [
+   152.92,
+   "action",
+   "the cells get a little nectar"
+  ],
+  [
+   152.92,
+   "word",
+   "HONEYCOMB!"
+  ],
+  [
+   156.25,
+   "new place",
+   "the picture board (blueprint) cells"
+  ],
+  [
+   159.47,
+   "action",
+   "a part lights up"
+  ],
+  [
+   159.47,
+   "word",
+   "CELLS!"
+  ],
+  [
+   160.62,
+   "new shot",
+   "the picture board (blueprint) count"
+  ],
+  [
+   161.97,
+   "action",
+   "a corner lights up"
+  ],
+  [
+   165.02,
+   "word",
+   "SIX!"
+  ],
+  [
+   165.94,
+   "new shot",
+   "the picture board (blueprint) question 5"
+  ],
+  [
+   167.93,
+   "sign",
+   "CIRCLE"
+  ],
+  [
+   168.28,
+   "sign",
+   "HEXAGON"
+  ],
+  [
+   170.12,
+   "thinking dot",
+   "1"
+  ],
+  [
+   170.8,
+   "thinking dot",
+   "2"
+  ],
+  [
+   171.47,
+   "thinking dot",
+   "3"
+  ],
+  [
+   171.96,
+   "answer",
+   "HEXAGON"
+  ],
+  [
+   173.12,
+   "new shot",
+   "the picture board (blueprint) hexagon"
+  ],
+  [
+   173.47,
+   "word",
+   "HEXAGON!"
+  ],
+  [
+   176.17,
+   "action",
+   "a part lights up"
+  ],
+  [
+   177.5,
+   "new shot",
+   "the picture board (blueprint) question 6"
+  ],
+  [
+   181.94,
+   "sign",
+   "THE BEES"
+  ],
+  [
+   182.29,
+   "sign",
+   "A STORE"
+  ],
+  [
+   184.17,
+   "thinking dot",
+   "1"
+  ],
+  [
+   184.84,
+   "thinking dot",
+   "2"
+  ],
+  [
+   185.51,
+   "thinking dot",
+   "3"
+  ],
+  [
+   186.0,
+   "answer",
+   "THE BEES"
+  ],
+  [
+   187.19,
+   "new place",
+   "inside the beehive wax"
+  ],
+  [
+   190.03,
+   "action",
+   "a part lights up"
+  ],
+  [
+   190.03,
+   "word",
+   "WAX!"
+  ],
+  [
+   192.5,
+   "new place",
+   "Gizmo's lab draw"
+  ],
+  [
+   192.58,
+   "action",
+   "Gizmo draws in the air"
+  ],
+  [
+   193.22,
+   "word",
+   "DRAW IT!"
+  ],
+  [
+   197.5,
+   "new place",
+   "Gizmo's work bench say it 2"
+  ],
+  [
+   200.17,
+   "word",
+   "WAX CELLS!"
+  ],
+  [
+   200.56,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   201.56,
+   "new place",
+   "the picture board (blueprint) part 2 recap"
+  ],
+  [
+   201.72,
+   "action",
+   "the cells get nectar"
+  ],
+  [
+   205.91,
+   "word",
+   "NOT YET!"
+  ],
+  [
+   206.56,
+   "new place",
+   "Gizmo's lab thin to thick"
+  ],
+  [
+   209.23,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   210.03,
+   "word",
+   "THICK?"
+  ],
+  [
+   211.25,
+   "action",
+   "the bees fan their wings fast"
+  ],
+  [
+   211.25,
+   "new place",
+   "inside the beehive fanning"
+  ],
+  [
+   211.89,
+   "action",
+   "air blows over the cells"
+  ],
+  [
+   211.89,
+   "action",
+   "the air moves"
+  ],
+  [
+   214.05,
+   "word",
+   "FOR HOURS!"
+  ],
+  [
+   215.0,
+   "new place",
+   "the picture board (blueprint) question 7"
+  ],
+  [
+   217.84,
+   "sign",
+   "TO DRY IT"
+  ],
+  [
+   218.19,
+   "sign",
+   "TO DANCE"
+  ],
+  [
+   220.31,
+   "thinking dot",
+   "1"
+  ],
+  [
+   220.99,
+   "thinking dot",
+   "2"
+  ],
+  [
+   221.66,
+   "thinking dot",
+   "3"
+  ],
+  [
+   222.15,
+   "answer",
+   "TO DRY IT"
+  ],
+  [
+   223.44,
+   "new shot",
+   "the picture board (blueprint) it gets thick"
+  ],
+  [
+   228.1,
+   "action",
+   "the cell fills with thick honey"
+  ],
+  [
+   228.1,
+   "word",
+   "THICK!"
+  ],
+  [
+   228.75,
+   "new place",
+   "inside the beehive honey"
+  ],
+  [
+   229.67,
+   "action",
+   "the cells turn to golden honey"
+  ],
+  [
+   229.67,
+   "word",
+   "HONEY!"
+  ],
+  [
+   230.98,
+   "action",
+   "a part lights up"
+  ],
+  [
+   232.19,
+   "new place",
+   "Gizmo's lab fan hands"
+  ],
+  [
+   232.42,
+   "action",
+   "Gizmo fans his hands"
+  ],
+  [
+   232.42,
+   "word",
+   "FAN FAN!"
+  ],
+  [
+   237.19,
+   "new place",
+   "the picture board (blueprint) question 8"
+  ],
+  [
+   240.8,
+   "sign",
+   "WAX LID"
+  ],
+  [
+   241.15,
+   "sign",
+   "A LEAF"
+  ],
+  [
+   242.77,
+   "thinking dot",
+   "1"
+  ],
+  [
+   243.44,
+   "thinking dot",
+   "2"
+  ],
+  [
+   244.12,
+   "thinking dot",
+   "3"
+  ],
+  [
+   244.6,
+   "answer",
+   "WAX LID"
+  ],
+  [
+   245.94,
+   "new shot",
+   "the picture board (blueprint) wax cap"
+  ],
+  [
+   247.93,
+   "action",
+   "a wax cap closes the cell"
+  ],
+  [
+   249.65,
+   "word",
+   "WAX CAP!"
+  ],
+  [
+   250.62,
+   "new place",
+   "inside the beehive for later"
+  ],
+  [
+   251.47,
+   "action",
+   "every cell gets a wax cap"
+  ],
+  [
+   252.72,
+   "word",
+   "FOR LATER!"
+  ],
+  [
+   253.44,
+   "new place",
+   "Gizmo's garden winter"
+  ],
+  [
+   257.67,
+   "action",
+   "snow on the hive's roof"
+  ],
+  [
+   257.67,
+   "word",
+   "WINTER!"
+  ],
+  [
+   258.75,
+   "new place",
+   "the picture board (blueprint) question 9"
+  ],
+  [
+   261.18,
+   "sign",
+   "THE BEES"
+  ],
+  [
+   261.53,
+   "sign",
+   "FLOWERS"
+  ],
+  [
+   263.47,
+   "thinking dot",
+   "1"
+  ],
+  [
+   264.14,
+   "thinking dot",
+   "2"
+  ],
+  [
+   264.81,
+   "thinking dot",
+   "3"
+  ],
+  [
+   265.3,
+   "answer",
+   "THE BEES"
+  ],
+  [
+   266.56,
+   "new place",
+   "inside the beehive winter food"
+  ],
+  [
+   270.82,
+   "action",
+   "a part lights up"
+  ],
+  [
+   270.82,
+   "word",
+   "YUM!"
+  ],
+  [
+   271.88,
+   "new place",
+   "Gizmo's lab rub tummy"
+  ],
+  [
+   272.24,
+   "action",
+   "Gizmo curls up small"
+  ],
+  [
+   272.24,
+   "word",
+   "RUB RUB!"
+  ],
+  [
+   274.36,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   277.5,
+   "new place",
+   "Gizmo's work bench say it 3"
+  ],
+  [
+   279.66,
+   "word",
+   "HONEY!"
+  ],
+  [
+   280.23,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   281.25,
+   "new place",
+   "the sunny park after the rain watch from far"
+  ],
+  [
+   283.53,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   284.11,
+   "word",
+   "FROM FAR AWAY!"
+  ],
+  [
+   286.25,
+   "new place",
+   "the picture board (blueprint) part 3 recap"
+  ],
+  [
+   288.48,
+   "word",
+   "SO SWEET!"
+  ],
+  [
+   290.87,
+   "action",
+   "a part lights up"
+  ],
+  [
+   291.56,
+   "new place",
+   "Gizmo's lab quiz time"
+  ],
+  [
+   291.8,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   291.8,
+   "word",
+   "QUIZ TIME!"
+  ],
+  [
+   294.69,
+   "new place",
+   "the flower meadow quiz 1"
+  ],
+  [
+   297.13,
+   "sign",
+   "NECTAR"
+  ],
+  [
+   297.48,
+   "sign",
+   "MILK"
+  ],
+  [
+   299.02,
+   "thinking dot",
+   "1"
+  ],
+  [
+   299.69,
+   "thinking dot",
+   "2"
+  ],
+  [
+   300.36,
+   "thinking dot",
+   "3"
+  ],
+  [
+   300.85,
+   "answer",
+   "NECTAR"
+  ],
+  [
+   302.19,
+   "new shot",
+   "the flower meadow quiz 1 answer"
+  ],
+  [
+   302.27,
+   "action",
+   "the nectar shines"
+  ],
+  [
+   302.27,
+   "word",
+   "NECTAR!"
+  ],
+  [
+   305.62,
+   "new place",
+   "the picture board (blueprint) quiz 2"
+  ],
+  [
+   308.08,
+   "sign",
+   "HEXAGON"
+  ],
+  [
+   308.43,
+   "sign",
+   "SQUARE"
+  ],
+  [
+   310.3,
+   "thinking dot",
+   "1"
+  ],
+  [
+   310.97,
+   "thinking dot",
+   "2"
+  ],
+  [
+   311.64,
+   "thinking dot",
+   "3"
+  ],
+  [
+   312.13,
+   "answer",
+   "HEXAGON"
+  ],
+  [
+   313.44,
+   "new shot",
+   "the picture board (blueprint) quiz 2 answer"
+  ],
+  [
+   313.64,
+   "action",
+   "a corner lights up"
+  ],
+  [
+   313.64,
+   "word",
+   "SIX SIDES!"
+  ],
+  [
+   315.94,
+   "new place",
+   "inside the beehive quiz 3"
+  ],
+  [
+   316.24,
+   "action",
+   "a part lights up"
+  ],
+  [
+   318.77,
+   "sign",
+   "FAN WINGS"
+  ],
+  [
+   319.12,
+   "sign",
+   "SING"
+  ],
+  [
+   321.34,
+   "thinking dot",
+   "1"
+  ],
+  [
+   322.01,
+   "thinking dot",
+   "2"
+  ],
+  [
+   322.69,
+   "thinking dot",
+   "3"
+  ],
+  [
+   323.17,
+   "answer",
+   "FAN WINGS"
+  ],
+  [
+   324.38,
+   "action",
+   "the bees fan their wings fast"
+  ],
+  [
+   324.38,
+   "new shot",
+   "inside the beehive quiz 3 answer"
+  ],
+  [
+   324.74,
+   "action",
+   "air blows over the cells"
+  ],
+  [
+   324.74,
+   "word",
+   "FAN!"
+  ],
+  [
+   327.7,
+   "action",
+   "the cells turn to honey"
+  ],
+  [
+   328.44,
+   "new place",
+   "the sunny park after the rain goodbye"
+  ],
+  [
+   332.6,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   332.6,
+   "word",
+   "BYE-BYE!"
+  ],
+  [
+   333.08,
+   "action",
+   "gizmo hops"
+  ],
+  [
+   334.69,
+   "action",
+   "the gears turn"
+  ],
+  [
+   334.69,
+   "new place",
+   "the idea space (Gizmo's main intro) INTRO 1: the idea"
+  ],
+  [
+   334.74,
+   "action",
+   "Gizmo floats up"
+  ],
+  [
+   335.51,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   335.82,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   336.13,
+   "action",
+   "a question mark pops up"
+  ],
+  [
+   336.88,
+   "action",
+   "Gizmo has an idea"
+  ],
+  [
+   336.88,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   336.88,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   337.81,
+   "action",
+   "the gears turn"
+  ],
+  [
+   337.81,
+   "new shot",
+   "the idea space (Gizmo's main intro) INTRO 2: the things he explains"
+  ],
+  [
+   338.0,
+   "action",
+   "a thing he explains pops up"
+  ],
+  [
+   339.69,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   340.31,
+   "action",
+   "light rings run out from the bulb"
+  ],
+  [
+   340.62,
+   "action",
+   "a ring of light grows out of his bulb and fills the picture"
+  ],
+  [
+   340.94,
+   "action",
+   "out of the flash"
+  ],
+  [
+   340.94,
+   "action",
+   "the rays turn"
+  ],
+  [
+   340.94,
+   "new place",
+   "the logo (Gizmo's main intro) INTRO 3: the logo"
+  ],
+  [
+   341.38,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   341.7,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   342.01,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   342.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   342.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   342.83,
+   "action",
+   "EXPLAINS slams in"
+  ],
+  [
+   343.44,
+   "action",
+   "confetti"
+  ],
+  [
+   343.44,
+   "action",
+   "the line draws on"
+  ],
+  [
+   343.75,
+   "action",
+   "Gizmo flies in beside the name"
+  ],
+  [
+   343.94,
+   "action",
+   "the things pop up along the floor"
+  ],
+  [
+   344.06,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   344.75,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   344.88,
+   "action",
+   "Gizmo waves"
+  ],
+  [
+   345.63,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   346.25,
+   "new shot",
+   "the logo (Gizmo's main intro) INTRO 4: Gizmo says the name"
+  ],
+  [
+   346.38,
+   "action",
+   "GIZMO lights up"
+  ],
+  [
+   346.88,
+   "action",
+   "EXPLAINS lights up"
+  ],
+  [
+   347.79,
+   "action",
+   "Gizmo lifts both arms"
+  ],
+  [
+   347.79,
+   "action",
+   "confetti"
+  ],
+  [
+   347.79,
+   "action",
+   "the antenna lights up"
+  ],
+  [
+   348.09,
+   "action",
+   "the letters do a wave"
+  ]
+ ],
+ "shots": [
+  {
+   "place": "gmeadow",
+   "say": "How do bees make honey? It all starts with a flower!",
+   "t0": 0.0,
+   "t1": 4.375,
+   "v0": 0.42,
+   "dur": 3.626625,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.25
+    ],
+    [
+     "do",
+     0.25,
+     0.49
+    ],
+    [
+     "bees",
+     0.49,
+     0.92
+    ],
+    [
+     "make",
+     0.92,
+     1.2
+    ],
+    [
+     "honey?",
+     1.2,
+     1.6
+    ],
+    [
+     "It",
+     1.96,
+     2.07
+    ],
+    [
+     "all",
+     2.07,
+     2.27
+    ],
+    [
+     "starts",
+     2.27,
+     2.69
+    ],
+    [
+     "with",
+     2.69,
+     2.84
+    ],
+    [
+     "a",
+     2.84,
+     2.87
+    ],
+    [
+     "flower!",
+     2.87,
+     3.627
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook: the bee and the flower",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "Inside the hive, the cells fill up with sweet, golden honey!",
+   "t0": 4.375,
+   "t1": 9.0625,
+   "v0": 4.586625000000001,
+   "dur": 4.024166666666667,
+   "words": [
+    [
+     "Inside",
+     0.0,
+     0.49
+    ],
+    [
+     "the",
+     0.49,
+     0.56
+    ],
+    [
+     "hive,",
+     0.56,
+     1.11
+    ],
+    [
+     "the",
+     1.46,
+     1.55
+    ],
+    [
+     "cells",
+     1.55,
+     2.01
+    ],
+    [
+     "fill",
+     2.01,
+     2.29
+    ],
+    [
+     "up",
+     2.29,
+     2.43
+    ],
+    [
+     "with",
+     2.43,
+     2.56
+    ],
+    [
+     "sweet,",
+     2.56,
+     3.04
+    ],
+    [
+     "golden",
+     3.04,
+     3.62
+    ],
+    [
+     "honey!",
+     3.62,
+     4.02
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: the honeycomb",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Hi! I'm Gizmo. Let's find out how bees make honey!",
+   "t0": 9.0625,
+   "t1": 13.4375,
+   "v0": 9.150791666666667,
+   "dur": 3.8380833333333335,
+   "words": [
+    [
+     "Hi!",
+     0.01,
+     0.56
+    ],
+    [
+     "I'm",
+     0.56,
+     0.77
+    ],
+    [
+     "Gizmo.",
+     0.77,
+     1.41
+    ],
+    [
+     "Let's",
+     1.83,
+     2.08
+    ],
+    [
+     "find",
+     2.08,
+     2.4
+    ],
+    [
+     "out",
+     2.4,
+     2.54
+    ],
+    [
+     "how",
+     2.54,
+     2.73
+    ],
+    [
+     "bees",
+     2.73,
+     3.19
+    ],
+    [
+     "make",
+     3.19,
+     3.47
+    ],
+    [
+     "honey!",
+     3.47,
+     3.838
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "hook: Gizmo",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 13.4375,
+   "t1": 16.5625,
+   "v0": 13.75,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 16.5625,
+   "t1": 19.6875,
+   "v0": 16.875,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 19.6875,
+   "t1": 25.0,
+   "v0": 20.0,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 25.0,
+   "t1": 27.8125,
+   "v0": 25.12,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Welcome to my lab, science fans!",
+   "t0": 27.8125,
+   "t1": 30.9375,
+   "v0": 28.08166666666667,
+   "dur": 2.5085,
+   "words": [
+    [
+     "Welcome",
+     0.01,
+     0.46
+    ],
+    [
+     "to",
+     0.46,
+     0.56
+    ],
+    [
+     "my",
+     0.56,
+     0.76
+    ],
+    [
+     "lab,",
+     0.76,
+     1.33
+    ],
+    [
+     "science",
+     1.33,
+     1.81
+    ],
+    [
+     "fans!",
+     1.81,
+     2.509
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "lab wide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Today, we follow a busy little bee, from a flower to her hive!",
+   "t0": 30.9375,
+   "t1": 35.9375,
+   "v0": 31.130166666666675,
+   "dur": 4.42475,
+   "words": [
+    [
+     "Today,",
+     0.01,
+     0.43
+    ],
+    [
+     "we",
+     0.43,
+     0.61
+    ],
+    [
+     "follow",
+     0.61,
+     1.13
+    ],
+    [
+     "a",
+     1.13,
+     1.17
+    ],
+    [
+     "busy",
+     1.17,
+     1.59
+    ],
+    [
+     "little",
+     1.59,
+     1.86
+    ],
+    [
+     "bee,",
+     1.86,
+     2.33
+    ],
+    [
+     "from",
+     2.68,
+     2.84
+    ],
+    [
+     "a",
+     2.84,
+     2.87
+    ],
+    [
+     "flower",
+     2.87,
+     3.46
+    ],
+    [
+     "to",
+     3.46,
+     3.58
+    ],
+    [
+     "her",
+     3.58,
+     3.77
+    ],
+    [
+     "hive!",
+     3.77,
+     4.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "bench wide",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Look! Here is a honey bee, flying over the flowers in the meadow.",
+   "t0": 35.9375,
+   "t1": 40.9375,
+   "v0": 36.09491666666668,
+   "dur": 4.384458333333333,
+   "words": [
+    [
+     "Look!",
+     0.01,
+     0.38
+    ],
+    [
+     "Here",
+     0.38,
+     0.71
+    ],
+    [
+     "is",
+     0.71,
+     0.82
+    ],
+    [
+     "a",
+     0.82,
+     0.87
+    ],
+    [
+     "honey",
+     0.87,
+     1.3
+    ],
+    [
+     "bee,",
+     1.3,
+     1.78
+    ],
+    [
+     "flying",
+     2.15,
+     2.74
+    ],
+    [
+     "over",
+     2.74,
+     2.88
+    ],
+    [
+     "the",
+     2.88,
+     2.96
+    ],
+    [
+     "flowers",
+     2.96,
+     3.68
+    ],
+    [
+     "in",
+     3.68,
+     3.8
+    ],
+    [
+     "the",
+     3.8,
+     3.86
+    ],
+    [
+     "meadow.",
+     3.86,
+     4.38
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the bee flies",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "She lands on a big pink flower. What is she looking for?",
+   "t0": 40.9375,
+   "t1": 45.3125,
+   "v0": 41.01937500000001,
+   "dur": 3.843541666666667,
+   "words": [
+    [
+     "She",
+     0.0,
+     0.2
+    ],
+    [
+     "lands",
+     0.2,
+     0.71
+    ],
+    [
+     "on",
+     0.71,
+     0.83
+    ],
+    [
+     "a",
+     0.83,
+     0.87
+    ],
+    [
+     "big",
+     0.87,
+     1.26
+    ],
+    [
+     "pink",
+     1.26,
+     1.57
+    ],
+    [
+     "flower.",
+     1.57,
+     2.23
+    ],
+    [
+     "What",
+     2.68,
+     2.83
+    ],
+    [
+     "is",
+     2.83,
+     2.91
+    ],
+    [
+     "she",
+     2.91,
+     3.09
+    ],
+    [
+     "looking",
+     3.09,
+     3.41
+    ],
+    [
+     "for?",
+     3.41,
+     3.84
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "she lands",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What does the bee want from the flower? Nectar, or leaves?",
+   "t0": 45.3125,
+   "t1": 52.8125,
+   "v0": 45.40291666666668,
+   "dur": 3.974291666666667,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.18
+    ],
+    [
+     "does",
+     0.18,
+     0.37
+    ],
+    [
+     "the",
+     0.37,
+     0.46
+    ],
+    [
+     "bee",
+     0.46,
+     0.73
+    ],
+    [
+     "want",
+     0.73,
+     1.04
+    ],
+    [
+     "from",
+     1.04,
+     1.22
+    ],
+    [
+     "the",
+     1.22,
+     1.28
+    ],
+    [
+     "flower?",
+     1.28,
+     1.98
+    ],
+    [
+     "Nectar,",
+     2.37,
+     3.02
+    ],
+    [
+     "or",
+     3.02,
+     3.23
+    ],
+    [
+     "leaves?",
+     3.23,
+     3.97
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Nectar! Nectar is a sweet liquid, made by flowers.",
+   "t0": 52.8125,
+   "t1": 57.1875,
+   "v0": 53.117208333333345,
+   "dur": 3.8734583333333332,
+   "words": [
+    [
+     "Nectar!",
+     0.01,
+     0.84
+    ],
+    [
+     "Nectar",
+     0.84,
+     1.3
+    ],
+    [
+     "is",
+     1.3,
+     1.42
+    ],
+    [
+     "a",
+     1.42,
+     1.45
+    ],
+    [
+     "sweet",
+     1.45,
+     1.9
+    ],
+    [
+     "liquid,",
+     1.9,
+     2.61
+    ],
+    [
+     "made",
+     2.61,
+     2.88
+    ],
+    [
+     "by",
+     2.88,
+     3.06
+    ],
+    [
+     "flowers.",
+     3.06,
+     3.87
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "nectar",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "The bee sips up the nectar. Sip, sip, sip!",
+   "t0": 57.1875,
+   "t1": 60.625,
+   "v0": 57.530666666666676,
+   "dur": 2.8809583333333335,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "bee",
+     0.12,
+     0.38
+    ],
+    [
+     "sips",
+     0.38,
+     0.69
+    ],
+    [
+     "up",
+     0.69,
+     0.82
+    ],
+    [
+     "the",
+     0.82,
+     0.91
+    ],
+    [
+     "nectar.",
+     0.91,
+     1.47
+    ],
+    [
+     "Sip,",
+     1.76,
+     2.08
+    ],
+    [
+     "sip,",
+     2.08,
+     2.42
+    ],
+    [
+     "sip!",
+     2.42,
+     2.88
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "sip",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "But where does she keep it all? Let's think!",
+   "t0": 60.625,
+   "t1": 64.375,
+   "v0": 60.95162500000001,
+   "dur": 2.4288333333333334,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.1
+    ],
+    [
+     "where",
+     0.1,
+     0.29
+    ],
+    [
+     "does",
+     0.29,
+     0.39
+    ],
+    [
+     "she",
+     0.39,
+     0.56
+    ],
+    [
+     "keep",
+     0.56,
+     0.84
+    ],
+    [
+     "it",
+     0.84,
+     0.97
+    ],
+    [
+     "all?",
+     0.97,
+     1.6
+    ],
+    [
+     "Let's",
+     1.6,
+     1.91
+    ],
+    [
+     "think!",
+     1.91,
+     2.429
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "think",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Honey bees have two stomachs! One is a honey stomach, just for carrying nectar.",
+   "t0": 64.375,
+   "t1": 70.3125,
+   "v0": 64.52045833333334,
+   "dur": 5.497833333333333,
+   "words": [
+    [
+     "Honey",
+     0.01,
+     0.33
+    ],
+    [
+     "bees",
+     0.33,
+     0.79
+    ],
+    [
+     "have",
+     0.79,
+     1.02
+    ],
+    [
+     "two",
+     1.02,
+     1.3
+    ],
+    [
+     "stomachs!",
+     1.3,
+     2.01
+    ],
+    [
+     "One",
+     2.54,
+     2.76
+    ],
+    [
+     "is",
+     2.76,
+     2.88
+    ],
+    [
+     "a",
+     2.88,
+     2.92
+    ],
+    [
+     "honey",
+     2.92,
+     3.39
+    ],
+    [
+     "stomach,",
+     3.39,
+     3.93
+    ],
+    [
+     "just",
+     3.93,
+     4.25
+    ],
+    [
+     "for",
+     4.25,
+     4.39
+    ],
+    [
+     "carrying",
+     4.39,
+     4.91
+    ],
+    [
+     "nectar.",
+     4.91,
+     5.498
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "honey stomach",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Where does the bee carry the nectar? In her honey stomach, or in a hat?",
+   "t0": 70.3125,
+   "t1": 78.75,
+   "v0": 70.55829166666668,
+   "dur": 4.578708333333333,
+   "words": [
+    [
+     "Where",
+     0.01,
+     0.14
+    ],
+    [
+     "does",
+     0.14,
+     0.36
+    ],
+    [
+     "the",
+     0.36,
+     0.45
+    ],
+    [
+     "bee",
+     0.45,
+     0.75
+    ],
+    [
+     "carry",
+     0.75,
+     1.12
+    ],
+    [
+     "the",
+     1.12,
+     1.21
+    ],
+    [
+     "nectar?",
+     1.21,
+     1.86
+    ],
+    [
+     "In",
+     2.3,
+     2.41
+    ],
+    [
+     "her",
+     2.41,
+     2.59
+    ],
+    [
+     "honey",
+     2.59,
+     2.97
+    ],
+    [
+     "stomach,",
+     2.97,
+     3.54
+    ],
+    [
+     "or",
+     3.54,
+     3.84
+    ],
+    [
+     "in",
+     3.84,
+     3.97
+    ],
+    [
+     "a",
+     3.97,
+     4.01
+    ],
+    [
+     "hat?",
+     4.01,
+     4.579
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "In her honey stomach! She fills it up, and flies on to the next flower.",
+   "t0": 78.75,
+   "t1": 84.0625,
+   "v0": 78.87700000000002,
+   "dur": 4.95225,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.12
+    ],
+    [
+     "her",
+     0.12,
+     0.31
+    ],
+    [
+     "honey",
+     0.31,
+     0.68
+    ],
+    [
+     "stomach!",
+     0.68,
+     1.38
+    ],
+    [
+     "She",
+     1.81,
+     1.97
+    ],
+    [
+     "fills",
+     1.97,
+     2.4
+    ],
+    [
+     "it",
+     2.4,
+     2.52
+    ],
+    [
+     "up,",
+     2.52,
+     2.78
+    ],
+    [
+     "and",
+     2.78,
+     2.92
+    ],
+    [
+     "flies",
+     2.92,
+     3.5
+    ],
+    [
+     "on",
+     3.5,
+     3.75
+    ],
+    [
+     "to",
+     3.75,
+     3.85
+    ],
+    [
+     "the",
+     3.85,
+     3.95
+    ],
+    [
+     "next",
+     3.95,
+     4.31
+    ],
+    [
+     "flower.",
+     4.31,
+     4.95
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fill up",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Look at her back legs. Little balls of pollen!",
+   "t0": 84.0625,
+   "t1": 88.125,
+   "v0": 84.36925000000004,
+   "dur": 3.2748333333333335,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.27
+    ],
+    [
+     "at",
+     0.27,
+     0.33
+    ],
+    [
+     "her",
+     0.33,
+     0.42
+    ],
+    [
+     "back",
+     0.42,
+     0.74
+    ],
+    [
+     "legs.",
+     0.74,
+     1.33
+    ],
+    [
+     "Little",
+     1.64,
+     1.89
+    ],
+    [
+     "balls",
+     1.89,
+     2.4
+    ],
+    [
+     "of",
+     2.4,
+     2.52
+    ],
+    [
+     "pollen!",
+     2.52,
+     3.27
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "pollen",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "She carries pollen from flower to flower. That helps the plants make more plants!",
+   "t0": 88.125,
+   "t1": 94.0625,
+   "v0": 88.18408333333338,
+   "dur": 5.5164583333333335,
+   "words": [
+    [
+     "She",
+     0.0,
+     0.17
+    ],
+    [
+     "carries",
+     0.17,
+     0.6
+    ],
+    [
+     "pollen",
+     0.6,
+     1.14
+    ],
+    [
+     "from",
+     1.14,
+     1.34
+    ],
+    [
+     "flower",
+     1.34,
+     1.94
+    ],
+    [
+     "to",
+     1.94,
+     2.08
+    ],
+    [
+     "flower.",
+     2.08,
+     2.78
+    ],
+    [
+     "That",
+     3.25,
+     3.46
+    ],
+    [
+     "helps",
+     3.46,
+     3.79
+    ],
+    [
+     "the",
+     3.79,
+     3.88
+    ],
+    [
+     "plants",
+     3.88,
+     4.39
+    ],
+    [
+     "make",
+     4.39,
+     4.6
+    ],
+    [
+     "more",
+     4.6,
+     4.84
+    ],
+    [
+     "plants!",
+     4.84,
+     5.516
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "flower to flower",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "How many flowers can a bee visit in one day? Ten, or two thousand?",
+   "t0": 94.0625,
+   "t1": 102.8125,
+   "v0": 94.24054166666672,
+   "dur": 5.041333333333333,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.13
+    ],
+    [
+     "many",
+     0.13,
+     0.34
+    ],
+    [
+     "flowers",
+     0.34,
+     1.01
+    ],
+    [
+     "can",
+     1.01,
+     1.16
+    ],
+    [
+     "a",
+     1.16,
+     1.2
+    ],
+    [
+     "bee",
+     1.2,
+     1.44
+    ],
+    [
+     "visit",
+     1.44,
+     1.87
+    ],
+    [
+     "in",
+     1.87,
+     1.99
+    ],
+    [
+     "one",
+     1.99,
+     2.27
+    ],
+    [
+     "day?",
+     2.27,
+     2.64
+    ],
+    [
+     "Ten,",
+     3.16,
+     3.88
+    ],
+    [
+     "or",
+     3.88,
+     4.02
+    ],
+    [
+     "two",
+     4.02,
+     4.3
+    ],
+    [
+     "thousand?",
+     4.3,
+     5.04
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "question 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Up to two thousand flowers, in one day! What a busy bee!",
+   "t0": 102.8125,
+   "t1": 107.5,
+   "v0": 103.02187500000005,
+   "dur": 4.1185833333333335,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.14
+    ],
+    [
+     "to",
+     0.14,
+     0.27
+    ],
+    [
+     "two",
+     0.27,
+     0.57
+    ],
+    [
+     "thousand",
+     0.57,
+     1.08
+    ],
+    [
+     "flowers,",
+     1.08,
+     1.78
+    ],
+    [
+     "in",
+     1.78,
+     1.87
+    ],
+    [
+     "one",
+     1.87,
+     2.18
+    ],
+    [
+     "day!",
+     2.18,
+     2.53
+    ],
+    [
+     "What",
+     2.96,
+     3.12
+    ],
+    [
+     "a",
+     3.12,
+     3.16
+    ],
+    [
+     "busy",
+     3.16,
+     3.63
+    ],
+    [
+     "bee!",
+     3.63,
+     4.119
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "two thousand",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Flap your arms fast, like little bee wings!",
+   "t0": 107.5,
+   "t1": 112.1875,
+   "v0": 107.68045833333339,
+   "dur": 2.8812083333333334,
+   "words": [
+    [
+     "Flap",
+     0.0,
+     0.35
+    ],
+    [
+     "your",
+     0.35,
+     0.49
+    ],
+    [
+     "arms",
+     0.49,
+     0.91
+    ],
+    [
+     "fast,",
+     0.91,
+     1.53
+    ],
+    [
+     "like",
+     1.53,
+     1.75
+    ],
+    [
+     "little",
+     1.75,
+     1.99
+    ],
+    [
+     "bee",
+     1.99,
+     2.25
+    ],
+    [
+     "wings!",
+     2.25,
+     2.88
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "flap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Bees sip nectar from flowers!",
+   "t0": 112.1875,
+   "t1": 116.25,
+   "v0": 112.50166666666674,
+   "dur": 3.310416666666667,
+   "words": [
+    [
+     "Say",
+     0.01,
+     0.3
+    ],
+    [
+     "it",
+     0.3,
+     0.4
+    ],
+    [
+     "with",
+     0.4,
+     0.62
+    ],
+    [
+     "me.",
+     0.62,
+     0.94
+    ],
+    [
+     "Bees",
+     1.26,
+     1.62
+    ],
+    [
+     "sip",
+     1.62,
+     1.93
+    ],
+    [
+     "nectar",
+     1.93,
+     2.28
+    ],
+    [
+     "from",
+     2.28,
+     2.49
+    ],
+    [
+     "flowers!",
+     2.49,
+     3.31
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "say it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Nectar from the flowers, in her honey stomach. Now, off to the hive!",
+   "t0": 116.25,
+   "t1": 121.25,
+   "v0": 116.35208333333341,
+   "dur": 4.667041666666667,
+   "words": [
+    [
+     "Nectar",
+     0.01,
+     0.44
+    ],
+    [
+     "from",
+     0.44,
+     0.64
+    ],
+    [
+     "the",
+     0.64,
+     0.71
+    ],
+    [
+     "flowers,",
+     0.71,
+     1.49
+    ],
+    [
+     "in",
+     1.49,
+     1.58
+    ],
+    [
+     "her",
+     1.58,
+     1.68
+    ],
+    [
+     "honey",
+     1.68,
+     1.99
+    ],
+    [
+     "stomach.",
+     1.99,
+     2.6
+    ],
+    [
+     "Now,",
+     3.04,
+     3.41
+    ],
+    [
+     "off",
+     3.41,
+     3.74
+    ],
+    [
+     "to",
+     3.74,
+     3.86
+    ],
+    [
+     "the",
+     3.86,
+     3.96
+    ],
+    [
+     "hive!",
+     3.96,
+     4.667
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "part 1 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ggarden",
+   "say": "Here is the beehive, the bees' home.",
+   "t0": 121.25,
+   "t1": 124.0625,
+   "v0": 121.55912500000008,
+   "dur": 2.298,
+   "words": [
+    [
+     "Here",
+     0.01,
+     0.28
+    ],
+    [
+     "is",
+     0.28,
+     0.41
+    ],
+    [
+     "the",
+     0.41,
+     0.49
+    ],
+    [
+     "beehive,",
+     0.49,
+     1.26
+    ],
+    [
+     "the",
+     1.26,
+     1.4
+    ],
+    [
+     "bees'",
+     1.4,
+     1.86
+    ],
+    [
+     "home.",
+     1.86,
+     2.298
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the beehive",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ggarden",
+   "say": "The bee flies home, in through the little door.",
+   "t0": 124.0625,
+   "t1": 127.8125,
+   "v0": 124.39712500000009,
+   "dur": 2.991416666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "bee",
+     0.1,
+     0.33
+    ],
+    [
+     "flies",
+     0.33,
+     0.84
+    ],
+    [
+     "home,",
+     0.84,
+     1.39
+    ],
+    [
+     "in",
+     1.7,
+     1.88
+    ],
+    [
+     "through",
+     1.88,
+     2.13
+    ],
+    [
+     "the",
+     2.13,
+     2.21
+    ],
+    [
+     "little",
+     2.21,
+     2.49
+    ],
+    [
+     "door.",
+     2.49,
+     2.99
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the door",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "Inside the hive, she meets another bee.",
+   "t0": 127.8125,
+   "t1": 130.9375,
+   "v0": 127.92854166666676,
+   "dur": 2.673583333333333,
+   "words": [
+    [
+     "Inside",
+     0.0,
+     0.55
+    ],
+    [
+     "the",
+     0.55,
+     0.62
+    ],
+    [
+     "hive,",
+     0.62,
+     1.16
+    ],
+    [
+     "she",
+     1.36,
+     1.54
+    ],
+    [
+     "meets",
+     1.54,
+     1.86
+    ],
+    [
+     "another",
+     1.86,
+     2.19
+    ],
+    [
+     "bee.",
+     2.19,
+     2.67
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "inside",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What does she do with her nectar? Keep it all, or share it?",
+   "t0": 130.9375,
+   "t1": 138.125,
+   "v0": 131.14212500000008,
+   "dur": 3.507833333333333,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.18
+    ],
+    [
+     "does",
+     0.18,
+     0.28
+    ],
+    [
+     "she",
+     0.28,
+     0.44
+    ],
+    [
+     "do",
+     0.44,
+     0.61
+    ],
+    [
+     "with",
+     0.61,
+     0.77
+    ],
+    [
+     "her",
+     0.77,
+     0.86
+    ],
+    [
+     "nectar?",
+     0.86,
+     1.51
+    ],
+    [
+     "Keep",
+     1.87,
+     2.14
+    ],
+    [
+     "it",
+     2.14,
+     2.25
+    ],
+    [
+     "all,",
+     2.25,
+     2.68
+    ],
+    [
+     "or",
+     2.68,
+     2.84
+    ],
+    [
+     "share",
+     2.84,
+     3.34
+    ],
+    [
+     "it?",
+     3.34,
+     3.47
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 4",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "She shares it! She passes the nectar to a hive bee.",
+   "t0": 138.125,
+   "t1": 142.5,
+   "v0": 138.3899583333334,
+   "dur": 3.7432083333333335,
+   "words": [
+    [
+     "She",
+     0.0,
+     0.17
+    ],
+    [
+     "shares",
+     0.17,
+     0.72
+    ],
+    [
+     "it!",
+     0.72,
+     0.87
+    ],
+    [
+     "She",
+     1.24,
+     1.42
+    ],
+    [
+     "passes",
+     1.42,
+     2.03
+    ],
+    [
+     "the",
+     2.03,
+     2.13
+    ],
+    [
+     "nectar",
+     2.13,
+     2.54
+    ],
+    [
+     "to",
+     2.54,
+     2.72
+    ],
+    [
+     "a",
+     2.72,
+     2.75
+    ],
+    [
+     "hive",
+     2.75,
+     3.28
+    ],
+    [
+     "bee.",
+     3.28,
+     3.74
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "pass it",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Pass a pretend drop of nectar to a friend!",
+   "t0": 142.5,
+   "t1": 147.1875,
+   "v0": 142.67316666666673,
+   "dur": 2.8089583333333334,
+   "words": [
+    [
+     "Pass",
+     0.0,
+     0.3
+    ],
+    [
+     "a",
+     0.3,
+     0.35
+    ],
+    [
+     "pretend",
+     0.35,
+     0.96
+    ],
+    [
+     "drop",
+     0.96,
+     1.37
+    ],
+    [
+     "of",
+     1.37,
+     1.49
+    ],
+    [
+     "nectar",
+     1.49,
+     1.96
+    ],
+    [
+     "to",
+     1.96,
+     2.16
+    ],
+    [
+     "a",
+     2.16,
+     2.19
+    ],
+    [
+     "friend!",
+     2.19,
+     2.809
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "pass a drop",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Wow! The bees work together, like a team.",
+   "t0": 147.1875,
+   "t1": 150.625,
+   "v0": 147.42212500000005,
+   "dur": 2.7129583333333334,
+   "words": [
+    [
+     "Wow!",
+     0.01,
+     0.67
+    ],
+    [
+     "The",
+     0.67,
+     0.77
+    ],
+    [
+     "bees",
+     0.77,
+     1.15
+    ],
+    [
+     "work",
+     1.15,
+     1.39
+    ],
+    [
+     "together,",
+     1.39,
+     1.87
+    ],
+    [
+     "like",
+     1.87,
+     2.09
+    ],
+    [
+     "a",
+     2.09,
+     2.14
+    ],
+    [
+     "team.",
+     2.14,
+     2.71
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "team",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "The hive bee takes the nectar up to the honeycomb, near the top of the hive.",
+   "t0": 150.625,
+   "t1": 156.25,
+   "v0": 150.6750833333334,
+   "dur": 5.121166666666666,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.12
+    ],
+    [
+     "hive",
+     0.12,
+     0.66
+    ],
+    [
+     "bee",
+     0.66,
+     0.94
+    ],
+    [
+     "takes",
+     0.94,
+     1.33
+    ],
+    [
+     "the",
+     1.33,
+     1.42
+    ],
+    [
+     "nectar",
+     1.42,
+     1.87
+    ],
+    [
+     "up",
+     1.87,
+     2.02
+    ],
+    [
+     "to",
+     2.02,
+     2.14
+    ],
+    [
+     "the",
+     2.14,
+     2.24
+    ],
+    [
+     "honeycomb,",
+     2.24,
+     3.07
+    ],
+    [
+     "near",
+     3.49,
+     3.7
+    ],
+    [
+     "the",
+     3.7,
+     3.81
+    ],
+    [
+     "top",
+     3.81,
+     4.23
+    ],
+    [
+     "of",
+     4.23,
+     4.33
+    ],
+    [
+     "the",
+     4.33,
+     4.41
+    ],
+    [
+     "hive.",
+     4.41,
+     5.12
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "into the comb",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Honeycomb is made of lots of little rooms, called cells.",
+   "t0": 156.25,
+   "t1": 160.625,
+   "v0": 156.33625000000004,
+   "dur": 3.8280833333333333,
+   "words": [
+    [
+     "Honeycomb",
+     0.01,
+     0.66
+    ],
+    [
+     "is",
+     0.66,
+     0.81
+    ],
+    [
+     "made",
+     0.81,
+     1.05
+    ],
+    [
+     "of",
+     1.05,
+     1.17
+    ],
+    [
+     "lots",
+     1.17,
+     1.62
+    ],
+    [
+     "of",
+     1.62,
+     1.74
+    ],
+    [
+     "little",
+     1.74,
+     1.93
+    ],
+    [
+     "rooms,",
+     1.93,
+     2.59
+    ],
+    [
+     "called",
+     2.79,
+     3.13
+    ],
+    [
+     "cells.",
+     3.13,
+     3.828
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "cells",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Let's count the sides of one cell. One, two, three, four, five, six!",
+   "t0": 160.625,
+   "t1": 165.9375,
+   "v0": 160.70433333333335,
+   "dur": 4.8697083333333335,
+   "words": [
+    [
+     "Let's",
+     0.01,
+     0.3
+    ],
+    [
+     "count",
+     0.3,
+     0.6
+    ],
+    [
+     "the",
+     0.6,
+     0.67
+    ],
+    [
+     "sides",
+     0.67,
+     1.16
+    ],
+    [
+     "of",
+     1.16,
+     1.27
+    ],
+    [
+     "one",
+     1.27,
+     1.52
+    ],
+    [
+     "cell.",
+     1.52,
+     2.0
+    ],
+    [
+     "One,",
+     2.52,
+     2.74
+    ],
+    [
+     "two,",
+     2.74,
+     3.04
+    ],
+    [
+     "three,",
+     3.04,
+     3.38
+    ],
+    [
+     "four,",
+     3.38,
+     3.81
+    ],
+    [
+     "five,",
+     3.81,
+     4.32
+    ],
+    [
+     "six!",
+     4.32,
+     4.87
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "count",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What shape is a cell? A circle, or a hexagon?",
+   "t0": 165.9375,
+   "t1": 173.125,
+   "v0": 166.11404166666668,
+   "dur": 3.5231666666666666,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.26
+    ],
+    [
+     "shape",
+     0.26,
+     0.65
+    ],
+    [
+     "is",
+     0.65,
+     0.79
+    ],
+    [
+     "a",
+     0.79,
+     0.85
+    ],
+    [
+     "cell?",
+     0.85,
+     1.41
+    ],
+    [
+     "A",
+     1.75,
+     1.82
+    ],
+    [
+     "circle,",
+     1.82,
+     2.37
+    ],
+    [
+     "or",
+     2.37,
+     2.65
+    ],
+    [
+     "a",
+     2.65,
+     2.68
+    ],
+    [
+     "hexagon?",
+     2.68,
+     3.52
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 5",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A hexagon! A hexagon is a shape with six sides.",
+   "t0": 173.125,
+   "t1": 177.5,
+   "v0": 173.37720833333333,
+   "dur": 3.7732083333333333,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "hexagon!",
+     0.09,
+     0.93
+    ],
+    [
+     "A",
+     1.25,
+     1.32
+    ],
+    [
+     "hexagon",
+     1.32,
+     2.05
+    ],
+    [
+     "is",
+     2.05,
+     2.16
+    ],
+    [
+     "a",
+     2.16,
+     2.19
+    ],
+    [
+     "shape",
+     2.19,
+     2.63
+    ],
+    [
+     "with",
+     2.63,
+     2.79
+    ],
+    [
+     "six",
+     2.79,
+     3.12
+    ],
+    [
+     "sides.",
+     3.12,
+     3.77
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "hexagon",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "The cells are made of wax. Where does the wax come from? From the bees, or from a store?",
+   "t0": 177.5,
+   "t1": 187.1875,
+   "v0": 177.69041666666666,
+   "dur": 5.989875,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.1
+    ],
+    [
+     "cells",
+     0.1,
+     0.66
+    ],
+    [
+     "are",
+     0.66,
+     0.74
+    ],
+    [
+     "made",
+     0.74,
+     1.01
+    ],
+    [
+     "of",
+     1.01,
+     1.14
+    ],
+    [
+     "wax.",
+     1.14,
+     1.79
+    ],
+    [
+     "Where",
+     2.23,
+     2.35
+    ],
+    [
+     "does",
+     2.35,
+     2.52
+    ],
+    [
+     "the",
+     2.52,
+     2.6
+    ],
+    [
+     "wax",
+     2.6,
+     3.07
+    ],
+    [
+     "come",
+     3.07,
+     3.33
+    ],
+    [
+     "from?",
+     3.33,
+     3.66
+    ],
+    [
+     "From",
+     3.99,
+     4.17
+    ],
+    [
+     "the",
+     4.17,
+     4.25
+    ],
+    [
+     "bees,",
+     4.25,
+     4.92
+    ],
+    [
+     "or",
+     4.92,
+     5.1
+    ],
+    [
+     "from",
+     5.1,
+     5.33
+    ],
+    [
+     "a",
+     5.33,
+     5.36
+    ],
+    [
+     "store?",
+     5.36,
+     5.99
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "question 6",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "From the bees! Worker bees make the wax, right from their bodies.",
+   "t0": 187.1875,
+   "t1": 192.5,
+   "v0": 187.42029166666666,
+   "dur": 4.606083333333333,
+   "words": [
+    [
+     "From",
+     0.0,
+     0.21
+    ],
+    [
+     "the",
+     0.21,
+     0.29
+    ],
+    [
+     "bees!",
+     0.29,
+     1.03
+    ],
+    [
+     "Worker",
+     1.49,
+     1.88
+    ],
+    [
+     "bees",
+     1.88,
+     2.3
+    ],
+    [
+     "make",
+     2.3,
+     2.53
+    ],
+    [
+     "the",
+     2.53,
+     2.61
+    ],
+    [
+     "wax,",
+     2.61,
+     3.21
+    ],
+    [
+     "right",
+     3.21,
+     3.58
+    ],
+    [
+     "from",
+     3.58,
+     3.78
+    ],
+    [
+     "their",
+     3.78,
+     3.91
+    ],
+    [
+     "bodies.",
+     3.91,
+     4.606
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "wax",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Draw a big hexagon in the air, with your finger!",
+   "t0": 192.5,
+   "t1": 197.5,
+   "v0": 192.566375,
+   "dur": 3.186625,
+   "words": [
+    [
+     "Draw",
+     0.01,
+     0.31
+    ],
+    [
+     "a",
+     0.31,
+     0.34
+    ],
+    [
+     "big",
+     0.34,
+     0.65
+    ],
+    [
+     "hexagon",
+     0.65,
+     1.35
+    ],
+    [
+     "in",
+     1.35,
+     1.46
+    ],
+    [
+     "the",
+     1.46,
+     1.63
+    ],
+    [
+     "air,",
+     1.63,
+     1.99
+    ],
+    [
+     "with",
+     2.29,
+     2.46
+    ],
+    [
+     "your",
+     2.46,
+     2.6
+    ],
+    [
+     "finger!",
+     2.6,
+     3.187
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "draw",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Bees keep nectar in wax cells!",
+   "t0": 197.5,
+   "t1": 201.5625,
+   "v0": 197.69299999999998,
+   "dur": 3.4770416666666666,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.29
+    ],
+    [
+     "it",
+     0.29,
+     0.37
+    ],
+    [
+     "with",
+     0.37,
+     0.59
+    ],
+    [
+     "me.",
+     0.59,
+     0.89
+    ],
+    [
+     "Bees",
+     1.27,
+     1.67
+    ],
+    [
+     "keep",
+     1.67,
+     1.93
+    ],
+    [
+     "nectar",
+     1.93,
+     2.4
+    ],
+    [
+     "in",
+     2.4,
+     2.48
+    ],
+    [
+     "wax",
+     2.48,
+     2.87
+    ],
+    [
+     "cells!",
+     2.87,
+     3.477
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "say it 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Nectar in the hive, in little wax cells. But it is not honey yet!",
+   "t0": 201.5625,
+   "t1": 206.5625,
+   "v0": 201.71004166666665,
+   "dur": 4.566375,
+   "words": [
+    [
+     "Nectar",
+     0.01,
+     0.5
+    ],
+    [
+     "in",
+     0.5,
+     0.6
+    ],
+    [
+     "the",
+     0.6,
+     0.67
+    ],
+    [
+     "hive,",
+     0.67,
+     1.26
+    ],
+    [
+     "in",
+     1.26,
+     1.39
+    ],
+    [
+     "little",
+     1.39,
+     1.64
+    ],
+    [
+     "wax",
+     1.64,
+     2.04
+    ],
+    [
+     "cells.",
+     2.04,
+     2.65
+    ],
+    [
+     "But",
+     3.07,
+     3.2
+    ],
+    [
+     "it",
+     3.2,
+     3.32
+    ],
+    [
+     "is",
+     3.32,
+     3.47
+    ],
+    [
+     "not",
+     3.47,
+     3.78
+    ],
+    [
+     "honey",
+     3.78,
+     4.2
+    ],
+    [
+     "yet!",
+     4.2,
+     4.566
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "part 2 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Nectar is thin and runny. How does it turn into thick honey?",
+   "t0": 206.5625,
+   "t1": 211.25,
+   "v0": 206.81641666666664,
+   "dur": 4.001541666666666,
+   "words": [
+    [
+     "Nectar",
+     0.0,
+     0.53
+    ],
+    [
+     "is",
+     0.53,
+     0.71
+    ],
+    [
+     "thin",
+     0.71,
+     1.24
+    ],
+    [
+     "and",
+     1.24,
+     1.45
+    ],
+    [
+     "runny.",
+     1.45,
+     2.0
+    ],
+    [
+     "How",
+     2.41,
+     2.56
+    ],
+    [
+     "does",
+     2.56,
+     2.71
+    ],
+    [
+     "it",
+     2.71,
+     2.79
+    ],
+    [
+     "turn",
+     2.79,
+     3.04
+    ],
+    [
+     "into",
+     3.04,
+     3.21
+    ],
+    [
+     "thick",
+     3.21,
+     3.55
+    ],
+    [
+     "honey?",
+     3.55,
+     4.0
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "thin to thick",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "The bees fan their wings over the cells, for hours!",
+   "t0": 211.25,
+   "t1": 215.0,
+   "v0": 211.3579583333333,
+   "dur": 3.37625,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.09
+    ],
+    [
+     "bees",
+     0.09,
+     0.53
+    ],
+    [
+     "fan",
+     0.53,
+     0.89
+    ],
+    [
+     "their",
+     0.89,
+     1.02
+    ],
+    [
+     "wings",
+     1.02,
+     1.43
+    ],
+    [
+     "over",
+     1.43,
+     1.59
+    ],
+    [
+     "the",
+     1.59,
+     1.69
+    ],
+    [
+     "cells,",
+     1.69,
+     2.3
+    ],
+    [
+     "for",
+     2.44,
+     2.69
+    ],
+    [
+     "hours!",
+     2.69,
+     3.376
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fanning",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Why do the bees fan their wings? To dry the nectar, or to dance?",
+   "t0": 215.0,
+   "t1": 223.4375,
+   "v0": 215.2742083333333,
+   "dur": 4.552875,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.23
+    ],
+    [
+     "do",
+     0.23,
+     0.35
+    ],
+    [
+     "the",
+     0.35,
+     0.43
+    ],
+    [
+     "bees",
+     0.43,
+     0.89
+    ],
+    [
+     "fan",
+     0.89,
+     1.24
+    ],
+    [
+     "their",
+     1.24,
+     1.37
+    ],
+    [
+     "wings?",
+     1.37,
+     2.03
+    ],
+    [
+     "To",
+     2.44,
+     2.57
+    ],
+    [
+     "dry",
+     2.57,
+     2.9
+    ],
+    [
+     "the",
+     2.9,
+     3.01
+    ],
+    [
+     "nectar,",
+     3.01,
+     3.63
+    ],
+    [
+     "or",
+     3.63,
+     3.78
+    ],
+    [
+     "to",
+     3.78,
+     3.88
+    ],
+    [
+     "dance?",
+     3.88,
+     4.55
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 7",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "To dry it! The air takes away some of the water, and the nectar gets thick.",
+   "t0": 223.4375,
+   "t1": 228.75,
+   "v0": 223.56708333333327,
+   "dur": 4.978041666666667,
+   "words": [
+    [
+     "To",
+     0.0,
+     0.1
+    ],
+    [
+     "dry",
+     0.1,
+     0.57
+    ],
+    [
+     "it!",
+     0.57,
+     0.82
+    ],
+    [
+     "The",
+     1.29,
+     1.51
+    ],
+    [
+     "air",
+     1.51,
+     1.8
+    ],
+    [
+     "takes",
+     1.8,
+     2.12
+    ],
+    [
+     "away",
+     2.12,
+     2.47
+    ],
+    [
+     "some",
+     2.47,
+     2.68
+    ],
+    [
+     "of",
+     2.68,
+     2.77
+    ],
+    [
+     "the",
+     2.77,
+     2.83
+    ],
+    [
+     "water,",
+     2.83,
+     3.47
+    ],
+    [
+     "and",
+     3.47,
+     3.68
+    ],
+    [
+     "the",
+     3.68,
+     3.75
+    ],
+    [
+     "nectar",
+     3.75,
+     4.17
+    ],
+    [
+     "gets",
+     4.17,
+     4.53
+    ],
+    [
+     "thick.",
+     4.53,
+     4.978
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "it gets thick",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "Now it is honey! Sticky, golden honey.",
+   "t0": 228.75,
+   "t1": 232.1875,
+   "v0": 229.08512499999992,
+   "dur": 2.787333333333333,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.37
+    ],
+    [
+     "it",
+     0.37,
+     0.43
+    ],
+    [
+     "is",
+     0.43,
+     0.58
+    ],
+    [
+     "honey!",
+     0.58,
+     1.07
+    ],
+    [
+     "Sticky,",
+     1.36,
+     1.89
+    ],
+    [
+     "golden",
+     1.89,
+     2.39
+    ],
+    [
+     "honey.",
+     2.39,
+     2.787
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "honey",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Fan your hands fast, like busy bee wings!",
+   "t0": 232.1875,
+   "t1": 237.1875,
+   "v0": 232.41245833333323,
+   "dur": 2.9963333333333333,
+   "words": [
+    [
+     "Fan",
+     0.01,
+     0.33
+    ],
+    [
+     "your",
+     0.33,
+     0.45
+    ],
+    [
+     "hands",
+     0.45,
+     0.85
+    ],
+    [
+     "fast,",
+     0.85,
+     1.58
+    ],
+    [
+     "like",
+     1.58,
+     1.78
+    ],
+    [
+     "busy",
+     1.78,
+     2.14
+    ],
+    [
+     "bee",
+     2.14,
+     2.36
+    ],
+    [
+     "wings!",
+     2.36,
+     2.996
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "fan hands",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What do the bees put on top of a full cell? A wax lid, or a leaf?",
+   "t0": 237.1875,
+   "t1": 245.9375,
+   "v0": 237.34879166666656,
+   "dur": 4.934875,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.25
+    ],
+    [
+     "the",
+     0.25,
+     0.33
+    ],
+    [
+     "bees",
+     0.33,
+     0.74
+    ],
+    [
+     "put",
+     0.74,
+     0.92
+    ],
+    [
+     "on",
+     0.92,
+     1.08
+    ],
+    [
+     "top",
+     1.08,
+     1.41
+    ],
+    [
+     "of",
+     1.41,
+     1.51
+    ],
+    [
+     "a",
+     1.51,
+     1.54
+    ],
+    [
+     "full",
+     1.54,
+     1.91
+    ],
+    [
+     "cell?",
+     1.91,
+     2.44
+    ],
+    [
+     "A",
+     2.89,
+     2.95
+    ],
+    [
+     "wax",
+     2.95,
+     3.45
+    ],
+    [
+     "lid,",
+     3.45,
+     3.92
+    ],
+    [
+     "or",
+     3.92,
+     4.26
+    ],
+    [
+     "a",
+     4.26,
+     4.31
+    ],
+    [
+     "leaf?",
+     4.31,
+     4.93
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 8",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A wax lid! The bees seal each cell with a wax cap.",
+   "t0": 245.9375,
+   "t1": 250.625,
+   "v0": 246.02366666666654,
+   "dur": 4.110166666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.06
+    ],
+    [
+     "wax",
+     0.06,
+     0.53
+    ],
+    [
+     "lid!",
+     0.53,
+     1.0
+    ],
+    [
+     "The",
+     1.42,
+     1.5
+    ],
+    [
+     "bees",
+     1.5,
+     1.91
+    ],
+    [
+     "seal",
+     1.91,
+     2.4
+    ],
+    [
+     "each",
+     2.4,
+     2.6
+    ],
+    [
+     "cell",
+     2.6,
+     2.99
+    ],
+    [
+     "with",
+     2.99,
+     3.14
+    ],
+    [
+     "a",
+     3.14,
+     3.17
+    ],
+    [
+     "wax",
+     3.17,
+     3.63
+    ],
+    [
+     "cap.",
+     3.63,
+     4.11
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "wax cap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "The honey stays safe inside, for later.",
+   "t0": 250.625,
+   "t1": 253.4375,
+   "v0": 250.6738333333332,
+   "dur": 2.53575,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "honey",
+     0.11,
+     0.46
+    ],
+    [
+     "stays",
+     0.46,
+     0.8
+    ],
+    [
+     "safe",
+     0.8,
+     1.15
+    ],
+    [
+     "inside,",
+     1.15,
+     1.92
+    ],
+    [
+     "for",
+     1.92,
+     2.05
+    ],
+    [
+     "later.",
+     2.05,
+     2.536
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "for later",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ggarden",
+   "say": "Why do bees save their honey? It is their food, for the cold winter!",
+   "t0": 253.4375,
+   "t1": 258.75,
+   "v0": 253.7495833333332,
+   "dur": 4.558375,
+   "words": [
+    [
+     "Why",
+     0.01,
+     0.23
+    ],
+    [
+     "do",
+     0.23,
+     0.43
+    ],
+    [
+     "bees",
+     0.43,
+     0.76
+    ],
+    [
+     "save",
+     0.76,
+     1.13
+    ],
+    [
+     "their",
+     1.13,
+     1.29
+    ],
+    [
+     "honey?",
+     1.29,
+     1.72
+    ],
+    [
+     "It",
+     2.19,
+     2.3
+    ],
+    [
+     "is",
+     2.3,
+     2.46
+    ],
+    [
+     "their",
+     2.46,
+     2.62
+    ],
+    [
+     "food,",
+     2.62,
+     3.21
+    ],
+    [
+     "for",
+     3.21,
+     3.37
+    ],
+    [
+     "the",
+     3.37,
+     3.46
+    ],
+    [
+     "cold",
+     3.46,
+     3.92
+    ],
+    [
+     "winter!",
+     3.92,
+     4.558
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "winter",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Who eats the honey in the winter? The bees, or the flowers?",
+   "t0": 258.75,
+   "t1": 266.5625,
+   "v0": 258.8479583333332,
+   "dur": 4.131208333333333,
+   "words": [
+    [
+     "Who",
+     0.0,
+     0.14
+    ],
+    [
+     "eats",
+     0.14,
+     0.44
+    ],
+    [
+     "the",
+     0.44,
+     0.54
+    ],
+    [
+     "honey",
+     0.54,
+     0.93
+    ],
+    [
+     "in",
+     0.93,
+     1.09
+    ],
+    [
+     "the",
+     1.09,
+     1.15
+    ],
+    [
+     "winter?",
+     1.15,
+     1.8
+    ],
+    [
+     "The",
+     2.22,
+     2.33
+    ],
+    [
+     "bees,",
+     2.33,
+     3.01
+    ],
+    [
+     "or",
+     3.01,
+     3.15
+    ],
+    [
+     "the",
+     3.15,
+     3.23
+    ],
+    [
+     "flowers?",
+     3.23,
+     4.13
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "question 9",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "The bees! In winter there are not many flowers, so the bees eat their honey.",
+   "t0": 266.5625,
+   "t1": 271.875,
+   "v0": 266.7191666666666,
+   "dur": 4.956708333333333,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.11
+    ],
+    [
+     "bees!",
+     0.11,
+     0.9
+    ],
+    [
+     "In",
+     1.34,
+     1.44
+    ],
+    [
+     "winter",
+     1.44,
+     1.85
+    ],
+    [
+     "there",
+     1.85,
+     1.98
+    ],
+    [
+     "are",
+     1.98,
+     2.07
+    ],
+    [
+     "not",
+     2.07,
+     2.3
+    ],
+    [
+     "many",
+     2.3,
+     2.49
+    ],
+    [
+     "flowers,",
+     2.49,
+     3.3
+    ],
+    [
+     "so",
+     3.3,
+     3.48
+    ],
+    [
+     "the",
+     3.48,
+     3.56
+    ],
+    [
+     "bees",
+     3.56,
+     4.1
+    ],
+    [
+     "eat",
+     4.1,
+     4.35
+    ],
+    [
+     "their",
+     4.35,
+     4.56
+    ],
+    [
+     "honey.",
+     4.56,
+     4.957
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "winter food",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Rub your tummy, like a bee with a full honey stomach!",
+   "t0": 271.875,
+   "t1": 277.5,
+   "v0": 272.2158749999999,
+   "dur": 3.5615833333333335,
+   "words": [
+    [
+     "Rub",
+     0.02,
+     0.32
+    ],
+    [
+     "your",
+     0.32,
+     0.46
+    ],
+    [
+     "tummy,",
+     0.46,
+     1.0
+    ],
+    [
+     "like",
+     1.3,
+     1.51
+    ],
+    [
+     "a",
+     1.51,
+     1.56
+    ],
+    [
+     "bee",
+     1.56,
+     1.93
+    ],
+    [
+     "with",
+     1.93,
+     2.11
+    ],
+    [
+     "a",
+     2.11,
+     2.14
+    ],
+    [
+     "full",
+     2.14,
+     2.54
+    ],
+    [
+     "honey",
+     2.54,
+     2.91
+    ],
+    [
+     "stomach!",
+     2.91,
+     3.56
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "rub tummy",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gbench",
+   "say": "Say it with me. Bees make honey from nectar!",
+   "t0": 277.5,
+   "t1": 281.25,
+   "v0": 277.71745833333324,
+   "dur": 3.08325,
+   "words": [
+    [
+     "Say",
+     0.0,
+     0.31
+    ],
+    [
+     "it",
+     0.31,
+     0.41
+    ],
+    [
+     "with",
+     0.41,
+     0.64
+    ],
+    [
+     "me.",
+     0.64,
+     0.94
+    ],
+    [
+     "Bees",
+     1.27,
+     1.71
+    ],
+    [
+     "make",
+     1.71,
+     1.94
+    ],
+    [
+     "honey",
+     1.94,
+     2.26
+    ],
+    [
+     "from",
+     2.26,
+     2.51
+    ],
+    [
+     "nectar!",
+     2.51,
+     3.08
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "say it 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "When you see a bee on a flower, watch from far away, and let her work!",
+   "t0": 281.25,
+   "t1": 286.25,
+   "v0": 281.3407083333333,
+   "dur": 4.610333333333333,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.13
+    ],
+    [
+     "you",
+     0.13,
+     0.23
+    ],
+    [
+     "see",
+     0.23,
+     0.49
+    ],
+    [
+     "a",
+     0.49,
+     0.54
+    ],
+    [
+     "bee",
+     0.54,
+     0.89
+    ],
+    [
+     "on",
+     0.89,
+     1.0
+    ],
+    [
+     "a",
+     1.0,
+     1.03
+    ],
+    [
+     "flower,",
+     1.03,
+     1.76
+    ],
+    [
+     "watch",
+     2.19,
+     2.59
+    ],
+    [
+     "from",
+     2.59,
+     2.77
+    ],
+    [
+     "far",
+     2.77,
+     3.21
+    ],
+    [
+     "away,",
+     3.21,
+     3.75
+    ],
+    [
+     "and",
+     3.75,
+     3.87
+    ],
+    [
+     "let",
+     3.87,
+     4.02
+    ],
+    [
+     "her",
+     4.02,
+     4.1
+    ],
+    [
+     "work!",
+     4.1,
+     4.61
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "watch from far",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "Flowers, nectar, and lots of fanning. That is how bees make honey!",
+   "t0": 286.25,
+   "t1": 291.5625,
+   "v0": 286.49104166666666,
+   "dur": 4.772166666666666,
+   "words": [
+    [
+     "Flowers,",
+     0.01,
+     0.81
+    ],
+    [
+     "nectar,",
+     0.81,
+     1.43
+    ],
+    [
+     "and",
+     1.43,
+     1.54
+    ],
+    [
+     "lots",
+     1.54,
+     1.92
+    ],
+    [
+     "of",
+     1.92,
+     1.99
+    ],
+    [
+     "fanning.",
+     1.99,
+     2.65
+    ],
+    [
+     "That",
+     3.13,
+     3.3
+    ],
+    [
+     "is",
+     3.3,
+     3.43
+    ],
+    [
+     "how",
+     3.43,
+     3.62
+    ],
+    [
+     "bees",
+     3.62,
+     4.12
+    ],
+    [
+     "make",
+     4.12,
+     4.38
+    ],
+    [
+     "honey!",
+     4.38,
+     4.77
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "part 3 recap",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "glab",
+   "say": "Quiz time! Let's remember what we learned.",
+   "t0": 291.5625,
+   "t1": 294.6875,
+   "v0": 291.8032083333334,
+   "dur": 2.547125,
+   "words": [
+    [
+     "Quiz",
+     0.0,
+     0.25
+    ],
+    [
+     "time!",
+     0.25,
+     0.78
+    ],
+    [
+     "Let's",
+     0.92,
+     1.17
+    ],
+    [
+     "remember",
+     1.17,
+     1.63
+    ],
+    [
+     "what",
+     1.63,
+     1.85
+    ],
+    [
+     "we",
+     1.85,
+     1.98
+    ],
+    [
+     "learned.",
+     1.98,
+     2.547
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz time",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "What does a bee sip from a flower? Nectar, or milk?",
+   "t0": 294.6875,
+   "t1": 302.1875,
+   "v0": 294.8903333333334,
+   "dur": 3.6392083333333334,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.18
+    ],
+    [
+     "does",
+     0.18,
+     0.34
+    ],
+    [
+     "a",
+     0.34,
+     0.39
+    ],
+    [
+     "bee",
+     0.39,
+     0.66
+    ],
+    [
+     "sip",
+     0.66,
+     0.95
+    ],
+    [
+     "from",
+     0.95,
+     1.12
+    ],
+    [
+     "a",
+     1.12,
+     1.15
+    ],
+    [
+     "flower?",
+     1.15,
+     1.88
+    ],
+    [
+     "Nectar,",
+     2.24,
+     2.87
+    ],
+    [
+     "or",
+     2.87,
+     3.07
+    ],
+    [
+     "milk?",
+     3.07,
+     3.639
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 1",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gmeadow",
+   "say": "Nectar! A sweet liquid, made by flowers.",
+   "t0": 302.1875,
+   "t1": 305.625,
+   "v0": 302.2695416666667,
+   "dur": 2.9635416666666665,
+   "words": [
+    [
+     "Nectar!",
+     0.0,
+     0.75
+    ],
+    [
+     "A",
+     0.75,
+     0.82
+    ],
+    [
+     "sweet",
+     0.82,
+     1.24
+    ],
+    [
+     "liquid,",
+     1.24,
+     1.69
+    ],
+    [
+     "made",
+     1.69,
+     1.99
+    ],
+    [
+     "by",
+     1.99,
+     2.16
+    ],
+    [
+     "flowers.",
+     2.16,
+     2.96
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 1 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "What shape is a honeycomb cell? A hexagon, or a square?",
+   "t0": 305.625,
+   "t1": 313.4375,
+   "v0": 305.77308333333343,
+   "dur": 4.035333333333333,
+   "words": [
+    [
+     "What",
+     0.0,
+     0.25
+    ],
+    [
+     "shape",
+     0.25,
+     0.64
+    ],
+    [
+     "is",
+     0.64,
+     0.76
+    ],
+    [
+     "a",
+     0.76,
+     0.8
+    ],
+    [
+     "honeycomb",
+     0.8,
+     1.38
+    ],
+    [
+     "cell?",
+     1.38,
+     1.84
+    ],
+    [
+     "A",
+     2.26,
+     2.31
+    ],
+    [
+     "hexagon,",
+     2.31,
+     3.08
+    ],
+    [
+     "or",
+     3.08,
+     3.31
+    ],
+    [
+     "a",
+     3.31,
+     3.34
+    ],
+    [
+     "square?",
+     3.34,
+     4.03
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 2",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_gz",
+   "say": "A hexagon, with six sides!",
+   "t0": 313.4375,
+   "t1": 315.9375,
+   "v0": 313.54841666666675,
+   "dur": 1.998875,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.09
+    ],
+    [
+     "hexagon,",
+     0.09,
+     0.81
+    ],
+    [
+     "with",
+     0.81,
+     1.04
+    ],
+    [
+     "six",
+     1.04,
+     1.37
+    ],
+    [
+     "sides!",
+     1.37,
+     1.999
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 2 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "How do bees make the nectar thick? They fan their wings, or they sing?",
+   "t0": 315.9375,
+   "t1": 324.375,
+   "v0": 316.0872916666668,
+   "dur": 4.766583333333333,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.2
+    ],
+    [
+     "do",
+     0.2,
+     0.48
+    ],
+    [
+     "bees",
+     0.48,
+     0.86
+    ],
+    [
+     "make",
+     0.86,
+     1.08
+    ],
+    [
+     "the",
+     1.08,
+     1.19
+    ],
+    [
+     "nectar",
+     1.19,
+     1.58
+    ],
+    [
+     "thick?",
+     1.58,
+     2.1
+    ],
+    [
+     "They",
+     2.54,
+     2.68
+    ],
+    [
+     "fan",
+     2.68,
+     3.13
+    ],
+    [
+     "their",
+     3.13,
+     3.28
+    ],
+    [
+     "wings,",
+     3.28,
+     3.93
+    ],
+    [
+     "or",
+     3.93,
+     4.08
+    ],
+    [
+     "they",
+     4.08,
+     4.28
+    ],
+    [
+     "sing?",
+     4.28,
+     4.767
+    ]
+   ],
+   "part": 4,
+   "q": true,
+   "tag": "quiz 3",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "ghive",
+   "say": "They fan their wings! And the nectar turns into honey.",
+   "t0": 324.375,
+   "t1": 328.4375,
+   "v0": 324.59387500000014,
+   "dur": 3.5872916666666668,
+   "words": [
+    [
+     "They",
+     0.0,
+     0.15
+    ],
+    [
+     "fan",
+     0.15,
+     0.62
+    ],
+    [
+     "their",
+     0.62,
+     0.77
+    ],
+    [
+     "wings!",
+     0.77,
+     1.53
+    ],
+    [
+     "And",
+     1.87,
+     2.01
+    ],
+    [
+     "the",
+     2.01,
+     2.08
+    ],
+    [
+     "nectar",
+     2.08,
+     2.49
+    ],
+    [
+     "turns",
+     2.49,
+     2.91
+    ],
+    [
+     "into",
+     2.91,
+     3.11
+    ],
+    [
+     "honey.",
+     3.11,
+     3.587
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "quiz 3 answer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gpark",
+   "say": "Flowers, nectar, and busy bees. That is honey! Thanks for exploring with me!",
+   "t0": 328.4375,
+   "t1": 334.6875,
+   "v0": 328.7211666666668,
+   "dur": 5.5575,
+   "words": [
+    [
+     "Flowers,",
+     0.01,
+     0.7
+    ],
+    [
+     "nectar,",
+     0.7,
+     1.26
+    ],
+    [
+     "and",
+     1.26,
+     1.39
+    ],
+    [
+     "busy",
+     1.39,
+     1.7
+    ],
+    [
+     "bees.",
+     1.7,
+     2.34
+    ],
+    [
+     "That",
+     2.7,
+     2.92
+    ],
+    [
+     "is",
+     2.92,
+     3.05
+    ],
+    [
+     "honey!",
+     3.05,
+     3.56
+    ],
+    [
+     "Thanks",
+     3.88,
+     4.18
+    ],
+    [
+     "for",
+     4.18,
+     4.36
+    ],
+    [
+     "exploring",
+     4.36,
+     5.08
+    ],
+    [
+     "with",
+     5.08,
+     5.26
+    ],
+    [
+     "me!",
+     5.26,
+     5.558
+    ]
+   ],
+   "part": 4,
+   "q": false,
+   "tag": "goodbye",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 334.6875,
+   "t1": 337.8125,
+   "v0": 335.0,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the idea",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_intro",
+   "say": "",
+   "t0": 337.8125,
+   "t1": 340.9375,
+   "v0": 338.125,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the things he explains",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "",
+   "t0": 340.9375,
+   "t1": 346.25,
+   "v0": 341.25,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "gizmo",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "gz_logo",
+   "say": "Gizmo Explains!",
+   "t0": 346.25,
+   "t1": 349.2116666666667,
+   "v0": 346.37,
+   "dur": 1.4216666666666666,
+   "words": [
+    [
+     "Gizmo",
+     0.01,
+     0.51
+    ],
+    [
+     "Explains!",
+     0.51,
+     1.42
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Gizmo says the name",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

@@ -78,7 +78,7 @@ Songs: What Does a Tow Truck Do?; Who Picks Up the Trash?; What Does a Digger Di
 Safety: children watch from the pavement with a grown-up; nobody runs after a vehicle, no crash, nobody stuck or in danger, seat belts on.
 Learned (ts_ep01, Jan 1 2027): everything is in `studio/cartoon/art_truck.py` (kinds bolt, bolt_tow, dot, minty, rosie, rosie_load, kid_a, kid_b, tess; places tt_town, tt_eve, tt_street, tt_sea, tt_shop,
 tt_park); take `episodes/ts_ep01.py` as the pattern (helpers BOB, DRIVE, LIFT, TILT, FLASH, HORN, UP, CLAP). Dot is a yellow car, Minty a green car, Rosie a pink flatbed truck, Tess the mechanic. Spoken voice of
-Bolt: af_bella. No opening intro: the name card stands in the first shot. With only `cartoon/` on the path `art_truck` is this file; `studio/art_truck.py` is an older, different file. Repeated words need their number in
+Bolt: af_bella. Opening intro and closing screen: `intro_truck.py` (`TRUCK_INTRO_STAGES`, `*truck_intro_shots()` after the hook, `*truck_intro_shots(close=True)` last, `"intro": True`); the shot before the closing one is Bolt saying `TRUCK_SUBSCRIBE_LINE`. A `fromto` shows its start state from the first frame of the shot: what must stay hidden until its cue needs `to` with keyframes. With only `cartoon/` on the path `art_truck` is this file; `studio/art_truck.py` is an older, different file. Repeated words need their number in
 the cue ("w:up:2"), or every one pops on the first. Answers in brackets sung fast ("Up, up, up!") are what a take gets wrong first. Two roof lights flash in turn on the beat, under 2 a second.
 
 ### bloop: Bloop's Color Lab

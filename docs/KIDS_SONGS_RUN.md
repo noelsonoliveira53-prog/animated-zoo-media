@@ -91,7 +91,10 @@ Pip the strawberry and Kiko the broccoli, cheerful best friends. Farmers' market
 Sound: about 112 bpm, acoustic guitar, whistling, egg shaker, claps. Habits: washing hands, brushing teeth, trying food, water, please and thank you, sharing.
 Songs: How Do You Wash Your Hands?; How Do You Brush Your Teeth?; What Color Is Your Snack?; Who Wants to Share?; What Do You Say? (please, thank you); When Do We Drink Water?
 Safety: nobody bites or cuts a character that talks; no knives or stove; whole grapes and nuts are not shown as a snack for small children; no food is called bad; no health promises.
-Learned: (the first run writes here)
+Learned: (Jan 1 2027, fs_ep01) Cast in `studio/cartoon/art_fruity.py`: pip, kiko, nana (banana), grandma (pear); moves BRUSH, HOLD, GRIN, WAVE, ARM, LEAP; places f_market, f_kitchen,
+f_garden, f_bath, f_smile, and f_market_eve, f_bath_eve. Spoken voice: Pip af_bella (pitch +2, formant 1.08); Kiko am_puck (+4, 1.12) is defined and not used yet. Of seven takes only one
+sang both names clearly: read what the listener wrote for "Pip" and "Kiko" before anything else, and send five seeds at once. Words it blurred: "round they go", "breakfast's done", "hooray for you".
+In a place or a prop never use the ids `{p}f {p}m {p}n {p}c {p}c1 {p}c2`: they are toon.py's layers, and a clip path with such a name clips nothing.
 
 ### moon: Moonbeam Bedtime
 Luna: a soft lavender owl in a night cap, holding a little lantern. Starry blues and lavenders, warm lantern glow (#1b1747 to #3b2f86, text #fff6dc, accent #ffd94a).

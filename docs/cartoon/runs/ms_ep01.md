@@ -13,3 +13,5 @@ Session: https://claude.ai/code/session_014CFVfWG6XMukERJi7H35uN (Jan 1 2027, fr
 - **toon.py:** `"soft"`, `"css"`, `trans="fade"`, `"drowse"`, `"asleep"` for two-eyed rigs. zm_ep01 still passes its plan check.
 - **Finished file:** 3840x2160, 129.8 s, AV1 31.8 MB. Two frames of every shot looked at, captions light up with the sung words; pace: longest stretch 5.2 s; the mark is on all through; review.py PASS. Sound measured, not
   heard: no clicks, no silences, -13.7 LUFS, true peak -1.2 dB, 72 bpm, C major. Nobody has heard how the song sounds.
+- **Upload:** RMc0oDfb9Jc, scheduled for Jan 2 2027, 7:00 PM ET on Moonbeam Bedtime, made for kids. "Upload file" asked to verify the phone number: cancelled, Studio's first frame picked ("thumb_set": false; the
+  drawn thumbnail waits in brand/moon/thumb_ms_ep01.jpg for after youtube.com/verify). Frames take about 90 s to appear in the dialog. Studio had today's date in the field already; only the time was typed.

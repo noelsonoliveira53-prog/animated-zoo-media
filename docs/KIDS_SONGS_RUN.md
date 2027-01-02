@@ -23,8 +23,18 @@ Four scheduled tasks, one per channel. Each run makes ONE song and does everythi
 - **Plan and tools.** Entries go only into `studio/upload_plan_song_<key>.json` (format `cartoon_song`, file `cartoon/<id>.mp4`, `"made_for_kids": true`, `"watermark": "tl"`,
   `"series"`). `python3 studio/upload_guard.py --next song --channel <key>` gives id, slot and what to finish first; `upload_guard.py <file> --channel <key>` before the upload.
   `hashtags.py` and `zoo3d/review.py` find the channel from the plan; `zoo3d/watermark.py ... --channel <key>`. The Zoo's and Gizmo's plans, files and playlists are not touched.
-- **No main intro, no like-and-subscribe line.** EP has `"intro": False` and `"wm": "brand/<key>"`. Shape: the host asks the song's question in the first second with the channel's
-  name card on screen (under 6 s in all), the song, a short goodbye by the host (3 to 6 s), end. Never Milo, the zoo, Gizmo or their intros.
+- **The opening screen, the like-and-subscribe goodbye and the closing screen, in EVERY song** (owner, Jan 1 2027 8:23 PM ET: "make sure the other YouTube channels videos follow the same
+  standards of opening intro and closing screens and animated zoo"; 8:26 PM, on "Should the other kids channels' goodbyes ask for like and subscribe?": "Yes, same as the Zoo"). EP has
+  `"wm": "brand/<key>"` and NO `"intro": False` (that is for the preview episodes only). Shape: the host asks the song's question in the first second with the channel's name card on screen
+  (under 6 s in all), the opening screen, the song, a short goodbye (3 to 6 s), the host alone saying the SUBSCRIBE_LINE, the closing screen as the last four shots:
+  `SHOTS = [hook, *<key>_intro_shots(), *SONG_SHOTS, goodbye, S(place, cam, <KEY>_SUBSCRIBE_LINE, who=<host>, ...), *<key>_intro_shots(...)]` and `STAGES.update(<KEY>_INTRO_STAGES)` before `Kit(STAGES)`.
+  Each channel has its own, with its own tune; copy the use from the first song: truck `intro_truck.py` (closing: `close=True`, `ts_ep01`), bloop `intro_bloop.py` (`bs_ep01`), fruity
+  `intro_fruity.py` (`fs_ep01`), moon `intro_moon.py` (closing: `closing=True`, everybody asleep; no extra goodbye, Luna's line holds the goodnight, `ms_ep01`). The closing one comes in on a cut (moon: a fade), so
+  the two screens never look like a loop. They are changed in their own file only, never in an episode. Never Milo, the zoo, Gizmo or their intros.
+  Gates: `toon.py --plan` fails a song without both screens or without the line; `zoo3d/review.py` compares the finished file with `brand/<key>/intro_card.png` at both ends (by hand:
+  `python3 studio/bookends.py check <video> --channel <key>`). This line is the one call to action in the video: none in the song, the title, the description or on a thumbnail.
+- **4K, always** (owner, same message: "make sure every kids videos as we created are uploaded with 4k quality"): rendered at 3840x2160, never enlarged. `toon.py` and `review.py` refuse any other size. After
+  the upload, look once in Studio (or on the watch page's quality menu) when processing is done: 2160p is there. YouTube shows lower sizes first.
 - **The cast is the channel's own.** Shared characters live in `studio/cartoon/art_<key>.py` (rigs registered in `art2.RIGS`, points in `kit.PT` / `kit.BOX`, as `art_gizmo.py` does),
   the song's own places and props in `studio/cartoon/art_<id>.py`. Once a host is drawn and shipped, it is not redrawn by a daily run.
 - **The song.** Same engine, same three takes, same `song_timing.py` rule (a take with a wrong line is never used). Shape for ages 1-6: a question chorus first, two or three
@@ -78,7 +88,7 @@ Songs: What Does a Tow Truck Do?; Who Picks Up the Trash?; What Does a Digger Di
 Safety: children watch from the pavement with a grown-up; nobody runs after a vehicle, no crash, nobody stuck or in danger, seat belts on.
 Learned (ts_ep01, Jan 1 2027): everything is in `studio/cartoon/art_truck.py` (kinds bolt, bolt_tow, dot, minty, rosie, rosie_load, kid_a, kid_b, tess; places tt_town, tt_eve, tt_street, tt_sea, tt_shop,
 tt_park); take `episodes/ts_ep01.py` as the pattern (helpers BOB, DRIVE, LIFT, TILT, FLASH, HORN, UP, CLAP). Dot is a yellow car, Minty a green car, Rosie a pink flatbed truck, Tess the mechanic. Spoken voice of
-Bolt: af_bella. Opening intro and closing screen: `intro_truck.py` (`TRUCK_INTRO_STAGES`, `*truck_intro_shots()` after the hook, `*truck_intro_shots(close=True)` last, `"intro": True`); the shot before the closing one is Bolt saying `TRUCK_SUBSCRIBE_LINE`. A `fromto` shows its start state from the first frame of the shot: what must stay hidden until its cue needs `to` with keyframes. With only `cartoon/` on the path `art_truck` is this file; `studio/art_truck.py` is an older, different file. Repeated words need their number in
+Bolt: af_bella. The name card stands in the first shot, the opening screen comes right after it. Opening intro and closing screen: `intro_truck.py` (`TRUCK_INTRO_STAGES`, `*truck_intro_shots()` after the hook, `*truck_intro_shots(close=True)` last, `"intro": True`); the shot before the closing one is Bolt saying `TRUCK_SUBSCRIBE_LINE`. A `fromto` shows its start state from the first frame of the shot: what must stay hidden until its cue needs `to` with keyframes. With only `cartoon/` on the path `art_truck` is this file; `studio/art_truck.py` is an older, different file. Repeated words need their number in
 the cue ("w:up:2"), or every one pops on the first. Answers in brackets sung fast ("Up, up, up!") are what a take gets wrong first. Two roof lights flash in turn on the beat, under 2 a second.
 
 ### bloop: Bloop's Color Lab

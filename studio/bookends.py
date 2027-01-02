@@ -7,7 +7,9 @@ Where it goes
   2D (cartoon lesson, Guess With Milo, adventure): in the episode itself, `*intro_shots()` right after the hook (the episode still opens on
       its promise) and again as the LAST shots. toon.py's plan check fails an episode that has it in only one place.
   3D songs: finish.py lays it before the song (0:00) and after it, in the one encode it does anyway.
-  Never: Shorts, the other channels (it says "The Animated Zoo"), a fix of a video that is already live.
+  Tiny Truck Town, Bloop's Color Lab, Fruity Friends, Moonbeam Bedtime: their own (studio/cartoon/intro_<key>.py) since Jan 1 2027, in every song:
+      `check <video> --channel <key>`; docs/KIDS_SONGS_RUN.md.
+  Never: Shorts, the Zoo's intro on another channel (it says "The Animated Zoo"), a fix of a video that is already live.
   Gizmo Explains has its OWN main intro since Nov 21 2026 (owner, 12:18 PM: "amazing emplement on every new video and update the worflows"):
       `*gz_intro_shots()` (studio/cartoon/intro_gizmo.py) right after the hook and as the last four shots of every new long Gizmo cartoon;
       `check <video> --channel gizmo` compares with cartoon/gzintro.mp4, and review.py does that for Gizmo's plan.
@@ -23,6 +25,9 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 INTRO = os.path.join(REPO, "cartoon", "zintro.mp4")
 INTROS = {"zoo": INTRO, "gizmo": os.path.join(REPO, "cartoon", "gzintro.mp4")}      # Gizmo Explains has its own main intro (owner, Nov 21 2026 12:18 PM: "amazing emplement on every new video")
+# The four song channels since Jan 1 2027 (owner, 8:23 PM): their intro is compared with a small picture of its logo card, because a run's light clone holds no videos.
+# Made with `python3 studio/bookends.py card <key> <a still or frame of INTRO 4>`; make it again when that channel's intro changes.
+INTROS.update({k: os.path.join(REPO, "brand", k, "intro_card.png") for k in ("truck", "bloop", "fruity", "moon")})
 LONG_ZOO = ("3d_singalong", "cartoon_lesson", "cartoon_adventure", "cartoon_song")      # the formats that carry it
 W, H = 160, 90
 SAME = 14.0      # mean grey difference (0-255) under which two small frames show the same picture (the logo card against itself: 1-5; against another scene: 30+)
@@ -50,6 +55,9 @@ def use(channel):
 def _ref():
     """The settled logo card with the whole cast (the intro's last second and a half)."""
     global _REF
+    if _REF is None and INTRO.endswith(".png"):
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", INTRO, "-vf", f"scale={W}:{H},format=gray", "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+        _REF = np.frombuffer(raw, np.uint8).reshape(1, H, W).astype(np.float32)
     if _REF is None: d = dur(INTRO); _REF = _frames(INTRO, d - 1.5, d - .1, 4)
     return _REF
 
@@ -102,6 +110,8 @@ if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "check":
         b, e = check(sys.argv[2], verbose=True)
         print(("BOOKENDS yes" if b and e else "BOOKENDS NO") + f" (beginning: {'yes' if b else 'NO'}, end: {'yes' if e else 'NO'})", sys.argv[2]); sys.exit(0 if b and e else 1)
+    elif len(sys.argv) >= 4 and sys.argv[1] == "card":
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", sys.argv[3], "-vf", "scale=640:360:flags=area", "-frames:v", "1", INTROS[sys.argv[2]]], check=True); print("WROTE", INTROS[sys.argv[2]])
     elif len(sys.argv) >= 4 and sys.argv[1] == "add":
         print("WROTE", add(sys.argv[2], sys.argv[3], "--preview" in sys.argv))
     else: print(__doc__)

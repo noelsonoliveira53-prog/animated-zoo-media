@@ -144,7 +144,10 @@ def review(fname):
             else:
                 if fmt == "3d_singalong": hi += 2 * _id
                 else: lo += 2 * _id
-        if sc: lo = 75      # a song channel has no main intro: the name card is in the hook shot, the song is as long as it needs
+        if sc:      # the four song channels (owner, Jan 1 2027 8:23 PM): their own opening and closing screen in EVERY upload, a replacement of an older file included
+            sys.path.insert(0, os.path.dirname(HERE)); import bookends
+            bookends.use(sc["key"]); _b, _e = bookends.check(path); lo = 75; hi += 40
+            if not (_b and _e): fails.append(f"{sc['name']}'s opening screen: {'yes' if _b else 'NO'}, closing screen: {'yes' if _e else 'NO'} (every song carries both: studio/cartoon/{sc['intro']}.py, docs/KIDS_SONGS_RUN.md)")
         if not lo <= dur <= hi: fails.append(f"length {dur:.0f} s is outside {lo:.0f}-{hi:.0f} s for {fmt} (KID-04)")
         # channel watermark (Noelson, Nov 16: on every video that is uploaded)
         import watermark

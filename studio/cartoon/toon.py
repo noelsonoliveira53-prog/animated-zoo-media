@@ -708,8 +708,14 @@ def plan_gate(film, total, ep):
     ix = [k for k, s in enumerate(film.shots) if (s.get("tag") or "").startswith("INTRO 1")]; n_in = sum(1 for s in film.shots if (s.get("tag") or "").startswith("INTRO"))
     t_intro = sum(film.shots[k + 1]["t0"] - s["t0"] if k + 1 < len(film.shots) else total - s["t0"] for k, s in enumerate(film.shots) if (s.get("tag") or "").startswith("INTRO"))
     res["main_intro"] = {"at": [round(film.shots[k]["t0"], 1) for k in ix], "seconds": round(t_intro, 1)}
-    gz_ep = ep.get("wm") == "brand/gizmo"; other = [s for s in film.shots if (s.get("tag") or "").startswith("INTRO") and str(s.get("place", "")).startswith("gz_") != gz_ep]
-    if other: fails.append("the main intro in this episode is the other channel's: Gizmo Explains uses intro_gizmo.gz_intro_shots(), The Animated Zoo intro.intro_shots()")
+    # every channel has its OWN main intro (the four song channels since Jan 1 2027, owner 8:23 PM: "the other YouTube channels videos follow the same standards of opening intro and closing screens")
+    sys.path.insert(1, STUDIO); import song_channels      # studio/song_channels.py
+    gz_ep = ep.get("wm") == "brand/gizmo"; sc_ep = song_channels.of_brand(ep.get("wm")); _own = {"gz_": "gizmo", **{c["intro_places"]: c["key"] for c in song_channels.SONGS.values()}}
+    _me = "gizmo" if gz_ep else sc_ep["key"] if sc_ep else "zoo"
+    other = [s for s in film.shots if (s.get("tag") or "").startswith("INTRO") and next((k for pre, k in _own.items() if str(s.get("place", "")).startswith(pre)), "zoo") != _me]
+    if other: fails.append("the main intro in this episode is another channel's: The Animated Zoo intro.intro_shots(), Gizmo Explains intro_gizmo.gz_intro_shots(), "
+                           + ", ".join(f"{c['name']} {c['intro']}.{c['intro'][6:]}_intro_shots()" for c in song_channels.SONGS.values()))
+    if sc_ep and ep.get("kind") == "song" and ep.get("intro", True) is False: fails.append(f"a {sc_ep['name']} song carries the channel's opening and closing screen ({sc_ep['intro']}.py, docs/KIDS_SONGS_RUN.md): take \"intro\": False out of EP")
     if not film.portrait and ep.get("intro", True) and ep.get("id") not in PRE_INTRO:
         if len(ix) != 2 or n_in != 8: fails.append(f"the main intro is in the episode {len(ix)} time(s): it goes right after the hook AND as the last shots (`*intro_shots()` twice, docs/CARTOON_RUN.md MAIN INTRO)")
         else:
@@ -718,7 +724,11 @@ def plan_gate(film, total, ep):
             # the goodbye asks to like and subscribe (owner, Nov 27 2026 7:29 PM): Milo's last shot before the closing intro says intro.SUBSCRIBE_LINE.
             # New Zoo long episodes only (za_ep17+, zc_ep17+); older episodes keep their goodbye. Never in a Short (no intro there), never on Gizmo.
             _m = re.match(r"z[ac]_ep(\d+)$", str(ep.get("id", ""))); _sm = re.match(r"zm_ep(\d+)$", str(ep.get("id", "")))      # zm: the 2D song series (Dec 11 2026), from its first episode
-            if not gz_ep and ((_m and int(_m.group(1)) >= 17) or _sm) and len(film.shots) > 5:
+            if sc_ep and len(film.shots) > 5:      # owner, Jan 1 2027 8:26 PM, on "Should the other kids channels' goodbyes ask for like and subscribe?": "Yes, same as the Zoo"
+                _g = film.shots[len(film.shots) - 5]
+                if "like and subscribe" not in (_g.get("say") or "").lower() or _g.get("who") != sc_ep["host"]:
+                    fails.append(f"the shot right before the closing screen must be {sc_ep['host'].title()} saying {sc_ep['intro']}.{sc_ep['intro'][6:].upper()}_SUBSCRIBE_LINE (docs/KIDS_SONGS_RUN.md)")
+            if not gz_ep and not sc_ep and ((_m and int(_m.group(1)) >= 17) or _sm) and len(film.shots) > 5:
                 _g = film.shots[len(film.shots) - 5]
                 if "like and subscribe" not in (_g.get("say") or "").lower() or _g.get("who") != "milo":
                     fails.append("the shot right before the closing main intro must be Milo saying intro.SUBSCRIBE_LINE (the goodbye asks to like and subscribe; CLAUDE.md, owner Nov 27 7:29 PM)")

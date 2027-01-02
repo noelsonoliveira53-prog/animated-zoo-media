@@ -1,7 +1,7 @@
 """ms_ep01 - Moonbeam Bedtime, Sing With Luna: "How Do Animals Sleep?" The first 2D song of the channel (owner, Jan 1 2027: "each should generate one
 song video a day in 2D carton and upload to their respective channels"). Process: docs/KIDS_SONGS_RUN.md.
 Shape: Luna asks the question (name card on screen), a question chorus, three verses (how a sea otter, a bat and a flamingo sleep), a breathing bridge,
-a last chorus softer than the first, Luna's goodnight. Everybody is cosy and asleep at the end. No main intro, no like-and-subscribe line.
+a last chorus softer than the first, Luna's goodnight. Everybody is cosy and asleep at the end. Opening and closing screen: intro_moon.py (owner, Jan 1 2027 8:23 PM); Luna asks to like and subscribe (8:26 PM).
 
 FACTS, read at the source on Jan 1 2027 about 7:05 PM ET (the page reader's stored copies of Dec 31 and Jan 1; quotes are what it returned):
  [NGK-O] National Geographic Kids, Sea otter (kids.nationalgeographic.com/animals/mammals/sea-otter): "While floating on their backs, sea otters not only nap, but also use rocks ...";
@@ -16,6 +16,7 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import art, art2
 import art_moon as M
+from intro_moon import MOON_INTRO_STAGES, MOON_SUBSCRIBE_LINE, moon_intro_shots
 import art_ms_ep01 as A
 import kit
 from kit import Kit, prop, S
@@ -27,6 +28,7 @@ STAGES = {
     "msea": [("oona", "m_otter", 960, 800, 1.1)],
     "mcave": [("dot", "m_bat", 1010, 204, 1.25), ("pim", "m_bat", 680, 196, .9), ("lil", "m_bat", 1330, 200, .85)],
     "mlagoon": [("rosa", "m_flam", 900, 935, .95)],
+    **MOON_INTRO_STAGES,
 }
 K = Kit(STAGES); C = K.C; W = kit.W
 ALL = ["luna", "bibi", "bo"]; B = 60 / 72
@@ -54,7 +56,7 @@ def G(place, cam, line, who="luna", also=(), words=(), fx=(), **kw):
     kw.setdefault("trans", "fade"); return S(place, cam, song=line, who=who, also=also, words=words, fx=list(fx), **kw)
 
 
-EP = {"id": "ms_ep01", "kind": "song", "nest": True, "beat": True, "intro": False, "wm": "brand/moon", "soft": True, "voice": "af_bella", "speed": 0.78, "gap": 0.5, "music_gain": 0.5, "lead_in": 0.3, "tail": 2.0,
+EP = {"id": "ms_ep01", "kind": "song", "nest": True, "beat": True, "wm": "brand/moon", "soft": True, "voice": "af_bella", "speed": 0.78, "gap": 0.5, "music_gain": 0.5, "lead_in": 0.3, "tail": 2.0,
       "css": ".w{-webkit-text-stroke:11px #2a2160;letter-spacing:.02em}.w.sun{color:#ffe38a}.cap{font-size:56px;-webkit-text-stroke:10px #2a2160}#root{background:#1b1747}",
       "cast": {"luna": {"voice": "af_bella", "speed": .78, "gain": .85}},
       "song": {"audio": "songs/ms_ep01.mp3", "timing": "songs/ms_ep01_timing.json", "after": .9},
@@ -114,9 +116,11 @@ BREAKS = {}      # breaks with no singing of the chosen take: {index in SONG_SHO
 SHOTS = [
     S("mroom", (1060, 640, 1500), HOOK, who="luna", q=True, tag="hook", cam2=(1040, 650, 1400), hide=["bibi", "bo"], props=[prop("card", M.card, 1470, 440, .78)],
       fx=[CAPS(), LAMP(), ("to", "b:1", "#{p}luna", {"rotation": 3, "svgOrigin": "0 0", "duration": 1.2, "yoyo": True, "repeat": 3, "ease": "sine.inOut"}, "Luna leans"), TW(0, 1.2), TW(3, 2.6)]),
+    *moon_intro_shots(),      # the opening screen
     *SONG_SHOTS,
-    S("mbed", C("mbed", "luna", "head", 1000, 0, 0), "Goodnight, little one. Sweet dreams.", who="luna", tag="goodnight", trans="fade", cam2=C("mbed", "luna", "head", 1180, 0, 10), pause=1.2, props=[Q()],
-      fx=SLEEP("bibi", "bo") + [CAPS(), ("drowse", "end+0.5", "luna"), DIM(1.0, .2, 3.0)]),
+    S("mbed", C("mbed", "luna", "head", 1000, 0, 0), MOON_SUBSCRIBE_LINE, who="luna", tag="goodnight", trans="fade", cam2=C("mbed", "luna", "head", 1180, 0, 10), pause=1.2, props=[Q()],
+      fx=SLEEP("bibi", "bo") + [CAPS(), ("drowse", "end+0.5", "luna"), DIM(1.0, .2, 6.0), *LIGHT((0, 1, 2), 1.5, 2.2)]),
+    *moon_intro_shots(closing=True),      # the closing screen: everybody asleep
 ]
 SHORTS = []
 THUMBS = {"ms_ep01": {"place": "mcave", "cam": (1010, 530, 1290), "actors": [("m_bat", 1240, 200, 1.72, False, 'document.querySelectorAll("#P-eyeL-lid,#P-eyeR-lid").forEach(e=>e.setAttribute("opacity",1));')],

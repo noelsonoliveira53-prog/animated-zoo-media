@@ -2,7 +2,7 @@
 
 Noelson, Jan 1 2027: one 2D cartoon song a day for each of the four kids channels (docs/KIDS_SONGS_RUN.md). The song is SUNG by the song engine on the
 PC (songs/bs_ep01.song.json, take b of three: 25 of 25 lines heard as written); every song shot shows one sung line, the cuts sit on the song's beat.
-Shape: Bloop asks the song's question with the channel's name card, the song, a short goodbye. No main intro, no like-and-subscribe line.
+Shape: Bloop asks the song's question with the channel's name card, the opening screen (intro_bloop.py), the song, a short goodbye with the like-and-subscribe line, the closing screen (owner, Jan 1 2027 8:23 and 8:26 PM).
 
 Story: Bloop is clear jelly. His friends give him their paint (the heart is red, the star is yellow, the square is blue); it fills him, he swirls, and he
 is a new colour. The last one is purple: his own colour, the one he started with.
@@ -15,6 +15,7 @@ FACTS, read at the source on Jan 1 2027, about 7:03 PM ET:
  Make-believe, not a fact: a jelly blob that changes colour. Only paint is mixed; nobody tastes anything."""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from intro_bloop import BLOOP_INTRO_STAGES, BLOOP_SUBSCRIBE_LINE, bloop_intro_shots
 import art_bloop as B
 from art_bloop import TINT, PAINT, SWIRL, UNSWIRL, ARM, ARMS, SQUISH, SHAPE
 import kit
@@ -32,6 +33,7 @@ def solo(col): return [("bloop", "bloop" if col == "purple" else "bloop_" + col,
 
 
 STAGES = {"blab": grp(), "bmix": mix("heart", "star"), "borchard": grp("orange"), "bpond": mix("star", "square"), "bnight": mix("heart", "square")}
+STAGES.update(BLOOP_INTRO_STAGES)
 K = Kit(STAGES)
 GW = (960, 690, 1860); MW = (960, 625, 1720); TR = (960, 690, 1560); CU = (960, 715, 1110)
 TOP = Y - 408 * BS                        # the top of Bloop's knob
@@ -66,7 +68,7 @@ def EQON(a, b, c):
 
 
 HOOK = "What color am I? Let's mix some paint, and sing with me!"
-BYE = "Bye-bye, friends! What color can you find today?"
+BYE = "Hooray, friends! What color can you find today?"
 L1 = "What color, what color, what color am I?"; L2 = "Bloop can change color, wiggle and try!"; L3 = "Mix two paints, one, two, three,"; L4 = "What color now? Come and sing with me!"
 _T = ("w:color,:1", "w:color,:2", "w:color:3")
 
@@ -141,12 +143,17 @@ SONG_SHOTS = [
 SHOTS = [
     S("blab", GW, HOOK, who="bloop", q=True, tag="hook", cam2=kit.W(GW, 1.03), props=[prop("nc", B.namecard, 890, 262, .92)],
       fx=[TINT("w:color", "red", .15), TINT("w:am", "yellow", .15), TINT("w:mix", "green", .15), TINT("w:sing", "purple", .15), *ARM("w:What", "bloop", "r", -60), JUMP("bloop", "w:sing", 50), *ARMS("w:sing", *F), JUMP("heart", "w:mix", 50), JUMP("star", "w:some", 50), JUMP("square", "w:paint,", 50)]),
+    *bloop_intro_shots(),      # the opening screen
     *SONG_SHOTS,
-    S("blab", (960, 715, 1240), BYE, who="bloop", actors=solo("purple"), tag="goodbye", cam2=(960, 715, 1180), words=[("w:Bye-bye,", "BYE-BYE!", .8, .24, .85, "sun"), ("w:What", "?", .2, .32, 1.7, "sun")],
-      fx=[*ARM("w:Bye-bye,", "bloop", "r", -115), ("to", "w:friends!", "#{p}bloop-ar", {"rotation": -80, "svgOrigin": "172 -128", "duration": .2, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}, "Bloop waves"), TINT("w:color", "orange", .15), TINT("w:find", "green", .12), TINT("w:today?", "purple", .15), JUMP("bloop", "w:today?", 40)]),
+    S("blab", (960, 715, 1240), BYE, who="bloop", actors=solo("purple"), tag="find a color", cam2=(960, 715, 1180), words=[("w:Hooray,", "HOORAY!", .8, .24, .85, "sun"), ("w:What", "?", .2, .32, 1.7, "sun")],
+      fx=[*ARM("w:Hooray,", "bloop", "r", -115), ("to", "w:friends!", "#{p}bloop-ar", {"rotation": -80, "svgOrigin": "172 -128", "duration": .2, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}, "Bloop waves"), TINT("w:color", "orange", .15), TINT("w:find", "green", .12), TINT("w:today?", "purple", .15), JUMP("bloop", "w:today?", 40)]),
+    S("blab", GW, BLOOP_SUBSCRIBE_LINE, who="bloop", tag="goodbye: like and subscribe", cam2=kit.W(GW, 1.04), words=[("w:Thank", "THANK YOU!", .46, .13, 1.0, "sun")],
+      fx=[*ARMS("w:Thank", *F), JUMP("heart", "w:Thank", 50), JUMP("star", "w:you,", 50), JUMP("square", "w:friends!", 50), TINT("w:like:1", "red", .2), TINT("w:Color", "yellow", .2), TINT("w:Lab,", "blue", .2), JUMP("bloop", "w:like:2", 50), TINT("w:subscribe.", "purple", .2),
+          JUMP("bloop", "w:subscribe.", 50), *ARM("w:See", "bloop", "r", -115), ("to", "w:next", "#{p}bloop-ar", {"rotation": -80, "svgOrigin": "172 -128", "duration": .2, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}, "Bloop waves"), *ARMS("w:next", *F)]),
+    *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(bloop_intro_shots())],      # the closing screen
 ]
 SHORTS = []
-EP = {"id": "bs_ep01", "kind": "song", "intro": False, "wm": "brand/bloop", "nest": True, "beat": True, "voice": "bf_isabella", "speed": .9, "gap": .35, "lead_in": .3, "tail": 1.0,
+EP = {"id": "bs_ep01", "kind": "song", "wm": "brand/bloop", "nest": True, "beat": True, "voice": "bf_isabella", "speed": .9, "gap": .35, "lead_in": .3, "tail": 1.0,
       "cast": {"bloop": {"voice": "bf_isabella", "speed": .9}}, "song": {"audio": "songs/bs_ep01.mp3", "timing": "songs/bs_ep01_timing.json"},
       "title": "What Color Am I? Mixing Colors Song | Sing With Bloop", "thumb_text": "SWIRL IT!", "series": "Sing With Bloop"}
 THUMBS = {"bs_ep01": {"place": "blab", "cam": (1010, 690, 1240),

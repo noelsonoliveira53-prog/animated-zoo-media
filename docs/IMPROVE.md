@@ -759,3 +759,5 @@ Every review and every views check adds one concrete thing to do better. Before 
 - Stills at 70% of a shot and at its first frame do not show the ORDER of things in it: a counting or listing line needs a still after each item. NOTED in KIDS_SONGS_RUN.md.
 - toon.py captions(): a line that starts exactly on the cut lay over the line before for one frame. FIXED for every episode built from now on.
 - `toon.py <id> --check4k` starts a whole render; the right order is `toon.py --check4k <file>`.
+- 2027-01-01: toon.py word cues on a repeated word ("Up, up, up!") without a number all fire on its first occurrence; write "w:up:1", "w:up:2" ... (zm_ep01 has the same cues unnumbered). (why: ts_ep01 stills, three words popped together)
+- 2027-01-01: a render started with nohup/& inside a tool call is cancelled when that call ends ("render_cancelled_parent_exited"); start it in tmux. (why: ts_ep01's first render)

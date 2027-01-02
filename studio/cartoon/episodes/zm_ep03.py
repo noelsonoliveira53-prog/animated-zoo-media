@@ -67,7 +67,7 @@ JUMP = lambda who, at, amp=90, n=1: ("to", at, "#{p}" + who, {"y": f"-={amp}", "
 TRUNK = lambda at, deg, who="tumble", d=.4: ("trunk", at, who, deg, d)
 EARS = lambda at, who="tumble", n=5, d=.15: ("to", at, "#{p}%s-ear" % who, {"scaleX": .62, "svgOrigin": EAR if who == "tumble" else MEAR, "duration": d, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} flaps an ear")
 # Mango waves with the arm on the open side, a little longer: the other one hides behind his head and Tumble (stills, Jan 1 2027)
-WO = {"svgOrigin": "-58 -206", "scaleY": 1.35}
+WO = {"svgOrigin": "-58 -206", "scaleY": 1.1}
 WAVE = lambda at, n=5, who="mango": ("fromto", at, "#{p}%s-al" % who, {"rotation": 78, **WO}, {"rotation": 112, **WO, "duration": .26, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} waves")
 HAND = lambda at, deg, who="mango": ("to", at, "#{p}%s-al" % who, {"rotation": deg, **WO, "duration": .3, "ease": "back.out(1.6)"}, f"{who}'s hand")
 GLIDE = lambda at, who, dx, d, dy=0: ("to", at, "#{p}%s_w" % who, {"x": f"+={dx}", "y": f"+={dy}", "duration": d, "ease": "power2.inOut"}, f"{who} moves")
@@ -75,14 +75,15 @@ GLIDE = lambda at, who, dx, d, dy=0: ("to", at, "#{p}%s_w" % who, {"x": f"+={dx}
 BT = 60 / 116
 AL = {"svgOrigin": "-58 -206"}
 SCRUB = lambda at, n=7, who="mango": ("fromto", at, "#{p}%s-al" % who, {"rotation": -72, **AL}, {"rotation": -104, **AL, "duration": BT / 2, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} scrubs")
-COMB = lambda at, n=3, who="comb": ("fromto", at, "#{p}%s-al" % who, {"rotation": 122, **AL}, {"rotation": 176, **AL, "duration": BT / 2, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} combs")
-PICK = lambda at, n=7: ("fromto", at, "#{p}mate-al", {"rotation": 62, **AL}, {"rotation": 88, **AL, "duration": BT / 2, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, "her friend picks")
+COMB = lambda at, n=3, who="comb": ("fromto", at, "#{p}%s-al" % who, {"rotation": 126, **AL}, {"rotation": 150, **AL, "duration": BT / 2, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} combs")
+PICK = lambda at, n, a, b: ("fromto", at, "#{p}mate-al", {"rotation": a, **AL}, {"rotation": b, **AL, "duration": BT / 2, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, "her friend picks")
 SHAKE = lambda at, who, n=9, deg=7: ("fromto", at, "#{p}" + who, {"rotation": -deg, "svgOrigin": "0 0"}, {"rotation": deg, "duration": .075, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} shakes")
 STILL = lambda at, who: ("to", at, "#{p}" + who, {"rotation": 0, "duration": .1}, "")
 RISE = lambda d=-150, t=5: ("to", 0, "#{p}_bub", {"y": d, "duration": t, "ease": "none"}, "")
 FADE = lambda at, sel, d=.3: ("to", at, "#{p}" + sel, {"opacity": 0, "duration": d}, "a tuft comes off")
 SHOW = lambda at, n, hold=None: ("show", at, n, hold, False)
 NIB = lambda at, who, dx, n=5: ("to", at, "#{p}%s_w" % who, {"x": f"+={dx}", "duration": BT / 2, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} nibbles")
+FLOW = lambda n="jet": ("to", 0, "#{p}%s path" % n, {"strokeDashoffset": -640, "duration": 5, "ease": "none"}, "")      # the water runs
 LW = dict(who="milo", also=ALL)
 JET = lambda n="jet", x=1172, y=412, s=1.25: prop(n, A.jet, x, y, s, True)
 POOL = prop("pool", A.pool, 1330, 905, 1.0)
@@ -101,8 +102,8 @@ def chorus(place, last, w4, tag):
     return [
         G(place, GW, "How do you get clean? How do you get clean?", **LW, tag=tag + " 1", cam2=kit.W(GW, 1.04),
           words=[("w:clean?:1", "CLEAN?", .3, .13, 1.2, "sun"), ("w:clean?:2", "CLEAN?", .62, .13, 1.2, "sun")], fx=DANCE(*FRIENDS) + [SCRUB("b:0", n=15)]),
-        G(place, GR, "All my friends at the zoo, squeaky, squeaky clean!", **LW, tag=tag + " 2", hide=RIGHTY, props=[prop("sh", A.shine, 1640, 690, .9, True)],
-          words=[("w:clean!", "SQUEAKY CLEAN!", .5, .15, .85, "sun")], fx=DANCE("clover", "sandy", "tula", amp=30) + [SHOW("w:squeaky,", "sh"), JUMP("clover", "w:clean!", 60, 1)]),
+        G(place, GR, "All my friends at the zoo, squeaky, squeaky clean!", **LW, tag=tag + " 2", hide=RIGHTY, props=[prop("sh", A.shine, 1745, 700, .8, True)],
+          words=[("w:squeaky,", "SQUEAKY!", .3, .2, 1.0, "sun"), ("w:clean!", "CLEAN!", .865, .2, .8, "sun")], fx=DANCE("clover", "sandy", "tula", amp=30) + [SHOW("w:squeaky,", "sh"), JUMP("clover", "w:clean!", 60, 1)]),
         G(place, GL, "Scrub your arms, one, two, three,", **LW, tag=tag + " 3", hide=["tumble", *LEFTY],
           move={"mango": (400, 935, .86), "poppy": (840, 935, .52)}, props=[prop("su", A.suds, 470, 800, .8, True)],
           words=[("w:one,", "1", .6, .2, 1.5, "sun"), ("w:two,", "2", .74, .2, 1.5, "sun"), ("w:three,", "3", .88, .2, 1.5, "sun")],
@@ -129,31 +130,31 @@ EP = {"id": "zm_ep03", "kind": "song", "nest": True, "beat": True, "voice": "af_
       "tags": ["bath song for kids", "bath time song", "animal song for kids", "kids songs", "how animals get clean", "sing along", "wash song",
                "preschool songs", "toddler songs", "Sing With Milo", "Milo the bluebird", "The Animated Zoo"]}
 
-TW = (900, 640, 1640); TC = (860, 560, 1240)
+TW = (900, 640, 1640); TC = (860, 610, 1440)
 SONG_SHOTS = [
-    *chorus("bathzoo", "How do you get clean? Come and splash with me!", ("w:splash", "SPLASH!", .2, .36, .95, "sun"), "chorus 1"),
+    *chorus("bathzoo", "How do you get clean? Come and splash with me!", ("w:splash", "SPLASH!", .2, .36, .78, "sun"), "chorus 1"),
     # ---------------- verse 1: Tumble at the water hole, Mango and a friend in the jungle
     G("waterhole", TW, "Tumble lifts his trunk up high,", tag="Tumble lifts his trunk", who="tumble", hide=["milo"], cam2=(900, 625, 1560), props=[POOL],
       words=[("w:Tumble", "TUMBLE!", .24, .2, 1.1, "sun")], fx=[*DANCE("tumble", amp=12), TRUNK(0, 14, d=.1), TRUNK("w:lifts", -130)]),
     G("waterhole", TC, "Sprays his back, oh my, oh my!", tag="Tumble sprays his back", who="tumble", hide=["milo"], props=[POOL, JET()],
-      words=[("w:Sprays", "SPRAY!", .2, .2, 1.0, "note")], fx=[TRUNK(0, -130, d=.05), SHOW("w:Sprays", "jet"), EARS("w:oh", n=5)]),
-    G("jungle", (990, 700, 1400), "Mango's friend picks here and there,", tag="her friend picks", who="mango", hide=["comb"], props=[prop("fl", A.fluff, 905, 735, .9, True)],
-      words=[("w:Mango's", "MANGO!", .2, .2, 1.05, "sun")], fx=[PICK("b:0", n=7), SHOW("w:picks", "fl"), ("to", "w:here", "#{p}fl_w", {"y": "+=190", "x": "-=70", "duration": .9, "ease": "power1.in"}, "bits fall out of the fur")]),
-    G("jungle", (985, 690, 1120), "Cleans her fur with love and care!", tag="clean fur", who="mango", hide=["comb"], props=[prop("sh", A.shine, 790, 560, .8, True)],
-      words=[("w:care!", "ALL CLEAN!", .2, .2, .8, "pill")], fx=[PICK(0, n=9), SHOW("w:love", "sh"), *SWAY("mango", deg=2)]),
+      words=[("w:Sprays", "SPRAY!", .2, .2, .8, "note")], fx=[TRUNK(0, -130, d=.05), SHOW("w:Sprays", "jet"), FLOW(), EARS("w:oh", n=5)]),
+    G("jungle", (990, 700, 1400), "Mango's friend picks here and there,", tag="her friend picks", who="mango", hide=["comb"], props=[prop("fl", A.fluff, 955, 790, .8, True)],
+      words=[("w:Mango's", "MANGO!", .2, .2, 1.05, "sun")], fx=[PICK("b:0", 7, 32, 50), SHOW("w:picks", "fl"), ("to", "w:here", "#{p}fl_w", {"y": "+=130", "x": "-=20", "duration": .9, "ease": "power1.in"}, "bits fall out of the fur")]),
+    G("jungle", (985, 735, 1180), "Cleans her fur with love and care!", tag="clean fur", who="mango", hide=["comb"], props=[prop("sh", A.shine, 590, 660, .75, True)],
+      words=[("w:care!", "ALL CLEAN!", .22, .2, .64, "pill")], fx=[PICK(0, 9, 112, 128), SHOW("w:love", "sh"), *SWAY("mango", deg=2)]),
     # ---------------- pre-chorus
     G("bathzoo", MC, "Who is clean? Who is clean?", who="milo", tag="who is clean 1", hide=FRIENDS, words=[("w:Who:1", "WHO?", .2, .36, 1.2, "sun"), ("w:Who:2", "WHO?", .8, .36, 1.2, "sun")]),
     G("bathzoo", GW, "Shake it off! Who is clean?", **LW, tag="shake it off", cam2=kit.W(GW, 1.04),
       words=[("w:Shake", "SHAKE!", .44, .13, 1.3, "sun")], fx=[SHAKE("w:Shake", w, 13, 5) for w in FRIENDS] + [STILL("w:Who", w) for w in FRIENDS] + [*DANCE(*FRIENDS, amp=30, at="w:Who"), EARS("w:Shake", n=7)]),
-    *chorus("bathmeadow", "How do you get clean? Come and splash with me!", ("w:splash", "SPLASH!", .2, .36, .95, "sun"), "chorus 2"),
+    *chorus("bathmeadow", "How do you get clean? Come and splash with me!", ("w:splash", "SPLASH!", .2, .36, .78, "sun"), "chorus 2"),
     # ---------------- verse 2: Tula and the little fish on the reef, Poppy in the snow
     G("reef", (960, 620, 1640), "Tula the turtle, in the sea so blue,", tag="Tula and the fish come", who="tula", move={"f1": (406, 742, .34), "f2": (1455, 446, .34, True), "f3": (436, 480, .3)},
       props=[prop("alg", A.algae, 960, 850, 1.1)], words=[("w:Tula", "TULA!", .76, .16, 1.1, "sun")],
       fx=[GLIDE("w:turtle,", "f1", 230, 2.6, -50), GLIDE("w:turtle,", "f2", -300, 2.6, 80), GLIDE("w:turtle,", "f3", 330, 2.6, 70)]),
-    G("reef", (930, 610, 1180), "Little fish nibble her shell like new!", tag="the fish nibble her shell", who="tula", props=[prop("alg", A.algae, 960, 850, 1.1), prop("sh", A.shine, 1000, 640, .9, True)],
+    G("reef", (930, 660, 1280), "Little fish nibble her shell like new!", tag="the fish nibble her shell", who="tula", props=[prop("alg", A.algae, 960, 850, 1.1), prop("sh", A.shine, 1000, 640, .9, True)],
       words=[("w:nibble", "NIBBLE!", .8, .17, .95, "sun")],
       fx=[NIB("b:0", "f1", 16, 13), NIB("b:0", "f2", -16, 13), NIB("b:0", "f3", 16, 13), FADE("w:fish", "alg-a"), FADE("w:nibble", "alg-b"), FADE("w:her", "alg-c"), FADE("w:shell", "alg-d"), SHOW("w:like", "sh")]),
-    G("arctic", (960, 660, 1680), "Poppy the polar bear, wet from the sea,", tag="Poppy is wet", who="poppy", hide=["rolly"], move={"poppy": (760, 935, .85)}, props=[prop("dr", A54.shakedrops, 980, 690, .8, True)],
+    G("arctic", (960, 660, 1680), "Poppy the polar bear, wet from the sea,", tag="Poppy is wet", who="poppy", hide=["rolly"], move={"poppy": (760, 935, .85)}, props=[prop("dr", A54.shakedrops, 965, 705, 1.25, True)],
       words=[("w:Poppy", "POPPY!", .76, .17, 1.1, "sun")], fx=[("walk", "b:0", "poppy", 160, 2.2), SHOW("w:wet", "dr"), SHAKE("w:wet", "poppy", 11, 4), STILL("w:sea,", "poppy")]),
     G("arctic", (980, 690, 1420), "Rolls in the snow, as dry as can be!", tag="Poppy rolls in the snow", who="rolly", hide=["poppy"],
       props=[prop("p1", A54.snowpuff, 690, 900, .8, True), prop("p2", A54.snowpuff, 1210, 905, .8, True), prop("sh", A.shine, 1000, 560, .9, True)],
@@ -161,49 +162,49 @@ SONG_SHOTS = [
       fx=[*SWAY("rolly", deg=11), SHOW("w:Rolls", "p1", 1.2), SHOW("w:snow,", "p2", 1.2), SHOW("w:dry", "sh")]),
     # ---------------- bridge: do it with us
     G("waterhole", TC, "Wash your back! (Wash, wash, wash!)", tag="wash your back", who="tumble", hide=["milo"], props=[POOL, JET("j1"), JET("j2"), JET("j3")],
-      words=[("w:(Wash,", "WASH!", .14, .2, .9, "sun"), ("w:wash,", "WASH!", .86, .2, .9, "sun"), ("w:wash!)", "WASH!", .87, .45, .9, "sun")],
-      fx=[TRUNK(0, -130, d=.05), SHOW("w:(Wash,", "j1", .22), SHOW("w:wash,", "j2", .22), SHOW("w:wash!)", "j3"), *DANCE("tumble", amp=14)]),
-    G("jungle", (960, 660, 1100), "Comb your hair! (Comb, comb, comb!)", tag="comb your hair", who="comb", hide=["mango", "mate"],
-      words=[("w:(Comb,", "COMB!", .15, .3, 1.0, "sun"), ("w:comb,", "COMB!", .84, .24, 1.0, "sun"), ("w:comb!)", "COMB!", .84, .48, 1.0, "sun")],
+      words=[("w:wash:2", "WASH!", .15, .2, .78, "sun"), ("w:wash:3", "WASH!", .15, .36, .78, "sun"), ("w:wash:4", "WASH!", .15, .52, .78, "sun")],
+      fx=[TRUNK(0, -130, d=.05), SHOW("w:wash:2", "j1", .22), SHOW("w:wash:3", "j2", .22), SHOW("w:wash:4", "j3"), FLOW("j1"), FLOW("j2"), FLOW("j3"), *DANCE("tumble", amp=14)]),
+    G("jungle", (960, 740, 1180), "Comb your hair! (Comb, comb, comb!)", tag="comb your hair", who="comb", hide=["mango", "mate"],
+      words=[("w:comb:2", "COMB!", .18, .3, .85, "sun"), ("w:comb:3", "COMB!", .82, .24, .85, "sun"), ("w:comb:4", "COMB!", .82, .44, .85, "sun")],
       fx=[COMB("b:0", n=9), *SWAY("comb", deg=3)]),
     G("arctic", (980, 690, 1420), "Roll your hands! (Roll, roll, roll!)", tag="roll your hands", who="rolly", hide=["poppy"],
       props=[prop("p1", A54.snowpuff, 690, 900, .8, True), prop("p2", A54.snowpuff, 1210, 905, .8, True)],
-      words=[("w:(Roll,", "ROLL!", .18, .2, 1.1, "sun"), ("w:roll,", "ROLL!", .5, .14, 1.1, "sun"), ("w:roll!)", "ROLL!", .82, .2, 1.1, "sun")],
-      fx=[*SWAY("rolly", deg=14), SHOW("w:(Roll,", "p1", 1.0), SHOW("w:roll,", "p2", 1.0)]),
+      words=[("w:roll:2", "ROLL!", .18, .2, 1.1, "sun"), ("w:roll:3", "ROLL!", .5, .14, 1.1, "sun"), ("w:roll:4", "ROLL!", .82, .2, 1.1, "sun")],
+      fx=[*SWAY("rolly", deg=14), SHOW("w:roll:2", "p1", 1.0), SHOW("w:roll:3", "p2", 1.0)]),
     G("bathmeadow", MC, "Now shake it dry, from head to toe!", who="milo", tag="shake it dry", hide=FRIENDS, props=[prop("dr", A54.shakedrops, 1640, 350, .62, True)], cam2=(1640, 330, 700),
-      words=[("w:shake", "SHAKE!", .2, .3, .95, "sun"), ("w:toe!", "ALL DRY!", .8, .3, .85, "pill")],
+      words=[("w:shake", "SHAKE!", .22, .3, .8, "sun"), ("w:toe!", "ALL DRY!", .78, .3, .66, "pill")],
       fx=[SHAKE("w:shake", "milo-body", 17, 9), STILL("w:from", "milo-body"), ("show", "w:shake", "dr", .9, False), ("hop", "w:toe!", "milo")]),
     # ---------------- verse 3: Milo in the bird bath, Hazel in the night forest
     G("birdbath", (960, 600, 1240), "Milo splashes, flaps his wings,", tag="Milo splashes", who="milo", props=[prop("bf", A.bath_front, *A.BATH), prop("s1", A.splash, 960, 640, 1.1, True), prop("s2", A.splash, 960, 640, 1.3, True)],
-      words=[("w:splashes,", "SPLASH!", .2, .2, 1.05, "sun")], fx=[("flap", "b:0", "milo"), SHOW("w:splashes,", "s1", .5), SHOW("w:flaps", "s2")]),
-    G("birdbath", (960, 560, 960), "Shakes the water off and sings!", tag="Milo shakes", who="milo", props=[prop("bf", A.bath_front, *A.BATH), prop("dr", A54.shakedrops, 960, 530, .8, True), prop("n1", lambda p: art.note(p), 1190, 420, 1.0, True)],
+      words=[("w:splashes,", "SPLASH!", .17, .2, .72, "sun")], fx=[("flap", "b:0", "milo"), SHOW("w:splashes,", "s1", .5), SHOW("w:flaps", "s2")]),
+    G("birdbath", (960, 590, 1060), "Shakes the water off and sings!", tag="Milo shakes", who="milo", props=[prop("bf", A.bath_front, *A.BATH), prop("dr", A54.shakedrops, 960, 530, .8, True), prop("n1", lambda p: art.note(p), 1215, 470, .9, True)],
       words=[("w:sings!", "LA LA!", .18, .24, 1.0, "sun")], fx=[SHAKE("w:Shakes", "milo-body", 11, 9), STILL("w:off", "milo-body"), SHOW("w:Shakes", "dr", .8), SHOW("w:sings!", "n1"), ("flap", "w:off", "milo")]),
     G("nightforest", (940, 740, 1240), "Hazel scratches, left and right,", tag="Hazel scratches", who="hazel", words=[("w:Hazel", "HAZEL!", .24, .2, 1.1, "sun")],
       fx=[("fromto", "w:scratches,", "#{p}hazel-sf", {"rotation": 14, "svgOrigin": "-96 -30"}, {"rotation": -30, "duration": .085, "yoyo": True, "repeat": 21, "ease": "sine.inOut"}, "Hazel scratches"),
           ("to", "w:left", "#{p}hazel", {"rotation": -5, "svgOrigin": "0 0", "duration": .25}, "she leans left"), ("to", "w:right,", "#{p}hazel", {"rotation": 5, "svgOrigin": "0 0", "duration": .25}, "she leans right")]),
-    G("nightforest", (980, 700, 1080), "Clean and ready for the night!", tag="Hazel is ready", who="hazel", props=[prop("sh", A.shine, 760, 620, .9, True)],
-      words=[("w:night!", "GOOD NIGHT!", .7, .22, .8, "note")], fx=[*DANCE("hazel", amp=22), SHOW("w:Clean", "sh")]),
+    G("nightforest", (980, 745, 1200), "Clean and ready for the night!", tag="Hazel is ready", who="hazel", props=[prop("sh", A.shine, 760, 620, .9, True)],
+      words=[("w:night!", "READY!", .74, .2, 1.0, "note")], fx=[*DANCE("hazel", amp=22), SHOW("w:Clean", "sh")]),
     # ---------------- pre-chorus 2: your turn
     G("batheve", MC, "Who is clean? Who is clean?", who="milo", tag="who is clean 2", hide=FRIENDS, words=[("w:Who:1", "WHO?", .2, .36, 1.2, "sun"), ("w:Who:2", "WHO?", .8, .36, 1.2, "sun")]),
     G("batheve", (1640, 330, 640), "It is you! Yes, you are clean!", who="milo", tag="it is you", cam2=(1640, 330, 580), hide=FRIENDS,
-      words=[("w:you!", "YOU!", .8, .3, 1.4, "sun"), ("w:clean!", "CLEAN!", .2, .36, .95, "pill")], fx=[("hop", "w:you!", "milo"), ("hop", "w:clean!", "milo")]),
+      words=[("w:you!", "YOU!", .78, .3, 1.2, "sun"), ("w:clean!", "CLEAN!", .22, .38, .66, "pill")], fx=[("hop", "w:you!", "milo"), ("hop", "w:clean!", "milo")]),
     *chorus("batheve", "How do you get clean? Come and sing with me!", ("w:sing", "SING!", .2, .36, 1.1, "sun"), "chorus 3"),
     G("batheve", GW, "I am clean, and so are you!", **LW, tag="and so are you", cam2=kit.W(GW, 1.06),
       words=[("w:clean,", "CLEAN!", .28, .13, 1.1, "sun"), ("w:you!", "YOU TOO!", .6, .13, 1.1, "sun")],
       fx=[*DANCE(*FRIENDS, amp=26), *[JUMP(w, "w:you!", 60, 1) for w in FRIENDS], SCRUB("b:0", n=7), WAVE("w:so", n=13), TRUNK("w:you!", -70)]),
     G("batheve", GL, "~", tag="ending 1", cam2=kit.W(GL, 1.03), hide=LEFTY, words=[("b:0", "SPLISH!", .5, .15, 1.0, "sun")],
       fx=DANCE("mango", "tumble", "poppy", amp=30) + [SCRUB("b:0", n=9), TRUNK("b:2", -70)]),
-    G("batheve", GR, "~", tag="ending 2", cam2=kit.W(GR, 1.03), hide=RIGHTY, words=[("b:0", "SPLASH!", .5, .15, 1.0, "sun")],
+    G("batheve", GR, "~", tag="ending 2", cam2=kit.W(GR, 1.03), hide=RIGHTY, words=[("b:0", "SPLASH!", .38, .17, 1.0, "sun")],
       fx=DANCE("clover", "sandy", "tula", amp=30) + [JUMP("clover", "b:2", 90, 1), JUMP("tula", "b:3", 60, 1), JUMP("sandy", "b:4", 70, 1)]),
-    G("batheve", MC, "~", tag="ending 3", hide=FRIENDS, words=[("b:0", "SCRUB!", .2, .36, 1.0, "sun"), ("b:2", "SHAKE!", .8, .36, 1.0, "sun")], fx=[SHAKE("b:2", "milo-body", 11, 8), STILL("b:4", "milo-body")]),
+    G("batheve", MC, "~", tag="ending 3", hide=FRIENDS, words=[("b:0", "SCRUB!", .2, .36, .8, "sun"), ("b:2", "SHAKE!", .8, .36, .8, "sun")], fx=[SHAKE("b:2", "milo-body", 11, 8), STILL("b:4", "milo-body")]),
     G("batheve", GW, "~", tag="ending 4", cam2=kit.W(GW, 1.04), words=[("b:0", "SQUEAKY CLEAN!", .44, .13, 1.0, "sun")],
       fx=[*[JUMP(w, "b:0", 80, 1) for w in FRIENDS], *SWAY(*FRIENDS, deg=4, at="b:2"), WAVE("b:1", n=9), TRUNK("b:1", -60)]),
 ]
 
 SHOTS = [
     S("waterhole", (1040, 590, 1560), HOOK, q=True, tag="hook", cam2=(1040, 590, 1480), props=[POOL, JET()], words=[("w:clean?", "HOW?", .25, .2, 1.1, "sun")],
-      fx=[TRUNK(0, -130, d=.05), SHOW(.1, "jet"), EARS(.3, n=21), ("hop", "w:sing", "milo")]),
-    *intro_shots(),
+      fx=[TRUNK(0, -130, d=.05), SHOW(.1, "jet"), FLOW(), EARS(.3, n=21), ("hop", "w:sing", "milo")]),
+    *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # on a cut: the iris's disc stood on the picture (stills)
     *SONG_SHOTS,
     S("batheve", C("batheve", "milo", "body", 1080), SUBSCRIBE_LINE, tag="goodbye: like and subscribe", hide=FRIENDS, cam2=C("batheve", "milo", "body", 890),
       fx=[("hop", "w:Thank", "milo"), ("hop", "w:like:2", "milo"), ("hop", "w:subscribe,", "milo"), ("hop", "w:See", "milo")], words=[("w:Thank", "THANK YOU!", .71, .25, .72, "sun"), ("w:like:2", "LIKE!", .25, .58, .9, "pill"), ("w:See", "SEE YOU!", .27, .34, .66, "sun")]),
@@ -211,6 +212,6 @@ SHOTS = [
 ]
 SHORTS = []
 THUMBS = {
-    "zm_ep03": {"place": "waterhole", "cam": (900, 560, 1240), "actors": [("tumble", 760, 900, .8, False, "")], "props": [(A.jet, 1172, 412, 1.25)],
-                "words": [("SPLASH!", 430, 190, 200, "sun", -4)]},
+    "zm_ep03": {"place": "waterhole", "cam": (900, 590, 1300), "actors": [("tumble_up", 760, 900, .8, False, "")], "props": [(A.jet, 1172, 412, 1.25)],
+                "words": [("SPLASH!", 1430, 830, 200, "sun", -4)]},
 }

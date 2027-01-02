@@ -36,6 +36,10 @@ art2.RIGS["mango_comb"] = dict(art2.RIGS["monkey"], build=lambda p: _front_arm(p
 for _k in ("mango_wash", "mango_comb"): kit.PT[_k] = kit.PT["monkey"]; kit.BOX[_k] = kit.BOX["monkey"]
 
 
+art2.RIGS["tumble_up"] = dict(art2.RIGS["tumble"], build=lambda p: art2.elephant(p, calf=True).replace(f'<g id="{p}-trunk">', f'<g id="{p}-trunk" transform="rotate(-130 392 -430)">'))      # for the thumbnail
+kit.PT["tumble_up"] = kit.PT["tumble"]; kit.BOX["tumble_up"] = kit.BOX["tumble"]
+
+
 def hazel_scr(pid):
     svg = art2.hedgehog(pid); c = art2.HOG; ln = c["line"]; bl = f'<g id="{pid}-bl">'; i = svg.index(bl); j = svg.index('</g>', i) + 4
     d = "M-96 -30 C-70 -50 -30 -40 -6 -76"
@@ -89,9 +93,9 @@ def _drop(x, y, s=1.0, rot=0):
 
 def jet(p):
     """Water out of a raised trunk tip at (0, 0): it goes up, over to the left and falls on the back. About 420 wide."""
-    arcs = "".join(f'<path d="M0 0 C{-30 - k * 24} {-150 - k * 16} {-190 - k * 40} {-170 - k * 12} {-230 - k * 62} {60 + k * 8}" stroke="{c}" stroke-width="{w}" fill="none" stroke-linecap="round" stroke-dasharray="{da}"/>'
-                   for k, (c, w, da) in enumerate(((WATER, 26, "60 20"), ("#bfe6ff", 16, "40 24"), (WATER, 22, "50 26"))))
-    drops = "".join(_drop(x, y, s) for x, y, s in ((-180, 70, .6), (-250, 110, .7), (-320, 80, .6), (-380, 120, .55), (-120, -20, .5), (-430, 60, .5)))
+    arcs = "".join(f'<path d="M0 0 C{-30 - k * 14} {-140 - k * 14} {-300 - k * 50} {-190 - k * 14} {-390 - k * 52} {78 + k * 4}" stroke="{c}" stroke-width="{w}" fill="none" stroke-linecap="round" stroke-dasharray="{da}"/>'
+                   for k, (c, w, da) in enumerate(((WATER, 24, "60 20"), ("#bfe6ff", 15, "40 24"), (WATER, 20, "50 26"))))
+    drops = "".join(_drop(x, y, s) for x, y, s in ((-350, 110, .6), (-420, 140, .7), (-490, 108, .55), (-385, 30, .5)))
     return f'<g id="{p}">{arcs}{drops}</g>'
 
 

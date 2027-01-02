@@ -26,3 +26,11 @@ Session session_014CFVfVUfHvazeoADtAGsPW (song task of Bloop's Color Lab, Jan 1 
   Pace: longest stretch 5.0 s; the mark is on all through; no clicks, no silences, -13.7 LUFS, true peak -0.9 dB, C major. Measured, not heard.
 - **Upload:** 8wVNJU-mYFw, scheduled for Jan 3 2027, 1:50 PM ET on Bloop's Color Lab, made for kids, own thumbnail accepted (no phone question on this channel).
   Studio warns "We're still checking your content" when Schedule is pressed before its checks end: "Got it", then read the Restrictions column later.
+
+## Version 2 (Jan 1 2027, from 8:30 PM ET, https://claude.ai/code/session_014CFVfXPPbm5BtEgWwYdwVu)
+Owner, 8:23 PM: "make sure the other YouTube channels videos follow the same standards of opening intro and closing screens and animated zoo? Like bloops lab for exemple video uploaded today does not have that";
+8:26 PM: like and subscribe, "Yes, same as the Zoo".
+- New: `intro_bloop.py` + `score_bsintro.py`, after the hook and as the last four shots; the goodbye now says "Hooray, friends! What color can you find today?", then Bloop asks to like and subscribe. The song and its shots are unchanged.
+- Caught on a still: two word pops in the same place ("THANK YOU!" and "SEE YOU!") lay on top of each other; words stay until the shot ends. The second one is gone.
+- File: 3840x2160, 158.1 s, AV1 38 MB. Frames of every shot looked at; pace: longest stretch 4.8 s; both screens found by `bookends.py check --channel bloop`; review.py PASS. Sound measured, not heard: -13.8 LUFS, true
+  peak -1.2 dB, no clicks, no silences.

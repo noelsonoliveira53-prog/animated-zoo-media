@@ -18,6 +18,7 @@ FACTS, read on Jan 1 2027 (about 7:05-7:15 PM ET) through the session's page rea
 import sys, os, json
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
 import art, art2, art_truck as T
+from intro_truck import TRUCK_INTRO_STAGES, TRUCK_SUBSCRIBE_LINE, truck_intro_shots
 from kit import Kit, prop, S, W
 
 SG = json.load(open(os.path.join(HERE, "songs", "ts_ep01_timing.json"))); B = 60 / SG["bpm"]
@@ -25,7 +26,7 @@ GROUP = [("dot", "dot", 345, 938, .62), ("bolt", "bolt", 850, 946, .68), ("rosie
 TOW = lambda x, y=940, s=.68: [("dot", "dot", round(x - 682 * s), y, s), ("bolt", "bolt_tow", x, y, s)]      # Dot's front wheels sit on the lift
 KIDS = [("kid_a", "kid_a", 420, 868, .95), ("tess", "tess", 690, 862, 1.05), ("kid_b", "kid_b", 950, 868, .95), ("bolt", "bolt", 1440, 946, .66)]
 STAGES = {"tt_town": GROUP, "tt_eve": GROUP, "tt_park": KIDS, "tt_street": [("dot", "dot", 900, 940, .8)], "tt_sea": [("rosie", "rosie", 1180, 940, .66)],
-          "tt_shop": [("dot", "dot", 560, 940, .66), ("bolt", "bolt", 1130, 946, .7), ("tess", "tess", 1520, 862, .8)]}
+          "tt_shop": [("dot", "dot", 560, 940, .66), ("bolt", "bolt", 1130, 946, .7), ("tess", "tess", 1520, 862, .8)], **TRUCK_INTRO_STAGES}
 K = Kit(STAGES); C = K.C
 GW = (960, 690, 1840)
 ALL = ["bolt", "dot", "rosie", "kid_a", "kid_b", "tess", "minty"]
@@ -42,7 +43,7 @@ UPSET = [TILT(0, d=.01), LIFT(0, d=.01)]          # Dot is already on the lift
 def FLASH(at="b:0", n=6, who="bolt"):             # the two roof lights in turn, one on each beat (about 1.9 a second, never faster)
     k0 = int(at.split(":")[1])
     return [("to", f"b:{k0 + k + off}", f"#{{p}}{who}-glow{side}", {"opacity": o, "duration": .06}, "a yellow light flashes" if o else "") for k in range(0, 2 * n, 2) for side, on in (("L", 0), ("R", 1)) for off, o in ((on, 1), (on + 1, 0))]
-HORN = lambda at, who="bolt": ("fromto", at, f"#{{p}}{who}-horn", {"opacity": 1, "scale": .6, "transformOrigin": "0% 50%"}, {"opacity": 0, "scale": 1.15, "duration": .45, "ease": "power1.in"}, "beep")
+HORN = lambda at, who="bolt": ("to", at, f"#{{p}}{who}-horn", {"keyframes": [{"opacity": 1, "scale": .6, "transformOrigin": "0% 50%", "duration": .01}, {"opacity": 0, "scale": 1.15, "duration": .45, "ease": "power1.in"}]}, "beep")      # "to" with keyframes: a fromTo shows its start state from the first frame of the shot
 MIRROR = lambda at, who="bolt", n=3: [("to", at, f"#{{p}}{who}-m{k}", {"rotation": a, "transformOrigin": o, "duration": .16, "yoyo": True, "repeat": 2 * n - 1}, "") for k, a, o in (("l", 24, "100% 60%"), ("r", -24, "0% 60%"))]
 ARM = lambda at, who, l, r, d=.25: [("to", at, f"#{{p}}{who}-al", {"rotation": l, "svgOrigin": "-44 -196", "duration": d, "ease": "back.out(1.5)"}, f"{who} moves the arms"), ("to", at, f"#{{p}}{who}-ar", {"rotation": r, "svgOrigin": "44 -196", "duration": d, "ease": "back.out(1.5)"}, "")]
 UP = lambda at, who: ARM(at, who, 112, -112)
@@ -68,7 +69,7 @@ BED = lambda at, d, slide=-320, deg=-19.5: [("to", at, "#{p}rosie-beds", {"x": s
 SPIN = lambda at, d, turns=2: ("to", at, "#{p}rosie-drum", {"rotation": -360 * turns, "svgOrigin": T.DRUM, "duration": d, "ease": "none"}, "the winch winds")
 CABLE = ("to", 0, "#{p}rosie-cable", {"opacity": 1, "duration": .01}, "")
 
-EP = {"id": "ts_ep01", "kind": "song", "nest": True, "beat": True, "intro": False, "wm": "brand/truck", "voice": "af_bella", "speed": .95, "gap": .3, "music": .5, "lead_in": .25, "tail": 1.0,
+EP = {"id": "ts_ep01", "kind": "song", "nest": True, "beat": True, "intro": True, "wm": "brand/truck", "voice": "af_bella", "speed": .95, "gap": .3, "music": .5, "lead_in": .25, "tail": 1.0,
       "cast": {"bolt": {"voice": "af_bella", "speed": .95}},
       "song": {"audio": "songs/ts_ep01.mp3", "timing": "songs/ts_ep01_timing.json"},
       "title": "What Does a Tow Truck Do? Sing With Bolt", "thumb_text": "LIFT IT UP!", "series": "Sing With Bolt",
@@ -150,11 +151,15 @@ SONG_SHOTS = [
 ]
 
 SHOTS = [
-    S("tt_town", (880, 700, 1320), "What does a tow truck do? I'm Bolt! Sing with me!", who="bolt", q=True, tag="hook", hide=["dot", "rosie", "kid_a"], actors=[("bolt", "bolt", 1125, 946, .84)], props=[prop("card", T.name_card, 474, 560, .68)], cam2=(880, 700, 1260),
-      fx=[("fromto", 0, "#{p}card_w", {"scale": .9, "transformOrigin": "50% 50%"}, {"scale": 1, "duration": .4, "ease": "back.out(2)"}, "the name card"), ("hop", "w:Bolt!", "bolt"), *MIRROR("w:Sing")]),
+    S("tt_town", (880, 700, 1320), "What does a tow truck do? I'm Bolt! Sing with me!", who="bolt", q=True, tag="hook", hide=["dot", "rosie", "kid_a"], actors=[("bolt", "bolt", 1125, 946, .84)], cam2=(880, 700, 1260),
+      words=[("w:tow", "TOW TRUCK?", .24, .24, .8, "sun")],
+      fx=[("hop", "w:Bolt!", "bolt"), *MIRROR("w:Sing")]),
+    *truck_intro_shots(),
     *SONG_SHOTS,
-    S("tt_eve", (930, 720, 1120), "Thank you for singing with me! Beep, beep! See you next time!", who="bolt", tag="goodbye", hide=["dot", "rosie", "kid_a"], cam2=(930, 720, 1040), words=[("w:Thank", "THANK YOU!", .26, .24, .75, "sun"), ("w:See", "SEE YOU!", .82, .22, .7, "pill")],
-      fx=[("hop", "w:Thank", "bolt"), HORN("w:Beep,"), HORN("w:beep:2"), *MIRROR("w:See", n=4)]),
+    S("tt_eve", (930, 720, 1120), TRUCK_SUBSCRIBE_LINE, who="bolt", tag="goodbye: like and subscribe", hide=["dot", "rosie", "kid_a"], cam2=(930, 720, 1040),
+      words=[("w:Thank", "THANK YOU!", .26, .24, .75, "sun"), ("w:See", "SEE YOU!", .82, .22, .7, "pill")],
+      fx=[("hop", "w:Thank", "bolt"), *BOB("bolt", amp=10, at="b:2", n=3), HORN("w:like:2"), HORN("w:subscribe."), *[("to", "w:subscribe.", f"#{{p}}bolt-glow{k}", {"keyframes": [{"opacity": 1, "duration": .12}, {"opacity": 1, "duration": .8}, {"opacity": 0, "duration": .25}]}, "his roof lights come on" if k == "L" else "") for k in "LR"], *MIRROR("w:See", n=4)]),
+    *truck_intro_shots(close=True),      # the closing screen
 ]
 SHORTS = []
 THUMBS = {"ts_ep01": {"place": "tt_street", "cam": (790, 715, 1260), "actors": [("dot", 470, 940, .88, False, "gsap.set('#P-tilt',{rotation:-9,svgOrigin:'-230 -54'});"), ("bolt_tow", 1070, 940, .88, False, "gsap.set('#P-lift',{y:-52});gsap.set('#P-jaw',{opacity:1});")],

@@ -4,7 +4,7 @@
  "duration": 115,
  "bpm": 116,
  "key": "C Major",
- "seed": 3201,
+ "seed": 3202,
  "who_map": {},
  "meta": {
   "title": "What Color Am I? Mixing Colors Song | Sing With Bloop",
@@ -13,6 +13,13 @@
   "thumb_text": "SWIRL IT!",
   "facts": "red+yellow=orange, yellow+blue=green, red+blue=purple (paint). Named on Dec 18 2026: Smithsonian Hirshhorn 'Red, Yellow, Blue'; Royal Academy 'make a colour wheel'. Read them again on the day.",
   "from": "the plan 'Bloop's Color Lab: 2D song channel plan', Dec 18 2026: https://claude.ai/artifact/4uqLFbAgup4XHRAxqbA1mU",
-  "status": "written, not sung"
+  "status": "sung Jan 1 2027",
+  "takes": {
+   "a": 3201,
+   "b": 3202,
+   "c": 3203
+  },
+  "chosen": "b",
+  "why": "25 of 25 lines heard as written, nothing extra, heard_mean 0.989, beat_fit 2.9 ms (a: 17 s of music after the last line; c: an extra 'Thanks for watching!')"
  }
 }

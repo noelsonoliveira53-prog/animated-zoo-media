@@ -901,3 +901,4 @@
 | 2027-01-01 | cartoon/gc_ep31_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2027-01-01 | cartoon/gc_ep31_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2027-01-02 | cartoon/gc_ep31_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2027-01-02 | cartoon/za_ep80.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |

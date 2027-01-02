@@ -361,7 +361,7 @@ SHOTS = [
       part=3, tag="Clover: just right for a lamb", fx=[RAINFX(), ("face", 0.02, "clover", "happy"), ("nod", "w:barn,", "clover"), ("lookat", "w:wool.", "clover", 8), ("hop", "w:lamb!", "clover")],
       words=[("w:barn,", "COSY BARN!", .77, .42, .55, "sun", (.5, .3), .7), ("w:right", "JUST RIGHT!", .77, .58, .55, "pill", (.5, .4), .65)]),
     S("barn_rain", **MC("barn_rain", BARN, 800, 150), say="So that's how ducks stay dry. Zipped-up feathers, oil from near the tail, and warm, fluffy down underneath.",
-      part=3, tag="Milo: the answer", phold={"ZIPPED UP!": 1.3, "OIL!": 1.5}, fx=[RAINFX(), ("face", 0.02, "milo", "happy"), ("hop", "w:feathers,", "milo"), ("hop", "w:oil", "milo"), ("hop", "w:down", "milo")],
+      part=3, tag="Milo: the answer", phold={"ZIPPED UP!": 0.9, "OIL!": 1.5}, fx=[RAINFX(), ("face", 0.02, "milo", "happy"), ("hop", "w:feathers,", "milo"), ("hop", "w:oil", "milo"), ("hop", "w:down", "milo")],
       words=[("w:feathers,", "ZIPPED UP!", .78, .32, .5, "sun", (.5, .3), .55), ("w:oil", "OIL!", .78, .47, .6, "pill", (.5, .31), .8), ("w:down", "FLUFFY DOWN!", .78, .62, .45, "sun", (.5, .31), .6)]),
     S("barn_rain", (1080, 740, 1400), "And Pearl? She's found the biggest puddle on the farm. Splish, splash, splosh! What a lovely day, for a duck!", part=3,
       tag="Pearl in the puddle (part 3 ends)", cam2=(1120, 760, 1240), pcam=(1330, 820, 1150), pcam2=(1330, 820, 1210), actors=[CL(215, 905), MS(640, 912)], props=[prop("dw", A62.mamaduck_walk_l, 1340, 1010, .85), prop("sp", A62.splash, 1340, 1010, 1.2, True)],

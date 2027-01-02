@@ -789,3 +789,10 @@ Every review and every views check adds one concrete thing to do better. Before 
 - gc_ep31 render 1 (this session's): pace_check 8.5 s and 8.8 s on two Gizmo close-ups (GC 900 -> cam2 840 is too small a push-in to count). cam2 740 with words at .75-.8 gave 8.0 s. FIXED in that render; whether the uploaded file has it was not checked.
 - gc_ep31 9:16: MORE AIR touched the left edge, PINPOINT / DISK touched the edge and each other. FIXED (stills).
 - LEFT: the LOW! word overlaps the top of the overhead star on the horizon board (16:9, 5:20); the quiz place's white arc at the top right.
+
+## 2027-01-02: Sing With Milo (2D), zm_ep03 (full note: docs/cartoon/runs/zm_ep03.md)
+- 2027-01-02: A cue like "w:(Wash," does not find the word in brackets: brackets are dropped, so it fires on the first "Wash". zm_ep02's bridge words (FLAP!, HUG!, PUFF!) came early for this reason. Write "w:wash:2", ":3", ":4". FIXED in zm_ep03 (frames); zm_ep02 stays as uploaded.
+- 2027-01-02: Every new helper that sends water, drops or stars at a character is looked at in a still first: they landed on Tumble's ear, Poppy's face and Mango's eye. FIXED (stills, frames).
+- 2027-01-02: The iris wipe's disc goes away when the intro enters on a cut: `*[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())]` at BOTH ends. FIXED (frames).
+- 2027-01-02: A `--draft` render (10 min for 3 min of film) + pace_check before the 4K render: no 4K render was lost this time. Keep it in the song run.
+- 2027-01-02: LEFT: a snow puff drawn in front passes over Poppy's mouth for about a second as she rolls.

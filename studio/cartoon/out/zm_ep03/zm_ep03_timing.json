@@ -1,0 +1,4683 @@
+{
+ "id": "zm_ep03",
+ "total": 180.745875,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375,
+  95.0,
+  95.625,
+  96.25,
+  96.875,
+  97.5,
+  98.125,
+  98.75,
+  99.375,
+  100.0,
+  100.625,
+  101.25,
+  101.875,
+  102.5,
+  103.125,
+  103.75,
+  104.375,
+  105.0,
+  105.625,
+  106.25,
+  106.875,
+  107.5,
+  108.125,
+  108.75,
+  109.375,
+  110.0,
+  110.625,
+  111.25,
+  111.875,
+  112.5,
+  113.125,
+  113.75,
+  114.375,
+  115.0,
+  115.625,
+  116.25,
+  116.875,
+  117.5,
+  118.125,
+  118.75,
+  119.375,
+  120.0,
+  120.625,
+  121.25,
+  121.875,
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5,
+  158.125,
+  158.75,
+  159.375,
+  160.0,
+  160.625,
+  161.25,
+  161.875,
+  162.5,
+  163.125,
+  163.75,
+  164.375,
+  165.0,
+  165.625,
+  166.25,
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125,
+  173.75,
+  174.375,
+  175.0,
+  175.625,
+  176.25,
+  176.875,
+  177.5,
+  178.125,
+  178.75,
+  179.375,
+  180.0,
+  180.625
+ ],
+ "plan": {
+  "length": 180.7,
+  "shots": 47,
+  "visual_changes": 427,
+  "mean_gap": 0.42,
+  "longest_gap": 4.04,
+  "longest_gap_at": 155.9,
+  "over_6s": [],
+  "places": [
+   "waterhole",
+   "intro_gate",
+   "intro_logo",
+   "bathzoo",
+   "jungle",
+   "bathmeadow",
+   "reef",
+   "arctic",
+   "birdbath",
+   "nightforest",
+   "batheve"
+  ],
+  "picture_boards": [],
+  "questions": 1,
+  "longest_without_question": 180.7,
+  "first_words_at": 0.42,
+  "shot_mean": 3.85,
+  "main_intro": {
+   "at": [
+    5.0,
+    165.0
+   ],
+   "seconds": 30.3
+  },
+  "song": {
+   "starts": 19.5,
+   "seconds": 135.9,
+   "bpm": 116.0,
+   "lines": 33,
+   "shots": 37,
+   "singer": "the song engine's sung vocal (ACE-Step), not a voice synthesized onto notes"
+  },
+  "fails": [],
+  "words_placed": "46/46",
+  "sync": {
+   "pauses_checked": 4,
+   "onset_err_mean_ms": 22.5,
+   "onset_err_max_ms": 30.0,
+   "suspect_words": [],
+   "cuts": 46,
+   "cuts_on_the_half_beat": 43,
+   "songs_entering_on_a_beat": "6/6",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   0.0,
+   "new place",
+   "the water hole hook"
+  ],
+  [
+   0.1,
+   "picture",
+   "jet"
+  ],
+  [
+   0.3,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   0.93,
+   "word",
+   "HOW?"
+  ],
+  [
+   2.12,
+   "action",
+   "milo hops"
+  ],
+  [
+   5.0,
+   "action",
+   "a hot-air balloon rises far away"
+  ],
+  [
+   5.0,
+   "action",
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   5.0,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   5.0,
+   "new place",
+   "the zoo gate (main intro) INTRO 1: the sky"
+  ],
+  [
+   5.05,
+   "action",
+   "Milo flies across the sky, under the sun"
+  ],
+  [
+   5.8,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   8.44,
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
+  ],
+  [
+   8.63,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   8.91,
+   "action",
+   "a flower pops up"
+  ],
+  [
+   8.94,
+   "action",
+   "mango pops up"
+  ],
+  [
+   9.26,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   9.38,
+   "action",
+   "Milo swoops in and lands on the arch"
+  ],
+  [
+   9.57,
+   "action",
+   "tula pops up"
+  ],
+  [
+   9.88,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   10.0,
+   "action",
+   "sandy nods"
+  ],
+  [
+   10.0,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   10.19,
+   "action",
+   "clover pops up"
+  ],
+  [
+   10.31,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   10.31,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   10.51,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   10.78,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   11.25,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   11.56,
+   "action",
+   "out of the flash"
+  ],
+  [
+   11.56,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   11.56,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   11.75,
+   "action",
+   "the badge pops"
+  ],
+  [
+   12.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   12.48,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   12.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   12.79,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   12.95,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   13.1,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   13.26,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   13.41,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   13.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   13.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   13.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   13.75,
+   "action",
+   "a firework"
+  ],
+  [
+   13.75,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   13.91,
+   "action",
+   "a firework"
+  ],
+  [
+   14.06,
+   "action",
+   "confetti"
+  ],
+  [
+   14.06,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   14.16,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   14.37,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   14.49,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   14.69,
+   "action",
+   "a firework"
+  ],
+  [
+   14.88,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   15.19,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   15.31,
+   "action",
+   "a firework"
+  ],
+  [
+   15.5,
+   "action",
+   "mango pops up"
+  ],
+  [
+   15.5,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   15.82,
+   "action",
+   "clover pops up"
+  ],
+  [
+   15.82,
+   "action",
+   "tula pops up"
+  ],
+  [
+   15.94,
+   "action",
+   "a firework"
+  ],
+  [
+   16.13,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   16.25,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   16.41,
+   "action",
+   "a firework"
+  ],
+  [
+   16.88,
+   "action",
+   "a firework"
+  ],
+  [
+   16.88,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   17.0,
+   "action",
+   "T word lights up"
+  ],
+  [
+   17.02,
+   "action",
+   "a firework"
+  ],
+  [
+   17.14,
+   "action",
+   "A word lights up"
+  ],
+  [
+   17.73,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   18.15,
+   "action",
+   "Milo flips"
+  ],
+  [
+   18.15,
+   "action",
+   "a firework"
+  ],
+  [
+   18.15,
+   "action",
+   "confetti"
+  ],
+  [
+   18.15,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   18.15,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   18.15,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   18.27,
+   "action",
+   "a firework"
+  ],
+  [
+   18.45,
+   "action",
+   "a firework"
+  ],
+  [
+   18.45,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   18.57,
+   "action",
+   "a firework"
+  ],
+  [
+   19.55,
+   "new place",
+   "bath day at the zoo gate chorus 1 1"
+  ],
+  [
+   19.67,
+   "action",
+   "clover dances"
+  ],
+  [
+   19.67,
+   "action",
+   "hazel dances"
+  ],
+  [
+   19.67,
+   "action",
+   "mango dances"
+  ],
+  [
+   19.67,
+   "action",
+   "mango scrubs"
+  ],
+  [
+   19.67,
+   "action",
+   "poppy dances"
+  ],
+  [
+   19.67,
+   "action",
+   "sandy dances"
+  ],
+  [
+   19.67,
+   "action",
+   "tula dances"
+  ],
+  [
+   19.67,
+   "action",
+   "tumble dances"
+  ],
+  [
+   20.57,
+   "word",
+   "CLEAN?"
+  ],
+  [
+   22.65,
+   "word",
+   "CLEAN?"
+  ],
+  [
+   23.55,
+   "new shot",
+   "bath day at the zoo gate chorus 1 2"
+  ],
+  [
+   23.81,
+   "action",
+   "clover dances"
+  ],
+  [
+   23.81,
+   "action",
+   "sandy dances"
+  ],
+  [
+   23.81,
+   "action",
+   "tula dances"
+  ],
+  [
+   25.81,
+   "picture",
+   "sh"
+  ],
+  [
+   25.81,
+   "word",
+   "SQUEAKY!"
+  ],
+  [
+   26.77,
+   "action",
+   "clover jumps"
+  ],
+  [
+   26.77,
+   "word",
+   "CLEAN!"
+  ],
+  [
+   27.69,
+   "new shot",
+   "bath day at the zoo gate chorus 1 3"
+  ],
+  [
+   27.94,
+   "action",
+   "mango scrubs"
+  ],
+  [
+   27.94,
+   "action",
+   "poppy dances"
+  ],
+  [
+   29.69,
+   "picture",
+   "su"
+  ],
+  [
+   29.69,
+   "word",
+   "1"
+  ],
+  [
+   30.51,
+   "word",
+   "2"
+  ],
+  [
+   30.91,
+   "word",
+   "3"
+  ],
+  [
+   31.56,
+   "new shot",
+   "bath day at the zoo gate chorus 1 4"
+  ],
+  [
+   33.59,
+   "action",
+   "milo hops"
+  ],
+  [
+   34.03,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   37.0,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   37.0,
+   "new place",
+   "the water hole Tumble lifts his trunk"
+  ],
+  [
+   37.15,
+   "word",
+   "TUMBLE!"
+  ],
+  [
+   37.25,
+   "action",
+   "tumble dances"
+  ],
+  [
+   37.51,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   39.06,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   39.06,
+   "new shot",
+   "the water hole Tumble sprays his back"
+  ],
+  [
+   39.29,
+   "picture",
+   "jet"
+  ],
+  [
+   39.29,
+   "word",
+   "SPRAY!"
+  ],
+  [
+   40.15,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   41.13,
+   "new place",
+   "the green jungle her friend picks"
+  ],
+  [
+   41.39,
+   "action",
+   "her friend picks"
+  ],
+  [
+   41.39,
+   "word",
+   "MANGO!"
+  ],
+  [
+   42.03,
+   "picture",
+   "fl"
+  ],
+  [
+   42.25,
+   "action",
+   "bits fall out of the fur"
+  ],
+  [
+   43.2,
+   "action",
+   "her friend picks"
+  ],
+  [
+   43.2,
+   "new shot",
+   "the green jungle clean fur"
+  ],
+  [
+   43.46,
+   "action",
+   "mango sways"
+  ],
+  [
+   44.41,
+   "picture",
+   "sh"
+  ],
+  [
+   44.89,
+   "word",
+   "ALL CLEAN!"
+  ],
+  [
+   45.27,
+   "new place",
+   "bath day at the zoo gate who is clean 1"
+  ],
+  [
+   45.53,
+   "word",
+   "WHO?"
+  ],
+  [
+   47.53,
+   "word",
+   "WHO?"
+  ],
+  [
+   49.41,
+   "new shot",
+   "bath day at the zoo gate shake it off"
+  ],
+  [
+   49.45,
+   "action",
+   "clover shakes"
+  ],
+  [
+   49.45,
+   "action",
+   "hazel shakes"
+  ],
+  [
+   49.45,
+   "action",
+   "mango shakes"
+  ],
+  [
+   49.45,
+   "action",
+   "poppy shakes"
+  ],
+  [
+   49.45,
+   "action",
+   "sandy shakes"
+  ],
+  [
+   49.45,
+   "action",
+   "tula shakes"
+  ],
+  [
+   49.45,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   49.45,
+   "action",
+   "tumble shakes"
+  ],
+  [
+   49.45,
+   "word",
+   "SHAKE!"
+  ],
+  [
+   51.67,
+   "action",
+   "clover dances"
+  ],
+  [
+   51.67,
+   "action",
+   "hazel dances"
+  ],
+  [
+   51.67,
+   "action",
+   "mango dances"
+  ],
+  [
+   51.67,
+   "action",
+   "poppy dances"
+  ],
+  [
+   51.67,
+   "action",
+   "sandy dances"
+  ],
+  [
+   51.67,
+   "action",
+   "tula dances"
+  ],
+  [
+   51.67,
+   "action",
+   "tumble dances"
+  ],
+  [
+   54.58,
+   "new place",
+   "bath day on the meadow chorus 2 1"
+  ],
+  [
+   54.84,
+   "action",
+   "clover dances"
+  ],
+  [
+   54.84,
+   "action",
+   "hazel dances"
+  ],
+  [
+   54.84,
+   "action",
+   "mango dances"
+  ],
+  [
+   54.84,
+   "action",
+   "mango scrubs"
+  ],
+  [
+   54.84,
+   "action",
+   "poppy dances"
+  ],
+  [
+   54.84,
+   "action",
+   "sandy dances"
+  ],
+  [
+   54.84,
+   "action",
+   "tula dances"
+  ],
+  [
+   54.84,
+   "action",
+   "tumble dances"
+  ],
+  [
+   55.73,
+   "word",
+   "CLEAN?"
+  ],
+  [
+   57.79,
+   "word",
+   "CLEAN?"
+  ],
+  [
+   58.72,
+   "new shot",
+   "bath day on the meadow chorus 2 2"
+  ],
+  [
+   58.98,
+   "action",
+   "clover dances"
+  ],
+  [
+   58.98,
+   "action",
+   "sandy dances"
+  ],
+  [
+   58.98,
+   "action",
+   "tula dances"
+  ],
+  [
+   60.99,
+   "picture",
+   "sh"
+  ],
+  [
+   60.99,
+   "word",
+   "SQUEAKY!"
+  ],
+  [
+   61.93,
+   "action",
+   "clover jumps"
+  ],
+  [
+   61.93,
+   "word",
+   "CLEAN!"
+  ],
+  [
+   62.86,
+   "new shot",
+   "bath day on the meadow chorus 2 3"
+  ],
+  [
+   63.12,
+   "action",
+   "mango scrubs"
+  ],
+  [
+   63.12,
+   "action",
+   "poppy dances"
+  ],
+  [
+   64.67,
+   "picture",
+   "su"
+  ],
+  [
+   64.67,
+   "word",
+   "1"
+  ],
+  [
+   65.67,
+   "word",
+   "2"
+  ],
+  [
+   66.05,
+   "word",
+   "3"
+  ],
+  [
+   66.74,
+   "new shot",
+   "bath day on the meadow chorus 2 4"
+  ],
+  [
+   68.75,
+   "action",
+   "milo hops"
+  ],
+  [
+   69.17,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   71.91,
+   "new place",
+   "the coral garden Tula and the fish come"
+  ],
+  [
+   72.23,
+   "word",
+   "TULA!"
+  ],
+  [
+   73.31,
+   "action",
+   "f1 moves"
+  ],
+  [
+   73.31,
+   "action",
+   "f2 moves"
+  ],
+  [
+   73.31,
+   "action",
+   "f3 moves"
+  ],
+  [
+   76.56,
+   "action",
+   "f1 nibbles"
+  ],
+  [
+   76.56,
+   "action",
+   "f2 nibbles"
+  ],
+  [
+   76.56,
+   "action",
+   "f3 nibbles"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the coral garden the fish nibble her shell"
+  ],
+  [
+   76.89,
+   "action",
+   "a tuft comes off"
+  ],
+  [
+   77.33,
+   "action",
+   "a tuft comes off"
+  ],
+  [
+   77.33,
+   "word",
+   "NIBBLE!"
+  ],
+  [
+   78.01,
+   "action",
+   "a tuft comes off"
+  ],
+  [
+   78.35,
+   "action",
+   "a tuft comes off"
+  ],
+  [
+   78.91,
+   "picture",
+   "sh"
+  ],
+  [
+   80.44,
+   "new place",
+   "the snowy Arctic Poppy is wet"
+  ],
+  [
+   80.65,
+   "word",
+   "POPPY!"
+  ],
+  [
+   80.7,
+   "action",
+   "poppy walks"
+  ],
+  [
+   82.81,
+   "action",
+   "poppy shakes"
+  ],
+  [
+   82.81,
+   "picture",
+   "dr"
+  ],
+  [
+   84.58,
+   "new shot",
+   "the snowy Arctic Poppy rolls in the snow"
+  ],
+  [
+   84.81,
+   "picture",
+   "p1"
+  ],
+  [
+   84.81,
+   "word",
+   "ROLL!"
+  ],
+  [
+   84.84,
+   "action",
+   "rolly sways"
+  ],
+  [
+   85.75,
+   "picture",
+   "p2"
+  ],
+  [
+   86.77,
+   "picture",
+   "sh"
+  ],
+  [
+   86.77,
+   "word",
+   "DRY!"
+  ],
+  [
+   88.72,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   88.72,
+   "new place",
+   "the water hole wash your back"
+  ],
+  [
+   88.98,
+   "action",
+   "tumble dances"
+  ],
+  [
+   89.97,
+   "picture",
+   "j1"
+  ],
+  [
+   89.97,
+   "word",
+   "WASH!"
+  ],
+  [
+   90.31,
+   "picture",
+   "j2"
+  ],
+  [
+   90.31,
+   "word",
+   "WASH!"
+  ],
+  [
+   90.53,
+   "picture",
+   "j3"
+  ],
+  [
+   90.53,
+   "word",
+   "WASH!"
+  ],
+  [
+   90.79,
+   "new place",
+   "the green jungle comb your hair"
+  ],
+  [
+   91.05,
+   "action",
+   "comb combs"
+  ],
+  [
+   91.05,
+   "action",
+   "comb sways"
+  ],
+  [
+   92.01,
+   "word",
+   "COMB!"
+  ],
+  [
+   92.35,
+   "word",
+   "COMB!"
+  ],
+  [
+   92.61,
+   "word",
+   "COMB!"
+  ],
+  [
+   92.86,
+   "new place",
+   "the snowy Arctic roll your hands"
+  ],
+  [
+   93.12,
+   "action",
+   "rolly sways"
+  ],
+  [
+   95.13,
+   "picture",
+   "p1"
+  ],
+  [
+   95.13,
+   "word",
+   "ROLL!"
+  ],
+  [
+   95.87,
+   "picture",
+   "p2"
+  ],
+  [
+   95.87,
+   "word",
+   "ROLL!"
+  ],
+  [
+   96.19,
+   "word",
+   "ROLL!"
+  ],
+  [
+   96.74,
+   "new place",
+   "bath day on the meadow shake it dry"
+  ],
+  [
+   97.09,
+   "action",
+   "milo-body shakes"
+  ],
+  [
+   97.09,
+   "picture",
+   "dr"
+  ],
+  [
+   97.09,
+   "word",
+   "SHAKE!"
+  ],
+  [
+   100.05,
+   "action",
+   "milo hops"
+  ],
+  [
+   100.05,
+   "word",
+   "ALL DRY!"
+  ],
+  [
+   101.13,
+   "new place",
+   "the bird bath on the meadow Milo splashes"
+  ],
+  [
+   101.39,
+   "action",
+   "milo flaps"
+  ],
+  [
+   101.77,
+   "picture",
+   "s1"
+  ],
+  [
+   101.77,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   102.45,
+   "picture",
+   "s2"
+  ],
+  [
+   103.46,
+   "new shot",
+   "the bird bath on the meadow Milo shakes"
+  ],
+  [
+   103.59,
+   "action",
+   "milo-body shakes"
+  ],
+  [
+   103.59,
+   "picture",
+   "dr"
+  ],
+  [
+   104.23,
+   "action",
+   "milo flaps"
+  ],
+  [
+   104.85,
+   "picture",
+   "n1"
+  ],
+  [
+   104.85,
+   "word",
+   "LA LA!"
+  ],
+  [
+   105.49,
+   "new place",
+   "the night forest Hazel scratches"
+  ],
+  [
+   105.51,
+   "word",
+   "HAZEL!"
+  ],
+  [
+   105.85,
+   "action",
+   "Hazel scratches"
+  ],
+  [
+   106.63,
+   "action",
+   "she leans left"
+  ],
+  [
+   106.95,
+   "action",
+   "she leans right"
+  ],
+  [
+   107.34,
+   "new shot",
+   "the night forest Hazel is ready"
+  ],
+  [
+   107.59,
+   "picture",
+   "sh"
+  ],
+  [
+   107.6,
+   "action",
+   "hazel dances"
+  ],
+  [
+   108.99,
+   "word",
+   "READY!"
+  ],
+  [
+   109.41,
+   "new place",
+   "bath day at the zoo in the evening who is clean 2"
+  ],
+  [
+   109.61,
+   "word",
+   "WHO?"
+  ],
+  [
+   111.65,
+   "word",
+   "WHO?"
+  ],
+  [
+   113.55,
+   "new shot",
+   "bath day at the zoo in the evening it is you"
+  ],
+  [
+   114.71,
+   "action",
+   "milo hops"
+  ],
+  [
+   114.71,
+   "word",
+   "YOU!"
+  ],
+  [
+   116.69,
+   "action",
+   "milo hops"
+  ],
+  [
+   116.69,
+   "word",
+   "CLEAN!"
+  ],
+  [
+   119.24,
+   "new shot",
+   "bath day at the zoo in the evening chorus 3 1"
+  ],
+  [
+   119.5,
+   "action",
+   "clover dances"
+  ],
+  [
+   119.5,
+   "action",
+   "hazel dances"
+  ],
+  [
+   119.5,
+   "action",
+   "mango dances"
+  ],
+  [
+   119.5,
+   "action",
+   "mango scrubs"
+  ],
+  [
+   119.5,
+   "action",
+   "poppy dances"
+  ],
+  [
+   119.5,
+   "action",
+   "sandy dances"
+  ],
+  [
+   119.5,
+   "action",
+   "tula dances"
+  ],
+  [
+   119.5,
+   "action",
+   "tumble dances"
+  ],
+  [
+   120.89,
+   "word",
+   "CLEAN?"
+  ],
+  [
+   122.97,
+   "word",
+   "CLEAN?"
+  ],
+  [
+   123.89,
+   "new shot",
+   "bath day at the zoo in the evening chorus 3 2"
+  ],
+  [
+   124.15,
+   "action",
+   "clover dances"
+  ],
+  [
+   124.15,
+   "action",
+   "sandy dances"
+  ],
+  [
+   124.15,
+   "action",
+   "tula dances"
+  ],
+  [
+   126.17,
+   "picture",
+   "sh"
+  ],
+  [
+   126.17,
+   "word",
+   "SQUEAKY!"
+  ],
+  [
+   127.11,
+   "action",
+   "clover jumps"
+  ],
+  [
+   127.11,
+   "word",
+   "CLEAN!"
+  ],
+  [
+   128.03,
+   "new shot",
+   "bath day at the zoo in the evening chorus 3 3"
+  ],
+  [
+   128.29,
+   "action",
+   "mango scrubs"
+  ],
+  [
+   128.29,
+   "action",
+   "poppy dances"
+  ],
+  [
+   130.63,
+   "picture",
+   "su"
+  ],
+  [
+   130.63,
+   "word",
+   "1"
+  ],
+  [
+   130.93,
+   "word",
+   "2"
+  ],
+  [
+   131.17,
+   "word",
+   "3"
+  ],
+  [
+   131.91,
+   "new shot",
+   "bath day at the zoo in the evening chorus 3 4"
+  ],
+  [
+   133.95,
+   "action",
+   "milo hops"
+  ],
+  [
+   134.45,
+   "word",
+   "SING!"
+  ],
+  [
+   136.29,
+   "new shot",
+   "bath day at the zoo in the evening and so are you"
+  ],
+  [
+   136.56,
+   "action",
+   "clover dances"
+  ],
+  [
+   136.56,
+   "action",
+   "hazel dances"
+  ],
+  [
+   136.56,
+   "action",
+   "mango dances"
+  ],
+  [
+   136.56,
+   "action",
+   "mango scrubs"
+  ],
+  [
+   136.56,
+   "action",
+   "poppy dances"
+  ],
+  [
+   136.56,
+   "action",
+   "sandy dances"
+  ],
+  [
+   136.56,
+   "action",
+   "tula dances"
+  ],
+  [
+   136.56,
+   "action",
+   "tumble dances"
+  ],
+  [
+   137.41,
+   "word",
+   "CLEAN!"
+  ],
+  [
+   140.41,
+   "action",
+   "mango waves"
+  ],
+  [
+   143.51,
+   "action",
+   "clover jumps"
+  ],
+  [
+   143.51,
+   "action",
+   "hazel jumps"
+  ],
+  [
+   143.51,
+   "action",
+   "mango jumps"
+  ],
+  [
+   143.51,
+   "action",
+   "poppy jumps"
+  ],
+  [
+   143.51,
+   "action",
+   "sandy jumps"
+  ],
+  [
+   143.51,
+   "action",
+   "tula jumps"
+  ],
+  [
+   143.51,
+   "action",
+   "tumble jumps"
+  ],
+  [
+   143.51,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   143.51,
+   "word",
+   "YOU TOO!"
+  ],
+  [
+   144.58,
+   "new shot",
+   "bath day at the zoo in the evening ending 1"
+  ],
+  [
+   144.84,
+   "action",
+   "mango dances"
+  ],
+  [
+   144.84,
+   "action",
+   "mango scrubs"
+  ],
+  [
+   144.84,
+   "action",
+   "poppy dances"
+  ],
+  [
+   144.84,
+   "action",
+   "tumble dances"
+  ],
+  [
+   144.84,
+   "word",
+   "SPLISH!"
+  ],
+  [
+   145.87,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   147.17,
+   "new shot",
+   "bath day at the zoo in the evening ending 2"
+  ],
+  [
+   147.43,
+   "action",
+   "clover dances"
+  ],
+  [
+   147.43,
+   "action",
+   "sandy dances"
+  ],
+  [
+   147.43,
+   "action",
+   "tula dances"
+  ],
+  [
+   147.43,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   148.46,
+   "action",
+   "clover jumps"
+  ],
+  [
+   148.98,
+   "action",
+   "tula jumps"
+  ],
+  [
+   149.5,
+   "action",
+   "sandy jumps"
+  ],
+  [
+   149.75,
+   "new shot",
+   "bath day at the zoo in the evening ending 3"
+  ],
+  [
+   150.01,
+   "word",
+   "SCRUB!"
+  ],
+  [
+   151.05,
+   "action",
+   "milo-body shakes"
+  ],
+  [
+   151.05,
+   "word",
+   "SHAKE!"
+  ],
+  [
+   152.6,
+   "action",
+   "clover jumps"
+  ],
+  [
+   152.6,
+   "action",
+   "hazel jumps"
+  ],
+  [
+   152.6,
+   "action",
+   "mango jumps"
+  ],
+  [
+   152.6,
+   "action",
+   "poppy jumps"
+  ],
+  [
+   152.6,
+   "action",
+   "sandy jumps"
+  ],
+  [
+   152.6,
+   "action",
+   "tula jumps"
+  ],
+  [
+   152.6,
+   "action",
+   "tumble jumps"
+  ],
+  [
+   152.6,
+   "new shot",
+   "bath day at the zoo in the evening ending 4"
+  ],
+  [
+   152.6,
+   "word",
+   "SQUEAKY CLEAN!"
+  ],
+  [
+   153.12,
+   "action",
+   "mango waves"
+  ],
+  [
+   153.12,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   153.63,
+   "action",
+   "clover sways"
+  ],
+  [
+   153.63,
+   "action",
+   "hazel sways"
+  ],
+  [
+   153.63,
+   "action",
+   "mango sways"
+  ],
+  [
+   153.63,
+   "action",
+   "poppy sways"
+  ],
+  [
+   153.63,
+   "action",
+   "sandy sways"
+  ],
+  [
+   153.63,
+   "action",
+   "tula sways"
+  ],
+  [
+   153.63,
+   "action",
+   "tumble sways"
+  ],
+  [
+   155.76,
+   "new shot",
+   "bath day at the zoo in the evening goodbye: like and subscribe"
+  ],
+  [
+   155.88,
+   "action",
+   "milo hops"
+  ],
+  [
+   155.88,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   159.92,
+   "action",
+   "milo hops"
+  ],
+  [
+   159.92,
+   "word",
+   "LIKE!"
+  ],
+  [
+   160.38,
+   "action",
+   "milo hops"
+  ],
+  [
+   163.6,
+   "action",
+   "milo hops"
+  ],
+  [
+   163.6,
+   "word",
+   "SEE YOU!"
+  ],
+  [
+   165.0,
+   "action",
+   "a hot-air balloon rises far away"
+  ],
+  [
+   165.0,
+   "action",
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   165.0,
+   "action",
+   "the sun's rays turn"
+  ],
+  [
+   165.0,
+   "new place",
+   "the zoo gate (main intro) INTRO 1: the sky"
+  ],
+  [
+   165.05,
+   "action",
+   "Milo flies across the sky, under the sun"
+  ],
+  [
+   165.8,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   168.44,
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
+  ],
+  [
+   168.63,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   168.91,
+   "action",
+   "a flower pops up"
+  ],
+  [
+   168.94,
+   "action",
+   "mango pops up"
+  ],
+  [
+   169.26,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   169.38,
+   "action",
+   "Milo swoops in and lands on the arch"
+  ],
+  [
+   169.57,
+   "action",
+   "tula pops up"
+  ],
+  [
+   169.88,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   170.0,
+   "action",
+   "sandy nods"
+  ],
+  [
+   170.0,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   170.19,
+   "action",
+   "clover pops up"
+  ],
+  [
+   170.31,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   170.31,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   170.51,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   170.78,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   171.25,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   171.56,
+   "action",
+   "out of the flash"
+  ],
+  [
+   171.56,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   171.56,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   171.75,
+   "action",
+   "the badge pops"
+  ],
+  [
+   172.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   172.48,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   172.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   172.79,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   172.95,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   173.1,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   173.26,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   173.41,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   173.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   173.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   173.45,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   173.75,
+   "action",
+   "a firework"
+  ],
+  [
+   173.75,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   173.91,
+   "action",
+   "a firework"
+  ],
+  [
+   174.06,
+   "action",
+   "confetti"
+  ],
+  [
+   174.06,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   174.16,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   174.37,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   174.49,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   174.69,
+   "action",
+   "a firework"
+  ],
+  [
+   174.88,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   175.19,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   175.31,
+   "action",
+   "a firework"
+  ],
+  [
+   175.5,
+   "action",
+   "mango pops up"
+  ],
+  [
+   175.5,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   175.82,
+   "action",
+   "clover pops up"
+  ],
+  [
+   175.82,
+   "action",
+   "tula pops up"
+  ],
+  [
+   175.94,
+   "action",
+   "a firework"
+  ],
+  [
+   176.13,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   176.25,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   176.41,
+   "action",
+   "a firework"
+  ],
+  [
+   176.88,
+   "action",
+   "a firework"
+  ],
+  [
+   176.88,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   177.0,
+   "action",
+   "T word lights up"
+  ],
+  [
+   177.01,
+   "action",
+   "a firework"
+  ],
+  [
+   177.13,
+   "action",
+   "A word lights up"
+  ],
+  [
+   177.72,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   178.15,
+   "action",
+   "Milo flips"
+  ],
+  [
+   178.15,
+   "action",
+   "a firework"
+  ],
+  [
+   178.15,
+   "action",
+   "confetti"
+  ],
+  [
+   178.15,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   178.15,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   178.15,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   178.27,
+   "action",
+   "a firework"
+  ],
+  [
+   178.45,
+   "action",
+   "a firework"
+  ],
+  [
+   178.45,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   178.57,
+   "action",
+   "a firework"
+  ]
+ ],
+ "song": {
+  "T0": 19.545875,
+  "end": 135.862,
+  "bpm": 116.0,
+  "beat0": 0.122
+ },
+ "shots": [
+  {
+   "place": "waterhole",
+   "say": "How do you get clean? Let's sing it, and see how my zoo friends wash!",
+   "t0": 0.0,
+   "t1": 5.0,
+   "v0": 0.42,
+   "dur": 4.0655,
+   "words": [
+    [
+     "How",
+     0.01,
+     0.15
+    ],
+    [
+     "do",
+     0.15,
+     0.22
+    ],
+    [
+     "you",
+     0.22,
+     0.36
+    ],
+    [
+     "get",
+     0.36,
+     0.51
+    ],
+    [
+     "clean?",
+     0.51,
+     1.01
+    ],
+    [
+     "Let's",
+     1.43,
+     1.7
+    ],
+    [
+     "sing",
+     1.7,
+     1.95
+    ],
+    [
+     "it,",
+     1.95,
+     2.2
+    ],
+    [
+     "and",
+     2.2,
+     2.36
+    ],
+    [
+     "see",
+     2.36,
+     2.53
+    ],
+    [
+     "how",
+     2.53,
+     2.72
+    ],
+    [
+     "my",
+     2.72,
+     2.9
+    ],
+    [
+     "zoo",
+     2.9,
+     3.16
+    ],
+    [
+     "friends",
+     3.16,
+     3.55
+    ],
+    [
+     "wash!",
+     3.55,
+     4.06
+    ]
+   ],
+   "part": 0,
+   "q": true,
+   "tag": "hook",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 5.0,
+   "t1": 8.4375,
+   "v0": 5.625,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 8.4375,
+   "t1": 11.5625,
+   "v0": 8.75,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the gate",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "",
+   "t0": 11.5625,
+   "t1": 16.875,
+   "v0": 11.875,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "The Animated Zoo!",
+   "t0": 16.875,
+   "t1": 19.545875,
+   "v0": 16.995,
+   "dur": 1.150875,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.14
+    ],
+    [
+     "Animated",
+     0.14,
+     0.73
+    ],
+    [
+     "Zoo!",
+     0.73,
+     1.15
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Milo says the name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bathzoo",
+   "say": "How do you get clean? How do you get clean?",
+   "t0": 19.545875,
+   "t1": 23.547185344827586,
+   "v0": 20.065875,
+   "dur": 3.23,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.08
+    ],
+    [
+     "do",
+     0.0,
+     0.16
+    ],
+    [
+     "you",
+     0.16,
+     0.26
+    ],
+    [
+     "get",
+     0.26,
+     0.5
+    ],
+    [
+     "clean?",
+     0.5,
+     0.6
+    ],
+    [
+     "How",
+     1.8,
+     1.88
+    ],
+    [
+     "do",
+     1.8,
+     2.06
+    ],
+    [
+     "you",
+     2.06,
+     2.3
+    ],
+    [
+     "get",
+     2.3,
+     2.58
+    ],
+    [
+     "clean?",
+     2.58,
+     3.23
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 1 1",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathzoo",
+   "say": "All my friends at the zoo, squeaky, squeaky clean!",
+   "t0": 23.547185344827586,
+   "t1": 27.685116379310344,
+   "v0": 23.725875,
+   "dur": 4.1,
+   "words": [
+    [
+     "All",
+     0.0,
+     0.24
+    ],
+    [
+     "my",
+     0.24,
+     0.46
+    ],
+    [
+     "friends",
+     0.46,
+     0.82
+    ],
+    [
+     "at",
+     0.82,
+     1.3
+    ],
+    [
+     "the",
+     1.3,
+     1.44
+    ],
+    [
+     "zoo,",
+     1.44,
+     2.06
+    ],
+    [
+     "squeaky,",
+     2.08,
+     2.58
+    ],
+    [
+     "squeaky",
+     2.6,
+     3.04
+    ],
+    [
+     "clean!",
+     3.04,
+     4.1
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 1 2",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathzoo",
+   "say": "Scrub your arms, one, two, three,",
+   "t0": 27.685116379310344,
+   "t1": 31.56442672413793,
+   "v0": 27.885875,
+   "dur": 3.7799999999999994,
+   "words": [
+    [
+     "Scrub",
+     0.0,
+     0.36
+    ],
+    [
+     "your",
+     0.36,
+     0.84
+    ],
+    [
+     "arms,",
+     0.84,
+     1.8
+    ],
+    [
+     "one,",
+     1.8,
+     2.62
+    ],
+    [
+     "two,",
+     2.62,
+     3.0
+    ],
+    [
+     "three,",
+     3.02,
+     3.78
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 1 3",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathzoo",
+   "say": "How do you get clean? Come and splash with me!",
+   "t0": 31.56442672413793,
+   "t1": 36.99546120689655,
+   "v0": 31.805875,
+   "dur": 5.020000000000001,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.44
+    ],
+    [
+     "do",
+     0.44,
+     0.66
+    ],
+    [
+     "you",
+     0.66,
+     0.92
+    ],
+    [
+     "get",
+     0.92,
+     1.16
+    ],
+    [
+     "clean?",
+     1.16,
+     1.78
+    ],
+    [
+     "Come",
+     1.78,
+     2.0
+    ],
+    [
+     "and",
+     2.0,
+     2.22
+    ],
+    [
+     "splash",
+     2.22,
+     2.48
+    ],
+    [
+     "with",
+     2.48,
+     3.14
+    ],
+    [
+     "me!",
+     3.14,
+     5.02
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 1 4",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "waterhole",
+   "say": "Tumble lifts his trunk up high,",
+   "t0": 36.99546120689655,
+   "t1": 39.06442672413793,
+   "v0": 37.145875000000004,
+   "dur": 2.0799999999999983,
+   "words": [
+    [
+     "Tumble",
+     0.0,
+     0.36
+    ],
+    [
+     "lifts",
+     0.36,
+     0.78
+    ],
+    [
+     "his",
+     0.78,
+     1.0
+    ],
+    [
+     "trunk",
+     1.0,
+     1.28
+    ],
+    [
+     "up",
+     1.28,
+     1.54
+    ],
+    [
+     "high,",
+     1.54,
+     2.08
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Tumble lifts his trunk",
+   "who": "tumble",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "waterhole",
+   "say": "Sprays his back, oh my, oh my!",
+   "t0": 39.06442672413793,
+   "t1": 41.13339224137931,
+   "v0": 39.285875,
+   "dur": 1.860000000000003,
+   "words": [
+    [
+     "Sprays",
+     0.0,
+     0.22
+    ],
+    [
+     "his",
+     0.22,
+     0.44
+    ],
+    [
+     "back,",
+     0.44,
+     0.54
+    ],
+    [
+     "oh",
+     0.86,
+     0.96
+    ],
+    [
+     "my,",
+     0.96,
+     1.34
+    ],
+    [
+     "oh",
+     1.4,
+     1.54
+    ],
+    [
+     "my!",
+     1.54,
+     1.86
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Tumble sprays his back",
+   "who": "tumble",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "jungle",
+   "say": "Mango's friend picks here and there,",
+   "t0": 41.13339224137931,
+   "t1": 43.20235775862069,
+   "v0": 41.385875,
+   "dur": 1.8599999999999994,
+   "words": [
+    [
+     "Mango's",
+     0.0,
+     0.46
+    ],
+    [
+     "friend",
+     0.48,
+     0.64
+    ],
+    [
+     "picks",
+     0.64,
+     0.86
+    ],
+    [
+     "here",
+     0.86,
+     1.24
+    ],
+    [
+     "and",
+     1.24,
+     1.46
+    ],
+    [
+     "there,",
+     1.46,
+     1.86
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "her friend picks",
+   "who": "mango",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "jungle",
+   "say": "Cleans her fur with love and care!",
+   "t0": 43.20235775862069,
+   "t1": 45.27132327586207,
+   "v0": 43.405874999999995,
+   "dur": 1.5800000000000018,
+   "words": [
+    [
+     "Cleans",
+     0.0,
+     0.28
+    ],
+    [
+     "her",
+     0.28,
+     0.44
+    ],
+    [
+     "fur",
+     0.56,
+     0.68
+    ],
+    [
+     "with",
+     0.68,
+     0.98
+    ],
+    [
+     "love",
+     1.0,
+     1.26
+    ],
+    [
+     "and",
+     1.26,
+     1.48
+    ],
+    [
+     "care!",
+     1.48,
+     1.58
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "clean fur",
+   "who": "mango",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathzoo",
+   "say": "Who is clean? Who is clean?",
+   "t0": 45.27132327586207,
+   "t1": 49.40925431034483,
+   "v0": 45.525875,
+   "dur": 3.879999999999999,
+   "words": [
+    [
+     "Who",
+     0.0,
+     0.26
+    ],
+    [
+     "is",
+     0.26,
+     0.84
+    ],
+    [
+     "clean?",
+     0.84,
+     1.86
+    ],
+    [
+     "Who",
+     2.0,
+     2.3
+    ],
+    [
+     "is",
+     2.3,
+     2.94
+    ],
+    [
+     "clean?",
+     2.94,
+     3.88
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "who is clean 1",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathzoo",
+   "say": "Shake it off! Who is clean?",
+   "t0": 49.40925431034483,
+   "t1": 54.58166810344828,
+   "v0": 49.445875,
+   "dur": 4.980000000000004,
+   "words": [
+    [
+     "Shake",
+     0.0,
+     0.5
+    ],
+    [
+     "it",
+     0.5,
+     1.22
+    ],
+    [
+     "off!",
+     1.22,
+     2.16
+    ],
+    [
+     "Who",
+     2.22,
+     2.56
+    ],
+    [
+     "is",
+     2.56,
+     3.18
+    ],
+    [
+     "clean?",
+     3.18,
+     4.98
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "shake it off",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathmeadow",
+   "say": "How do you get clean? How do you get clean?",
+   "t0": 54.58166810344828,
+   "t1": 58.71959913793104,
+   "v0": 54.70587499999999,
+   "dur": 3.680000000000007,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.3
+    ],
+    [
+     "do",
+     0.3,
+     0.52
+    ],
+    [
+     "you",
+     0.52,
+     0.76
+    ],
+    [
+     "get",
+     0.76,
+     1.02
+    ],
+    [
+     "clean?",
+     1.02,
+     1.67
+    ],
+    [
+     "How",
+     2.24,
+     2.32
+    ],
+    [
+     "do",
+     2.32,
+     2.6
+    ],
+    [
+     "you",
+     2.6,
+     2.84
+    ],
+    [
+     "get",
+     2.84,
+     3.08
+    ],
+    [
+     "clean?",
+     3.08,
+     3.68
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 2 1",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathmeadow",
+   "say": "All my friends at the zoo, squeaky, squeaky clean!",
+   "t0": 58.71959913793104,
+   "t1": 62.85753017241379,
+   "v0": 58.885875,
+   "dur": 4.039999999999999,
+   "words": [
+    [
+     "All",
+     0.0,
+     0.26
+    ],
+    [
+     "my",
+     0.26,
+     0.48
+    ],
+    [
+     "friends",
+     0.48,
+     0.84
+    ],
+    [
+     "at",
+     0.84,
+     1.28
+    ],
+    [
+     "the",
+     1.28,
+     1.48
+    ],
+    [
+     "zoo,",
+     1.48,
+     2.02
+    ],
+    [
+     "squeaky,",
+     2.1,
+     2.62
+    ],
+    [
+     "squeaky",
+     2.62,
+     3.04
+    ],
+    [
+     "clean!",
+     3.04,
+     4.04
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 2 2",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathmeadow",
+   "say": "Scrub your arms, one, two, three,",
+   "t0": 62.85753017241379,
+   "t1": 66.73684051724138,
+   "v0": 63.025875,
+   "dur": 3.760000000000005,
+   "words": [
+    [
+     "Scrub",
+     0.0,
+     0.38
+    ],
+    [
+     "your",
+     0.38,
+     0.84
+    ],
+    [
+     "arms,",
+     0.84,
+     1.64
+    ],
+    [
+     "one,",
+     1.64,
+     2.64
+    ],
+    [
+     "two,",
+     2.64,
+     3.02
+    ],
+    [
+     "three,",
+     3.02,
+     3.76
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 2 3",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathmeadow",
+   "say": "How do you get clean? Come and splash with me!",
+   "t0": 66.73684051724138,
+   "t1": 71.90925431034483,
+   "v0": 66.965875,
+   "dur": 3.8299999999999983,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.44
+    ],
+    [
+     "do",
+     0.44,
+     0.68
+    ],
+    [
+     "you",
+     0.68,
+     0.92
+    ],
+    [
+     "get",
+     0.92,
+     1.18
+    ],
+    [
+     "clean?",
+     1.18,
+     1.78
+    ],
+    [
+     "Come",
+     1.78,
+     2.0
+    ],
+    [
+     "and",
+     2.0,
+     2.2
+    ],
+    [
+     "splash",
+     2.2,
+     2.46
+    ],
+    [
+     "with",
+     2.46,
+     3.18
+    ],
+    [
+     "me!",
+     3.18,
+     3.83
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 2 4",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "reef",
+   "say": "Tula the turtle, in the sea so blue,",
+   "t0": 71.90925431034483,
+   "t1": 76.56442672413793,
+   "v0": 72.225875,
+   "dur": 3.700000000000003,
+   "words": [
+    [
+     "Tula",
+     0.0,
+     0.66
+    ],
+    [
+     "the",
+     0.66,
+     1.08
+    ],
+    [
+     "turtle,",
+     1.08,
+     1.74
+    ],
+    [
+     "in",
+     1.74,
+     1.92
+    ],
+    [
+     "the",
+     1.92,
+     2.12
+    ],
+    [
+     "sea",
+     2.12,
+     2.46
+    ],
+    [
+     "so",
+     2.92,
+     3.0
+    ],
+    [
+     "blue,",
+     2.92,
+     3.7
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Tula and the fish come",
+   "who": "tula",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "reef",
+   "say": "Little fish nibble her shell like new!",
+   "t0": 76.56442672413793,
+   "t1": 80.44373706896552,
+   "v0": 76.84587499999999,
+   "dur": 3.720000000000006,
+   "words": [
+    [
+     "Little",
+     0.0,
+     0.08
+    ],
+    [
+     "fish",
+     0.04,
+     0.48
+    ],
+    [
+     "nibble",
+     0.48,
+     1.16
+    ],
+    [
+     "her",
+     1.16,
+     1.5
+    ],
+    [
+     "shell",
+     1.5,
+     2.06
+    ],
+    [
+     "like",
+     2.06,
+     2.58
+    ],
+    [
+     "new!",
+     2.58,
+     3.72
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "the fish nibble her shell",
+   "who": "tula",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "arctic",
+   "say": "Poppy the polar bear, wet from the sea,",
+   "t0": 80.44373706896552,
+   "t1": 84.58166810344828,
+   "v0": 80.645875,
+   "dur": 3.999999999999993,
+   "words": [
+    [
+     "Poppy",
+     0.0,
+     0.58
+    ],
+    [
+     "the",
+     0.58,
+     0.94
+    ],
+    [
+     "polar",
+     1.06,
+     1.34
+    ],
+    [
+     "bear,",
+     1.34,
+     1.94
+    ],
+    [
+     "wet",
+     2.16,
+     2.3
+    ],
+    [
+     "from",
+     2.3,
+     2.76
+    ],
+    [
+     "the",
+     2.76,
+     3.0
+    ],
+    [
+     "sea,",
+     3.0,
+     4.0
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Poppy is wet",
+   "who": "poppy",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "arctic",
+   "say": "Rolls in the snow, as dry as can be!",
+   "t0": 84.58166810344828,
+   "t1": 88.71959913793103,
+   "v0": 84.805875,
+   "dur": 4.059999999999988,
+   "words": [
+    [
+     "Rolls",
+     0.0,
+     0.54
+    ],
+    [
+     "in",
+     0.54,
+     0.76
+    ],
+    [
+     "the",
+     0.76,
+     0.94
+    ],
+    [
+     "snow,",
+     0.94,
+     1.48
+    ],
+    [
+     "as",
+     1.76,
+     1.96
+    ],
+    [
+     "dry",
+     1.96,
+     2.38
+    ],
+    [
+     "as",
+     2.38,
+     2.78
+    ],
+    [
+     "can",
+     2.78,
+     3.04
+    ],
+    [
+     "be!",
+     3.04,
+     4.06
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Poppy rolls in the snow",
+   "who": "rolly",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "waterhole",
+   "say": "Wash your back! (Wash, wash, wash!)",
+   "t0": 88.71959913793103,
+   "t1": 90.78856465517241,
+   "v0": 88.92587499999999,
+   "dur": 2.0,
+   "words": [
+    [
+     "Wash",
+     0.0,
+     0.22
+    ],
+    [
+     "your",
+     0.22,
+     0.46
+    ],
+    [
+     "back!",
+     0.46,
+     1.04
+    ],
+    [
+     "(Wash,",
+     1.04,
+     1.38
+    ],
+    [
+     "wash,",
+     1.38,
+     1.56
+    ],
+    [
+     "wash!)",
+     1.6,
+     2.0
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "wash your back",
+   "who": "tumble",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "jungle",
+   "say": "Comb your hair! (Comb, comb, comb!)",
+   "t0": 90.78856465517241,
+   "t1": 92.85753017241379,
+   "v0": 91.00587499999999,
+   "dur": 1.8599999999999994,
+   "words": [
+    [
+     "Comb",
+     0.0,
+     0.2
+    ],
+    [
+     "your",
+     0.2,
+     0.42
+    ],
+    [
+     "hair!",
+     0.42,
+     0.92
+    ],
+    [
+     "(Comb,",
+     1.0,
+     1.32
+    ],
+    [
+     "comb,",
+     1.34,
+     1.52
+    ],
+    [
+     "comb!)",
+     1.6,
+     1.86
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "comb your hair",
+   "who": "comb",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "arctic",
+   "say": "Roll your hands! (Roll, roll, roll!)",
+   "t0": 92.85753017241379,
+   "t1": 96.73684051724138,
+   "v0": 93.105875,
+   "dur": 3.6599999999999966,
+   "words": [
+    [
+     "Roll",
+     0.0,
+     0.28
+    ],
+    [
+     "your",
+     0.28,
+     0.78
+    ],
+    [
+     "hands!",
+     0.78,
+     2.0
+    ],
+    [
+     "(Roll,",
+     2.02,
+     2.62
+    ],
+    [
+     "roll,",
+     2.76,
+     3.0
+    ],
+    [
+     "roll!)",
+     3.08,
+     3.66
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "roll your hands",
+   "who": "rolly",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "bathmeadow",
+   "say": "Now shake it dry, from head to toe!",
+   "t0": 96.73684051724138,
+   "t1": 101.13339224137931,
+   "v0": 96.945875,
+   "dur": 4.179999999999993,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.14
+    ],
+    [
+     "shake",
+     0.14,
+     0.52
+    ],
+    [
+     "it",
+     0.52,
+     1.08
+    ],
+    [
+     "dry,",
+     1.08,
+     1.86
+    ],
+    [
+     "from",
+     1.96,
+     2.26
+    ],
+    [
+     "head",
+     2.26,
+     2.66
+    ],
+    [
+     "to",
+     2.66,
+     3.1
+    ],
+    [
+     "toe!",
+     3.1,
+     4.18
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "shake it dry",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "birdbath",
+   "say": "Milo splashes, flaps his wings,",
+   "t0": 101.13339224137931,
+   "t1": 103.46097844827587,
+   "v0": 101.34587499999999,
+   "dur": 1.980000000000004,
+   "words": [
+    [
+     "Milo",
+     0.0,
+     0.42
+    ],
+    [
+     "splashes,",
+     0.42,
+     1.02
+    ],
+    [
+     "flaps",
+     1.1,
+     1.28
+    ],
+    [
+     "his",
+     1.28,
+     1.48
+    ],
+    [
+     "wings,",
+     1.48,
+     1.98
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Milo splashes",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "birdbath",
+   "say": "Shakes the water off and sings!",
+   "t0": 103.46097844827587,
+   "t1": 105.485875,
+   "v0": 103.585875,
+   "dur": 1.8999999999999915,
+   "words": [
+    [
+     "Shakes",
+     0.0,
+     0.08
+    ],
+    [
+     "the",
+     0.0,
+     0.28
+    ],
+    [
+     "water",
+     0.28,
+     0.64
+    ],
+    [
+     "off",
+     0.64,
+     1.1
+    ],
+    [
+     "and",
+     1.1,
+     1.26
+    ],
+    [
+     "sings!",
+     1.26,
+     1.9
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Milo shakes",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "nightforest",
+   "say": "Hazel scratches, left and right,",
+   "t0": 105.485875,
+   "t1": 107.34028879310345,
+   "v0": 105.50587499999999,
+   "dur": 2.0,
+   "words": [
+    [
+     "Hazel",
+     0.0,
+     0.34
+    ],
+    [
+     "scratches,",
+     0.34,
+     0.92
+    ],
+    [
+     "left",
+     1.12,
+     1.2
+    ],
+    [
+     "and",
+     1.18,
+     1.44
+    ],
+    [
+     "right,",
+     1.44,
+     2.0
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Hazel scratches",
+   "who": "hazel",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "nightforest",
+   "say": "Clean and ready for the night!",
+   "t0": 107.34028879310345,
+   "t1": 109.40925431034483,
+   "v0": 107.585875,
+   "dur": 1.8199999999999932,
+   "words": [
+    [
+     "Clean",
+     0.0,
+     0.14
+    ],
+    [
+     "and",
+     0.14,
+     0.38
+    ],
+    [
+     "ready",
+     0.38,
+     0.82
+    ],
+    [
+     "for",
+     0.82,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.4
+    ],
+    [
+     "night!",
+     1.4,
+     1.82
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "Hazel is ready",
+   "who": "hazel",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "Who is clean? Who is clean?",
+   "t0": 109.40925431034483,
+   "t1": 113.54718534482758,
+   "v0": 109.605875,
+   "dur": 4.019999999999996,
+   "words": [
+    [
+     "Who",
+     0.0,
+     0.32
+    ],
+    [
+     "is",
+     0.32,
+     0.92
+    ],
+    [
+     "clean?",
+     0.92,
+     1.66
+    ],
+    [
+     "Who",
+     2.04,
+     2.34
+    ],
+    [
+     "is",
+     2.34,
+     3.0
+    ],
+    [
+     "clean?",
+     3.0,
+     4.02
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "who is clean 2",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "It is you! Yes, you are clean!",
+   "t0": 113.54718534482758,
+   "t1": 119.23684051724138,
+   "v0": 113.665875,
+   "dur": 5.519999999999996,
+   "words": [
+    [
+     "It",
+     0.0,
+     0.38
+    ],
+    [
+     "is",
+     0.38,
+     1.04
+    ],
+    [
+     "you!",
+     1.04,
+     1.84
+    ],
+    [
+     "Yes,",
+     1.84,
+     2.22
+    ],
+    [
+     "you",
+     2.26,
+     2.5
+    ],
+    [
+     "are",
+     2.5,
+     3.02
+    ],
+    [
+     "clean!",
+     3.02,
+     5.52
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "it is you",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "How do you get clean? How do you get clean?",
+   "t0": 119.23684051724138,
+   "t1": 123.89201293103449,
+   "v0": 119.245875,
+   "dur": 4.36999999999999,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.9
+    ],
+    [
+     "do",
+     0.9,
+     1.16
+    ],
+    [
+     "you",
+     1.16,
+     1.4
+    ],
+    [
+     "get",
+     1.4,
+     1.64
+    ],
+    [
+     "clean?",
+     1.64,
+     2.6
+    ],
+    [
+     "How",
+     2.74,
+     2.96
+    ],
+    [
+     "do",
+     2.96,
+     3.22
+    ],
+    [
+     "you",
+     3.22,
+     3.46
+    ],
+    [
+     "get",
+     3.46,
+     3.72
+    ],
+    [
+     "clean?",
+     3.72,
+     4.37
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 3 1",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "All my friends at the zoo, squeaky, squeaky clean!",
+   "t0": 123.89201293103449,
+   "t1": 128.02994396551725,
+   "v0": 124.06587499999999,
+   "dur": 3.960000000000008,
+   "words": [
+    [
+     "All",
+     0.0,
+     0.24
+    ],
+    [
+     "my",
+     0.24,
+     0.44
+    ],
+    [
+     "friends",
+     0.44,
+     0.82
+    ],
+    [
+     "at",
+     0.82,
+     1.3
+    ],
+    [
+     "the",
+     1.3,
+     1.44
+    ],
+    [
+     "zoo,",
+     1.44,
+     1.98
+    ],
+    [
+     "squeaky,",
+     2.1,
+     2.6
+    ],
+    [
+     "squeaky",
+     2.62,
+     3.04
+    ],
+    [
+     "clean!",
+     3.04,
+     3.96
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 3 2",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "Scrub your arms, one, two, three,",
+   "t0": 128.02994396551725,
+   "t1": 131.90925431034483,
+   "v0": 128.205875,
+   "dur": 3.6599999999999966,
+   "words": [
+    [
+     "Scrub",
+     0.0,
+     0.44
+    ],
+    [
+     "your",
+     0.44,
+     0.8
+    ],
+    [
+     "arms,",
+     0.98,
+     2.06
+    ],
+    [
+     "one,",
+     2.42,
+     2.6
+    ],
+    [
+     "two,",
+     2.72,
+     2.96
+    ],
+    [
+     "three,",
+     2.96,
+     3.66
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 3 3",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "How do you get clean? Come and sing with me!",
+   "t0": 131.90925431034483,
+   "t1": 136.285875,
+   "v0": 132.005875,
+   "dur": 4.280000000000001,
+   "words": [
+    [
+     "How",
+     0.0,
+     0.58
+    ],
+    [
+     "do",
+     0.58,
+     0.8
+    ],
+    [
+     "you",
+     0.8,
+     1.06
+    ],
+    [
+     "get",
+     1.06,
+     1.32
+    ],
+    [
+     "clean?",
+     1.32,
+     1.94
+    ],
+    [
+     "Come",
+     1.94,
+     2.14
+    ],
+    [
+     "and",
+     2.14,
+     2.44
+    ],
+    [
+     "sing",
+     2.44,
+     2.7
+    ],
+    [
+     "with",
+     2.7,
+     3.26
+    ],
+    [
+     "me!",
+     3.26,
+     4.28
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "chorus 3 4",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "I am clean, and so are you!",
+   "t0": 136.285875,
+   "t1": 144.5816681034483,
+   "v0": 136.285875,
+   "dur": 8.120000000000005,
+   "words": [
+    [
+     "I",
+     0.0,
+     0.62
+    ],
+    [
+     "am",
+     0.62,
+     1.12
+    ],
+    [
+     "clean,",
+     1.12,
+     1.76
+    ],
+    [
+     "and",
+     1.76,
+     4.12
+    ],
+    [
+     "so",
+     4.12,
+     4.7
+    ],
+    [
+     "are",
+     4.7,
+     5.28
+    ],
+    [
+     "you!",
+     7.22,
+     8.12
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "and so are you",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "",
+   "t0": 144.5816681034483,
+   "t1": 147.167875,
+   "v0": 144.5816681034483,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "ending 1",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "",
+   "t0": 147.167875,
+   "t1": 149.75408189655175,
+   "v0": 147.167875,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "ending 2",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "",
+   "t0": 149.75408189655175,
+   "t1": 152.59890948275864,
+   "v0": 149.75408189655175,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "ending 3",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "",
+   "t0": 152.59890948275864,
+   "t1": 155.407875,
+   "v0": 152.59890948275864,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "ending 4",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "batheve",
+   "say": "Thank you, friends! If you like The Animated Zoo, don't forget to like and subscribe, to keep supporting our zoo friends. See you next time!",
+   "t0": 155.75787499999998,
+   "t1": 165.0,
+   "v0": 155.877875,
+   "dur": 8.858,
+   "words": [
+    [
+     "Thank",
+     0.0,
+     0.28
+    ],
+    [
+     "you,",
+     0.28,
+     0.41
+    ],
+    [
+     "friends!",
+     0.41,
+     1.03
+    ],
+    [
+     "If",
+     1.47,
+     1.59
+    ],
+    [
+     "you",
+     1.59,
+     1.73
+    ],
+    [
+     "like",
+     1.73,
+     2.01
+    ],
+    [
+     "The",
+     2.01,
+     2.15
+    ],
+    [
+     "Animated",
+     2.15,
+     2.81
+    ],
+    [
+     "Zoo,",
+     2.81,
+     3.24
+    ],
+    [
+     "don't",
+     3.41,
+     3.6
+    ],
+    [
+     "forget",
+     3.6,
+     3.94
+    ],
+    [
+     "to",
+     3.94,
+     4.04
+    ],
+    [
+     "like",
+     4.04,
+     4.38
+    ],
+    [
+     "and",
+     4.38,
+     4.5
+    ],
+    [
+     "subscribe,",
+     4.5,
+     5.27
+    ],
+    [
+     "to",
+     5.27,
+     5.47
+    ],
+    [
+     "keep",
+     5.47,
+     5.71
+    ],
+    [
+     "supporting",
+     5.71,
+     6.28
+    ],
+    [
+     "our",
+     6.28,
+     6.38
+    ],
+    [
+     "zoo",
+     6.38,
+     6.64
+    ],
+    [
+     "friends.",
+     6.64,
+     7.21
+    ],
+    [
+     "See",
+     7.72,
+     7.98
+    ],
+    [
+     "you",
+     7.98,
+     8.12
+    ],
+    [
+     "next",
+     8.12,
+     8.39
+    ],
+    [
+     "time!",
+     8.39,
+     8.858
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "goodbye: like and subscribe",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 165.0,
+   "t1": 168.4375,
+   "v0": 165.625,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the sky",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_gate",
+   "say": "",
+   "t0": 168.4375,
+   "t1": 171.5625,
+   "v0": 168.75,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: the gate",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "",
+   "t0": 171.5625,
+   "t1": 176.875,
+   "v0": 171.875,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "intro_logo",
+   "say": "The Animated Zoo!",
+   "t0": 176.875,
+   "t1": 179.54587500000002,
+   "v0": 176.995,
+   "dur": 1.150875,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.14
+    ],
+    [
+     "Animated",
+     0.14,
+     0.73
+    ],
+    [
+     "Zoo!",
+     0.73,
+     1.15
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Milo says the name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

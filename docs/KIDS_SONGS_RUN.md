@@ -106,6 +106,8 @@ Learned: (Jan 1 2027, fs_ep01) Cast in `studio/cartoon/art_fruity.py`: pip, kiko
 f_garden, f_bath, f_smile, and f_market_eve, f_bath_eve. Spoken voice: Pip af_bella (pitch +2, formant 1.08); Kiko am_puck (+4, 1.12) is defined and not used yet. Of seven takes only one
 sang both names clearly: read what the listener wrote for "Pip" and "Kiko" before anything else, and send five seeds at once. Words it blurred: "round they go", "breakfast's done", "hooray for you".
 In a place or a prop never use the ids `{p}f {p}m {p}n {p}c {p}c1 {p}c2`: they are toon.py's layers, and a clip path with such a name clips nothing.
+Jan 1 2027: screens `intro_fruity.py` (after the hook, and last), Pip says FRUITY_SUBSCRIBE_LINE right before the closing one. Not phone-verified: the upload window SHOWS a custom thumbnail and drops it on save without a
+word, so look at the video's page after scheduling (open it from the channel's content list: opened by address it runs as another account) and write `"thumb_set": false`. Word signs near y .2, above the heads.
 
 ### moon: Moonbeam Bedtime
 Luna: a soft lavender owl in a night cap, holding a little lantern. Starry blues and lavenders, warm lantern glow (#1b1747 to #3b2f86, text #fff6dc, accent #ffd94a).

@@ -100,4 +100,11 @@ line to that; the wording "high-energy" of the Zoo's style line is not used. Mov
 The plan check's limit of 6 s without a change is met with slow changes (a star lights up, the lantern dims), not with fast cuts.
 Songs: Where Does the Moon Sleep? (only if the answer is honest make-believe); Who Says Goodnight?; How Many Stars Can You See?; What Do Owls Do at Night?; Are Your Toes Asleep?
 Safety: nobody is alone, afraid of the dark or lost; each song ends with everybody cosy and asleep.
-Learned: (the first run writes here)
+Cast (drawn Jan 1 2027, `studio/cartoon/art_moon.py`, not redrawn by a daily run): Luna (rigs `luna` with her lantern, `luna_bed` without), Bibi the bunny in pink striped pyjamas, Bo the bear
+in blue moon pyjamas. Places mroom (bedroom), mhill (night hill with the little house), msea, mcloud, mbed (one big bed; put the prop `quilt` at 960,690 in front). Props zzz, card (the channel's name card).
+Luna speaks with af_bella at speed 0.78; only she speaks, the song voice sings for everybody.
+Learned (ms_ep01):
+- EP `"soft": True` makes words fade instead of pop, `trans="fade"` is a slow cross-fade, `"css"` holds the channel's night-violet outlines, `("drowse", at, who)` lets a character fall asleep with two slow blinks.
+- Half-closed eyes drawn low look stern. The lid stays high and leans outward (meye half 46-48); look at every new face at 900 px.
+- The engine fills the seconds after the last line with a LOUD instrumental (louder than the song). Listen's level curve shows it: end the take on a fade right after the last word, and start it 4 s before the first.
+- `song_cut.py` prints the likeness at the join: under about 0.5 do not cut there, trim the ends instead.

@@ -896,3 +896,7 @@
 | 2027-01-02 | cartoon/fs_ep01.mp4 | cartoon_song | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2027-01-02 | cartoon/ts_ep01.mp4 | cartoon_song | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2027-01-01 | cartoon/zm_ep02.mp4 | cartoon_song | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | next time: a waving arm must be seen: use the arm on the open side; give the goodbye a word in its middle |
+| 2027-01-01 | cartoon/gc_ep31.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2027-01-01 | cartoon/gc_ep31_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2027-01-01 | cartoon/gc_ep31_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2027-01-01 | cartoon/gc_ep31_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

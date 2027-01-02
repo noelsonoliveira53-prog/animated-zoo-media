@@ -34,7 +34,7 @@ def _spark(r, op=1):
 def bigstar(pid):
     """the brightest star in the sky, centred on (0, 0): -g its soft glow, -k a glint (the engine flickers -k and scales -g / the star for the twinkle)"""
     return (f'<g id="{pid}"><g id="{pid}-g"><circle r="120" fill="{GLOW}" opacity=".22"/><circle r="80" fill="{GLOW}" opacity=".35"/></g>'
-            f'<g id="{pid}-k">{_spark(150, .85)}</g>{_star(58)}<circle cx="-14" cy="-14" r="9" fill="#fff" opacity=".9"/></g>')
+            f'<g id="{pid}-k">{_spark(118, .85)}</g>{_star(58)}<circle cx="-14" cy="-14" r="9" fill="#fff" opacity=".9"/></g>')
 
 
 def calmstar(pid):
@@ -52,7 +52,7 @@ def planet(pid):
 def lowstars(pid):
     """three small stars low over the far hills, in the night hill's own coordinates (prop at 0, 0): -a, -b, -c (the engine twinkles each)"""
     out = ""
-    for k, (x, y, r) in enumerate(((300, 600, 22), (1280, 596, 20), (1620, 590, 24))):
+    for k, (x, y, r) in enumerate(((300, 600, 22), (1440, 606, 20), (1600, 590, 24))):
         out += f'<g id="{pid}-{"abc"[k]}"><g transform="translate({x} {y})"><circle r="{r * 2.2:.0f}" fill="{GLOW}" opacity=".25"/>{_star(r, STAR, NAVY, 5)}</g></g>'
     return f'<g id="{pid}">{out}</g>'
 

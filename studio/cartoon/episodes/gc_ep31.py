@@ -110,6 +110,7 @@ K = Kit(STAGES); P, C, V, WV = K.P, K.C, K.V, K.WV
 WIDE = (960, 540, 1920)
 GP = lambda place, **k: WV(place, ["gizmo"], **{"floor": .72, "top": .42, **k})
 PP = lambda place, **k: WV(place, ["pal"], **{"floor": .72, "top": .46, **k})
+PPS = lambda: (lambda c: (c[0] - 120, c[1], c[2]))(PP("gnight"))      # 9:16: Pal to the right (the cut to a centred Gizmo reads as a change)
 TWO = lambda place, **k: WV(place, ["gizmo", "pal"], **{"floor": .68, "top": .38, **k})
 GC = lambda place, w=900, dx=0, dy=0: C(place, "gizmo", "all", round(w * 1.22), dx, dy)
 PC = lambda place, w=700, dx=0, dy=0: C(place, "pal", "all", round(w * 1.3), dx, dy)
@@ -164,6 +165,8 @@ STR = lambda: prop("st", A.bigstar, 1080, 380, 1.0, False, p=(1020, 380, .9))
 STR_M = lambda: prop("st", A.bigstar, 1080, 390, 1.0, False, p=(1270, 440, .7))
 LOW = lambda: prop("lw", A.lowstars, 0, 0, 1.0, False, p=(0, 0, 1.0))
 PLN = lambda: prop("pn", A.planet, 720, 420, 1.0, False, p=(800, 420, .9))
+STR9 = lambda: prop("st", A.bigstar, 4000, 390, 1.0, False, p=(1270, 440, .7))      # 9:16 only (out of the 16:9 picture)
+MAP9 = lambda: prop("mp", A.starmap, 4000, 870, .75, False, p=(1120, 900, .68))
 MAP = lambda: prop("mp", A.starmap, 1200, 870, .75, False, p=(1120, 900, .68))
 ROCK = lambda: prop("rk", A2.rocket_small, 1360, 860, .8, False, p=(1150, 860, .8))
 CALM = lambda: prop("cs", A.calmstar, 1240, 310, 1.0, False, p=(780, 300, .8))
@@ -205,16 +208,23 @@ SHOTS = [
       words=[("w:Gizmo,", "GIZMO", .3, .32, .7, "pill", (.3, .6), .8)]),
     *[dict(s, trans="cut") if k == 0 else s for k, s in enumerate(gz_intro_shots())],
     # ---------------------------------------------------------------- PART 1: a star that seems to blink; the long trip
-    S("gnight", NW, "Tonight, Pal is making a star map. She draws the dots, and the lines. But the brightest star won't keep still. Bright, then dim, then bright again!", part=1, trans="iris", tag="the star map",
+    S("gnight", NW, "Tonight, Pal is making a star map. She draws the dots, and the lines.", part=1, trans="iris", tag="the star map",
       cam2=W(NW, .94), pcam=PNW, pcam2=W(PNW, .95), props=[STR(), MAP()],
-      fx=[LEAN("w:draws", [8, -8, 8, 0], "pal"), PULSE("w:lines.", "#{p}mp", 2, 1.04, "0 -370"), TWINKLE("w:brightest", ST, 10), ON("w:still.", "#{p}mp-w", "a scribbly star on the map"), FACE("w:again!", "pal", "wow")],
+      fx=[TWINKLE(0.1, ST, 4, .4), LEAN("w:draws", [8, -8, 8, 0], "pal"), PULSE("w:lines.", "#{p}mp", 2, 1.04, "0 -370")],
       words=[("w:map.", "STAR MAP", .85, .3, .7, "pill", (.3, .34), .7)]),
+    S("gnight", NM, "But the brightest star won't keep still. Bright, then dim, then bright again!", part=1, tag="the star won't keep still",
+      cam2=NM, pcam=PNM, pcam2=W(PNM, .96), props=[STR_M(), MAP()], hide=["gizmo"],
+      fx=[TWINKLE("w:brightest", ST, 12), ON("w:still.", "#{p}mp-w", "a scribbly star on the map"), FACE("w:again!", "pal", "wow")],
+      words=[("w:still.", "FLICKER!", .3, .32, .8, "sun", (.35, .36), .8)]),
     S("gnight", PC("gnight", 700), "My star came out all scribbly! Is it blinking on and off, like a flashlight? Or is it winking at me?", who="pal", part=1, tag="Pal: is it blinking?",
-      cam2=PC("gnight", 650), pcam=PP("gnight"), pcam2=W(PP("gnight"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *WIDEARMS("w:scribbly!", "pal"), LEAN("w:blinking", [12, -12, 0], "pal"), HOP("w:winking", "pal")],
-      words=[("w:blinking", "BLINK?", .78, .28, .8, "sun", (.5, .32), .8)]),
-    S("gnight", GC("gnight", 900), "Stars don't blink, Pal. They don't even have eyes! Stars are so far away that we see them as tiny points of light.", part=1, tag="Gizmo: tiny points of light",
-      cam2=GC("gnight", 840), pcam=GP("gnight"), pcam2=W(GP("gnight"), .95), hide=["pal"], fx=[HOP("w:blink,"), *ARMS("w:eyes!", "gizmo", 45, -45, 1.0, "Gizmo shrugs"), LEAN("w:Stars:2", [-6, 6, 0], "gizmo"), *POINT("w:far"), HOP("w:away"), *IDEA("w:points")],
-      words=[("w:eyes!", "NO EYES!", .78, .5, .6, "pill", (.5, .34), .65), ("w:points", "TINY POINTS", .76, .26, .55, "sun", (.5, .32), .65)]),
+      cam2=PC("gnight", 700), pcam=PP("gnight", top=.4), pcam2=PP("gnight", top=.4), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), LEAN("w:flashlight?", [12, -12, 0], "pal"), HOP("w:winking", "pal"), ("word", "w:flashlight?", "FLASHLIGHT?", {"x": 650, "y": 640, "size": 37, "cls": "sun", "landscape_only": True})],
+      words=[("w:blinking", "BLINKING?", .78, .28, .8, "sun", (.5, .35), 1.15)]),
+    S("gnight", GC("gnight", 900), "Stars don't blink, Pal. They don't even have eyes!", part=1, tag="Gizmo: stars don't blink",
+      cam2=GC("gnight", 860), pcam=GP("gnight", top=.38), pcam2=GP("gnight", top=.38), hide=["pal"], fx=[*ARMS("w:blink,", "gizmo", 45, -45, 1.0, "Gizmo shrugs")],
+      words=[("w:eyes!", "NO EYES!", .78, .26, .7, "sun", (.5, .34), 1.2)]),
+    S("gnight", NW, "Stars are so far away that we see them as tiny points of light.", part=1, tag="Gizmo: tiny points of light",
+      cam2=W(NW, .95), pcam=PNW, pcam2=W(PNW, .97), props=[STR(), MAP()], fx=[SET("#{p}mp-w", opacity=1), TWINKLE(0.1, ST, 10, .8), *POINT("w:far"), PULSE("w:points", ST, 3, 1.2, "0 0"), FACE("w:light.", "pal", "wow")],
+      words=[("w:points", "TINY POINTS", .3, .32, .6, "sun", (.3, .34), .6)]),
     S("gnight", NM, "And the light from that star has a very long trip to make, before it reaches Pal's eyes.", part=1, tag="the long trip", cam2=W(NM, .95), pcam=PNM, pcam2=W(PNM, .96),
       props=[STR_M(), MAP()], hide=["gizmo"], fx=[SET("#{p}mp-w", opacity=1), TWINKLE(0.1, ST, 8, .8), PULSE("w:trip", ST, 3, 1.15, "0 0"), FACE("w:eyes.", "pal", "happy")],
       words=[("w:trip", "A LONG TRIP", .3, .32, .6, "pill", (.35, .36), .6)]),
@@ -223,18 +233,22 @@ SHOTS = [
       fx=[ON("w:zooms", "#{p}bt-l1", "the light crosses space"), PULSE("w:straight", "#{p}bt-l1", 2, 1.02, "-300 -380"), ON("w:pass", "#{p}bt-a", "the air's wavy lines"), ON("w:through", "#{p}bt-l2", "the light zig-zags through the air")],
       words=[("w:space,", "SPACE", .32, .24, .6, "pill", (.3, .34), .7), ("w:air.", "AIR", .72, .62, .7, "pill", (.6, .6), .8)]),
     S("gnight", PC("gnight", 700), "Through the air? But air is see-through! How can plain air make my star wiggle?", who="pal", part=1, tag="Pal: plain air?",
-      cam2=PC("gnight", 650), pcam=PP("gnight"), pcam2=W(PP("gnight"), .95), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *ARMS("w:see-through!", "pal", 45, -45, 1.0, "Pal holds out her hands"), LEAN("w:wiggle?", [10, -10, 10, 0], "pal")],
+      cam2=PC("gnight", 650), pcam=PPS(), pcam2=W(PPS(), .97), hide=["gizmo"], fx=[FACE(0.02, "pal", "wow"), *ARMS("w:see-through!", "pal", 45, -45, 1.0, "Pal holds out her hands"), LEAN("w:wiggle?", [10, -10, 10, 0], "pal")],
       words=[("w:see-through!", "SEE-THROUGH?", .8, .28, .55, "sun", (.5, .32), .65)]),
     S("gnight", GC("gnight", 900), "Air can bend light, just a little. On a hot, sunny day, you can even watch it happen.", part=1, tag="Gizmo: air bends light",
-      cam2=GC("gnight", 840), pcam=GP("gnight"), pcam2=W(GP("gnight"), .95), hide=["pal"], fx=[*IDEA("w:bend"), HOP("w:little."), *POINT("w:watch")],
+      cam2=GC("gnight", 840), pcam=GP("gnight", top=.38), pcam2=W(GP("gnight", top=.38), .97), hide=["pal"], fx=[*IDEA("w:bend"), HOP("w:little."), *POINT("w:watch")],
       words=[("w:bend", "BEND!", .78, .26, .8, "sun", (.5, .32), .9)]),
     S("paper_gz", BOARD, "Look far down a hot road. Shimmering waves rise off it, and a car far away looks all wavy. That's the air, bending the light.", part=1, tag="board: the wavy car",
       pcam=(960, 520, 1550), pcam2=(960, 550, 1350), props=[b_road()], cam2=W(BOARD, .93),
       fx=[PULSE("w:road.", "#{p}br", 2, 1.02, "0 -300"), ON("w:Shimmering", "#{p}br-w", "shimmering waves over the road"), WOBBLE("w:car", "#{p}br-c", 10), PULSE("w:bending", "#{p}br-w", 3, 1.06, "0 -330")],
       words=[("w:wavy.", "WAVY!", .72, .24, .7, "sun", (.5, .34), .8)]),
-    S("gnight", GC("gnight", 900), "It's the same with starlight. On its way down to us, the light gets bent by the air, just a little, again and again.", part=1, tag="Gizmo: starlight gets bent",
-      cam2=GC("gnight", 840), pcam=GP("gnight"), pcam2=W(GP("gnight"), .95), hide=["pal"], fx=[*POINT("w:starlight."), HOP("w:down"), *ARMS("w:bent", "gizmo", 45, -45, 1.0, "Gizmo bends his arms"), HOP("w:little,"), LEAN("w:again:1", [-6, 6, 0], "gizmo"), *IDEA("w:again:2")],
-      words=[("w:starlight.", "STARLIGHT", .78, .5, .55, "pill", (.5, .34), .6), ("w:bent", "BENT!", .78, .26, .8, "sun", (.5, .32), .9), ("w:again:2", "AGAIN!", .78, .5, .7, "sun", (.5, .34), .8)]),
+    S("gnight", GC("gnight", 900), "It's the same with starlight.", part=1, tag="Gizmo: the same with starlight",
+      cam2=GC("gnight", 860), pcam=GP("gnight", top=.38), pcam2=W(GP("gnight", top=.38), .97), hide=["pal"], fx=[*POINT("w:same"), *IDEA("w:starlight.")],
+      words=[("w:starlight.", "STARLIGHT", .78, .26, .55, "pill", (.5, .34), .6)]),
+    S("gnight", NM, "On its way down to us, the light gets bent by the air, just a little, again and again.", part=1, tag="Gizmo: starlight gets bent",
+      cam2=W(NM, .95), pcam=PNM, pcam2=W(PNM, .96), props=[STR_M(), MAP()], hide=["gizmo"],
+      fx=[SET("#{p}mp-w", opacity=1), TWINKLE(0.1, ST, 18, .9), FACE("w:bent", "pal", "wow"), LEAN("w:little,", [10, -10, 0], "pal"), HOP("w:again:2", "pal")],
+      words=[("w:bent", "BENT!", .3, .32, .8, "sun", (.35, .36), .8)]),
     S("gnight", PAIR("gnight", 1250), "So the air is like a wiggly window! But how does it bend the light? I want to see bending, up close.", who="pal", part=1, tag="Pal: a wiggly window",
       cam2=PAIR("gnight", 1330), pcam=PNW, pcam2=W(PNW, 1.03), props=[MAP()], fx=[SET("#{p}mp-w", opacity=1), FACE(0.02, "pal", "happy"), HOP("w:window!", "pal", 2), *POINT("w:bend", "pal"), FACE("w:close.", "pal", "wow")],
       words=[("w:window!", "WIGGLY WINDOW", .5, .22, .55, "sun", (.5, .3), .65)]),
@@ -297,10 +311,14 @@ SHOTS = [
     S("gspace", C("gspace", "gizmo", "all", 1100), "Astronauts see it this way, too. Out in space, with no air around, the stars never twinkle.", part=3, tag="Gizmo: what astronauts see",
       cam2=C("gspace", "gizmo", "all", 1040), pcam=GP("gspace"), pcam2=W(GP("gspace"), .95), props=[SROCK()], hide=["pal"], fx=[*POINT("w:Astronauts"), HOP("w:space,"), *IDEA("w:never")],
       words=[("w:Astronauts", "ASTRONAUTS", .76, .3, .5, "pill", (.5, .34), .6)]),
-    S("gnight", NW, "Back on the hill, Pal finishes her map. Then she spots something new. Down low, near the hills, the stars twinkle even more!", part=3, trans="iris", tag="back on the hill: low stars",
+    S("gnight", (1230, 640, 860), "Back on the hill, Pal finishes her map.", part=3, trans="iris", tag="back on the hill: the map",
+      cam2=(1230, 640, 820), pcam=(1200, 680, 1000), pcam2=(1200, 680, 960), props=[MAP()], hide=["gizmo", "pal"],
+      fx=[SET("#{p}mp-w", opacity=1), OFF(.3, "#{p}mp-w"), ON("w:finishes", "#{p}mp-d", "a neat star on the map"), PULSE("w:map.", "#{p}mp-d", 3, 1.1, "10 -370")],
+      words=[("w:map.", "DONE!", .8, .3, .8, "sun", (.35, .36), .8)]),
+    S("gnight", NW, "Then she spots something new. Down low, near the hills, the stars twinkle even more!", part=3, tag="back on the hill: low stars",
       cam2=W(NW, .95), pcam=PNW, pcam2=W(PNW, .96), props=[STR(), MAP(), LOW()],
-      fx=[TWINKLE(0.1, ST, 6, .5), ON("w:finishes", "#{p}mp-d", "a neat star on the map"), LEAN("w:spots", [12, 12, 0], "pal"),
-          TWINKLE("w:low,", "#{p}lw-a", 10, 1.3, "300 600"), TWINKLE("w:low,", "#{p}lw-b", 10, 1.3, "1280 596"), TWINKLE("w:hills,", "#{p}lw-c", 9, 1.3, "1620 590"), FACE("w:more!", "pal", "wow")],
+      fx=[SET("#{p}mp-d", opacity=1), TWINKLE(0.1, ST, 6, .5), LEAN("w:spots", [12, 12, 0], "pal"),
+          TWINKLE("w:low,", "#{p}lw-a", 10, 1.3, "300 600"), TWINKLE("w:low,", "#{p}lw-b", 10, 1.3, "1440 606"), TWINKLE("w:hills,", "#{p}lw-c", 9, 1.3, "1600 590"), FACE("w:more!", "pal", "wow")],
       words=[("w:more!", "EVEN MORE!", .3, .32, .6, "sun", (.3, .34), .6)]),
     S("paper_gz", BOARD, "Look at the light's trip. From a star high overhead, it crosses a little air. From a star near the horizon, it crosses much more air, so it gets bent, and bent again.", part=3, tag="board: more air near the horizon",
       pcam=(960, 480, 1650), pcam2=(960, 500, 1500), props=[b_horizon()], cam2=W(BOARD, .93),
@@ -310,12 +328,16 @@ SHOTS = [
       cam2=W(NM, .95), pcam=PNM, pcam2=W(PNM, .96), props=[STR_M(), MAP(), PLN()], hide=["gizmo"],
       fx=[SET("#{p}mp-d", opacity=1), FACE(0.02, "pal", "wow"), TWINKLE(0.1, ST, 8, .6), ("fromto", "w:look,", "#{p}pn", {"opacity": 0}, {"opacity": 1, "duration": .5}, "a steady light appears"), *POINT("w:there!", "pal"), LEAN("w:broken?", [10, -10, 0], "pal")],
       words=[("w:broken?", "BROKEN?", .85, .26, .7, "sun", (.48, .36), .6)]),
-    S("gnight", GC("gnight", 900), "It's not broken, Pal. That's a planet! Planets shine more steadily, because they're closer to Earth.", part=3, tag="Gizmo: a planet",
-      cam2=GC("gnight", 840), pcam=GP("gnight"), pcam2=W(GP("gnight"), .95), hide=["pal"], fx=[HOP("w:broken,"), *IDEA("w:planet!"), *POINT("w:closer")],
+    S("gnight", GC("gnight", 900), "It's not broken, Pal. That's a planet!", part=3, tag="Gizmo: a planet",
+      cam2=GC("gnight", 860), pcam=GP("gnight", top=.38), pcam2=W(GP("gnight", top=.38), .97), hide=["pal"], fx=[HOP("w:broken,"), *IDEA("w:planet!")],
       words=[("w:planet!", "A PLANET!", .76, .26, .7, "sun", (.5, .32), .8)]),
+    S("gnight", NW, "Planets shine more steadily, because they're closer to Earth.", part=3, tag="Gizmo: planets are closer",
+      cam2=W(NW, .95), pcam=PNW, pcam2=W(PNW, .97), props=[STR(), MAP(), PLN()],
+      fx=[SET("#{p}mp-d", opacity=1), SET("#{p}pn", opacity=1), TWINKLE(0.1, ST, 10, .8), PULSE("w:steadily,", "#{p}pn", 3, 1.15, "0 0"), *POINT("w:closer", "gizmo"), FACE("w:Earth.", "pal", "happy")],
+      words=[("w:closer", "CLOSER", .15, .45, .6, "pill", (.3, .34), .6)]),
     S("paper_gz", BOARD, "A star looks like a tiny pinpoint, so one wobbly line of light makes it flicker. A planet looks like a tiny disk. All its zigs and zags cancel each other out.", part=3, tag="board: pinpoint and disk",
       pcam=(960, 480, 1700), pcam2=(960, 500, 1550), props=[b_disk()], cam2=W(BOARD, .93),
-      fx=[ON("w:star", "#{p}bd-s", "a tiny pinpoint star"), TWINKLE("w:flicker.", "#{p}bd-k", 7, 1.2, "-360 -540"), ON("w:planet", "#{p}bd-p", "a planet's tiny disk"), PULSE("w:cancel", "#{p}bd-p", 2, 1.03, "360 -300")],
+      fx=[ON(0.2, "#{p}bd-s", "a tiny pinpoint star"), TWINKLE("w:flicker.", "#{p}bd-k", 7, 1.2, "-360 -540"), ON("w:planet", "#{p}bd-p", "a planet's tiny disk"), PULSE("w:cancel", "#{p}bd-p", 2, 1.03, "360 -300")],
       words=[("w:pinpoint,", "PINPOINT", .3, .62, .6, "pill", (.33, .56), .56), ("w:disk.", "DISK", .72, .62, .6, "pill", (.72, .6), .5)]),
     S("gnight", NW, "This evening, I thought my star was winking at me. Now I know: it's the wiggly air that makes it twinkle!", who="pal", part=3, tag="Pal: the wiggly air",
       cam2=W(NW, .96), pcam=PNW, pcam2=W(PNW, .97), props=[STR(), MAP(), PLN()],
@@ -372,7 +394,7 @@ SHORTS = [
 
 THUMBS = {
     "gc_ep31": {"place": "gnight", "cam": (1080, 420, 1000), "actors": [],
-                "props": [(A.bigstar, 1080, 300, 1.6)], "words": [("WIGGLE!", 1430, 860, 150, "sun")]},
+                "props": [(A.bigstar, 1080, 300, 1.6)], "words": [("WIGGLE!", 1380, 850, 210, "sun")]},
     "gc_ep31_short1": {"place": "gnight", "cam": (1080, 420, 1300), "actors": [], "props": [(A.bigstar, 1080, 360, 1.7)],
                        "words": [("WIGGLY!", 540, 1640, 200, "sun")]},
     "gc_ep31_short2": {"place": "paper_gz", "cam": (960, 520, 1350), "actors": [], "props": [(lambda p: A.bd_layers(p).replace(f'id="{p}-z" opacity="0"', f'id="{p}-z"'), 960, 900, .85)],
@@ -382,6 +404,7 @@ THUMBS = {
 }
 
 # the first word of two long Gizmo close-ups leaves before the next one comes in the same 9:16 spot (pace fix after the draft render, Jan 1)
-_HOLD = {"NO EYES!": 3.0, "STARLIGHT": 2.2, "BENT!": 2.2}
+_HOLD = {}
 for _s in SHOTS:
     _s["fx"] = [(f[0], f[1], f[2], dict(f[3], hold=_HOLD[f[2]])) if f[0] == "word" and f[2] in _HOLD else f for f in _s["fx"]]
+

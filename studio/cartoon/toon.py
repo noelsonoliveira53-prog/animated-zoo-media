@@ -594,9 +594,10 @@ class Film:
                 t = s["t0"]; self.add(f'tl.fromTo("#iris",{{scale:0}},{{scale:1,duration:.34,ease:"power2.in"}},{t - .36:.2f});tl.to("#iris",{{scale:0,duration:.4,ease:"power2.out"}},{t + .02:.2f});'); self.snd.append((t - .3, "whoosh"))
             for f in s["fx"]:
                 if self.portrait and f[0] in ("word",) and len(f) > 3 and f[3].get("landscape_only"): continue
+                if not self.portrait and f[0] in ("word",) and len(f) > 3 and f[3].get("portrait_only"): continue     # a word for the 9:16 picture only (gc_ep31, Jan 1 2027)
                 ff = f
                 if f[0] == "word" and len(f) > 3:
-                    o = dict(f[3]); o.pop("landscape_only", None)
+                    o = dict(f[3]); o.pop("landscape_only", None); o.pop("portrait_only", None)
                     if self.portrait and "p" in o: o.update(o.pop("p"))
                     o.pop("p", None); ff = (f[0], f[1], f[2], o)
                 self.fx(i, s, ff)

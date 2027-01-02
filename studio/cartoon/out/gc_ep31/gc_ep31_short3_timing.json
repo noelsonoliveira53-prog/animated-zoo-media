@@ -1,6 +1,6 @@
 {
  "id": "gc_ep31_short3",
- "total": 90.52887500000003,
+ "total": 90.82970833333336,
  "bpm": 96,
  "beats": [
   0.0,
@@ -147,15 +147,16 @@
   88.125,
   88.75,
   89.375,
-  90.0
+  90.0,
+  90.625
  ],
  "plan": {
-  "length": 90.5,
-  "shots": 11,
-  "visual_changes": 74,
-  "mean_gap": 1.22,
+  "length": 90.8,
+  "shots": 13,
+  "visual_changes": 82,
+  "mean_gap": 1.11,
   "longest_gap": 4.08,
-  "longest_gap_at": 48.0,
+  "longest_gap_at": 48.1,
   "over_6s": [],
   "places": [
    "gspace",
@@ -165,9 +166,9 @@
    "paper_gz"
   ],
   "questions": 1,
-  "longest_without_question": 90.5,
+  "longest_without_question": 90.8,
   "first_words_at": 0.42,
-  "shot_mean": 8.23,
+  "shot_mean": 6.99,
   "main_intro": {
    "at": [],
    "seconds": 0
@@ -175,12 +176,12 @@
   "fails": [],
   "words_placed": "228/228",
   "sync": {
-   "pauses_checked": 21,
-   "onset_err_mean_ms": 23.8,
-   "onset_err_max_ms": 40.0,
+   "pauses_checked": 20,
+   "onset_err_mean_ms": 24.0,
+   "onset_err_max_ms": 50.0,
    "suspect_words": [],
-   "cuts": 10,
-   "cuts_on_the_half_beat": 10,
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
    "songs_entering_on_a_beat": "0/0",
    "process": "3D (beat)"
   }
@@ -354,205 +355,245 @@
   [
    35.31,
    "new place",
-   "the night hill back on the hill: low stars"
+   "the night hill back on the hill: the map"
   ],
   [
-   35.41,
-   "action",
-   "the star twinkles"
-  ],
-  [
-   36.86,
+   37.01,
    "action",
    "a neat star on the map"
   ],
   [
-   38.74,
+   37.61,
+   "action",
+   "it pulses"
+  ],
+  [
+   37.61,
+   "word",
+   "DONE!"
+  ],
+  [
+   38.44,
+   "new shot",
+   "the night hill back on the hill: low stars"
+  ],
+  [
+   38.54,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   38.93,
    "action",
    "pal leans"
   ],
   [
-   41.02,
+   41.1,
    "action",
    "the star twinkles"
   ],
   [
-   41.02,
+   41.1,
    "action",
    "the star twinkles"
   ],
   [
-   41.83,
+   41.9,
    "action",
    "the star twinkles"
   ],
   [
-   44.0,
+   44.13,
    "action",
    "pal looks wow"
   ],
   [
-   44.0,
+   44.13,
    "word",
    "EVEN MORE!"
   ],
   [
-   44.69,
+   45.0,
    "new place",
    "the picture board (blueprint) board: more air near the horizon"
   ],
   [
-   48.0,
+   48.15,
    "action",
    "the short trip from overhead"
   ],
   [
-   52.08,
+   52.23,
    "action",
    "the long trip from the horizon"
   ],
   [
-   52.08,
+   52.23,
    "word",
    "MORE AIR"
   ],
   [
-   53.54,
+   53.69,
    "action",
    "it pulses"
   ],
   [
-   56.51,
+   56.66,
    "action",
    "it pulses"
   ],
   [
-   57.19,
+   57.5,
    "new place",
    "the night hill Pal: a light that won't twinkle"
   ],
   [
-   57.21,
+   57.52,
    "action",
    "pal looks wow"
   ],
   [
-   57.29,
+   57.6,
    "action",
    "the star twinkles"
   ],
   [
-   57.69,
+   57.84,
    "action",
    "a steady light appears"
   ],
   [
-   58.11,
+   58.26,
    "action",
    "pal points"
   ],
   [
-   61.25,
+   61.4,
    "action",
    "pal leans"
   ],
   [
-   61.25,
+   61.4,
    "word",
    "BROKEN?"
   ],
   [
-   62.19,
+   62.5,
    "new shot",
    "the night hill Gizmo: a planet"
   ],
   [
-   62.86,
+   63.0,
    "action",
    "gizmo hops"
   ],
   [
-   64.61,
+   64.58,
    "action",
    "gizmo's antenna lights up"
   ],
   [
-   64.61,
+   64.58,
    "word",
    "A PLANET!"
   ],
   [
-   68.07,
-   "action",
-   "gizmo points"
+   65.62,
+   "new shot",
+   "the night hill Gizmo: planets are closer"
   ],
   [
-   69.69,
-   "new place",
-   "the picture board (blueprint) board: pinpoint and disk"
-  ],
-  [
-   69.93,
-   "action",
-   "a tiny pinpoint star"
-  ],
-  [
-   71.52,
-   "word",
-   "PINPOINT"
-  ],
-  [
-   75.12,
+   65.72,
    "action",
    "the star twinkles"
   ],
   [
-   76.45,
-   "action",
-   "a planet's tiny disk"
-  ],
-  [
-   78.15,
-   "word",
-   "DISK"
-  ],
-  [
-   81.03,
+   66.88,
    "action",
    "it pulses"
   ],
   [
-   82.81,
-   "new place",
-   "the night hill Pal: the wiggly air"
+   68.45,
+   "action",
+   "gizmo points"
   ],
   [
-   82.83,
+   68.45,
+   "word",
+   "CLOSER"
+  ],
+  [
+   69.18,
    "action",
    "pal looks happy"
   ],
   [
-   82.91,
+   70.0,
+   "new place",
+   "the picture board (blueprint) board: pinpoint and disk"
+  ],
+  [
+   70.2,
+   "action",
+   "a tiny pinpoint star"
+  ],
+  [
+   71.82,
+   "word",
+   "PINPOINT"
+  ],
+  [
+   75.42,
    "action",
    "the star twinkles"
   ],
   [
-   86.38,
+   76.75,
+   "action",
+   "a planet's tiny disk"
+  ],
+  [
+   78.45,
+   "word",
+   "DISK"
+  ],
+  [
+   81.33,
+   "action",
+   "it pulses"
+  ],
+  [
+   83.12,
+   "new place",
+   "the night hill Pal: the wiggly air"
+  ],
+  [
+   83.14,
+   "action",
+   "pal looks happy"
+  ],
+  [
+   83.22,
+   "action",
+   "the star twinkles"
+  ],
+  [
+   86.69,
    "action",
    "pal's antenna lights up"
   ],
   [
-   88.3,
+   88.61,
    "action",
    "gizmo waves"
   ],
   [
-   88.3,
+   88.61,
    "word",
    "WIGGLY AIR"
   ],
   [
-   89.11,
+   89.42,
    "action",
    "pal hops"
   ]
@@ -1086,126 +1127,142 @@
   },
   {
    "place": "gnight",
-   "say": "Back on the hill, Pal finishes her map. Then she spots something new. Down low, near the hills, the stars twinkle even more!",
+   "say": "Back on the hill, Pal finishes her map.",
    "t0": 35.3125,
-   "t1": 44.6875,
+   "t1": 38.4375,
    "v0": 35.562666666666665,
-   "dur": 8.925625,
+   "dur": 2.501333333333333,
    "words": [
     [
      "Back",
      0.0,
-     0.32
+     0.35
     ],
     [
      "on",
-     0.32,
-     0.44
+     0.35,
+     0.47
     ],
     [
      "the",
-     0.44,
-     0.51
+     0.47,
+     0.54
     ],
     [
      "hill,",
-     0.51,
-     0.96
+     0.54,
+     1.02
     ],
     [
      "Pal",
-     0.96,
-     1.3
+     1.14,
+     1.45
     ],
     [
      "finishes",
-     1.3,
-     1.83
+     1.45,
+     1.95
     ],
     [
      "her",
-     1.83,
-     1.92
+     1.95,
+     2.05
     ],
     [
      "map.",
-     1.92,
-     2.4
-    ],
+     2.05,
+     2.5
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "back on the hill: the map",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "gnight",
+   "say": "Then she spots something new. Down low, near the hills, the stars twinkle even more!",
+   "t0": 38.4375,
+   "t1": 45.0,
+   "v0": 38.604,
+   "dur": 6.032208333333333,
+   "words": [
     [
      "Then",
-     2.87,
-     3.03
+     0.0,
+     0.16
     ],
     [
      "she",
-     3.03,
-     3.18
+     0.16,
+     0.33
     ],
     [
      "spots",
-     3.18,
-     3.67
+     0.33,
+     0.79
     ],
     [
      "something",
-     3.67,
-     4.14
+     0.79,
+     1.22
     ],
     [
      "new.",
-     4.14,
-     4.58
+     1.22,
+     1.61
     ],
     [
      "Down",
-     5.05,
-     5.46
+     2.1,
+     2.5
     ],
     [
      "low,",
-     5.46,
-     5.94
+     2.5,
+     2.96
     ],
     [
      "near",
-     5.94,
-     6.17
+     2.96,
+     3.19
     ],
     [
      "the",
-     6.17,
-     6.27
+     3.19,
+     3.3
     ],
     [
      "hills,",
-     6.27,
-     6.92
+     3.3,
+     4.04
     ],
     [
      "the",
-     6.92,
-     7.04
+     4.04,
+     4.14
     ],
     [
      "stars",
-     7.04,
-     7.69
+     4.14,
+     4.79
     ],
     [
      "twinkle",
-     7.69,
-     8.16
+     4.79,
+     5.26
     ],
     [
      "even",
-     8.16,
-     8.44
+     5.26,
+     5.53
     ],
     [
      "more!",
-     8.44,
-     8.926
+     5.53,
+     6.03
     ]
    ],
    "part": 3,
@@ -1218,9 +1275,9 @@
   {
    "place": "paper_gz",
    "say": "Look at the light's trip. From a star high overhead, it crosses a little air. From a star near the horizon, it crosses much more air, so it gets bent, and bent again.",
-   "t0": 44.6875,
-   "t1": 57.1875,
-   "v0": 45.02829166666667,
+   "t0": 45.0,
+   "t1": 57.5,
+   "v0": 45.17620833333333,
    "dur": 11.906041666666667,
    "words": [
     [
@@ -1399,9 +1456,9 @@
   {
    "place": "gnight",
    "say": "And look, up there! That bright light isn't twinkling at all. Is it broken?",
-   "t0": 57.1875,
-   "t1": 62.1875,
-   "v0": 57.474333333333334,
+   "t0": 57.5,
+   "t1": 62.5,
+   "v0": 57.622249999999994,
    "dur": 4.399875,
    "words": [
     [
@@ -1484,91 +1541,46 @@
   },
   {
    "place": "gnight",
-   "say": "It's not broken, Pal. That's a planet! Planets shine more steadily, because they're closer to Earth.",
-   "t0": 62.1875,
-   "t1": 69.6875,
-   "v0": 62.414208333333335,
-   "dur": 6.916791666666667,
+   "say": "It's not broken, Pal. That's a planet!",
+   "t0": 62.5,
+   "t1": 65.625,
+   "v0": 62.562124999999995,
+   "dur": 2.64675,
    "words": [
     [
      "It's",
      0.0,
-     0.18
+     0.19
     ],
     [
      "not",
-     0.18,
-     0.45
+     0.19,
+     0.44
     ],
     [
      "broken,",
-     0.45,
-     0.99
+     0.44,
+     0.95
     ],
     [
      "Pal.",
-     0.99,
-     1.54
+     0.95,
+     1.51
     ],
     [
      "That's",
-     1.9,
-     2.14
+     1.72,
+     1.96
     ],
     [
      "a",
-     2.14,
-     2.2
+     1.96,
+     2.02
     ],
     [
      "planet!",
-     2.2,
-     2.84
-    ],
-    [
-     "Planets",
-     3.29,
-     3.73
-    ],
-    [
-     "shine",
-     3.73,
-     4.14
-    ],
-    [
-     "more",
-     4.14,
-     4.37
-    ],
-    [
-     "steadily,",
-     4.37,
-     5.12
-    ],
-    [
-     "because",
-     5.12,
-     5.5
-    ],
-    [
-     "they're",
-     5.5,
-     5.66
-    ],
-    [
-     "closer",
-     5.66,
-     6.17
-    ],
-    [
-     "to",
-     6.17,
-     6.4
-    ],
-    [
-     "Earth.",
-     6.4,
-     6.917
+     2.02,
+     2.647
     ]
    ],
    "part": 3,
@@ -1579,11 +1591,72 @@
    "sung": false
   },
   {
+   "place": "gnight",
+   "say": "Planets shine more steadily, because they're closer to Earth.",
+   "t0": 65.625,
+   "t1": 70.0,
+   "v0": 65.748875,
+   "dur": 3.8829583333333333,
+   "words": [
+    [
+     "Planets",
+     0.0,
+     0.44
+    ],
+    [
+     "shine",
+     0.44,
+     0.89
+    ],
+    [
+     "more",
+     0.89,
+     1.13
+    ],
+    [
+     "steadily,",
+     1.13,
+     1.85
+    ],
+    [
+     "because",
+     2.16,
+     2.51
+    ],
+    [
+     "they're",
+     2.51,
+     2.7
+    ],
+    [
+     "closer",
+     2.7,
+     3.18
+    ],
+    [
+     "to",
+     3.18,
+     3.43
+    ],
+    [
+     "Earth.",
+     3.43,
+     3.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Gizmo: planets are closer",
+   "who": "gizmo",
+   "beat": "",
+   "sung": false
+  },
+  {
    "place": "paper_gz",
    "say": "A star looks like a tiny pinpoint, so one wobbly line of light makes it flicker. A planet looks like a tiny disk. All its zigs and zags cancel each other out.",
-   "t0": 69.6875,
-   "t1": 82.8125,
-   "v0": 69.87100000000001,
+   "t0": 70.0,
+   "t1": 83.125,
+   "v0": 70.17183333333334,
    "dur": 12.613375,
    "words": [
     [
@@ -1757,9 +1830,9 @@
   {
    "place": "gnight",
    "say": "This evening, I thought my star was winking at me. Now I know: it's the wiggly air that makes it twinkle!",
-   "t0": 82.8125,
-   "t1": 90.12887500000002,
-   "v0": 83.02437500000002,
+   "t0": 83.125,
+   "t1": 90.42970833333335,
+   "v0": 83.32520833333335,
    "dur": 6.6845,
    "words": [
     [

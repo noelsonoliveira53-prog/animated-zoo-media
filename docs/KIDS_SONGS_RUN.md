@@ -88,7 +88,7 @@ Songs: What Does a Tow Truck Do?; Who Picks Up the Trash?; What Does a Digger Di
 Safety: children watch from the pavement with a grown-up; nobody runs after a vehicle, no crash, nobody stuck or in danger, seat belts on.
 Learned (ts_ep01, Jan 1 2027): everything is in `studio/cartoon/art_truck.py` (kinds bolt, bolt_tow, dot, minty, rosie, rosie_load, kid_a, kid_b, tess; places tt_town, tt_eve, tt_street, tt_sea, tt_shop,
 tt_park); take `episodes/ts_ep01.py` as the pattern (helpers BOB, DRIVE, LIFT, TILT, FLASH, HORN, UP, CLAP). Dot is a yellow car, Minty a green car, Rosie a pink flatbed truck, Tess the mechanic. Spoken voice of
-Bolt: af_bella. The name card stands in the first shot, the opening screen comes right after it. With only `cartoon/` on the path `art_truck` is this file; `studio/art_truck.py` is an older, different file. Repeated words need their number in
+Bolt: af_bella. The name card stands in the first shot, the opening screen comes right after it. Opening intro and closing screen: `intro_truck.py` (`TRUCK_INTRO_STAGES`, `*truck_intro_shots()` after the hook, `*truck_intro_shots(close=True)` last, `"intro": True`); the shot before the closing one is Bolt saying `TRUCK_SUBSCRIBE_LINE`. A `fromto` shows its start state from the first frame of the shot: what must stay hidden until its cue needs `to` with keyframes. With only `cartoon/` on the path `art_truck` is this file; `studio/art_truck.py` is an older, different file. Repeated words need their number in
 the cue ("w:up:2"), or every one pops on the first. Answers in brackets sung fast ("Up, up, up!") are what a take gets wrong first. Two roof lights flash in turn on the beat, under 2 a second.
 
 ### bloop: Bloop's Color Lab
@@ -116,6 +116,8 @@ Learned: (Jan 1 2027, fs_ep01) Cast in `studio/cartoon/art_fruity.py`: pip, kiko
 f_garden, f_bath, f_smile, and f_market_eve, f_bath_eve. Spoken voice: Pip af_bella (pitch +2, formant 1.08); Kiko am_puck (+4, 1.12) is defined and not used yet. Of seven takes only one
 sang both names clearly: read what the listener wrote for "Pip" and "Kiko" before anything else, and send five seeds at once. Words it blurred: "round they go", "breakfast's done", "hooray for you".
 In a place or a prop never use the ids `{p}f {p}m {p}n {p}c {p}c1 {p}c2`: they are toon.py's layers, and a clip path with such a name clips nothing.
+Jan 1 2027: screens `intro_fruity.py` (after the hook, and last), Pip says FRUITY_SUBSCRIBE_LINE right before the closing one. Not phone-verified: the upload window SHOWS a custom thumbnail and drops it on save without a
+word, so look at the video's page after scheduling (open it from the channel's content list: opened by address it runs as another account) and write `"thumb_set": false`. Word signs near y .2, above the heads.
 
 ### moon: Moonbeam Bedtime
 Luna: a soft lavender owl in a night cap, holding a little lantern. Starry blues and lavenders, warm lantern glow (#1b1747 to #3b2f86, text #fff6dc, accent #ffd94a).

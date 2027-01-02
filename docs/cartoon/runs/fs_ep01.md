@@ -15,3 +15,12 @@ Jan 1 2027, from 7:00 PM ET, https://claude.ai/code/session_014CFVfWqQzDd1P7e2nS
   finished picture looked at (one per shot), -13.5 LUFS, true peak -0.9 dB, no clipped sample in either channel (listen.py's "clipped samples" counts the two channels added together), review.py
   PASS, encoded to AV1 (31 MB). topcut.py looks for Milo's outline only: not used here, tops checked by eye.
 - **Studio:** opened at 7:28 PM ET on UC-LLQukUADaTEv4OmoKOf5Q, signed in, name "Fruity Friends", 8 public videos, none with this title.
+
+## Version 2 (Jan 1 2027, from 8:24 PM ET): opening and closing screen
+Owner, 8:23 PM: "make sure the other YouTube channels videos follow the same standards of opening intro and closing screens and animated zoo"; 8:26 PM, on a card, the goodbye
+asks to like and subscribe: "Yes, same as the Zoo". Version 1 was finished and not uploaded.
+- `intro_fruity.py` + `score_frintro.py`: four shots, 14.3 s, after the hook and as the last four shots; enters on a cut. Music measured: C major, no clicks, no silences, -17 LUFS alone.
+- Goodbye in two shots: two times two minutes; then all four at the market, Pip says FRUITY_SUBSCRIBE_LINE. Looked at: "THANK YOU!" sat on Pip's leaves and Grandma Pear was cut, both fixed.
+- Finished file (version 2), 161.0 s: 4K yes; a frame of all 43 shots looked at; watermark 5 of 5 places and corner sheet looked at; longest stretch without a change 5.5 s; -13.6 LUFS, peak -1.3 dB,
+  no clicks, no silences; `bookends.py` (PR 9) BOOKENDS yes at both ends. listen.py's "outside the key" tones are the intro's own C and F (the song is in D). Nobody has heard it: these checks measure.
+- Uploaded Jan 1 2027, 8:52 PM ET: laWeHezkuzU, scheduled Jan 3 2:20 PM ET, made for kids, 4K ready. Studio showed the drawn thumbnail in the upload window and dropped it on save: the channel is not phone-verified. It uses the frame "PIP! KIKO!" from the video.

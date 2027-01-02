@@ -1,6 +1,6 @@
 {
  "id": "bs_ep01",
- "total": 122.73583333333333,
+ "total": 158.11766666666668,
  "bpm": 96,
  "beats": [
   0.0,
@@ -199,18 +199,76 @@
   120.625,
   121.25,
   121.875,
-  122.5
+  122.5,
+  123.125,
+  123.75,
+  124.375,
+  125.0,
+  125.625,
+  126.25,
+  126.875,
+  127.5,
+  128.125,
+  128.75,
+  129.375,
+  130.0,
+  130.625,
+  131.25,
+  131.875,
+  132.5,
+  133.125,
+  133.75,
+  134.375,
+  135.0,
+  135.625,
+  136.25,
+  136.875,
+  137.5,
+  138.125,
+  138.75,
+  139.375,
+  140.0,
+  140.625,
+  141.25,
+  141.875,
+  142.5,
+  143.125,
+  143.75,
+  144.375,
+  145.0,
+  145.625,
+  146.25,
+  146.875,
+  147.5,
+  148.125,
+  148.75,
+  149.375,
+  150.0,
+  150.625,
+  151.25,
+  151.875,
+  152.5,
+  153.125,
+  153.75,
+  154.375,
+  155.0,
+  155.625,
+  156.25,
+  156.875,
+  157.5
  ],
  "plan": {
-  "length": 122.7,
-  "shots": 29,
-  "visual_changes": 322,
-  "mean_gap": 0.38,
-  "longest_gap": 3.15,
-  "longest_gap_at": 32.5,
+  "length": 158.1,
+  "shots": 38,
+  "visual_changes": 513,
+  "mean_gap": 0.31,
+  "longest_gap": 3.14,
+  "longest_gap_at": 46.8,
   "over_6s": [],
   "places": [
    "blab",
+   "bs_intro",
+   "bs_logo",
    "bmix",
    "borchard",
    "bpond",
@@ -218,15 +276,18 @@
   ],
   "picture_boards": [],
   "questions": 1,
-  "longest_without_question": 122.7,
+  "longest_without_question": 158.1,
   "first_words_at": 0.42,
-  "shot_mean": 4.23,
+  "shot_mean": 4.16,
   "main_intro": {
-   "at": [],
-   "seconds": 0
+   "at": [
+    4.1,
+    142.5
+   ],
+   "seconds": 29.9
   },
   "song": {
-   "starts": 4.1,
+   "starts": 18.4,
    "seconds": 113.9,
    "bpm": 115.0,
    "lines": 25,
@@ -234,15 +295,15 @@
    "singer": "the song engine's sung vocal (ACE-Step), not a voice synthesized onto notes"
   },
   "fails": [],
-  "words_placed": "20/20",
+  "words_placed": "45/45",
   "sync": {
-   "pauses_checked": 2,
-   "onset_err_mean_ms": 25.0,
-   "onset_err_max_ms": 30.0,
+   "pauses_checked": 4,
+   "onset_err_mean_ms": 22.5,
+   "onset_err_max_ms": 40.0,
    "suspect_words": [],
-   "cuts": 28,
-   "cuts_on_the_half_beat": 23,
-   "songs_entering_on_a_beat": "0/0",
+   "cuts": 37,
+   "cuts_on_the_half_beat": 32,
+   "songs_entering_on_a_beat": "6/6",
    "process": "3D (beat)"
   }
  },
@@ -329,183 +390,373 @@
   ],
   [
    4.06,
-   "new shot",
-   "the Color Lab chorus 1 1"
+   "new place",
+   "the Color Lab (Bloop's main intro) INTRO 1: the color drops"
   ],
   [
-   4.2,
+   4.58,
    "action",
-   "bloop turns red"
+   "a red drop falls"
   ],
   [
-   4.2,
-   "action",
-   "heart jumps"
-  ],
-  [
-   4.37,
-   "action",
-   "bloop sways"
-  ],
-  [
-   4.37,
-   "word",
-   "WHAT COLOR?"
-  ],
-  [
-   5.28,
-   "action",
-   "bloop turns yellow"
-  ],
-  [
-   5.28,
-   "action",
-   "star jumps"
-  ],
-  [
-   6.3,
-   "action",
-   "bloop turns blue"
-  ],
-  [
-   6.3,
-   "action",
-   "square jumps"
-  ],
-  [
-   8.02,
-   "new shot",
-   "the Color Lab chorus 1 2"
-  ],
-  [
-   8.92,
-   "action",
-   "bloop turns green"
-  ],
-  [
-   8.92,
-   "word",
-   "CHANGE!"
-  ],
-  [
-   9.3,
-   "action",
-   "bloop turns orange"
-  ],
-  [
-   10.64,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   10.64,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   10.64,
+   5.0,
    "action",
    "bloop squishes"
   ],
   [
-   10.64,
+   5.0,
    "action",
-   "bloop sways"
+   "bloop turns red"
   ],
   [
-   10.64,
-   "word",
-   "WIGGLE!"
+   5.2,
+   "action",
+   "a yellow drop falls"
   ],
   [
-   12.46,
+   5.62,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   5.62,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   5.83,
+   "action",
+   "a blue drop falls"
+  ],
+  [
+   6.25,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   6.25,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   6.72,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   6.72,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   6.72,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   7.19,
    "new shot",
-   "the Color Lab chorus 1 3"
+   "the Color Lab (Bloop's main intro) INTRO 2: numbers, shapes, letters"
   ],
   [
-   12.72,
+   7.38,
    "action",
-   "heart dances"
+   "a number, a shape or a letter pops up"
   ],
   [
-   12.72,
+   7.5,
    "action",
-   "square dances"
+   "bloop turns red"
   ],
   [
-   12.72,
+   7.69,
    "action",
-   "star dances"
+   "a number, a shape or a letter pops up"
   ],
   [
-   14.78,
+   7.69,
    "action",
-   "heart jumps"
+   "heart pops up"
   ],
   [
-   14.78,
+   7.81,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   8.01,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   8.13,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   8.13,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   8.32,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   8.32,
+   "action",
+   "star pops up"
+  ],
+  [
+   8.44,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   8.63,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   8.75,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   8.75,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   8.94,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   8.94,
+   "action",
+   "square pops up"
+  ],
+  [
+   9.06,
+   "action",
+   "bloop turns pink"
+  ],
+  [
+   9.26,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   9.38,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   9.38,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   9.38,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   9.38,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   9.38,
    "action",
    "heart lifts an arm"
   ],
   [
-   14.78,
+   9.38,
    "action",
    "heart lifts an arm"
   ],
   [
-   14.78,
-   "word",
-   "1"
-  ],
-  [
-   15.32,
-   "action",
-   "star jumps"
-  ],
-  [
-   15.32,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   15.32,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   15.32,
-   "word",
-   "2"
-  ],
-  [
-   15.68,
-   "action",
-   "square jumps"
-  ],
-  [
-   15.68,
+   9.38,
    "action",
    "square lifts an arm"
   ],
   [
-   15.68,
+   9.38,
    "action",
    "square lifts an arm"
   ],
   [
-   15.68,
-   "word",
-   "3"
-  ],
-  [
-   16.37,
+   9.38,
    "action",
-   "bloop sways"
+   "star lifts an arm"
   ],
   [
-   16.37,
+   9.38,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   10.0,
+   "action",
+   "a drop of paint fills the picture"
+  ],
+  [
+   10.31,
+   "action",
+   "out of the paint"
+  ],
+  [
+   10.31,
+   "action",
+   "the rays turn"
+  ],
+  [
+   10.31,
+   "new place",
+   "the logo (Bloop's main intro) INTRO 3: the logo"
+  ],
+  [
+   10.76,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   11.04,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   11.32,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   11.6,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   11.88,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   12.16,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   12.2,
+   "action",
+   "COLOR LAB slams in"
+  ],
+  [
+   12.81,
+   "action",
+   "confetti"
+  ],
+  [
+   13.12,
+   "action",
+   "Bloop hops in"
+  ],
+  [
+   13.32,
+   "action",
+   "heart pops up"
+  ],
+  [
+   13.44,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   13.44,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   13.63,
+   "action",
+   "star pops up"
+  ],
+  [
+   13.75,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   13.94,
+   "action",
+   "square pops up"
+  ],
+  [
+   14.06,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   14.12,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   14.44,
+   "action",
+   "Bloop waves"
+  ],
+  [
+   15.0,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   15.62,
    "new shot",
-   "the Color Lab chorus 1 4"
+   "the logo (Bloop's main intro) INTRO 4: Bloop says the name"
+  ],
+  [
+   15.74,
+   "action",
+   "BLOOP'S lights up"
+  ],
+  [
+   15.74,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   16.18,
+   "action",
+   "COLOR lights up"
+  ],
+  [
+   16.18,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   16.46,
+   "action",
+   "LAB lights up"
+  ],
+  [
+   16.46,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   17.02,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   17.02,
+   "action",
+   "bloop lifts an arm"
   ],
   [
    17.02,
@@ -513,1353 +764,2118 @@
    "bloop turns purple"
   ],
   [
-   17.44,
-   "word",
-   "?"
-  ],
-  [
-   18.48,
+   17.02,
    "action",
-   "bloop lifts an arm"
+   "confetti"
   ],
   [
-   18.48,
+   17.02,
    "action",
-   "bloop turns clear"
+   "heart lifts an arm"
   ],
   [
-   18.48,
-   "word",
-   "SING!"
-  ],
-  [
-   19.62,
+   17.02,
    "action",
-   "bloop jumps"
+   "heart lifts an arm"
   ],
   [
-   19.62,
+   17.02,
    "action",
-   "bloop lifts an arm"
+   "square lifts an arm"
   ],
   [
-   20.81,
+   17.02,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   17.02,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   17.02,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   17.32,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   18.37,
    "new place",
-   "the mixing room red goes in"
+   "the Color Lab chorus 1 1"
   ],
   [
-   23.0,
-   "picture",
-   "d"
+   18.51,
+   "action",
+   "bloop turns red"
   ],
   [
-   23.98,
+   18.51,
    "action",
    "heart jumps"
   ],
   [
-   23.98,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   23.98,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   23.98,
-   "action",
-   "the drop falls"
-  ],
-  [
-   23.98,
-   "word",
-   "RED!"
-  ],
-  [
-   24.4,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   24.4,
-   "action",
-   "red paint goes into bloop"
-  ],
-  [
-   27.07,
-   "new shot",
-   "the mixing room yellow goes in"
-  ],
-  [
-   27.2,
-   "picture",
-   "d"
-  ],
-  [
-   27.6,
-   "action",
-   "the drop falls"
-  ],
-  [
-   28.06,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   28.06,
-   "action",
-   "star jumps"
-  ],
-  [
-   28.06,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   28.06,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   28.06,
-   "action",
-   "yellow paint goes into bloop"
-  ],
-  [
-   28.06,
-   "word",
-   "YELLOW!"
-  ],
-  [
-   29.34,
-   "word",
-   "?"
-  ],
-  [
-   31.24,
-   "new shot",
-   "the mixing room swirl red and yellow"
-  ],
-  [
-   31.4,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   31.4,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   31.4,
-   "action",
-   "the paints swirl"
-  ],
-  [
-   31.4,
-   "word",
-   "SWIRL!"
-  ],
-  [
-   31.5,
+   18.68,
    "action",
    "bloop sways"
   ],
   [
-   32.48,
-   "word",
-   "SWIRL!"
-  ],
-  [
-   35.63,
-   "action",
-   "the paints swirl"
-  ],
-  [
-   35.68,
-   "new place",
-   "the orange grove orange!"
-  ],
-  [
-   35.98,
-   "action",
-   "heart jumps"
-  ],
-  [
-   35.98,
-   "action",
-   "the card shows a"
-  ],
-  [
-   36.46,
-   "action",
-   "star jumps"
-  ],
-  [
-   36.46,
-   "action",
-   "the card shows b"
-  ],
-  [
-   38.1,
-   "action",
-   "bloop jumps"
-  ],
-  [
-   38.1,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   38.1,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   38.1,
-   "action",
-   "bloop turns orange"
-  ],
-  [
-   38.1,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   38.1,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   38.1,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   38.1,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   38.1,
-   "action",
-   "the card shows c"
-  ],
-  [
-   38.1,
-   "word",
-   "ORANGE!"
-  ],
-  [
-   39.54,
-   "new shot",
-   "the orange grove chorus 2 1"
-  ],
-  [
-   39.66,
-   "action",
-   "bloop turns yellow"
-  ],
-  [
-   39.66,
-   "action",
-   "star jumps"
-  ],
-  [
-   39.85,
-   "action",
-   "bloop sways"
-  ],
-  [
-   39.85,
+   18.68,
    "word",
    "WHAT COLOR?"
   ],
   [
-   40.74,
-   "action",
-   "bloop turns red"
-  ],
-  [
-   40.74,
-   "action",
-   "heart jumps"
-  ],
-  [
-   41.78,
-   "action",
-   "bloop turns orange"
-  ],
-  [
-   43.76,
-   "new shot",
-   "the orange grove chorus 2 2"
-  ],
-  [
-   44.4,
-   "action",
-   "bloop turns blue"
-  ],
-  [
-   44.4,
-   "word",
-   "CHANGE!"
-  ],
-  [
-   44.74,
-   "action",
-   "bloop turns purple"
-  ],
-  [
-   46.08,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   46.08,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   46.08,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   46.08,
-   "action",
-   "bloop sways"
-  ],
-  [
-   46.08,
-   "word",
-   "WIGGLE!"
-  ],
-  [
-   47.94,
-   "new shot",
-   "the orange grove chorus 2 3"
-  ],
-  [
-   48.2,
-   "action",
-   "heart dances"
-  ],
-  [
-   48.2,
-   "action",
-   "square dances"
-  ],
-  [
-   48.2,
-   "action",
-   "star dances"
-  ],
-  [
-   50.24,
-   "action",
-   "heart jumps"
-  ],
-  [
-   50.24,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   50.24,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   50.24,
-   "word",
-   "1"
-  ],
-  [
-   50.8,
-   "action",
-   "star jumps"
-  ],
-  [
-   50.8,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   50.8,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   50.8,
-   "word",
-   "2"
-  ],
-  [
-   51.22,
-   "action",
-   "square jumps"
-  ],
-  [
-   51.22,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   51.22,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   51.22,
-   "word",
-   "3"
-  ],
-  [
-   51.85,
-   "action",
-   "bloop sways"
-  ],
-  [
-   51.85,
-   "new shot",
-   "the orange grove chorus 2 4"
-  ],
-  [
-   52.5,
-   "action",
-   "bloop turns green"
-  ],
-  [
-   52.92,
-   "word",
-   "?"
-  ],
-  [
-   53.86,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   53.86,
-   "action",
-   "bloop turns clear"
-  ],
-  [
-   53.86,
-   "word",
-   "SING!"
-  ],
-  [
-   55.12,
-   "action",
-   "bloop jumps"
-  ],
-  [
-   55.12,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   56.54,
-   "new place",
-   "the green pond yellow goes in 2"
-  ],
-  [
-   58.5,
-   "picture",
-   "d"
-  ],
-  [
-   59.52,
-   "action",
-   "star jumps"
-  ],
-  [
-   59.52,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   59.52,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   59.52,
-   "action",
-   "the drop falls"
-  ],
-  [
-   59.52,
-   "word",
-   "YELLOW!"
-  ],
-  [
-   60.72,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   60.72,
-   "action",
-   "star sways"
-  ],
-  [
-   60.72,
-   "action",
-   "yellow paint goes into bloop"
-  ],
-  [
-   62.54,
-   "new shot",
-   "the green pond blue goes in"
-  ],
-  [
-   62.72,
-   "picture",
-   "d"
-  ],
-  [
-   63.06,
-   "action",
-   "the drop falls"
-  ],
-  [
-   63.56,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   63.56,
-   "action",
-   "blue paint goes into bloop"
-  ],
-  [
-   63.56,
-   "action",
-   "square jumps"
-  ],
-  [
-   63.56,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   63.56,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   63.56,
-   "word",
-   "BLUE!"
-  ],
-  [
-   64.6,
-   "action",
-   "bloop sways"
-  ],
-  [
-   66.72,
-   "new shot",
-   "the green pond swirl yellow and blue"
-  ],
-  [
-   66.98,
-   "action",
-   "bloop sways"
-  ],
-  [
-   67.02,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   67.02,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   67.02,
-   "action",
-   "the paints swirl"
-  ],
-  [
-   67.02,
-   "word",
-   "SWIRL!"
-  ],
-  [
-   68.0,
-   "word",
-   "SWIRL!"
-  ],
-  [
-   70.84,
-   "action",
-   "the paints swirl"
-  ],
-  [
-   70.89,
-   "new shot",
-   "the green pond green!"
-  ],
-  [
-   71.08,
-   "action",
-   "star jumps"
-  ],
-  [
-   71.08,
-   "action",
-   "the card shows a"
-  ],
-  [
-   71.82,
-   "action",
-   "square jumps"
-  ],
-  [
-   71.82,
-   "action",
-   "the card shows b"
-  ],
-  [
-   73.18,
-   "action",
-   "bloop jumps"
-  ],
-  [
-   73.18,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   73.18,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   73.18,
-   "action",
-   "bloop turns green"
-  ],
-  [
-   73.18,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   73.18,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   73.18,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   73.18,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   73.18,
-   "action",
-   "the card shows c"
-  ],
-  [
-   73.18,
-   "word",
-   "GREEN!"
-  ],
-  [
-   75.07,
-   "new place",
-   "the lab at sunset red and blue"
-  ],
-  [
-   75.16,
-   "action",
-   "heart jumps"
-  ],
-  [
-   75.16,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   75.16,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   75.16,
-   "word",
-   "RED!"
-  ],
-  [
-   76.0,
-   "action",
-   "square jumps"
-  ],
-  [
-   76.0,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   76.0,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   76.0,
-   "word",
-   "BLUE!"
-  ],
-  [
-   76.88,
-   "action",
-   "heart jumps"
-  ],
-  [
-   78.1,
-   "action",
-   "square jumps"
-  ],
-  [
-   79.24,
-   "new shot",
-   "the lab at sunset mix them up"
-  ],
-  [
-   79.24,
-   "picture",
-   "d"
-  ],
-  [
-   79.36,
-   "action",
-   "the drop falls"
-  ],
-  [
-   79.5,
-   "action",
-   "heart dances"
-  ],
-  [
-   79.5,
-   "action",
-   "square dances"
-  ],
-  [
-   79.72,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   79.72,
-   "action",
-   "blue paint goes into bloop"
-  ],
-  [
-   79.72,
-   "action",
-   "red paint goes into bloop"
-  ],
-  [
-   79.72,
-   "picture",
-   "e"
-  ],
-  [
-   80.18,
-   "action",
-   "the drop falls"
-  ],
-  [
-   81.5,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   81.5,
-   "word",
-   "MIX!"
-  ],
-  [
-   83.41,
-   "new shot",
-   "the lab at sunset swirl red and blue"
-  ],
-  [
-   83.46,
-   "action",
-   "the paints swirl"
-  ],
-  [
-   83.62,
-   "word",
-   "SWIRL!"
-  ],
-  [
-   83.68,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   83.68,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   83.68,
-   "action",
-   "bloop sways"
-  ],
-  [
-   85.6,
-   "word",
-   "SWIRL!"
-  ],
-  [
-   87.8,
-   "action",
-   "the paints swirl"
-  ],
-  [
-   87.85,
-   "new shot",
-   "the lab at sunset purple!"
-  ],
-  [
-   87.9,
-   "action",
-   "the card shows a"
-  ],
-  [
-   88.05,
-   "action",
-   "the card shows b"
-  ],
-  [
-   88.14,
-   "action",
-   "bloop turns purple"
-  ],
-  [
-   88.14,
-   "action",
-   "the card shows c"
-  ],
-  [
-   88.84,
-   "action",
-   "bloop jumps"
-  ],
-  [
-   88.84,
-   "word",
-   "PURPLE!"
-  ],
-  [
-   89.78,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   89.78,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   89.78,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   89.78,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   89.78,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   89.78,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   91.5,
-   "action",
-   "bloop sways"
-  ],
-  [
-   91.5,
-   "action",
-   "heart dances"
-  ],
-  [
-   91.5,
-   "action",
-   "square dances"
-  ],
-  [
-   91.5,
-   "action",
-   "star dances"
-  ],
-  [
-   91.5,
-   "new place",
-   "the Color Lab last chorus 1"
-  ],
-  [
-   91.88,
-   "action",
-   "bloop turns orange"
-  ],
-  [
-   92.92,
-   "action",
-   "bloop turns green"
-  ],
-  [
-   93.96,
-   "action",
-   "bloop turns purple"
-  ],
-  [
-   94.74,
-   "action",
-   "bloop jumps"
-  ],
-  [
-   94.74,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   94.74,
-   "word",
-   "YOU!"
-  ],
-  [
-   95.89,
-   "new shot",
-   "the Color Lab find something"
-  ],
-  [
-   96.2,
-   "action",
-   "heart dances"
-  ],
-  [
-   96.2,
-   "action",
-   "square dances"
-  ],
-  [
-   96.2,
-   "action",
-   "star dances"
-  ],
-  [
-   96.94,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   96.94,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   96.94,
-   "picture",
-   "ap"
-  ],
-  [
-   98.02,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   98.02,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   98.02,
-   "picture",
-   "du"
-  ],
-  [
-   98.9,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   98.9,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   98.9,
-   "picture",
-   "ba"
-  ],
-  [
-   100.11,
-   "new shot",
-   "the Color Lab last chorus 3"
-  ],
-  [
-   100.37,
-   "action",
-   "heart dances"
-  ],
-  [
-   100.37,
-   "action",
-   "square dances"
-  ],
-  [
-   100.37,
-   "action",
-   "star dances"
-  ],
-  [
-   102.2,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   102.2,
-   "action",
-   "bloop turns red"
-  ],
-  [
-   102.2,
-   "word",
-   "1"
-  ],
-  [
-   102.98,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   102.98,
+   19.59,
    "action",
    "bloop turns yellow"
   ],
   [
-   102.98,
-   "word",
-   "2"
-  ],
-  [
-   103.34,
-   "action",
-   "bloop squishes"
-  ],
-  [
-   103.34,
-   "action",
-   "bloop turns blue"
-  ],
-  [
-   103.34,
-   "word",
-   "3"
-  ],
-  [
-   104.24,
-   "new shot",
-   "the Color Lab last chorus 4"
-  ],
-  [
-   104.54,
-   "action",
-   "bloop sways"
-  ],
-  [
-   104.66,
-   "action",
-   "bloop turns green"
-  ],
-  [
-   105.08,
-   "word",
-   "?"
-  ],
-  [
-   106.04,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   106.04,
-   "action",
-   "bloop turns purple"
-  ],
-  [
-   106.04,
-   "word",
-   "SHOW ME!"
-  ],
-  [
-   107.14,
-   "action",
-   "bloop jumps"
-  ],
-  [
-   107.14,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   108.46,
-   "new shot",
-   "the Color Lab red yellow blue purple"
-  ],
-  [
-   108.5,
-   "action",
-   "heart jumps"
-  ],
-  [
-   108.5,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   108.5,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   109.26,
+   19.59,
    "action",
    "star jumps"
   ],
   [
-   109.26,
+   20.61,
    "action",
-   "star lifts an arm"
+   "bloop turns blue"
   ],
   [
-   109.26,
-   "action",
-   "star lifts an arm"
-  ],
-  [
-   109.78,
+   20.61,
    "action",
    "square jumps"
   ],
   [
-   109.78,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   109.78,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   110.66,
-   "action",
-   "bloop jumps"
-  ],
-  [
-   110.66,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   110.66,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   110.66,
-   "word",
-   "HOORAY!"
-  ],
-  [
-   112.63,
+   22.33,
    "new shot",
-   "the Color Lab dance"
+   "the Color Lab chorus 1 2"
   ],
   [
-   112.89,
+   23.23,
    "action",
-   "bloop dances"
+   "bloop turns green"
   ],
   [
-   112.89,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   112.89,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   112.89,
+   23.23,
    "word",
-   "DANCE!"
+   "CHANGE!"
   ],
   [
-   113.41,
+   23.61,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   24.95,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   24.95,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   24.95,
    "action",
    "bloop squishes"
   ],
   [
-   113.94,
+   24.95,
    "action",
-   "bloop turns orange"
+   "bloop sways"
   ],
   [
-   114.46,
-   "action",
-   "bloop turns green"
+   24.95,
+   "word",
+   "WIGGLE!"
   ],
   [
-   114.98,
-   "action",
-   "bloop turns purple"
-  ],
-  [
-   115.24,
+   26.76,
    "new shot",
-   "the Color Lab the last hit"
+   "the Color Lab chorus 1 3"
   ],
   [
-   115.5,
-   "action",
-   "bloop dances"
-  ],
-  [
-   115.5,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   115.5,
-   "action",
-   "bloop lifts an arm"
-  ],
-  [
-   115.5,
+   27.03,
    "action",
    "heart dances"
   ],
   [
-   115.5,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   115.5,
-   "action",
-   "heart lifts an arm"
-  ],
-  [
-   115.5,
+   27.03,
    "action",
    "square dances"
   ],
   [
-   115.5,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   115.5,
-   "action",
-   "square lifts an arm"
-  ],
-  [
-   115.5,
+   27.03,
    "action",
    "star dances"
   ],
   [
-   115.5,
+   29.09,
    "action",
-   "star lifts an arm"
+   "heart jumps"
   ],
   [
-   115.5,
+   29.09,
    "action",
-   "star lifts an arm"
+   "heart lifts an arm"
   ],
   [
-   115.5,
+   29.09,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   29.09,
    "word",
-   "YOU DID IT!"
+   "1"
   ],
   [
-   118.31,
+   29.63,
+   "action",
+   "star jumps"
+  ],
+  [
+   29.63,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   29.63,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   29.63,
+   "word",
+   "2"
+  ],
+  [
+   29.99,
+   "action",
+   "square jumps"
+  ],
+  [
+   29.99,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   29.99,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   29.99,
+   "word",
+   "3"
+  ],
+  [
+   30.68,
+   "action",
+   "bloop sways"
+  ],
+  [
+   30.68,
    "new shot",
-   "the Color Lab goodbye"
+   "the Color Lab chorus 1 4"
   ],
   [
-   118.59,
+   31.33,
    "action",
-   "bloop lifts an arm"
+   "bloop turns purple"
   ],
   [
-   118.59,
-   "word",
-   "BYE-BYE!"
-  ],
-  [
-   118.98,
-   "action",
-   "Bloop waves"
-  ],
-  [
-   119.82,
+   31.75,
    "word",
    "?"
   ],
   [
-   120.01,
+   32.79,
    "action",
-   "bloop turns orange"
+   "bloop lifts an arm"
   ],
   [
-   120.56,
+   32.79,
    "action",
-   "bloop turns green"
+   "bloop turns clear"
   ],
   [
-   120.85,
+   32.79,
+   "word",
+   "SING!"
+  ],
+  [
+   33.93,
    "action",
    "bloop jumps"
   ],
   [
-   120.85,
+   33.93,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   35.11,
+   "new place",
+   "the mixing room red goes in"
+  ],
+  [
+   37.31,
+   "picture",
+   "d"
+  ],
+  [
+   38.29,
+   "action",
+   "heart jumps"
+  ],
+  [
+   38.29,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   38.29,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   38.29,
+   "action",
+   "the drop falls"
+  ],
+  [
+   38.29,
+   "word",
+   "RED!"
+  ],
+  [
+   38.71,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   38.71,
+   "action",
+   "red paint goes into bloop"
+  ],
+  [
+   41.37,
+   "new shot",
+   "the mixing room yellow goes in"
+  ],
+  [
+   41.51,
+   "picture",
+   "d"
+  ],
+  [
+   41.91,
+   "action",
+   "the drop falls"
+  ],
+  [
+   42.37,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   42.37,
+   "action",
+   "star jumps"
+  ],
+  [
+   42.37,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   42.37,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   42.37,
+   "action",
+   "yellow paint goes into bloop"
+  ],
+  [
+   42.37,
+   "word",
+   "YELLOW!"
+  ],
+  [
+   43.65,
+   "word",
+   "?"
+  ],
+  [
+   45.55,
+   "new shot",
+   "the mixing room swirl red and yellow"
+  ],
+  [
+   45.71,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   45.71,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   45.71,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   45.71,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   45.81,
+   "action",
+   "bloop sways"
+  ],
+  [
+   46.79,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   49.93,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   49.98,
+   "new place",
+   "the orange grove orange!"
+  ],
+  [
+   50.29,
+   "action",
+   "heart jumps"
+  ],
+  [
+   50.29,
+   "action",
+   "the card shows a"
+  ],
+  [
+   50.77,
+   "action",
+   "star jumps"
+  ],
+  [
+   50.77,
+   "action",
+   "the card shows b"
+  ],
+  [
+   52.41,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   52.41,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   52.41,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   52.41,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   52.41,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   52.41,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   52.41,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   52.41,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   52.41,
+   "action",
+   "the card shows c"
+  ],
+  [
+   52.41,
+   "word",
+   "ORANGE!"
+  ],
+  [
+   53.85,
+   "new shot",
+   "the orange grove chorus 2 1"
+  ],
+  [
+   53.97,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   53.97,
+   "action",
+   "star jumps"
+  ],
+  [
+   54.16,
+   "action",
+   "bloop sways"
+  ],
+  [
+   54.16,
+   "word",
+   "WHAT COLOR?"
+  ],
+  [
+   55.05,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   55.05,
+   "action",
+   "heart jumps"
+  ],
+  [
+   56.09,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   58.07,
+   "new shot",
+   "the orange grove chorus 2 2"
+  ],
+  [
+   58.71,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   58.71,
+   "word",
+   "CHANGE!"
+  ],
+  [
+   59.05,
    "action",
    "bloop turns purple"
+  ],
+  [
+   60.39,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   60.39,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   60.39,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   60.39,
+   "action",
+   "bloop sways"
+  ],
+  [
+   60.39,
+   "word",
+   "WIGGLE!"
+  ],
+  [
+   62.24,
+   "new shot",
+   "the orange grove chorus 2 3"
+  ],
+  [
+   62.5,
+   "action",
+   "heart dances"
+  ],
+  [
+   62.5,
+   "action",
+   "square dances"
+  ],
+  [
+   62.5,
+   "action",
+   "star dances"
+  ],
+  [
+   64.55,
+   "action",
+   "heart jumps"
+  ],
+  [
+   64.55,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   64.55,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   64.55,
+   "word",
+   "1"
+  ],
+  [
+   65.11,
+   "action",
+   "star jumps"
+  ],
+  [
+   65.11,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   65.11,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   65.11,
+   "word",
+   "2"
+  ],
+  [
+   65.53,
+   "action",
+   "square jumps"
+  ],
+  [
+   65.53,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   65.53,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   65.53,
+   "word",
+   "3"
+  ],
+  [
+   66.16,
+   "action",
+   "bloop sways"
+  ],
+  [
+   66.16,
+   "new shot",
+   "the orange grove chorus 2 4"
+  ],
+  [
+   66.81,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   67.23,
+   "word",
+   "?"
+  ],
+  [
+   68.17,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   68.17,
+   "action",
+   "bloop turns clear"
+  ],
+  [
+   68.17,
+   "word",
+   "SING!"
+  ],
+  [
+   69.43,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   69.43,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   70.85,
+   "new place",
+   "the green pond yellow goes in 2"
+  ],
+  [
+   72.81,
+   "picture",
+   "d"
+  ],
+  [
+   73.83,
+   "action",
+   "star jumps"
+  ],
+  [
+   73.83,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   73.83,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   73.83,
+   "action",
+   "the drop falls"
+  ],
+  [
+   73.83,
+   "word",
+   "YELLOW!"
+  ],
+  [
+   75.03,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   75.03,
+   "action",
+   "star sways"
+  ],
+  [
+   75.03,
+   "action",
+   "yellow paint goes into bloop"
+  ],
+  [
+   76.85,
+   "new shot",
+   "the green pond blue goes in"
+  ],
+  [
+   77.03,
+   "picture",
+   "d"
+  ],
+  [
+   77.37,
+   "action",
+   "the drop falls"
+  ],
+  [
+   77.87,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   77.87,
+   "action",
+   "blue paint goes into bloop"
+  ],
+  [
+   77.87,
+   "action",
+   "square jumps"
+  ],
+  [
+   77.87,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   77.87,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   77.87,
+   "word",
+   "BLUE!"
+  ],
+  [
+   78.91,
+   "action",
+   "bloop sways"
+  ],
+  [
+   81.03,
+   "new shot",
+   "the green pond swirl yellow and blue"
+  ],
+  [
+   81.29,
+   "action",
+   "bloop sways"
+  ],
+  [
+   81.33,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   81.33,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   81.33,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   81.33,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   82.31,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   85.15,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   85.2,
+   "new shot",
+   "the green pond green!"
+  ],
+  [
+   85.39,
+   "action",
+   "star jumps"
+  ],
+  [
+   85.39,
+   "action",
+   "the card shows a"
+  ],
+  [
+   86.13,
+   "action",
+   "square jumps"
+  ],
+  [
+   86.13,
+   "action",
+   "the card shows b"
+  ],
+  [
+   87.49,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   87.49,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   87.49,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   87.49,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   87.49,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   87.49,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   87.49,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   87.49,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   87.49,
+   "action",
+   "the card shows c"
+  ],
+  [
+   87.49,
+   "word",
+   "GREEN!"
+  ],
+  [
+   89.37,
+   "new place",
+   "the lab at sunset red and blue"
+  ],
+  [
+   89.47,
+   "action",
+   "heart jumps"
+  ],
+  [
+   89.47,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   89.47,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   89.47,
+   "word",
+   "RED!"
+  ],
+  [
+   90.31,
+   "action",
+   "square jumps"
+  ],
+  [
+   90.31,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   90.31,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   90.31,
+   "word",
+   "BLUE!"
+  ],
+  [
+   91.19,
+   "action",
+   "heart jumps"
+  ],
+  [
+   92.41,
+   "action",
+   "square jumps"
+  ],
+  [
+   93.55,
+   "new shot",
+   "the lab at sunset mix them up"
+  ],
+  [
+   93.55,
+   "picture",
+   "d"
+  ],
+  [
+   93.67,
+   "action",
+   "the drop falls"
+  ],
+  [
+   93.81,
+   "action",
+   "heart dances"
+  ],
+  [
+   93.81,
+   "action",
+   "square dances"
+  ],
+  [
+   94.03,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   94.03,
+   "action",
+   "blue paint goes into bloop"
+  ],
+  [
+   94.03,
+   "action",
+   "red paint goes into bloop"
+  ],
+  [
+   94.03,
+   "picture",
+   "e"
+  ],
+  [
+   94.49,
+   "action",
+   "the drop falls"
+  ],
+  [
+   95.81,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   95.81,
+   "word",
+   "MIX!"
+  ],
+  [
+   97.72,
+   "new shot",
+   "the lab at sunset swirl red and blue"
+  ],
+  [
+   97.77,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   97.93,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   97.98,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   97.98,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   97.98,
+   "action",
+   "bloop sways"
+  ],
+  [
+   99.91,
+   "word",
+   "SWIRL!"
+  ],
+  [
+   102.11,
+   "action",
+   "the paints swirl"
+  ],
+  [
+   102.16,
+   "new shot",
+   "the lab at sunset purple!"
+  ],
+  [
+   102.21,
+   "action",
+   "the card shows a"
+  ],
+  [
+   102.36,
+   "action",
+   "the card shows b"
+  ],
+  [
+   102.45,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   102.45,
+   "action",
+   "the card shows c"
+  ],
+  [
+   103.15,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   103.15,
+   "word",
+   "PURPLE!"
+  ],
+  [
+   104.09,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   104.09,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   104.09,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   104.09,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   104.09,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   104.09,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   105.81,
+   "action",
+   "bloop sways"
+  ],
+  [
+   105.81,
+   "action",
+   "heart dances"
+  ],
+  [
+   105.81,
+   "action",
+   "square dances"
+  ],
+  [
+   105.81,
+   "action",
+   "star dances"
+  ],
+  [
+   105.81,
+   "new place",
+   "the Color Lab last chorus 1"
+  ],
+  [
+   106.19,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   107.23,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   108.27,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   109.05,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   109.05,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   109.05,
+   "word",
+   "YOU!"
+  ],
+  [
+   110.2,
+   "new shot",
+   "the Color Lab find something"
+  ],
+  [
+   110.5,
+   "action",
+   "heart dances"
+  ],
+  [
+   110.5,
+   "action",
+   "square dances"
+  ],
+  [
+   110.5,
+   "action",
+   "star dances"
+  ],
+  [
+   111.25,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   111.25,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   111.25,
+   "picture",
+   "ap"
+  ],
+  [
+   112.33,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   112.33,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   112.33,
+   "picture",
+   "du"
+  ],
+  [
+   113.21,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   113.21,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   113.21,
+   "picture",
+   "ba"
+  ],
+  [
+   114.42,
+   "new shot",
+   "the Color Lab last chorus 3"
+  ],
+  [
+   114.68,
+   "action",
+   "heart dances"
+  ],
+  [
+   114.68,
+   "action",
+   "square dances"
+  ],
+  [
+   114.68,
+   "action",
+   "star dances"
+  ],
+  [
+   116.51,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   116.51,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   116.51,
+   "word",
+   "1"
+  ],
+  [
+   117.29,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   117.29,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   117.29,
+   "word",
+   "2"
+  ],
+  [
+   117.65,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   117.65,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   117.65,
+   "word",
+   "3"
+  ],
+  [
+   118.55,
+   "new shot",
+   "the Color Lab last chorus 4"
+  ],
+  [
+   118.85,
+   "action",
+   "bloop sways"
+  ],
+  [
+   118.97,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   119.39,
+   "word",
+   "?"
+  ],
+  [
+   120.35,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   120.35,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   120.35,
+   "word",
+   "SHOW ME!"
+  ],
+  [
+   121.45,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   121.45,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   122.76,
+   "new shot",
+   "the Color Lab red yellow blue purple"
+  ],
+  [
+   122.81,
+   "action",
+   "heart jumps"
+  ],
+  [
+   122.81,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   122.81,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   123.57,
+   "action",
+   "star jumps"
+  ],
+  [
+   123.57,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   123.57,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   124.09,
+   "action",
+   "square jumps"
+  ],
+  [
+   124.09,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   124.09,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   124.97,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   124.97,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   124.97,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   124.97,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   126.94,
+   "new shot",
+   "the Color Lab dance"
+  ],
+  [
+   127.2,
+   "action",
+   "bloop dances"
+  ],
+  [
+   127.2,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   127.2,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   127.2,
+   "word",
+   "DANCE!"
+  ],
+  [
+   127.72,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   128.24,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   128.76,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   129.29,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   129.55,
+   "new shot",
+   "the Color Lab the last hit"
+  ],
+  [
+   129.81,
+   "action",
+   "bloop dances"
+  ],
+  [
+   129.81,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   129.81,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   129.81,
+   "action",
+   "heart dances"
+  ],
+  [
+   129.81,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   129.81,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   129.81,
+   "action",
+   "square dances"
+  ],
+  [
+   129.81,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   129.81,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   129.81,
+   "action",
+   "star dances"
+  ],
+  [
+   129.81,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   129.81,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   129.81,
+   "word",
+   "YOU DID IT!"
+  ],
+  [
+   132.62,
+   "new shot",
+   "the Color Lab find a color"
+  ],
+  [
+   132.75,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   132.75,
+   "word",
+   "HOORAY!"
+  ],
+  [
+   133.22,
+   "action",
+   "Bloop waves"
+  ],
+  [
+   134.04,
+   "word",
+   "?"
+  ],
+  [
+   134.22,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   134.78,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   135.07,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   135.07,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   135.94,
+   "new shot",
+   "the Color Lab goodbye: like and subscribe"
+  ],
+  [
+   136.08,
+   "action",
+   "heart jumps"
+  ],
+  [
+   136.08,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   136.08,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   136.08,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   136.08,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   136.08,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   136.08,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   136.08,
+   "word",
+   "THANK YOU!"
+  ],
+  [
+   136.36,
+   "action",
+   "star jumps"
+  ],
+  [
+   136.47,
+   "action",
+   "square jumps"
+  ],
+  [
+   137.67,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   138.25,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   138.54,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   139.59,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   140.01,
+   "action",
+   "bloop jumps"
+  ],
+  [
+   140.01,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   141.05,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   141.39,
+   "action",
+   "Bloop waves"
+  ],
+  [
+   141.39,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   141.39,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   141.39,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   141.39,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   141.39,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   141.39,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   142.5,
+   "new place",
+   "the Color Lab (Bloop's main intro) INTRO 1: the color drops"
+  ],
+  [
+   143.02,
+   "action",
+   "a red drop falls"
+  ],
+  [
+   143.44,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   143.44,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   143.64,
+   "action",
+   "a yellow drop falls"
+  ],
+  [
+   144.06,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   144.06,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   144.27,
+   "action",
+   "a blue drop falls"
+  ],
+  [
+   144.69,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   144.69,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   145.16,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   145.16,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   145.16,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   145.94,
+   "new shot",
+   "the Color Lab (Bloop's main intro) INTRO 2: numbers, shapes, letters"
+  ],
+  [
+   146.13,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   146.25,
+   "action",
+   "bloop turns red"
+  ],
+  [
+   146.44,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   146.44,
+   "action",
+   "heart pops up"
+  ],
+  [
+   146.56,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   146.76,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   146.88,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   146.88,
+   "action",
+   "bloop turns yellow"
+  ],
+  [
+   147.07,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   147.07,
+   "action",
+   "star pops up"
+  ],
+  [
+   147.19,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   147.38,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   147.5,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   147.5,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   147.69,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   147.69,
+   "action",
+   "square pops up"
+  ],
+  [
+   147.81,
+   "action",
+   "bloop turns pink"
+  ],
+  [
+   148.01,
+   "action",
+   "a number, a shape or a letter pops up"
+  ],
+  [
+   148.13,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   148.13,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   148.13,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   148.13,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   148.13,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   148.13,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   148.13,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   148.13,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   148.13,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   148.13,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   148.75,
+   "action",
+   "a drop of paint fills the picture"
+  ],
+  [
+   149.06,
+   "action",
+   "out of the paint"
+  ],
+  [
+   149.06,
+   "action",
+   "the rays turn"
+  ],
+  [
+   149.06,
+   "new place",
+   "the logo (Bloop's main intro) INTRO 3: the logo"
+  ],
+  [
+   149.51,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   149.79,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   150.07,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   150.35,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   150.63,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   150.91,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   150.95,
+   "action",
+   "COLOR LAB slams in"
+  ],
+  [
+   151.56,
+   "action",
+   "confetti"
+  ],
+  [
+   151.87,
+   "action",
+   "Bloop hops in"
+  ],
+  [
+   152.07,
+   "action",
+   "heart pops up"
+  ],
+  [
+   152.19,
+   "action",
+   "a shine runs along the letters"
+  ],
+  [
+   152.19,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   152.38,
+   "action",
+   "star pops up"
+  ],
+  [
+   152.5,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   152.69,
+   "action",
+   "square pops up"
+  ],
+  [
+   152.81,
+   "action",
+   "bloop squishes"
+  ],
+  [
+   152.87,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   153.19,
+   "action",
+   "Bloop waves"
+  ],
+  [
+   153.75,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   154.38,
+   "new shot",
+   "the logo (Bloop's main intro) INTRO 4: Bloop says the name"
+  ],
+  [
+   154.5,
+   "action",
+   "BLOOP'S lights up"
+  ],
+  [
+   154.5,
+   "action",
+   "bloop turns blue"
+  ],
+  [
+   154.94,
+   "action",
+   "COLOR lights up"
+  ],
+  [
+   154.94,
+   "action",
+   "bloop turns orange"
+  ],
+  [
+   155.22,
+   "action",
+   "LAB lights up"
+  ],
+  [
+   155.22,
+   "action",
+   "bloop turns green"
+  ],
+  [
+   155.77,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   155.77,
+   "action",
+   "bloop lifts an arm"
+  ],
+  [
+   155.77,
+   "action",
+   "bloop turns purple"
+  ],
+  [
+   155.77,
+   "action",
+   "confetti"
+  ],
+  [
+   155.77,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   155.77,
+   "action",
+   "heart lifts an arm"
+  ],
+  [
+   155.77,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   155.77,
+   "action",
+   "square lifts an arm"
+  ],
+  [
+   155.77,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   155.77,
+   "action",
+   "star lifts an arm"
+  ],
+  [
+   156.07,
+   "action",
+   "the letters do a wave"
   ]
  ],
  "song": {
-  "T0": 4.0609166666666665,
+  "T0": 18.36766666666667,
   "end": 113.9,
   "bpm": 115.0,
   "beat0": 0.31
@@ -1869,7 +2885,7 @@
    "place": "blab",
    "say": "What color am I? Let's mix some paint, and sing with me!",
    "t0": 0.0,
-   "t1": 4.0609166666666665,
+   "t1": 4.0625,
    "v0": 0.42,
    "dur": 3.2909166666666665,
    "words": [
@@ -1942,11 +2958,87 @@
    "sung": false
   },
   {
+   "place": "bs_intro",
+   "say": "",
+   "t0": 4.0625,
+   "t1": 7.1875,
+   "v0": 4.375,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the color drops",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "bs_intro",
+   "say": "",
+   "t0": 7.1875,
+   "t1": 10.3125,
+   "v0": 7.5,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: numbers, shapes, letters",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "bs_logo",
+   "say": "",
+   "t0": 10.3125,
+   "t1": 15.625,
+   "v0": 10.625,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "bs_logo",
+   "say": "Bloop's Color Lab!",
+   "t0": 15.625,
+   "t1": 18.36766666666667,
+   "v0": 15.745,
+   "dur": 1.2726666666666666,
+   "words": [
+    [
+     "Bloop's",
+     0.0,
+     0.44
+    ],
+    [
+     "Color",
+     0.44,
+     0.72
+    ],
+    [
+     "Lab!",
+     0.72,
+     1.27
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Bloop says the name",
+   "who": "bloop",
+   "beat": "",
+   "sung": false
+  },
+  {
    "place": "blab",
    "say": "What color, what color, what color am I?",
-   "t0": 4.0609166666666665,
-   "t1": 8.023090579710145,
-   "v0": 4.200916666666666,
+   "t0": 18.36766666666667,
+   "t1": 22.329840579710147,
+   "v0": 18.50766666666667,
    "dur": 4.0200000000000005,
    "words": [
     [
@@ -2000,9 +3092,9 @@
   {
    "place": "blab",
    "say": "Bloop can change color, wiggle and try!",
-   "t0": 8.023090579710145,
-   "t1": 12.457873188405799,
-   "v0": 8.220916666666668,
+   "t0": 22.329840579710147,
+   "t1": 26.7646231884058,
+   "v0": 22.52766666666667,
    "dur": 4.26,
    "words": [
     [
@@ -2051,9 +3143,9 @@
   {
    "place": "blab",
    "say": "Mix two paints, one, two, three,",
-   "t0": 12.457873188405799,
-   "t1": 16.370916666666666,
-   "v0": 12.480916666666666,
+   "t0": 26.7646231884058,
+   "t1": 30.677666666666667,
+   "v0": 26.787666666666667,
    "dur": 3.8599999999999994,
    "words": [
     [
@@ -2097,9 +3189,9 @@
   {
    "place": "blab",
    "say": "What color now? Come and sing with me!",
-   "t0": 16.370916666666666,
-   "t1": 20.80569927536232,
-   "v0": 16.600916666666667,
+   "t0": 30.677666666666667,
+   "t1": 35.11244927536232,
+   "v0": 30.907666666666668,
    "dur": 4.400000000000002,
    "words": [
     [
@@ -2153,9 +3245,9 @@
   {
    "place": "bmix",
    "say": "A drop of red goes into me,",
-   "t0": 20.80569927536232,
-   "t1": 27.06656884057971,
-   "v0": 21.00091666666667,
+   "t0": 35.11244927536232,
+   "t1": 41.373318840579714,
+   "v0": 35.30766666666667,
    "dur": 5.48,
    "words": [
     [
@@ -2204,9 +3296,9 @@
   {
    "place": "bmix",
    "say": "Add some yellow, what will it be?",
-   "t0": 27.06656884057971,
-   "t1": 31.24048188405797,
-   "v0": 27.200916666666668,
+   "t0": 41.373318840579714,
+   "t1": 45.54723188405797,
+   "v0": 41.507666666666665,
    "dur": 3.919999999999998,
    "words": [
     [
@@ -2255,9 +3347,9 @@
   {
    "place": "bmix",
    "say": "Swirl it, swirl it, round and round,",
-   "t0": 31.24048188405797,
-   "t1": 35.67526449275362,
-   "v0": 31.400916666666667,
+   "t0": 45.54723188405797,
+   "t1": 49.98201449275362,
+   "v0": 45.70766666666667,
    "dur": 3.6499999999999986,
    "words": [
     [
@@ -2306,9 +3398,9 @@
   {
    "place": "borchard",
    "say": "Red and yellow, orange we found!",
-   "t0": 35.67526449275362,
-   "t1": 39.54091666666666,
-   "v0": 35.980916666666666,
+   "t0": 49.98201449275362,
+   "t1": 53.84766666666667,
+   "v0": 50.28766666666667,
    "dur": 3.559999999999995,
    "words": [
     [
@@ -2352,9 +3444,9 @@
   {
    "place": "borchard",
    "say": "What color, what color, what color am I?",
-   "t0": 39.54091666666666,
-   "t1": 43.76222101449275,
-   "v0": 39.54091666666666,
+   "t0": 53.84766666666667,
+   "t1": 58.06897101449276,
+   "v0": 53.84766666666667,
    "dur": 4.260000000000005,
    "words": [
     [
@@ -2408,9 +3500,9 @@
   {
    "place": "borchard",
    "say": "Bloop can change color, wiggle and try!",
-   "t0": 43.76222101449275,
-   "t1": 47.93613405797101,
-   "v0": 43.800916666666666,
+   "t0": 58.06897101449276,
+   "t1": 62.24288405797101,
+   "v0": 58.107666666666674,
    "dur": 4.239999999999995,
    "words": [
     [
@@ -2459,9 +3551,9 @@
   {
    "place": "borchard",
    "say": "Mix two paints, one, two, three,",
-   "t0": 47.93613405797101,
-   "t1": 51.849177536231885,
-   "v0": 48.04091666666666,
+   "t0": 62.24288405797101,
+   "t1": 66.15592753623189,
+   "v0": 62.34766666666667,
    "dur": 3.8000000000000043,
    "words": [
     [
@@ -2505,9 +3597,9 @@
   {
    "place": "borchard",
    "say": "What color now? Come and sing with me!",
-   "t0": 51.849177536231885,
-   "t1": 56.544829710144924,
-   "v0": 52.200916666666664,
+   "t0": 66.15592753623189,
+   "t1": 70.85157971014493,
+   "v0": 66.50766666666667,
    "dur": 4.380000000000003,
    "words": [
     [
@@ -2561,9 +3653,9 @@
   {
    "place": "bpond",
    "say": "A drop of yellow, sunny and bright,",
-   "t0": 56.544829710144924,
-   "t1": 62.544829710144924,
-   "v0": 56.58091666666667,
+   "t0": 70.85157971014493,
+   "t1": 76.85157971014493,
+   "v0": 70.88766666666668,
    "dur": 5.659999999999997,
    "words": [
     [
@@ -2612,9 +3704,9 @@
   {
    "place": "bpond",
    "say": "Add some blue and mix it right!",
-   "t0": 62.544829710144924,
-   "t1": 66.71874275362319,
-   "v0": 62.72091666666666,
+   "t0": 76.85157971014493,
+   "t1": 81.0254927536232,
+   "v0": 77.02766666666666,
    "dur": 3.680000000000007,
    "words": [
     [
@@ -2663,9 +3755,9 @@
   {
    "place": "bpond",
    "say": "Swirl it, swirl it, round and round,",
-   "t0": 66.71874275362319,
-   "t1": 70.89265579710145,
-   "v0": 67.02091666666666,
+   "t0": 81.0254927536232,
+   "t1": 85.19940579710145,
+   "v0": 81.32766666666667,
    "dur": 3.460000000000001,
    "words": [
     [
@@ -2714,9 +3806,9 @@
   {
    "place": "bpond",
    "say": "Yellow and blue, green we found!",
-   "t0": 70.89265579710145,
-   "t1": 75.06656884057972,
-   "v0": 71.08091666666667,
+   "t0": 85.19940579710145,
+   "t1": 89.37331884057971,
+   "v0": 85.38766666666666,
    "dur": 4.079999999999998,
    "words": [
     [
@@ -2760,9 +3852,9 @@
   {
    "place": "bnight",
    "say": "Red and blue! (Red and blue!)",
-   "t0": 75.06656884057972,
-   "t1": 79.24048188405797,
-   "v0": 75.16091666666667,
+   "t0": 89.37331884057971,
+   "t1": 93.54723188405796,
+   "v0": 89.46766666666666,
    "dur": 3.980000000000004,
    "words": [
     [
@@ -2806,9 +3898,9 @@
   {
    "place": "bnight",
    "say": "Mix them up! (Mix them up!)",
-   "t0": 79.24048188405797,
-   "t1": 83.41439492753624,
-   "v0": 79.36091666666667,
+   "t0": 93.54723188405796,
+   "t1": 97.72114492753623,
+   "v0": 93.66766666666666,
    "dur": 3.700000000000003,
    "words": [
     [
@@ -2852,9 +3944,9 @@
   {
    "place": "bnight",
    "say": "Swirl, swirl, swirl! (Swirl, swirl, swirl!)",
-   "t0": 83.41439492753624,
-   "t1": 87.84917753623189,
-   "v0": 83.62091666666667,
+   "t0": 97.72114492753623,
+   "t1": 102.15592753623189,
+   "v0": 97.92766666666667,
    "dur": 4.0,
    "words": [
     [
@@ -2898,9 +3990,9 @@
   {
    "place": "bnight",
    "say": "Purple, purple, look at you!",
-   "t0": 87.84917753623189,
-   "t1": 91.50135144927536,
-   "v0": 88.14091666666667,
+   "t0": 102.15592753623189,
+   "t1": 105.80810144927536,
+   "v0": 102.44766666666666,
    "dur": 2.3799999999999955,
    "words": [
     [
@@ -2939,9 +4031,9 @@
   {
    "place": "blab",
    "say": "What color, what color, what color are you?",
-   "t0": 91.50135144927536,
-   "t1": 95.89091666666667,
-   "v0": 91.66091666666667,
+   "t0": 105.80810144927536,
+   "t1": 110.19766666666666,
+   "v0": 105.96766666666666,
    "dur": 4.230000000000004,
    "words": [
     [
@@ -2995,9 +4087,9 @@
   {
    "place": "blab",
    "say": "Find something red, or yellow, or blue!",
-   "t0": 95.89091666666667,
-   "t1": 100.11004710144928,
-   "v0": 95.92091666666667,
+   "t0": 110.19766666666666,
+   "t1": 114.41679710144928,
+   "v0": 110.22766666666666,
    "dur": 4.159999999999997,
    "words": [
     [
@@ -3046,9 +4138,9 @@
   {
    "place": "blab",
    "say": "Mix two paints, one, two, three,",
-   "t0": 100.11004710144928,
-   "t1": 104.24091666666668,
-   "v0": 100.16091666666667,
+   "t0": 114.41679710144928,
+   "t1": 118.54766666666667,
+   "v0": 114.46766666666666,
    "dur": 4.0800000000000125,
    "words": [
     [
@@ -3092,9 +4184,9 @@
   {
    "place": "blab",
    "say": "What color now? Come and show me!",
-   "t0": 104.24091666666668,
-   "t1": 108.4578731884058,
-   "v0": 104.24091666666668,
+   "t0": 118.54766666666667,
+   "t1": 122.76462318840579,
+   "v0": 118.54766666666667,
    "dur": 4.199999999999989,
    "words": [
     [
@@ -3143,9 +4235,9 @@
   {
    "place": "blab",
    "say": "Red, yellow, blue, and purple too!",
-   "t0": 108.4578731884058,
-   "t1": 112.63178623188406,
-   "v0": 108.50091666666667,
+   "t0": 122.76462318840579,
+   "t1": 126.93853623188406,
+   "v0": 122.80766666666666,
    "dur": 3.969999999999999,
    "words": [
     [
@@ -3189,9 +4281,9 @@
   {
    "place": "blab",
    "say": "",
-   "t0": 112.63178623188406,
-   "t1": 115.24048188405797,
-   "v0": 112.63178623188406,
+   "t0": 126.93853623188406,
+   "t1": 129.54723188405796,
+   "v0": 126.93853623188406,
    "dur": 0,
    "words": [],
    "part": 0,
@@ -3204,9 +4296,9 @@
   {
    "place": "blab",
    "say": "",
-   "t0": 115.24048188405797,
-   "t1": 117.96091666666668,
-   "v0": 115.24048188405797,
+   "t0": 129.54723188405796,
+   "t1": 132.26766666666668,
+   "v0": 129.54723188405796,
    "dur": 0,
    "words": [],
    "part": 0,
@@ -3218,56 +4310,243 @@
   },
   {
    "place": "blab",
-   "say": "Bye-bye, friends! What color can you find today?",
-   "t0": 118.31091666666667,
-   "t1": 121.73583333333333,
-   "v0": 118.43091666666668,
-   "dur": 2.9549166666666666,
+   "say": "Hooray, friends! What color can you find today?",
+   "t0": 132.61766666666668,
+   "t1": 135.9375,
+   "v0": 132.73766666666668,
+   "dur": 2.865291666666667,
    "words": [
     [
-     "Bye-bye,",
-     0.16,
-     0.55
+     "Hooray,",
+     0.01,
+     0.48
     ],
     [
      "friends!",
-     0.55,
-     1.11
+     0.48,
+     1.06
     ],
     [
      "What",
-     1.39,
-     1.58
+     1.3,
+     1.48
     ],
     [
      "color",
-     1.58,
-     1.86
+     1.48,
+     1.76
     ],
     [
      "can",
-     1.86,
-     2.03
+     1.76,
+     1.93
     ],
     [
      "you",
-     2.03,
-     2.13
+     1.93,
+     2.04
     ],
     [
      "find",
-     2.13,
-     2.42
+     2.04,
+     2.33
     ],
     [
      "today?",
-     2.42,
-     2.95
+     2.33,
+     2.86
     ]
    ],
    "part": 0,
    "q": false,
-   "tag": "goodbye",
+   "tag": "find a color",
+   "who": "bloop",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "blab",
+   "say": "Thank you, friends! If you like Bloop's Color Lab, don't forget to like and subscribe. See you next time!",
+   "t0": 135.9375,
+   "t1": 142.5,
+   "v0": 136.07295833333336,
+   "dur": 6.036875,
+   "words": [
+    [
+     "Thank",
+     0.01,
+     0.29
+    ],
+    [
+     "you,",
+     0.29,
+     0.4
+    ],
+    [
+     "friends!",
+     0.4,
+     0.96
+    ],
+    [
+     "If",
+     1.33,
+     1.46
+    ],
+    [
+     "you",
+     1.46,
+     1.6
+    ],
+    [
+     "like",
+     1.6,
+     1.87
+    ],
+    [
+     "Bloop's",
+     1.87,
+     2.18
+    ],
+    [
+     "Color",
+     2.18,
+     2.47
+    ],
+    [
+     "Lab,",
+     2.47,
+     2.84
+    ],
+    [
+     "don't",
+     2.84,
+     3.08
+    ],
+    [
+     "forget",
+     3.08,
+     3.42
+    ],
+    [
+     "to",
+     3.42,
+     3.52
+    ],
+    [
+     "like",
+     3.52,
+     3.82
+    ],
+    [
+     "and",
+     3.82,
+     3.94
+    ],
+    [
+     "subscribe.",
+     3.94,
+     4.61
+    ],
+    [
+     "See",
+     4.98,
+     5.19
+    ],
+    [
+     "you",
+     5.19,
+     5.32
+    ],
+    [
+     "next",
+     5.32,
+     5.56
+    ],
+    [
+     "time!",
+     5.56,
+     6.037
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "goodbye: like and subscribe",
+   "who": "bloop",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bs_intro",
+   "say": "",
+   "t0": 142.5,
+   "t1": 145.9375,
+   "v0": 143.125,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 1: the color drops",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "bs_intro",
+   "say": "",
+   "t0": 145.9375,
+   "t1": 149.0625,
+   "v0": 146.25,
+   "dur": 2.5,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 2: numbers, shapes, letters",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "bs_logo",
+   "say": "",
+   "t0": 149.0625,
+   "t1": 154.375,
+   "v0": 149.375,
+   "dur": 5.0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 3: the logo",
+   "who": "",
+   "beat": "song",
+   "sung": true
+  },
+  {
+   "place": "bs_logo",
+   "say": "Bloop's Color Lab!",
+   "t0": 154.375,
+   "t1": 157.11766666666668,
+   "v0": 154.495,
+   "dur": 1.2726666666666666,
+   "words": [
+    [
+     "Bloop's",
+     0.0,
+     0.44
+    ],
+    [
+     "Color",
+     0.44,
+     0.72
+    ],
+    [
+     "Lab!",
+     0.72,
+     1.27
+    ]
+   ],
+   "part": 0,
+   "q": false,
+   "tag": "INTRO 4: Bloop says the name",
    "who": "bloop",
    "beat": "",
    "sung": false

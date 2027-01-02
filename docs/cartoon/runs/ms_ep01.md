@@ -15,3 +15,11 @@ Session: https://claude.ai/code/session_014CFVfWG6XMukERJi7H35uN (Jan 1 2027, fr
   heard: no clicks, no silences, -13.7 LUFS, true peak -1.2 dB, 72 bpm, C major. Nobody has heard how the song sounds.
 - **Upload:** RMc0oDfb9Jc, scheduled for Jan 2 2027, 7:00 PM ET on Moonbeam Bedtime, made for kids. "Upload file" asked to verify the phone number: cancelled, Studio's first frame picked ("thumb_set": false; the
   drawn thumbnail waits in brand/moon/thumb_ms_ep01.jpg for after youtube.com/verify). Frames take about 90 s to appear in the dialog. Studio had today's date in the field already; only the time was typed.
+
+## Version 2 (Jan 1 2027, from 8:30 PM ET, https://claude.ai/code/session_014CFVfXPPbm5BtEgWwYdwVu)
+Owner, 8:23 PM: "make sure the other YouTube channels videos follow the same standards of opening intro and closing screens and animated zoo"; 8:26 PM: like and subscribe, "Yes, same as the Zoo".
+- New: `intro_moon.py` + `score_msintro.py` (celesta, flute, harp and strings; no drums), after the hook and as the last four shots (closing: everybody asleep, Luna drowses). Luna's last line is the like-and-subscribe
+  line with her goodnight. The song and its shots are unchanged.
+- File: 3840x2160, 172.3 s, AV1 about 42 MB. Frames of every shot looked at; pace: longest stretch 6.0 s; both screens found by `bookends.py check --channel moon`; review.py PASS. Sound measured, not heard: -13.8 LUFS,
+  true peak -1.2 dB, no clicks, no silences; the intro plays about 3 dB under the song.
+- Uploaded: QRdI8bjmujk, scheduled Jan 2 2027, 7:00 PM ET, made for kids; Studio shows 4K done. Thumbnail is YouTube's own frame (all three in bed), because the channel is not phone-verified. It replaces RMc0oDfb9Jc, now Private and renamed "OLD (replaced): ...". Nobody has heard the new screens' music yet.

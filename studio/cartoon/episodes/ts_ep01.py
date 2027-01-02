@@ -121,7 +121,7 @@ SONG_SHOTS = [
     # ---------------- bridge: do it with us
     G("tt_park", (685, 640, 1400), "Lift your arms! (Up, up, up!)", tag="lift your arms", who="kid_a", hide=["bolt"], words=[("w:up:1", "UP!", .13, .27, 1.1, "sun"), ("w:up:2", "UP!", .5, .08, .95, "sun"), ("w:up:3", "UP!", .87, .27, 1.1, "sun")],
       fx=[*UP("w:arms!", "kid_a"), *UP("w:arms!", "kid_b"), *UP("w:arms!", "tess"), *[JUMP(w, a, 30) for w in ("kid_a", "kid_b", "tess") for a in ("w:up:1", "w:up:2", "w:up:3")]]),
-    G("tt_park", (685, 640, 1400), "Roll your hands! (Round, round, round!)", tag="roll your hands", who="kid_b", hide=["bolt"], words=[("w:round:1", "ROUND!", .19, .27, .7, "sun"), ("w:round:2", "ROUND!", .5, .085, .75, "sun"), ("w:round:3", "ROUND!", .81, .27, .7, "sun")],
+    G("tt_park", (685, 640, 1400), "Roll your hands! (Round, round, round!)", tag="roll your hands", who="kid_b", hide=["bolt"], words=[("w:round:1", "ROUND!", .14, .3, .7, "sun"), ("w:round:2", "ROUND!", .345, .12, .62, "sun"), ("w:round:3", "ROUND!", .81, .27, .7, "sun")],
       fx=[f for w in ("kid_a", "kid_b", "tess") for f in (("to", 0, f"#{{p}}{w}-al,#{{p}}{w}-ar", {"opacity": 0, "duration": .01}, ""), ("to", 0, f"#{{p}}{w}-roll", {"opacity": 1, "duration": .01}, ""),
                                                           ("to", 0, f"#{{p}}{w}-rollg", {"rotation": 2880, "svgOrigin": "0 -140", "duration": 8 * B * 1.25, "ease": "none"}, "hands roll" if w == "kid_a" else ""))] + BOB("kid_a", "tess", "kid_b", amp=14)),
     G("tt_park", (1440, 735, 1000), "Beep your horn! (Beep, beep, beep!)", tag="beep your horn", hide=["kid_a", "kid_b", "tess"], words=[("w:beep:2", "BEEP!", .84, .13, .8, "sun"), ("w:beep:3", "BEEP!", .84, .28, .8, "sun"), ("w:beep:4", "BEEP!", .84, .43, .8, "sun")],
@@ -145,6 +145,8 @@ SONG_SHOTS = [
       words=[("w:one,", "1", .28, .15, 1.0, "sun"), ("w:two,", "2", .5, .07, .9, "sun"), ("w:three,", "3", .71, .15, 1.0, "sun")], fx=[JUMP("kid_a", "w:one,", 46), JUMP("tess", "w:two,", 40), JUMP("kid_b", "w:three,", 46), *UP("w:one,", "kid_a"), *UP("w:two,", "tess"), *UP("w:three,", "kid_b")]),
     G("tt_eve", C("tt_eve", "bolt", "head", 860, -60, 60), f"{TOW_} Sing with me!", tag="chorus 3 4", hide=["dot", "rosie", "kid_a"], words=[("w:Sing", "SING WITH ME!", .81, .12, .48, "pill")], fx=BOB("bolt", amp=16) + MIRROR("w:Sing")),
     G("tt_eve", GW, f"{TOW_} Hooray for you!", tag="hooray", cam2=W(GW, 1.04), words=[("w:Hooray", "HOORAY!", .5, .13, 1.3, "sun")], fx=[*FLASH(n=6), *BOB("dot", "bolt", "rosie", n=5), *[JUMP(w, "w:Hooray", 46, 2) for w in ("dot", "bolt", "rosie", "kid_a")], *UP("w:Hooray", "kid_a")]),
+    G("tt_eve", (960, 640, 1400), "~", tag="the last notes", who="kid_a", actors=[("kid_a", "kid_a", 660, 866, .95), ("tess", "tess", 960, 862, 1.05), ("kid_b", "kid_b", 1250, 866, .95)],
+      words=[("b:0", "WE SANG IT!", .5, .1, .68, "sun")], fx=[*UP("b:0", "kid_a"), *UP("b:0", "kid_b"), *UP("b:1", "tess"), JUMP("kid_a", "b:1", 46, 2), JUMP("kid_b", "b:2", 46, 2), JUMP("tess", "b:3", 40, 2)]),
 ]
 
 SHOTS = [
@@ -155,5 +157,5 @@ SHOTS = [
       fx=[("hop", "w:Thank", "bolt"), HORN("w:Beep,"), HORN("w:beep:2"), *MIRROR("w:See", n=4)]),
 ]
 SHORTS = []
-THUMBS = {"ts_ep01": {"place": "tt_street", "cam": (790, 740, 1180), "actors": [("dot", 470, 940, .88, False, "gsap.set('#P-tilt',{rotation:-9,svgOrigin:'-230 -54'})"), ("bolt_tow", 1070, 940, .88, False, "gsap.set('#P-lift',{y:-52});gsap.set('#P-jaw',{opacity:1})")],
-                      "props": [], "words": [("LIFT", 300, 210, 210, "sun", -4), ("IT UP!", 420, 400, 190, "", -4)]}}
+THUMBS = {"ts_ep01": {"place": "tt_street", "cam": (790, 715, 1260), "actors": [("dot", 470, 940, .88, False, "gsap.set('#P-tilt',{rotation:-9,svgOrigin:'-230 -54'});"), ("bolt_tow", 1070, 940, .88, False, "gsap.set('#P-lift',{y:-52});gsap.set('#P-jaw',{opacity:1});")],
+                      "props": [], "words": [("LIFT", 250, 150, 200, "sun", -4), ("IT UP!", 330, 320, 170, "", -4)]}}

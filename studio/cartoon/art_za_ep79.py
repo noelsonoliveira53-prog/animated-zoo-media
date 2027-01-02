@@ -67,7 +67,7 @@ def beaver(p):
         c = FUR_D if far else FUR
         m = (f'<g id="{p}-mud" opacity="0"><path d="M{x - 30} 6 C{x - 34} -30 {x} -44 {x + 24} -40 C{x + 66} -40 {x + 84} -6 {x + 70} 20 C{x + 40} 42 {x - 20} 38 {x - 30} 6Z" fill="#a06f4c" stroke="{LINE}" stroke-width="8"/>'
              f'<path d="M{x} -14 q20 -16 40 -8" stroke="#c99a72" stroke-width="8" fill="none" stroke-linecap="round"/></g>') if mud else ""
-        return (f'<g id="{p}-{name}"><path d="M{x - 30} -140 C{x - 34} -80 {x - 26} -40 {x - 20} -16 L{x + 26} -16 C{x + 30} -60 {x + 34} -100 {x + 30} -140Z" fill="{c}" stroke="{LINE}" stroke-width="9" stroke-linejoin="round"/>'
+        return (f'<g id="{p}-{name}"><path d="M{x - 30} -140 C{x - 34} -80 {x - 26} -40 {x - 20} -16 L{x + 26} -16 C{x + 30} -60 {x + 34} -100 {x + 30} -140 C{x + 24} -172 {x - 24} -172 {x - 30} -140Z" fill="{c}" stroke="{LINE}" stroke-width="9" stroke-linejoin="round"/>'
                 f'<path d="M{x - 26} -24 C{x - 30} 2 {x + 50} 6 {x + 50} -8 C{x + 48} -26 {x + 20} -32 {x - 26} -24Z" fill="{PAW}" stroke="{LINE}" stroke-width="7" stroke-linejoin="round"/>'
                 f'<path d="M{x + 16} -14 l10 12 M{x + 30} -15 l8 12" stroke="{FUR_L}" stroke-width="4" stroke-linecap="round"/>{m}</g>')
 

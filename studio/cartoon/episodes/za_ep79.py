@@ -196,10 +196,14 @@ SHOTS = [
       cam2=(810, 550, 1420), actors=[DZ(270), BV(1010, 1.15, False)],
       fx=[STK(), CHEW(0.02, 9), FACE(0.02, "wow"), HOP("w:big"), FACE("w:Hello,", "happy"), HOP("w:Hello,"), NOD("w:Hazel,"), LOOK("w:stream", -8), PUSH("w:stopping", "bv", 30, 1)],
       words=[("w:orange", "ORANGE TEETH!", .3, .24, .46, "sun"), ("w:Hello,", "HELLO!", .24, .4, .56, "pill")], hold={"ORANGE TEETH!": 2.6}),
-    S("dam_night", (780, 550, 1460), "Now it's a great big pond! My stepping stones are gone, and my crunchy leaf pile is way over on the other side. How do I get across?", who="hazel", beat="goal", tag="Hazel: how do I get across?",
+    S("dam_night", (780, 550, 1460), "Now it's a great big pond! And my stepping stones are gone.", who="hazel", beat="goal", tag="Hazel: a great big pond",
       cam2=(800, 540, 1330), actors=[DZ(270), BV(1010, 1.15, False)],
-      fx=[STK(), CHEW(0.02, 11), FACE(0.02, "happy"), LOOK("w:pond!", -10), FACE("w:stones", "sad"), LOOK("w:over", -12), PUSH("w:crunchy", "bv", 34, 2), HOP("w:across?")],
-      words=[("w:pond!", "A BIG POND!", .3, .22, .5, "sun"), ("w:across?", "HOW?", .25, .38, .7, "pill")], hold={"A BIG POND!": 3.0}),
+      fx=[STK(), CHEW(0.02, 6), FACE(0.02, "happy"), LOOK("w:pond!", -10), FACE("w:stones", "sad"), PUSH("w:stepping", "bv", 34, 2), HOP("w:big"), LOOK("w:gone.", 6)],
+      words=[("w:pond!", "A BIG POND!", .3, .24, .56, "sun")]),
+    S("dam_night", (640, 560, 1240), "My crunchy leaf pile is way over there, on the other side. How do I get across?", who="hazel", beat="goal", tag="Hazel: how do I get across?",      # the draft's single shot stood still for 10.5 s: cut in two
+      cam2=(660, 560, 1130), actors=[DZ(250), BV(990, .95)],
+      fx=[STK(), CHEW(0.02, 1.4), FACE(0.02, "happy"), LOOK("w:over", -12), LOOK("w:other", -4), LEAN("w:crunchy", 8, what="the builder stops and looks at her"), ("blinkslow", "w:way", "bv", 1), LEAN("w:How", 0), HOP("w:How"), HOP("w:across?")],
+      words=[("w:over", "OVER THERE!", .3, .22, .5, "pill"), ("w:How", "HOW?", .3, .22, .8, "sun")], hold={"OVER THERE!": 1.5}),
     # ------------------------------------------------------------ OBSTACLE 1: shy; it dives; the pond is wide and deep
     S("dam_night", (900, 540, 1540), "But the builder is shy! Into the pond it slides. Slap goes its wide, flat tail. And down it dives.", beat="obstacle1", tag="slap! the tail, and down it dives",
       cam2=(890, 540, 1430), actors=[DZ(340), BS(1020, 655, 1.0)], props=[SPL(780, 660, .9), SPL(1120, 662, 1.1, "s2"), RG(1120, 660, .8)],
@@ -412,5 +416,5 @@ SHOTS += QUIZ + [
 # thumbnail (thumb.py): one object: the beaver with a stick in its big orange teeth, on its dam, under the moon; none of the title's words
 THUMBS = {
     "za_ep79": {"place": "dam_night", "cam": (1010, 545, 1200), "actors": [("beaver", 1000, 745, 1.3, False, 'gsap.set("#P-stk",{opacity:1});')], "props": [],
-                "words": [("CHOMP", 340, 210, 190, "sun", -6), ("CHOMP!", 360, 390, 190, "sun", -6)]},
+                "words": [("CHOMP", 300, 170, 158, "sun", -6), ("CHOMP!", 315, 325, 158, "sun", -6)]},
 }

@@ -334,7 +334,7 @@ class Film:
                 js.append(f'tl.to("#{p}-ear",{{rotation:-18,svgOrigin:"284 -640",duration:.09,yoyo:true,repeat:3}},{tt:.2f});'); tt += r.uniform(2.2, 4.0)
             if not busy: js.append(f'tl.fromTo("#{p}-neck",{{rotation:-1.5,svgOrigin:"190 -330"}},{{rotation:2,duration:1.3,yoyo:true,repeat:{max(1, int(d / 1.3) | 1)},ease:"sine.inOut"}},{t0:.2f});')
             eyes = [f"{p}-eye"]
-        asleep = min([when(s, f[1]) for f in s["fx"] if f[0] in ("sleep", "asleep") and f[2] == aid] or [1e9])      # after ("sleep", at, who) the eyes stay shut
+        asleep = min([when(s, f[1]) for f in s["fx"] if f[0] in ("sleep", "asleep", "drowse") and f[2] == aid] or [1e9])      # after ("sleep", at, who) the eyes stay shut
         tb = t0 + r.uniform(.5, 1.8)
         while tb < min(s["t1"] - .3, asleep - 1.2):
             for e in eyes: js.append(f'tl.set("#{e}-lid",{{opacity:1}},{tb:.2f});tl.set("#{e}-lid",{{opacity:0}},{tb + .13:.2f});')
@@ -374,7 +374,7 @@ class Film:
             while tt < s["t1"] - .5: js.append(f'tl.to("#{p}-ear",{{rotation:-18,svgOrigin:"284 -640",duration:.09,yoyo:true,repeat:3}},{tt:.3f});'); tt += BEAT * r.choice((4, 5, 6))
             if not busy: js.append(f'tl.fromTo("#{p}-neck",{{rotation:-1.5,svgOrigin:"190 -330"}},{{rotation:2,duration:{2 * BEAT:.4f},yoyo:true,repeat:{R(2 * BEAT)},ease:"sine.inOut"}},{t0:.3f});')
             eyes = [f"{p}-eye"]
-        asleep = min([when(s, f[1]) for f in s["fx"] if f[0] in ("sleep", "asleep") and f[2] == aid] or [1e9])
+        asleep = min([when(s, f[1]) for f in s["fx"] if f[0] in ("sleep", "asleep", "drowse") and f[2] == aid] or [1e9])
         tb = t0 + BEAT * r.choice((1, 2, 3))
         while tb < min(s["t1"] - .3, asleep - 1.2):
             for e in eyes: js.append(f'tl.set("#{e}-lid",{{opacity:1}},{tb:.3f});tl.set("#{e}-lid",{{opacity:0}},{tb + .13:.3f});')
@@ -406,6 +406,9 @@ class Film:
         tgt = self.stage_html[i] if space == "stage" else self.hud
         if self.portrait and space == "hud": x, y = x * 1080 / 1920, y * 1920 / 1080 * .72 + 300
         tgt.append(f'<div class="w {cls}" id="{wid}" style="left:{x}px;top:{y}px;font-size:{size}px">{text}</div>')
+        if self.ep.get("soft"):       # a lullaby (Moonbeam Bedtime, Jan 1 2027): a word fades in and floats up a little, no pop, and fades away
+            self.add(f'tl.fromTo("#{wid}",{{opacity:0,y:16}},{{opacity:1,y:0,duration:.7,ease:"sine.out"}},{t:.2f});tl.to("#{wid}",{{opacity:0,duration:.4}},{max(t + .8, end - .4):.2f});tl.set("#{wid}",{{opacity:0}},{max(t + 1.2, end):.2f});')
+            self.ev(t, "word", text); return
         self.add(f'tl.fromTo("#{wid}",{{opacity:0,scale:.3,rotation:{rot - 10}}},{{opacity:1,scale:1,rotation:{rot},duration:.32,ease:"back.out(2.4)"}},{t:.2f});'
                  f'tl.to("#{wid}",{{scale:1.06,duration:.4,yoyo:true,repeat:{max(1, int((end - t - .4) / .4) | 1)},ease:"sine.inOut"}},{t + .34:.2f});tl.set("#{wid}",{{opacity:0}},{end:.2f});')
         self.ev(t, "word", text); self.snd.append((t, "pop"))
@@ -533,7 +536,11 @@ class Film:
             self.add(f'tl.fromTo("#{p}-wl",{{rotation:-6,svgOrigin:"-96 -182"}},{{rotation:44,duration:{BT / 2:.4f},yoyo:true,repeat:{2 * n - 1},ease:"sine.inOut"}},{t:.3f});'
                      f'tl.fromTo("#{p}-wr",{{rotation:6,svgOrigin:"96 -182"}},{{rotation:-44,duration:{BT / 2:.4f},yoyo:true,repeat:{2 * n - 1},ease:"sine.inOut"}},{t:.3f});'); self.ev(t, "action", f"{f[2]} flaps")
         elif k == "asleep":       # already asleep from `at` on (zc_ep47): the eyes stay shut and the idle blinks stop ("asleep", at, who)
-            t = when(s, f[1]); self.add(f'tl.set("#{P(f[2])}-eye-lid",{{opacity:1}},{t:.2f});')
+            t = when(s, f[1]); self.add("".join(f'tl.set("#{P(f[2])}-{e}-lid",{{opacity:1}},{t:.2f});' for e in (self.rig(P(f[2])).get("eyes") or ["eye"])))
+        elif k == "drowse":       # a slow falling asleep, for any rig (Moonbeam Bedtime): two long blinks, then the lids close softly ("drowse", at, who); pair it with ("asleep", "end+9", who)-free shots: it also ends the idle blinks
+            t = when(s, f[1]); ey = self.rig(P(f[2])).get("eyes") or ["eye"]
+            for e in ey: self.add(f'tl.to("#{P(f[2])}-{e}-lid",{{opacity:1,duration:.3,yoyo:true,repeat:1,repeatDelay:.25,ease:"sine.inOut"}},{t - 1.1:.2f});tl.to("#{P(f[2])}-{e}-lid",{{opacity:1,duration:.5,ease:"sine.inOut"}},{t:.2f});')
+            self.ev(t, "action", f"{f[2]} falls asleep")
         elif k == "snd": self.snd.append((when(s, f[1]), f[2]))
         else: raise KeyError(k)
 
@@ -572,7 +579,9 @@ class Film:
             if self.portrait and c0 is None: c0 = (s["cam"][0], s["cam"][1], s["cam"][2] * 9 / 16 * 1.5); c1 = None
             if c1 is None: c1 = (c0[0], c0[1] - (6 if i % 2 else -6), c0[2] * (.93 if i % 2 == 0 else 1.07))        # every shot drifts a little: slow push in or pull out
             x0, y0, z0 = self.cam_t(c0); x1, y1, z1 = self.cam_t(c1); d = s["t1"] - s["t0"]
-            self.add(f'tl.set("#{p}",{{display:"block"}},{s["t0"]:.3f});' + (f'tl.set("#{p}",{{display:"none"}},{s["t1"]:.3f});' if i < len(self.shots) - 1 else ""))
+            self.add(f'tl.set("#{p}",{{display:"block"}},{s["t0"]:.3f});' + (f'tl.set("#{p}",{{display:"none"}},{s["t1"]:.3f});' if i < len(self.shots) - 1 and self.shots[i + 1]["trans"] != "fade" else ""))
+            if s["trans"] == "fade" and i:       # a soft cross-fade into this shot (Moonbeam Bedtime): it lies over the one before, which stays until it is covered
+                fd = min(.7, d * .4); self.add(f'tl.set("#s{i - 1}",{{display:"none"}},{s["t0"] + fd:.3f});tl.fromTo("#{p}",{{opacity:0}},{{opacity:1,duration:{fd:.2f},ease:"sine.inOut",immediateRender:false}},{s["t0"]:.3f});')
             self.add(f'tl.fromTo("#{p}c",{{x:{x0},y:{y0},scale:{z0}}},{{x:{x1},y:{y1},scale:{z1},duration:{d:.3f},ease:"sine.inOut"}},{s["t0"]:.3f});')
             px = (c1[0] - c0[0]); self.add(f'tl.fromTo("#{p}f",{{x:{-px * .0:.1f}}},{{x:{px * .35:.1f},duration:{d:.3f},ease:"sine.inOut"}},{s["t0"]:.3f});tl.fromTo("#{p}m",{{x:0}},{{x:{px * .15:.1f},duration:{d:.3f},ease:"sine.inOut"}},{s["t0"]:.3f});')
             self.add(f'tl.to("#{p}c1,#{p}c2",{{x:"+=60",duration:{d:.2f},ease:"none"}},{s["t0"]:.3f});')
@@ -599,6 +608,7 @@ class Film:
             body += (f'<div class="shot" id="{p}"><div class="cam" id="{p}c"><svg width="1920" height="1080" viewBox="0 0 1920 1080"><g id="{p}f">{far}</g><g id="{p}m">{mid}</g><g id="{p}n">{near}</g>{asvg}{psvg}</svg>'
                      + "".join(self.stage_html[i]) + '</div></div>')
         css = CSS.replace("VW", str(VW)).replace("VH", str(VH))
+        css += self.ep.get("css", "")      # a channel's own look of words and captions (Moonbeam Bedtime: night-violet outlines, smaller words)
         if self.portrait: css = css.replace("CAPL", "70").replace("CAPB", "330").replace("CAPS", "84").replace("CAPO", "15").replace("SIGNS", "92")
         else: css = css.replace("CAPL", "150").replace("CAPB", "44").replace("CAPS", "62").replace("CAPO", "12").replace("SIGNS", "96")
         if self.portrait: wm = '<img id="wm" src="assets/watermark_short.png" style="left:273px;top:116px;width:533px;height:85px">'

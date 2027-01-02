@@ -1,0 +1,23 @@
+4K 3840x2160 ../../cartoon/zc_ep66.mp4
+../../cartoon/zc_ep66.mp4: 368 s, 175 visual changes (53 cuts, 100 moves, 22 new elements), one every 2.1 s on average (median 1.8 s), longest stretch 7.2 s
+  0 stretches over 8 s = 0 s = 0% of the video
+  SAME SHOT (no cut, no camera move): a new shot every 2.4 s on average, longest 11.0 s, 3 stretches over 8 s = 28.5 s = 8% of the video
+MARK yes ../../cartoon/zc_ep66.mp4
+  beginning: best match 1.5  end: best match 1.2  (same picture under 14)
+BOOKENDS yes (beginning: yes, end: yes) ../../cartoon/zc_ep66.mp4
+68 (2900, 1148)
+  judged: everything (no speaking voice in the file)
+368.78 s   key heard: {'key': 'C major', 'fit': 0.97}   expected: C   held tones judged: 862   voice-like tones left out: 0
+  CLASH             147.41 s  E4 + F2 together for 0.3 s
+  CLASH             277.76 s  F2 + E4 together for 0.26 s
+  CLASH             307.41 s  E4 + F2 together for 0.3 s
+  CLASH             317.40 s  E4 + F2 together for 0.59 s
+  beat: {'heard_bpm': np.float64(95.0), 'expected_bpm': 96.0, 'attacks_on_the_half_beat_grid': 0.76, 'by_chance': 0.29, 'heard_against_expected': np.float64(0.99)}
+  clicks at: []  silences: []
+  level: {'lufs': -23.0, 'range_lu': 22.0, 'true_peak_db': -2.6, 'clipped_samples': 0, 'quietest_second_db': np.float64(-40.1), 'loudest_second_db': np.float64(-13.2)}
+  balance: {'share_a_phone_speaker_plays_above_300hz': 0.79, 'share_below_120hz': 0.11, 'share_above_4khz': 0.01}
+  picture: /home/claude/animated-zoo-media/studio/listen/out/zc_ep66_music_stem_listen.png
+  judged: level, silences, tempo, balance, and long loud pure tones only; NOT judged because a voice is speaking: short tones, clashes, clicks (use --episode, or --music-only for a file without speech)
+  clicks at: []  silences: []
+  level: {'lufs': -15.4, 'range_lu': 4.4, 'true_peak_db': -1.4, 'clipped_samples': 0, 'quietest_second_db': np.float64(-25.2), 'loudest_second_db': np.float64(-8.6)}
+FCDONE

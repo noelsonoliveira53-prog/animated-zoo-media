@@ -596,9 +596,9 @@
  ],
  "plan": {
   "length": 368.3,
-  "shots": 67,
-  "visual_changes": 550,
-  "mean_gap": 0.67,
+  "shots": 68,
+  "visual_changes": 554,
+  "mean_gap": 0.66,
   "longest_gap": 5.77,
   "longest_gap_at": 31.7,
   "over_6s": [],
@@ -619,9 +619,9 @@
    "paper_pink"
   ],
   "questions": 5,
-  "longest_without_question": 298.4,
+  "longest_without_question": 298.8,
   "first_words_at": 0.42,
-  "shot_mean": 5.5,
+  "shot_mean": 5.42,
   "main_intro": {
    "at": [
     16.9,
@@ -632,8 +632,8 @@
   "quiz": {
    "questions": 3,
    "at": [
-    300.9,
-    312.2,
+    301.2,
+    312.5,
     323.8
    ]
   },
@@ -641,12 +641,12 @@
   "fails": [],
   "words_placed": "830/830",
   "sync": {
-   "pauses_checked": 81,
-   "onset_err_mean_ms": 37.9,
+   "pauses_checked": 80,
+   "onset_err_mean_ms": 38.3,
    "onset_err_max_ms": 250.0,
    "suspect_words": [],
-   "cuts": 66,
-   "cuts_on_the_half_beat": 66,
+   "cuts": 67,
+   "cuts_on_the_half_beat": 67,
    "songs_entering_on_a_beat": "6/6",
    "process": "3D (beat)"
   }
@@ -2598,34 +2598,54 @@
    "milo looks happy"
   ],
   [
-   280.91,
+   281.01,
    "action",
    "milo hops"
   ],
   [
-   280.91,
+   281.01,
    "word",
    "LISTEN..."
   ],
   [
-   281.83,
+   281.98,
    "action",
    "milo hops"
   ],
   [
-   281.83,
+   281.98,
    "word",
    "...AND COPY"
   ],
   [
-   284.36,
-   "action",
-   "Milo flaps his wings"
+   284.06,
+   "new shot",
+   "the treetops at sunset in the wild: other parrots"
   ],
   [
-   284.36,
+   284.49,
    "action",
-   "milo looks wow"
+   "a wing lifts"
+  ],
+  [
+   285.46,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   285.46,
+   "word",
+   "PARROT TALK!"
+  ],
+  [
+   285.66,
+   "action",
+   "kiki hops"
+  ],
+  [
+   285.66,
+   "action",
+   "p2 hops"
   ],
   [
    286.56,
@@ -2633,32 +2653,32 @@
    "the picture board (pink) fact: people are his flock"
   ],
   [
-   288.18,
+   288.28,
    "action",
    "a sound travels"
   ],
   [
-   288.18,
+   288.28,
    "word",
    "HELLO!"
   ],
   [
-   288.63,
+   288.73,
    "action",
    "a sound travels"
   ],
   [
-   288.63,
+   288.73,
    "word",
    "HELLO!"
   ],
   [
-   291.59,
+   291.69,
    "action",
    "the sound wiggles"
   ],
   [
-   291.59,
+   291.69,
    "action",
    "the sound wiggles"
   ],
@@ -2673,32 +2693,32 @@
    "mango looks happy"
   ],
   [
-   292.76,
+   292.86,
    "action",
    "a wing lifts"
   ],
   [
-   292.76,
+   292.86,
    "word",
    "HELLO!"
   ],
   [
-   294.07,
+   294.17,
    "action",
    "kiki nods"
   ],
   [
-   294.07,
+   294.17,
    "action",
    "mango moves an arm"
   ],
   [
-   294.07,
+   294.17,
    "word",
    "GOOD NIGHT!"
   ],
   [
-   294.33,
+   294.43,
    "action",
    "mango hops"
   ],
@@ -2708,77 +2728,77 @@
    "the zoo at sunset quiz time"
   ],
   [
-   295.4,
+   295.5,
    "action",
    "milo hops"
   ],
   [
-   295.4,
+   295.5,
    "word",
    "QUIZ TIME!"
   ],
   [
-   296.92,
+   297.02,
    "action",
    "milo hops"
   ],
   [
-   300.11,
+   300.21,
    "action",
    "milo hops"
   ],
   [
-   300.94,
+   301.25,
    "new place",
    "the picture board (blue) quiz 1"
   ],
   [
-   301.24,
+   301.55,
    "action",
    "the sound comes out"
   ],
   [
-   301.34,
+   301.65,
    "action",
    "the rtongue is ringed"
   ],
   [
-   302.54,
+   302.85,
    "action",
    "the picture pulses"
   ],
   [
-   304.54,
+   304.85,
    "action",
    "the picture pulses"
   ],
   [
-   305.06,
+   305.16,
    "sign",
    "TOES"
   ],
   [
-   305.41,
+   305.51,
    "sign",
    "TONGUE"
   ],
   [
-   306.2,
+   306.3,
    "thinking dot",
    "1"
   ],
   [
-   306.88,
+   306.98,
    "thinking dot",
    "2"
   ],
   [
-   307.55,
+   307.65,
    "thinking dot",
    "3"
   ],
   [
-   308.04,
+   308.14,
    "answer",
    "TONGUE"
   ],
@@ -2788,14 +2808,14 @@
    "the picture board (blue) quiz 1: tongue"
   ],
   [
-   309.45,
-   "word",
-   "TONGUE!"
-  ],
-  [
    309.48,
    "action",
    "the picture pulses"
+  ],
+  [
+   309.55,
+   "word",
+   "TONGUE!"
   ],
   [
    309.68,
@@ -2808,57 +2828,57 @@
    "the rtongue is ringed"
   ],
   [
-   312.19,
+   312.5,
    "new place",
    "the picture board quiz 2"
   ],
   [
-   312.59,
+   312.9,
    "action",
    "the sound wiggles"
   ],
   [
-   312.79,
+   313.1,
    "action",
    "the sound wiggles"
   ],
   [
-   313.79,
+   314.1,
    "action",
    "the picture pulses"
   ],
   [
-   315.79,
+   316.1,
    "action",
    "the picture pulses"
   ],
   [
-   316.41,
+   316.51,
    "sign",
    "LISTEN"
   ],
   [
-   316.76,
+   316.86,
    "sign",
    "DIG"
   ],
   [
-   317.32,
+   317.42,
    "thinking dot",
    "1"
   ],
   [
-   317.99,
+   318.09,
    "thinking dot",
    "2"
   ],
   [
-   318.66,
+   318.76,
    "thinking dot",
    "3"
   ],
   [
-   319.15,
+   319.25,
    "answer",
    "LISTEN"
   ],
@@ -2873,7 +2893,7 @@
    "the picture pulses"
   ],
   [
-   320.55,
+   320.65,
    "word",
    "LISTEN!"
   ],
@@ -2908,7 +2928,7 @@
    "the picture pulses"
   ],
   [
-   327.22,
+   327.32,
    "sign",
    "TAIL"
   ],
@@ -2918,27 +2938,27 @@
    "the picture pulses"
   ],
   [
-   327.57,
+   327.67,
    "sign",
    "FOOT"
   ],
   [
-   328.24,
+   328.34,
    "thinking dot",
    "1"
   ],
   [
-   328.92,
+   329.02,
    "thinking dot",
    "2"
   ],
   [
-   329.59,
+   329.69,
    "thinking dot",
    "3"
   ],
   [
-   330.08,
+   330.18,
    "answer",
    "FOOT"
   ],
@@ -2953,7 +2973,7 @@
    "the picture pulses"
   ],
   [
-   331.49,
+   331.59,
    "word",
    "HIS FOOT!"
   ],
@@ -2983,37 +3003,37 @@
    "milo looks happy"
   ],
   [
-   335.56,
+   335.66,
    "action",
    "Milo flaps his wings"
   ],
   [
-   335.56,
+   335.66,
    "word",
    "THANK YOU!"
   ],
   [
-   336.25,
+   336.35,
    "action",
    "mango moves an arm"
   ],
   [
-   336.99,
+   337.09,
    "action",
    "kiki hops"
   ],
   [
-   338.6,
+   338.7,
    "action",
    "a wing lifts"
   ],
   [
-   339.76,
+   339.86,
    "action",
    "milo hops"
   ],
   [
-   340.13,
+   340.23,
    "word",
    "SLEEP TIGHT!"
   ],
@@ -3023,17 +3043,17 @@
    "the zoo at sunset goodbye: like and subscribe"
   ],
   [
-   342.28,
+   342.38,
    "action",
    "milo hops"
   ],
   [
-   342.28,
+   342.38,
    "word",
    "THANK YOU!"
   ],
   [
-   347.44,
+   347.54,
    "action",
    "milo hops"
   ],
@@ -7530,121 +7550,91 @@
   },
   {
    "place": "canopy_eve",
-   "say": "So that's how parrots learn to talk. They listen, and copy the ones they live with. In the wild, that's other parrots.",
+   "say": "So that's how parrots learn to talk. They listen, and copy the ones they live with.",
    "t0": 277.8125,
-   "t1": 286.5625,
+   "t1": 284.0625,
    "v0": 278.1502083333335,
-   "dur": 8.109458333333333,
+   "dur": 5.588875,
    "words": [
     [
      "So",
      0.01,
-     0.16
+     0.18
     ],
     [
      "that's",
-     0.16,
-     0.47
+     0.18,
+     0.5
     ],
     [
      "how",
-     0.47,
-     0.61
+     0.5,
+     0.69
     ],
     [
      "parrots",
-     0.61,
-     1.19
+     0.69,
+     1.27
     ],
     [
      "learn",
-     1.19,
-     1.46
+     1.27,
+     1.49
     ],
     [
      "to",
-     1.46,
-     1.57
+     1.49,
+     1.6
     ],
     [
      "talk.",
-     1.57,
-     2.16
+     1.6,
+     2.18
     ],
     [
      "They",
-     2.6,
-     2.76
+     2.67,
+     2.86
     ],
     [
      "listen,",
-     2.76,
-     3.36
+     2.86,
+     3.45
     ],
     [
      "and",
-     3.36,
-     3.68
+     3.45,
+     3.83
     ],
     [
      "copy",
-     3.68,
-     4.12
+     3.83,
+     4.28
     ],
     [
      "the",
-     4.12,
-     4.21
+     4.28,
+     4.36
     ],
     [
      "ones",
-     4.21,
-     4.63
+     4.36,
+     4.74
     ],
     [
      "they",
-     4.63,
-     4.82
+     4.74,
+     4.91
     ],
     [
      "live",
-     4.82,
-     5.15
+     4.91,
+     5.23
     ],
     [
      "with.",
-     5.15,
-     5.49
-    ],
-    [
-     "In",
-     5.98,
-     6.13
-    ],
-    [
-     "the",
-     6.13,
-     6.21
-    ],
-    [
-     "wild,",
-     6.21,
-     6.9
-    ],
-    [
-     "that's",
-     6.9,
-     7.18
-    ],
-    [
-     "other",
-     7.18,
-     7.37
-    ],
-    [
-     "parrots.",
-     7.37,
-     8.109
+     5.23,
+     5.589
     ]
    ],
    "part": 3,
@@ -7655,11 +7645,57 @@
    "sung": false
   },
   {
+   "place": "canopy_eve",
+   "say": "In the wild, that's other parrots.",
+   "t0": 284.0625,
+   "t1": 286.5625,
+   "v0": 284.2590833333335,
+   "dur": 2.1002916666666667,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.23
+    ],
+    [
+     "wild,",
+     0.23,
+     0.86
+    ],
+    [
+     "that's",
+     0.86,
+     1.2
+    ],
+    [
+     "other",
+     1.2,
+     1.4
+    ],
+    [
+     "parrots.",
+     1.4,
+     2.1
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "in the wild: other parrots",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
    "place": "paper_pink",
    "say": "And a parrot who lives with people copies people. To him, they are his flock!",
    "t0": 286.5625,
    "t1": 292.5,
-   "v0": 286.77966666666686,
+   "v0": 286.87937500000015,
    "dur": 5.372791666666667,
    "words": [
     [
@@ -7750,7 +7786,7 @@
    "say": "Hello, Mango! Good night, Mango!",
    "t0": 292.5,
    "t1": 295.3125,
-   "v0": 292.6724583333335,
+   "v0": 292.7721666666668,
    "dur": 2.2085416666666666,
    "words": [
     [
@@ -7790,8 +7826,8 @@
    "place": "zoo_eve",
    "say": "Quiz time! What do you remember about Kiki-roo, and his noisy, green family?",
    "t0": 295.3125,
-   "t1": 300.9375,
-   "v0": 295.4010000000002,
+   "t1": 301.25,
+   "v0": 295.5007083333335,
    "dur": 5.318708333333333,
    "words": [
     [
@@ -7870,9 +7906,9 @@
   {
    "place": "paper_blue",
    "say": "What does a parrot move to shape its words? Its tongue, or its toes?",
-   "t0": 300.9375,
+   "t0": 301.25,
    "t1": 309.375,
-   "v0": 301.2397083333335,
+   "v0": 301.3394166666668,
    "dur": 4.476458333333333,
    "words": [
     [
@@ -7957,8 +7993,8 @@
    "place": "paper_blue",
    "say": "Its tongue! It moves to shape the sound.",
    "t0": 309.375,
-   "t1": 312.1875,
-   "v0": 309.4361666666668,
+   "t1": 312.5,
+   "v0": 309.5358750000001,
    "dur": 2.5000833333333334,
    "words": [
     [
@@ -8012,9 +8048,9 @@
   {
    "place": "paper",
    "say": "How does a parrot learn a new sound? Does it listen, or does it dig?",
-   "t0": 312.1875,
+   "t0": 312.5,
    "t1": 320.3125,
-   "v0": 312.4562500000001,
+   "v0": 312.5559583333334,
    "dur": 4.37425,
    "words": [
     [
@@ -8105,7 +8141,7 @@
    "say": "It listens! And then it copies the sound.",
    "t0": 320.3125,
    "t1": 323.75,
-   "v0": 320.5505000000001,
+   "v0": 320.6502083333334,
    "dur": 2.7295416666666665,
    "words": [
     [
@@ -8161,7 +8197,7 @@
    "say": "What did the parrot hold his nut with? His foot, or his tail?",
    "t0": 323.75,
    "t1": 331.25,
-   "v0": 323.80004166666674,
+   "v0": 323.89975000000004,
    "dur": 3.956541666666667,
    "words": [
     [
@@ -8242,7 +8278,7 @@
    "say": "His foot! Two toes in front, and two toes behind.",
    "t0": 331.25,
    "t1": 335.3125,
-   "v0": 331.4765833333334,
+   "v0": 331.5762916666667,
    "dur": 3.56125,
    "words": [
     [
@@ -8308,7 +8344,7 @@
    "say": "Thank you, Mango and Kiki-roo, for a day full of listening! Sleep tight, up in your trees.",
    "t0": 335.3125,
    "t1": 342.1875,
-   "v0": 335.55783333333335,
+   "v0": 335.65754166666665,
    "dur": 6.195,
    "words": [
     [
@@ -8409,7 +8445,7 @@
    "say": "Thank you, friends! If you like The Animated Zoo, don't forget to like and subscribe, to keep supporting our zoo friends. See you next time!",
    "t0": 342.1875,
    "t1": 352.5,
-   "v0": 342.2728333333333,
+   "v0": 342.3725416666666,
    "dur": 9.880708333333333,
    "words": [
     [

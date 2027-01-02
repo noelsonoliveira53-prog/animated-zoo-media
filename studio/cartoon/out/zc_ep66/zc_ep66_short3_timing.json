@@ -1,6 +1,6 @@
 {
  "id": "zc_ep66_short3",
- "total": 93.85908333333336,
+ "total": 93.9587916666667,
  "bpm": 96,
  "beats": [
   0.0,
@@ -156,10 +156,10 @@
   93.75
  ],
  "plan": {
-  "length": 93.9,
-  "shots": 18,
-  "visual_changes": 117,
-  "mean_gap": 0.8,
+  "length": 94.0,
+  "shots": 19,
+  "visual_changes": 121,
+  "mean_gap": 0.78,
   "longest_gap": 5.29,
   "longest_gap_at": 61.6,
   "over_6s": [],
@@ -172,9 +172,9 @@
    "paper_pink"
   ],
   "questions": 1,
-  "longest_without_question": 93.9,
+  "longest_without_question": 94.0,
   "first_words_at": 0.42,
-  "shot_mean": 5.21,
+  "shot_mean": 4.95,
   "main_intro": {
    "at": [],
    "seconds": 0
@@ -182,12 +182,12 @@
   "fails": [],
   "words_placed": "223/223",
   "sync": {
-   "pauses_checked": 18,
-   "onset_err_mean_ms": 38.9,
+   "pauses_checked": 17,
+   "onset_err_mean_ms": 40.6,
    "onset_err_max_ms": 250.0,
    "suspect_words": [],
-   "cuts": 17,
-   "cuts_on_the_half_beat": 17,
+   "cuts": 18,
+   "cuts_on_the_half_beat": 18,
    "songs_entering_on_a_beat": "0/0",
    "process": "3D (beat)"
   }
@@ -674,67 +674,87 @@
    "milo looks happy"
   ],
   [
-   79.09,
+   79.19,
    "action",
    "milo hops"
   ],
   [
-   79.09,
+   79.19,
    "word",
    "LISTEN..."
   ],
   [
-   80.01,
+   80.16,
    "action",
    "milo hops"
   ],
   [
-   80.01,
+   80.16,
    "word",
    "...AND COPY"
   ],
   [
-   82.54,
-   "action",
-   "Milo flaps his wings"
+   82.19,
+   "new shot",
+   "the treetops at sunset in the wild: other parrots"
   ],
   [
-   82.54,
+   82.67,
    "action",
-   "milo looks wow"
+   "a wing lifts"
   ],
   [
-   84.69,
+   83.64,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   83.64,
+   "word",
+   "PARROT TALK!"
+  ],
+  [
+   83.84,
+   "action",
+   "kiki hops"
+  ],
+  [
+   83.84,
+   "action",
+   "p2 hops"
+  ],
+  [
+   85.0,
    "new place",
    "the picture board (pink) fact: people are his flock"
   ],
   [
-   86.36,
+   86.46,
    "action",
    "a sound travels"
   ],
   [
-   86.36,
+   86.46,
    "word",
    "HELLO!"
   ],
   [
-   86.81,
+   86.91,
    "action",
    "a sound travels"
   ],
   [
-   86.81,
+   86.91,
    "word",
    "HELLO!"
   ],
   [
-   89.77,
+   89.87,
    "action",
    "the sound wiggles"
   ],
   [
-   89.77,
+   89.87,
    "action",
    "the sound wiggles"
   ],
@@ -749,32 +769,32 @@
    "mango looks happy"
   ],
   [
-   90.94,
+   91.04,
    "action",
    "a wing lifts"
   ],
   [
-   90.94,
+   91.04,
    "word",
    "HELLO!"
   ],
   [
-   92.25,
+   92.35,
    "action",
    "kiki nods"
   ],
   [
-   92.25,
+   92.35,
    "action",
    "mango moves an arm"
   ],
   [
-   92.25,
+   92.35,
    "word",
    "GOOD NIGHT!"
   ],
   [
-   92.51,
+   92.61,
    "action",
    "mango hops"
   ]
@@ -1928,121 +1948,91 @@
   },
   {
    "place": "canopy_eve",
-   "say": "So that's how parrots learn to talk. They listen, and copy the ones they live with. In the wild, that's other parrots.",
+   "say": "So that's how parrots learn to talk. They listen, and copy the ones they live with.",
    "t0": 76.25,
-   "t1": 84.6875,
+   "t1": 82.1875,
    "v0": 76.32829166666666,
-   "dur": 8.109458333333333,
+   "dur": 5.588875,
    "words": [
     [
      "So",
      0.01,
-     0.16
+     0.18
     ],
     [
      "that's",
-     0.16,
-     0.47
+     0.18,
+     0.5
     ],
     [
      "how",
-     0.47,
-     0.61
+     0.5,
+     0.69
     ],
     [
      "parrots",
-     0.61,
-     1.19
+     0.69,
+     1.27
     ],
     [
      "learn",
-     1.19,
-     1.46
+     1.27,
+     1.49
     ],
     [
      "to",
-     1.46,
-     1.57
+     1.49,
+     1.6
     ],
     [
      "talk.",
-     1.57,
-     2.16
+     1.6,
+     2.18
     ],
     [
      "They",
-     2.6,
-     2.76
+     2.67,
+     2.86
     ],
     [
      "listen,",
-     2.76,
-     3.36
+     2.86,
+     3.45
     ],
     [
      "and",
-     3.36,
-     3.68
+     3.45,
+     3.83
     ],
     [
      "copy",
-     3.68,
-     4.12
+     3.83,
+     4.28
     ],
     [
      "the",
-     4.12,
-     4.21
+     4.28,
+     4.36
     ],
     [
      "ones",
-     4.21,
-     4.63
+     4.36,
+     4.74
     ],
     [
      "they",
-     4.63,
-     4.82
+     4.74,
+     4.91
     ],
     [
      "live",
-     4.82,
-     5.15
+     4.91,
+     5.23
     ],
     [
      "with.",
-     5.15,
-     5.49
-    ],
-    [
-     "In",
-     5.98,
-     6.13
-    ],
-    [
-     "the",
-     6.13,
-     6.21
-    ],
-    [
-     "wild,",
-     6.21,
-     6.9
-    ],
-    [
-     "that's",
-     6.9,
-     7.18
-    ],
-    [
-     "other",
-     7.18,
-     7.37
-    ],
-    [
-     "parrots.",
-     7.37,
-     8.109
+     5.23,
+     5.589
     ]
    ],
    "part": 3,
@@ -2053,11 +2043,57 @@
    "sung": false
   },
   {
+   "place": "canopy_eve",
+   "say": "In the wild, that's other parrots.",
+   "t0": 82.1875,
+   "t1": 85.0,
+   "v0": 82.43716666666667,
+   "dur": 2.1002916666666667,
+   "words": [
+    [
+     "In",
+     0.01,
+     0.16
+    ],
+    [
+     "the",
+     0.16,
+     0.23
+    ],
+    [
+     "wild,",
+     0.23,
+     0.86
+    ],
+    [
+     "that's",
+     0.86,
+     1.2
+    ],
+    [
+     "other",
+     1.2,
+     1.4
+    ],
+    [
+     "parrots.",
+     1.4,
+     2.1
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "in the wild: other parrots",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
    "place": "paper_pink",
    "say": "And a parrot who lives with people copies people. To him, they are his flock!",
-   "t0": 84.6875,
+   "t0": 85.0,
    "t1": 90.625,
-   "v0": 84.95775,
+   "v0": 85.05745833333334,
    "dur": 5.372791666666667,
    "words": [
     [
@@ -2147,8 +2183,8 @@
    "place": "canopy_eve",
    "say": "Hello, Mango! Good night, Mango!",
    "t0": 90.625,
-   "t1": 93.45908333333335,
-   "v0": 90.85054166666669,
+   "t1": 93.55879166666669,
+   "v0": 90.95025000000003,
    "dur": 2.2085416666666666,
    "words": [
     [

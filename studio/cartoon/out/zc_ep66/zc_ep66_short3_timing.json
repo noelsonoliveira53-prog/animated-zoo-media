@@ -1,0 +1,2188 @@
+{
+ "id": "zc_ep66_short3",
+ "total": 93.85908333333336,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 93.9,
+  "shots": 18,
+  "visual_changes": 117,
+  "mean_gap": 0.8,
+  "longest_gap": 5.29,
+  "longest_gap_at": 61.6,
+  "over_6s": [],
+  "places": [
+   "nesthole",
+   "canopy_eve"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 93.9,
+  "first_words_at": 0.42,
+  "shot_mean": 5.21,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "223/223",
+  "sync": {
+   "pauses_checked": 18,
+   "onset_err_mean_ms": 38.9,
+   "onset_err_max_ms": 250.0,
+   "suspect_words": [],
+   "cuts": 17,
+   "cuts_on_the_half_beat": 17,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the hole in the old tree hook: do they have names?"
+  ],
+  [
+   0.59,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   1.69,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   1.69,
+   "word",
+   "?"
+  ],
+  [
+   2.9,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the hole in the old tree fact: the nest in the tree hole"
+  ],
+  [
+   6.0,
+   "word",
+   "A NEST HOLE"
+  ],
+  [
+   10.03,
+   "action",
+   "a chick pops up"
+  ],
+  [
+   10.03,
+   "action",
+   "a chick pops up"
+  ],
+  [
+   10.03,
+   "action",
+   "a chick pops up"
+  ],
+  [
+   11.25,
+   "action",
+   "mama looks"
+  ],
+  [
+   11.25,
+   "word",
+   "PEEP! PEEP!"
+  ],
+  [
+   12.19,
+   "new shot",
+   "the hole in the old tree Mama sings one call to one chick"
+  ],
+  [
+   13.44,
+   "action",
+   "mama looks"
+  ],
+  [
+   15.28,
+   "action",
+   "mama nods"
+  ],
+  [
+   16.14,
+   "word",
+   "ONE CALL"
+  ],
+  [
+   17.21,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the hole in the old tree Mama: Tikki-tee"
+  ],
+  [
+   18.66,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   18.66,
+   "word",
+   "TIKKI-TEE!"
+  ],
+  [
+   20.62,
+   "new shot",
+   "the hole in the old tree the chick tries"
+  ],
+  [
+   21.47,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   21.47,
+   "word",
+   "TIKKI-TOO?"
+  ],
+  [
+   22.81,
+   "new shot",
+   "the hole in the old tree Milo: a bit like a name"
+  ],
+  [
+   22.83,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   22.83,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   25.52,
+   "action",
+   "milo hops"
+  ],
+  [
+   27.14,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   27.14,
+   "word",
+   "LIKE A NAME!"
+  ],
+  [
+   28.12,
+   "new place",
+   "the picture board fact: chicks learn their calls in the nest"
+  ],
+  [
+   32.46,
+   "action",
+   "a sound travels"
+  ],
+  [
+   32.85,
+   "action",
+   "the sound wiggles"
+  ],
+  [
+   32.85,
+   "word",
+   "MOM SINGS"
+  ],
+  [
+   35.18,
+   "action",
+   "the chick sings it back"
+  ],
+  [
+   35.18,
+   "word",
+   "CHICK COPIES"
+  ],
+  [
+   35.94,
+   "new place",
+   "the hole in the old tree fact: like a baby learning to talk"
+  ],
+  [
+   36.46,
+   "action",
+   "the chick tips its head"
+  ],
+  [
+   37.59,
+   "word",
+   "ALMOST!"
+  ],
+  [
+   38.86,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   41.7,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   42.58,
+   "word",
+   "TRY AGAIN!"
+  ],
+  [
+   43.02,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   43.75,
+   "new shot",
+   "the hole in the old tree the chick has it"
+  ],
+  [
+   44.1,
+   "word",
+   "TIKKI-TEE!"
+  ],
+  [
+   44.77,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   44.77,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   45.39,
+   "action",
+   "a chick bobs up"
+  ],
+  [
+   46.25,
+   "new shot",
+   "the hole in the old tree Mango: his mama must know"
+  ],
+  [
+   46.27,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   47.32,
+   "action",
+   "mango hops"
+  ],
+  [
+   48.59,
+   "word",
+   "MAMA KNOWS!"
+  ],
+  [
+   50.9,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   50.9,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   52.5,
+   "new shot",
+   "the hole in the old tree Mama calls him"
+  ],
+  [
+   52.55,
+   "action",
+   "kiki looks"
+  ],
+  [
+   52.91,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   52.91,
+   "action",
+   "kiki hops"
+  ],
+  [
+   52.91,
+   "word",
+   "KIKI-ROO!"
+  ],
+  [
+   54.06,
+   "new shot",
+   "the hole in the old tree that's his name"
+  ],
+  [
+   54.45,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   54.45,
+   "word",
+   "KIKI-ROO!"
+  ],
+  [
+   55.11,
+   "action",
+   "kiki hops"
+  ],
+  [
+   56.25,
+   "new shot",
+   "the hole in the old tree Mango: I listened, then I copied"
+  ],
+  [
+   56.27,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   56.49,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   56.49,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   57.6,
+   "action",
+   "mango hops"
+  ],
+  [
+   57.6,
+   "word",
+   "HIS NAME!"
+  ],
+  [
+   58.91,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   58.91,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   59.73,
+   "word",
+   "COPIED!"
+  ],
+  [
+   60.84,
+   "action",
+   "mango hops"
+  ],
+  [
+   61.56,
+   "new place",
+   "the treetops at sunset sunset: the flock flies over"
+  ],
+  [
+   61.58,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   61.58,
+   "action",
+   "wings beat"
+  ],
+  [
+   61.58,
+   "action",
+   "wings beat"
+  ],
+  [
+   61.58,
+   "action",
+   "wings beat"
+  ],
+  [
+   61.58,
+   "action",
+   "wings beat"
+  ],
+  [
+   61.61,
+   "action",
+   "the flock flies over"
+  ],
+  [
+   61.61,
+   "action",
+   "the flock flies over"
+  ],
+  [
+   61.61,
+   "action",
+   "the flock flies over"
+  ],
+  [
+   61.61,
+   "action",
+   "the flock flies over"
+  ],
+  [
+   66.9,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   67.29,
+   "word",
+   "KIKI-ROO!"
+  ],
+  [
+   67.98,
+   "action",
+   "mango hops"
+  ],
+  [
+   69.38,
+   "new shot",
+   "the treetops at sunset just one turns around"
+  ],
+  [
+   69.39,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   69.39,
+   "action",
+   "wings beat"
+  ],
+  [
+   71.6,
+   "action",
+   "kiki flies"
+  ],
+  [
+   71.9,
+   "word",
+   "JUST ONE!"
+  ],
+  [
+   75.04,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   75.04,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   75.5,
+   "action",
+   "mango hops"
+  ],
+  [
+   76.25,
+   "new shot",
+   "the treetops at sunset Milo: the answer"
+  ],
+  [
+   76.27,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   76.27,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   79.09,
+   "action",
+   "milo hops"
+  ],
+  [
+   79.09,
+   "word",
+   "LISTEN..."
+  ],
+  [
+   80.01,
+   "action",
+   "milo hops"
+  ],
+  [
+   80.01,
+   "word",
+   "...AND COPY"
+  ],
+  [
+   82.54,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   82.54,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   84.69,
+   "new place",
+   "the picture board (pink) fact: people are his flock"
+  ],
+  [
+   86.36,
+   "action",
+   "a sound travels"
+  ],
+  [
+   86.36,
+   "word",
+   "HELLO!"
+  ],
+  [
+   86.81,
+   "action",
+   "a sound travels"
+  ],
+  [
+   86.81,
+   "word",
+   "HELLO!"
+  ],
+  [
+   89.77,
+   "action",
+   "the sound wiggles"
+  ],
+  [
+   89.77,
+   "action",
+   "the sound wiggles"
+  ],
+  [
+   90.62,
+   "new place",
+   "the treetops at sunset hello again (part 3 ends)"
+  ],
+  [
+   90.64,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   90.94,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   90.94,
+   "word",
+   "HELLO!"
+  ],
+  [
+   92.25,
+   "action",
+   "kiki nods"
+  ],
+  [
+   92.25,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   92.25,
+   "word",
+   "GOOD NIGHT!"
+  ],
+  [
+   92.51,
+   "action",
+   "mango hops"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "nesthole",
+   "say": "Do baby parrots have names, just like you?",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.8341666666666665,
+   "words": [
+    [
+     "Do",
+     0.02,
+     0.17
+    ],
+    [
+     "baby",
+     0.17,
+     0.55
+    ],
+    [
+     "parrots",
+     0.55,
+     1.07
+    ],
+    [
+     "have",
+     1.07,
+     1.27
+    ],
+    [
+     "names,",
+     1.27,
+     1.87
+    ],
+    [
+     "just",
+     1.97,
+     2.26
+    ],
+    [
+     "like",
+     2.26,
+     2.48
+    ],
+    [
+     "you?",
+     2.48,
+     2.83
+    ]
+   ],
+   "part": 3,
+   "q": true,
+   "tag": "hook: do they have names?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "High in an old tree, there's a round hole. Many parrots nest in a hole like this. And three fluffy chicks peek out!",
+   "t0": 3.4375,
+   "t1": 12.1875,
+   "v0": 3.7741666666666664,
+   "dur": 8.228,
+   "words": [
+    [
+     "High",
+     0.01,
+     0.37
+    ],
+    [
+     "in",
+     0.37,
+     0.54
+    ],
+    [
+     "an",
+     0.54,
+     0.63
+    ],
+    [
+     "old",
+     0.63,
+     0.87
+    ],
+    [
+     "tree,",
+     0.87,
+     1.41
+    ],
+    [
+     "there's",
+     1.41,
+     1.72
+    ],
+    [
+     "a",
+     1.72,
+     1.76
+    ],
+    [
+     "round",
+     1.76,
+     2.23
+    ],
+    [
+     "hole.",
+     2.23,
+     2.71
+    ],
+    [
+     "Many",
+     3.23,
+     3.54
+    ],
+    [
+     "parrots",
+     3.54,
+     4.1
+    ],
+    [
+     "nest",
+     4.1,
+     4.49
+    ],
+    [
+     "in",
+     4.49,
+     4.57
+    ],
+    [
+     "a",
+     4.57,
+     4.62
+    ],
+    [
+     "hole",
+     4.62,
+     5.04
+    ],
+    [
+     "like",
+     5.04,
+     5.26
+    ],
+    [
+     "this.",
+     5.26,
+     5.66
+    ],
+    [
+     "And",
+     6.07,
+     6.26
+    ],
+    [
+     "three",
+     6.26,
+     6.6
+    ],
+    [
+     "fluffy",
+     6.6,
+     7.06
+    ],
+    [
+     "chicks",
+     7.06,
+     7.48
+    ],
+    [
+     "peek",
+     7.48,
+     7.81
+    ],
+    [
+     "out!",
+     7.81,
+     8.228
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: the nest in the tree hole",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "Mama parrot leans in close. She sings one little call, to just one chick.",
+   "t0": 12.1875,
+   "t1": 18.4375,
+   "v0": 12.522166666666665,
+   "dur": 5.522166666666666,
+   "words": [
+    [
+     "Mama",
+     0.0,
+     0.41
+    ],
+    [
+     "parrot",
+     0.41,
+     0.92
+    ],
+    [
+     "leans",
+     0.92,
+     1.36
+    ],
+    [
+     "in",
+     1.36,
+     1.51
+    ],
+    [
+     "close.",
+     1.51,
+     2.1
+    ],
+    [
+     "She",
+     2.58,
+     2.76
+    ],
+    [
+     "sings",
+     2.76,
+     3.19
+    ],
+    [
+     "one",
+     3.19,
+     3.41
+    ],
+    [
+     "little",
+     3.41,
+     3.62
+    ],
+    [
+     "call,",
+     3.62,
+     4.16
+    ],
+    [
+     "to",
+     4.28,
+     4.39
+    ],
+    [
+     "just",
+     4.39,
+     4.69
+    ],
+    [
+     "one",
+     4.69,
+     5.01
+    ],
+    [
+     "chick.",
+     5.01,
+     5.52
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama sings one call to one chick",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "Tikki-tee! Tikki-tee!",
+   "t0": 18.4375,
+   "t1": 20.625,
+   "v0": 18.56433333333333,
+   "dur": 1.809375,
+   "words": [
+    [
+     "Tikki-tee!",
+     0.1,
+     0.86
+    ],
+    [
+     "Tikki-tee!",
+     0.86,
+     1.809
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama: Tikki-tee",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "Tikki? Tikki-too?",
+   "t0": 20.625,
+   "t1": 22.8125,
+   "v0": 20.89370833333333,
+   "dur": 1.5652916666666667,
+   "words": [
+    [
+     "Tikki?",
+     0.1,
+     0.58
+    ],
+    [
+     "Tikki-too?",
+     0.58,
+     1.56
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the chick tries",
+   "who": "chick",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "She's teaching her chick a call of its very own! It's a bit like a name.",
+   "t0": 22.8125,
+   "t1": 28.125,
+   "v0": 22.978999999999996,
+   "dur": 4.70475,
+   "words": [
+    [
+     "She's",
+     0.01,
+     0.34
+    ],
+    [
+     "teaching",
+     0.34,
+     0.77
+    ],
+    [
+     "her",
+     0.77,
+     0.91
+    ],
+    [
+     "chick",
+     0.91,
+     1.3
+    ],
+    [
+     "a",
+     1.3,
+     1.41
+    ],
+    [
+     "call",
+     1.41,
+     1.83
+    ],
+    [
+     "of",
+     1.83,
+     1.91
+    ],
+    [
+     "its",
+     1.91,
+     2.08
+    ],
+    [
+     "very",
+     2.08,
+     2.54
+    ],
+    [
+     "own!",
+     2.54,
+     2.98
+    ],
+    [
+     "It's",
+     3.46,
+     3.62
+    ],
+    [
+     "a",
+     3.62,
+     3.66
+    ],
+    [
+     "bit",
+     3.66,
+     3.89
+    ],
+    [
+     "like",
+     3.89,
+     4.12
+    ],
+    [
+     "a",
+     4.12,
+     4.16
+    ],
+    [
+     "name.",
+     4.16,
+     4.7
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: a bit like a name",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "People who study little green parrots found this out. The chicks learn their calls from mom and dad, in the nest.",
+   "t0": 28.125,
+   "t1": 35.9375,
+   "v0": 28.203749999999996,
+   "dur": 7.548125,
+   "words": [
+    [
+     "People",
+     0.0,
+     0.33
+    ],
+    [
+     "who",
+     0.33,
+     0.44
+    ],
+    [
+     "study",
+     0.44,
+     0.83
+    ],
+    [
+     "little",
+     0.83,
+     1.13
+    ],
+    [
+     "green",
+     1.13,
+     1.52
+    ],
+    [
+     "parrots",
+     1.52,
+     2.14
+    ],
+    [
+     "found",
+     2.14,
+     2.47
+    ],
+    [
+     "this",
+     2.47,
+     2.64
+    ],
+    [
+     "out.",
+     2.64,
+     3.04
+    ],
+    [
+     "The",
+     3.65,
+     3.75
+    ],
+    [
+     "chicks",
+     3.75,
+     4.26
+    ],
+    [
+     "learn",
+     4.26,
+     4.52
+    ],
+    [
+     "their",
+     4.52,
+     4.65
+    ],
+    [
+     "calls",
+     4.65,
+     5.16
+    ],
+    [
+     "from",
+     5.16,
+     5.34
+    ],
+    [
+     "mom",
+     5.34,
+     5.84
+    ],
+    [
+     "and",
+     5.84,
+     6.07
+    ],
+    [
+     "dad,",
+     6.07,
+     6.61
+    ],
+    [
+     "in",
+     6.78,
+     6.91
+    ],
+    [
+     "the",
+     6.91,
+     6.98
+    ],
+    [
+     "nest.",
+     6.98,
+     7.548
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: chicks learn their calls in the nest",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "At first it isn't quite right, just like a baby learning to talk. So the chick listens, and tries again.",
+   "t0": 35.9375,
+   "t1": 43.75,
+   "v0": 36.271874999999994,
+   "dur": 7.247583333333333,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.19
+    ],
+    [
+     "first",
+     0.19,
+     0.63
+    ],
+    [
+     "it",
+     0.63,
+     0.74
+    ],
+    [
+     "isn't",
+     0.74,
+     0.98
+    ],
+    [
+     "quite",
+     0.98,
+     1.32
+    ],
+    [
+     "right,",
+     1.32,
+     1.76
+    ],
+    [
+     "just",
+     2.09,
+     2.37
+    ],
+    [
+     "like",
+     2.37,
+     2.53
+    ],
+    [
+     "a",
+     2.53,
+     2.59
+    ],
+    [
+     "baby",
+     2.59,
+     3.17
+    ],
+    [
+     "learning",
+     3.17,
+     3.59
+    ],
+    [
+     "to",
+     3.59,
+     3.72
+    ],
+    [
+     "talk.",
+     3.72,
+     4.32
+    ],
+    [
+     "So",
+     4.82,
+     4.97
+    ],
+    [
+     "the",
+     4.97,
+     5.07
+    ],
+    [
+     "chick",
+     5.07,
+     5.43
+    ],
+    [
+     "listens,",
+     5.43,
+     6.12
+    ],
+    [
+     "and",
+     6.12,
+     6.31
+    ],
+    [
+     "tries",
+     6.31,
+     6.75
+    ],
+    [
+     "again.",
+     6.75,
+     7.248
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: like a baby learning to talk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "Tikki-tee! Tikki-tee! Tee!",
+   "t0": 43.75,
+   "t1": 46.25,
+   "v0": 44.03945833333332,
+   "dur": 1.9905416666666667,
+   "words": [
+    [
+     "Tikki-tee!",
+     0.06,
+     0.73
+    ],
+    [
+     "Tikki-tee!",
+     0.73,
+     1.35
+    ],
+    [
+     "Tee!",
+     1.35,
+     1.99
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "the chick has it",
+   "who": "chick",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "So he was a chick once, too! His mama must know what to call him. Shhh, I'm listening.",
+   "t0": 46.25,
+   "t1": 52.5,
+   "v0": 46.54999999999998,
+   "dur": 5.74875,
+   "words": [
+    [
+     "So",
+     0.03,
+     0.14
+    ],
+    [
+     "he",
+     0.14,
+     0.23
+    ],
+    [
+     "was",
+     0.23,
+     0.38
+    ],
+    [
+     "a",
+     0.38,
+     0.44
+    ],
+    [
+     "chick",
+     0.44,
+     0.77
+    ],
+    [
+     "once,",
+     0.77,
+     1.09
+    ],
+    [
+     "too!",
+     1.09,
+     1.5
+    ],
+    [
+     "His",
+     1.87,
+     2.04
+    ],
+    [
+     "mama",
+     2.04,
+     2.38
+    ],
+    [
+     "must",
+     2.38,
+     2.65
+    ],
+    [
+     "know",
+     2.65,
+     2.8
+    ],
+    [
+     "what",
+     2.8,
+     2.96
+    ],
+    [
+     "to",
+     2.96,
+     3.03
+    ],
+    [
+     "call",
+     3.03,
+     3.31
+    ],
+    [
+     "him.",
+     3.31,
+     3.57
+    ],
+    [
+     "Shhh,",
+     4.35,
+     5.02
+    ],
+    [
+     "I'm",
+     5.02,
+     5.18
+    ],
+    [
+     "listening.",
+     5.18,
+     5.749
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: his mama must know",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "Kiki-roo!",
+   "t0": 52.5,
+   "t1": 54.0625,
+   "v0": 52.81874999999998,
+   "dur": 1.0647083333333334,
+   "words": [
+    [
+     "Kiki-roo!",
+     0.09,
+     1.06
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mama calls him",
+   "who": "mama",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "Kiki-roo! Kiki-roo!",
+   "t0": 54.0625,
+   "t1": 56.25,
+   "v0": 54.40345833333331,
+   "dur": 1.5619166666666666,
+   "words": [
+    [
+     "Kiki-roo!",
+     0.05,
+     0.71
+    ],
+    [
+     "Kiki-roo!",
+     0.71,
+     1.56
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "that's his name",
+   "who": "kiki",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nesthole",
+   "say": "Kiki-roo! That's your name! I listened first, and then I copied. Just like a parrot!",
+   "t0": 56.25,
+   "t1": 61.5625,
+   "v0": 56.485374999999976,
+   "dur": 4.8855,
+   "words": [
+    [
+     "Kiki-roo!",
+     0.0,
+     0.45
+    ],
+    [
+     "That's",
+     0.78,
+     1.02
+    ],
+    [
+     "your",
+     1.02,
+     1.11
+    ],
+    [
+     "name!",
+     1.11,
+     1.5
+    ],
+    [
+     "I",
+     1.94,
+     2.04
+    ],
+    [
+     "listened",
+     2.04,
+     2.42
+    ],
+    [
+     "first,",
+     2.42,
+     2.89
+    ],
+    [
+     "and",
+     2.89,
+     2.99
+    ],
+    [
+     "then",
+     2.99,
+     3.12
+    ],
+    [
+     "I",
+     3.12,
+     3.24
+    ],
+    [
+     "copied.",
+     3.24,
+     3.77
+    ],
+    [
+     "Just",
+     3.92,
+     4.16
+    ],
+    [
+     "like",
+     4.16,
+     4.31
+    ],
+    [
+     "a",
+     4.31,
+     4.35
+    ],
+    [
+     "parrot!",
+     4.35,
+     4.88
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Mango: I listened, then I copied",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "When the sun goes down, the flock flies over the treetops. Mango calls out, as loud as she can.",
+   "t0": 61.5625,
+   "t1": 69.375,
+   "v0": 61.89087499999997,
+   "dur": 7.274583333333333,
+   "words": [
+    [
+     "When",
+     0.0,
+     0.15
+    ],
+    [
+     "the",
+     0.15,
+     0.21
+    ],
+    [
+     "sun",
+     0.21,
+     0.58
+    ],
+    [
+     "goes",
+     0.58,
+     0.91
+    ],
+    [
+     "down,",
+     0.91,
+     1.48
+    ],
+    [
+     "the",
+     1.61,
+     1.69
+    ],
+    [
+     "flock",
+     1.69,
+     2.22
+    ],
+    [
+     "flies",
+     2.22,
+     2.79
+    ],
+    [
+     "over",
+     2.79,
+     2.95
+    ],
+    [
+     "the",
+     2.95,
+     3.04
+    ],
+    [
+     "treetops.",
+     3.04,
+     3.91
+    ],
+    [
+     "Mango",
+     4.52,
+     5.01
+    ],
+    [
+     "calls",
+     5.01,
+     5.4
+    ],
+    [
+     "out,",
+     5.4,
+     5.74
+    ],
+    [
+     "as",
+     5.89,
+     6.09
+    ],
+    [
+     "loud",
+     6.09,
+     6.47
+    ],
+    [
+     "as",
+     6.47,
+     6.53
+    ],
+    [
+     "she",
+     6.53,
+     6.74
+    ],
+    [
+     "can.",
+     6.74,
+     7.27
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "sunset: the flock flies over",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "And out of all those parrots, just one turns around, and comes flying right back to her.",
+   "t0": 69.375,
+   "t1": 76.25,
+   "v0": 69.68545833333332,
+   "dur": 6.122833333333333,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.16
+    ],
+    [
+     "out",
+     0.16,
+     0.31
+    ],
+    [
+     "of",
+     0.31,
+     0.4
+    ],
+    [
+     "all",
+     0.4,
+     0.65
+    ],
+    [
+     "those",
+     0.65,
+     0.97
+    ],
+    [
+     "parrots,",
+     0.97,
+     1.66
+    ],
+    [
+     "just",
+     1.91,
+     2.21
+    ],
+    [
+     "one",
+     2.21,
+     2.53
+    ],
+    [
+     "turns",
+     2.53,
+     2.93
+    ],
+    [
+     "around,",
+     2.93,
+     3.5
+    ],
+    [
+     "and",
+     3.85,
+     4.0
+    ],
+    [
+     "comes",
+     4.0,
+     4.43
+    ],
+    [
+     "flying",
+     4.43,
+     5.08
+    ],
+    [
+     "right",
+     5.08,
+     5.35
+    ],
+    [
+     "back",
+     5.35,
+     5.64
+    ],
+    [
+     "to",
+     5.64,
+     5.81
+    ],
+    [
+     "her.",
+     5.81,
+     6.12
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "just one turns around",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "So that's how parrots learn to talk. They listen, and copy the ones they live with. In the wild, that's other parrots.",
+   "t0": 76.25,
+   "t1": 84.6875,
+   "v0": 76.32829166666666,
+   "dur": 8.109458333333333,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.16
+    ],
+    [
+     "that's",
+     0.16,
+     0.47
+    ],
+    [
+     "how",
+     0.47,
+     0.61
+    ],
+    [
+     "parrots",
+     0.61,
+     1.19
+    ],
+    [
+     "learn",
+     1.19,
+     1.46
+    ],
+    [
+     "to",
+     1.46,
+     1.57
+    ],
+    [
+     "talk.",
+     1.57,
+     2.16
+    ],
+    [
+     "They",
+     2.6,
+     2.76
+    ],
+    [
+     "listen,",
+     2.76,
+     3.36
+    ],
+    [
+     "and",
+     3.36,
+     3.68
+    ],
+    [
+     "copy",
+     3.68,
+     4.12
+    ],
+    [
+     "the",
+     4.12,
+     4.21
+    ],
+    [
+     "ones",
+     4.21,
+     4.63
+    ],
+    [
+     "they",
+     4.63,
+     4.82
+    ],
+    [
+     "live",
+     4.82,
+     5.15
+    ],
+    [
+     "with.",
+     5.15,
+     5.49
+    ],
+    [
+     "In",
+     5.98,
+     6.13
+    ],
+    [
+     "the",
+     6.13,
+     6.21
+    ],
+    [
+     "wild,",
+     6.21,
+     6.9
+    ],
+    [
+     "that's",
+     6.9,
+     7.18
+    ],
+    [
+     "other",
+     7.18,
+     7.37
+    ],
+    [
+     "parrots.",
+     7.37,
+     8.109
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "Milo: the answer",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "And a parrot who lives with people copies people. To him, they are his flock!",
+   "t0": 84.6875,
+   "t1": 90.625,
+   "v0": 84.95775,
+   "dur": 5.372791666666667,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.18
+    ],
+    [
+     "a",
+     0.18,
+     0.22
+    ],
+    [
+     "parrot",
+     0.22,
+     0.75
+    ],
+    [
+     "who",
+     0.75,
+     0.89
+    ],
+    [
+     "lives",
+     0.89,
+     1.25
+    ],
+    [
+     "with",
+     1.25,
+     1.4
+    ],
+    [
+     "people",
+     1.4,
+     1.85
+    ],
+    [
+     "copies",
+     1.85,
+     2.38
+    ],
+    [
+     "people.",
+     2.38,
+     2.93
+    ],
+    [
+     "To",
+     3.42,
+     3.54
+    ],
+    [
+     "him,",
+     3.54,
+     4.01
+    ],
+    [
+     "they",
+     4.01,
+     4.43
+    ],
+    [
+     "are",
+     4.43,
+     4.55
+    ],
+    [
+     "his",
+     4.55,
+     4.81
+    ],
+    [
+     "flock!",
+     4.81,
+     5.37
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "fact: people are his flock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy_eve",
+   "say": "Hello, Mango! Good night, Mango!",
+   "t0": 90.625,
+   "t1": 93.45908333333335,
+   "v0": 90.85054166666669,
+   "dur": 2.2085416666666666,
+   "words": [
+    [
+     "Hello,",
+     0.09,
+     0.5
+    ],
+    [
+     "Mango!",
+     0.5,
+     1.11
+    ],
+    [
+     "Good",
+     1.25,
+     1.4
+    ],
+    [
+     "night,",
+     1.4,
+     1.66
+    ],
+    [
+     "Mango!",
+     1.66,
+     2.209
+    ]
+   ],
+   "part": 3,
+   "q": false,
+   "tag": "hello again (part 3 ends)",
+   "who": "kiki",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

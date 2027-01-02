@@ -1,0 +1,2226 @@
+{
+ "id": "zc_ep66_short2",
+ "total": 94.52587500000006,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.5,
+  "shots": 16,
+  "visual_changes": 114,
+  "mean_gap": 0.83,
+  "longest_gap": 3.79,
+  "longest_gap_at": 63.4,
+  "over_6s": [],
+  "places": [
+   "nuttree",
+   "climbtree"
+  ],
+  "picture_boards": [
+   "paper_pink"
+  ],
+  "questions": 1,
+  "longest_without_question": 94.5,
+  "first_words_at": 0.42,
+  "shot_mean": 5.91,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "240/240",
+  "sync": {
+   "pauses_checked": 26,
+   "onset_err_mean_ms": 36.2,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the nut tree hook: how does it hold a nut?"
+  ],
+  [
+   0.72,
+   "action",
+   "kiki looks"
+  ],
+  [
+   2.62,
+   "action",
+   "kiki looks"
+  ],
+  [
+   3.48,
+   "action",
+   "he lifts the nut"
+  ],
+  [
+   3.77,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new place",
+   "the tall trunk he climbs up the trunk"
+  ],
+  [
+   4.71,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   6.77,
+   "action",
+   "kiki looks"
+  ],
+  [
+   6.77,
+   "action",
+   "up the trunk"
+  ],
+  [
+   6.77,
+   "word",
+   "UP, UP!"
+  ],
+  [
+   8.14,
+   "action",
+   "mango hops"
+  ],
+  [
+   8.36,
+   "action",
+   "kiki looks"
+  ],
+  [
+   9.38,
+   "new shot",
+   "the tall trunk fact: the beak is like an extra foot"
+  ],
+  [
+   9.49,
+   "action",
+   "kiki looks"
+  ],
+  [
+   9.49,
+   "word",
+   "BEAK"
+  ],
+  [
+   9.85,
+   "action",
+   "a step"
+  ],
+  [
+   9.85,
+   "action",
+   "a step"
+  ],
+  [
+   10.93,
+   "action",
+   "kiki looks"
+  ],
+  [
+   13.01,
+   "action",
+   "kiki looks"
+  ],
+  [
+   14.18,
+   "action",
+   "a step"
+  ],
+  [
+   15.43,
+   "word",
+   "EXTRA FOOT!"
+  ],
+  [
+   16.88,
+   "new shot",
+   "the tall trunk Mango: tail and beak"
+  ],
+  [
+   16.89,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   17.05,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   18.05,
+   "word",
+   "MY TAIL"
+  ],
+  [
+   19.62,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   19.62,
+   "word",
+   "YOUR BEAK"
+  ],
+  [
+   20.46,
+   "action",
+   "mango hops"
+  ],
+  [
+   21.88,
+   "new place",
+   "the nut tree the nut tree and the flock"
+  ],
+  [
+   21.89,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   23.63,
+   "action",
+   "p2 nods"
+  ],
+  [
+   24.81,
+   "action",
+   "kiki hops"
+  ],
+  [
+   26.11,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   26.11,
+   "word",
+   "A FLOCK!"
+  ],
+  [
+   27.18,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   28.09,
+   "action",
+   "p2 looks"
+  ],
+  [
+   29.06,
+   "new place",
+   "the picture board (pink) fact: two toes forward, two back"
+  ],
+  [
+   31.51,
+   "action",
+   "the rf is ringed"
+  ],
+  [
+   31.51,
+   "word",
+   "2 IN FRONT"
+  ],
+  [
+   33.08,
+   "action",
+   "the rb is ringed"
+  ],
+  [
+   33.08,
+   "word",
+   "2 BEHIND"
+  ],
+  [
+   36.56,
+   "new place",
+   "the nut tree fact: he holds a nut in one foot"
+  ],
+  [
+   37.56,
+   "word",
+   "ONE FOOT"
+  ],
+  [
+   38.63,
+   "action",
+   "he lifts the nut"
+  ],
+  [
+   38.97,
+   "word",
+   "A NUT!"
+  ],
+  [
+   40.88,
+   "action",
+   "kiki looks"
+  ],
+  [
+   41.86,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   42.81,
+   "new shot",
+   "the nut tree Mango: too hard"
+  ],
+  [
+   42.83,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   43.71,
+   "word",
+   "TOO HARD!"
+  ],
+  [
+   45.44,
+   "action",
+   "she squeezes the nut"
+  ],
+  [
+   46.5,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   46.5,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   47.81,
+   "new shot",
+   "the nut tree fact: the strong beak cracks the shell"
+  ],
+  [
+   47.89,
+   "action",
+   "kiki nods"
+  ],
+  [
+   48.22,
+   "action",
+   "the shell breaks"
+  ],
+  [
+   48.22,
+   "word",
+   "CRACK!"
+  ],
+  [
+   49.53,
+   "action",
+   "kiki looks"
+  ],
+  [
+   52.8,
+   "action",
+   "kiki hops"
+  ],
+  [
+   53.43,
+   "word",
+   "A SEED!"
+  ],
+  [
+   53.77,
+   "action",
+   "kiki looks"
+  ],
+  [
+   54.69,
+   "new shot",
+   "the nut tree he shares the seed"
+  ],
+  [
+   54.71,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   54.89,
+   "action",
+   "the seed goes to Mango"
+  ],
+  [
+   56.22,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   56.51,
+   "action",
+   "kiki nods"
+  ],
+  [
+   57.87,
+   "action",
+   "mango hops"
+  ],
+  [
+   57.87,
+   "word",
+   "CRUNCH!"
+  ],
+  [
+   58.75,
+   "new shot",
+   "the nut tree the noisy flock"
+  ],
+  [
+   61.87,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   61.87,
+   "action",
+   "p1 hops"
+  ],
+  [
+   61.87,
+   "word",
+   "SQUAWK!"
+  ],
+  [
+   62.69,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   62.69,
+   "action",
+   "p2 hops"
+  ],
+  [
+   62.69,
+   "word",
+   "SQUEAK!"
+  ],
+  [
+   63.4,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   63.4,
+   "action",
+   "p3 hops"
+  ],
+  [
+   63.4,
+   "word",
+   "SCREECH!"
+  ],
+  [
+   67.19,
+   "new shot",
+   "the nut tree Milo: the calls keep track"
+  ],
+  [
+   67.21,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   67.21,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   67.57,
+   "word",
+   "I'M HERE!"
+  ],
+  [
+   68.75,
+   "action",
+   "milo hops"
+  ],
+  [
+   68.75,
+   "word",
+   "ME TOO!"
+  ],
+  [
+   69.99,
+   "action",
+   "milo hops"
+  ],
+  [
+   70.94,
+   "new shot",
+   "the nut tree Mango squawks"
+  ],
+  [
+   70.96,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   72.34,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   72.34,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   72.34,
+   "word",
+   "SQUAWK?!"
+  ],
+  [
+   72.74,
+   "action",
+   "mango hops"
+  ],
+  [
+   74.0,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   74.0,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   75.31,
+   "new shot",
+   "the nut tree everybody stares"
+  ],
+  [
+   76.33,
+   "action",
+   "p1 looks"
+  ],
+  [
+   78.13,
+   "action",
+   "kiki looks"
+  ],
+  [
+   78.13,
+   "action",
+   "p2 looks"
+  ],
+  [
+   79.32,
+   "action",
+   "mango looks sad"
+  ],
+  [
+   79.32,
+   "word",
+   "..."
+  ],
+  [
+   80.74,
+   "action",
+   "p1 looks"
+  ],
+  [
+   81.56,
+   "new shot",
+   "the nut tree Mango: listen first (the turn)"
+  ],
+  [
+   81.58,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   84.09,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   84.74,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   85.85,
+   "word",
+   "LISTEN FIRST!"
+  ],
+  [
+   86.16,
+   "action",
+   "mango hops"
+  ],
+  [
+   87.19,
+   "new shot",
+   "the nut tree a tiny voice (part 2 ends)"
+  ],
+  [
+   87.21,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   88.57,
+   "word",
+   "SHHH..."
+  ],
+  [
+   89.49,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   90.93,
+   "action",
+   "kiki looks"
+  ],
+  [
+   91.9,
+   "word",
+   "PEEP!"
+  ],
+  [
+   93.13,
+   "action",
+   "kiki hops"
+  ],
+  [
+   93.13,
+   "action",
+   "mango looks wow"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "nuttree",
+   "say": "No hands, no fingers! So how does a parrot hold a nut?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.808,
+   "words": [
+    [
+     "No",
+     0.01,
+     0.3
+    ],
+    [
+     "hands,",
+     0.3,
+     0.84
+    ],
+    [
+     "no",
+     0.84,
+     0.98
+    ],
+    [
+     "fingers!",
+     0.98,
+     1.72
+    ],
+    [
+     "So",
+     2.05,
+     2.2
+    ],
+    [
+     "how",
+     2.2,
+     2.4
+    ],
+    [
+     "does",
+     2.4,
+     2.55
+    ],
+    [
+     "a",
+     2.55,
+     2.59
+    ],
+    [
+     "parrot",
+     2.59,
+     3.06
+    ],
+    [
+     "hold",
+     3.06,
+     3.31
+    ],
+    [
+     "a",
+     3.31,
+     3.35
+    ],
+    [
+     "nut?",
+     3.35,
+     3.808
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: how does it hold a nut?",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "climbtree",
+   "say": "But he doesn't fly to them. He climbs, all the way up the trunk!",
+   "t0": 4.6875,
+   "t1": 9.375,
+   "v0": 4.748,
+   "dur": 4.168583333333333,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.13
+    ],
+    [
+     "he",
+     0.13,
+     0.23
+    ],
+    [
+     "doesn't",
+     0.23,
+     0.55
+    ],
+    [
+     "fly",
+     0.55,
+     0.95
+    ],
+    [
+     "to",
+     0.95,
+     1.07
+    ],
+    [
+     "them.",
+     1.07,
+     1.39
+    ],
+    [
+     "He",
+     1.87,
+     2.02
+    ],
+    [
+     "climbs,",
+     2.02,
+     2.78
+    ],
+    [
+     "all",
+     2.78,
+     3.09
+    ],
+    [
+     "the",
+     3.09,
+     3.17
+    ],
+    [
+     "way",
+     3.17,
+     3.39
+    ],
+    [
+     "up",
+     3.39,
+     3.51
+    ],
+    [
+     "the",
+     3.51,
+     3.61
+    ],
+    [
+     "trunk!",
+     3.61,
+     4.169
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "he climbs up the trunk",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "climbtree",
+   "say": "Beak, foot, foot. Beak, foot, foot. His strong beak helps him climb, just like an extra foot!",
+   "t0": 9.375,
+   "t1": 16.875,
+   "v0": 9.436583333333333,
+   "dur": 6.979375,
+   "words": [
+    [
+     "Beak,",
+     0.05,
+     0.41
+    ],
+    [
+     "foot,",
+     0.41,
+     0.79
+    ],
+    [
+     "foot.",
+     0.79,
+     1.25
+    ],
+    [
+     "Beak,",
+     1.49,
+     1.97
+    ],
+    [
+     "foot,",
+     1.97,
+     2.43
+    ],
+    [
+     "foot.",
+     2.43,
+     2.94
+    ],
+    [
+     "His",
+     3.4,
+     3.57
+    ],
+    [
+     "strong",
+     3.57,
+     4.05
+    ],
+    [
+     "beak",
+     4.05,
+     4.29
+    ],
+    [
+     "helps",
+     4.29,
+     4.61
+    ],
+    [
+     "him",
+     4.61,
+     4.74
+    ],
+    [
+     "climb,",
+     4.74,
+     5.48
+    ],
+    [
+     "just",
+     5.48,
+     5.76
+    ],
+    [
+     "like",
+     5.76,
+     5.91
+    ],
+    [
+     "an",
+     5.91,
+     5.99
+    ],
+    [
+     "extra",
+     5.99,
+     6.47
+    ],
+    [
+     "foot!",
+     6.47,
+     6.979
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the beak is like an extra foot",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "climbtree",
+   "say": "I climb with my long tail, and you climb with your beak! Wait for me up there!",
+   "t0": 16.875,
+   "t1": 21.875,
+   "v0": 16.935958333333332,
+   "dur": 4.576833333333333,
+   "words": [
+    [
+     "I",
+     0.01,
+     0.11
+    ],
+    [
+     "climb",
+     0.11,
+     0.45
+    ],
+    [
+     "with",
+     0.45,
+     0.59
+    ],
+    [
+     "my",
+     0.59,
+     0.76
+    ],
+    [
+     "long",
+     0.76,
+     1.11
+    ],
+    [
+     "tail,",
+     1.11,
+     1.57
+    ],
+    [
+     "and",
+     1.81,
+     1.96
+    ],
+    [
+     "you",
+     1.96,
+     2.06
+    ],
+    [
+     "climb",
+     2.06,
+     2.43
+    ],
+    [
+     "with",
+     2.43,
+     2.58
+    ],
+    [
+     "your",
+     2.58,
+     2.68
+    ],
+    [
+     "beak!",
+     2.68,
+     3.11
+    ],
+    [
+     "Wait",
+     3.52,
+     3.79
+    ],
+    [
+     "for",
+     3.79,
+     3.93
+    ],
+    [
+     "me",
+     3.93,
+     4.09
+    ],
+    [
+     "up",
+     4.09,
+     4.22
+    ],
+    [
+     "there!",
+     4.22,
+     4.577
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: tail and beak",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "At the top, the tree is full of nuts. And look! A whole flock of green parrots, having breakfast.",
+   "t0": 21.875,
+   "t1": 29.0625,
+   "v0": 22.032791666666665,
+   "dur": 6.798041666666666,
+   "words": [
+    [
+     "At",
+     0.0,
+     0.18
+    ],
+    [
+     "the",
+     0.18,
+     0.26
+    ],
+    [
+     "top,",
+     0.26,
+     0.74
+    ],
+    [
+     "the",
+     0.74,
+     0.84
+    ],
+    [
+     "tree",
+     0.84,
+     1.15
+    ],
+    [
+     "is",
+     1.15,
+     1.33
+    ],
+    [
+     "full",
+     1.33,
+     1.52
+    ],
+    [
+     "of",
+     1.52,
+     1.6
+    ],
+    [
+     "nuts.",
+     1.6,
+     2.19
+    ],
+    [
+     "And",
+     2.59,
+     2.78
+    ],
+    [
+     "look!",
+     2.78,
+     3.17
+    ],
+    [
+     "A",
+     3.64,
+     3.71
+    ],
+    [
+     "whole",
+     3.71,
+     4.08
+    ],
+    [
+     "flock",
+     4.08,
+     4.57
+    ],
+    [
+     "of",
+     4.57,
+     4.74
+    ],
+    [
+     "green",
+     4.74,
+     5.15
+    ],
+    [
+     "parrots,",
+     5.15,
+     5.69
+    ],
+    [
+     "having",
+     5.69,
+     6.06
+    ],
+    [
+     "breakfast.",
+     6.06,
+     6.798
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the nut tree and the flock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_pink",
+   "say": "A parrot's foot has two toes in front, and two toes behind. That's good for holding on tight.",
+   "t0": 29.0625,
+   "t1": 36.5625,
+   "v0": 29.35083333333333,
+   "dur": 6.939791666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.07
+    ],
+    [
+     "parrot's",
+     0.07,
+     0.67
+    ],
+    [
+     "foot",
+     0.67,
+     1.0
+    ],
+    [
+     "has",
+     1.0,
+     1.3
+    ],
+    [
+     "two",
+     1.3,
+     1.56
+    ],
+    [
+     "toes",
+     1.56,
+     2.03
+    ],
+    [
+     "in",
+     2.03,
+     2.16
+    ],
+    [
+     "front,",
+     2.16,
+     2.73
+    ],
+    [
+     "and",
+     2.9,
+     3.09
+    ],
+    [
+     "two",
+     3.09,
+     3.32
+    ],
+    [
+     "toes",
+     3.32,
+     3.73
+    ],
+    [
+     "behind.",
+     3.73,
+     4.36
+    ],
+    [
+     "That's",
+     4.94,
+     5.32
+    ],
+    [
+     "good",
+     5.32,
+     5.63
+    ],
+    [
+     "for",
+     5.63,
+     5.78
+    ],
+    [
+     "holding",
+     5.78,
+     6.22
+    ],
+    [
+     "on",
+     6.22,
+     6.4
+    ],
+    [
+     "tight.",
+     6.4,
+     6.94
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: two toes forward, two back",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "So he stands on one foot, and holds a nut in the other, right up to his beak. Clever!",
+   "t0": 36.5625,
+   "t1": 42.8125,
+   "v0": 36.810624999999995,
+   "dur": 5.705583333333333,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.17
+    ],
+    [
+     "he",
+     0.17,
+     0.27
+    ],
+    [
+     "stands",
+     0.27,
+     0.66
+    ],
+    [
+     "on",
+     0.66,
+     0.75
+    ],
+    [
+     "one",
+     0.75,
+     1.05
+    ],
+    [
+     "foot,",
+     1.05,
+     1.49
+    ],
+    [
+     "and",
+     1.69,
+     1.82
+    ],
+    [
+     "holds",
+     1.82,
+     2.12
+    ],
+    [
+     "a",
+     2.12,
+     2.16
+    ],
+    [
+     "nut",
+     2.16,
+     2.49
+    ],
+    [
+     "in",
+     2.49,
+     2.62
+    ],
+    [
+     "the",
+     2.62,
+     2.78
+    ],
+    [
+     "other,",
+     2.78,
+     3.19
+    ],
+    [
+     "right",
+     3.31,
+     3.62
+    ],
+    [
+     "up",
+     3.62,
+     3.78
+    ],
+    [
+     "to",
+     3.78,
+     3.9
+    ],
+    [
+     "his",
+     3.9,
+     4.07
+    ],
+    [
+     "beak.",
+     4.07,
+     4.54
+    ],
+    [
+     "Clever!",
+     5.05,
+     5.7
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: he holds a nut in one foot",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "Mine is as hard as a stone! I can't open it, even with both hands.",
+   "t0": 42.8125,
+   "t1": 47.8125,
+   "v0": 43.03620833333332,
+   "dur": 4.333125,
+   "words": [
+    [
+     "Mine",
+     0.01,
+     0.41
+    ],
+    [
+     "is",
+     0.41,
+     0.56
+    ],
+    [
+     "as",
+     0.56,
+     0.67
+    ],
+    [
+     "hard",
+     0.67,
+     0.93
+    ],
+    [
+     "as",
+     0.93,
+     1.03
+    ],
+    [
+     "a",
+     1.03,
+     1.06
+    ],
+    [
+     "stone!",
+     1.06,
+     1.6
+    ],
+    [
+     "I",
+     2.06,
+     2.14
+    ],
+    [
+     "can't",
+     2.14,
+     2.4
+    ],
+    [
+     "open",
+     2.4,
+     2.73
+    ],
+    [
+     "it,",
+     2.73,
+     3.04
+    ],
+    [
+     "even",
+     3.04,
+     3.3
+    ],
+    [
+     "with",
+     3.3,
+     3.46
+    ],
+    [
+     "both",
+     3.46,
+     3.76
+    ],
+    [
+     "hands.",
+     3.76,
+     4.33
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: too hard",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "Crick, crack! His thick, curved beak breaks the shell wide open. There's a tasty seed inside.",
+   "t0": 47.8125,
+   "t1": 54.6875,
+   "v0": 47.88933333333332,
+   "dur": 6.59825,
+   "words": [
+    [
+     "Crick,",
+     0.0,
+     0.33
+    ],
+    [
+     "crack!",
+     0.33,
+     1.02
+    ],
+    [
+     "His",
+     1.02,
+     1.32
+    ],
+    [
+     "thick,",
+     1.32,
+     1.64
+    ],
+    [
+     "curved",
+     1.64,
+     2.15
+    ],
+    [
+     "beak",
+     2.15,
+     2.46
+    ],
+    [
+     "breaks",
+     2.46,
+     2.77
+    ],
+    [
+     "the",
+     2.77,
+     2.85
+    ],
+    [
+     "shell",
+     2.85,
+     3.27
+    ],
+    [
+     "wide",
+     3.27,
+     3.66
+    ],
+    [
+     "open.",
+     3.66,
+     4.18
+    ],
+    [
+     "There's",
+     4.65,
+     4.86
+    ],
+    [
+     "a",
+     4.86,
+     4.91
+    ],
+    [
+     "tasty",
+     4.91,
+     5.54
+    ],
+    [
+     "seed",
+     5.54,
+     5.88
+    ],
+    [
+     "inside.",
+     5.88,
+     6.598
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the strong beak cracks the shell",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "Is that for me? Thank you, little parrot! Mmm, crunchy.",
+   "t0": 54.6875,
+   "t1": 58.75,
+   "v0": 55.007583333333315,
+   "dur": 3.4657916666666666,
+   "words": [
+    [
+     "Is",
+     0.01,
+     0.11
+    ],
+    [
+     "that",
+     0.11,
+     0.38
+    ],
+    [
+     "for",
+     0.38,
+     0.51
+    ],
+    [
+     "me?",
+     0.51,
+     0.81
+    ],
+    [
+     "Thank",
+     1.21,
+     1.41
+    ],
+    [
+     "you,",
+     1.41,
+     1.5
+    ],
+    [
+     "little",
+     1.5,
+     1.68
+    ],
+    [
+     "parrot!",
+     1.68,
+     2.15
+    ],
+    [
+     "Mmm,",
+     2.33,
+     2.86
+    ],
+    [
+     "crunchy.",
+     2.86,
+     3.466
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "he shares the seed",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "Now the whole flock begins to chatter. Squawk! Squeak! Screech! Parrots are very noisy in the morning.",
+   "t0": 58.75,
+   "t1": 67.1875,
+   "v0": 58.99337499999998,
+   "dur": 7.859791666666666,
+   "words": [
+    [
+     "Now",
+     0.01,
+     0.37
+    ],
+    [
+     "the",
+     0.37,
+     0.47
+    ],
+    [
+     "whole",
+     0.47,
+     0.79
+    ],
+    [
+     "flock",
+     0.79,
+     1.27
+    ],
+    [
+     "begins",
+     1.27,
+     1.67
+    ],
+    [
+     "to",
+     1.67,
+     1.78
+    ],
+    [
+     "chatter.",
+     1.78,
+     2.38
+    ],
+    [
+     "Squawk!",
+     2.88,
+     3.7
+    ],
+    [
+     "Squeak!",
+     3.7,
+     4.41
+    ],
+    [
+     "Screech!",
+     4.41,
+     5.1
+    ],
+    [
+     "Parrots",
+     5.52,
+     6.03
+    ],
+    [
+     "are",
+     6.03,
+     6.12
+    ],
+    [
+     "very",
+     6.12,
+     6.53
+    ],
+    [
+     "noisy",
+     6.53,
+     7.12
+    ],
+    [
+     "in",
+     7.12,
+     7.21
+    ],
+    [
+     "the",
+     7.21,
+     7.28
+    ],
+    [
+     "morning.",
+     7.28,
+     7.86
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "the noisy flock",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "Their calls help them keep track of each other, Mango!",
+   "t0": 67.1875,
+   "t1": 70.9375,
+   "v0": 67.37316666666666,
+   "dur": 3.2689166666666667,
+   "words": [
+    [
+     "Their",
+     0.0,
+     0.2
+    ],
+    [
+     "calls",
+     0.2,
+     0.66
+    ],
+    [
+     "help",
+     0.66,
+     0.92
+    ],
+    [
+     "them",
+     0.92,
+     1.1
+    ],
+    [
+     "keep",
+     1.1,
+     1.38
+    ],
+    [
+     "track",
+     1.38,
+     1.78
+    ],
+    [
+     "of",
+     1.78,
+     1.86
+    ],
+    [
+     "each",
+     1.86,
+     2.05
+    ],
+    [
+     "other,",
+     2.05,
+     2.36
+    ],
+    [
+     "Mango!",
+     2.62,
+     3.269
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: the calls keep track",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "Then I'll ask them! Squawky, squawk, squawk! Who knows his name?",
+   "t0": 70.9375,
+   "t1": 75.3125,
+   "v0": 71.16208333333334,
+   "dur": 3.7565833333333334,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.19
+    ],
+    [
+     "I'll",
+     0.19,
+     0.33
+    ],
+    [
+     "ask",
+     0.33,
+     0.64
+    ],
+    [
+     "them!",
+     0.64,
+     0.89
+    ],
+    [
+     "Squawky,",
+     1.18,
+     1.58
+    ],
+    [
+     "squawk,",
+     1.58,
+     2.02
+    ],
+    [
+     "squawk!",
+     2.02,
+     2.56
+    ],
+    [
+     "Who",
+     2.84,
+     2.95
+    ],
+    [
+     "knows",
+     2.95,
+     3.18
+    ],
+    [
+     "his",
+     3.18,
+     3.33
+    ],
+    [
+     "name?",
+     3.33,
+     3.757
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango squawks",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "Every parrot stops. Every parrot stares. And nobody says anything at all.",
+   "t0": 75.3125,
+   "t1": 81.5625,
+   "v0": 75.43866666666669,
+   "dur": 5.670875,
+   "words": [
+    [
+     "Every",
+     0.05,
+     0.4
+    ],
+    [
+     "parrot",
+     0.4,
+     0.89
+    ],
+    [
+     "stops.",
+     0.89,
+     1.53
+    ],
+    [
+     "Every",
+     1.86,
+     2.2
+    ],
+    [
+     "parrot",
+     2.2,
+     2.69
+    ],
+    [
+     "stares.",
+     2.69,
+     3.37
+    ],
+    [
+     "And",
+     3.7,
+     3.88
+    ],
+    [
+     "nobody",
+     3.88,
+     4.38
+    ],
+    [
+     "says",
+     4.38,
+     4.73
+    ],
+    [
+     "anything",
+     4.73,
+     5.18
+    ],
+    [
+     "at",
+     5.18,
+     5.3
+    ],
+    [
+     "all.",
+     5.3,
+     5.67
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "everybody stares",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "Oh! I talked before I listened. What if I do it the parrot way, and listen first?",
+   "t0": 81.5625,
+   "t1": 87.1875,
+   "v0": 81.6295416666667,
+   "dur": 5.098,
+   "words": [
+    [
+     "Oh!",
+     0.01,
+     0.43
+    ],
+    [
+     "I",
+     0.43,
+     0.58
+    ],
+    [
+     "talked",
+     0.58,
+     1.0
+    ],
+    [
+     "before",
+     1.0,
+     1.29
+    ],
+    [
+     "I",
+     1.29,
+     1.4
+    ],
+    [
+     "listened.",
+     1.4,
+     1.94
+    ],
+    [
+     "What",
+     2.46,
+     2.57
+    ],
+    [
+     "if",
+     2.57,
+     2.68
+    ],
+    [
+     "I",
+     2.68,
+     2.81
+    ],
+    [
+     "do",
+     2.81,
+     2.96
+    ],
+    [
+     "it",
+     2.96,
+     3.04
+    ],
+    [
+     "the",
+     3.04,
+     3.11
+    ],
+    [
+     "parrot",
+     3.11,
+     3.54
+    ],
+    [
+     "way,",
+     3.54,
+     4.09
+    ],
+    [
+     "and",
+     4.09,
+     4.22
+    ],
+    [
+     "listen",
+     4.22,
+     4.53
+    ],
+    [
+     "first?",
+     4.53,
+     5.098
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Mango: listen first (the turn)",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "nuttree",
+   "say": "So Mango sits very still, and listens. From the next tree comes a tiny, tiny voice...",
+   "t0": 87.1875,
+   "t1": 94.12587500000005,
+   "v0": 87.2475416666667,
+   "dur": 6.4783333333333335,
+   "words": [
+    [
+     "So",
+     0.01,
+     0.19
+    ],
+    [
+     "Mango",
+     0.19,
+     0.61
+    ],
+    [
+     "sits",
+     0.61,
+     0.95
+    ],
+    [
+     "very",
+     0.95,
+     1.32
+    ],
+    [
+     "still,",
+     1.32,
+     1.89
+    ],
+    [
+     "and",
+     2.09,
+     2.24
+    ],
+    [
+     "listens.",
+     2.24,
+     2.9
+    ],
+    [
+     "From",
+     3.46,
+     3.61
+    ],
+    [
+     "the",
+     3.61,
+     3.68
+    ],
+    [
+     "next",
+     3.68,
+     3.99
+    ],
+    [
+     "tree",
+     3.99,
+     4.24
+    ],
+    [
+     "comes",
+     4.24,
+     4.58
+    ],
+    [
+     "a",
+     4.58,
+     4.65
+    ],
+    [
+     "tiny,",
+     4.65,
+     5.45
+    ],
+    [
+     "tiny",
+     5.45,
+     5.88
+    ],
+    [
+     "voice...",
+     5.88,
+     6.478
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "a tiny voice (part 2 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

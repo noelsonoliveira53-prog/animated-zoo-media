@@ -1,0 +1,2087 @@
+{
+ "id": "zc_ep66_short1",
+ "total": 88.38462500000001,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125
+ ],
+ "plan": {
+  "length": 88.4,
+  "shots": 16,
+  "visual_changes": 102,
+  "mean_gap": 0.87,
+  "longest_gap": 5.89,
+  "longest_gap_at": 3.5,
+  "over_6s": [],
+  "places": [
+   "figtree",
+   "canopy"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 88.4,
+  "first_words_at": 0.42,
+  "shot_mean": 5.52,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "226/226",
+  "sync": {
+   "pauses_checked": 21,
+   "onset_err_mean_ms": 47.1,
+   "onset_err_max_ms": 120.0,
+   "suspect_words": [],
+   "cuts": 15,
+   "cuts_on_the_half_beat": 15,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the fruit tree hook: can a parrot say hello?"
+  ],
+  [
+   0.5,
+   "word",
+   "HELLO!"
+  ],
+  [
+   0.93,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   2.21,
+   "action",
+   "kiki hops"
+  ],
+  [
+   3.44,
+   "new shot",
+   "the fruit tree morning: Mango skips to the fruit tree"
+  ],
+  [
+   3.46,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   3.54,
+   "action",
+   "mango walks"
+  ],
+  [
+   9.43,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   10.11,
+   "word",
+   "GOOD MORNING!"
+  ],
+  [
+   10.69,
+   "action",
+   "mango hops"
+  ],
+  [
+   11.88,
+   "new shot",
+   "the fruit tree Mango: hello, everyone"
+  ],
+  [
+   11.89,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   12.09,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   12.09,
+   "word",
+   "HELLO!"
+  ],
+  [
+   14.19,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   14.83,
+   "action",
+   "mango hops"
+  ],
+  [
+   15.31,
+   "new shot",
+   "the fruit tree the leaves answer"
+  ],
+  [
+   15.69,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   15.69,
+   "word",
+   "HELLO?"
+  ],
+  [
+   18.44,
+   "new shot",
+   "the fruit tree Mango: only leaves"
+  ],
+  [
+   18.46,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   20.6,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   21.0,
+   "word",
+   "LIKE ME?"
+  ],
+  [
+   22.56,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   23.94,
+   "action",
+   "mango hops"
+  ],
+  [
+   23.94,
+   "word",
+   "LEAVES..."
+  ],
+  [
+   25.0,
+   "new shot",
+   "the fruit tree a leaf blinks: a green parrot"
+  ],
+  [
+   25.1,
+   "action",
+   "the leaves shake"
+  ],
+  [
+   26.05,
+   "action",
+   "the leaves move aside"
+  ],
+  [
+   27.84,
+   "word",
+   "A PARROT!"
+  ],
+  [
+   28.74,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   29.47,
+   "word",
+   "GREEN ON GREEN"
+  ],
+  [
+   31.83,
+   "action",
+   "kiki looks"
+  ],
+  [
+   32.28,
+   "action",
+   "kiki hops"
+  ],
+  [
+   33.12,
+   "new shot",
+   "the fruit tree Mango: what's your name? (the goal)"
+  ],
+  [
+   33.15,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   34.54,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   35.13,
+   "action",
+   "kiki looks"
+  ],
+  [
+   35.37,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   35.37,
+   "word",
+   "YOUR NAME?"
+  ],
+  [
+   35.94,
+   "new shot",
+   "the fruit tree the parrot copies her"
+  ],
+  [
+   36.46,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   36.46,
+   "word",
+   "I'M MANGO?"
+  ],
+  [
+   37.13,
+   "action",
+   "kiki looks"
+  ],
+  [
+   37.32,
+   "action",
+   "kiki looks"
+  ],
+  [
+   38.75,
+   "new shot",
+   "the fruit tree Mango giggles: a name of your own"
+  ],
+  [
+   38.77,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   39.52,
+   "action",
+   "mango hops"
+  ],
+  [
+   41.3,
+   "action",
+   "kiki looks"
+  ],
+  [
+   42.15,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   42.15,
+   "word",
+   "YOUR OWN!"
+  ],
+  [
+   42.81,
+   "new place",
+   "the treetops Milo: he's copying you"
+  ],
+  [
+   42.83,
+   "action",
+   "Milo flaps his wings"
+  ],
+  [
+   42.83,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   43.33,
+   "action",
+   "milo hops"
+  ],
+  [
+   43.33,
+   "word",
+   "COPYCAT!"
+  ],
+  [
+   45.67,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   49.22,
+   "action",
+   "milo hops"
+  ],
+  [
+   49.22,
+   "word",
+   "LISTEN, COPY"
+  ],
+  [
+   50.0,
+   "new place",
+   "the picture board fact: listen, then copy"
+  ],
+  [
+   50.87,
+   "action",
+   "a sound travels"
+  ],
+  [
+   52.57,
+   "action",
+   "the rear is ringed"
+  ],
+  [
+   53.94,
+   "action",
+   "the sound wiggles"
+  ],
+  [
+   53.94,
+   "word",
+   "LISTEN"
+  ],
+  [
+   55.74,
+   "action",
+   "a sound travels"
+  ],
+  [
+   55.74,
+   "word",
+   "COPY!"
+  ],
+  [
+   56.91,
+   "action",
+   "the sound wiggles"
+  ],
+  [
+   58.44,
+   "new place",
+   "the picture board (blue) fact: the voice box and the tongue"
+  ],
+  [
+   58.75,
+   "action",
+   "the rbox is ringed"
+  ],
+  [
+   58.75,
+   "word",
+   "VOICE BOX"
+  ],
+  [
+   63.92,
+   "action",
+   "the rtongue is ringed"
+  ],
+  [
+   63.92,
+   "word",
+   "TONGUE"
+  ],
+  [
+   64.36,
+   "action",
+   "the sound comes out"
+  ],
+  [
+   67.19,
+   "new place",
+   "the treetops Mango: bananas in my tummy"
+  ],
+  [
+   67.21,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   69.07,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   69.07,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   69.07,
+   "word",
+   "YUM, YUM!"
+  ],
+  [
+   70.49,
+   "action",
+   "mango hops"
+  ],
+  [
+   71.32,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   71.32,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   72.19,
+   "new shot",
+   "the treetops he copies everything"
+  ],
+  [
+   72.26,
+   "action",
+   "a wing lifts"
+  ],
+  [
+   72.26,
+   "word",
+   "BANANAS!"
+  ],
+  [
+   73.1,
+   "action",
+   "kiki looks"
+  ],
+  [
+   74.68,
+   "action",
+   "kiki looks"
+  ],
+  [
+   74.68,
+   "word",
+   "TWEET!"
+  ],
+  [
+   75.52,
+   "action",
+   "kiki hops"
+  ],
+  [
+   75.52,
+   "word",
+   "HA, HA!"
+  ],
+  [
+   76.88,
+   "new place",
+   "the fruit tree Mango: I still don't know your name"
+  ],
+  [
+   76.89,
+   "action",
+   "mango looks happy"
+  ],
+  [
+   78.85,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   79.06,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   79.78,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   79.78,
+   "word",
+   "NO NAME?"
+  ],
+  [
+   80.62,
+   "new shot",
+   "the fruit tree the flock calls, off he goes (part 1 ends)"
+  ],
+  [
+   82.3,
+   "word",
+   "SQUAWK!"
+  ],
+  [
+   82.87,
+   "action",
+   "mango looks wow"
+  ],
+  [
+   84.39,
+   "action",
+   "kiki looks"
+  ],
+  [
+   86.62,
+   "action",
+   "kiki hops"
+  ],
+  [
+   86.62,
+   "action",
+   "kiki walks"
+  ],
+  [
+   86.62,
+   "word",
+   "WAIT!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "figtree",
+   "say": "Hello! Hello! Can a parrot really say hello?",
+   "t0": 0.0,
+   "t1": 3.4375,
+   "v0": 0.42,
+   "dur": 2.843583333333333,
+   "words": [
+    [
+     "Hello!",
+     0.08,
+     0.51
+    ],
+    [
+     "Hello!",
+     0.51,
+     1.11
+    ],
+    [
+     "Can",
+     1.24,
+     1.37
+    ],
+    [
+     "a",
+     1.37,
+     1.42
+    ],
+    [
+     "parrot",
+     1.42,
+     1.79
+    ],
+    [
+     "really",
+     1.79,
+     2.05
+    ],
+    [
+     "say",
+     2.05,
+     2.3
+    ],
+    [
+     "hello?",
+     2.3,
+     2.84
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: can a parrot say hello?",
+   "who": "kiki",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "It's early in the jungle. Mango skips along her branch to the fruit tree, and calls good morning to everybody.",
+   "t0": 3.4375,
+   "t1": 11.875,
+   "v0": 3.783583333333333,
+   "dur": 7.76275,
+   "words": [
+    [
+     "It's",
+     0.01,
+     0.31
+    ],
+    [
+     "early",
+     0.31,
+     0.85
+    ],
+    [
+     "in",
+     0.85,
+     0.96
+    ],
+    [
+     "the",
+     0.96,
+     1.04
+    ],
+    [
+     "jungle.",
+     1.04,
+     1.67
+    ],
+    [
+     "Mango",
+     2.35,
+     2.76
+    ],
+    [
+     "skips",
+     2.76,
+     3.24
+    ],
+    [
+     "along",
+     3.24,
+     3.59
+    ],
+    [
+     "her",
+     3.59,
+     3.7
+    ],
+    [
+     "branch",
+     3.7,
+     4.12
+    ],
+    [
+     "to",
+     4.12,
+     4.24
+    ],
+    [
+     "the",
+     4.24,
+     4.31
+    ],
+    [
+     "fruit",
+     4.31,
+     4.67
+    ],
+    [
+     "tree,",
+     4.67,
+     5.19
+    ],
+    [
+     "and",
+     5.42,
+     5.65
+    ],
+    [
+     "calls",
+     5.65,
+     6.06
+    ],
+    [
+     "good",
+     6.06,
+     6.33
+    ],
+    [
+     "morning",
+     6.33,
+     6.8
+    ],
+    [
+     "to",
+     6.8,
+     6.91
+    ],
+    [
+     "everybody.",
+     6.91,
+     7.76
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "morning: Mango skips to the fruit tree",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Hello, everyone! Who wants to have breakfast with me?",
+   "t0": 11.875,
+   "t1": 15.3125,
+   "v0": 12.066333333333333,
+   "dur": 3.03675,
+   "words": [
+    [
+     "Hello,",
+     0.02,
+     0.52
+    ],
+    [
+     "everyone!",
+     0.64,
+     1.18
+    ],
+    [
+     "Who",
+     1.51,
+     1.6
+    ],
+    [
+     "wants",
+     1.6,
+     1.82
+    ],
+    [
+     "to",
+     1.82,
+     1.89
+    ],
+    [
+     "have",
+     1.89,
+     2.12
+    ],
+    [
+     "breakfast",
+     2.12,
+     2.62
+    ],
+    [
+     "with",
+     2.62,
+     2.76
+    ],
+    [
+     "me?",
+     2.76,
+     3.037
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: hello, everyone",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Hello, everyone! Breakfast with me!",
+   "t0": 15.3125,
+   "t1": 18.4375,
+   "v0": 15.623083333333332,
+   "dur": 2.370458333333333,
+   "words": [
+    [
+     "Hello,",
+     0.07,
+     0.7
+    ],
+    [
+     "everyone!",
+     0.7,
+     1.3
+    ],
+    [
+     "Breakfast",
+     1.3,
+     1.87
+    ],
+    [
+     "with",
+     1.87,
+     2.0
+    ],
+    [
+     "me!",
+     2.0,
+     2.37
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the leaves answer",
+   "who": "kiki",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "That's funny. Somebody in there sounds just like me! But I only see leaves, leaves, and more leaves.",
+   "t0": 18.4375,
+   "t1": 25.0,
+   "v0": 18.513541666666665,
+   "dur": 6.221375,
+   "words": [
+    [
+     "That's",
+     0.0,
+     0.22
+    ],
+    [
+     "funny.",
+     0.22,
+     0.62
+    ],
+    [
+     "Somebody",
+     1.03,
+     1.41
+    ],
+    [
+     "in",
+     1.41,
+     1.49
+    ],
+    [
+     "there",
+     1.49,
+     1.62
+    ],
+    [
+     "sounds",
+     1.62,
+     2.09
+    ],
+    [
+     "just",
+     2.09,
+     2.29
+    ],
+    [
+     "like",
+     2.29,
+     2.49
+    ],
+    [
+     "me!",
+     2.49,
+     2.78
+    ],
+    [
+     "But",
+     3.25,
+     3.37
+    ],
+    [
+     "I",
+     3.37,
+     3.52
+    ],
+    [
+     "only",
+     3.52,
+     3.78
+    ],
+    [
+     "see",
+     3.78,
+     4.05
+    ],
+    [
+     "leaves,",
+     4.05,
+     4.69
+    ],
+    [
+     "leaves,",
+     4.69,
+     5.31
+    ],
+    [
+     "and",
+     5.31,
+     5.43
+    ],
+    [
+     "more",
+     5.43,
+     5.66
+    ],
+    [
+     "leaves.",
+     5.66,
+     6.22
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: only leaves",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Then one leaf blinks! It's a young parrot, with feathers as green as the treetops, so he's very hard to see.",
+   "t0": 25.0,
+   "t1": 33.125,
+   "v0": 25.254916666666663,
+   "dur": 7.468791666666666,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.21
+    ],
+    [
+     "one",
+     0.21,
+     0.51
+    ],
+    [
+     "leaf",
+     0.51,
+     0.8
+    ],
+    [
+     "blinks!",
+     0.8,
+     1.44
+    ],
+    [
+     "It's",
+     2.0,
+     2.16
+    ],
+    [
+     "a",
+     2.16,
+     2.21
+    ],
+    [
+     "young",
+     2.21,
+     2.59
+    ],
+    [
+     "parrot,",
+     2.59,
+     3.3
+    ],
+    [
+     "with",
+     3.3,
+     3.49
+    ],
+    [
+     "feathers",
+     3.49,
+     4.02
+    ],
+    [
+     "as",
+     4.02,
+     4.22
+    ],
+    [
+     "green",
+     4.22,
+     4.66
+    ],
+    [
+     "as",
+     4.66,
+     4.77
+    ],
+    [
+     "the",
+     4.77,
+     4.9
+    ],
+    [
+     "treetops,",
+     4.9,
+     5.72
+    ],
+    [
+     "so",
+     5.86,
+     6.0
+    ],
+    [
+     "he's",
+     6.0,
+     6.24
+    ],
+    [
+     "very",
+     6.24,
+     6.58
+    ],
+    [
+     "hard",
+     6.58,
+     6.94
+    ],
+    [
+     "to",
+     6.94,
+     7.03
+    ],
+    [
+     "see.",
+     7.03,
+     7.469
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "a leaf blinks: a green parrot",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "You hide so well! I'm Mango. What's your name?",
+   "t0": 33.125,
+   "t1": 35.9375,
+   "v0": 33.24370833333332,
+   "dur": 2.47275,
+   "words": [
+    [
+     "You",
+     0.01,
+     0.12
+    ],
+    [
+     "hide",
+     0.12,
+     0.41
+    ],
+    [
+     "so",
+     0.41,
+     0.56
+    ],
+    [
+     "well!",
+     0.56,
+     0.92
+    ],
+    [
+     "I'm",
+     1.15,
+     1.3
+    ],
+    [
+     "Mango.",
+     1.3,
+     1.77
+    ],
+    [
+     "What's",
+     1.89,
+     2.04
+    ],
+    [
+     "your",
+     2.04,
+     2.13
+    ],
+    [
+     "name?",
+     2.13,
+     2.47
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: what's your name? (the goal)",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "I'm Mango! What's your name? Your name?",
+   "t0": 35.9375,
+   "t1": 38.75,
+   "v0": 36.23645833333332,
+   "dur": 2.203875,
+   "words": [
+    [
+     "I'm",
+     0.0,
+     0.22
+    ],
+    [
+     "Mango!",
+     0.22,
+     0.89
+    ],
+    [
+     "What's",
+     0.89,
+     1.08
+    ],
+    [
+     "your",
+     1.08,
+     1.17
+    ],
+    [
+     "name?",
+     1.17,
+     1.51
+    ],
+    [
+     "Your",
+     1.62,
+     1.75
+    ],
+    [
+     "name?",
+     1.75,
+     2.2
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the parrot copies her",
+   "who": "kiki",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "No, no, silly! I'm Mango. You must have a name of your own.",
+   "t0": 38.75,
+   "t1": 42.8125,
+   "v0": 38.96033333333331,
+   "dur": 3.5715416666666666,
+   "words": [
+    [
+     "No,",
+     0.01,
+     0.31
+    ],
+    [
+     "no,",
+     0.31,
+     0.56
+    ],
+    [
+     "silly!",
+     0.56,
+     1.04
+    ],
+    [
+     "I'm",
+     1.45,
+     1.62
+    ],
+    [
+     "Mango.",
+     1.62,
+     2.13
+    ],
+    [
+     "You",
+     2.25,
+     2.34
+    ],
+    [
+     "must",
+     2.34,
+     2.54
+    ],
+    [
+     "have",
+     2.54,
+     2.66
+    ],
+    [
+     "a",
+     2.66,
+     2.71
+    ],
+    [
+     "name",
+     2.71,
+     2.96
+    ],
+    [
+     "of",
+     2.96,
+     3.03
+    ],
+    [
+     "your",
+     3.03,
+     3.19
+    ],
+    [
+     "own.",
+     3.19,
+     3.57
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango giggles: a name of your own",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "He's copying you, Mango! Parrots listen to a sound, and then they copy it. That's how they learn.",
+   "t0": 42.8125,
+   "t1": 50.0,
+   "v0": 43.051874999999974,
+   "dur": 6.71075,
+   "words": [
+    [
+     "He's",
+     0.01,
+     0.28
+    ],
+    [
+     "copying",
+     0.28,
+     0.97
+    ],
+    [
+     "you,",
+     0.97,
+     1.15
+    ],
+    [
+     "Mango!",
+     1.15,
+     1.77
+    ],
+    [
+     "Parrots",
+     2.2,
+     2.62
+    ],
+    [
+     "listen",
+     2.62,
+     2.98
+    ],
+    [
+     "to",
+     2.98,
+     3.14
+    ],
+    [
+     "a",
+     3.14,
+     3.19
+    ],
+    [
+     "sound,",
+     3.19,
+     3.82
+    ],
+    [
+     "and",
+     3.82,
+     4.03
+    ],
+    [
+     "then",
+     4.03,
+     4.18
+    ],
+    [
+     "they",
+     4.18,
+     4.32
+    ],
+    [
+     "copy",
+     4.32,
+     4.84
+    ],
+    [
+     "it.",
+     4.84,
+     5.09
+    ],
+    [
+     "That's",
+     5.44,
+     5.75
+    ],
+    [
+     "how",
+     5.75,
+     5.94
+    ],
+    [
+     "they",
+     5.94,
+     6.17
+    ],
+    [
+     "learn.",
+     6.17,
+     6.71
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: he's copying you",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "In goes a sound, through the parrot's ears. He listens, he tries it, and out comes the very same sound!",
+   "t0": 50.0,
+   "t1": 58.4375,
+   "v0": 50.28262499999997,
+   "dur": 7.699041666666667,
+   "words": [
+    [
+     "In",
+     0.0,
+     0.24
+    ],
+    [
+     "goes",
+     0.24,
+     0.55
+    ],
+    [
+     "a",
+     0.55,
+     0.59
+    ],
+    [
+     "sound,",
+     0.59,
+     1.28
+    ],
+    [
+     "through",
+     1.44,
+     1.67
+    ],
+    [
+     "the",
+     1.67,
+     1.77
+    ],
+    [
+     "parrot's",
+     1.77,
+     2.29
+    ],
+    [
+     "ears.",
+     2.29,
+     2.9
+    ],
+    [
+     "He",
+     3.51,
+     3.66
+    ],
+    [
+     "listens,",
+     3.66,
+     4.29
+    ],
+    [
+     "he",
+     4.29,
+     4.44
+    ],
+    [
+     "tries",
+     4.44,
+     4.94
+    ],
+    [
+     "it,",
+     4.94,
+     5.25
+    ],
+    [
+     "and",
+     5.25,
+     5.46
+    ],
+    [
+     "out",
+     5.46,
+     5.78
+    ],
+    [
+     "comes",
+     5.78,
+     6.09
+    ],
+    [
+     "the",
+     6.09,
+     6.19
+    ],
+    [
+     "very",
+     6.19,
+     6.63
+    ],
+    [
+     "same",
+     6.63,
+     7.05
+    ],
+    [
+     "sound!",
+     7.05,
+     7.699
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: listen, then copy",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "His voice box sits low down, inside his chest. And he moves his tongue to shape the sound, a little like we do.",
+   "t0": 58.4375,
+   "t1": 67.1875,
+   "v0": 58.50166666666663,
+   "dur": 8.507625,
+   "words": [
+    [
+     "His",
+     0.01,
+     0.25
+    ],
+    [
+     "voice",
+     0.25,
+     0.65
+    ],
+    [
+     "box",
+     0.65,
+     1.19
+    ],
+    [
+     "sits",
+     1.19,
+     1.57
+    ],
+    [
+     "low",
+     1.57,
+     1.96
+    ],
+    [
+     "down,",
+     1.96,
+     2.56
+    ],
+    [
+     "inside",
+     2.71,
+     3.26
+    ],
+    [
+     "his",
+     3.26,
+     3.44
+    ],
+    [
+     "chest.",
+     3.44,
+     4.07
+    ],
+    [
+     "And",
+     4.65,
+     4.78
+    ],
+    [
+     "he",
+     4.78,
+     4.86
+    ],
+    [
+     "moves",
+     4.86,
+     5.27
+    ],
+    [
+     "his",
+     5.27,
+     5.42
+    ],
+    [
+     "tongue",
+     5.42,
+     5.77
+    ],
+    [
+     "to",
+     5.77,
+     5.86
+    ],
+    [
+     "shape",
+     5.86,
+     6.27
+    ],
+    [
+     "the",
+     6.27,
+     6.36
+    ],
+    [
+     "sound,",
+     6.36,
+     7.0
+    ],
+    [
+     "a",
+     7.33,
+     7.37
+    ],
+    [
+     "little",
+     7.37,
+     7.72
+    ],
+    [
+     "like",
+     7.72,
+     7.99
+    ],
+    [
+     "we",
+     7.99,
+     8.14
+    ],
+    [
+     "do.",
+     8.14,
+     8.508
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: the voice box and the tongue",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Ooh, let me try him! Yum, yum, yum, bananas in my tummy!",
+   "t0": 67.1875,
+   "t1": 72.1875,
+   "v0": 67.52929166666664,
+   "dur": 4.214291666666667,
+   "words": [
+    [
+     "Ooh,",
+     0.03,
+     0.11
+    ],
+    [
+     "let",
+     0.11,
+     0.31
+    ],
+    [
+     "me",
+     0.31,
+     0.42
+    ],
+    [
+     "try",
+     0.42,
+     0.71
+    ],
+    [
+     "him!",
+     0.71,
+     1.01
+    ],
+    [
+     "Yum,",
+     1.54,
+     1.89
+    ],
+    [
+     "yum,",
+     2.07,
+     2.43
+    ],
+    [
+     "yum,",
+     2.61,
+     2.96
+    ],
+    [
+     "bananas",
+     2.96,
+     3.56
+    ],
+    [
+     "in",
+     3.56,
+     3.63
+    ],
+    [
+     "my",
+     3.63,
+     3.79
+    ],
+    [
+     "tummy!",
+     3.79,
+     4.21
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: bananas in my tummy",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "canopy",
+   "say": "Bananas in my tummy! Tummy, tummy! Tweet, tweet! Ha, ha, ha!",
+   "t0": 72.1875,
+   "t1": 76.875,
+   "v0": 72.26358333333332,
+   "dur": 4.170416666666667,
+   "words": [
+    [
+     "Bananas",
+     0.0,
+     0.58
+    ],
+    [
+     "in",
+     0.58,
+     0.68
+    ],
+    [
+     "my",
+     0.68,
+     0.84
+    ],
+    [
+     "tummy!",
+     0.84,
+     1.36
+    ],
+    [
+     "Tummy,",
+     1.53,
+     1.86
+    ],
+    [
+     "tummy!",
+     1.86,
+     2.42
+    ],
+    [
+     "Tweet,",
+     2.42,
+     2.73
+    ],
+    [
+     "tweet!",
+     2.73,
+     3.26
+    ],
+    [
+     "Ha,",
+     3.26,
+     3.51
+    ],
+    [
+     "ha,",
+     3.51,
+     3.73
+    ],
+    [
+     "ha!",
+     3.73,
+     4.17
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "he copies everything",
+   "who": "kiki",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "You can say all of my words. But I still don't know your name!",
+   "t0": 76.875,
+   "t1": 80.625,
+   "v0": 76.954,
+   "dur": 3.3175,
+   "words": [
+    [
+     "You",
+     0.01,
+     0.1
+    ],
+    [
+     "can",
+     0.1,
+     0.25
+    ],
+    [
+     "say",
+     0.25,
+     0.56
+    ],
+    [
+     "all",
+     0.56,
+     0.81
+    ],
+    [
+     "of",
+     0.81,
+     0.9
+    ],
+    [
+     "my",
+     0.9,
+     1.03
+    ],
+    [
+     "words.",
+     1.03,
+     1.55
+    ],
+    [
+     "But",
+     1.9,
+     2.01
+    ],
+    [
+     "I",
+     2.01,
+     2.11
+    ],
+    [
+     "still",
+     2.11,
+     2.43
+    ],
+    [
+     "don't",
+     2.43,
+     2.61
+    ],
+    [
+     "know",
+     2.61,
+     2.71
+    ],
+    [
+     "your",
+     2.71,
+     2.83
+    ],
+    [
+     "name!",
+     2.83,
+     3.317
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Mango: I still don't know your name",
+   "who": "mango",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "figtree",
+   "say": "Just then, other parrots call from far away. He tips his head, he listens, and off he goes!",
+   "t0": 80.625,
+   "t1": 87.98462500000001,
+   "v0": 80.7915,
+   "dur": 6.793125,
+   "words": [
+    [
+     "Just",
+     0.02,
+     0.35
+    ],
+    [
+     "then,",
+     0.35,
+     0.63
+    ],
+    [
+     "other",
+     0.63,
+     0.96
+    ],
+    [
+     "parrots",
+     0.96,
+     1.51
+    ],
+    [
+     "call",
+     1.51,
+     1.88
+    ],
+    [
+     "from",
+     1.88,
+     2.08
+    ],
+    [
+     "far",
+     2.08,
+     2.45
+    ],
+    [
+     "away.",
+     2.45,
+     2.94
+    ],
+    [
+     "He",
+     3.48,
+     3.6
+    ],
+    [
+     "tips",
+     3.6,
+     3.91
+    ],
+    [
+     "his",
+     3.91,
+     4.07
+    ],
+    [
+     "head,",
+     4.07,
+     4.53
+    ],
+    [
+     "he",
+     4.73,
+     4.92
+    ],
+    [
+     "listens,",
+     4.92,
+     5.62
+    ],
+    [
+     "and",
+     5.62,
+     5.83
+    ],
+    [
+     "off",
+     5.83,
+     6.06
+    ],
+    [
+     "he",
+     6.06,
+     6.19
+    ],
+    [
+     "goes!",
+     6.19,
+     6.79
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the flock calls, off he goes (part 1 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

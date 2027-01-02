@@ -57,7 +57,7 @@ ALL = ["bloop"] + F
 POP = lambda who, at: [JUMP(who, at, 90)]
 DR = lambda pid, col, x, y=330, s=.62: prop(pid, B.dropper(col), x, y, s)
 DP = lambda pid, col, x, y=368, s=.46: prop(pid, B.drop(col), x, y, s, True)
-NUM = lambda y=.16: [("w:one,", "1", .212, y, 1.5, "sun"), ("w:two,", "2", .5, y, 1.5, "sun"), ("w:three,", "3", .788, y, 1.5, "sun")]
+NUM = lambda y=.16: [("w:one,", "1", .212, y, 1.5, "sun"), ("w:two:2", "2", .5, y, 1.5, "sun"), ("w:three,", "3", .788, y, 1.5, "sun")]
 EQ = lambda a, b, c, x=960, y=268, s=.92: prop("eq", B.equation(a, b, c), x, y, s)
 def EQON(a, b, c):
     """The card: each paint pops as it is sung, the answer last."""
@@ -76,13 +76,13 @@ def chorus(place, start, seq, wig, tag, hue, last=L4, big="SING!"):
     owner = {c: k for k, (c, *_r) in SHAPE.items()}
     return [
         G(place, GW, L1, also=F, actors=grp(start), tag=tag + " 1", words=[("b:0", "WHAT COLOR?", .46, .13, 1.0, "sun")],
-          fx=[TINT(t, c, .25) for t, c in zip(_T, seq)] + [f for t, c in zip(_T, seq) if c in owner for f in POP(owner[c], t)] + SWAY("bloop", deg=4)),
+          fx=[TINT(t, c, .12) for t, c in zip(_T, seq)] + [f for t, c in zip(_T, seq) if c in owner for f in POP(owner[c], t)] + SWAY("bloop", deg=4)),
         G(place, CU, L2, actors=solo(seq[-1]), tag=tag + " 2", words=[("w:change", "CHANGE!", .165, .3, .82, "sun"), ("w:wiggle", "WIGGLE!", .835, .3, .82, "sun")],
-          fx=[TINT("w:change", wig[0], .3), TINT("w:color,", wig[1], .3), *ARMS("w:wiggle", "bloop", deg=70), SQUISH("w:wiggle", n=4), ("sway", "w:wiggle", "bloop", 9)]),
+          fx=[TINT("w:change", wig[0], .15), TINT("w:color,", wig[1], .15), *ARMS("w:wiggle", "bloop", deg=70), SQUISH("w:wiggle", n=4), ("sway", "w:wiggle", "bloop", 9)]),
         G(place, TR, L3, who="star", also=["heart", "square"], actors=trio(), tag=tag + " 3", words=NUM(),
-          fx=[*DANCE(*F, amp=18), *ARMS("w:one,", "heart"), JUMP("heart", "w:one,", 70), *ARMS("w:two,", "star"), JUMP("star", "w:two,", 70), *ARMS("w:three,", "square"), JUMP("square", "w:three,", 70)]),
+          fx=[*DANCE(*F, amp=18), *ARMS("w:one,", "heart"), JUMP("heart", "w:one,", 70), *ARMS("w:two:2", "star"), JUMP("star", "w:two:2", 70), *ARMS("w:three,", "square"), JUMP("square", "w:three,", 70)]),
         G(place, CU, last, actors=solo(wig[1]), tag=tag + " 4", words=[("w:now?", "?", .16, .3, 2.0, "sun"), ("w:Come", big, .84, .3, 1.1, "pill")],
-          fx=[TINT("w:color", hue[0], .3), TINT("w:Come", hue[1], .35), *ARM("w:Come", "bloop", "r", -100), *ARM("w:me!", "bloop", "l", 100), JUMP("bloop", "w:me!", 50), *SWAY("bloop", deg=4)]),
+          fx=[TINT("w:color", hue[0], .15), TINT("w:Come", hue[1], .15), *ARM("w:Come", "bloop", "r", -100), *ARM("w:me!", "bloop", "l", 100), JUMP("bloop", "w:me!", 50), *SWAY("bloop", deg=4)]),
     ]
 
 
@@ -98,7 +98,7 @@ SONG_SHOTS = [
       fx=[*PAINT(0, "red", "yellow", (.5, .5), (1, 1)), *SWIRL("w:Swirl:1", "red", "yellow", 2, 4.4), ("sway", "b:0", "bloop", 8), *ARMS("w:Swirl:1", "bloop", deg=75)]),
     G("borchard", MW, "Red and yellow, orange we found!", also=["heart", "star"], actors=mix("heart", "star"), tag="orange!", props=[EQ("red", "yellow", "orange")],
       words=[("w:orange", "ORANGE!", .82, .35, 1.1, "sun")],
-      fx=[*PAINT(0, "red", "yellow", (.5, .5), (1, 1)), *SWIRL(-.05, "red", "yellow", 2, 4.2, fade=.01), *EQON("w:Red", "w:yellow,", "w:orange"), TINT("w:orange", "orange", .3), *UNSWIRL("w:orange", .35), JUMP("heart", "w:Red", 60), JUMP("star", "w:yellow,", 60),
+      fx=[*PAINT(0, "red", "yellow", (.5, .5), (1, 1)), *SWIRL(-.05, "red", "yellow", 2, 4.2, fade=.01), *EQON("w:Red", "w:yellow,", "w:orange"), TINT("w:orange", "orange", .15), *UNSWIRL("w:orange", .35), JUMP("heart", "w:Red", 60), JUMP("star", "w:yellow,", 60),
           JUMP("bloop", "w:orange", 70), *ARMS("w:orange", "bloop", "heart", "star", deg=100)]),
     # ---------------- chorus 2: the orange grove
     *chorus("borchard", "orange", ("yellow", "red", "orange"), ("blue", "purple"), "chorus 2", ("green", "clear")),
@@ -110,7 +110,7 @@ SONG_SHOTS = [
     G("bpond", CU, "Swirl it, swirl it, round and round,", actors=solo("clear"), tag="swirl yellow and blue", words=[("w:Swirl:1", "SWIRL!", .83, .28, 1.1, "sun"), ("w:swirl:2", "SWIRL!", .17, .28, 1.1, "sun")],
       fx=[*PAINT(0, "yellow", "blue", (.5, .5), (1, 1)), *SWIRL("w:Swirl:1", "yellow", "blue", 2, 4.4), ("sway", "b:0", "bloop", 8), *ARMS("w:Swirl:1", "bloop", deg=75)]),
     G("bpond", MW, "Yellow and blue, green we found!", also=["star", "square"], tag="green!", props=[EQ("yellow", "blue", "green")], words=[("w:green", "GREEN!", .82, .35, 1.15, "sun")],
-      fx=[*PAINT(0, "yellow", "blue", (.5, .5), (1, 1)), *SWIRL(-.05, "yellow", "blue", 2, 4.2, fade=.01), *EQON("w:Yellow", "w:blue,", "w:green"), TINT("w:green", "green", .3), *UNSWIRL("w:green", .35), JUMP("star", "w:Yellow", 60), JUMP("square", "w:blue,", 60),
+      fx=[*PAINT(0, "yellow", "blue", (.5, .5), (1, 1)), *SWIRL(-.05, "yellow", "blue", 2, 4.2, fade=.01), *EQON("w:Yellow", "w:blue,", "w:green"), TINT("w:green", "green", .15), *UNSWIRL("w:green", .35), JUMP("star", "w:Yellow", 60), JUMP("square", "w:blue,", 60),
           JUMP("bloop", "w:green", 70), *ARMS("w:green", "bloop", "star", "square", deg=100)]),
     # ---------------- bridge: red and blue, the lab at sunset
     G("bnight", TR, "Red and blue! (Red and blue!)", who="heart", also=["square"], actors=[("heart", "heart", 620, Y, 1.25), ("square", "square", 1300, Y, 1.25)], tag="red and blue",
@@ -122,17 +122,17 @@ SONG_SHOTS = [
     G("bnight", CU, "Swirl, swirl, swirl! (Swirl, swirl, swirl!)", actors=solo("clear"), tag="swirl red and blue", words=[("w:Swirl,:1", "SWIRL!", .17, .28, 1.1, "sun"), ("w:swirl:4", "SWIRL!", .83, .28, 1.1, "sun")],
       fx=[*PAINT(0, "red", "blue", (.5, .5), (1, 1)), *SWIRL(.05, "red", "blue", 3, 4.6), ("sway", "b:0", "bloop", 9), *ARMS("b:0", "bloop", deg=75)]),
     G("bnight", MW, "Purple, purple, look at you!", also=["heart", "square"], tag="purple!", props=[EQ("red", "blue", "purple")], words=[("w:purple,:2", "PURPLE!", .82, .35, 1.1, "sun")],
-      fx=[*PAINT(0, "red", "blue", (.5, .5), (1, 1)), *SWIRL(-.05, "red", "blue", 2, 3.6, fade=.01), *EQON(.05, .2, "w:Purple,:1"), TINT("w:Purple,:1", "purple", .3), *UNSWIRL("w:Purple,:1", .35), JUMP("bloop", "w:purple,:2", 70), *ARMS("w:look", "bloop", "heart", "square", deg=100)]),
+      fx=[*PAINT(0, "red", "blue", (.5, .5), (1, 1)), *SWIRL(-.05, "red", "blue", 2, 3.6, fade=.01), *EQON(.05, .2, "w:Purple,:1"), TINT("w:Purple,:1", "purple", .15), *UNSWIRL("w:Purple,:1", .35), JUMP("bloop", "w:purple,:2", 70), *ARMS("w:look", "bloop", "heart", "square", deg=100)]),
     # ---------------- the last chorus: your turn
     G("blab", GW, "What color, what color, what color are you?", also=F, tag="last chorus 1", words=[("w:you?", "YOU!", .46, .13, 1.3, "sun")],
-      fx=[TINT(t, c, .25) for t, c in zip(_T, ("orange", "green", "purple"))] + [*SWAY("bloop", deg=4), *DANCE(*F), *ARM("w:you?", "bloop", "r", -60), JUMP("bloop", "w:you?", 40)]),
+      fx=[TINT(t, c, .12) for t, c in zip(_T, ("orange", "green", "purple"))] + [*SWAY("bloop", deg=4), *DANCE(*F), *ARM("w:you?", "bloop", "r", -60), JUMP("bloop", "w:you?", 40)]),
     G("blab", TR, "Find something red, or yellow, or blue!", who="star", also=["heart", "square"], actors=trio(), tag="find something",
       props=[prop("ap", B.apple, 510, 400, .95, True), prop("du", B.duck, 960, 400, .95, True), prop("ba", B.ball, 1410, 400, .95, True)],
       fx=[("show", "w:red,", "ap", None, False), *ARMS("w:red,", "heart", deg=140), ("show", "w:yellow,", "du", None, False), *ARMS("w:yellow,", "star", deg=140), ("show", "w:blue!", "ba", None, False), *ARMS("w:blue!", "square", deg=140), *DANCE(*F, amp=14)]),
-    G("blab", GW, L3, also=F, tag="last chorus 3", words=[("w:one,", "1", .3, .13, 1.4, "sun"), ("w:two,", "2", .46, .13, 1.4, "sun"), ("w:three,", "3", .62, .13, 1.4, "sun")],
-      fx=[*DANCE(*F, amp=20), TINT("w:one,", "red", .2), TINT("w:two,", "yellow", .2), TINT("w:three,", "blue", .2), SQUISH("w:one,"), SQUISH("w:two,"), SQUISH("w:three,")]),
+    G("blab", GW, L3, also=F, tag="last chorus 3", words=[("w:one,", "1", .3, .13, 1.4, "sun"), ("w:two:2", "2", .46, .13, 1.4, "sun"), ("w:three,", "3", .62, .13, 1.4, "sun")],
+      fx=[*DANCE(*F, amp=20), TINT("w:one,", "red", .2), TINT("w:two:2", "yellow", .2), TINT("w:three,", "blue", .2), SQUISH("w:one,"), SQUISH("w:two:2"), SQUISH("w:three,")]),
     G("blab", CU, "What color now? Come and show me!", actors=solo("blue"), tag="last chorus 4", words=[("w:now?", "?", .16, .3, 2.0, "sun"), ("w:Come", "SHOW ME!", .84, .3, .68, "pill")],
-      fx=[TINT("w:color", "green", .3), TINT("w:Come", "purple", .35), *ARM("w:Come", "bloop", "r", -100), *ARM("w:me!", "bloop", "l", 100), JUMP("bloop", "w:me!", 50), *SWAY("bloop", deg=4)]),
+      fx=[TINT("w:color", "green", .15), TINT("w:Come", "purple", .15), *ARM("w:Come", "bloop", "r", -100), *ARM("w:me!", "bloop", "l", 100), JUMP("bloop", "w:me!", 50), *SWAY("bloop", deg=4)]),
     G("blab", GW, "Red, yellow, blue, and purple too!", also=F, tag="red yellow blue purple", words=[("w:purple", "HOORAY!", .46, .13, 1.2, "sun")],
       fx=[JUMP("heart", "w:Red,", 100), *ARMS("w:Red,", "heart"), JUMP("star", "w:yellow,", 100), *ARMS("w:yellow,", "star"), JUMP("square", "w:blue,", 100), *ARMS("w:blue,", "square"), JUMP("bloop", "w:purple", 90), *ARMS("w:purple", "bloop", deg=95)]),
     G("blab", CU, "~", actors=solo("purple"), tag="dance", words=[("b:0", "DANCE!", .83, .28, 1.1, "sun")], fx=[*ARMS("b:0", "bloop", deg=80), *DANCE("bloop", amp=34), SQUISH("b:1", n=3), TINT("b:2", "orange", .2), TINT("b:3", "green", .2), TINT("b:4", "purple", .2)]),
@@ -140,7 +140,7 @@ SONG_SHOTS = [
 ]
 SHOTS = [
     S("blab", GW, HOOK, who="bloop", q=True, tag="hook", cam2=kit.W(GW, 1.03), props=[prop("nc", B.namecard, 890, 262, .92)],
-      fx=[TINT("w:color", "red", .25), TINT("w:am", "yellow", .25), TINT("w:mix", "green", .25), TINT("w:sing", "purple", .25), *ARM("w:What", "bloop", "r", -60), JUMP("bloop", "w:sing", 50), *ARMS("w:sing", *F), JUMP("heart", "w:mix", 50), JUMP("star", "w:some", 50), JUMP("square", "w:paint,", 50)]),
+      fx=[TINT("w:color", "red", .15), TINT("w:am", "yellow", .15), TINT("w:mix", "green", .15), TINT("w:sing", "purple", .15), *ARM("w:What", "bloop", "r", -60), JUMP("bloop", "w:sing", 50), *ARMS("w:sing", *F), JUMP("heart", "w:mix", 50), JUMP("star", "w:some", 50), JUMP("square", "w:paint,", 50)]),
     *SONG_SHOTS,
     S("blab", (960, 715, 1240), BYE, who="bloop", actors=solo("purple"), tag="goodbye", cam2=(960, 715, 1180), words=[("w:Bye-bye,", "BYE-BYE!", .8, .24, .85, "sun"), ("w:What", "?", .2, .32, 1.7, "sun")],
       fx=[*ARM("w:Bye-bye,", "bloop", "r", -115), ("to", "w:friends!", "#{p}bloop-ar", {"rotation": -80, "svgOrigin": "172 -128", "duration": .2, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}, "Bloop waves"), TINT("w:color", "orange", .15), TINT("w:find", "green", .12), TINT("w:today?", "purple", .15), JUMP("bloop", "w:today?", 40)]),

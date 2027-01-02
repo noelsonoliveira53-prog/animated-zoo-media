@@ -753,3 +753,9 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2026-12-24: In 9:16, keep the companion animal whole in the frame: on today's Short sheets the polar bear is cut at the left edge (zc_ep63 Short 2, tiles 7-8) and the big walrus at the left edge (Short 3, tiles 1 and 5); give those pair shots a pcam2 that holds both. (why: contact sheets review_zc_ep63_short2.png and _short3.png looked at in the Dec 24 daily run)
 - 2026-12-24: Qualified watch hours grew 17.6 h/day over the last Earn week (419 -> 542 h, Dec 12-19) against 19.1 the week before and 91.0 h/day needed to Jan 31: the compilations (long watch time per view) are the one lever in this run's hands; keep one every 2 days without a gap. (why: Studio Earn tab read Dec 24 2026, data as of Dec 19)
 - 2027-01-02: Lullaby songs: half-closed eyes drawn low look stern; trim the engine's loud instrumental tail (it is louder than the song) and its 10 s opening before building the shots (why: ms_ep01, first Moonbeam song)
+
+## 2027-01-01 (Bloop's first 2D song): bs_ep01 "What Color Am I?" (full note: docs/cartoon/runs/bs_ep01.md)
+- A cue on a word that is sung twice ("w:two," in "Mix two paints, one, two, three") fires on the first one: the 2 stood on the screen before the 1. Number every repeated word. FIXED (render 2; one 12-minute render lost).
+- Stills at 70% of a shot and at its first frame do not show the ORDER of things in it: a counting or listing line needs a still after each item. NOTED in KIDS_SONGS_RUN.md.
+- toon.py captions(): a line that starts exactly on the cut lay over the line before for one frame. FIXED for every episode built from now on.
+- `toon.py <id> --check4k` starts a whole render; the right order is `toon.py --check4k <file>`.

@@ -84,7 +84,15 @@ Sound: about 116 bpm, marimba, soft synth plucks, hand claps. Few words, slow, r
 Songs 1 and 2 are written and wait in `songs/bs_ep01.song.json` and `bs_ep02.song.json` (from the plan of Dec 18 2026; that plan's own videos are not in this repo). Then: How Many Can You
 Count?; What Comes Next? (patterns); Which One Is Big?; What Letter Is It?; Where Is Yellow?
 Safety: only paint is mixed; nothing is tasted, no heat, no chemicals. Bloop changing colour is make-believe.
-Learned: (the first run writes here)
+Learned (bs_ep01, Jan 1 2027):
+- World: `studio/cartoon/art_bloop.py`. Bloop's kinds `bloop` (purple, the house colour), `bloop_clear/red/yellow/blue/orange/green/pink`; friends `heart` (red), `star` (yellow), `square`
+  (blue), the three paints; places `blab` (Color Lab), `bmix` (mixing room), `borchard`, `bpond`, `bnight` (lab at sunset). Spoken lines: bf_isabella, speed .9. Look at everything: a stills sheet.
+- Moves: TINT (Bloop changes colour; .12 to .15 s, slower shows a muddy olive between orange and green), PAINT (levels inside him), SWIRL / UNSWIRL, ARM, ARMS, SQUISH, JOY; props dropper,
+  drop, equation (the card red + yellow = orange), namecard, apple, duck, ball.
+- Cues: a word sung twice in a line MUST get its number. In "Mix two paints, one, two, three" `w:two,` meant the first "two", so the 2 stood on the screen before the 1; only the finished
+  film showed it. Stills of a counting line: one before the first number and one after each.
+- Camera: no narrower than (960, 715, 1110) on Bloop alone; 1720 to 1860 for the rows; words at the sides at .165 and .835, size .82 in the close view.
+- The song engine sings "Bloop" so that the listening model writes "Blue" (all three takes). In later songs put "Bloop" where "Blue" cannot be meant, or spell it "Bloop!" on its own.
 
 ### fruity: Fruity Friends
 Pip the strawberry and Kiko the broccoli, cheerful best friends. Farmers' market and kitchen in warm sunlight (#fff2c8 to #ffe1d2, text #7a2b2b, accent #3aa856).

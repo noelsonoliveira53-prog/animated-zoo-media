@@ -554,7 +554,7 @@ class Film:
             if chunks and len(cur) == 1: chunks[-1] += cur
             else: chunks.append(cur)
         for ci, ch in enumerate(chunks):
-            self.uid += 1; cid = f"c{self.uid}"; a = s["v0"] + ch[0][1] - .06; b = (s["v0"] + chunks[ci + 1][0][1] - .06) if ci + 1 < len(chunks) else min(s["t1"] - .02, s["v0"] + s["dur"] + .5)
+            self.uid += 1; cid = f"c{self.uid}"; a = max(s["v0"] + ch[0][1] - .06, s["t0"]); b = (s["v0"] + chunks[ci + 1][0][1] - .06) if ci + 1 < len(chunks) else min(s["t1"] - .02, s["v0"] + s["dur"] + .5)
             self.hud.append(f'<div class="cap" id="{cid}">' + " ".join(f'<b id="{cid}_{k}">{w[0]}</b>' for k, w in enumerate(ch)) + '</div>')
             self.add(f'tl.set("#{cid}",{{opacity:1}},{max(0, a):.3f});tl.set("#{cid}",{{opacity:0}},{b:.3f});' + "".join(f'tl.set("#{cid}_{k}",{{color:"#ffd23f"}},{s["v0"] + w[1]:.3f});' for k, w in enumerate(ch)))
 

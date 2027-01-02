@@ -900,3 +900,4 @@
 | 2027-01-01 | cartoon/gc_ep31_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2027-01-01 | cartoon/gc_ep31_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2027-01-01 | cartoon/gc_ep31_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2027-01-02 | cartoon/gc_ep31_short3.mp4 | cartoon_short_90 | PASS | - | - | - |

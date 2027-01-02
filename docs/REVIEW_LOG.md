@@ -892,3 +892,4 @@
 | 2027-01-02 | cartoon/fs_ep01.mp4 | cartoon_song | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2027-01-02 | cartoon/fs_ep01.mp4 | cartoon_song | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
 | 2027-01-02 | cartoon/bs_ep01.mp4 | cartoon_song | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2027-01-02 | cartoon/ts_ep01.mp4 | cartoon_song | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |

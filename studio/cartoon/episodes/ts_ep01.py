@@ -90,7 +90,7 @@ SONG_SHOTS = [
     G("tt_town", (760, 745, 1240), "Lift it up, pull along, one, two, three,", tag="chorus 1 3", actors=[("bolt", "bolt_tow", 930, 946, .78)],
       words=[("w:one,", "1", .09, .36, 1.3, "sun"), ("w:two,", "2", .2, .31, 1.3, "sun"), ("w:three,", "3", .31, .36, 1.3, "sun")],
       fx=[LIFT("w:Lift", -70, .4), LIFT("w:one,", 0, .2), LIFT("w:two,", -70, .2), LIFT("w:three,", 0, .25), *BOB("bolt", amp=10)]),
-    G("tt_town", C("tt_town", "bolt", "head", 860, -60, 60), f"{TOW_} Tow with me!", tag="chorus 1 4", hide=["dot", "rosie", "kid_a"], words=[("w:Tow", "TOW WITH ME!", .81, .12, .5, "pill")], fx=BOB("bolt", amp=16) + MIRROR("w:Tow")),
+    G("tt_town", C("tt_town", "bolt", "head", 860, -60, 60), f"{TOW_} Tow with me!", tag="chorus 1 4", hide=["dot", "rosie", "kid_a"], words=[("w:Tow:2", "TOW WITH ME!", .81, .12, .5, "pill")], fx=BOB("bolt", amp=16) + MIRROR("w:Tow:2")),
     # ---------------- verse 1: Dot needs a ride
     G("tt_street", C("tt_street", "dot", "all", 1260, 60, -40), "Dot the car needs a ride today,", tag="Dot needs a ride", who="dot", words=[("w:car", "DOT!", .2, .26, 1.3, "sun")], fx=BOB("dot", amp=14) + MIRROR("w:ride", "dot")),
     G("tt_street", (520, 720, 1400), "Bolt the tow truck is on his way!", tag="Bolt is on his way", cam2=(1120, 720, 1400), actors=[("bolt", "bolt", 440, 946, .82)],
@@ -108,7 +108,7 @@ SONG_SHOTS = [
     job("tt_park", "chorus 2", (1420, 735, 1000), words=[("w:job", "MY JOB!", .23, .19, .8, "pill")]),
     G("tt_sea", (520, 715, 1640), "Lift it up, pull along, one, two, three,", tag="chorus 2 3", cam2=(1060, 715, 1640), actors=TOW(760, 940, .74),
       fx=[H("w:one,", "1", .3, .18, 1.5), H("w:two,", "2", .5, .15, 1.5), H("w:three,", "3", .7, .18, 1.5), *UPSET, *DRIVE(0, "bolt", "bolt_tow", 580, 5.6, .74), *DRIVE(0, "dot", "dot", 580, 5.6, .74, (0,)), *BOB("bolt", "dot", amp=8)]),
-    G("tt_sea", (1030, 720, 900), f"{TOW_} Tow with me!", tag="chorus 2 4", actors=[("bolt", "bolt", 1010, 946, .74)], words=[("w:Tow", "TOW WITH ME!", .81, .12, .5, "pill")], fx=BOB("bolt", amp=16) + MIRROR("w:Tow")),
+    G("tt_sea", (1030, 720, 900), f"{TOW_} Tow with me!", tag="chorus 2 4", actors=[("bolt", "bolt", 1010, 946, .74)], words=[("w:Tow:2", "TOW WITH ME!", .81, .12, .5, "pill")], fx=BOB("bolt", amp=16) + MIRROR("w:Tow:2")),
     # ---------------- verse 2: Rosie the flatbed by the sea
     G("tt_sea", C("tt_sea", "rosie", "all", 1420, 0, -40), "Rosie's bed is long and flat,", tag="Rosie's bed", who="rosie", words=[("w:Rosie's", "ROSIE!", .25, .25, 1.15, "sun"), ("w:long", "LONG AND FLAT", .28, .47, .62, "pill")], fx=BOB("rosie", amp=10) + MIRROR("w:flat,", "rosie")),
     G("tt_sea", (920, 715, 1480), "Tip it down low, just like that!", tag="the bed tips down", who="rosie", words=[("w:down", "TIP!", .25, .3, 1.3, "sun")], fx=BED("w:Tip", 1.5)),

@@ -761,3 +761,4 @@ Every review and every views check adds one concrete thing to do better. Before 
 - `toon.py <id> --check4k` starts a whole render; the right order is `toon.py --check4k <file>`.
 - 2027-01-01: toon.py word cues on a repeated word ("Up, up, up!") without a number all fire on its first occurrence; write "w:up:1", "w:up:2" ... (zm_ep01 has the same cues unnumbered). (why: ts_ep01 stills, three words popped together)
 - 2027-01-01: a render started with nohup/& inside a tool call is cancelled when that call ends ("render_cancelled_parent_exited"); start it in tmux. (why: ts_ep01's first render)
+- 2027-01-02: a render in tmux is lost when the session's turn ends in a cloud thread: the container restarted 11 minutes into the wait (uptime 0, tmux gone). Keep the turn open (short waits) until the render and the encode have ended. (why: ts_ep01's second render, stopped at 68 MB)

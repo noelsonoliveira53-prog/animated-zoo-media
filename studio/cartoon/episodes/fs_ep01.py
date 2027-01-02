@@ -109,7 +109,7 @@ SONG_SHOTS = [
     G("f_garden", (930, 590, 1700), "Show your smile, a great big smile!", **LW, tag="show your smile", cam2=kit.W((930, 590, 1620), 1.05), props=[prop("s1", A.sparkle, 560, 500, .8, True), prop("s2", A.sparkle, 1290, 490, .8, True)],
       words=[("w:great", "BIG SMILE!", .5, .13, .9, "sun")], fx=[GRIN("w:smile,", w) for w in ALL] + [("show", "w:great", "s1", None, False), ("show", "w:big", "s2", None, False)] + [ARM("w:great", w, s_, 130) for w in ALL for s_ in "lr"] + B("b:0", 22, *ALL)),
     # ---- verse 3: at night
-    G("f_bath_eve", (850, 530, 1780), "Moon is up, the stars are too,", who="kiko", tag="the moon is up", cam2=(830, 525, 1700), words=[("w:stars", "NIGHTTIME!", .8, .17, .7, "sun")], fx=[*B("b:0", 14, "kiko"), ARM("w:Moon", "kiko", "l", 130)]),
+    G("f_bath_eve", (850, 530, 1780), "Moon is up, the stars are too,", who="kiko", tag="the moon is up", cam2=(830, 525, 1700), words=[("w:stars", "NIGHTTIME!", .78, .17, .66, "sun")], fx=[*B("b:0", 14, "kiko"), ARM("w:Moon", "kiko", "l", 130)]),
     G("f_bath_eve", (820, 640, 1080), "Kiko brushes, so can you!", who="kiko", tag="Kiko brushes", cam2=(820, 640, 1010), words=[("w:you!", "YOU TOO!", .22, .28, .78, "pill")], fx=[*BRUSH("b:0", "kiko"), *B("b:0", 14, "kiko")]),
     G("f_bath_eve", (960, 590, 1600), "Day and night, we brush two times,", also=["kiko"], tag="two times a day", cam2=(960, 590, 1530), actors=[("pip", "pip", 640, Y, .84), ("kiko", "kiko", 1290, Y, .8)],
       props=[prop("day", A.badge(False), 810, 330, .9, True), prop("night", A.badge(True), 1040, 330, .9, True)], words=[("w:two", "2 TIMES!", .505, .58, .62, "pill")],
@@ -133,7 +133,7 @@ def dance(place, tag, word, n=1, view=GW):
     return out
 
 
-BREAKS = {}
+BREAKS = {"BREAK6": dance("f_market_eve", "dance", "DANCE!", 3)}
 SHOTS = [
     S("f_market", (930, 560, 1560), "How do you brush your teeth? Sing with Pip and Kiko!", who="pip", q=True, tag="hook", hide=["nana", "grandma"], cam2=(930, 560, 1480), props=[prop("card", A.namecard, 930, 255, .8)],
       fx=[*BRUSH(0, "kiko", n=30), *HOLD("w:brush", "pip"), ("hop", "w:Sing", "pip")]),

@@ -1,6 +1,6 @@
 {
  "id": "zm_ep02",
- "total": 166.995875,
+ "total": 173.245875,
  "bpm": 96,
  "beats": [
   0.0,
@@ -270,25 +270,26 @@
   165.0,
   165.625,
   166.25,
-  166.875
+  166.875,
+  167.5,
+  168.125,
+  168.75,
+  169.375,
+  170.0,
+  170.625,
+  171.25,
+  171.875,
+  172.5,
+  173.125
  ],
  "plan": {
-  "length": 167.0,
-  "shots": 43,
-  "visual_changes": 364,
-  "mean_gap": 0.46,
-  "longest_gap": 10.83,
-  "longest_gap_at": 100.6,
-  "over_6s": [
-   [
-    100.6,
-    111.5
-   ],
-   [
-    134.0,
-    141.9
-   ]
-  ],
+  "length": 173.2,
+  "shots": 49,
+  "visual_changes": 425,
+  "mean_gap": 0.41,
+  "longest_gap": 5.69,
+  "longest_gap_at": 48.6,
+  "over_6s": [],
   "places": [
    "zoo",
    "intro_gate",
@@ -304,36 +305,33 @@
   ],
   "picture_boards": [],
   "questions": 1,
-  "longest_without_question": 167.0,
+  "longest_without_question": 173.2,
   "first_words_at": 0.42,
-  "shot_mean": 3.88,
+  "shot_mean": 3.54,
   "main_intro": {
    "at": [
     5.0,
-    151.2
+    157.8
    ],
-   "seconds": 30.3
+   "seconds": 30.0
   },
   "song": {
    "starts": 19.5,
-   "seconds": 122.0,
-   "bpm": 115.0,
+   "seconds": 128.7,
+   "bpm": 116.0,
    "lines": 33,
-   "shots": 33,
+   "shots": 39,
    "singer": "the song engine's sung vocal (ACE-Step), not a voice synthesized onto notes"
   },
-  "fails": [
-   "2 stretches over 6 s without a visual change: [(100.6, 111.5), (134.0, 141.9)]",
-   "the song's timing is a stand-in (STAND_IN in its timing file): no sung take is chosen yet, stills only"
-  ],
+  "fails": [],
   "words_placed": "47/47",
   "sync": {
    "pauses_checked": 4,
    "onset_err_mean_ms": 22.5,
    "onset_err_max_ms": 30.0,
    "suspect_words": [],
-   "cuts": 42,
-   "cuts_on_the_half_beat": 41,
+   "cuts": 48,
+   "cuts_on_the_half_beat": 44,
    "songs_entering_on_a_beat": "6/6",
    "process": "3D (beat)"
   }
@@ -735,1294 +733,1404 @@
    "the zoo gate chorus 1 1"
   ],
   [
-   19.89,
+   19.69,
    "action",
    "clover dances"
   ],
   [
-   19.89,
+   19.69,
    "action",
    "hazel dances"
   ],
   [
-   19.89,
+   19.69,
    "action",
    "mango dances"
   ],
   [
-   19.89,
+   19.69,
    "action",
    "mango waves"
   ],
   [
-   19.89,
+   19.69,
    "action",
    "poppy dances"
   ],
   [
-   19.89,
+   19.69,
    "action",
    "sandy dances"
   ],
   [
-   19.89,
+   19.69,
    "action",
    "tula dances"
   ],
   [
-   19.89,
+   19.69,
    "action",
    "tumble dances"
   ],
   [
-   21.09,
+   20.35,
    "word",
    "HELLO?"
   ],
   [
-   22.76,
+   22.39,
    "word",
    "HELLO?"
   ],
   [
-   23.8,
+   23.57,
    "new shot",
    "the zoo gate chorus 1 2"
   ],
   [
-   24.06,
+   23.83,
    "action",
    "clover dances"
   ],
   [
-   24.06,
+   23.83,
    "action",
    "sandy dances"
   ],
   [
-   24.06,
+   23.83,
    "action",
    "tula dances"
   ],
   [
-   27.7,
+   26.55,
    "action",
    "clover jumps"
   ],
   [
-   27.7,
+   26.55,
    "word",
    "HELLO!"
   ],
   [
-   27.97,
+   27.71,
    "new shot",
    "the zoo gate chorus 1 3"
   ],
   [
-   28.24,
+   27.96,
    "action",
    "mango waves"
   ],
   [
-   28.24,
+   27.96,
    "action",
    "poppy dances"
   ],
   [
-   28.24,
+   30.23,
    "action",
-   "tumble dances"
+   "mango's hand"
   ],
   [
-   29.78,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   29.78,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   29.78,
-   "word",
-   "HIGH!"
-  ],
-  [
-   30.84,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   30.84,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   30.84,
-   "word",
-   "LOW!"
-  ],
-  [
-   31.63,
-   "new shot",
-   "the zoo gate chorus 1 4"
-  ],
-  [
-   35.6,
-   "word",
-   "LET'S GO!"
-  ],
-  [
-   36.58,
-   "action",
-   "tumble dances"
-  ],
-  [
-   36.58,
-   "new place",
-   "the sunny savanna Tumble holds out his trunk"
-  ],
-  [
-   36.73,
-   "word",
-   "TUMBLE!"
-  ],
-  [
-   37.9,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   38.29,
-   "action",
-   "mama's trunk moves"
-  ],
-  [
-   39.19,
-   "action",
-   "tumble flaps an ear"
-  ],
-  [
-   39.19,
-   "new shot",
-   "the sunny savanna Tumble flaps his ears"
-  ],
-  [
-   40.94,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   40.94,
-   "word",
-   "HELLO!"
-  ],
-  [
-   41.28,
-   "action",
-   "mango sways"
-  ],
-  [
-   41.28,
-   "action",
-   "mate sways"
-  ],
-  [
-   41.28,
-   "new place",
-   "the green jungle Mango hugs"
-  ],
-  [
-   41.29,
-   "word",
-   "MANGO!"
-  ],
-  [
-   42.16,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   42.16,
-   "action",
-   "mate moves an arm"
-  ],
-  [
-   42.45,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   42.45,
-   "action",
-   "mate moves an arm"
-  ],
-  [
-   43.11,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   43.11,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   43.11,
-   "action",
-   "mate moves an arm"
-  ],
-  [
-   43.11,
-   "action",
-   "mate moves an arm"
-  ],
-  [
-   43.11,
-   "new shot",
-   "the green jungle the hug"
-  ],
-  [
-   43.37,
-   "action",
-   "mango sways"
-  ],
-  [
-   43.37,
-   "action",
-   "mate sways"
-  ],
-  [
-   45.01,
-   "word",
-   "HUG!"
-  ],
-  [
-   45.19,
-   "new place",
-   "the zoo gate who is here 1"
-  ],
-  [
-   45.41,
-   "word",
-   "WHO IS HERE?"
-  ],
-  [
-   49.37,
-   "new shot",
-   "the zoo gate wave to me"
-  ],
-  [
-   49.53,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   49.53,
-   "word",
-   "WAVE!"
-  ],
-  [
-   49.63,
-   "action",
-   "clover dances"
-  ],
-  [
-   49.63,
-   "action",
-   "hazel dances"
-  ],
-  [
-   49.63,
-   "action",
-   "mango dances"
-  ],
-  [
-   49.63,
-   "action",
-   "mango waves"
-  ],
-  [
-   49.63,
-   "action",
-   "poppy dances"
-  ],
-  [
-   49.63,
-   "action",
-   "sandy dances"
-  ],
-  [
-   49.63,
-   "action",
-   "tula dances"
-  ],
-  [
-   49.63,
-   "action",
-   "tumble dances"
-  ],
-  [
-   52.76,
-   "action",
-   "clover dances"
-  ],
-  [
-   52.76,
-   "action",
-   "hazel dances"
-  ],
-  [
-   52.76,
-   "action",
-   "mango dances"
-  ],
-  [
-   52.76,
-   "action",
-   "mango waves"
-  ],
-  [
-   52.76,
-   "action",
-   "poppy dances"
-  ],
-  [
-   52.76,
-   "action",
-   "sandy dances"
-  ],
-  [
-   52.76,
-   "action",
-   "tula dances"
-  ],
-  [
-   52.76,
-   "action",
-   "tumble dances"
-  ],
-  [
-   52.76,
-   "new place",
-   "the green meadow chorus 2 1"
-  ],
-  [
-   54.38,
-   "word",
-   "HELLO?"
-  ],
-  [
-   56.12,
-   "word",
-   "HELLO?"
-  ],
-  [
-   57.19,
-   "new shot",
-   "the green meadow chorus 2 2"
-  ],
-  [
-   57.45,
-   "action",
-   "clover dances"
-  ],
-  [
-   57.45,
-   "action",
-   "sandy dances"
-  ],
-  [
-   57.45,
-   "action",
-   "tula dances"
-  ],
-  [
-   61.13,
-   "action",
-   "clover jumps"
-  ],
-  [
-   61.13,
-   "word",
-   "HELLO!"
-  ],
-  [
-   61.37,
-   "new shot",
-   "the green meadow chorus 2 3"
-  ],
-  [
-   61.63,
-   "action",
-   "mango waves"
-  ],
-  [
-   61.63,
-   "action",
-   "poppy dances"
-  ],
-  [
-   61.63,
-   "action",
-   "tumble dances"
-  ],
-  [
-   63.14,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   63.14,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   63.14,
-   "word",
-   "HIGH!"
-  ],
-  [
-   64.19,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   64.19,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   64.19,
-   "word",
-   "LOW!"
-  ],
-  [
-   65.28,
-   "new shot",
-   "the green meadow chorus 2 4"
-  ],
-  [
-   68.79,
-   "word",
-   "LET'S GO!"
-  ],
-  [
-   69.97,
-   "action",
-   "sandy walks"
-  ],
-  [
-   69.97,
-   "new place",
-   "the dunes at sunrise Sandy walks up"
-  ],
-  [
-   70.11,
-   "word",
-   "SANDY!"
-  ],
-  [
-   72.32,
-   "new shot",
-   "the dunes at sunrise Sandy blows a puff"
-  ],
-  [
-   72.55,
-   "action",
-   "a soft puff of breath"
-  ],
-  [
-   72.55,
-   "picture",
-   "puff"
-  ],
-  [
-   73.26,
-   "word",
-   "PUFF!"
-  ],
-  [
-   74.32,
-   "action",
-   "mum nods"
-  ],
-  [
-   74.67,
-   "action",
-   "bo walks"
-  ],
-  [
-   74.67,
-   "action",
-   "poppy walks"
-  ],
-  [
-   74.67,
-   "new place",
-   "the snowy Arctic Poppy meets a friend"
-  ],
-  [
-   74.67,
-   "word",
-   "POPPY!"
-  ],
-  [
-   76.5,
-   "new shot",
-   "the snowy Arctic nose to nose"
-  ],
-  [
-   76.75,
-   "word",
-   "NOSE TO NOSE!"
-  ],
-  [
-   76.76,
-   "action",
-   "bo sways"
-  ],
-  [
-   76.76,
-   "action",
-   "poppy sways"
-  ],
-  [
-   78.58,
-   "new place",
-   "the sunny savanna flap your ears"
-  ],
-  [
-   78.81,
-   "action",
-   "tumble flaps an ear"
-  ],
-  [
-   78.81,
-   "action",
-   "tumble flaps an ear"
-  ],
-  [
-   78.81,
-   "action",
-   "tumble flaps an ear"
-  ],
-  [
-   78.81,
-   "word",
-   "FLAP!"
-  ],
-  [
-   78.81,
-   "word",
-   "FLAP!"
-  ],
-  [
-   78.81,
-   "word",
-   "FLAP!"
-  ],
-  [
-   78.84,
-   "action",
-   "tumble dances"
-  ],
-  [
-   80.67,
-   "new place",
-   "the green jungle hug yourself"
-  ],
-  [
-   80.91,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   80.91,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   80.91,
-   "word",
-   "HUG!"
-  ],
-  [
-   80.91,
-   "word",
-   "HUG!"
-  ],
-  [
-   80.91,
-   "word",
-   "HUG!"
-  ],
-  [
-   80.93,
-   "action",
-   "mango sways"
-  ],
-  [
-   82.76,
-   "new place",
-   "the dunes at sunrise blow the air"
-  ],
-  [
-   83.89,
-   "action",
-   "a soft puff of breath"
-  ],
-  [
-   83.89,
-   "action",
-   "a soft puff of breath"
-  ],
-  [
-   83.89,
-   "action",
-   "a soft puff of breath"
-  ],
-  [
-   83.89,
-   "picture",
-   "p1"
-  ],
-  [
-   83.89,
-   "picture",
-   "p2"
-  ],
-  [
-   83.89,
-   "picture",
-   "p3"
-  ],
-  [
-   83.89,
-   "word",
-   "PUFF!"
-  ],
-  [
-   83.89,
-   "word",
-   "PUFF!"
-  ],
-  [
-   83.89,
-   "word",
-   "PUFF!"
-  ],
-  [
-   84.58,
-   "new place",
-   "the zoo gate nose and toes"
-  ],
-  [
-   85.48,
-   "action",
-   "milo hops"
-  ],
-  [
-   85.48,
-   "word",
-   "NOSE!"
-  ],
-  [
-   86.77,
-   "action",
-   "milo hops"
-  ],
-  [
-   86.77,
-   "word",
-   "TOES!"
-  ],
-  [
-   86.93,
-   "new place",
-   "the farm Clover hears mama"
-  ],
-  [
-   87.19,
-   "action",
-   "clover dances"
-  ],
-  [
-   87.56,
-   "action",
-   "clover looks wow"
-  ],
-  [
-   88.39,
-   "action",
-   "ewe nods"
-  ],
-  [
-   88.39,
-   "picture",
-   "calls"
-  ],
-  [
-   88.39,
-   "word",
-   "BAA!"
-  ],
-  [
-   89.02,
-   "action",
-   "clover looks happy"
-  ],
-  [
-   89.02,
-   "new shot",
-   "the farm Clover knows that baa"
-  ],
-  [
-   89.28,
-   "action",
-   "clover walks"
-  ],
-  [
-   89.82,
-   "word",
-   "MY MAMA!"
-  ],
-  [
-   90.42,
-   "action",
-   "ewe nods"
-  ],
-  [
-   91.11,
-   "new place",
-   "the night forest Hazel's nose"
-  ],
-  [
-   91.31,
-   "word",
-   "HAZEL!"
-  ],
-  [
-   91.37,
-   "action",
-   "hazel dances"
-  ],
-  [
-   92.11,
-   "action",
-   "her nose goes up"
-  ],
-  [
-   93.19,
-   "new shot",
-   "the night forest Hazel sniffs"
-  ],
-  [
-   93.33,
-   "action",
-   "Hazel sniffs"
-  ],
-  [
-   93.33,
-   "word",
-   "SNIFF, SNIFF!"
-  ],
-  [
-   94.56,
-   "action",
-   "milo flies"
-  ],
-  [
-   95.54,
-   "new place",
-   "the zoo at sunset who is here 2"
-  ],
-  [
-   95.87,
-   "word",
-   "WHO IS HERE?"
-  ],
-  [
-   99.45,
-   "new shot",
-   "the zoo at sunset it is you"
-  ],
-  [
-   100.62,
-   "action",
-   "milo hops"
-  ],
-  [
-   100.62,
-   "word",
-   "YOU!"
-  ],
-  [
-   111.45,
-   "new shot",
-   "the zoo at sunset chorus 3 1"
-  ],
-  [
-   111.71,
-   "action",
-   "clover dances"
-  ],
-  [
-   111.71,
-   "action",
-   "hazel dances"
-  ],
-  [
-   111.71,
-   "action",
-   "mango dances"
-  ],
-  [
-   111.71,
-   "action",
-   "mango waves"
-  ],
-  [
-   111.71,
-   "action",
-   "poppy dances"
-  ],
-  [
-   111.71,
-   "action",
-   "sandy dances"
-  ],
-  [
-   111.71,
-   "action",
-   "tula dances"
-  ],
-  [
-   111.71,
-   "action",
-   "tumble dances"
-  ],
-  [
-   112.89,
-   "word",
-   "HELLO?"
-  ],
-  [
-   114.5,
-   "word",
-   "HELLO?"
-  ],
-  [
-   115.63,
-   "new shot",
-   "the zoo at sunset chorus 3 2"
-  ],
-  [
-   115.89,
-   "action",
-   "clover dances"
-  ],
-  [
-   115.89,
-   "action",
-   "sandy dances"
-  ],
-  [
-   115.89,
-   "action",
-   "tula dances"
-  ],
-  [
-   119.57,
-   "action",
-   "clover jumps"
-  ],
-  [
-   119.57,
-   "word",
-   "HELLO!"
-  ],
-  [
-   119.8,
-   "new shot",
-   "the zoo at sunset chorus 3 3"
-  ],
-  [
-   120.06,
-   "action",
-   "mango waves"
-  ],
-  [
-   120.06,
-   "action",
-   "poppy dances"
-  ],
-  [
-   120.06,
-   "action",
-   "tumble dances"
-  ],
-  [
-   121.56,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   121.56,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   121.56,
-   "word",
-   "HIGH!"
-  ],
-  [
-   122.62,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   122.62,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   122.62,
-   "word",
-   "LOW!"
-  ],
-  [
-   123.45,
-   "new shot",
-   "the zoo at sunset chorus 3 4"
-  ],
-  [
-   125.66,
-   "word",
-   "SING WITH ME!"
-  ],
-  [
-   127.89,
-   "action",
-   "mango waves"
-  ],
-  [
-   127.89,
-   "new shot",
-   "the zoo at sunset hello to you"
-  ],
-  [
-   128.04,
-   "word",
-   "HELLO!"
-  ],
-  [
-   129.52,
-   "word",
-   "HELLO!"
-  ],
-  [
-   131.0,
-   "word",
-   "HELLO!"
-  ],
-  [
-   133.96,
-   "action",
-   "clover jumps"
-  ],
-  [
-   133.96,
-   "action",
-   "hazel jumps"
-  ],
-  [
-   133.96,
-   "action",
-   "mango jumps"
-  ],
-  [
-   133.96,
+   30.23,
    "action",
    "poppy jumps"
   ],
   [
-   133.96,
-   "action",
-   "sandy jumps"
+   30.23,
+   "word",
+   "HIGH!"
   ],
   [
-   133.96,
+   30.85,
+   "action",
+   "mango's hand"
+  ],
+  [
+   30.85,
+   "word",
+   "LOW!"
+  ],
+  [
+   31.84,
+   "new shot",
+   "the zoo gate chorus 1 4"
+  ],
+  [
+   34.77,
+   "word",
+   "LET'S GO!"
+  ],
+  [
+   36.21,
+   "new place",
+   "the sunny savanna Tumble holds out his trunk"
+  ],
+  [
+   36.21,
+   "word",
+   "TUMBLE!"
+  ],
+  [
+   36.24,
+   "action",
+   "tumble dances"
+  ],
+  [
+   37.17,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   37.41,
+   "action",
+   "mama's trunk moves"
+  ],
+  [
+   38.05,
+   "new shot",
+   "the sunny savanna Tumble flaps his ears"
+  ],
+  [
+   38.27,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   39.43,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   39.43,
+   "word",
+   "HELLO!"
+  ],
+  [
+   40.38,
+   "action",
+   "mango sways"
+  ],
+  [
+   40.38,
+   "action",
+   "mate sways"
+  ],
+  [
+   40.38,
+   "new place",
+   "the green jungle Mango hugs"
+  ],
+  [
+   40.39,
+   "word",
+   "MANGO!"
+  ],
+  [
+   41.29,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   41.29,
+   "action",
+   "mate moves an arm"
+  ],
+  [
+   41.57,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   41.57,
+   "action",
+   "mate moves an arm"
+  ],
+  [
+   42.19,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   42.19,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   42.19,
+   "action",
+   "mate moves an arm"
+  ],
+  [
+   42.19,
+   "action",
+   "mate moves an arm"
+  ],
+  [
+   42.19,
+   "new shot",
+   "the green jungle the hug"
+  ],
+  [
+   42.45,
+   "action",
+   "mango sways"
+  ],
+  [
+   42.45,
+   "action",
+   "mate sways"
+  ],
+  [
+   43.85,
+   "word",
+   "HUG!"
+  ],
+  [
+   44.26,
+   "new place",
+   "the zoo gate who is here 1"
+  ],
+  [
+   44.45,
+   "word",
+   "WHO IS HERE?"
+  ],
+  [
+   48.65,
+   "action",
+   "clover dances"
+  ],
+  [
+   48.65,
+   "action",
+   "hazel dances"
+  ],
+  [
+   48.65,
+   "action",
+   "mango dances"
+  ],
+  [
+   48.65,
+   "action",
+   "mango waves"
+  ],
+  [
+   48.65,
+   "action",
+   "poppy dances"
+  ],
+  [
+   48.65,
+   "action",
+   "sandy dances"
+  ],
+  [
+   48.65,
+   "action",
+   "tula dances"
+  ],
+  [
+   48.65,
+   "action",
+   "tumble dances"
+  ],
+  [
+   48.65,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   48.65,
+   "new shot",
+   "the zoo gate wave to me"
+  ],
+  [
+   48.65,
+   "word",
+   "WAVE!"
+  ],
+  [
+   54.34,
+   "action",
+   "clover dances"
+  ],
+  [
+   54.34,
+   "action",
+   "hazel dances"
+  ],
+  [
+   54.34,
+   "action",
+   "mango dances"
+  ],
+  [
+   54.34,
+   "action",
+   "mango waves"
+  ],
+  [
+   54.34,
+   "action",
+   "poppy dances"
+  ],
+  [
+   54.34,
+   "action",
+   "sandy dances"
+  ],
+  [
+   54.34,
+   "action",
+   "tula dances"
+  ],
+  [
+   54.34,
+   "action",
+   "tumble dances"
+  ],
+  [
+   54.34,
+   "new place",
+   "the green meadow chorus 2 1"
+  ],
+  [
+   55.51,
+   "word",
+   "HELLO?"
+  ],
+  [
+   57.59,
+   "word",
+   "HELLO?"
+  ],
+  [
+   58.74,
+   "new shot",
+   "the green meadow chorus 2 2"
+  ],
+  [
+   59.0,
+   "action",
+   "clover dances"
+  ],
+  [
+   59.0,
+   "action",
+   "sandy dances"
+  ],
+  [
+   59.0,
+   "action",
+   "tula dances"
+  ],
+  [
+   61.73,
+   "action",
+   "clover jumps"
+  ],
+  [
+   61.73,
+   "word",
+   "HELLO!"
+  ],
+  [
+   62.88,
+   "new shot",
+   "the green meadow chorus 2 3"
+  ],
+  [
+   63.14,
+   "action",
+   "mango waves"
+  ],
+  [
+   63.14,
+   "action",
+   "poppy dances"
+  ],
+  [
+   65.27,
+   "action",
+   "mango's hand"
+  ],
+  [
+   65.27,
+   "action",
+   "poppy jumps"
+  ],
+  [
+   65.27,
+   "word",
+   "HIGH!"
+  ],
+  [
+   66.05,
+   "action",
+   "mango's hand"
+  ],
+  [
+   66.05,
+   "word",
+   "LOW!"
+  ],
+  [
+   67.02,
+   "new shot",
+   "the green meadow chorus 2 4"
+  ],
+  [
+   69.87,
+   "word",
+   "LET'S GO!"
+  ],
+  [
+   71.15,
+   "new place",
+   "the dunes at sunrise Sandy walks up"
+  ],
+  [
+   71.25,
+   "word",
+   "SANDY!"
+  ],
+  [
+   71.41,
+   "action",
+   "sandy walks"
+  ],
+  [
+   73.48,
+   "new shot",
+   "the dunes at sunrise Sandy blows a puff"
+  ],
+  [
+   73.51,
+   "action",
+   "a soft puff of breath"
+  ],
+  [
+   73.51,
+   "picture",
+   "puff"
+  ],
+  [
+   73.97,
+   "word",
+   "PUFF!"
+  ],
+  [
+   74.63,
+   "action",
+   "mum nods"
+  ],
+  [
+   75.29,
+   "new place",
+   "the snowy Arctic Poppy meets a friend"
+  ],
+  [
+   75.53,
+   "word",
+   "POPPY!"
+  ],
+  [
+   75.55,
+   "action",
+   "bo walks"
+  ],
+  [
+   75.55,
+   "action",
+   "poppy walks"
+  ],
+  [
+   77.59,
+   "new shot",
+   "the snowy Arctic nose to nose"
+  ],
+  [
+   77.61,
+   "word",
+   "NOSE TO NOSE!"
+  ],
+  [
+   77.62,
+   "action",
+   "bo sways"
+  ],
+  [
+   77.62,
+   "action",
+   "poppy sways"
+  ],
+  [
+   79.43,
+   "new place",
+   "the sunny savanna flap your ears"
+  ],
+  [
+   79.63,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   79.63,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   79.63,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   79.63,
+   "word",
+   "FLAP!"
+  ],
+  [
+   79.63,
+   "word",
+   "FLAP!"
+  ],
+  [
+   79.63,
+   "word",
+   "FLAP!"
+  ],
+  [
+   79.69,
+   "action",
+   "tumble dances"
+  ],
+  [
+   81.5,
+   "new place",
+   "the green jungle hug yourself"
+  ],
+  [
+   81.75,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   81.75,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   81.75,
+   "word",
+   "HUG!"
+  ],
+  [
+   81.75,
+   "word",
+   "HUG!"
+  ],
+  [
+   81.75,
+   "word",
+   "HUG!"
+  ],
+  [
+   81.76,
+   "action",
+   "mango sways"
+  ],
+  [
+   83.57,
+   "new place",
+   "the dunes at sunrise blow the air"
+  ],
+  [
+   84.79,
+   "action",
+   "a soft puff of breath"
+  ],
+  [
+   84.79,
+   "action",
+   "a soft puff of breath"
+  ],
+  [
+   84.79,
+   "action",
+   "a soft puff of breath"
+  ],
+  [
+   84.79,
+   "picture",
+   "p1"
+  ],
+  [
+   84.79,
+   "picture",
+   "p2"
+  ],
+  [
+   84.79,
+   "picture",
+   "p3"
+  ],
+  [
+   84.79,
+   "word",
+   "PUFF!"
+  ],
+  [
+   84.79,
+   "word",
+   "PUFF!"
+  ],
+  [
+   84.79,
+   "word",
+   "PUFF!"
+  ],
+  [
+   85.64,
+   "new place",
+   "the zoo gate nose and toes"
+  ],
+  [
+   86.25,
+   "action",
+   "milo hops"
+  ],
+  [
+   86.25,
+   "word",
+   "NOSE!"
+  ],
+  [
+   87.29,
+   "action",
+   "milo hops"
+  ],
+  [
+   87.29,
+   "word",
+   "TOES!"
+  ],
+  [
+   87.96,
+   "action",
+   "clover dances"
+  ],
+  [
+   87.96,
+   "action",
+   "clover sways"
+  ],
+  [
+   87.96,
+   "action",
+   "hazel dances"
+  ],
+  [
+   87.96,
+   "action",
+   "hazel sways"
+  ],
+  [
+   87.96,
+   "action",
+   "mango dances"
+  ],
+  [
+   87.96,
+   "action",
+   "mango sways"
+  ],
+  [
+   87.96,
+   "action",
+   "poppy dances"
+  ],
+  [
+   87.96,
+   "action",
+   "poppy sways"
+  ],
+  [
+   87.96,
+   "action",
+   "sandy dances"
+  ],
+  [
+   87.96,
+   "action",
+   "sandy sways"
+  ],
+  [
+   87.96,
+   "action",
+   "tula dances"
+  ],
+  [
+   87.96,
+   "action",
+   "tula sways"
+  ],
+  [
+   87.96,
+   "action",
+   "tumble dances"
+  ],
+  [
+   87.96,
+   "action",
+   "tumble sways"
+  ],
+  [
+   87.96,
+   "new place",
+   "the green meadow dance break 1"
+  ],
+  [
+   87.96,
+   "word",
+   "DANCE!"
+  ],
+  [
+   89.0,
+   "action",
+   "mango's hand"
+  ],
+  [
+   90.03,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   91.33,
+   "new shot",
+   "the green meadow dance break 2"
+  ],
+  [
+   91.58,
+   "action",
+   "clover dances"
+  ],
+  [
+   91.58,
+   "action",
+   "sandy dances"
+  ],
+  [
+   91.58,
+   "action",
+   "tula dances"
+  ],
+  [
+   91.58,
+   "word",
+   "HOP, HOP!"
+  ],
+  [
+   92.62,
+   "action",
+   "clover jumps"
+  ],
+  [
+   93.14,
    "action",
    "tula jumps"
   ],
   [
-   133.96,
+   93.65,
+   "action",
+   "sandy jumps"
+  ],
+  [
+   94.69,
+   "action",
+   "clover dances"
+  ],
+  [
+   94.69,
+   "new place",
+   "the farm Clover hears mama"
+  ],
+  [
+   96.59,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   97.13,
+   "action",
+   "ewe nods"
+  ],
+  [
+   97.13,
+   "picture",
+   "calls"
+  ],
+  [
+   97.13,
+   "word",
+   "BAA!"
+  ],
+  [
+   98.31,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   98.31,
+   "action",
+   "clover walks"
+  ],
+  [
+   98.31,
+   "new shot",
+   "the farm Clover knows that baa"
+  ],
+  [
+   98.81,
+   "word",
+   "MY MAMA!"
+  ],
+  [
+   99.17,
+   "action",
+   "ewe nods"
+  ],
+  [
+   100.37,
+   "new place",
+   "the night forest Hazel's nose"
+  ],
+  [
+   100.37,
+   "word",
+   "HAZEL!"
+  ],
+  [
+   100.38,
+   "action",
+   "hazel dances"
+  ],
+  [
+   101.43,
+   "action",
+   "her nose goes up"
+  ],
+  [
+   102.19,
+   "new shot",
+   "the night forest Hazel sniffs"
+  ],
+  [
+   102.41,
+   "action",
+   "Hazel sniffs"
+  ],
+  [
+   102.41,
+   "word",
+   "SNIFF, SNIFF!"
+  ],
+  [
+   103.37,
+   "action",
+   "milo flies"
+  ],
+  [
+   104.26,
+   "new place",
+   "the zoo at sunset who is here 2"
+  ],
+  [
+   104.45,
+   "word",
+   "WHO IS HERE?"
+  ],
+  [
+   108.39,
+   "new shot",
+   "the zoo at sunset it is you"
+  ],
+  [
+   109.55,
+   "action",
+   "milo hops"
+  ],
+  [
+   109.55,
+   "word",
+   "YOU!"
+  ],
+  [
+   112.27,
+   "action",
+   "mango dances"
+  ],
+  [
+   112.27,
+   "action",
+   "poppy dances"
+  ],
+  [
+   112.27,
+   "action",
+   "tumble dances"
+  ],
+  [
+   112.27,
+   "new shot",
+   "the zoo at sunset get ready"
+  ],
+  [
+   112.27,
+   "word",
+   "READY?"
+  ],
+  [
+   112.79,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   114.34,
+   "action",
+   "mango's hand"
+  ],
+  [
+   114.86,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   116.93,
+   "action",
+   "clover dances"
+  ],
+  [
+   116.93,
+   "action",
+   "hazel dances"
+  ],
+  [
+   116.93,
+   "action",
+   "mango dances"
+  ],
+  [
+   116.93,
+   "action",
+   "mango waves"
+  ],
+  [
+   116.93,
+   "action",
+   "poppy dances"
+  ],
+  [
+   116.93,
+   "action",
+   "sandy dances"
+  ],
+  [
+   116.93,
+   "action",
+   "tula dances"
+  ],
+  [
+   116.93,
+   "action",
+   "tumble dances"
+  ],
+  [
+   116.93,
+   "new shot",
+   "the zoo at sunset chorus 3 1"
+  ],
+  [
+   117.63,
+   "word",
+   "HELLO?"
+  ],
+  [
+   119.63,
+   "word",
+   "HELLO?"
+  ],
+  [
+   120.81,
+   "new shot",
+   "the zoo at sunset chorus 3 2"
+  ],
+  [
+   121.07,
+   "action",
+   "clover dances"
+  ],
+  [
+   121.07,
+   "action",
+   "sandy dances"
+  ],
+  [
+   121.07,
+   "action",
+   "tula dances"
+  ],
+  [
+   123.79,
+   "action",
+   "clover jumps"
+  ],
+  [
+   123.79,
+   "word",
+   "HELLO!"
+  ],
+  [
+   124.95,
+   "new shot",
+   "the zoo at sunset chorus 3 3"
+  ],
+  [
+   125.21,
+   "action",
+   "mango waves"
+  ],
+  [
+   125.21,
+   "action",
+   "poppy dances"
+  ],
+  [
+   127.25,
+   "action",
+   "mango's hand"
+  ],
+  [
+   127.25,
+   "action",
+   "poppy jumps"
+  ],
+  [
+   127.25,
+   "word",
+   "HIGH!"
+  ],
+  [
+   128.11,
+   "action",
+   "mango's hand"
+  ],
+  [
+   128.11,
+   "word",
+   "LOW!"
+  ],
+  [
+   128.83,
+   "new shot",
+   "the zoo at sunset chorus 3 4"
+  ],
+  [
+   130.89,
+   "word",
+   "SING WITH ME!"
+  ],
+  [
+   132.96,
+   "action",
+   "mango waves"
+  ],
+  [
+   132.96,
+   "new shot",
+   "the zoo at sunset hello to you"
+  ],
+  [
+   133.15,
+   "word",
+   "HELLO!"
+  ],
+  [
+   134.31,
+   "word",
+   "HELLO!"
+  ],
+  [
+   135.25,
+   "word",
+   "HELLO!"
+  ],
+  [
+   136.17,
+   "action",
+   "clover jumps"
+  ],
+  [
+   136.17,
+   "action",
+   "hazel jumps"
+  ],
+  [
+   136.17,
+   "action",
+   "mango jumps"
+  ],
+  [
+   136.17,
+   "action",
+   "poppy jumps"
+  ],
+  [
+   136.17,
+   "action",
+   "sandy jumps"
+  ],
+  [
+   136.17,
+   "action",
+   "tula jumps"
+  ],
+  [
+   136.17,
    "action",
    "tumble jumps"
   ],
   [
-   141.9,
+   137.1,
+   "action",
+   "mango waves"
+  ],
+  [
+   137.1,
+   "action",
+   "poppy dances"
+  ],
+  [
+   137.1,
+   "action",
+   "tumble dances"
+  ],
+  [
+   137.1,
+   "new shot",
+   "the zoo at sunset ending 1"
+  ],
+  [
+   137.1,
+   "word",
+   "HELLO!"
+  ],
+  [
+   138.14,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   139.17,
+   "action",
+   "tumble flaps an ear"
+  ],
+  [
+   140.72,
+   "action",
+   "clover dances"
+  ],
+  [
+   140.72,
+   "action",
+   "sandy dances"
+  ],
+  [
+   140.72,
+   "action",
+   "tula dances"
+  ],
+  [
+   140.72,
+   "new shot",
+   "the zoo at sunset ending 2"
+  ],
+  [
+   140.72,
+   "word",
+   "HELLO!"
+  ],
+  [
+   141.76,
+   "action",
+   "clover jumps"
+  ],
+  [
+   142.27,
+   "action",
+   "tula jumps"
+  ],
+  [
+   142.79,
+   "action",
+   "sandy jumps"
+  ],
+  [
+   144.34,
+   "new shot",
+   "the zoo at sunset ending 3"
+  ],
+  [
+   144.86,
+   "action",
+   "clover jumps"
+  ],
+  [
+   144.86,
+   "action",
+   "hazel jumps"
+  ],
+  [
+   144.86,
+   "action",
+   "mango jumps"
+  ],
+  [
+   144.86,
+   "action",
+   "poppy jumps"
+  ],
+  [
+   144.86,
+   "action",
+   "sandy jumps"
+  ],
+  [
+   144.86,
+   "action",
+   "tula jumps"
+  ],
+  [
+   144.86,
+   "action",
+   "tumble jumps"
+  ],
+  [
+   144.86,
+   "word",
+   "HELLO TO YOU!"
+  ],
+  [
+   145.89,
+   "action",
+   "clover sways"
+  ],
+  [
+   145.89,
+   "action",
+   "hazel sways"
+  ],
+  [
+   145.89,
+   "action",
+   "mango sways"
+  ],
+  [
+   145.89,
+   "action",
+   "mango waves"
+  ],
+  [
+   145.89,
+   "action",
+   "poppy sways"
+  ],
+  [
+   145.89,
+   "action",
+   "sandy sways"
+  ],
+  [
+   145.89,
+   "action",
+   "tula sways"
+  ],
+  [
+   145.89,
+   "action",
+   "tumble sways"
+  ],
+  [
+   145.89,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   148.6,
    "new shot",
    "the zoo at sunset goodbye: like and subscribe"
   ],
   [
-   142.02,
+   148.72,
    "action",
    "milo hops"
   ],
   [
-   142.02,
+   148.72,
    "word",
    "THANK YOU!"
   ],
   [
-   146.52,
+   153.22,
    "action",
    "milo hops"
-  ],
-  [
-   149.74,
-   "action",
-   "milo hops"
-  ],
-  [
-   149.74,
-   "word",
-   "SEE YOU!"
-  ],
-  [
-   151.25,
-   "action",
-   "a hot-air balloon rises far away"
-  ],
-  [
-   151.25,
-   "action",
-   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
-  ],
-  [
-   151.25,
-   "action",
-   "the sun's rays turn"
-  ],
-  [
-   151.25,
-   "new place",
-   "the zoo gate (main intro) INTRO 1: the sky"
-  ],
-  [
-   151.3,
-   "action",
-   "Milo flies across the sky, under the sun"
-  ],
-  [
-   152.05,
-   "action",
-   "Milo does a roll"
-  ],
-  [
-   154.69,
-   "new shot",
-   "the zoo gate (main intro) INTRO 2: the gate"
-  ],
-  [
-   154.88,
-   "action",
-   "tumble pops up"
-  ],
-  [
-   155.16,
-   "action",
-   "a flower pops up"
-  ],
-  [
-   155.19,
-   "action",
-   "mango pops up"
-  ],
-  [
-   155.51,
-   "action",
-   "sandy pops up"
-  ],
-  [
-   155.63,
-   "action",
-   "Milo swoops in and lands on the arch"
-  ],
-  [
-   155.82,
-   "action",
-   "tula pops up"
-  ],
-  [
-   156.13,
-   "action",
-   "poppy pops up"
-  ],
-  [
-   156.25,
-   "action",
-   "sandy nods"
-  ],
-  [
-   156.25,
-   "action",
-   "tumble's trunk moves"
   ],
   [
    156.44,
    "action",
-   "clover pops up"
+   "milo hops"
   ],
   [
-   156.56,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   156.56,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   156.76,
-   "action",
-   "hazel pops up"
-  ],
-  [
-   157.03,
-   "action",
-   "tumble's trunk moves"
-  ],
-  [
-   157.5,
-   "action",
-   "a star grows out of the gate and fills the picture"
+   156.44,
+   "word",
+   "SEE YOU!"
   ],
   [
    157.81,
    "action",
-   "out of the flash"
+   "a hot-air balloon rises far away"
   ],
   [
    157.81,
    "action",
-   "the sunburst turns"
+   "birds fly across, far away (they start right of the sun: at 200 they crossed its face)"
+  ],
+  [
+   157.81,
+   "action",
+   "the sun's rays turn"
   ],
   [
    157.81,
    "new place",
-   "the logo (main intro) INTRO 3: the logo"
+   "the zoo gate (main intro) INTRO 1: the sky"
   ],
   [
-   158.0,
+   157.86,
    "action",
-   "the badge pops"
+   "Milo flies across the sky, under the sun"
   ],
   [
-   158.57,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   158.73,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   158.88,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   159.04,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   159.2,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   159.35,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   159.51,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   159.66,
-   "action",
-   "a letter drops in"
-  ],
-  [
-   159.7,
-   "action",
-   "ZOO slams in"
-  ],
-  [
-   159.7,
-   "action",
-   "ZOO slams in"
-  ],
-  [
-   159.7,
-   "action",
-   "ZOO slams in"
-  ],
-  [
-   160.0,
-   "action",
-   "a firework"
-  ],
-  [
-   160.0,
-   "action",
-   "the rainbow draws on"
-  ],
-  [
-   160.16,
-   "action",
-   "a firework"
-  ],
-  [
-   160.31,
-   "action",
-   "confetti"
-  ],
-  [
-   160.31,
-   "action",
-   "the O's bounce"
-  ],
-  [
-   160.41,
-   "action",
-   "the O's bounce"
-  ],
-  [
-   160.62,
-   "action",
-   "Milo flies onto the badge"
-  ],
-  [
-   160.74,
+   158.61,
    "action",
    "Milo does a roll"
   ],
   [
    160.94,
-   "action",
-   "a firework"
+   "new shot",
+   "the zoo gate (main intro) INTRO 2: the gate"
   ],
   [
    161.13,
@@ -2030,29 +2138,24 @@
    "tumble pops up"
   ],
   [
+   161.41,
+   "action",
+   "a flower pops up"
+  ],
+  [
    161.44,
-   "action",
-   "sandy pops up"
-  ],
-  [
-   161.56,
-   "action",
-   "a firework"
-  ],
-  [
-   161.75,
    "action",
    "mango pops up"
   ],
   [
-   161.75,
+   161.76,
    "action",
-   "poppy pops up"
+   "sandy pops up"
   ],
   [
-   162.07,
+   161.88,
    "action",
-   "clover pops up"
+   "Milo swoops in and lands on the arch"
   ],
   [
    162.07,
@@ -2060,111 +2163,311 @@
    "tula pops up"
   ],
   [
-   162.19,
-   "action",
-   "a firework"
-  ],
-  [
    162.38,
    "action",
-   "hazel pops up"
+   "poppy pops up"
   ],
   [
    162.5,
    "action",
-   "the letters do a wave"
+   "sandy nods"
   ],
   [
-   162.66,
-   "action",
-   "a firework"
-  ],
-  [
-   163.12,
-   "action",
-   "a firework"
-  ],
-  [
-   163.12,
-   "new shot",
-   "the logo (main intro) INTRO 4: Milo says the name"
-  ],
-  [
-   163.25,
-   "action",
-   "T word lights up"
-  ],
-  [
-   163.26,
-   "action",
-   "a firework"
-  ],
-  [
-   163.38,
-   "action",
-   "A word lights up"
-  ],
-  [
-   163.97,
-   "action",
-   "Z word lights up"
-  ],
-  [
-   164.4,
-   "action",
-   "Milo flips"
-  ],
-  [
-   164.4,
-   "action",
-   "a firework"
-  ],
-  [
-   164.4,
-   "action",
-   "confetti"
-  ],
-  [
-   164.4,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   164.4,
-   "action",
-   "mango moves an arm"
-  ],
-  [
-   164.4,
+   162.5,
    "action",
    "tumble's trunk moves"
   ],
   [
-   164.52,
+   162.69,
+   "action",
+   "clover pops up"
+  ],
+  [
+   162.81,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   162.81,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   163.01,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   163.28,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   163.75,
+   "action",
+   "a star grows out of the gate and fills the picture"
+  ],
+  [
+   164.06,
+   "action",
+   "out of the flash"
+  ],
+  [
+   164.06,
+   "action",
+   "the sunburst turns"
+  ],
+  [
+   164.06,
+   "new place",
+   "the logo (main intro) INTRO 3: the logo"
+  ],
+  [
+   164.25,
+   "action",
+   "the badge pops"
+  ],
+  [
+   164.82,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   164.98,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   165.13,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   165.29,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   165.45,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   165.6,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   165.76,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   165.91,
+   "action",
+   "a letter drops in"
+  ],
+  [
+   165.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   165.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   165.95,
+   "action",
+   "ZOO slams in"
+  ],
+  [
+   166.25,
    "action",
    "a firework"
   ],
   [
-   164.7,
+   166.25,
+   "action",
+   "the rainbow draws on"
+  ],
+  [
+   166.41,
    "action",
    "a firework"
   ],
   [
-   164.7,
+   166.56,
+   "action",
+   "confetti"
+  ],
+  [
+   166.56,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   166.66,
+   "action",
+   "the O's bounce"
+  ],
+  [
+   166.87,
+   "action",
+   "Milo flies onto the badge"
+  ],
+  [
+   166.99,
+   "action",
+   "Milo does a roll"
+  ],
+  [
+   167.19,
+   "action",
+   "a firework"
+  ],
+  [
+   167.38,
+   "action",
+   "tumble pops up"
+  ],
+  [
+   167.69,
+   "action",
+   "sandy pops up"
+  ],
+  [
+   167.81,
+   "action",
+   "a firework"
+  ],
+  [
+   168.0,
+   "action",
+   "mango pops up"
+  ],
+  [
+   168.0,
+   "action",
+   "poppy pops up"
+  ],
+  [
+   168.32,
+   "action",
+   "clover pops up"
+  ],
+  [
+   168.32,
+   "action",
+   "tula pops up"
+  ],
+  [
+   168.44,
+   "action",
+   "a firework"
+  ],
+  [
+   168.63,
+   "action",
+   "hazel pops up"
+  ],
+  [
+   168.75,
    "action",
    "the letters do a wave"
   ],
   [
-   164.82,
+   168.91,
+   "action",
+   "a firework"
+  ],
+  [
+   169.38,
+   "action",
+   "a firework"
+  ],
+  [
+   169.38,
+   "new shot",
+   "the logo (main intro) INTRO 4: Milo says the name"
+  ],
+  [
+   169.5,
+   "action",
+   "T word lights up"
+  ],
+  [
+   169.51,
+   "action",
+   "a firework"
+  ],
+  [
+   169.63,
+   "action",
+   "A word lights up"
+  ],
+  [
+   170.22,
+   "action",
+   "Z word lights up"
+  ],
+  [
+   170.65,
+   "action",
+   "Milo flips"
+  ],
+  [
+   170.65,
+   "action",
+   "a firework"
+  ],
+  [
+   170.65,
+   "action",
+   "confetti"
+  ],
+  [
+   170.65,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   170.65,
+   "action",
+   "mango moves an arm"
+  ],
+  [
+   170.65,
+   "action",
+   "tumble's trunk moves"
+  ],
+  [
+   170.77,
+   "action",
+   "a firework"
+  ],
+  [
+   170.95,
+   "action",
+   "a firework"
+  ],
+  [
+   170.95,
+   "action",
+   "the letters do a wave"
+  ],
+  [
+   171.07,
    "action",
    "a firework"
   ]
  ],
  "song": {
   "T0": 19.545875,
-  "end": 122.0,
-  "bpm": 115.0,
-  "beat0": 0.342
+  "end": 128.7,
+  "bpm": 116.0,
+  "beat0": 0.142
  },
  "shots": [
   {
@@ -2343,59 +2646,59 @@
    "place": "zoo",
    "say": "How do you say hello? How do you say hello?",
    "t0": 19.545875,
-   "t1": 23.80091847826087,
-   "v0": 19.745874999999998,
-   "dur": 3.3099999999999996,
+   "t1": 23.567185344827585,
+   "v0": 19.865875,
+   "dur": 2.97,
    "words": [
     [
      "How",
      0.0,
-     0.3
+     0.08
     ],
     [
      "do",
-     0.33,
-     0.63
+     0.0,
+     0.16
     ],
     [
      "you",
-     0.67,
-     0.97
+     0.16,
+     0.28
     ],
     [
      "say",
-     1.0,
-     1.3
+     0.3,
+     0.48
     ],
     [
      "hello?",
-     1.34,
-     1.64
+     0.48,
+     0.88
     ],
     [
      "How",
-     1.67,
-     1.97
+     2.06,
+     2.14
     ],
     [
      "do",
-     2.0,
-     2.3
+     2.06,
+     2.24
     ],
     [
      "you",
-     2.34,
-     2.64
+     2.24,
+     2.34
     ],
     [
      "say",
-     2.67,
-     2.97
+     2.34,
+     2.52
     ],
     [
      "hello?",
-     3.01,
-     3.31
+     2.52,
+     2.97
     ]
    ],
    "part": 0,
@@ -2408,60 +2711,60 @@
   {
    "place": "zoo",
    "say": "All my friends at the zoo, come and say hello!",
-   "t0": 23.80091847826087,
-   "t1": 27.97483152173913,
-   "v0": 24.005875,
-   "dur": 4.06,
+   "t0": 23.567185344827585,
+   "t1": 27.705116379310343,
+   "v0": 23.785874999999997,
+   "dur": 3.74,
    "words": [
     [
      "All",
      0.0,
-     0.37
+     0.2
     ],
     [
      "my",
-     0.41,
-     0.78
+     0.2,
+     0.42
     ],
     [
      "friends",
-     0.82,
-     1.19
+     0.42,
+     0.9
     ],
     [
      "at",
-     1.23,
-     1.6
+     1.18,
+     1.28
     ],
     [
      "the",
-     1.64,
-     2.01
+     1.28,
+     1.46
     ],
     [
      "zoo,",
-     2.05,
-     2.42
+     1.46,
+     2.0
     ],
     [
      "come",
-     2.46,
-     2.83
+     2.24,
+     2.32
     ],
     [
      "and",
-     2.87,
-     3.24
+     2.28,
+     2.48
     ],
     [
      "say",
-     3.28,
-     3.65
+     2.58,
+     2.76
     ],
     [
      "hello!",
-     3.69,
-     4.06
+     2.76,
+     3.74
     ]
    ],
    "part": 0,
@@ -2474,40 +2777,40 @@
   {
    "place": "zoo",
    "say": "Wave your hand, high and low,",
-   "t0": 27.97483152173913,
-   "t1": 31.627005434782607,
-   "v0": 28.185875,
-   "dur": 3.129999999999999,
+   "t0": 27.705116379310343,
+   "t1": 31.8430474137931,
+   "v0": 27.905874999999998,
+   "dur": 3.790000000000001,
    "words": [
     [
      "Wave",
      0.0,
-     0.48
+     0.28
     ],
     [
      "your",
-     0.53,
-     1.01
+     0.28,
+     0.82
     ],
     [
      "hand,",
-     1.06,
-     1.54
+     0.82,
+     1.52
     ],
     [
      "high",
-     1.59,
-     2.07
-    ],
-    [
-     "and",
-     2.12,
+     2.32,
      2.6
     ],
     [
+     "and",
+     2.6,
+     2.94
+    ],
+    [
      "low,",
-     2.65,
-     3.13
+     2.94,
+     3.79
     ]
    ],
    "part": 0,
@@ -2520,55 +2823,55 @@
   {
    "place": "zoo",
    "say": "How do you say hello? Come on, let's go!",
-   "t0": 31.627005434782607,
-   "t1": 36.58352717391304,
-   "v0": 31.865875,
-   "dur": 4.75,
+   "t0": 31.8430474137931,
+   "t1": 36.205875,
+   "v0": 31.985875,
+   "dur": 4.220000000000001,
    "words": [
     [
      "How",
      0.0,
-     0.48
+     0.3
     ],
     [
      "do",
-     0.53,
-     1.01
+     0.3,
+     0.44
     ],
     [
      "you",
-     1.07,
-     1.55
+     0.44,
+     0.62
     ],
     [
      "say",
-     1.6,
-     2.08
+     0.62,
+     0.74
     ],
     [
      "hello?",
-     2.13,
-     2.61
+     0.74,
+     1.19
     ],
     [
      "Come",
-     2.67,
-     3.15
+     1.62,
+     1.9
     ],
     [
      "on,",
-     3.2,
-     3.68
+     1.9,
+     2.7
     ],
     [
      "let's",
-     3.73,
-     4.21
+     2.78,
+     3.08
     ],
     [
      "go!",
-     4.27,
-     4.75
+     3.08,
+     4.22
     ]
    ],
    "part": 0,
@@ -2581,40 +2884,40 @@
   {
    "place": "savanna",
    "say": "Tumble holds his trunk out so,",
-   "t0": 36.58352717391304,
-   "t1": 39.192222826086955,
-   "v0": 36.725875,
-   "dur": 2.3000000000000007,
+   "t0": 36.205875,
+   "t1": 38.049943965517244,
+   "v0": 36.205875,
+   "dur": 2.0199999999999996,
    "words": [
     [
      "Tumble",
      0.0,
-     0.35
+     0.28
     ],
     [
      "holds",
-     0.39,
-     0.74
+     0.28,
+     0.72
     ],
     [
      "his",
-     0.78,
-     1.13
+     0.72,
+     0.96
     ],
     [
      "trunk",
-     1.17,
-     1.52
+     0.96,
+     1.2
     ],
     [
      "out",
-     1.56,
-     1.91
+     1.2,
+     1.48
     ],
     [
      "so,",
-     1.95,
-     2.3
+     1.48,
+     2.02
     ]
    ],
    "part": 0,
@@ -2627,40 +2930,40 @@
   {
    "place": "savanna",
    "say": "Flaps his ears to say hello!",
-   "t0": 39.192222826086955,
-   "t1": 41.27917934782609,
-   "v0": 39.185874999999996,
-   "dur": 2.0700000000000003,
+   "t0": 38.049943965517244,
+   "t1": 40.37753017241379,
+   "v0": 38.265874999999994,
+   "dur": 2.0,
    "words": [
     [
      "Flaps",
      0.0,
-     0.32
+     0.24
     ],
     [
      "his",
-     0.35,
-     0.67
+     0.24,
+     0.52
     ],
     [
      "ears",
-     0.7,
-     1.02
+     0.52,
+     0.7
     ],
     [
      "to",
-     1.05,
-     1.36
+     0.7,
+     0.9
     ],
     [
      "say",
-     1.4,
-     1.72
+     0.9,
+     1.16
     ],
     [
      "hello!",
-     1.75,
-     2.07
+     1.16,
+     2.0
     ]
    ],
    "part": 0,
@@ -2673,40 +2976,40 @@
   {
    "place": "jungle",
    "say": "Mango gives a great big hug,",
-   "t0": 41.27917934782609,
-   "t1": 43.10526630434782,
-   "v0": 41.285875,
-   "dur": 1.7100000000000009,
+   "t0": 40.37753017241379,
+   "t1": 42.187875,
+   "v0": 40.385875,
+   "dur": 1.8200000000000003,
    "words": [
     [
      "Mango",
      0.0,
-     0.26
+     0.22
     ],
     [
      "gives",
-     0.29,
-     0.55
+     0.22,
+     0.68
     ],
     [
      "a",
-     0.58,
-     0.84
+     0.68,
+     0.9
     ],
     [
      "great",
-     0.87,
-     1.13
+     0.9,
+     1.18
     ],
     [
      "big",
-     1.16,
-     1.42
+     1.18,
+     1.4
     ],
     [
      "hug,",
-     1.45,
-     1.71
+     1.4,
+     1.82
     ]
    ],
    "part": 0,
@@ -2719,40 +3022,40 @@
   {
    "place": "jungle",
    "say": "Warm and cozy, nice and snug!",
-   "t0": 43.10526630434782,
-   "t1": 45.192222826086955,
-   "v0": 43.12587499999999,
-   "dur": 2.2200000000000024,
+   "t0": 42.187875,
+   "t1": 44.25684051724138,
+   "v0": 42.405874999999995,
+   "dur": 1.9600000000000009,
    "words": [
     [
      "Warm",
      0.0,
-     0.34
+     0.2
     ],
     [
      "and",
-     0.38,
-     0.72
+     0.2,
+     0.44
     ],
     [
      "cozy,",
-     0.75,
-     1.09
+     0.44,
+     1.02
     ],
     [
      "nice",
-     1.13,
-     1.47
+     1.04,
+     1.2
     ],
     [
      "and",
-     1.51,
-     1.85
+     1.2,
+     1.44
     ],
     [
      "snug!",
-     1.88,
-     2.22
+     1.44,
+     1.96
     ]
    ],
    "part": 0,
@@ -2765,40 +3068,40 @@
   {
    "place": "zoo",
    "say": "Who is here? Who is here?",
-   "t0": 45.192222826086955,
-   "t1": 49.36613586956521,
-   "v0": 45.405874999999995,
-   "dur": 3.8900000000000006,
+   "t0": 44.25684051724138,
+   "t1": 48.65339224137931,
+   "v0": 44.445875,
+   "dur": 4.020000000000003,
    "words": [
     [
      "Who",
      0.0,
-     0.59
+     0.34
     ],
     [
      "is",
-     0.66,
-     1.25
+     0.34,
+     1.02
     ],
     [
      "here?",
-     1.32,
-     1.91
+     1.02,
+     1.98
     ],
     [
      "Who",
-     1.98,
-     2.57
+     2.04,
+     2.44
     ],
     [
      "is",
-     2.64,
-     3.23
+     2.44,
+     3.06
     ],
     [
      "here?",
-     3.3,
-     3.89
+     3.06,
+     4.02
     ]
    ],
    "part": 0,
@@ -2811,40 +3114,40 @@
   {
    "place": "zoo",
    "say": "Wave to me, who is here?",
-   "t0": 49.36613586956521,
-   "t1": 52.757440217391306,
-   "v0": 49.525875,
-   "dur": 3.400000000000002,
+   "t0": 48.65339224137931,
+   "t1": 54.3430474137931,
+   "v0": 48.645875000000004,
+   "dur": 4.719999999999999,
    "words": [
     [
      "Wave",
      0.0,
-     0.52
+     0.32
     ],
     [
      "to",
-     0.58,
-     1.1
+     0.32,
+     0.74
     ],
     [
      "me,",
-     1.15,
-     1.67
+     0.74,
+     1.6
     ],
     [
      "who",
-     1.73,
-     2.25
+     2.34,
+     2.42
     ],
     [
      "is",
-     2.31,
-     2.83
+     2.34,
+     3.02
     ],
     [
      "here?",
-     2.88,
-     3.4
+     3.02,
+     4.72
     ]
    ],
    "part": 0,
@@ -2857,60 +3160,60 @@
   {
    "place": "meadow",
    "say": "How do you say hello? How do you say hello?",
-   "t0": 52.757440217391306,
-   "t1": 57.19222282608695,
-   "v0": 52.98587499999999,
-   "dur": 3.450000000000003,
+   "t0": 54.3430474137931,
+   "t1": 58.73959913793104,
+   "v0": 54.505875,
+   "dur": 3.479999999999997,
    "words": [
     [
      "How",
      0.0,
-     0.31
+     0.5
     ],
     [
      "do",
-     0.35,
+     0.5,
      0.66
     ],
     [
      "you",
-     0.7,
-     1.01
+     0.66,
+     0.8
     ],
     [
      "say",
-     1.04,
-     1.36
+     0.8,
+     1.0
     ],
     [
      "hello?",
-     1.39,
-     1.71
+     1.0,
+     1.5
     ],
     [
      "How",
-     1.74,
-     2.05
+     2.4,
+     2.56
     ],
     [
      "do",
-     2.09,
-     2.4
+     2.56,
+     2.7
     ],
     [
      "you",
-     2.44,
-     2.75
+     2.7,
+     2.82
     ],
     [
      "say",
-     2.78,
-     3.1
+     2.82,
+     3.08
     ],
     [
      "hello?",
-     3.13,
-     3.45
+     3.08,
+     3.48
     ]
    ],
    "part": 0,
@@ -2923,60 +3226,60 @@
   {
    "place": "meadow",
    "say": "All my friends at the zoo, come and say hello!",
-   "t0": 57.19222282608695,
-   "t1": 61.36613586956521,
-   "v0": 57.325874999999996,
-   "dur": 4.18,
+   "t0": 58.73959913793104,
+   "t1": 62.8775301724138,
+   "v0": 58.885875,
+   "dur": 4.099999999999994,
    "words": [
     [
      "All",
      0.0,
-     0.38
+     0.28
     ],
     [
      "my",
-     0.42,
-     0.8
+     0.28,
+     0.5
     ],
     [
      "friends",
-     0.84,
-     1.22
+     0.5,
+     0.98
     ],
     [
      "at",
-     1.27,
-     1.65
+     0.98,
+     1.36
     ],
     [
      "the",
-     1.69,
-     2.07
+     1.36,
+     1.56
     ],
     [
      "zoo,",
-     2.11,
-     2.49
+     1.56,
+     2.1
     ],
     [
      "come",
-     2.53,
-     2.91
+     2.16,
+     2.32
     ],
     [
      "and",
-     2.95,
-     3.33
+     2.32,
+     2.6
     ],
     [
      "say",
-     3.38,
-     3.76
+     2.6,
+     2.84
     ],
     [
      "hello!",
-     3.8,
-     4.18
+     2.84,
+     4.1
     ]
    ],
    "part": 0,
@@ -2989,40 +3292,40 @@
   {
    "place": "meadow",
    "say": "Wave your hand, high and low,",
-   "t0": 61.36613586956521,
-   "t1": 65.27917934782609,
-   "v0": 61.565875000000005,
-   "dur": 3.0899999999999963,
+   "t0": 62.8775301724138,
+   "t1": 67.01546120689656,
+   "v0": 63.045874999999995,
+   "dur": 3.780000000000001,
    "words": [
     [
      "Wave",
      0.0,
-     0.47
+     0.38
     ],
     [
      "your",
-     0.52,
-     0.99
+     0.38,
+     0.84
     ],
     [
      "hand,",
-     1.05,
-     1.52
+     0.84,
+     1.79
     ],
     [
      "high",
-     1.57,
-     2.04
+     2.22,
+     2.66
     ],
     [
      "and",
-     2.09,
-     2.56
+     2.66,
+     3.0
     ],
     [
      "low,",
-     2.62,
-     3.09
+     3.0,
+     3.78
     ]
    ],
    "part": 0,
@@ -3035,55 +3338,55 @@
   {
    "place": "meadow",
    "say": "How do you say hello? Come on, let's go!",
-   "t0": 65.27917934782609,
-   "t1": 69.97483152173912,
-   "v0": 65.405875,
-   "dur": 4.289999999999999,
+   "t0": 67.01546120689656,
+   "t1": 71.15339224137932,
+   "v0": 67.085875,
+   "dur": 4.160000000000004,
    "words": [
     [
      "How",
      0.0,
-     0.43
+     0.38
     ],
     [
      "do",
-     0.48,
-     0.92
+     0.38,
+     0.5
     ],
     [
      "you",
-     0.96,
-     1.4
+     0.5,
+     0.66
     ],
     [
      "say",
-     1.45,
-     1.88
+     0.66,
+     0.82
     ],
     [
      "hello?",
-     1.93,
-     2.36
+     0.82,
+     1.22
     ],
     [
      "Come",
-     2.41,
-     2.85
+     1.7,
+     2.0
     ],
     [
      "on,",
-     2.89,
-     3.33
+     2.0,
+     2.7
     ],
     [
      "let's",
-     3.38,
-     3.81
+     2.78,
+     3.16
     ],
     [
      "go!",
-     3.86,
-     4.29
+     3.16,
+     4.16
     ]
    ],
    "part": 0,
@@ -3096,40 +3399,40 @@
   {
    "place": "dunes",
    "say": "Sandy the camel, soft and slow,",
-   "t0": 69.97483152173912,
-   "t1": 72.32265760869565,
-   "v0": 70.105875,
-   "dur": 2.1400000000000006,
+   "t0": 71.15339224137932,
+   "t1": 73.48097844827586,
+   "v0": 71.245875,
+   "dur": 2.1299999999999955,
    "words": [
     [
      "Sandy",
      0.0,
-     0.33
+     0.42
     ],
     [
      "the",
-     0.36,
-     0.69
+     0.42,
+     0.64
     ],
     [
      "camel,",
-     0.73,
-     1.05
+     0.64,
+     1.06
     ],
     [
      "soft",
-     1.09,
-     1.42
+     1.16,
+     1.38
     ],
     [
      "and",
-     1.45,
-     1.78
+     1.38,
+     1.58
     ],
     [
      "slow,",
-     1.82,
-     2.14
+     1.58,
+     2.13
     ]
    ],
    "part": 0,
@@ -3142,40 +3445,40 @@
   {
    "place": "dunes",
    "say": "Blows a puff to say hello!",
-   "t0": 72.32265760869565,
-   "t1": 74.67048369565217,
-   "v0": 72.545875,
-   "dur": 2.0799999999999983,
+   "t0": 73.48097844827586,
+   "t1": 75.29132327586207,
+   "v0": 73.505875,
+   "dur": 1.7999999999999972,
    "words": [
     [
      "Blows",
      0.0,
-     0.32
+     0.16
     ],
     [
      "a",
-     0.35,
-     0.67
+     0.16,
+     0.38
     ],
     [
      "puff",
-     0.71,
-     1.02
+     0.46,
+     0.56
     ],
     [
      "to",
-     1.06,
-     1.38
+     0.56,
+     0.8
     ],
     [
      "say",
-     1.41,
-     1.73
+     0.8,
+     1.12
     ],
     [
      "hello!",
-     1.77,
-     2.08
+     1.12,
+     1.8
     ]
    ],
    "part": 0,
@@ -3188,45 +3491,45 @@
   {
    "place": "arctic",
    "say": "Poppy the polar bear, white as snow,",
-   "t0": 74.67048369565217,
-   "t1": 76.49657065217392,
-   "v0": 74.665875,
-   "dur": 1.9000000000000057,
+   "t0": 75.29132327586207,
+   "t1": 77.585875,
+   "v0": 75.525875,
+   "dur": 2.0600000000000023,
    "words": [
     [
      "Poppy",
      0.0,
-     0.25
+     0.18
     ],
     [
      "the",
-     0.28,
-     0.52
+     0.18,
+     0.34
     ],
     [
      "polar",
-     0.55,
-     0.8
+     0.34,
+     0.6
     ],
     [
      "bear,",
-     0.83,
-     1.08
+     0.6,
+     0.86
     ],
     [
      "white",
-     1.1,
-     1.35
+     1.04,
+     1.24
     ],
     [
      "as",
-     1.38,
-     1.63
+     1.24,
+     1.48
     ],
     [
      "snow,",
-     1.65,
-     1.9
+     1.48,
+     2.06
     ]
    ],
    "part": 0,
@@ -3239,40 +3542,40 @@
   {
    "place": "arctic",
    "say": "Nose to nose is her hello!",
-   "t0": 76.49657065217392,
-   "t1": 78.58352717391304,
-   "v0": 76.745875,
-   "dur": 2.029999999999994,
+   "t0": 77.585875,
+   "t1": 79.42925431034483,
+   "v0": 77.605875,
+   "dur": 1.8599999999999994,
    "words": [
     [
      "Nose",
      0.0,
-     0.31
+     0.14
     ],
     [
      "to",
-     0.34,
-     0.65
+     0.14,
+     0.34
     ],
     [
      "nose",
-     0.69,
-     1.0
+     0.34,
+     0.54
     ],
     [
      "is",
-     1.03,
-     1.34
+     0.86,
+     0.96
     ],
     [
      "her",
-     1.37,
-     1.68
+     0.96,
+     1.16
     ],
     [
      "hello!",
-     1.72,
-     2.03
+     1.16,
+     1.86
     ]
    ],
    "part": 0,
@@ -3285,40 +3588,40 @@
   {
    "place": "savanna",
    "say": "Flap your ears! (Flap, flap, flap!)",
-   "t0": 78.58352717391304,
-   "t1": 80.67048369565217,
-   "v0": 78.805875,
-   "dur": 1.8900000000000006,
+   "t0": 79.42925431034483,
+   "t1": 81.49821982758621,
+   "v0": 79.625875,
+   "dur": 2.039999999999999,
    "words": [
     [
      "Flap",
      0.0,
-     0.29
+     0.26
     ],
     [
      "your",
-     0.32,
-     0.61
+     0.26,
+     0.46
     ],
     [
      "ears!",
-     0.64,
-     0.93
+     0.46,
+     1.06
     ],
     [
      "(Flap,",
-     0.96,
-     1.25
+     1.06,
+     1.46
     ],
     [
      "flap,",
-     1.28,
-     1.57
+     1.46,
+     1.56
     ],
     [
      "flap!)",
-     1.6,
-     1.89
+     1.72,
+     2.04
     ]
    ],
    "part": 0,
@@ -3331,35 +3634,35 @@
   {
    "place": "jungle",
    "say": "Hug yourself! (Hug, hug, hug!)",
-   "t0": 80.67048369565217,
-   "t1": 82.7574402173913,
-   "v0": 80.905875,
-   "dur": 1.9600000000000009,
+   "t0": 81.49821982758621,
+   "t1": 83.56718534482758,
+   "v0": 81.745875,
+   "dur": 1.8599999999999994,
    "words": [
     [
      "Hug",
      0.0,
-     0.36
+     0.1
     ],
     [
      "yourself!",
-     0.4,
-     0.76
+     0.1,
+     0.98
     ],
     [
      "(Hug,",
-     0.8,
-     1.16
+     1.02,
+     1.22
     ],
     [
      "hug,",
-     1.2,
-     1.56
+     1.26,
+     1.42
     ],
     [
      "hug!)",
-     1.6,
-     1.96
+     1.62,
+     1.86
     ]
    ],
    "part": 0,
@@ -3372,40 +3675,40 @@
   {
    "place": "dunes",
    "say": "Blow the air! (Puff, puff, puff!)",
-   "t0": 82.7574402173913,
-   "t1": 84.58352717391304,
-   "v0": 82.985875,
-   "dur": 1.769999999999996,
+   "t0": 83.56718534482758,
+   "t1": 85.63615086206896,
+   "v0": 83.805875,
+   "dur": 1.9200000000000017,
    "words": [
     [
      "Blow",
      0.0,
-     0.27
+     0.1
     ],
     [
      "the",
-     0.3,
-     0.57
+     0.1,
+     0.42
     ],
     [
      "air!",
-     0.6,
-     0.87
+     0.42,
+     0.98
     ],
     [
      "(Puff,",
-     0.9,
-     1.17
+     0.98,
+     1.3
     ],
     [
      "puff,",
-     1.2,
-     1.47
+     1.34,
+     1.44
     ],
     [
      "puff!)",
-     1.5,
-     1.77
+     1.56,
+     1.92
     ]
    ],
    "part": 0,
@@ -3418,45 +3721,45 @@
   {
    "place": "zoo",
    "say": "Touch your nose, then touch your toes!",
-   "t0": 84.58352717391304,
-   "t1": 86.93135326086956,
-   "v0": 84.825875,
-   "dur": 2.230000000000004,
+   "t0": 85.63615086206896,
+   "t1": 87.96373706896551,
+   "v0": 85.84587499999999,
+   "dur": 1.9399999999999977,
    "words": [
     [
      "Touch",
      0.0,
-     0.29
+     0.18
     ],
     [
      "your",
-     0.32,
-     0.61
+     0.18,
+     0.4
     ],
     [
      "nose,",
-     0.65,
-     0.94
+     0.4,
+     0.68
     ],
     [
      "then",
-     0.97,
-     1.26
+     0.82,
+     0.96
     ],
     [
      "touch",
-     1.29,
-     1.58
+     0.96,
+     1.26
     ],
     [
      "your",
-     1.61,
-     1.9
+     1.26,
+     1.44
     ],
     [
      "toes!",
-     1.94,
-     2.23
+     1.44,
+     1.94
     ]
    ],
    "part": 0,
@@ -3467,37 +3770,67 @@
    "sung": true
   },
   {
+   "place": "meadow",
+   "say": "",
+   "t0": 87.96373706896551,
+   "t1": 91.32580603448275,
+   "v0": 87.96373706896551,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "dance break 1",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "meadow",
+   "say": "",
+   "t0": 91.32580603448275,
+   "t1": 94.68787499999999,
+   "v0": 91.32580603448275,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "dance break 2",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
    "place": "farm",
    "say": "Clover hears her mama call,",
-   "t0": 86.93135326086956,
-   "t1": 89.01830978260868,
-   "v0": 87.14587499999999,
-   "dur": 2.0200000000000102,
+   "t0": 94.68787499999999,
+   "t1": 98.3085646551724,
+   "v0": 95.00587499999999,
+   "dur": 3.220000000000013,
    "words": [
     [
      "Clover",
      0.0,
-     0.37
+     1.58
     ],
     [
      "hears",
-     0.41,
-     0.78
+     1.58,
+     1.88
     ],
     [
      "her",
-     0.82,
-     1.19
+     1.88,
+     2.12
     ],
     [
      "mama",
-     1.24,
-     1.61
+     2.12,
+     2.5
     ],
     [
      "call,",
-     1.65,
-     2.02
+     2.5,
+     3.22
     ]
    ],
    "part": 0,
@@ -3510,45 +3843,45 @@
   {
    "place": "farm",
    "say": "Knows that baa the best of all!",
-   "t0": 89.01830978260868,
-   "t1": 91.10526630434782,
-   "v0": 89.225875,
-   "dur": 2.049999999999997,
+   "t0": 98.3085646551724,
+   "t1": 100.36587499999999,
+   "v0": 98.405875,
+   "dur": 1.9599999999999937,
    "words": [
     [
      "Knows",
      0.0,
-     0.27
+     0.08
     ],
     [
      "that",
-     0.3,
-     0.56
+     0.06,
+     0.3
     ],
     [
      "baa",
-     0.59,
-     0.86
+     0.4,
+     0.58
     ],
     [
      "the",
-     0.89,
-     1.16
+     0.58,
+     0.76
     ],
     [
      "best",
-     1.19,
-     1.46
+     0.76,
+     1.12
     ],
     [
      "of",
-     1.49,
-     1.75
+     1.26,
+     1.36
     ],
     [
      "all!",
-     1.78,
-     2.05
+     1.36,
+     1.96
     ]
    ],
    "part": 0,
@@ -3561,40 +3894,40 @@
   {
    "place": "nightforest",
    "say": "Hazel the hedgehog, nose up high,",
-   "t0": 91.10526630434782,
-   "t1": 93.19222282608695,
-   "v0": 91.305875,
-   "dur": 1.5699999999999932,
+   "t0": 100.36587499999999,
+   "t1": 102.18787499999999,
+   "v0": 100.36587499999999,
+   "dur": 1.940000000000012,
    "words": [
     [
      "Hazel",
      0.0,
-     0.24
+     0.22
     ],
     [
      "the",
-     0.27,
-     0.51
+     0.22,
+     0.36
     ],
     [
      "hedgehog,",
-     0.53,
-     0.77
+     0.36,
+     0.91
     ],
     [
      "nose",
-     0.8,
-     1.04
+     1.06,
+     1.18
     ],
     [
      "up",
-     1.07,
-     1.31
+     1.18,
+     1.46
     ],
     [
      "high,",
-     1.33,
-     1.57
+     1.46,
+     1.94
     ]
    ],
    "part": 0,
@@ -3607,45 +3940,45 @@
   {
    "place": "nightforest",
    "say": "Sniffs the air as friends go by!",
-   "t0": 93.19222282608695,
-   "t1": 95.54004891304346,
-   "v0": 93.325875,
-   "dur": 2.1299999999999955,
+   "t0": 102.18787499999999,
+   "t1": 104.25684051724137,
+   "v0": 102.405875,
+   "dur": 2.0400000000000063,
    "words": [
     [
      "Sniffs",
      0.0,
-     0.28
+     0.16
     ],
     [
      "the",
-     0.31,
-     0.59
+     0.16,
+     0.46
     ],
     [
      "air",
-     0.62,
-     0.89
+     0.46,
+     0.76
     ],
     [
      "as",
-     0.93,
-     1.2
+     0.76,
+     0.96
     ],
     [
      "friends",
-     1.23,
-     1.51
+     0.96,
+     1.2
     ],
     [
      "go",
-     1.54,
-     1.82
+     1.2,
+     1.44
     ],
     [
      "by!",
-     1.85,
-     2.13
+     1.44,
+     2.04
     ]
    ],
    "part": 0,
@@ -3658,40 +3991,40 @@
   {
    "place": "zoo_eve",
    "say": "Who is here? Who is here?",
-   "t0": 95.54004891304346,
-   "t1": 99.45309239130434,
-   "v0": 95.86587499999999,
-   "dur": 3.6400000000000006,
+   "t0": 104.25684051724137,
+   "t1": 108.39477155172413,
+   "v0": 104.445875,
+   "dur": 3.9799999999999898,
    "words": [
     [
      "Who",
      0.0,
-     0.56
+     0.3
     ],
     [
      "is",
-     0.62,
-     1.17
+     0.3,
+     1.02
     ],
     [
      "here?",
-     1.23,
-     1.79
+     1.02,
+     1.77
     ],
     [
      "Who",
-     1.85,
-     2.4
+     2.04,
+     2.38
     ],
     [
      "is",
-     2.47,
-     3.02
+     2.38,
+     3.06
     ],
     [
      "here?",
-     3.08,
-     3.64
+     3.06,
+     3.98
     ]
    ],
    "part": 0,
@@ -3704,45 +4037,45 @@
   {
    "place": "zoo_eve",
    "say": "It is you! Yes, you are here!",
-   "t0": 99.45309239130434,
-   "t1": 111.45309239130434,
-   "v0": 99.64587499999999,
-   "dur": 3.3300000000000125,
+   "t0": 108.39477155172413,
+   "t1": 112.27408189655172,
+   "v0": 108.525875,
+   "dur": 3.4799999999999898,
    "words": [
     [
      "It",
      0.0,
-     0.43
+     0.42
     ],
     [
      "is",
-     0.48,
-     0.92
+     0.42,
+     1.02
     ],
     [
      "you!",
-     0.97,
-     1.4
+     1.02,
+     1.68
     ],
     [
      "Yes,",
-     1.45,
-     1.88
+     1.68,
+     2.12
     ],
     [
      "you",
-     1.93,
-     2.37
+     2.28,
+     2.48
     ],
     [
      "are",
-     2.41,
-     2.85
+     2.48,
+     3.08
     ],
     [
      "here!",
-     2.9,
-     3.33
+     3.08,
+     3.48
     ]
    ],
    "part": 0,
@@ -3754,61 +4087,76 @@
   },
   {
    "place": "zoo_eve",
+   "say": "",
+   "t0": 112.27408189655172,
+   "t1": 116.92925431034483,
+   "v0": 112.27408189655172,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "get ready",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "zoo_eve",
    "say": "How do you say hello? How do you say hello?",
-   "t0": 111.45309239130434,
-   "t1": 115.6270054347826,
-   "v0": 111.59587499999999,
-   "dur": 3.1899999999999977,
+   "t0": 116.92925431034483,
+   "t1": 120.80856465517242,
+   "v0": 117.045875,
+   "dur": 2.980000000000004,
    "words": [
     [
      "How",
      0.0,
-     0.29
+     0.08
     ],
     [
      "do",
-     0.32,
-     0.61
+     0.0,
+     0.2
     ],
     [
      "you",
-     0.65,
-     0.94
+     0.2,
+     0.32
     ],
     [
      "say",
-     0.97,
-     1.26
+     0.32,
+     0.58
     ],
     [
      "hello?",
-     1.29,
-     1.58
+     0.58,
+     1.08
     ],
     [
      "How",
-     1.61,
-     1.9
+     2.08,
+     2.16
     ],
     [
      "do",
-     1.93,
-     2.22
+     2.08,
+     2.24
     ],
     [
      "you",
-     2.26,
-     2.55
+     2.24,
+     2.4
     ],
     [
      "say",
-     2.58,
-     2.87
+     2.44,
+     2.58
     ],
     [
      "hello?",
-     2.9,
-     3.19
+     2.58,
+     2.98
     ]
    ],
    "part": 0,
@@ -3821,60 +4169,60 @@
   {
    "place": "zoo_eve",
    "say": "All my friends at the zoo, come and say hello!",
-   "t0": 115.6270054347826,
-   "t1": 119.80091847826085,
-   "v0": 115.81587499999999,
-   "dur": 4.1200000000000045,
+   "t0": 120.80856465517242,
+   "t1": 124.94649568965517,
+   "v0": 121.00587499999999,
+   "dur": 3.940000000000012,
    "words": [
     [
      "All",
      0.0,
-     0.38
+     0.22
     ],
     [
      "my",
-     0.42,
-     0.79
+     0.22,
+     0.44
     ],
     [
      "friends",
-     0.83,
-     1.21
+     0.44,
+     0.9
     ],
     [
      "at",
-     1.25,
-     1.62
+     0.9,
+     1.28
     ],
     [
      "the",
-     1.67,
-     2.04
+     1.28,
+     1.48
     ],
     [
      "zoo,",
-     2.08,
-     2.46
+     1.48,
+     2.0
     ],
     [
      "come",
-     2.5,
-     2.87
+     2.18,
+     2.3
     ],
     [
      "and",
-     2.91,
-     3.29
+     2.3,
+     2.52
     ],
     [
      "say",
-     3.33,
-     3.7
+     2.52,
+     2.78
     ],
     [
      "hello!",
-     3.75,
-     4.12
+     2.78,
+     3.94
     ]
    ],
    "part": 0,
@@ -3887,40 +4235,40 @@
   {
    "place": "zoo_eve",
    "say": "Wave your hand, high and low,",
-   "t0": 119.80091847826085,
-   "t1": 123.45309239130434,
-   "v0": 119.975875,
-   "dur": 3.1099999999999994,
+   "t0": 124.94649568965517,
+   "t1": 128.82580603448275,
+   "v0": 125.125875,
+   "dur": 3.8799999999999955,
    "words": [
     [
      "Wave",
      0.0,
-     0.48
+     0.26
     ],
     [
      "your",
-     0.53,
-     1.0
+     0.26,
+     0.88
     ],
     [
      "hand,",
-     1.06,
+     0.88,
      1.53
     ],
     [
      "high",
-     1.58,
-     2.06
+     2.12,
+     2.62
     ],
     [
      "and",
-     2.11,
-     2.58
+     2.62,
+     2.98
     ],
     [
      "low,",
-     2.64,
-     3.11
+     2.98,
+     3.88
     ]
    ],
    "part": 0,
@@ -3933,60 +4281,60 @@
   {
    "place": "zoo_eve",
    "say": "How do you say hello? Come and sing with me!",
-   "t0": 123.45309239130434,
-   "t1": 127.887875,
-   "v0": 123.695875,
-   "dur": 3.8799999999999955,
+   "t0": 128.82580603448275,
+   "t1": 132.96373706896551,
+   "v0": 129.05587500000001,
+   "dur": 4.089999999999989,
    "words": [
     [
      "How",
      0.0,
-     0.35
+     0.45
     ],
     [
      "do",
-     0.39,
-     0.75
+     0.45,
+     0.61
     ],
     [
      "you",
-     0.79,
-     1.14
+     0.61,
+     0.79
     ],
     [
      "say",
-     1.18,
-     1.53
+     0.79,
+     0.93
     ],
     [
      "hello?",
-     1.57,
-     1.92
+     0.93,
+     1.38
     ],
     [
      "Come",
-     1.96,
-     2.31
+     1.83,
+     2.01
     ],
     [
      "and",
-     2.35,
-     2.71
+     2.01,
+     2.27
     ],
     [
      "sing",
-     2.75,
-     3.1
+     2.27,
+     2.61
     ],
     [
      "with",
-     3.14,
-     3.49
+     2.61,
+     3.01
     ],
     [
      "me!",
-     3.53,
-     3.88
+     3.01,
+     4.09
     ]
    ],
    "part": 0,
@@ -3999,35 +4347,35 @@
   {
    "place": "zoo_eve",
    "say": "Hello, hello, hello to you!",
-   "t0": 127.887875,
-   "t1": 141.545875,
-   "v0": 128.035875,
-   "dur": 7.25,
+   "t0": 132.96373706896551,
+   "t1": 137.10166810344828,
+   "v0": 133.145875,
+   "dur": 3.719999999999999,
    "words": [
     [
      "Hello,",
      0.0,
-     1.33
+     1.0
     ],
     [
      "hello,",
-     1.48,
-     2.81
+     1.16,
+     2.1
     ],
     [
      "hello",
-     2.96,
-     4.29
+     2.1,
+     2.6
     ],
     [
      "to",
-     4.44,
-     5.77
+     2.6,
+     3.02
     ],
     [
      "you!",
-     5.92,
-     7.25
+     3.02,
+     3.72
     ]
    ],
    "part": 0,
@@ -4039,10 +4387,55 @@
   },
   {
    "place": "zoo_eve",
+   "say": "",
+   "t0": 137.10166810344828,
+   "t1": 140.7223577586207,
+   "v0": 137.10166810344828,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "ending 1",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "zoo_eve",
+   "say": "",
+   "t0": 140.7223577586207,
+   "t1": 144.3430474137931,
+   "v0": 140.7223577586207,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "ending 2",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "zoo_eve",
+   "say": "",
+   "t0": 144.3430474137931,
+   "t1": 148.24587499999998,
+   "v0": 144.3430474137931,
+   "dur": 0,
+   "words": [],
+   "part": 0,
+   "q": false,
+   "tag": "ending 3",
+   "who": "milo",
+   "beat": "",
+   "sung": true
+  },
+  {
+   "place": "zoo_eve",
    "say": "Thank you, friends! If you like The Animated Zoo, don't forget to like and subscribe, to keep supporting our zoo friends. See you next time!",
-   "t0": 141.895875,
-   "t1": 151.25,
-   "v0": 142.015875,
+   "t0": 148.59587499999998,
+   "t1": 157.8125,
+   "v0": 148.71587499999998,
    "dur": 8.858,
    "words": [
     [
@@ -4181,9 +4574,9 @@
   {
    "place": "intro_gate",
    "say": "",
-   "t0": 151.25,
-   "t1": 154.6875,
-   "v0": 151.875,
+   "t0": 157.8125,
+   "t1": 160.9375,
+   "v0": 158.125,
    "dur": 2.5,
    "words": [],
    "part": 0,
@@ -4196,9 +4589,9 @@
   {
    "place": "intro_gate",
    "say": "",
-   "t0": 154.6875,
-   "t1": 157.8125,
-   "v0": 155.0,
+   "t0": 160.9375,
+   "t1": 164.0625,
+   "v0": 161.25,
    "dur": 2.5,
    "words": [],
    "part": 0,
@@ -4211,9 +4604,9 @@
   {
    "place": "intro_logo",
    "say": "",
-   "t0": 157.8125,
-   "t1": 163.125,
-   "v0": 158.125,
+   "t0": 164.0625,
+   "t1": 169.375,
+   "v0": 164.375,
    "dur": 5.0,
    "words": [],
    "part": 0,
@@ -4226,9 +4619,9 @@
   {
    "place": "intro_logo",
    "say": "The Animated Zoo!",
-   "t0": 163.125,
-   "t1": 165.79587500000002,
-   "v0": 163.245,
+   "t0": 169.375,
+   "t1": 172.04587500000002,
+   "v0": 169.495,
    "dur": 1.150875,
    "words": [
     [

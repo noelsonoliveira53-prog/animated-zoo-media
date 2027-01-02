@@ -1,6 +1,6 @@
 """zm_ep02 - Sing With Milo (the 2D song series): "How Do You Say Hello? Animal Hello Song! Sing With Milo".
 Built Dec 23 2026 by the daily song task (docs/SONG_RUN.md). The song is SUNG by the song engine on the PC (songs/zm_ep02.song.json); song_timing.py
-measures its words and beats. Shape: Milo's spoken hook question, the main intro, the song (a question chorus, a new place for every friend, a
+measures its words and beats (Jan 1 2027: take a, seed 2101, 33 of 33 lines heard; one repeated 8.3 s phrase cut from the ending). Shape: Milo's spoken hook question, the main intro, the song (a question chorus, a new place for every friend, a
 call-and-response bridge), the like-and-subscribe goodbye, the main intro. No Short is cut from a song (CLAUDE.md).
 
 FACTS, read at the source on Dec 23 2026, about 3:45 AM ET, by the session's page reader (quotes are what it returned):
@@ -36,8 +36,8 @@ ALL = FRIENDS + ["milo"]
 
 def group(y=935, milo=(1640, 440, .6)):
     """Everybody in a row (the main intro's order), Hazel in front, Milo flying at the right."""
-    return [("mango", "monkey", 175, y, .5), ("tumble", "tumble", 420, y, .5), ("poppy", "bear", 830, y - 5, .42), ("clover", "lamb", 1105, y, .42, True),
-            ("sandy", "calf", 1345, y, .45), ("tula", "turtle", 1715, y + 8, .42, True), ("hazel", "hedgehog", 985, y + 42, .4),
+    return [("mango", "monkey", 188, y, .5), ("tumble", "tumble", 420, y, .5), ("poppy", "bear", 812, y - 5, .42), ("clover", "lamb", 1140, y, .42, True),
+            ("sandy", "calf", 1385, y, .45), ("tula", "turtle", 1738, y + 8, .42, True), ("hazel", "hedgehog", 985, y + 42, .4),
             ("milo", "milo", milo[0], milo[1], milo[2], False, True)]
 
 
@@ -61,8 +61,10 @@ SWAY = lambda *who, deg=4, at="b:0": [("sway", at, w, deg) for w in who]
 JUMP = lambda who, at, amp=90, n=1: ("to", at, "#{p}" + who, {"y": f"-={amp}", "duration": .2, "yoyo": True, "repeat": 2 * n - 1, "ease": "power2.out"}, f"{who} jumps")
 TRUNK = lambda at, deg, who="tumble", d=.4: ("trunk", at, who, deg, d)
 EARS = lambda at, who="tumble", n=5, d=.15: ("to", at, "#{p}%s-ear" % who, {"scaleX": .62, "svgOrigin": EAR if who == "tumble" else MEAR, "duration": d, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} flaps an ear")
-WAVE = lambda at, side="r", who="mango", n=5, lo=-105, hi=-150: ("fromto", at, "#{p}%s-a%s" % (who, side), {"rotation": lo, "svgOrigin": ("58" if side == "r" else "-58") + " -206"},
-                                                                    {"rotation": hi, "duration": .26, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} waves")
+# Mango waves with the arm on the open side, a little longer: the other one hides behind his head and Tumble (stills, Jan 1 2027)
+WO = {"svgOrigin": "-58 -206", "scaleY": 1.35}
+WAVE = lambda at, n=5, who="mango": ("fromto", at, "#{p}%s-al" % who, {"rotation": 78, **WO}, {"rotation": 112, **WO, "duration": .26, "yoyo": True, "repeat": n, "ease": "sine.inOut"}, f"{who} waves")
+HAND = lambda at, deg, who="mango": ("to", at, "#{p}%s-al" % who, {"rotation": deg, **WO, "duration": .3, "ease": "back.out(1.6)"}, f"{who}'s hand")
 GLIDE = lambda at, who, dx, d, dy=0: ("to", at, "#{p}%s_w" % who, {"x": f"+={dx}", "y": f"+={dy}", "duration": d, "ease": "power2.inOut"}, f"{who} moves")
 PUFF = lambda x, y, s=1.0, n="puff": prop(n, AM.puff, x, y, s, True)
 BLOW = lambda at, dx=160, d=.7, n="puff": [("show", at, n, None, False), ("to", at, "#{p}%s_w" % n, {"x": f"+={dx}", "duration": d, "ease": "power2.out"}, "a soft puff of breath")]
@@ -81,10 +83,11 @@ def chorus(place, last, w4, tag):
         G(place, GW, "How do you say hello? How do you say hello?", **LW, tag=tag + " 1", cam2=kit.W(GW, 1.04),
           words=[("w:hello?:1", "HELLO?", .3, .15, 1.2, "sun"), ("w:hello?:2", "HELLO?", .62, .15, 1.2, "sun")], fx=DANCE(*FRIENDS) + [WAVE("b:0", n=13)]),
         G(place, GR, "All my friends at the zoo, come and say hello!", **LW, tag=tag + " 2", hide=["mango", "tumble", "poppy", "hazel", "milo"],
-          words=[("w:hello!", "HELLO!", .31, .15, 1.2, "sun")], fx=DANCE("clover", "sandy", "tula", amp=30) + [JUMP("clover", "w:hello!", 60, 1)]),
-        G(place, GL, "Wave your hand, high and low,", **LW, tag=tag + " 3", hide=["clover", "hazel", "sandy", "tula", "milo"],
-          words=[("w:high", "HIGH!", .3, .15, 1.2, "sun"), ("w:low,", "LOW!", .84, .3, 1.1, "note")],
-          fx=DANCE("tumble", "poppy", amp=26) + [WAVE("b:0", n=3), ("arm", "w:high", "mango", "r", -160), ("arm", "w:low,", "mango", "r", -25), TRUNK("w:high", -78), TRUNK("w:low,", 0)]),
+          words=[("w:hello!", "HELLO!", .34, .2, 1.1, "sun")], fx=DANCE("clover", "sandy", "tula", amp=30) + [JUMP("clover", "w:hello!", 60, 1)]),
+        G(place, GL, "Wave your hand, high and low,", **LW, tag=tag + " 3", hide=["tumble", "clover", "hazel", "sandy", "tula", "milo"],
+          move={"mango": (400, 935, .86), "poppy": (840, 935, .52)},
+          words=[("w:high", "HIGH!", .66, .17, 1.2, "sun"), ("w:low,", "LOW!", .15, .5, .85, "note")],
+          fx=DANCE("poppy", amp=26) + [WAVE("b:0", n=3), HAND("w:high", 114), JUMP("poppy", "w:high", 60, 1), HAND("w:low,", 30)]),
         G(place, MC, last, who="milo", tag=tag + " 4", hide=FRIENDS, words=[w4]),
     ]
 
@@ -117,7 +120,7 @@ SONG_SHOTS = [
     G("jungle", (990, 700, 1500), "Mango gives a great big hug,", tag="Mango hugs", who="mango",
       words=[("w:Mango", "MANGO!", .22, .2, 1.1, "sun")], fx=[*SWAY("mango", "mate", deg=3), ("arm", "w:great", "mango", "r", -48), ("arm", "w:great", "mate", "l", 48), ("arm", "w:big", "mango", "l", -62), ("arm", "w:big", "mate", "r", 62)]),
     G("jungle", (990, 725, 1160), "Warm and cozy, nice and snug!", tag="the hug", who="mango",
-      words=[("w:snug!", "HUG!", .17, .26, 1.1, "pill")], fx=[("arm", 0, "mango", "r", -48), ("arm", 0, "mate", "l", 48), ("arm", 0, "mango", "l", -62), ("arm", 0, "mate", "r", 62), *SWAY("mango", "mate", deg=3)]),
+      words=[("w:snug!", "HUG!", .15, .3, .9, "pill")], fx=[("arm", 0, "mango", "r", -48), ("arm", 0, "mate", "l", 48), ("arm", 0, "mango", "l", -62), ("arm", 0, "mate", "r", 62), *SWAY("mango", "mate", deg=3)]),
     # ---------------- pre-chorus
     G("zoo", MC, "Who is here? Who is here?", who="milo", tag="who is here 1", hide=FRIENDS, words=[("w:Who:1", "WHO IS HERE?", .5, .76, 1.0, "pill")]),
     G("zoo", GW, "Wave to me, who is here?", **LW, tag="wave to me", cam2=kit.W(GW, 1.04),
@@ -127,7 +130,7 @@ SONG_SHOTS = [
     G("dunes", (980, 600, 1840), "Sandy the camel, soft and slow,", tag="Sandy walks up", who="sandy", move={"sandy": (430, 935, .6)},
       words=[("w:Sandy", "SANDY!", .5, .14, 1.1, "sun")], fx=[("walk", "b:0", "sandy", 130, 3.0)]),
     G("dunes", (1010, 640, 1660), "Blows a puff to say hello!", tag="Sandy blows a puff", who="sandy", move={"mum": (1540, 935, .82)}, props=[PUFF(925, 545, .55)],
-      words=[("w:puff", "PUFF!", .5, .17, 1.1, "note")], fx=[*BLOW("w:Blows", 110), ("nod", "w:hello!", "mum")]),
+      words=[("w:puff", "PUFF!", .45, .17, 1.0, "note")], fx=[*BLOW("w:Blows", 110), ("nod", "w:hello!", "mum")]),
     G("arctic", (965, 660, 1760), "Poppy the polar bear, white as snow,", tag="Poppy meets a friend", who="poppy", move={"poppy": (534, 935, .8), "bo": (1396, 935, .8)},
       words=[("w:Poppy", "POPPY!", .3, .16, 1.1, "sun")], fx=[("walk", "b:0", "poppy", 130, 3.0), ("walk", "b:0", "bo", -130, 3.0)]),
     G("arctic", (965, 720, 1180), "Nose to nose is her hello!", tag="nose to nose", who="poppy",
@@ -145,6 +148,11 @@ SONG_SHOTS = [
       fx=[*BLOW("w:(Puff,", 420, 1.6, "p1"), *BLOW("w:puff,", 300, 1.3, "p2"), *BLOW("w:puff!)", 170, 1.0, "p3")]),
     G("zoo", MC, "Touch your nose, then touch your toes!", who="milo", tag="nose and toes", hide=FRIENDS,
       words=[("w:nose,", "NOSE!", .2, .36, 1.3, "sun"), ("w:toes!", "TOES!", .8, .66, 1.3, "sun")], fx=[("hop", "w:nose,", "milo"), ("hop", "w:toes!", "milo")]),
+    # ---------------- the dance break (7 s of music, nobody sings)
+    G("meadow", GW, "~", tag="dance break 1", cam2=kit.W(GW, 1.04), words=[("b:0", "DANCE!", .44, .15, 1.3, "sun")],
+      fx=DANCE(*FRIENDS, amp=36) + SWAY(*FRIENDS, deg=5) + [HAND("b:2", 108), TRUNK("b:4", -60)]),
+    G("meadow", GR, "~", tag="dance break 2", cam2=kit.W(GR, 1.03), hide=["mango", "tumble", "poppy", "hazel", "milo"], words=[("b:0", "HOP, HOP!", .31, .17, .9, "sun")],
+      fx=DANCE("clover", "sandy", "tula", amp=34) + [JUMP("clover", "b:2", 90, 1), JUMP("tula", "b:3", 60, 1), JUMP("sandy", "b:4", 70, 1)]),
     # ---------------- verse 3: Clover and her mama on the farm, Hazel in the night forest
     G("farm", (980, 660, 1760), "Clover hears her mama call,", tag="Clover hears mama", who="clover", props=[prop("calls", AM.calls, 1090, 560, 1.0, True)],
       words=[("w:mama", "BAA!", .52, .16, 1.3, "sun")], fx=[("show", "w:mama", "calls", None, False), ("face", "w:hears", "clover", "wow"), ("nod", "w:mama", "ewe"), *DANCE("clover", amp=14)]),
@@ -154,15 +162,23 @@ SONG_SHOTS = [
       words=[("w:Hazel", "HAZEL!", .3, .22, 1.2, "sun")], fx=[*DANCE("hazel", amp=14), ("to", "w:nose", "#{p}hazel", {"rotation": -9, "svgOrigin": "-100 0", "duration": .35, "ease": "back.out(1.6)"}, "her nose goes up")]),
     G("nightforest", C("nightforest", "hazel", "body", 1350, 160, -110), "Sniffs the air as friends go by!", tag="Hazel sniffs", who="hazel",
       words=[("w:Sniffs", "SNIFF, SNIFF!", .28, .25, .8, "note")], fx=[("fromto", "w:Sniffs", "#{p}hazel", {"rotation": -9, "svgOrigin": "-100 0"}, {"rotation": -4, "duration": .13, "yoyo": True, "repeat": 9}, "Hazel sniffs"),
-                                                                          ("fly", "w:friends", "milo", 1180, 600, 1.6)]),
+                                                                          ("fly", "w:friends", "milo", 1180, 660, 1.6)]),
     # ---------------- pre-chorus 2: your turn
     G("zoo_eve", MC, "Who is here? Who is here?", who="milo", tag="who is here 2", hide=FRIENDS, words=[("w:Who:1", "WHO IS HERE?", .5, .76, 1.0, "pill")]),
     G("zoo_eve", (1640, 330, 640), "It is you! Yes, you are here!", who="milo", tag="it is you", cam2=(1640, 330, 620), hide=FRIENDS,
       words=[("w:you!", "YOU!", .8, .3, 1.5, "sun")], fx=[("hop", "w:you!", "milo")]),
+    G("zoo_eve", GL, "~", tag="get ready", cam2=kit.W(GL, 1.05), hide=["clover", "hazel", "sandy", "tula", "milo"], words=[("b:0", "READY?", .42, .15, 1.1, "sun")],
+      fx=DANCE("mango", "tumble", "poppy", amp=20) + [EARS("b:1", n=5), HAND("b:4", 112), TRUNK("b:5", -70)]),
     *chorus("zoo_eve", "How do you say hello? Come and sing with me!", ("w:Come", "SING WITH ME!", .5, .76, 1.0, "pill"), "chorus 3"),
     G("zoo_eve", GW, "Hello, hello, hello to you!", **LW, tag="hello to you", cam2=kit.W(GW, 1.05),
       words=[("w:Hello,", "HELLO!", .2, .17, .8, "sun"), ("w:hello,:2", "HELLO!", .43, .14, .8, "sun"), ("w:hello:3", "HELLO!", .66, .17, .8, "sun")],
       fx=[JUMP(w, "w:you!", 70, 2) for w in FRIENDS] + [WAVE("b:0", n=9)]),
+    G("zoo_eve", GL, "~", tag="ending 1", cam2=kit.W(GL, 1.03), hide=["clover", "hazel", "sandy", "tula", "milo"], words=[("b:0", "HELLO!", .42, .15, 1.1, "sun")],
+      fx=DANCE("tumble", "poppy", amp=32) + [WAVE("b:0", n=11), TRUNK("b:2", -70), EARS("b:4", n=5)]),
+    G("zoo_eve", GR, "~", tag="ending 2", cam2=kit.W(GR, 1.03), hide=["mango", "tumble", "poppy", "hazel", "milo"], words=[("b:0", "HELLO!", .31, .15, 1.1, "sun")],
+      fx=DANCE("clover", "sandy", "tula", amp=32) + [JUMP("clover", "b:2", 90, 1), JUMP("tula", "b:3", 60, 1), JUMP("sandy", "b:4", 70, 1)]),
+    G("zoo_eve", GW, "~", tag="ending 3", cam2=kit.W(GW, 1.04), words=[("b:1", "HELLO TO YOU!", .44, .15, 1.0, "sun")],
+      fx=[*[JUMP(w, "b:1", 80, 1) for w in FRIENDS], *SWAY(*FRIENDS, deg=4, at="b:3"), WAVE("b:3", n=7), TRUNK("b:3", -60)]),
 ]
 
 SHOTS = [

@@ -22,3 +22,4 @@ Owner, 8:23 PM: "make sure the other YouTube channels videos follow the same sta
   line with her goodnight. The song and its shots are unchanged.
 - File: 3840x2160, 172.3 s, AV1 about 42 MB. Frames of every shot looked at; pace: longest stretch 6.0 s; both screens found by `bookends.py check --channel moon`; review.py PASS. Sound measured, not heard: -13.8 LUFS,
   true peak -1.2 dB, no clicks, no silences; the intro plays about 3 dB under the song.
+- Uploaded: QRdI8bjmujk, scheduled Jan 2 2027, 7:00 PM ET, made for kids; Studio shows 4K done. Thumbnail is YouTube's own frame (all three in bed), because the channel is not phone-verified. It replaces RMc0oDfb9Jc, now Private and renamed "OLD (replaced): ...". Nobody has heard the new screens' music yet.

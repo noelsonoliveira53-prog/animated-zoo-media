@@ -34,3 +34,4 @@ Owner, 8:23 PM: "make sure the other YouTube channels videos follow the same sta
 - Caught on a still: two word pops in the same place ("THANK YOU!" and "SEE YOU!") lay on top of each other; words stay until the shot ends. The second one is gone.
 - File: 3840x2160, 158.1 s, AV1 38 MB. Frames of every shot looked at; pace: longest stretch 4.8 s; both screens found by `bookends.py check --channel bloop`; review.py PASS. Sound measured, not heard: -13.8 LUFS, true
   peak -1.2 dB, no clicks, no silences.
+- Uploaded: scPLYjQAqZs, scheduled Jan 3 2027, 1:50 PM ET, made for kids; Studio shows 4K done and the drawn thumbnail kept. It replaces 8wVNJU-mYFw, now Private and renamed "OLD (replaced): ...". Nobody has heard the new screens' music yet.

@@ -762,3 +762,11 @@ Every review and every views check adds one concrete thing to do better. Before 
 - 2027-01-01: toon.py word cues on a repeated word ("Up, up, up!") without a number all fire on its first occurrence; write "w:up:1", "w:up:2" ... (zm_ep01 has the same cues unnumbered). (why: ts_ep01 stills, three words popped together)
 - 2027-01-01: a render started with nohup/& inside a tool call is cancelled when that call ends ("render_cancelled_parent_exited"); start it in tmux. (why: ts_ep01's first render)
 - 2027-01-02: a render in tmux is lost when the session's turn ends in a cloud thread: the container restarted 11 minutes into the wait (uptime 0, tmux gone). Keep the turn open (short waits) until the render and the encode have ended. (why: ts_ep01's second render, stopped at 68 MB)
+- 2027-01-01: next time: a waving arm must be seen: use the arm on the open side; give the goodbye a word in its middle (why: review of cartoon/zm_ep02.mp4)
+
+## 2027-01-01: Sing With Milo (2D), zm_ep02 finished (full note: docs/cartoon/runs/zm_ep02.md)
+- 2027-01-01: Mango's raised right arm hides behind his head and the friend next to him: in a "wave your hand" song nobody could see the wave. Wave with `mango-al` (the open side), rotation 78-112, scaleY 1.35. FIXED (frames of the finished file).
+- 2027-01-01: Goodbye shot 8.2 s without a change again (pace_check after a 20 min render), although built as the zm_ep01 recipe says: put a word in its middle ("LIKE!" on "like", .25, .58). FIXED (6.8 s).
+- 2027-01-01: Words at the top left of a chorus close view sat on the watermark: y .2, x .34. FIXED (frames).
+- 2027-01-01: The song task still starts with no folder connected (third run): device_request_folder_access was allowed at once. The folder should be attached in the task's settings. OPEN (owner).
+- 2027-01-01: The pre-made clone of the run was the old full one (27 GB) and main was restarted the same evening: `git fetch` in it never ended. Make the light clone first. process

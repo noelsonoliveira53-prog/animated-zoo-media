@@ -187,7 +187,7 @@ SHOTS = [
     *intro_shots(),
     *SONG_SHOTS,
     S("zoo_eve", C("zoo_eve", "milo", "body", 1080), SUBSCRIBE_LINE, tag="goodbye: like and subscribe", hide=FRIENDS, cam2=C("zoo_eve", "milo", "body", 890),
-      fx=[("hop", "w:Thank", "milo"), ("hop", "w:subscribe,", "milo"), ("hop", "w:See", "milo")], words=[("w:Thank", "THANK YOU!", .71, .25, .72, "sun"), ("w:See", "SEE YOU!", .27, .34, .66, "sun")]),
+      fx=[("hop", "w:Thank", "milo"), ("hop", "w:like:2", "milo"), ("hop", "w:subscribe,", "milo"), ("hop", "w:See", "milo")], words=[("w:Thank", "THANK YOU!", .71, .25, .72, "sun"), ("w:like:2", "LIKE!", .25, .58, .9, "pill"), ("w:See", "SEE YOU!", .27, .34, .66, "sun")]),
     *[dict(_s, trans="cut") if _k == 0 else _s for _k, _s in enumerate(intro_shots())],      # entering on a cut
 ]
 SHORTS = []

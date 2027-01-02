@@ -24,7 +24,7 @@ def otter(pid):
     X = -210
     head = (f'<g id="{pid}-neck">' + "".join(T(f'<circle cx="{X + s * 88}" cy="-134" r="22"/>', c["fur"]) + f'<circle cx="{X + s * 88}" cy="-132" r="10" fill="{c["face"]}"/>' for s in (-1, 1)) + T(head_d, c["fur"])
             + f'<path d="M{X} -118 C{X + 40} -146 {X + 92} -112 {X + 88} -62 C{X + 84} -14 {X + 46} 10 {X} 10 C{X - 46} 10 {X - 84} -14 {X - 88} -62 C{X - 92} -112 {X - 40} -146 {X} -118Z" fill="{c["face"]}"/>'
-            + meye(f"{pid}-eyeL", X - 42, -74, 27, "#d9b98f", "#5b3413", 25, c["line"]) + meye(f"{pid}-eyeR", X + 42, -74, 27, "#d9b98f", "#5b3413", 25, c["line"])
+            + meye(f"{pid}-eyeL", X - 42, -74, 27, "#d9b98f", "#5b3413", 48, c["line"]) + meye(f"{pid}-eyeR", X + 42, -74, 27, "#d9b98f", "#5b3413", 48, c["line"])
             + f'<ellipse cx="{X - 66}" cy="-34" rx="15" ry="9" fill="{PINK}" opacity=".8"/><ellipse cx="{X + 66}" cy="-34" rx="15" ry="9" fill="{PINK}" opacity=".8"/>'
             f'<ellipse cx="{X - 17}" cy="-30" rx="25" ry="20" fill="#fff6e4"/><ellipse cx="{X + 17}" cy="-30" rx="25" ry="20" fill="#fff6e4"/><path d="M{X - 17} -24 q8 11 17 0 q9 11 17 0" stroke="{c["line"]}" stroke-width="5" fill="none" stroke-linecap="round"/>'
             f'<g id="{pid}-jaw" opacity="0"><path d="M{X - 13} -20 Q{X} 8 {X + 13} -20Z" fill="#a03a58" stroke="{c["line"]}" stroke-width="5" stroke-linejoin="round"/></g><path d="M{X - 17} -52 q17 -10 34 0 q-2 16 -17 18 q-15 -2 -17 -18Z" fill="#3a2430"/>'
@@ -43,7 +43,7 @@ def bat(pid, big=True):
     # the head is drawn upright and turned over: upside down like the rest of her
     ears = "".join(T(f'<path d="M{s * 22} -62 L{s * 74} -140 L{s * 88} -38Z"/>', c["fur"]) + f'<path d="M{s * 38} -66 L{s * 68} -112 L{s * 76} -52Z" fill="{c["ear"]}"/>' for s in (-1, 1))
     head = (f'<g transform="translate(0 252) rotate(180)">{ears}' + T('<path d="M0 -78 C58 -78 92 -44 90 0 C88 44 52 66 0 66 C-52 66 -88 44 -90 0 C-92 -44 -58 -78 0 -78Z"/>', c["fur"]) + f'<ellipse cx="0" cy="26" rx="52" ry="30" fill="#cbb8e6"/>'
-            + meye(f"{pid}-eyeL", -36, -12, 27, c["shade"], "#4a3a8a", 25, c["line"]) + meye(f"{pid}-eyeR", 36, -12, 27, c["shade"], "#4a3a8a", 25, c["line"])
+            + meye(f"{pid}-eyeL", -36, -12, 27, c["shade"], "#4a3a8a", 48, c["line"]) + meye(f"{pid}-eyeR", 36, -12, 27, c["shade"], "#4a3a8a", 48, c["line"])
             + f'<ellipse cx="-62" cy="22" rx="14" ry="9" fill="{PINK}" opacity=".8"/><ellipse cx="62" cy="22" rx="14" ry="9" fill="{PINK}" opacity=".8"/><path d="M-11 12 q11 -8 22 0 q-3 12 -11 12 q-8 0 -11 -12Z" fill="{c["line"]}"/>'
             f'<path d="M-15 32 q8 9 15 0 q7 9 15 0" stroke="{c["line"]}" stroke-width="5" fill="none" stroke-linecap="round"/><g id="{pid}-jaw" opacity="0"><path d="M-11 36 Q0 58 11 36Z" fill="#a03a58"/></g></g>')
     return f'<g id="{pid}"><g id="{pid}-swing">{toes}{body}{head}{wing(-1)}{wing(1)}</g></g>'
@@ -58,7 +58,7 @@ def flamingo(pid, asleep=False):
     body = ('<path d="M104 -372 C130 -310 70 -248 -20 -250 C-96 -252 -150 -290 -196 -270 C-180 -330 -120 -400 -20 -410 C40 -416 88 -406 104 -372Z"/>')
     fea = f'<path d="M60 -366 C40 -300 -60 -282 -150 -292 C-120 -340 -60 -380 60 -366Z" fill="{c["s"]}"/><path d="M36 -350 C14 -318 -50 -306 -104 -310" stroke="{c["l"]}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M40 -326 C10 -300 -40 -294 -80 -296" stroke="{c["l"]}" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/>'
     bill = lambda: f'<path d="M64 -14 C98 -14 120 4 118 40 C112 56 100 58 92 46 C92 30 80 22 58 20Z" fill="#ffe3c8" stroke="{c["line"]}" stroke-width="7" stroke-linejoin="round"/><path d="M110 12 C120 24 120 44 112 54 C104 58 96 52 92 44 C94 30 100 20 110 12Z" fill="#3a2a44"/>'
-    eye_ = lambda: meye(f"{pid}-eye", 30, -12, 21, "#ffb9cb", "#6a3a5a", 25, c["line"]) + f'<ellipse cx="22" cy="18" rx="13" ry="8" fill="#ff6f96" opacity=".6"/>'
+    eye_ = lambda: meye(f"{pid}-eye", 30, -12, 21, "#ffb9cb", "#6a3a5a", 48, c["line"]) + f'<ellipse cx="22" cy="18" rx="13" ry="8" fill="#ff6f96" opacity=".6"/>'
     hd = '<path d="M0 -50 C42 -52 70 -30 70 0 C70 26 44 40 8 38 C-30 36 -46 20 -46 -4 C-46 -32 -28 -50 0 -50Z"/>'
     if asleep:
         nk = "M78 -350 C150 -400 156 -500 90 -520 C40 -534 4 -510 -4 -478"

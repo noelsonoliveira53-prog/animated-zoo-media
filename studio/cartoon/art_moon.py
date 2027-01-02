@@ -16,15 +16,15 @@ def _ol(shapes, ln=LINE, w=7): return f'<g fill="{ln}" stroke="{ln}" stroke-widt
 def _two(shape, fill, ln=LINE, w=7): return _ol(shape, ln, w) + f'<g fill="{fill}">{shape}</g>'
 
 
-def meye(pid, cx, cy, r, lid, iris="#6a4fc0", half=27, ln=LINE):
+def meye(pid, cx, cy, r, lid, iris="#6a4fc0", half=46, ln=LINE):
     """A big sleepy eye: the upper lid always rests on it a little (half = how far down, in degrees above the middle); -lid is the closed eye."""
     a = math.radians(half); x = r * math.cos(a); y = r * math.sin(a)
     return (f'<g id="{pid}"><circle cx="{cx}" cy="{cy}" r="{r}" fill="#fff"/><circle cx="{cx}" cy="{cy + r * .1:.1f}" r="{r * .66:.1f}" fill="{iris}"/><circle cx="{cx}" cy="{cy + r * .1:.1f}" r="{r * .42:.1f}" fill="#1d1638"/>'
             f'<circle cx="{cx + r * .25:.1f}" cy="{cy - r * .1:.1f}" r="{r * .19:.1f}" fill="#fff"/><circle cx="{cx - r * .2:.1f}" cy="{cy + r * .36:.1f}" r="{r * .1:.1f}" fill="#fff" opacity=".85"/>'
-            f'<g transform="rotate({-6 if pid.endswith("eyeL") else 6 if pid.endswith("eyeR") else 0} {cx} {cy})">'
+            f'<g transform="rotate({-9 if pid.endswith("eyeL") else 9 if pid.endswith("eyeR") else 0} {cx} {cy})">'
             f'<path d="M{cx - x:.1f} {cy - y:.1f} A{r} {r} 0 0 1 {cx + x:.1f} {cy - y:.1f} Q{cx} {cy - y - r * .5:.1f} {cx - x:.1f} {cy - y:.1f}Z" fill="{lid}" stroke="{lid}" stroke-width="5"/>'
             f'<path d="M{cx - x - 2:.1f} {cy - y:.1f} Q{cx} {cy - y - r * .5:.1f} {cx + x + 2:.1f} {cy - y:.1f}" stroke="{ln}" stroke-width="6" fill="none" stroke-linecap="round"/></g>'
-            f'<g id="{pid}-lid" opacity="0"><circle cx="{cx}" cy="{cy}" r="{r + 2}" fill="{lid}"/><path d="M{cx - r * .8:.1f} {cy + r * .1:.1f} Q{cx} {cy + r * .85:.1f} {cx + r * .8:.1f} {cy + r * .1:.1f}" stroke="{ln}" stroke-width="7" fill="none" stroke-linecap="round"/>'
+            f'<g id="{pid}-lid" opacity="0"><circle cx="{cx}" cy="{cy}" r="{r + 5}" fill="{lid}"/><path d="M{cx - r * .8:.1f} {cy + r * .1:.1f} Q{cx} {cy + r * .85:.1f} {cx + r * .8:.1f} {cy + r * .1:.1f}" stroke="{ln}" stroke-width="7" fill="none" stroke-linecap="round"/>'
             f'<path d="M{cx - r * .62:.1f} {cy + r * .42:.1f} l-7 9 M{cx + r * .62:.1f} {cy + r * .42:.1f} l7 9" stroke="{ln}" stroke-width="5" stroke-linecap="round"/></g></g>')
 
 
@@ -91,7 +91,7 @@ def friend(pid, kind):
                f'<circle cx="48" cy="-478" r="18" fill="{CREAM}" stroke="{ln}" stroke-width="6"/>' + _two('<path d="M-66 -350 Q0 -382 66 -350 L64 -332 Q0 -362 -64 -332Z"/>', CREAM, ln, 6))
     head_d = '<path d="M0 -364 C68 -364 108 -322 106 -268 C104 -212 62 -190 0 -190 C-62 -190 -104 -212 -106 -268 C-108 -322 -68 -364 0 -364Z"/>'
     head = (f'<g id="{pid}-neck"><g id="{pid}-ear">{ear(-1)}</g>{ear(1)}' + T(head_d, c["fur"]) + f'<path d="M-104 -250 C-96 -208 -58 -190 0 -190 C58 -190 96 -208 104 -250 C80 -218 46 -208 0 -208 C-46 -208 -80 -218 -104 -250Z" fill="{c["shade"]}" opacity=".6"/>' + muz
-            + meye(f"{pid}-eyeL", -46, -280, 33, c["shade"] if kind == "bo" else "#e4daf3", c["iris"], 27, ln) + meye(f"{pid}-eyeR", 46, -280, 33, c["shade"] if kind == "bo" else "#e4daf3", c["iris"], 27, ln)
+            + meye(f"{pid}-eyeL", -46, -280, 33, c["shade"] if kind == "bo" else "#e4daf3", c["iris"], 48, ln) + meye(f"{pid}-eyeR", 46, -280, 33, c["shade"] if kind == "bo" else "#e4daf3", c["iris"], 48, ln)
             + f'<ellipse cx="-78" cy="-240" rx="16" ry="10" fill="{PINK}" opacity=".8"/><ellipse cx="78" cy="-240" rx="16" ry="10" fill="{PINK}" opacity=".8"/>'
             f'<g id="{pid}-smile"><path d="M-17 -228 q8 11 17 0 q9 11 17 0" stroke="{ln}" stroke-width="6" fill="none" stroke-linecap="round"/></g>'
             f'<g id="{pid}-jaw" opacity="0"><path d="M-15 -226 Q0 -192 15 -226Z" fill="#a03a58" stroke="{ln}" stroke-width="5" stroke-linejoin="round"/></g>{nose}{cap}</g>')

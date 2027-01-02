@@ -82,12 +82,12 @@ SONG_SHOTS = [
     G("msea", (900, 640, 1400), "Rocking, rocking, sleep so tight.", tag="otter asleep", cam2=(920, 610, 1560), props=[ZZ(620, 590, .7)], fx=[ROCK("oona", 3.4), *WAVES(), ("drowse", "w:Rocking,:2", "oona"), *ZF]),
     # ---------------- verse 2: the bats, in the morning
     G("mcave", (1000, 520, 1800), "When morning comes, the little bat", tag="morning in the cave", cam2=(1000, 500, 1660), words=[("w:morning", "good morning", .53, .69, .8, "sun")], fx=[ROCK(w, 2.5, beats=2, part="-swing") for w in ("dot", "pim", "lil")]),
-    G("mcave", C("mcave", "dot", "all", 1050, 0, 0), "Hangs upside down and sleeps like that.", tag="upside down", cam2=C("mcave", "dot", "all", 960, 0, 10), hide=["pim", "lil"], words=[("w:upside", "upside down", .22, .52, .72, "sun")], fx=[ROCK("dot", 3, part="-swing"), ("drowse", "w:sleeps", "dot")]),
+    G("mcave", C("mcave", "dot", "all", 1180, 0, 40), "Hangs upside down and sleeps like that.", tag="upside down", cam2=C("mcave", "dot", "all", 1090, 0, 45), hide=["pim", "lil"], words=[("w:upside", "upside down", .22, .52, .72, "sun")], fx=[ROCK("dot", 3, part="-swing"), ("drowse", "w:sleeps", "dot")]),
     G("mcave", (1010, 270, 620), "Holding on with tiny feet,", tag="tiny feet", cam2=(1010, 275, 560), hide=["pim", "lil"], words=[("w:tiny", "tiny feet", .5, .12, .8)], fx=SLEEP("dot") + [ROCK("dot", 1.6, part="-swing")]),
     G("mcave", (1000, 470, 1450), "Hush now, hush now, dream so sweet.", tag="bats asleep", cam2=(1000, 490, 1600), fx=SLEEP("dot", "pim", "lil") + [ROCK(w, 2.5, part="-swing") for w in ("dot", "pim", "lil")] + ZF, props=[ZZ(1130, 560, .6)]),
     # ---------------- chorus 2: the hill
     G("mhill", (880, 640, 1500), "How do the animals go to sleep?", also=ALL, tag="chorus 2 a", cam2=(890, 620, 1620), fx=DANCE(*ALL) + FLY() + [CAPS(), LAMP()] + LIGHT((0, 1, 5), .6, 1.4)),
-    G("mhill", (1180, 740, 900), "Soft and slow, not a peep.", also=ALL, tag="chorus 2 b", cam2=(1180, 735, 830), hide=["luna", "bibi"], words=[("w:Soft", "soft...", .2, .36, .8), ("w:slow,", "slow...", .2, .52, .8)], fx=DANCE("bo") + FLY()),
+    G("mhill", (1180, 740, 900), "Soft and slow, not a peep.", also=ALL, tag="chorus 2 b", cam2=(1180, 735, 830), hide=["luna", "bibi"], words=[("w:Soft", "soft...", .2, .36, .8), ("w:slow,", "slow...", .2, .52, .8)], fx=DANCE("bo") + FLY() + [("drowse", "b:5", "bo")] + LIGHT((5, 1), 3.4, 1.4)),
     # ---------------- verse 3: the flamingo
     G("mlagoon", (960, 560, 1800), "Pink flamingo, oh so pink,", tag="flamingo", cam2=(950, 570, 1660), words=[("w:flamingo,", "flamingo", .3, .3, .85, "sun")], fx=[ROCK("rosa", 1.6, part="-neck", o="70 -360"), *WAVES(5), *LIGHT((1, 3), 1.2)]),
     G("mlagoon", C("mlagoon", "rosa", "head", 800, 40, 60), "Shuts her eyes, a sleepy blink.", tag="a sleepy blink", cam2=C("mlagoon", "rosa", "head", 720, 30, 50), fx=[ROCK("rosa", 1.4, part="-neck", o="70 -360"), ("drowse", "w:sleepy", "rosa")]),
@@ -96,7 +96,7 @@ SONG_SHOTS = [
                           ("fromto", .2, "#{p}rip", {"scale": .7, "svgOrigin": "0 0", "opacity": .9}, {"scale": 1.5, "opacity": .1, "duration": 2.4, "repeat": 3, "ease": "sine.out"})]),
     G("mlagoon", (930, 600, 1500), "Quiet water, still and deep.", tag="flamingo asleep", cam2=(940, 580, 1640), actors=[("rosa", "m_flam_zz", 900, 935, .95)], props=[ZZ(1030, 430, .6)], fx=SLEEP("rosa") + WAVES(5) + ZF + LIGHT((4,), 1.5)),
     # ---------------- bridge: breathe
-    G("mcloud", (950, 640, 1560), "Breathe in slow. (Breathe in slow.)", also=ALL, tag="breathe in", cam2=(950, 620, 1440), words=[("w:in", "in...", .3, .24, .95)],
+    G("mcloud", (950, 640, 1560), "Breathe in slow. (Breathe in slow.)", also=ALL, tag="breathe in", cam2=(950, 620, 1440), words=[("w:in", "in...", .5, .18, .95)],
       fx=[("to", "w:Breathe", "#{p}%s%s" % (w, q), {"scaleY": 1.07, "scaleX": 1.04, "svgOrigin": "0 0", "duration": 2.4, "ease": "sine.inOut"}, "everyone breathes in") for w, q in (("luna", "-body"), ("bibi", "_w > g"), ("bo", "_w > g"))] + [CAPS(), LAMP(), ("fromto", "w:Breathe", "#{p}moon", {"scale": .9, "transformOrigin": "50% 50%"}, {"scale": 1.25, "duration": 2.6, "ease": "sine.inOut"})]),
     G("mcloud", (950, 620, 1440), "Breathe out low. (Breathe out low.)", also=ALL, tag="breathe out", cam2=(950, 640, 1560), words=[("w:out", "out...", .68, .24, .95)],
       fx=[("fromto", 0, "#{p}luna-body", {"scaleY": 1.07, "scaleX": 1.04, "svgOrigin": "0 0"}, {"scaleY": .98, "scaleX": 1.0, "duration": 3.2, "ease": "sine.inOut"}, "everyone breathes out"), CAPS(), LAMP(), *LIGHT((0, 2, 3), .8, 1.1)]),
@@ -107,7 +107,7 @@ SONG_SHOTS = [
     G("mbed", (960, 640, 1500), "Cuddled up and tucked in tight.", tag="chorus 3 b", cam2=(960, 650, 1400), props=[Q()], fx=[CAPS(), ("fromto", "w:tucked", "#{p}quilt", {"y": 0}, {"y": -16, "duration": 1.4, "ease": "sine.inOut"}, "the quilt comes up"), ("drowse", "w:tight.", "bo"), DIM(.5, .7)]),
     G("mbed", C("mbed", "luna", "head", 1000, 0, 20), "Close your eyes and you will see,", tag="chorus 3 c", cam2=C("mbed", "luna", "head", 900, 0, 20), props=[Q()], hide=["bibi", "bo"], fx=[CAPS(), ("drowse", "w:eyes", "luna")]),
     G("mhill", (760, 560, 1300), "Sleepy friends, sleep with me.", who="", tag="the little house", cam2=(640, 620, 1040), hide=ALL, fx=FLY() + LIGHT((0, 1, 4), .5, 1.1)),
-    G("mbed", BED, "Goodnight, goodnight, sleep with me.", tag="all asleep", cam2=(960, 570, 1580), props=[Q(), ZZ(660, 420, .6)], fx=SLEEP("bibi", "bo") + [CAPS(), DIM(.4, .3, 4.0)] + ZF),
+    G("mbed", BED, "Goodnight, goodnight, sleep with me.", tag="all asleep", cam2=(960, 570, 1580), props=[Q(), ZZ(660, 420, .6)], fx=SLEEP("bibi", "bo") + [CAPS(), DIM(.4, .3, 4.0)] + LIGHT((0, 1, 2, 3), 2.6, 2.2) + ZF),
 ]
 BREAKS = {}      # breaks with no singing of the chosen take: {index in SONG_SHOTS: shot put before it}
 
@@ -119,5 +119,5 @@ SHOTS = [
       fx=SLEEP("bibi", "bo") + [CAPS(), ("drowse", "end+0.5", "luna"), DIM(1.0, .2, 3.0)]),
 ]
 SHORTS = []
-THUMBS = {"ms_ep01": {"place": "mcave", "cam": (1000, 470, 1130), "actors": [("m_bat", 1230, 200, 1.75, False, 'document.querySelectorAll("#P-eyeL-lid,#P-eyeR-lid").forEach(e=>e.setAttribute("opacity",1));')],
-                      "props": [(M.zzz, 1440, 800, .8)], "words": [("UPSIDE", 600, 560, 210, "sun", -4), ("DOWN!", 620, 770, 210, "", -4)]}}
+THUMBS = {"ms_ep01": {"place": "mcave", "cam": (1010, 530, 1290), "actors": [("m_bat", 1240, 200, 1.72, False, 'document.querySelectorAll("#P-eyeL-lid,#P-eyeR-lid").forEach(e=>e.setAttribute("opacity",1));')],
+                      "props": [(M.zzz, 1480, 760, .8)], "words": [("UPSIDE", 600, 540, 215, "sun", -4), ("DOWN!", 620, 755, 215, "", -4)]}}

@@ -1,0 +1,2128 @@
+{
+ "id": "zc_ep65_short1",
+ "total": 93.99400000000004,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75
+ ],
+ "plan": {
+  "length": 94.0,
+  "shots": 13,
+  "visual_changes": 99,
+  "mean_gap": 0.95,
+  "longest_gap": 4.49,
+  "longest_gap_at": 77.4,
+  "over_6s": [],
+  "places": [
+   "pond_rain",
+   "barn_rain",
+   "pond_dry"
+  ],
+  "picture_boards": [
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 94.0,
+  "first_words_at": 0.42,
+  "shot_mean": 7.23,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "245/245",
+  "sync": {
+   "pauses_checked": 22,
+   "onset_err_mean_ms": 30.5,
+   "onset_err_max_ms": 80.0,
+   "suspect_words": [],
+   "cuts": 12,
+   "cuts_on_the_half_beat": 12,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the farm pond in the rain hook: rain on a duck"
+  ],
+  [
+   0.1,
+   "action",
+   "Pearl bobs on the water"
+  ],
+  [
+   0.3,
+   "action",
+   "a raindrop lands on her back"
+  ],
+  [
+   1.92,
+   "action",
+   "a drop rolls off"
+  ],
+  [
+   2.7,
+   "action",
+   "a raindrop lands on her back"
+  ],
+  [
+   3.16,
+   "action",
+   "a raindrop lands on her back"
+  ],
+  [
+   3.59,
+   "action",
+   "a drop rolls off"
+  ],
+  [
+   4.0,
+   "word",
+   "?"
+  ],
+  [
+   4.69,
+   "new place",
+   "by the barn door in the rain Clover trots out into the rain"
+  ],
+  [
+   4.71,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   4.94,
+   "word",
+   "DRIP, DROP!"
+  ],
+  [
+   9.33,
+   "action",
+   "clover walks"
+  ],
+  [
+   9.33,
+   "action",
+   "milo flies"
+  ],
+  [
+   12.16,
+   "action",
+   "clover nods"
+  ],
+  [
+   12.16,
+   "word",
+   "BREAKFAST!"
+  ],
+  [
+   13.12,
+   "new place",
+   "the farm pond in the rain soaking wet: a great big shake"
+  ],
+  [
+   13.14,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   13.28,
+   "action",
+   "clover walks"
+  ],
+  [
+   16.26,
+   "word",
+   "SOAKING WET!"
+  ],
+  [
+   19.02,
+   "action",
+   "Clover shakes"
+  ],
+  [
+   19.02,
+   "action",
+   "drops fly everywhere"
+  ],
+  [
+   19.02,
+   "word",
+   "SHAKE, SHAKE!"
+  ],
+  [
+   20.78,
+   "action",
+   "milo hops"
+  ],
+  [
+   21.88,
+   "new shot",
+   "the farm pond in the rain Clover: I wish I had a dry coat (the goal)"
+  ],
+  [
+   21.89,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   23.36,
+   "word",
+   "DRIPPY!"
+  ],
+  [
+   26.37,
+   "action",
+   "clover nods"
+  ],
+  [
+   27.65,
+   "action",
+   "clover looks"
+  ],
+  [
+   27.65,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   27.65,
+   "word",
+   "A DRY COAT?"
+  ],
+  [
+   30.0,
+   "new shot",
+   "the farm pond in the rain Pearl paddles out from the reeds"
+  ],
+  [
+   30.02,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   30.1,
+   "action",
+   "the reeds sway"
+  ],
+  [
+   30.3,
+   "action",
+   "Pearl bobs on the water"
+  ],
+  [
+   30.5,
+   "action",
+   "Pearl paddles along"
+  ],
+  [
+   33.59,
+   "action",
+   "clover looks"
+  ],
+  [
+   33.59,
+   "word",
+   "PEARL!"
+  ],
+  [
+   34.34,
+   "action",
+   "milo hops"
+  ],
+  [
+   37.74,
+   "action",
+   "Pearl flaps a wing"
+  ],
+  [
+   37.74,
+   "word",
+   "HAPPY IN THE RAIN"
+  ],
+  [
+   39.06,
+   "new shot",
+   "the farm pond in the rain Clover: she isn't drippy at all"
+  ],
+  [
+   39.08,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   39.36,
+   "action",
+   "clover looks"
+  ],
+  [
+   39.73,
+   "word",
+   "HER BACK!"
+  ],
+  [
+   41.63,
+   "action",
+   "clover nods"
+  ],
+  [
+   42.57,
+   "action",
+   "clover nods"
+  ],
+  [
+   43.44,
+   "word",
+   "NOT DRIPPY!"
+  ],
+  [
+   44.18,
+   "action",
+   "clover hops"
+  ],
+  [
+   45.0,
+   "new shot",
+   "the farm pond in the rain a drop sits like a marble"
+  ],
+  [
+   45.1,
+   "action",
+   "Pearl bobs on the water"
+  ],
+  [
+   46.45,
+   "action",
+   "a raindrop lands on her back"
+  ],
+  [
+   46.45,
+   "word",
+   "PLIP!"
+  ],
+  [
+   48.27,
+   "action",
+   "Pearl blinks"
+  ],
+  [
+   49.28,
+   "action",
+   "the round drop wobbles"
+  ],
+  [
+   50.0,
+   "word",
+   "ROUND!"
+  ],
+  [
+   50.94,
+   "new shot",
+   "the farm pond in the rain and it rolls away"
+  ],
+  [
+   51.04,
+   "action",
+   "Pearl bobs on the water"
+  ],
+  [
+   52.01,
+   "action",
+   "a drop rolls off"
+  ],
+  [
+   52.01,
+   "word",
+   "ROLLS AWAY!"
+  ],
+  [
+   52.39,
+   "action",
+   "Pearl's tail wiggles"
+  ],
+  [
+   53.12,
+   "new shot",
+   "the farm pond in the rain Milo: peek at one feather"
+  ],
+  [
+   53.15,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   53.48,
+   "action",
+   "milo hops"
+  ],
+  [
+   54.49,
+   "word",
+   "PLOP!"
+  ],
+  [
+   58.2,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   58.46,
+   "action",
+   "milo hops"
+  ],
+  [
+   58.46,
+   "word",
+   "COME CLOSER!"
+  ],
+  [
+   60.37,
+   "action",
+   "milo hops"
+  ],
+  [
+   61.25,
+   "new place",
+   "the picture board (blue) fact: tiny hooks zip the feather shut"
+  ],
+  [
+   62.56,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   64.62,
+   "action",
+   "the hooks wiggle"
+  ],
+  [
+   64.62,
+   "word",
+   "TINY HOOKS"
+  ],
+  [
+   67.48,
+   "action",
+   "the little hooks slide together"
+  ],
+  [
+   67.48,
+   "word",
+   "ZIP!"
+  ],
+  [
+   68.69,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   72.5,
+   "new place",
+   "the farm pond in the rain Clover: could I zip up my wool?"
+  ],
+  [
+   72.52,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   73.38,
+   "action",
+   "clover hops"
+  ],
+  [
+   73.38,
+   "word",
+   "ZIPPERS!"
+  ],
+  [
+   74.33,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   75.08,
+   "action",
+   "clover looks"
+  ],
+  [
+   75.08,
+   "word",
+   "ZIP MY WOOL?"
+  ],
+  [
+   76.56,
+   "new shot",
+   "the farm pond in the rain Milo: one more secret, by her tail"
+  ],
+  [
+   76.58,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   77.4,
+   "action",
+   "milo hops"
+  ],
+  [
+   77.4,
+   "word",
+   "CUDDLY!"
+  ],
+  [
+   81.89,
+   "action",
+   "milo looks wow"
+  ],
+  [
+   84.61,
+   "action",
+   "milo hops"
+  ],
+  [
+   84.61,
+   "word",
+   "BY HER TAIL?"
+  ],
+  [
+   85.62,
+   "new place",
+   "by the farm pond the rain stops, Pearl swims to the bank (part 1 ends)"
+  ],
+  [
+   85.64,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   85.72,
+   "action",
+   "Pearl bobs on the water"
+  ],
+  [
+   85.83,
+   "action",
+   "Pearl paddles along"
+  ],
+  [
+   88.08,
+   "action",
+   "clover looks"
+  ],
+  [
+   88.08,
+   "action",
+   "milo hops"
+  ],
+  [
+   88.08,
+   "word",
+   "NO MORE RAIN!"
+  ],
+  [
+   90.42,
+   "action",
+   "clover looks"
+  ],
+  [
+   91.93,
+   "action",
+   "Pearl's tail wiggles"
+  ],
+  [
+   91.93,
+   "word",
+   "WIGGLE, WIGGLE!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "pond_rain",
+   "say": "Rain is landing on this duck. So why isn't she getting wet?",
+   "t0": 0.0,
+   "t1": 4.6875,
+   "v0": 0.42,
+   "dur": 3.9684166666666667,
+   "words": [
+    [
+     "Rain",
+     0.01,
+     0.48
+    ],
+    [
+     "is",
+     0.48,
+     0.65
+    ],
+    [
+     "landing",
+     0.65,
+     1.16
+    ],
+    [
+     "on",
+     1.16,
+     1.27
+    ],
+    [
+     "this",
+     1.27,
+     1.5
+    ],
+    [
+     "duck.",
+     1.5,
+     1.94
+    ],
+    [
+     "So",
+     2.28,
+     2.45
+    ],
+    [
+     "why",
+     2.45,
+     2.74
+    ],
+    [
+     "isn't",
+     2.74,
+     3.03
+    ],
+    [
+     "she",
+     3.03,
+     3.17
+    ],
+    [
+     "getting",
+     3.17,
+     3.58
+    ],
+    [
+     "wet?",
+     3.58,
+     3.968
+    ]
+   ],
+   "part": 1,
+   "q": true,
+   "tag": "hook: rain on a duck",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "barn_rain",
+   "say": "Drip, drop, drip! Rain is falling on the farm. Out trots Clover the lamb, to find a juicy breakfast.",
+   "t0": 4.6875,
+   "t1": 13.125,
+   "v0": 4.928416666666667,
+   "dur": 7.976916666666667,
+   "words": [
+    [
+     "Drip,",
+     0.01,
+     0.42
+    ],
+    [
+     "drop,",
+     0.42,
+     0.86
+    ],
+    [
+     "drip!",
+     0.86,
+     1.4
+    ],
+    [
+     "Rain",
+     1.73,
+     2.17
+    ],
+    [
+     "is",
+     2.17,
+     2.39
+    ],
+    [
+     "falling",
+     2.39,
+     2.88
+    ],
+    [
+     "on",
+     2.88,
+     3.04
+    ],
+    [
+     "the",
+     3.04,
+     3.11
+    ],
+    [
+     "farm.",
+     3.11,
+     3.69
+    ],
+    [
+     "Out",
+     4.4,
+     4.62
+    ],
+    [
+     "trots",
+     4.62,
+     5.08
+    ],
+    [
+     "Clover",
+     5.08,
+     5.55
+    ],
+    [
+     "the",
+     5.55,
+     5.67
+    ],
+    [
+     "lamb,",
+     5.67,
+     6.24
+    ],
+    [
+     "to",
+     6.24,
+     6.39
+    ],
+    [
+     "find",
+     6.39,
+     6.71
+    ],
+    [
+     "a",
+     6.71,
+     6.76
+    ],
+    [
+     "juicy",
+     6.76,
+     7.23
+    ],
+    [
+     "breakfast.",
+     7.23,
+     7.977
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover trots out into the rain",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "By the time she gets to the pond, her wool is soaking wet. She gives a great big shake, and drops fly everywhere!",
+   "t0": 13.125,
+   "t1": 21.875,
+   "v0": 13.445333333333334,
+   "dur": 8.066375,
+   "words": [
+    [
+     "By",
+     0.0,
+     0.17
+    ],
+    [
+     "the",
+     0.17,
+     0.26
+    ],
+    [
+     "time",
+     0.26,
+     0.64
+    ],
+    [
+     "she",
+     0.64,
+     0.81
+    ],
+    [
+     "gets",
+     0.81,
+     1.08
+    ],
+    [
+     "to",
+     1.08,
+     1.18
+    ],
+    [
+     "the",
+     1.18,
+     1.25
+    ],
+    [
+     "pond,",
+     1.25,
+     1.87
+    ],
+    [
+     "her",
+     2.09,
+     2.23
+    ],
+    [
+     "wool",
+     2.23,
+     2.69
+    ],
+    [
+     "is",
+     2.69,
+     2.81
+    ],
+    [
+     "soaking",
+     2.81,
+     3.42
+    ],
+    [
+     "wet.",
+     3.42,
+     3.83
+    ],
+    [
+     "She",
+     4.41,
+     4.59
+    ],
+    [
+     "gives",
+     4.59,
+     4.81
+    ],
+    [
+     "a",
+     4.81,
+     4.86
+    ],
+    [
+     "great",
+     4.86,
+     5.3
+    ],
+    [
+     "big",
+     5.3,
+     5.57
+    ],
+    [
+     "shake,",
+     5.57,
+     6.11
+    ],
+    [
+     "and",
+     6.11,
+     6.49
+    ],
+    [
+     "drops",
+     6.49,
+     7.01
+    ],
+    [
+     "fly",
+     7.01,
+     7.33
+    ],
+    [
+     "everywhere!",
+     7.33,
+     8.066
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "soaking wet: a great big shake",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "Oh, Milo, I'm all drippy! My wool drinks up the rain, just like a sponge. I wish I had a coat that stays dry.",
+   "t0": 21.875,
+   "t1": 30.0,
+   "v0": 22.051708333333337,
+   "dur": 7.697583333333333,
+   "words": [
+    [
+     "Oh,",
+     0.0,
+     0.24
+    ],
+    [
+     "Milo,",
+     0.24,
+     0.8
+    ],
+    [
+     "I'm",
+     0.97,
+     1.13
+    ],
+    [
+     "all",
+     1.13,
+     1.31
+    ],
+    [
+     "drippy!",
+     1.31,
+     1.88
+    ],
+    [
+     "My",
+     2.4,
+     2.53
+    ],
+    [
+     "wool",
+     2.53,
+     2.82
+    ],
+    [
+     "drinks",
+     2.82,
+     3.15
+    ],
+    [
+     "up",
+     3.15,
+     3.26
+    ],
+    [
+     "the",
+     3.26,
+     3.37
+    ],
+    [
+     "rain,",
+     3.37,
+     3.84
+    ],
+    [
+     "just",
+     3.84,
+     4.14
+    ],
+    [
+     "like",
+     4.14,
+     4.29
+    ],
+    [
+     "a",
+     4.29,
+     4.32
+    ],
+    [
+     "sponge.",
+     4.32,
+     5.03
+    ],
+    [
+     "I",
+     5.5,
+     5.6
+    ],
+    [
+     "wish",
+     5.6,
+     5.84
+    ],
+    [
+     "I",
+     5.84,
+     5.92
+    ],
+    [
+     "had",
+     5.92,
+     6.09
+    ],
+    [
+     "a",
+     6.09,
+     6.14
+    ],
+    [
+     "coat",
+     6.14,
+     6.5
+    ],
+    [
+     "that",
+     6.5,
+     6.7
+    ],
+    [
+     "stays",
+     6.7,
+     7.15
+    ],
+    [
+     "dry.",
+     7.15,
+     7.698
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover: I wish I had a dry coat (the goal)",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "But who is this, paddling out from the reeds? It's Pearl, the duck! The rain falls on her too, and she doesn't mind one bit.",
+   "t0": 30.0,
+   "t1": 39.0625,
+   "v0": 30.289291666666674,
+   "dur": 8.515625,
+   "words": [
+    [
+     "But",
+     0.0,
+     0.16
+    ],
+    [
+     "who",
+     0.16,
+     0.3
+    ],
+    [
+     "is",
+     0.3,
+     0.56
+    ],
+    [
+     "this,",
+     0.56,
+     0.98
+    ],
+    [
+     "paddling",
+     0.98,
+     1.6
+    ],
+    [
+     "out",
+     1.6,
+     1.79
+    ],
+    [
+     "from",
+     1.79,
+     1.97
+    ],
+    [
+     "the",
+     1.97,
+     2.07
+    ],
+    [
+     "reeds?",
+     2.07,
+     2.7
+    ],
+    [
+     "It's",
+     3.08,
+     3.3
+    ],
+    [
+     "Pearl,",
+     3.3,
+     3.93
+    ],
+    [
+     "the",
+     3.93,
+     4.05
+    ],
+    [
+     "duck!",
+     4.05,
+     4.55
+    ],
+    [
+     "The",
+     5.08,
+     5.2
+    ],
+    [
+     "rain",
+     5.2,
+     5.66
+    ],
+    [
+     "falls",
+     5.66,
+     6.11
+    ],
+    [
+     "on",
+     6.11,
+     6.22
+    ],
+    [
+     "her",
+     6.22,
+     6.34
+    ],
+    [
+     "too,",
+     6.34,
+     6.94
+    ],
+    [
+     "and",
+     6.94,
+     7.08
+    ],
+    [
+     "she",
+     7.08,
+     7.2
+    ],
+    [
+     "doesn't",
+     7.2,
+     7.45
+    ],
+    [
+     "mind",
+     7.45,
+     7.89
+    ],
+    [
+     "one",
+     7.89,
+     8.14
+    ],
+    [
+     "bit.",
+     8.14,
+     8.516
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Pearl paddles out from the reeds",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "Look at her back, Milo! She's in the pond, and in the rain, and she isn't drippy at all!",
+   "t0": 39.0625,
+   "t1": 45.0,
+   "v0": 39.34491666666667,
+   "dur": 5.205041666666666,
+   "words": [
+    [
+     "Look",
+     0.01,
+     0.23
+    ],
+    [
+     "at",
+     0.23,
+     0.3
+    ],
+    [
+     "her",
+     0.3,
+     0.39
+    ],
+    [
+     "back,",
+     0.39,
+     0.79
+    ],
+    [
+     "Milo!",
+     0.79,
+     1.28
+    ],
+    [
+     "She's",
+     1.92,
+     2.11
+    ],
+    [
+     "in",
+     2.11,
+     2.21
+    ],
+    [
+     "the",
+     2.21,
+     2.29
+    ],
+    [
+     "pond,",
+     2.29,
+     2.88
+    ],
+    [
+     "and",
+     2.88,
+     3.05
+    ],
+    [
+     "in",
+     3.05,
+     3.14
+    ],
+    [
+     "the",
+     3.14,
+     3.23
+    ],
+    [
+     "rain,",
+     3.23,
+     3.74
+    ],
+    [
+     "and",
+     3.74,
+     3.98
+    ],
+    [
+     "she",
+     3.98,
+     4.1
+    ],
+    [
+     "isn't",
+     4.1,
+     4.33
+    ],
+    [
+     "drippy",
+     4.33,
+     4.7
+    ],
+    [
+     "at",
+     4.7,
+     4.84
+    ],
+    [
+     "all!",
+     4.84,
+     5.2
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover: she isn't drippy at all",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "One big raindrop lands on Pearl. It sits there, round as a marble.",
+   "t0": 45.0,
+   "t1": 50.9375,
+   "v0": 45.089958333333335,
+   "dur": 5.521916666666667,
+   "words": [
+    [
+     "One",
+     0.0,
+     0.39
+    ],
+    [
+     "big",
+     0.39,
+     0.62
+    ],
+    [
+     "raindrop",
+     0.62,
+     1.36
+    ],
+    [
+     "lands",
+     1.36,
+     1.73
+    ],
+    [
+     "on",
+     1.73,
+     1.89
+    ],
+    [
+     "Pearl.",
+     1.89,
+     2.46
+    ],
+    [
+     "It",
+     3.09,
+     3.18
+    ],
+    [
+     "sits",
+     3.18,
+     3.55
+    ],
+    [
+     "there,",
+     3.55,
+     3.92
+    ],
+    [
+     "round",
+     4.19,
+     4.72
+    ],
+    [
+     "as",
+     4.72,
+     4.88
+    ],
+    [
+     "a",
+     4.88,
+     4.91
+    ],
+    [
+     "marble.",
+     4.91,
+     5.52
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "a drop sits like a marble",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "And then, it rolls away.",
+   "t0": 50.9375,
+   "t1": 53.125,
+   "v0": 51.151875000000004,
+   "dur": 1.7833333333333334,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.22
+    ],
+    [
+     "then,",
+     0.22,
+     0.56
+    ],
+    [
+     "it",
+     0.71,
+     0.86
+    ],
+    [
+     "rolls",
+     0.86,
+     1.24
+    ],
+    [
+     "away.",
+     1.24,
+     1.78
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "and it rolls away",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "Plop, there goes another one. Her feathers won't let the water in! Come closer, and peek at just one feather.",
+   "t0": 53.125,
+   "t1": 61.25,
+   "v0": 53.475208333333335,
+   "dur": 7.429208333333333,
+   "words": [
+    [
+     "Plop,",
+     0.0,
+     0.47
+    ],
+    [
+     "there",
+     0.47,
+     0.66
+    ],
+    [
+     "goes",
+     0.66,
+     1.01
+    ],
+    [
+     "another",
+     1.01,
+     1.44
+    ],
+    [
+     "one.",
+     1.44,
+     1.81
+    ],
+    [
+     "Her",
+     2.22,
+     2.32
+    ],
+    [
+     "feathers",
+     2.32,
+     2.89
+    ],
+    [
+     "won't",
+     2.89,
+     3.21
+    ],
+    [
+     "let",
+     3.21,
+     3.38
+    ],
+    [
+     "the",
+     3.38,
+     3.47
+    ],
+    [
+     "water",
+     3.47,
+     3.91
+    ],
+    [
+     "in!",
+     3.91,
+     4.26
+    ],
+    [
+     "Come",
+     4.72,
+     4.98
+    ],
+    [
+     "closer,",
+     4.98,
+     5.76
+    ],
+    [
+     "and",
+     5.76,
+     5.95
+    ],
+    [
+     "peek",
+     5.95,
+     6.28
+    ],
+    [
+     "at",
+     6.28,
+     6.36
+    ],
+    [
+     "just",
+     6.36,
+     6.67
+    ],
+    [
+     "one",
+     6.67,
+     6.89
+    ],
+    [
+     "feather.",
+     6.89,
+     7.429
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: peek at one feather",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "A duck's outside feathers have teeny, tiny hooks. They grab on to each other, and, zip! Like a zipper on a jacket, that helps to keep the water out.",
+   "t0": 61.25,
+   "t1": 72.5,
+   "v0": 61.44441666666667,
+   "dur": 10.699791666666666,
+   "words": [
+    [
+     "A",
+     0.01,
+     0.1
+    ],
+    [
+     "duck's",
+     0.1,
+     0.56
+    ],
+    [
+     "outside",
+     0.56,
+     1.12
+    ],
+    [
+     "feathers",
+     1.12,
+     1.69
+    ],
+    [
+     "have",
+     1.69,
+     1.94
+    ],
+    [
+     "teeny,",
+     1.94,
+     2.7
+    ],
+    [
+     "tiny",
+     2.7,
+     3.18
+    ],
+    [
+     "hooks.",
+     3.18,
+     3.76
+    ],
+    [
+     "They",
+     4.34,
+     4.45
+    ],
+    [
+     "grab",
+     4.45,
+     4.82
+    ],
+    [
+     "on",
+     4.82,
+     5.1
+    ],
+    [
+     "to",
+     5.1,
+     5.22
+    ],
+    [
+     "each",
+     5.22,
+     5.41
+    ],
+    [
+     "other,",
+     5.41,
+     5.76
+    ],
+    [
+     "and,",
+     5.76,
+     6.04
+    ],
+    [
+     "zip!",
+     6.04,
+     6.57
+    ],
+    [
+     "Like",
+     7.05,
+     7.21
+    ],
+    [
+     "a",
+     7.21,
+     7.25
+    ],
+    [
+     "zipper",
+     7.25,
+     7.76
+    ],
+    [
+     "on",
+     7.76,
+     7.92
+    ],
+    [
+     "a",
+     7.92,
+     7.96
+    ],
+    [
+     "jacket,",
+     7.96,
+     8.66
+    ],
+    [
+     "that",
+     8.82,
+     9.03
+    ],
+    [
+     "helps",
+     9.03,
+     9.41
+    ],
+    [
+     "to",
+     9.41,
+     9.51
+    ],
+    [
+     "keep",
+     9.51,
+     9.81
+    ],
+    [
+     "the",
+     9.81,
+     9.91
+    ],
+    [
+     "water",
+     9.91,
+     10.32
+    ],
+    [
+     "out.",
+     10.32,
+     10.7
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "fact: tiny hooks zip the feather shut",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "A coat full of zippers! Could I zip up my wool, too, Milo?",
+   "t0": 72.5,
+   "t1": 76.5625,
+   "v0": 72.68420833333334,
+   "dur": 3.506375,
+   "words": [
+    [
+     "A",
+     0.02,
+     0.07
+    ],
+    [
+     "coat",
+     0.07,
+     0.42
+    ],
+    [
+     "full",
+     0.42,
+     0.64
+    ],
+    [
+     "of",
+     0.64,
+     0.7
+    ],
+    [
+     "zippers!",
+     0.7,
+     1.27
+    ],
+    [
+     "Could",
+     1.65,
+     1.77
+    ],
+    [
+     "I",
+     1.77,
+     1.9
+    ],
+    [
+     "zip",
+     1.9,
+     2.14
+    ],
+    [
+     "up",
+     2.14,
+     2.24
+    ],
+    [
+     "my",
+     2.24,
+     2.4
+    ],
+    [
+     "wool,",
+     2.4,
+     2.69
+    ],
+    [
+     "too,",
+     2.69,
+     2.98
+    ],
+    [
+     "Milo?",
+     2.98,
+     3.506
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Clover: could I zip up my wool?",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_rain",
+   "say": "Wool is for cuddling, Clover, not for zipping. But Pearl has one more secret. And she keeps it right by her tail.",
+   "t0": 76.5625,
+   "t1": 85.625,
+   "v0": 76.73058333333336,
+   "dur": 8.40125,
+   "words": [
+    [
+     "Wool",
+     0.0,
+     0.36
+    ],
+    [
+     "is",
+     0.36,
+     0.56
+    ],
+    [
+     "for",
+     0.56,
+     0.67
+    ],
+    [
+     "cuddling,",
+     0.67,
+     1.54
+    ],
+    [
+     "Clover,",
+     1.54,
+     2.17
+    ],
+    [
+     "not",
+     2.17,
+     2.5
+    ],
+    [
+     "for",
+     2.5,
+     2.64
+    ],
+    [
+     "zipping.",
+     2.64,
+     3.23
+    ],
+    [
+     "But",
+     3.74,
+     3.9
+    ],
+    [
+     "Pearl",
+     3.9,
+     4.43
+    ],
+    [
+     "has",
+     4.43,
+     4.72
+    ],
+    [
+     "one",
+     4.72,
+     4.94
+    ],
+    [
+     "more",
+     4.94,
+     5.16
+    ],
+    [
+     "secret.",
+     5.16,
+     5.86
+    ],
+    [
+     "And",
+     6.32,
+     6.47
+    ],
+    [
+     "she",
+     6.47,
+     6.61
+    ],
+    [
+     "keeps",
+     6.61,
+     6.98
+    ],
+    [
+     "it",
+     6.98,
+     7.11
+    ],
+    [
+     "right",
+     7.11,
+     7.49
+    ],
+    [
+     "by",
+     7.49,
+     7.72
+    ],
+    [
+     "her",
+     7.72,
+     7.88
+    ],
+    [
+     "tail.",
+     7.88,
+     8.4
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "Milo: one more secret, by her tail",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_dry",
+   "say": "Just then, the rain gets softer, and stops. And Pearl swims straight for the bank, with a wiggle of her tail.",
+   "t0": 85.625,
+   "t1": 93.59400000000004,
+   "v0": 85.67183333333337,
+   "dur": 7.502166666666667,
+   "words": [
+    [
+     "Just",
+     0.02,
+     0.36
+    ],
+    [
+     "then,",
+     0.36,
+     0.73
+    ],
+    [
+     "the",
+     0.73,
+     0.83
+    ],
+    [
+     "rain",
+     0.83,
+     1.28
+    ],
+    [
+     "gets",
+     1.28,
+     1.6
+    ],
+    [
+     "softer,",
+     1.6,
+     2.22
+    ],
+    [
+     "and",
+     2.22,
+     2.41
+    ],
+    [
+     "stops.",
+     2.41,
+     3.06
+    ],
+    [
+     "And",
+     3.65,
+     3.8
+    ],
+    [
+     "Pearl",
+     3.8,
+     4.24
+    ],
+    [
+     "swims",
+     4.24,
+     4.75
+    ],
+    [
+     "straight",
+     4.75,
+     5.23
+    ],
+    [
+     "for",
+     5.23,
+     5.36
+    ],
+    [
+     "the",
+     5.36,
+     5.45
+    ],
+    [
+     "bank,",
+     5.45,
+     6.08
+    ],
+    [
+     "with",
+     6.08,
+     6.22
+    ],
+    [
+     "a",
+     6.22,
+     6.26
+    ],
+    [
+     "wiggle",
+     6.26,
+     6.77
+    ],
+    [
+     "of",
+     6.77,
+     6.86
+    ],
+    [
+     "her",
+     6.86,
+     6.97
+    ],
+    [
+     "tail.",
+     6.97,
+     7.5
+    ]
+   ],
+   "part": 1,
+   "q": false,
+   "tag": "the rain stops, Pearl swims to the bank (part 1 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

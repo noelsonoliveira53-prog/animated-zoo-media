@@ -1,0 +1,2170 @@
+{
+ "id": "zc_ep65_short2",
+ "total": 94.93316666666671,
+ "bpm": 96,
+ "beats": [
+  0.0,
+  0.625,
+  1.25,
+  1.875,
+  2.5,
+  3.125,
+  3.75,
+  4.375,
+  5.0,
+  5.625,
+  6.25,
+  6.875,
+  7.5,
+  8.125,
+  8.75,
+  9.375,
+  10.0,
+  10.625,
+  11.25,
+  11.875,
+  12.5,
+  13.125,
+  13.75,
+  14.375,
+  15.0,
+  15.625,
+  16.25,
+  16.875,
+  17.5,
+  18.125,
+  18.75,
+  19.375,
+  20.0,
+  20.625,
+  21.25,
+  21.875,
+  22.5,
+  23.125,
+  23.75,
+  24.375,
+  25.0,
+  25.625,
+  26.25,
+  26.875,
+  27.5,
+  28.125,
+  28.75,
+  29.375,
+  30.0,
+  30.625,
+  31.25,
+  31.875,
+  32.5,
+  33.125,
+  33.75,
+  34.375,
+  35.0,
+  35.625,
+  36.25,
+  36.875,
+  37.5,
+  38.125,
+  38.75,
+  39.375,
+  40.0,
+  40.625,
+  41.25,
+  41.875,
+  42.5,
+  43.125,
+  43.75,
+  44.375,
+  45.0,
+  45.625,
+  46.25,
+  46.875,
+  47.5,
+  48.125,
+  48.75,
+  49.375,
+  50.0,
+  50.625,
+  51.25,
+  51.875,
+  52.5,
+  53.125,
+  53.75,
+  54.375,
+  55.0,
+  55.625,
+  56.25,
+  56.875,
+  57.5,
+  58.125,
+  58.75,
+  59.375,
+  60.0,
+  60.625,
+  61.25,
+  61.875,
+  62.5,
+  63.125,
+  63.75,
+  64.375,
+  65.0,
+  65.625,
+  66.25,
+  66.875,
+  67.5,
+  68.125,
+  68.75,
+  69.375,
+  70.0,
+  70.625,
+  71.25,
+  71.875,
+  72.5,
+  73.125,
+  73.75,
+  74.375,
+  75.0,
+  75.625,
+  76.25,
+  76.875,
+  77.5,
+  78.125,
+  78.75,
+  79.375,
+  80.0,
+  80.625,
+  81.25,
+  81.875,
+  82.5,
+  83.125,
+  83.75,
+  84.375,
+  85.0,
+  85.625,
+  86.25,
+  86.875,
+  87.5,
+  88.125,
+  88.75,
+  89.375,
+  90.0,
+  90.625,
+  91.25,
+  91.875,
+  92.5,
+  93.125,
+  93.75,
+  94.375
+ ],
+ "plan": {
+  "length": 94.9,
+  "shots": 14,
+  "visual_changes": 110,
+  "mean_gap": 0.86,
+  "longest_gap": 3.99,
+  "longest_gap_at": 26.6,
+  "over_6s": [],
+  "places": [
+   "bank",
+   "pond_dry"
+  ],
+  "picture_boards": [
+   "paper",
+   "paper_blue"
+  ],
+  "questions": 1,
+  "longest_without_question": 94.9,
+  "first_words_at": 0.42,
+  "shot_mean": 6.78,
+  "main_intro": {
+   "at": [],
+   "seconds": 0
+  },
+  "fails": [],
+  "words_placed": "239/239",
+  "sync": {
+   "pauses_checked": 26,
+   "onset_err_mean_ms": 18.8,
+   "onset_err_max_ms": 40.0,
+   "suspect_words": [],
+   "cuts": 13,
+   "cuts_on_the_half_beat": 13,
+   "songs_entering_on_a_beat": "0/0",
+   "process": "3D (beat)"
+  }
+ },
+ "events": [
+  [
+   0.0,
+   "new place",
+   "the grassy bank by the pond hook: beak by the tail"
+  ],
+  [
+   0.2,
+   "action",
+   "her beak nibbles at her feathers"
+  ],
+  [
+   2.92,
+   "action",
+   "Pearl blinks"
+  ],
+  [
+   2.92,
+   "word",
+   "?"
+  ],
+  [
+   4.01,
+   "action",
+   "her beak moves along her back"
+  ],
+  [
+   4.21,
+   "action",
+   "her beak nibbles at her feathers"
+  ],
+  [
+   5.31,
+   "new shot",
+   "the grassy bank by the pond Pearl waddles up the bank"
+  ],
+  [
+   5.33,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   5.51,
+   "action",
+   "Pearl waddles"
+  ],
+  [
+   7.13,
+   "action",
+   "clover looks"
+  ],
+  [
+   8.24,
+   "word",
+   "WADDLE, WADDLE!"
+  ],
+  [
+   10.9,
+   "action",
+   "milo hops"
+  ],
+  [
+   11.74,
+   "action",
+   "Pearl nods hello"
+  ],
+  [
+   13.12,
+   "new shot",
+   "the grassy bank by the pond she pokes her beak in by her tail"
+  ],
+  [
+   13.43,
+   "action",
+   "Pearl lifts her head"
+  ],
+  [
+   15.9,
+   "action",
+   "she bends her neck round"
+  ],
+  [
+   15.9,
+   "word",
+   "ALL ROUND!"
+  ],
+  [
+   16.96,
+   "action",
+   "Pearl blinks"
+  ],
+  [
+   19.23,
+   "action",
+   "her beak nibbles at her feathers"
+  ],
+  [
+   19.23,
+   "word",
+   "NIBBLE!"
+  ],
+  [
+   21.25,
+   "new shot",
+   "the grassy bank by the pond Clover: an itch?"
+  ],
+  [
+   21.27,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   22.0,
+   "action",
+   "clover looks"
+  ],
+  [
+   23.89,
+   "action",
+   "clover nods"
+  ],
+  [
+   23.89,
+   "word",
+   "AN ITCH?"
+  ],
+  [
+   25.04,
+   "action",
+   "clover looks"
+  ],
+  [
+   25.43,
+   "action",
+   "clover hops"
+  ],
+  [
+   25.43,
+   "word",
+   "BREAKFAST?"
+  ],
+  [
+   26.56,
+   "new place",
+   "the picture board fact: the oil spot near the tail"
+  ],
+  [
+   30.55,
+   "action",
+   "the oil spot glows"
+  ],
+  [
+   31.63,
+   "word",
+   "OIL!"
+  ],
+  [
+   33.26,
+   "action",
+   "the beak comes to the spot"
+  ],
+  [
+   33.79,
+   "action",
+   "the beak rubs the spot"
+  ],
+  [
+   34.88,
+   "word",
+   "RUB, RUB!"
+  ],
+  [
+   35.94,
+   "new place",
+   "the grassy bank by the pond she spreads the oil everywhere"
+  ],
+  [
+   38.24,
+   "action",
+   "her beak moves along her back"
+  ],
+  [
+   38.24,
+   "word",
+   "OVER HER BACK"
+  ],
+  [
+   38.82,
+   "action",
+   "her beak nibbles at her feathers"
+  ],
+  [
+   39.36,
+   "action",
+   "her beak moves along her back"
+  ],
+  [
+   40.33,
+   "action",
+   "she bends down to her tummy"
+  ],
+  [
+   40.68,
+   "word",
+   "HER TUMMY!"
+  ],
+  [
+   42.01,
+   "action",
+   "her beak works along her tummy"
+  ],
+  [
+   44.14,
+   "action",
+   "Pearl flaps a wing"
+  ],
+  [
+   45.0,
+   "new place",
+   "the picture board (blue) fact: zipped feathers + oil = a raincoat"
+  ],
+  [
+   45.44,
+   "action",
+   "the golden oil shines"
+  ],
+  [
+   46.61,
+   "action",
+   "the drop wobbles"
+  ],
+  [
+   46.98,
+   "action",
+   "a drop slides off"
+  ],
+  [
+   48.77,
+   "action",
+   "a drop slides off"
+  ],
+  [
+   49.83,
+   "word",
+   "ZIP + OIL"
+  ],
+  [
+   50.42,
+   "action",
+   "the last drop slides off"
+  ],
+  [
+   52.93,
+   "action",
+   "the picture pulses"
+  ],
+  [
+   52.93,
+   "word",
+   "A RAINCOAT!"
+  ],
+  [
+   54.06,
+   "new place",
+   "the grassy bank by the pond Clover tries it on her wool"
+  ],
+  [
+   54.08,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   54.94,
+   "word",
+   "ME TOO!"
+  ],
+  [
+   55.97,
+   "action",
+   "clover looks"
+  ],
+  [
+   56.27,
+   "action",
+   "clover nods"
+  ],
+  [
+   57.85,
+   "action",
+   "clover looks"
+  ],
+  [
+   57.85,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   58.84,
+   "action",
+   "clover hops"
+  ],
+  [
+   58.84,
+   "word",
+   "IT TICKLES!"
+  ],
+  [
+   59.69,
+   "new shot",
+   "the grassy bank by the pond Milo: fluff on your nose"
+  ],
+  [
+   59.71,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   59.71,
+   "action",
+   "milo looks happy"
+  ],
+  [
+   60.48,
+   "action",
+   "milo hops"
+  ],
+  [
+   62.02,
+   "action",
+   "clover hops"
+  ],
+  [
+   62.02,
+   "word",
+   "FLUFF!"
+  ],
+  [
+   62.58,
+   "action",
+   "the fluff wobbles"
+  ],
+  [
+   65.52,
+   "action",
+   "milo flaps"
+  ],
+  [
+   66.56,
+   "new shot",
+   "the grassy bank by the pond Pearl isn't finished yet"
+  ],
+  [
+   66.58,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   66.76,
+   "action",
+   "her beak nibbles at her feathers"
+  ],
+  [
+   66.86,
+   "action",
+   "clover looks"
+  ],
+  [
+   67.33,
+   "word",
+   "STILL BUSY!"
+  ],
+  [
+   67.64,
+   "action",
+   "clover nods"
+  ],
+  [
+   69.06,
+   "new shot",
+   "the grassy bank by the pond fact: a couple of hours every day"
+  ],
+  [
+   69.36,
+   "action",
+   "her beak nibbles at her feathers"
+  ],
+  [
+   70.29,
+   "action",
+   "her beak moves along her back"
+  ],
+  [
+   70.29,
+   "word",
+   "HOURS!"
+  ],
+  [
+   71.14,
+   "action",
+   "nibble after nibble"
+  ],
+  [
+   71.49,
+   "word",
+   "EVERY DAY!"
+  ],
+  [
+   71.97,
+   "action",
+   "Pearl blinks"
+  ],
+  [
+   73.93,
+   "action",
+   "Pearl flaps a wing"
+  ],
+  [
+   75.0,
+   "new shot",
+   "the grassy bank by the pond Clover: is her raincoat ready?"
+  ],
+  [
+   75.02,
+   "action",
+   "clover looks wow"
+  ],
+  [
+   75.17,
+   "action",
+   "clover hops"
+  ],
+  [
+   76.84,
+   "action",
+   "clover nods"
+  ],
+  [
+   77.43,
+   "word",
+   "ONE MINUTE!"
+  ],
+  [
+   78.3,
+   "action",
+   "clover looks happy"
+  ],
+  [
+   79.51,
+   "action",
+   "clover looks"
+  ],
+  [
+   79.51,
+   "word",
+   "READY?"
+  ],
+  [
+   80.62,
+   "new place",
+   "by the farm pond splash: head down, tail up"
+  ],
+  [
+   80.72,
+   "action",
+   "Pearl bobs on the water"
+  ],
+  [
+   80.83,
+   "action",
+   "Pearl paddles along"
+  ],
+  [
+   84.54,
+   "action",
+   "splash!"
+  ],
+  [
+   84.54,
+   "word",
+   "SPLASH!"
+  ],
+  [
+   85.7,
+   "action",
+   "her foot paddles"
+  ],
+  [
+   85.7,
+   "action",
+   "her tail wiggles in the air"
+  ],
+  [
+   86.41,
+   "word",
+   "TAIL UP!"
+  ],
+  [
+   87.5,
+   "new shot",
+   "by the farm pond up she pops, dry (part 2 ends)"
+  ],
+  [
+   87.55,
+   "action",
+   "up she pops"
+  ],
+  [
+   87.6,
+   "action",
+   "splash!"
+  ],
+  [
+   88.1,
+   "action",
+   "Pearl bobs on the water"
+  ],
+  [
+   88.24,
+   "word",
+   "POP!"
+  ],
+  [
+   89.61,
+   "action",
+   "a drop rolls off"
+  ],
+  [
+   90.76,
+   "action",
+   "a drop rolls off"
+  ],
+  [
+   91.63,
+   "action",
+   "a drop rolls off"
+  ],
+  [
+   92.96,
+   "action",
+   "Pearl's tail wiggles"
+  ],
+  [
+   93.57,
+   "action",
+   "Pearl flaps a wing"
+  ],
+  [
+   93.57,
+   "word",
+   "IT WORKS!"
+  ]
+ ],
+ "song": null,
+ "shots": [
+  {
+   "place": "bank",
+   "say": "Why is this duck poking her beak in by her tail? She isn't scratching!",
+   "t0": 0.0,
+   "t1": 5.3125,
+   "v0": 0.42,
+   "dur": 4.656291666666666,
+   "words": [
+    [
+     "Why",
+     0.0,
+     0.3
+    ],
+    [
+     "is",
+     0.3,
+     0.51
+    ],
+    [
+     "this",
+     0.51,
+     0.79
+    ],
+    [
+     "duck",
+     0.79,
+     1.14
+    ],
+    [
+     "poking",
+     1.14,
+     1.55
+    ],
+    [
+     "her",
+     1.55,
+     1.68
+    ],
+    [
+     "beak",
+     1.68,
+     2.01
+    ],
+    [
+     "in",
+     2.01,
+     2.19
+    ],
+    [
+     "by",
+     2.19,
+     2.36
+    ],
+    [
+     "her",
+     2.36,
+     2.5
+    ],
+    [
+     "tail?",
+     2.5,
+     2.99
+    ],
+    [
+     "She",
+     3.43,
+     3.59
+    ],
+    [
+     "isn't",
+     3.59,
+     3.79
+    ],
+    [
+     "scratching!",
+     3.79,
+     4.656
+    ]
+   ],
+   "part": 2,
+   "q": true,
+   "tag": "hook: beak by the tail",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "Up the grassy bank comes Pearl. Waddle, waddle, waddle! And she stops right beside Clover.",
+   "t0": 5.3125,
+   "t1": 13.125,
+   "v0": 5.616291666666666,
+   "dur": 7.208625,
+   "words": [
+    [
+     "Up",
+     0.01,
+     0.22
+    ],
+    [
+     "the",
+     0.22,
+     0.31
+    ],
+    [
+     "grassy",
+     0.31,
+     0.85
+    ],
+    [
+     "bank",
+     0.85,
+     1.17
+    ],
+    [
+     "comes",
+     1.17,
+     1.51
+    ],
+    [
+     "Pearl.",
+     1.51,
+     2.06
+    ],
+    [
+     "Waddle,",
+     2.62,
+     3.19
+    ],
+    [
+     "waddle,",
+     3.35,
+     3.96
+    ],
+    [
+     "waddle!",
+     3.96,
+     4.59
+    ],
+    [
+     "And",
+     5.02,
+     5.14
+    ],
+    [
+     "she",
+     5.14,
+     5.28
+    ],
+    [
+     "stops",
+     5.28,
+     5.77
+    ],
+    [
+     "right",
+     5.77,
+     6.12
+    ],
+    [
+     "beside",
+     6.12,
+     6.55
+    ],
+    [
+     "Clover.",
+     6.55,
+     7.209
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pearl waddles up the bank",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "Then she bends her long neck, all the way round, and pokes her beak in by her tail. Nibble, nibble, nibble!",
+   "t0": 13.125,
+   "t1": 21.25,
+   "v0": 13.364916666666666,
+   "dur": 7.645375,
+   "words": [
+    [
+     "Then",
+     0.0,
+     0.23
+    ],
+    [
+     "she",
+     0.23,
+     0.43
+    ],
+    [
+     "bends",
+     0.43,
+     0.79
+    ],
+    [
+     "her",
+     0.79,
+     0.9
+    ],
+    [
+     "long",
+     0.9,
+     1.32
+    ],
+    [
+     "neck,",
+     1.32,
+     1.73
+    ],
+    [
+     "all",
+     2.03,
+     2.21
+    ],
+    [
+     "the",
+     2.21,
+     2.29
+    ],
+    [
+     "way",
+     2.29,
+     2.54
+    ],
+    [
+     "round,",
+     2.54,
+     3.0
+    ],
+    [
+     "and",
+     3.0,
+     3.2
+    ],
+    [
+     "pokes",
+     3.2,
+     3.5
+    ],
+    [
+     "her",
+     3.5,
+     3.6
+    ],
+    [
+     "beak",
+     3.6,
+     4.0
+    ],
+    [
+     "in",
+     4.0,
+     4.22
+    ],
+    [
+     "by",
+     4.22,
+     4.45
+    ],
+    [
+     "her",
+     4.45,
+     4.62
+    ],
+    [
+     "tail.",
+     4.62,
+     5.16
+    ],
+    [
+     "Nibble,",
+     5.87,
+     6.39
+    ],
+    [
+     "nibble,",
+     6.59,
+     7.04
+    ],
+    [
+     "nibble!",
+     7.04,
+     7.64
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "she pokes her beak in by her tail",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "What is she doing back there? Has she got an itch? Or did she lose her breakfast?",
+   "t0": 21.25,
+   "t1": 26.5625,
+   "v0": 21.55029166666667,
+   "dur": 4.581625,
+   "words": [
+    [
+     "What",
+     0.01,
+     0.2
+    ],
+    [
+     "is",
+     0.2,
+     0.35
+    ],
+    [
+     "she",
+     0.35,
+     0.45
+    ],
+    [
+     "doing",
+     0.45,
+     0.74
+    ],
+    [
+     "back",
+     0.74,
+     1.03
+    ],
+    [
+     "there?",
+     1.03,
+     1.37
+    ],
+    [
+     "Has",
+     1.76,
+     1.92
+    ],
+    [
+     "she",
+     1.92,
+     2.02
+    ],
+    [
+     "got",
+     2.02,
+     2.24
+    ],
+    [
+     "an",
+     2.24,
+     2.34
+    ],
+    [
+     "itch?",
+     2.34,
+     2.78
+    ],
+    [
+     "Or",
+     3.08,
+     3.19
+    ],
+    [
+     "did",
+     3.19,
+     3.35
+    ],
+    [
+     "she",
+     3.35,
+     3.49
+    ],
+    [
+     "lose",
+     3.49,
+     3.78
+    ],
+    [
+     "her",
+     3.78,
+     3.88
+    ],
+    [
+     "breakfast?",
+     3.88,
+     4.58
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Clover: an itch?",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper",
+   "say": "No itch at all! Near a duck's tail is a special little spot that makes oil. The duck rubs her beak on it, and picks some up.",
+   "t0": 26.5625,
+   "t1": 35.9375,
+   "v0": 26.67191666666667,
+   "dur": 8.969208333333333,
+   "words": [
+    [
+     "No",
+     0.01,
+     0.3
+    ],
+    [
+     "itch",
+     0.3,
+     0.57
+    ],
+    [
+     "at",
+     0.57,
+     0.74
+    ],
+    [
+     "all!",
+     0.74,
+     1.11
+    ],
+    [
+     "Near",
+     1.53,
+     1.87
+    ],
+    [
+     "a",
+     1.87,
+     1.93
+    ],
+    [
+     "duck's",
+     1.93,
+     2.41
+    ],
+    [
+     "tail",
+     2.41,
+     2.82
+    ],
+    [
+     "is",
+     2.82,
+     3.01
+    ],
+    [
+     "a",
+     3.01,
+     3.04
+    ],
+    [
+     "special",
+     3.04,
+     3.66
+    ],
+    [
+     "little",
+     3.66,
+     3.88
+    ],
+    [
+     "spot",
+     3.88,
+     4.45
+    ],
+    [
+     "that",
+     4.45,
+     4.62
+    ],
+    [
+     "makes",
+     4.62,
+     4.96
+    ],
+    [
+     "oil.",
+     4.96,
+     5.42
+    ],
+    [
+     "The",
+     6.07,
+     6.16
+    ],
+    [
+     "duck",
+     6.16,
+     6.59
+    ],
+    [
+     "rubs",
+     6.59,
+     7.01
+    ],
+    [
+     "her",
+     7.01,
+     7.12
+    ],
+    [
+     "beak",
+     7.12,
+     7.49
+    ],
+    [
+     "on",
+     7.49,
+     7.71
+    ],
+    [
+     "it,",
+     7.71,
+     7.98
+    ],
+    [
+     "and",
+     7.98,
+     8.21
+    ],
+    [
+     "picks",
+     8.21,
+     8.5
+    ],
+    [
+     "some",
+     8.5,
+     8.66
+    ],
+    [
+     "up.",
+     8.66,
+     8.969
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: the oil spot near the tail",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "Now watch her go! Over her back, along her side, and down her tummy. She spreads that oil on feather after feather.",
+   "t0": 35.9375,
+   "t1": 45.0,
+   "v0": 36.181125,
+   "dur": 8.486791666666667,
+   "words": [
+    [
+     "Now",
+     0.0,
+     0.31
+    ],
+    [
+     "watch",
+     0.31,
+     0.71
+    ],
+    [
+     "her",
+     0.71,
+     0.8
+    ],
+    [
+     "go!",
+     0.8,
+     1.27
+    ],
+    [
+     "Over",
+     1.66,
+     1.91
+    ],
+    [
+     "her",
+     1.91,
+     2.06
+    ],
+    [
+     "back,",
+     2.06,
+     2.64
+    ],
+    [
+     "along",
+     2.64,
+     3.05
+    ],
+    [
+     "her",
+     3.05,
+     3.18
+    ],
+    [
+     "side,",
+     3.18,
+     3.93
+    ],
+    [
+     "and",
+     3.93,
+     4.15
+    ],
+    [
+     "down",
+     4.15,
+     4.4
+    ],
+    [
+     "her",
+     4.4,
+     4.5
+    ],
+    [
+     "tummy.",
+     4.5,
+     5.08
+    ],
+    [
+     "She",
+     5.68,
+     5.83
+    ],
+    [
+     "spreads",
+     5.83,
+     6.26
+    ],
+    [
+     "that",
+     6.26,
+     6.52
+    ],
+    [
+     "oil",
+     6.52,
+     6.89
+    ],
+    [
+     "on",
+     6.89,
+     7.1
+    ],
+    [
+     "feather",
+     7.1,
+     7.6
+    ],
+    [
+     "after",
+     7.6,
+     7.96
+    ],
+    [
+     "feather.",
+     7.96,
+     8.487
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "she spreads the oil everywhere",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "paper_blue",
+   "say": "The oil helps to keep the water out, too. Zipped-up feathers, with oil on top. That is a duck's very own raincoat!",
+   "t0": 45.0,
+   "t1": 54.0625,
+   "v0": 45.20791666666667,
+   "dur": 8.423541666666667,
+   "words": [
+    [
+     "The",
+     0.0,
+     0.23
+    ],
+    [
+     "oil",
+     0.23,
+     0.58
+    ],
+    [
+     "helps",
+     0.58,
+     0.93
+    ],
+    [
+     "to",
+     0.93,
+     1.02
+    ],
+    [
+     "keep",
+     1.02,
+     1.3
+    ],
+    [
+     "the",
+     1.3,
+     1.4
+    ],
+    [
+     "water",
+     1.4,
+     1.77
+    ],
+    [
+     "out,",
+     1.77,
+     2.01
+    ],
+    [
+     "too.",
+     2.01,
+     2.44
+    ],
+    [
+     "Zipped-up",
+     2.98,
+     3.56
+    ],
+    [
+     "feathers,",
+     3.56,
+     4.31
+    ],
+    [
+     "with",
+     4.31,
+     4.62
+    ],
+    [
+     "oil",
+     4.62,
+     4.95
+    ],
+    [
+     "on",
+     4.95,
+     5.21
+    ],
+    [
+     "top.",
+     5.21,
+     5.75
+    ],
+    [
+     "That",
+     6.17,
+     6.38
+    ],
+    [
+     "is",
+     6.38,
+     6.54
+    ],
+    [
+     "a",
+     6.54,
+     6.59
+    ],
+    [
+     "duck's",
+     6.59,
+     7.1
+    ],
+    [
+     "very",
+     7.1,
+     7.54
+    ],
+    [
+     "own",
+     7.54,
+     7.72
+    ],
+    [
+     "raincoat!",
+     7.72,
+     8.42
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: zipped feathers + oil = a raincoat",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "I want to do that too! I'll just nibble along my wool, and... Oh! Oh, that tickles!",
+   "t0": 54.0625,
+   "t1": 59.6875,
+   "v0": 54.171458333333334,
+   "dur": 5.300166666666667,
+   "words": [
+    [
+     "I",
+     0.01,
+     0.13
+    ],
+    [
+     "want",
+     0.13,
+     0.35
+    ],
+    [
+     "to",
+     0.35,
+     0.42
+    ],
+    [
+     "do",
+     0.42,
+     0.56
+    ],
+    [
+     "that",
+     0.56,
+     0.77
+    ],
+    [
+     "too!",
+     0.77,
+     1.18
+    ],
+    [
+     "I'll",
+     1.52,
+     1.61
+    ],
+    [
+     "just",
+     1.61,
+     1.8
+    ],
+    [
+     "nibble",
+     1.8,
+     2.1
+    ],
+    [
+     "along",
+     2.1,
+     2.42
+    ],
+    [
+     "my",
+     2.42,
+     2.58
+    ],
+    [
+     "wool,",
+     2.58,
+     2.92
+    ],
+    [
+     "and...",
+     2.92,
+     3.19
+    ],
+    [
+     "Oh!",
+     3.68,
+     4.14
+    ],
+    [
+     "Oh,",
+     4.23,
+     4.44
+    ],
+    [
+     "that",
+     4.44,
+     4.67
+    ],
+    [
+     "tickles!",
+     4.67,
+     5.3
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Clover tries it on her wool",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "Oh, Clover! Now you've got fluff on your nose. I think the beak trick works best for ducks!",
+   "t0": 59.6875,
+   "t1": 66.5625,
+   "v0": 60.011625,
+   "dur": 6.091833333333334,
+   "words": [
+    [
+     "Oh,",
+     0.05,
+     0.47
+    ],
+    [
+     "Clover!",
+     0.47,
+     1.18
+    ],
+    [
+     "Now",
+     1.4,
+     1.59
+    ],
+    [
+     "you've",
+     1.59,
+     1.78
+    ],
+    [
+     "got",
+     1.78,
+     2.01
+    ],
+    [
+     "fluff",
+     2.01,
+     2.37
+    ],
+    [
+     "on",
+     2.37,
+     2.46
+    ],
+    [
+     "your",
+     2.46,
+     2.57
+    ],
+    [
+     "nose.",
+     2.57,
+     3.12
+    ],
+    [
+     "I",
+     3.61,
+     3.73
+    ],
+    [
+     "think",
+     3.73,
+     3.96
+    ],
+    [
+     "the",
+     3.96,
+     4.04
+    ],
+    [
+     "beak",
+     4.04,
+     4.4
+    ],
+    [
+     "trick",
+     4.4,
+     4.74
+    ],
+    [
+     "works",
+     4.74,
+     5.07
+    ],
+    [
+     "best",
+     5.07,
+     5.39
+    ],
+    [
+     "for",
+     5.39,
+     5.51
+    ],
+    [
+     "ducks!",
+     5.51,
+     6.09
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Milo: fluff on your nose",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "And Pearl isn't finished yet!",
+   "t0": 66.5625,
+   "t1": 69.0625,
+   "v0": 66.64345833333334,
+   "dur": 1.9204583333333334,
+   "words": [
+    [
+     "And",
+     0.01,
+     0.23
+    ],
+    [
+     "Pearl",
+     0.23,
+     0.69
+    ],
+    [
+     "isn't",
+     0.69,
+     1.0
+    ],
+    [
+     "finished",
+     1.0,
+     1.48
+    ],
+    [
+     "yet!",
+     1.48,
+     1.92
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Pearl isn't finished yet",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "Ducks spend a couple of hours, every single day, just looking after their feathers.",
+   "t0": 69.0625,
+   "t1": 75.0,
+   "v0": 69.10391666666668,
+   "dur": 5.5125,
+   "words": [
+    [
+     "Ducks",
+     0.01,
+     0.46
+    ],
+    [
+     "spend",
+     0.46,
+     0.71
+    ],
+    [
+     "a",
+     0.71,
+     0.74
+    ],
+    [
+     "couple",
+     0.74,
+     1.11
+    ],
+    [
+     "of",
+     1.11,
+     1.19
+    ],
+    [
+     "hours,",
+     1.19,
+     1.84
+    ],
+    [
+     "every",
+     2.04,
+     2.39
+    ],
+    [
+     "single",
+     2.39,
+     2.87
+    ],
+    [
+     "day,",
+     2.87,
+     3.31
+    ],
+    [
+     "just",
+     3.65,
+     3.94
+    ],
+    [
+     "looking",
+     3.94,
+     4.33
+    ],
+    [
+     "after",
+     4.33,
+     4.68
+    ],
+    [
+     "their",
+     4.68,
+     4.83
+    ],
+    [
+     "feathers.",
+     4.83,
+     5.51
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "fact: a couple of hours every day",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "bank",
+   "say": "Hours? I can't even sit still for one minute! So, is her raincoat ready now?",
+   "t0": 75.0,
+   "t1": 80.625,
+   "v0": 75.15641666666669,
+   "dur": 5.0265,
+   "words": [
+    [
+     "Hours?",
+     0.01,
+     0.56
+    ],
+    [
+     "I",
+     0.87,
+     0.93
+    ],
+    [
+     "can't",
+     0.93,
+     1.15
+    ],
+    [
+     "even",
+     1.15,
+     1.34
+    ],
+    [
+     "sit",
+     1.34,
+     1.68
+    ],
+    [
+     "still",
+     1.68,
+     1.89
+    ],
+    [
+     "for",
+     1.89,
+     2.05
+    ],
+    [
+     "one",
+     2.05,
+     2.27
+    ],
+    [
+     "minute!",
+     2.27,
+     2.69
+    ],
+    [
+     "So,",
+     3.14,
+     3.46
+    ],
+    [
+     "is",
+     3.46,
+     3.62
+    ],
+    [
+     "her",
+     3.62,
+     3.73
+    ],
+    [
+     "raincoat",
+     3.73,
+     4.35
+    ],
+    [
+     "ready",
+     4.35,
+     4.63
+    ],
+    [
+     "now?",
+     4.63,
+     5.027
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "Clover: is her raincoat ready?",
+   "who": "clover",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_dry",
+   "say": "Pearl has a very good answer. Into the pond she goes, and, splash! Head down, tail up!",
+   "t0": 80.625,
+   "t1": 87.5,
+   "v0": 80.72291666666669,
+   "dur": 6.42225,
+   "words": [
+    [
+     "Pearl",
+     0.0,
+     0.47
+    ],
+    [
+     "has",
+     0.47,
+     0.67
+    ],
+    [
+     "a",
+     0.67,
+     0.71
+    ],
+    [
+     "very",
+     0.71,
+     1.07
+    ],
+    [
+     "good",
+     1.07,
+     1.26
+    ],
+    [
+     "answer.",
+     1.26,
+     1.84
+    ],
+    [
+     "Into",
+     2.36,
+     2.51
+    ],
+    [
+     "the",
+     2.51,
+     2.59
+    ],
+    [
+     "pond",
+     2.59,
+     2.98
+    ],
+    [
+     "she",
+     2.98,
+     3.14
+    ],
+    [
+     "goes,",
+     3.14,
+     3.65
+    ],
+    [
+     "and,",
+     3.65,
+     3.82
+    ],
+    [
+     "splash!",
+     3.82,
+     4.61
+    ],
+    [
+     "Head",
+     4.98,
+     5.2
+    ],
+    [
+     "down,",
+     5.2,
+     5.69
+    ],
+    [
+     "tail",
+     5.69,
+     6.11
+    ],
+    [
+     "up!",
+     6.11,
+     6.42
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "splash: head down, tail up",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  },
+  {
+   "place": "pond_dry",
+   "say": "And up she pops again. Every last drop slides off her back. Pearl's raincoat works!",
+   "t0": 87.5,
+   "t1": 94.5331666666667,
+   "v0": 87.6851666666667,
+   "dur": 6.428,
+   "words": [
+    [
+     "And",
+     0.0,
+     0.2
+    ],
+    [
+     "up",
+     0.2,
+     0.36
+    ],
+    [
+     "she",
+     0.36,
+     0.55
+    ],
+    [
+     "pops",
+     0.55,
+     1.0
+    ],
+    [
+     "again.",
+     1.0,
+     1.5
+    ],
+    [
+     "Every",
+     1.92,
+     2.28
+    ],
+    [
+     "last",
+     2.28,
+     2.67
+    ],
+    [
+     "drop",
+     2.67,
+     3.07
+    ],
+    [
+     "slides",
+     3.07,
+     3.63
+    ],
+    [
+     "off",
+     3.63,
+     3.83
+    ],
+    [
+     "her",
+     3.83,
+     3.94
+    ],
+    [
+     "back.",
+     3.94,
+     4.41
+    ],
+    [
+     "Pearl's",
+     4.82,
+     5.27
+    ],
+    [
+     "raincoat",
+     5.27,
+     5.88
+    ],
+    [
+     "works!",
+     5.88,
+     6.428
+    ]
+   ],
+   "part": 2,
+   "q": false,
+   "tag": "up she pops, dry (part 2 ends)",
+   "who": "milo",
+   "beat": "",
+   "sung": false
+  }
+ ]
+}

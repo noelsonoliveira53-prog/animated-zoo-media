@@ -902,3 +902,7 @@
 | 2027-01-01 | cartoon/gc_ep31_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2027-01-02 | cartoon/gc_ep31_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
 | 2027-01-02 | cartoon/za_ep80.mp4 | cartoon_adventure | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
+| 2027-01-02 | cartoon/zc_ep65_short1.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2027-01-02 | cartoon/zc_ep65_short2.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2027-01-02 | cartoon/zc_ep65_short3.mp4 | cartoon_short_90 | PASS | - | - | - |
+| 2027-01-02 | cartoon/zc_ep65.mp4 | cartoon_lesson | PASS | - | no song/lesson spec found to check the words; no --job given: scene plan and variety were not checked | - |
